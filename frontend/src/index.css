@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  body {
+    @apply bg-page text-primary dark:bg-page text-primary;
+  }
+  
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-100 dark:bg-gray-800;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-400 dark:bg-gray-600 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-500 dark:bg-gray-500;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-500 text-white px-6 py-3 rounded-lg font-semibold 
+           hover:bg-primary-700 transition-all duration-200 ease-out 
+           transform hover:-translate-y-0.5 active:translate-y-0 active:scale-98
+           shadow-sm;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface border border-border-default text-primary 
+           px-6 py-3 rounded-lg font-semibold hover:bg-page 
+           transition-all duration-200 ease-out;
+  }
+  
+  .card {
+    @apply bg-surface rounded-lg shadow-md p-6 border border-border-default;
+  }
+  
+  .input-field {
+    @apply bg-surface border border-border-default rounded-lg px-4 py-3
+           focus:border-primary-500 focus:ring-2 focus:ring-primary-500/10
+           outline-none transition-all duration-200;
+  }
+  
+  .upload-zone {
+    @apply border-2 border-dashed border-border-default rounded-xl
+           bg-page hover:border-primary-500 hover:bg-primary-100/5
+           transition-all duration-200 cursor-pointer;
+  }
+  
+  .upload-zone.dragover {
+    @apply border-primary-500 bg-primary-100;
+  }
+  
+  .explanation-tab {
+    @apply px-4 py-2 rounded-lg font-medium transition-all duration-250;
+  }
+  
+  .explanation-tab.active {
+    @apply text-white shadow-sm;
+  }
+  
+  .explanation-tab.simple.active {
+    @apply bg-explanation-simple;
+  }
+  
+  .explanation-tab.technical.active {
+    @apply bg-explanation-technical;
+  }
+  
+  .progress-bar {
+    @apply w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2;
+  }
+  
+  .progress-fill {
+    @apply bg-primary-500 h-2 rounded-full transition-all duration-500 ease-out;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  .glass-morphism {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+}
