@@ -1,0 +1,33 @@
+{
+  "id": "2510.26020",
+  "title": "PORTool: Tool-Use LLM Training with Rewarded Tree",
+  "abstract": "Current tool-use large language models (LLMs) are trained on static datasets,\nenabling them to interact with external tools and perform multi-step,\ntool-integrated reasoning, which produces tool-call trajectories. However,\nthese models imitate how a query is resolved in a generic tool-call routine,\nthereby failing to explore possible solutions and demonstrating limited\nperformance in an evolved, dynamic tool-call environment. In this work, we\npropose PORTool, a reinforcement learning (RL) method that encourages a\ntool-use LLM to explore various trajectories yielding the correct answer.\nSpecifically, this method starts with generating multiple rollouts for a given\nquery, and some of them share the first few tool-call steps, thereby forming a\ntree-like structure. Next, we assign rewards to each step, based on its ability\nto produce a correct answer and make successful tool calls. A shared step\nacross different trajectories receives the same reward, while different steps\nunder the same fork receive different rewards. Finally, these step-wise rewards\nare used to calculate fork-relative advantages, blended with\ntrajectory-relative advantages, to train the LLM for tool use. The experiments\nutilize 17 tools to address user queries, covering both time-sensitive and\ntime-invariant topics. We conduct ablation studies to systematically justify\nthe necessity and the design robustness of step-wise rewards. Furthermore, we\ncompare the proposed PORTool with other training approaches and demonstrate\nsignificant improvements in final accuracy and the number of tool-call steps.",
+  "hf_url": "https://huggingface.co/papers/2510.26020",
+  "arxiv_url": "https://arxiv.org/abs/2510.26020",
+  "published_at": "2025-10-29T23:28:53.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": "apple",
+  "tags": [
+    "reinforcement learning",
+    "RL",
+    "tool-use LLMs",
+    "tool-call trajectories",
+    "rollouts",
+    "tree-like structure",
+    "step-wise rewards",
+    "fork-relative advantages",
+    "trajectory-relative advantages",
+    "ablation studies"
+  ],
+  "authors": [
+    "Feijie Wu",
+    "Weiwu Zhu",
+    "Yuxiang Zhang",
+    "Soumya Chatterjee",
+    "Jiarong Zhu",
+    "Fan Mo",
+    "Rodin Luo",
+    "Jing Gao"
+  ]
+}

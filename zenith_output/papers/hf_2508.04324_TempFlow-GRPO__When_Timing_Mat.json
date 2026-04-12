@@ -1,0 +1,34 @@
+{
+  "id": "2508.04324",
+  "title": "TempFlow-GRPO: When Timing Matters for GRPO in Flow Models",
+  "abstract": "Recent flow matching models for text-to-image generation have achieved\nremarkable quality, yet their integration with reinforcement learning for human\npreference alignment remains suboptimal, hindering fine-grained reward-based\noptimization. We observe that the key impediment to effective GRPO training of\nflow models is the temporal uniformity assumption in existing approaches:\nsparse terminal rewards with uniform credit assignment fail to capture the\nvarying criticality of decisions across generation timesteps, resulting in\ninefficient exploration and suboptimal convergence. To remedy this shortcoming,\nwe introduce TempFlow-GRPO (Temporal Flow GRPO), a principled GRPO\nframework that captures and exploits the temporal structure inherent in\nflow-based generation. TempFlow-GRPO introduces two key innovations: (i) a\ntrajectory branching mechanism that provides process rewards by concentrating\nstochasticity at designated branching points, enabling precise credit\nassignment without requiring specialized intermediate reward models; and (ii) a\nnoise-aware weighting scheme that modulates policy optimization according to\nthe intrinsic exploration potential of each timestep, prioritizing learning\nduring high-impact early stages while ensuring stable refinement in later\nphases. These innovations endow the model with temporally-aware optimization\nthat respects the underlying generative dynamics, leading to state-of-the-art\nperformance in human preference alignment and standard text-to-image\nbenchmarks.",
+  "hf_url": "https://huggingface.co/papers/2508.04324",
+  "arxiv_url": "https://arxiv.org/abs/2508.04324",
+  "published_at": "2025-08-06T11:10:39.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/Shredded-Pork/TempFlow-GRPO",
+  "org": null,
+  "tags": [
+    "flow matching models",
+    "text-to-image generation",
+    "reinforcement learning",
+    "human preference alignment",
+    "GRPO",
+    "temporal uniformity assumption",
+    "trajectory branching mechanism",
+    "process rewards",
+    "noise-aware weighting scheme",
+    "temporally-aware optimization",
+    "generative dynamics"
+  ],
+  "authors": [
+    "Xiaoxuan He",
+    "Siming Fu",
+    "Yuke Zhao",
+    "Wanli Li",
+    "Jian Yang",
+    "Dacheng Yin",
+    "Fengyun Rao",
+    "Bo Zhang"
+  ]
+}

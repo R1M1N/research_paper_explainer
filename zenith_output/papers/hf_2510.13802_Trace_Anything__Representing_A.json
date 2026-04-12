@@ -1,0 +1,30 @@
+{
+  "id": "2510.13802",
+  "title": "Trace Anything: Representing Any Video in 4D via Trajectory Fields",
+  "abstract": "Effective spatio-temporal representation is fundamental to modeling,\nunderstanding, and predicting dynamics in videos. The atomic unit of a video,\nthe pixel, traces a continuous 3D trajectory over time, serving as the\nprimitive element of dynamics. Based on this principle, we propose representing\nany video as a Trajectory Field: a dense mapping that assigns a continuous 3D\ntrajectory function of time to each pixel in every frame. With this\nrepresentation, we introduce Trace Anything, a neural network that predicts the\nentire trajectory field in a single feed-forward pass. Specifically, for each\npixel in each frame, our model predicts a set of control points that\nparameterizes a trajectory (i.e., a B-spline), yielding its 3D position at\narbitrary query time instants. We trained the Trace Anything model on\nlarge-scale 4D data, including data from our new platform, and our experiments\ndemonstrate that: (i) Trace Anything achieves state-of-the-art performance on\nour new benchmark for trajectory field estimation and performs competitively on\nestablished point-tracking benchmarks; (ii) it offers significant efficiency\ngains thanks to its one-pass paradigm, without requiring iterative optimization\nor auxiliary estimators; and (iii) it exhibits emergent abilities, including\ngoal-conditioned manipulation, motion forecasting, and spatio-temporal fusion.\nProject page: https://trace-anything.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2510.13802",
+  "arxiv_url": "https://arxiv.org/abs/2510.13802",
+  "published_at": "2025-10-15T17:59:04.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/ByteDance-Seed/TraceAnything",
+  "org": "ByteDance-Seed",
+  "tags": [
+    "Trajectory Field",
+    "Trace Anything",
+    "B-spline",
+    "trajectory field estimation",
+    "point-tracking benchmarks",
+    "goal-conditioned manipulation",
+    "motion forecasting",
+    "spatio-temporal fusion"
+  ],
+  "authors": [
+    "Xinhang Liu",
+    "Yuxi Xiao",
+    "Donny Y. Chen",
+    "Jiashi Feng",
+    "Yu-Wing Tai",
+    "Chi-Keung Tang",
+    "Bingyi Kang"
+  ]
+}

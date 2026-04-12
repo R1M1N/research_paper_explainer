@@ -1,0 +1,38 @@
+{
+  "id": "2502.03628",
+  "title": "The Hidden Life of Tokens: Reducing Hallucination of Large\n  Vision-Language Models via Visual Information Steering",
+  "abstract": "Large Vision-Language Models (LVLMs) can reason effectively over both textual\nand visual inputs, but they tend to hallucinate syntactically coherent yet\nvisually ungrounded contents. In this paper, we investigate the internal\ndynamics of hallucination by examining the tokens logits rankings throughout\nthe generation process, revealing three key patterns in how LVLMs process\ninformation: (1) gradual visual information loss -- visually grounded tokens\ngradually become less favored throughout generation, and (2) early excitation\n-- semantically meaningful tokens achieve peak activation in the layers earlier\nthan the final layer. (3) hidden genuine information -- visually grounded\ntokens though not being eventually decided still retain relatively high\nrankings at inference. Based on these insights, we propose VISTA (Visual\nInformation Steering with Token-logit Augmentation), a training-free\ninference-time intervention framework that reduces hallucination while\npromoting genuine information. VISTA works by combining two complementary\napproaches: reinforcing visual information in activation space and leveraging\nearly layer activations to promote semantically meaningful decoding. Compared\nto existing methods, VISTA requires no external supervision and is applicable\nto various decoding strategies. Extensive experiments show that VISTA on\naverage reduces hallucination by abount 40% on evaluated open-ended generation\ntask, and it consistently outperforms existing methods on four benchmarks\nacross four architectures under three decoding strategies.",
+  "hf_url": "https://huggingface.co/papers/2502.03628",
+  "arxiv_url": "https://arxiv.org/abs/2502.03628",
+  "published_at": "2025-02-05T21:34:02.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/LzVv123456/VISTA",
+  "org": null,
+  "tags": [
+    "LVLMs",
+    "hallucination",
+    "tokens logits rankings",
+    "visual information loss",
+    "early excitation",
+    "hidden genuine information",
+    "VISTA",
+    "activation space",
+    "semantically meaningful decoding",
+    "decoding strategies",
+    "open-ended generation tasks",
+    "benchmarks",
+    "architectures"
+  ],
+  "authors": [
+    "Zhuowei Li",
+    "Haizhou Shi",
+    "Yunhe Gao",
+    "Di Liu",
+    "Zhenting Wang",
+    "Yuxiao Chen",
+    "Ting Liu",
+    "Long Zhao",
+    "Hao Wang",
+    "Dimitris N. Metaxas"
+  ]
+}

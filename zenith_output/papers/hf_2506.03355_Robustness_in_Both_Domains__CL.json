@@ -1,0 +1,30 @@
+{
+  "id": "2506.03355",
+  "title": "Robustness in Both Domains: CLIP Needs a Robust Text Encoder",
+  "abstract": "Adversarial input attacks can cause a significant shift of CLIP embeddings.\nThis can affect the downstream robustness of models incorporating CLIP in the\npipeline, such as text-to-image generative models or large vision language\nmodels. While some efforts have been done towards making the CLIP image\nencoders robust, the robustness of text encoders remains unexplored. In this\nwork, we cover this gap in the literature. We propose LEAF: an efficient\nadversarial finetuning method for the text domain, with the ability to scale to\nlarge CLIP models. Our models significantly improve the zero-shot adversarial\naccuracy in the text domain, while maintaining the vision performance provided\nby robust image encoders. When combined with text-to-image diffusion models, we\ncan improve the generation quality under adversarial noise. When employing our\nrobust CLIP encoders in multimodal retrieval tasks, we improve the recall under\nadversarial noise over standard CLIP models. Finally, we show that robust text\nencoders facilitate better reconstruction of input text from its embedding via\ndirect optimization.",
+  "hf_url": "https://huggingface.co/papers/2506.03355",
+  "arxiv_url": "https://arxiv.org/abs/2506.03355",
+  "published_at": "2025-06-03T19:57:09.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/LIONS-EPFL/LEAF",
+  "org": null,
+  "tags": [
+    "adversarial input attacks",
+    "CLIP embeddings",
+    "text-to-image generative models",
+    "large vision language models",
+    "adversarial finetuning",
+    "zero-shot adversarial accuracy",
+    "text-to-image diffusion models",
+    "multimodal retrieval tasks",
+    "robust text encoders"
+  ],
+  "authors": [
+    "Elias Abad Rocamora",
+    "Christian Schlarmann",
+    "Naman Deep Singh",
+    "Yongtao Wu",
+    "Matthias Hein",
+    "Volkan Cevher"
+  ]
+}

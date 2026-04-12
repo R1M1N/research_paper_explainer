@@ -1,0 +1,33 @@
+{
+  "id": "2505.21334",
+  "title": "HoliTom: Holistic Token Merging for Fast Video Large Language Models",
+  "abstract": "Video large language models (video LLMs) excel at video comprehension but\nface significant computational inefficiency due to redundant video tokens.\nExisting token pruning methods offer solutions. However, approaches operating\nwithin the LLM (inner-LLM pruning), such as FastV, incur intrinsic\ncomputational overhead in shallow layers. In contrast, methods performing token\npruning before the LLM (outer-LLM pruning) primarily address spatial redundancy\nwithin individual frames or limited temporal windows, neglecting the crucial\nglobal temporal dynamics and correlations across longer video sequences. This\nleads to sub-optimal spatio-temporal reduction and does not leverage video\ncompressibility fully. Crucially, the synergistic potential and mutual\ninfluence of combining these strategies remain unexplored. To further reduce\nredundancy, we introduce HoliTom, a novel training-free holistic token merging\nframework. HoliTom employs outer-LLM pruning through global redundancy-aware\ntemporal segmentation, followed by spatial-temporal merging to reduce visual\ntokens by over 90%, significantly alleviating the LLM's computational burden.\nComplementing this, we introduce a robust inner-LLM token similarity-based\nmerging approach, designed for superior performance and compatibility with\nouter-LLM pruning. Evaluations demonstrate our method's promising\nefficiency-performance trade-off on LLaVA-OneVision-7B, reducing computational\ncosts to 6.9% of FLOPs while maintaining 99.1% of the original performance.\nFurthermore, we achieve a 2.28x reduction in Time-To-First-Token (TTFT) and a\n1.32x acceleration in decoding throughput, highlighting the practical benefits\nof our integrated pruning approach for efficient video LLMs inference.",
+  "hf_url": "https://huggingface.co/papers/2505.21334",
+  "arxiv_url": "https://arxiv.org/abs/2505.21334",
+  "published_at": "2025-05-27T15:28:45.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/cokeshao/HoliTom",
+  "org": null,
+  "tags": [
+    "video LLMs",
+    "video tokens",
+    "FastV",
+    "inner-LLM pruning",
+    "outer-LLM pruning",
+    "global redundancy-aware temporal segmentation",
+    "spatial-temporal merging",
+    "HoliTom",
+    "token similarity-based merging",
+    "LLaVA-OneVision-7B",
+    "Time-To-First-Token (TTFT)",
+    "decoding throughput"
+  ],
+  "authors": [
+    "Kele Shao",
+    "Keda Tao",
+    "Can Qin",
+    "Haoxuan You",
+    "Yang Sui",
+    "Huan Wang"
+  ]
+}

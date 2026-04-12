@@ -1,0 +1,30 @@
+{
+  "id": "2510.07429",
+  "title": "Learning to Route LLMs from Bandit Feedback: One Policy, Many Trade-offs",
+  "abstract": "Efficient use of large language models (LLMs) is critical for deployment at\nscale: without adaptive routing, systems either overpay for strong models or\nrisk poor performance from weaker ones. Selecting the right LLM for each query\nis fundamentally an online decision problem: models differ in strengths, prices\nfluctuate, and users value accuracy and cost differently. Yet most routers are\ntrained offline with labels for all candidate models, an assumption that breaks\nin deployment, where only the outcome of the chosen model is observed. We\nbridge this gap with BaRP, a Bandit-feedback Routing with Preferences approach\nthat trains under the same partial-feedback restriction as deployment, while\nsupporting preference-tunable inference: operators can dial the\nperformance/cost trade-off at test time without retraining. Framed as a\ncontextual bandit over prompt features and a user preference vector, our method\nsimulates an online feedback setting during training and adapts its routing\ndecisions to each new prompt, rather than depending on full-information offline\nsupervision. Comprehensive experiments show that our method consistently\noutperforms strong offline routers by at least 12.46% and the largest LLM by at\nleast 2.45%, and generalizes robustly for unseen tasks.",
+  "hf_url": "https://huggingface.co/papers/2510.07429",
+  "arxiv_url": "https://arxiv.org/abs/2510.07429",
+  "published_at": "2025-10-08T18:24:59.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "adaptive routing",
+    "online decision problem",
+    "partial-feedback restriction",
+    "contextual bandit",
+    "prompt features",
+    "user preference vector",
+    "performance/cost trade-off"
+  ],
+  "authors": [
+    "Wang Wei",
+    "Tiankai Yang",
+    "Hongjie Chen",
+    "Yue Zhao",
+    "Franck Dernoncourt",
+    "Ryan A. Rossi",
+    "Hoda Eldardiry"
+  ]
+}

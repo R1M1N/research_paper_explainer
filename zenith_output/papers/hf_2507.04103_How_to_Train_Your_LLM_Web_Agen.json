@@ -1,0 +1,38 @@
+{
+  "id": "2507.04103",
+  "title": "How to Train Your LLM Web Agent: A Statistical Diagnosis",
+  "abstract": "LLM-based web agents have recently made significant progress, but much of it\nhas occurred in closed-source systems, widening the gap with open-source\nalternatives. Progress has been held back by two key challenges: first, a\nnarrow focus on single-step tasks that overlooks the complexity of multi-step\nweb interactions; and second, the high compute costs required to post-train\nLLM-based web agents. To address this, we present the first statistically\ngrounded study on compute allocation for LLM web-agent post-training. Our\napproach uses a two-stage pipeline, training a Llama 3.1 8B student to imitate\na Llama 3.3 70B teacher via supervised fine-tuning (SFT), followed by on-policy\nreinforcement learning. We find this process highly sensitive to hyperparameter\nchoices, making exhaustive sweeps impractical. To spare others from expensive\ntrial-and-error, we sample 1,370 configurations and use bootstrapping to\nestimate effective hyperparameters. Our results show that combining SFT with\non-policy RL consistently outperforms either approach alone on both WorkArena\nand MiniWob++. Further, this strategy requires only 55% of the compute to match\nthe peak performance of pure SFT on MiniWob++, effectively pushing the\ncompute-performance Pareto frontier, and is the only strategy that can close\nthe gap with closed-source models.",
+  "hf_url": "https://huggingface.co/papers/2507.04103",
+  "arxiv_url": "https://arxiv.org/abs/2507.04103",
+  "published_at": "2025-07-05T17:12:33.000Z",
+  "upvotes": 52,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLM-based web agents",
+    "supervised fine-tuning",
+    "on-policy reinforcement learning",
+    "hyperparameter choices",
+    "bootstrapping",
+    "WorkArena",
+    "MiniWob++"
+  ],
+  "authors": [
+    "Dheeraj Vattikonda",
+    "Santhoshi Ravichandran",
+    "Emiliano Penaloza",
+    "Hadi Nekoei",
+    "Megh Thakkar",
+    "Thibault Le Sellier de Chezelles",
+    "Nicolas Gontier",
+    "Miguel Mu\u00f1oz-M\u00e1rmol",
+    "Sahar Omidi Shayegan",
+    "Stefania Raimondo",
+    "Xue Liu",
+    "Alexandre Drouin",
+    "Laurent Charlin",
+    "Alexandre Pich\u00e9",
+    "Alexandre Lacoste",
+    "Massimo Caccia"
+  ]
+}

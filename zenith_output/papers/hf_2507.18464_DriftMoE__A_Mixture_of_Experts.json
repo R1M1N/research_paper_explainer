@@ -1,0 +1,29 @@
+{
+  "id": "2507.18464",
+  "title": "DriftMoE: A Mixture of Experts Approach to Handle Concept Drifts",
+  "abstract": "Learning from non-stationary data streams subject to concept drift requires\nmodels that can adapt on-the-fly while remaining resource-efficient. Existing\nadaptive ensemble methods often rely on coarse-grained adaptation mechanisms or\nsimple voting schemes that fail to optimally leverage specialized knowledge.\nThis paper introduces DriftMoE, an online Mixture-of-Experts (MoE) architecture\nthat addresses these limitations through a novel co-training framework.\nDriftMoE features a compact neural router that is co-trained alongside a pool\nof incremental Hoeffding tree experts. The key innovation lies in a symbiotic\nlearning loop that enables expert specialization: the router selects the most\nsuitable expert for prediction, the relevant experts update incrementally with\nthe true label, and the router refines its parameters using a multi-hot\ncorrectness mask that reinforces every accurate expert. This feedback loop\nprovides the router with a clear training signal while accelerating expert\nspecialization. We evaluate DriftMoE's performance across nine state-of-the-art\ndata stream learning benchmarks spanning abrupt, gradual, and real-world drifts\ntesting two distinct configurations: one where experts specialize on data\nregimes (multi-class variant), and another where they focus on single-class\nspecialization (task-based variant). Our results demonstrate that DriftMoE\nachieves competitive results with state-of-the-art stream learning adaptive\nensembles, offering a principled and efficient approach to concept drift\nadaptation. All code, data pipelines, and reproducibility scripts are available\nin our public GitHub repository: https://github.com/miguel-ceadar/drift-moe.",
+  "hf_url": "https://huggingface.co/papers/2507.18464",
+  "arxiv_url": "https://arxiv.org/abs/2507.18464",
+  "published_at": "2025-07-24T14:39:20.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/miguel-ceadar/drift-moe",
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts",
+    "MoE",
+    "neural router",
+    "incremental Hoeffding tree experts",
+    "co-training framework",
+    "symbiotic learning loop",
+    "multi-hot correctness mask",
+    "concept drift",
+    "data stream learning",
+    "adaptive ensembles"
+  ],
+  "authors": [
+    "Miguel Aspis",
+    "Sebasti\u00e1n A. Cajas Ord\u00f3nez",
+    "Andr\u00e9s L. Su\u00e1rez-Cetrulo",
+    "Ricardo Sim\u00f3n Carbajo"
+  ]
+}

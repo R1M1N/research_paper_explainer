@@ -1,0 +1,31 @@
+{
+  "id": "2505.16088",
+  "title": "Date Fragments: A Hidden Bottleneck of Tokenization for Temporal\n  Reasoning",
+  "abstract": "Modern BPE tokenizers often split calendar dates into meaningless fragments,\ne.g., 20250312 rightarrow 202, 503, 12, inflating token counts and obscuring\nthe inherent structure needed for robust temporal reasoning. In this work, we\n(1) introduce a simple yet interpretable metric, termed date fragmentation\nratio, that measures how faithfully a tokenizer preserves multi-digit date\ncomponents; (2) release DateAugBench, a suite of 6500 examples spanning three\ntemporal reasoning tasks: context-based date resolution, format-invariance\npuzzles, and date arithmetic across historical, contemporary, and future\nregimes; and (3) through layer-wise probing and causal attention-hop analyses,\nuncover an emergent date-abstraction mechanism whereby large language models\nstitch together the fragments of month, day, and year components for temporal\nreasoning. Our experiments show that excessive fragmentation correlates with\naccuracy drops of up to 10 points on uncommon dates like historical and\nfuturistic dates. Further, we find that the larger the model, the faster the\nemergent date abstraction that heals date fragments is accomplished. Lastly, we\nobserve a reasoning path that LLMs follow to assemble date fragments, typically\ndiffering from human interpretation (year rightarrow month rightarrow\nday).",
+  "hf_url": "https://huggingface.co/papers/2505.16088",
+  "arxiv_url": "https://arxiv.org/abs/2505.16088",
+  "published_at": "2025-05-22T00:06:29.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/gagan3012/date-fragments",
+  "org": null,
+  "tags": [
+    "BPE tokenizers",
+    "date fragmentation ratio",
+    "DateAugBench",
+    "temporal reasoning tasks",
+    "context-based date resolution",
+    "format-invariance puzzles",
+    "date arithmetic",
+    "layer-wise probing",
+    "causal attention-hop analyses",
+    "date-abstraction mechanism",
+    "large language models",
+    "historical dates",
+    "futuristic dates"
+  ],
+  "authors": [
+    "Gagan Bhatia",
+    "Maxime Peyrard",
+    "Wei Zhao"
+  ]
+}

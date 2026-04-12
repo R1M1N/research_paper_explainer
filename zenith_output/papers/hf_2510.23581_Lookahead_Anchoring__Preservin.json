@@ -1,0 +1,32 @@
+{
+  "id": "2510.23581",
+  "title": "Lookahead Anchoring: Preserving Character Identity in Audio-Driven Human\n  Animation",
+  "abstract": "Audio-driven human animation models often suffer from identity drift during\ntemporal autoregressive generation, where characters gradually lose their\nidentity over time. One solution is to generate keyframes as intermediate\ntemporal anchors that prevent degradation, but this requires an additional\nkeyframe generation stage and can restrict natural motion dynamics. To address\nthis, we propose Lookahead Anchoring, which leverages keyframes from future\ntimesteps ahead of the current generation window, rather than within it. This\ntransforms keyframes from fixed boundaries into directional beacons: the model\ncontinuously pursues these future anchors while responding to immediate audio\ncues, maintaining consistent identity through persistent guidance. This also\nenables self-keyframing, where the reference image serves as the lookahead\ntarget, eliminating the need for keyframe generation entirely. We find that the\ntemporal lookahead distance naturally controls the balance between expressivity\nand consistency: larger distances allow for greater motion freedom, while\nsmaller ones strengthen identity adherence. When applied to three recent human\nanimation models, Lookahead Anchoring achieves superior lip synchronization,\nidentity preservation, and visual quality, demonstrating improved temporal\nconditioning across several different architectures. Video results are\navailable at the following link: https://lookahead-anchoring.github.io.",
+  "hf_url": "https://huggingface.co/papers/2510.23581",
+  "arxiv_url": "https://arxiv.org/abs/2510.23581",
+  "published_at": "2025-10-27T17:50:19.000Z",
+  "upvotes": 42,
+  "github_url": "https://github.com/j0seo/lookahead-anchoring",
+  "org": null,
+  "tags": [
+    "temporal autoregressive generation",
+    "identity drift",
+    "keyframes",
+    "lookahead anchoring",
+    "directional beacons",
+    "self-keyframing",
+    "temporal lookahead distance",
+    "temporal conditioning"
+  ],
+  "authors": [
+    "Junyoung Seo",
+    "Rodrigo Mira",
+    "Alexandros Haliassos",
+    "Stella Bounareli",
+    "Honglie Chen",
+    "Linh Tran",
+    "Seungryong Kim",
+    "Zoe Landgraf",
+    "Jie Shen"
+  ]
+}

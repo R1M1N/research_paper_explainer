@@ -1,0 +1,27 @@
+{
+  "id": "2505.11080",
+  "title": "BLEUBERI: BLEU is a surprisingly effective reward for instruction\n  following",
+  "abstract": "Reward models are central to aligning LLMs with human preferences, but they\nare costly to train, requiring large-scale human-labeled preference data and\npowerful pretrained LLM backbones. Meanwhile, the increasing availability of\nhigh-quality synthetic instruction-following datasets raises the question: can\nsimpler, reference-based metrics serve as viable alternatives to reward models\nduring RL-based alignment? In this paper, we show first that BLEU, a basic\nstring-matching metric, surprisingly matches strong reward models in agreement\nwith human preferences on general instruction-following datasets. Based on this\ninsight, we develop BLEUBERI, a method that first identifies challenging\ninstructions and then applies Group Relative Policy Optimization (GRPO) using\nBLEU directly as the reward function. We demonstrate that BLEUBERI-trained\nmodels are competitive with models trained via reward model-guided RL across\nfour challenging instruction-following benchmarks and three different base\nlanguage models. A human evaluation further supports that the quality of\nBLEUBERI model outputs is on par with those from reward model-aligned models.\nMoreover, BLEUBERI models generate outputs that are more factually grounded\nthan competing methods. Overall, we show that given access to high-quality\nreference outputs (easily obtained via existing instruction-following datasets\nor synthetic data generation), string matching-based metrics are cheap yet\neffective proxies for reward models during alignment. We release our code and\ndata at https://github.com/lilakk/BLEUBERI.",
+  "hf_url": "https://huggingface.co/papers/2505.11080",
+  "arxiv_url": "https://arxiv.org/abs/2505.11080",
+  "published_at": "2025-05-16T10:11:43.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/lilakk/BLEUBERI",
+  "org": null,
+  "tags": [
+    "BLEU",
+    "Group Relative Policy Optimization (GRPO)",
+    "reward models",
+    "instruction-following benchmarks",
+    "reference-based metrics"
+  ],
+  "authors": [
+    "Yapei Chang",
+    "Yekyung Kim",
+    "Michael Krumdick",
+    "Amir Zadeh",
+    "Chuan Li",
+    "Chris Tanner",
+    "Mohit Iyyer"
+  ]
+}

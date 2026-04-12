@@ -1,0 +1,34 @@
+{
+  "id": "2507.10935",
+  "title": "GeoDistill: Geometry-Guided Self-Distillation for Weakly Supervised\n  Cross-View Localization",
+  "abstract": "Cross-view localization, the task of estimating a camera's\n3-degrees-of-freedom (3-DoF) pose by aligning ground-level images with\nsatellite images, is crucial for large-scale outdoor applications like\nautonomous navigation and augmented reality. Existing methods often rely on\nfully supervised learning, which requires costly ground-truth pose annotations.\nIn this work, we propose GeoDistill, a Geometry guided weakly supervised self\ndistillation framework that uses teacher-student learning with Field-of-View\n(FoV)-based masking to enhance local feature learning for robust cross-view\nlocalization. In GeoDistill, the teacher model localizes a panoramic image,\nwhile the student model predicts locations from a limited FoV counterpart\ncreated by FoV-based masking. By aligning the student's predictions with those\nof the teacher, the student focuses on key features like lane lines and ignores\ntextureless regions, such as roads. This results in more accurate predictions\nand reduced uncertainty, regardless of whether the query images are panoramas\nor limited FoV images. Our experiments show that GeoDistill significantly\nimproves localization performance across different frameworks. Additionally, we\nintroduce a novel orientation estimation network that predicts relative\norientation without requiring precise planar position ground truth. GeoDistill\nprovides a scalable and efficient solution for real-world cross-view\nlocalization challenges. Code and model can be found at\nhttps://github.com/tongshw/GeoDistill.",
+  "hf_url": "https://huggingface.co/papers/2507.10935",
+  "arxiv_url": "https://arxiv.org/abs/2507.10935",
+  "published_at": "2025-07-15T03:00:15.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/tongshw/geodistill",
+  "org": null,
+  "tags": [
+    "cross-view localization",
+    "3-DoF pose",
+    "fully supervised learning",
+    "weakly supervised learning",
+    "self-distillation",
+    "teacher-student learning",
+    "Field-of-View (FoV)-based masking",
+    "local feature learning",
+    "panoramic image",
+    "limited FoV",
+    "lane lines",
+    "textureless regions",
+    "orientation estimation network",
+    "relative orientation"
+  ],
+  "authors": [
+    "Shaowen Tong",
+    "Zimin Xia",
+    "Alexandre Alahi",
+    "Xuming He",
+    "Yujiao Shi"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2504.16828",
+  "title": "Process Reward Models That Think",
+  "abstract": "Step-by-step verifiers -- also known as process reward models (PRMs) -- are a\nkey ingredient for test-time scaling. PRMs require step-level supervision,\nmaking them expensive to train. This work aims to build data-efficient PRMs as\nverbalized step-wise reward models that verify every step in the solution by\ngenerating a verification chain-of-thought (CoT). We propose ThinkPRM, a long\nCoT verifier fine-tuned on orders of magnitude fewer process labels than those\nrequired by discriminative PRMs. Our approach capitalizes on the inherent\nreasoning abilities of long CoT models, and outperforms LLM-as-a-Judge and\ndiscriminative verifiers -- using only 1% of the process labels in PRM800K --\nacross several challenging benchmarks. Specifically, ThinkPRM beats the\nbaselines on ProcessBench, MATH-500, and AIME '24 under best-of-N selection and\nreward-guided search. In an out-of-domain evaluation on a subset of\nGPQA-Diamond and LiveCodeBench, our PRM surpasses discriminative verifiers\ntrained on the full PRM800K by 8% and 4.5%, respectively. Lastly, under the\nsame token budget, ThinkPRM scales up verification compute more effectively\ncompared to LLM-as-a-Judge, outperforming it by 7.2% on a subset of\nProcessBench. Our work highlights the value of generative, long CoT PRMs that\ncan scale test-time compute for verification while requiring minimal\nsupervision for training. Our code, data, and models will be released at\nhttps://github.com/mukhal/thinkprm.",
+  "hf_url": "https://huggingface.co/papers/2504.16828",
+  "arxiv_url": "https://arxiv.org/abs/2504.16828",
+  "published_at": "2025-04-23T15:44:54.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/mukhal/thinkprm",
+  "org": null,
+  "tags": [
+    "step-by-step verifiers",
+    "process reward models (PRMs)",
+    "step-level supervision",
+    "long chain-of-thought (CoT)",
+    "ThinkPRM",
+    "LLM-as-a-Judge",
+    "discriminative verifiers",
+    "ProcessBench",
+    "MATH-500",
+    "AIME '24",
+    "GPQA-Diamond",
+    "LiveCodeBench",
+    "verification compute",
+    "token budget"
+  ],
+  "authors": [
+    "Muhammad Khalifa",
+    "Rishabh Agarwal",
+    "Lajanugen Logeswaran",
+    "Jaekyeom Kim",
+    "Hao Peng",
+    "Moontae Lee",
+    "Honglak Lee",
+    "Lu Wang"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2506.16962",
+  "title": "Enhancing Step-by-Step and Verifiable Medical Reasoning in MLLMs",
+  "abstract": "Multimodal large language models (MLLMs) have begun to demonstrate robust\nreasoning capabilities on general tasks, yet their application in the medical\ndomain remains in its early stages. Constructing chain-of-thought (CoT)\ntraining data is essential for bolstering the reasoning abilities of medical\nMLLMs. However, existing approaches exhibit a deficiency in offering a\ncomprehensive framework for searching and evaluating effective reasoning paths\ntowards critical diagnosis. To address this challenge, we propose Mentor-Intern\nCollaborative Search (MICS), a novel reasoning-path searching scheme to\ngenerate rigorous and effective medical CoT data. MICS first leverages mentor\nmodels to initialize the reasoning, one step at a time, then prompts each\nintern model to continue the thinking along those initiated paths, and finally\nselects the optimal reasoning path according to the overall reasoning\nperformance of multiple intern models. The reasoning performance is determined\nby an MICS-Score, which assesses the quality of generated reasoning paths.\nEventually, we construct MMRP, a multi-task medical reasoning dataset with\nranked difficulty, and Chiron-o1, a new medical MLLM devised via a curriculum\nlearning strategy, with robust visual question-answering and generalizable\nreasoning capabilities. Extensive experiments demonstrate that Chiron-o1,\ntrained on our CoT dataset constructed using MICS, achieves state-of-the-art\nperformance across a list of medical visual question answering and reasoning\nbenchmarks. Codes are available at GitHub - manglu097/Chiron-o1: Enhancing\nStep-by-Step and Verifiable Medical Reasoning in MLLMs",
+  "hf_url": "https://huggingface.co/papers/2506.16962",
+  "arxiv_url": "https://arxiv.org/abs/2506.16962",
+  "published_at": "2025-06-20T12:51:19.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/manglu097/Chiron-o1",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "MLLMs",
+    "chain-of-thought",
+    "Mentor-Intern Collaborative Search",
+    "MICS",
+    "mentor models",
+    "intern models",
+    "MICS-Score",
+    "multi-task medical reasoning dataset",
+    "MMRP",
+    "curriculum learning",
+    "medical visual question answering",
+    "reasoning benchmarks"
+  ],
+  "authors": [
+    "Haoran Sun",
+    "Yankai Jiang",
+    "Wenjie Lou",
+    "Yujie Zhang",
+    "Wenjie Li",
+    "Lilong Wang",
+    "Mianxin Liu",
+    "Lei Liu",
+    "Xiaosong Wang"
+  ]
+}

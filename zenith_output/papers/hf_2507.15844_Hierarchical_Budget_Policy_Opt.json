@@ -1,0 +1,38 @@
+{
+  "id": "2507.15844",
+  "title": "Hierarchical Budget Policy Optimization for Adaptive Reasoning",
+  "abstract": "Large reasoning models achieve remarkable performance through extensive\nchain-of-thought generation, yet exhibit significant computational inefficiency\nby applying uniform reasoning strategies regardless of problem complexity. We\npresent Hierarchical Budget Policy Optimization (HBPO), a reinforcement\nlearning framework that enables models to learn problem-specific reasoning\ndepths without sacrificing capability. HBPO addresses the fundamental challenge\nof exploration space collapse in efficiency-oriented training, where penalties\non long output length systematically bias models away from necessary long\nreasoning paths. Through hierarchical budget exploration, our approach\npartitions rollout samples into multiple subgroups with distinct token budgets,\naiming to enable efficient resource allocation while preventing degradation of\ncapability. We introduce differentiated reward mechanisms that create\nbudget-aware incentives aligned with the complexity of the problem, allowing\nmodels to discover natural correspondences between task requirements and\ncomputational effort. Extensive experiments demonstrate that HBPO reduces\naverage token usage by up to 60.6% while improving accuracy by 3.14% across\nfour reasoning benchmarks. Unlike existing methods that impose external\nconstraints or rely on discrete mode selection, HBPO exhibits emergent adaptive\nbehavior where models automatically adjust reasoning depth based on problem\ncomplexity. Our results suggest that reasoning efficiency and capability are\nnot inherently conflicting, and can be simultaneously optimized through\nappropriately structured hierarchical training that preserves exploration\ndiversity.",
+  "hf_url": "https://huggingface.co/papers/2507.15844",
+  "arxiv_url": "https://arxiv.org/abs/2507.15844",
+  "published_at": "2025-07-21T17:52:34.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/zju-real/hbpo",
+  "org": null,
+  "tags": [
+    "Hierarchical Budget Policy Optimization",
+    "HBPO",
+    "reinforcement learning",
+    "chain-of-thought generation",
+    "computational inefficiency",
+    "problem-specific reasoning depths",
+    "exploration space collapse",
+    "token budgets",
+    "differentiated reward mechanisms",
+    "reasoning efficiency",
+    "capability",
+    "hierarchical training",
+    "exploration diversity"
+  ],
+  "authors": [
+    "Shangke Lyu",
+    "Linjuan Wu",
+    "Yuchen Yan",
+    "Xingyu Wu",
+    "Hao Li",
+    "Yongliang Shen",
+    "Peisheng Jiang",
+    "Weiming Lu",
+    "Jun Xiao",
+    "Yueting Zhuang"
+  ]
+}

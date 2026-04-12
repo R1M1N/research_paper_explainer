@@ -1,0 +1,43 @@
+{
+  "id": "2509.01055",
+  "title": "VerlTool: Towards Holistic Agentic Reinforcement Learning with Tool Use",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) has demonstrated\nsuccess in enhancing LLM reasoning capabilities, but remains limited to\nsingle-turn interactions without tool integration. While recent Agentic\nReinforcement Learning with Tool use (ARLT) approaches have emerged to address\nmulti-turn tool interactions, existing works develop task-specific codebases\nthat suffer from fragmentation, synchronous execution bottlenecks, and limited\nextensibility across domains. These inefficiencies hinder broader community\nadoption and algorithmic innovation. We introduce VerlTool, a unified and\nmodular framework that addresses these limitations through systematic design\nprinciples. VerlTool provides four key contributions: (1) upstream alignment\nwith VeRL ensuring compatibility and simplified maintenance, (2) unified tool\nmanagement via standardized APIs supporting diverse modalities including code\nexecution, search, SQL databases, and vision processing, (3) asynchronous\nrollout execution achieving near 2times speedup by eliminating\nsynchronization bottlenecks, and (4) comprehensive evaluation demonstrating\ncompetitive performance across 6 ARLT domains. Our framework formalizes ARLT as\nmulti-turn trajectories with multi-modal observation tokens (text/image/video),\nextending beyond single-turn RLVR paradigms. We train and evaluate models on\nmathematical reasoning, knowledge QA, SQL generation, visual reasoning, web\nsearch, and software engineering tasks, achieving results comparable to\nspecialized systems while providing unified training infrastructure. The\nmodular plugin architecture enables rapid tool integration requiring only\nlightweight Python definitions, significantly reducing development overhead and\nproviding a scalable foundation for tool-augmented RL research. Our code is\nopen-sourced at https://github.com/TIGER-AI-Lab/verl-tool.",
+  "hf_url": "https://huggingface.co/papers/2509.01055",
+  "arxiv_url": "https://arxiv.org/abs/2509.01055",
+  "published_at": "2025-09-01T01:45:18.000Z",
+  "upvotes": 78,
+  "github_url": "https://github.com/TIGER-AI-Lab/verl-tool",
+  "org": "TIGER-Lab",
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "Agentic Reinforcement Learning with Tool use",
+    "VerlTool",
+    "upstream alignment",
+    "VeRL",
+    "standardized APIs",
+    "asynchronous rollout execution",
+    "multi-turn trajectories",
+    "multi-modal observation tokens",
+    "mathematical reasoning",
+    "knowledge QA",
+    "SQL generation",
+    "visual reasoning",
+    "web search",
+    "software engineering",
+    "modular plugin architecture"
+  ],
+  "authors": [
+    "Dongfu Jiang",
+    "Yi Lu",
+    "Zhuofeng Li",
+    "Zhiheng Lyu",
+    "Ping Nie",
+    "Haozhe Wang",
+    "Alex Su",
+    "Hui Chen",
+    "Kai Zou",
+    "Chao Du",
+    "Tianyu Pang",
+    "Wenhu Chen"
+  ]
+}

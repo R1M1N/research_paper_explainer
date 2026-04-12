@@ -1,0 +1,30 @@
+{
+  "id": "2501.05040",
+  "title": "SWE-Fixer: Training Open-Source LLMs for Effective and Efficient GitHub\n  Issue Resolution",
+  "abstract": "Large Language Models (LLMs) have demonstrated remarkable proficiency across\na variety of complex tasks. One significant application of LLMs is in tackling\nsoftware engineering challenges, particularly in resolving real-world tasks on\nGitHub by fixing code based on the issues reported by the users. However, many\ncurrent approaches rely on proprietary LLMs, which limits reproducibility,\naccessibility, and transparency. The critical components of LLMs for addressing\nsoftware engineering issues and how their capabilities can be effectively\nenhanced remain unclear. To address these challenges, we introduce SWE-Fixer, a\nnovel open-source LLM designed to effectively and efficiently resolve GitHub\nissues. SWE-Fixer comprises two essential modules: a code file retrieval module\nand a code editing module. The retrieval module employs BM25 along with a\nlightweight LLM model to achieve coarse-to-fine file retrieval. Subsequently,\nthe code editing module utilizes the other LLM model to generate patches for\nthe identified files. Then, to mitigate the lack of publicly available\ndatasets, we compile an extensive dataset that includes 110K GitHub issues\nalong with their corresponding patches, and train the two modules of SWE-Fixer\nseparately. We assess our approach on the SWE-Bench Lite and Verified\nbenchmarks, achieving state-of-the-art performance among open-source models\nwith scores of 23.3% and 30.2%, respectively. These outcomes highlight the\nefficacy of our approach. We will make our model, dataset, and code publicly\navailable at https://github.com/InternLM/SWE-Fixer.",
+  "hf_url": "https://huggingface.co/papers/2501.05040",
+  "arxiv_url": "https://arxiv.org/abs/2501.05040",
+  "published_at": "2025-01-09T07:54:24.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/internlm/swe-fixer",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "GitHub issues",
+    "BM25",
+    "code file retrieval module",
+    "code editing module",
+    "SWE-Bench Lite",
+    "Verified benchmarks"
+  ],
+  "authors": [
+    "Chengxing Xie",
+    "Bowen Li",
+    "Chang Gao",
+    "He Du",
+    "Wai Lam",
+    "Difan Zou",
+    "Kai Chen"
+  ]
+}

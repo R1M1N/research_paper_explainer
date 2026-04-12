@@ -1,0 +1,39 @@
+{
+  "id": "2502.09620",
+  "title": "Exploring the Potential of Encoder-free Architectures in 3D LMMs",
+  "abstract": "Encoder-free architectures have been preliminarily explored in the 2D visual\ndomain, yet it remains an open question whether they can be effectively applied\nto 3D understanding scenarios. In this paper, we present the first\ncomprehensive investigation into the potential of encoder-free architectures to\novercome the challenges of encoder-based 3D Large Multimodal Models (LMMs).\nThese challenges include the failure to adapt to varying point cloud\nresolutions and the point features from the encoder not meeting the semantic\nneeds of Large Language Models (LLMs). We identify key aspects for 3D LMMs to\nremove the encoder and enable the LLM to assume the role of the 3D encoder: 1)\nWe propose the LLM-embedded Semantic Encoding strategy in the pre-training\nstage, exploring the effects of various point cloud self-supervised losses. And\nwe present the Hybrid Semantic Loss to extract high-level semantics. 2) We\nintroduce the Hierarchical Geometry Aggregation strategy in the instruction\ntuning stage. This incorporates inductive bias into the LLM early layers to\nfocus on the local details of the point clouds. To the end, we present the\nfirst Encoder-free 3D LMM, ENEL. Our 7B model rivals the current\nstate-of-the-art model, ShapeLLM-13B, achieving 55.0%, 50.92%, and 42.7% on the\nclassification, captioning, and VQA tasks, respectively. Our results\ndemonstrate that the encoder-free architecture is highly promising for\nreplacing encoder-based architectures in the field of 3D understanding. The\ncode is released at https://github.com/Ivan-Tang-3D/ENEL",
+  "hf_url": "https://huggingface.co/papers/2502.09620",
+  "arxiv_url": "https://arxiv.org/abs/2502.09620",
+  "published_at": "2025-02-13T18:59:45.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/Ivan-Tang-3D/ENEL",
+  "org": null,
+  "tags": [
+    "encoder-free architectures",
+    "Large Multimodal Models (LMMs)",
+    "point cloud resolutions",
+    "Large Language Models (LLMs)",
+    "Semantic Encoding strategy",
+    "point cloud self-supervised losses",
+    "Hybrid Semantic Loss",
+    "Hierarchical Geometry Aggregation strategy",
+    "ENEL",
+    "classification",
+    "captioning",
+    "VQA tasks",
+    "ShapeLLM-13B"
+  ],
+  "authors": [
+    "Yiwen Tang",
+    "Zoey Guo",
+    "Zhuhao Wang",
+    "Ray Zhang",
+    "Qizhi Chen",
+    "Junli Liu",
+    "Delin Qu",
+    "Zhigang Wang",
+    "Dong Wang",
+    "Xuelong Li",
+    "Bin Zhao"
+  ]
+}

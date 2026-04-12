@@ -1,0 +1,34 @@
+{
+  "id": "2502.00987",
+  "title": "RandLoRA: Full-rank parameter-efficient fine-tuning of large models",
+  "abstract": "Low-Rank Adaptation (LoRA) and its variants have shown impressive results in\nreducing the number of trainable parameters and memory requirements of large\ntransformer networks while maintaining fine-tuning performance. However, the\nlow-rank nature of the weight update inherently limits the representation power\nof fine-tuned models, potentially compromising performance on complex tasks.\nThis raises a critical question: when a performance gap between LoRA and\nstandard fine-tuning is observed, is it due to the reduced number of trainable\nparameters or the rank deficiency? This paper aims to answer this question by\nintroducing RandLoRA, a parameter-efficient method that performs full-rank\nupdates using a learned linear combinations of low-rank, non-trainable random\nmatrices. Our method limits the number of trainable parameters by restricting\noptimization to diagonal scaling matrices applied to the fixed random matrices.\nThis allows us to effectively overcome the low-rank limitations while\nmaintaining parameter and memory efficiency during training. Through extensive\nexperimentation across vision, language, and vision-language benchmarks, we\nsystematically evaluate the limitations of LoRA and existing random basis\nmethods. Our findings reveal that full-rank updates are beneficial across\nvision and language tasks individually, and even more so for vision-language\ntasks, where RandLoRA significantly reduces -- and sometimes eliminates -- the\nperformance gap between standard fine-tuning and LoRA, demonstrating its\nefficacy.",
+  "hf_url": "https://huggingface.co/papers/2502.00987",
+  "arxiv_url": "https://arxiv.org/abs/2502.00987",
+  "published_at": "2025-02-03T01:59:45.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/PaulAlbert31/RandLoRA",
+  "org": null,
+  "tags": [
+    "Low-Rank Adaptation",
+    "LoRA",
+    "parameter-efficient",
+    "fine-tuning",
+    "weight update",
+    "representation power",
+    "RandLoRA",
+    "diagonal scaling matrices",
+    "random matrices",
+    "full-rank updates",
+    "vision",
+    "language",
+    "vision-language benchmarks"
+  ],
+  "authors": [
+    "Paul Albert",
+    "Frederic Z. Zhang",
+    "Hemanth Saratchandran",
+    "Cristian Rodriguez-Opazo",
+    "Anton van den Hengel",
+    "Ehsan Abbasnejad"
+  ]
+}

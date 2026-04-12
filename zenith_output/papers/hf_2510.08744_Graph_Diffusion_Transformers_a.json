@@ -1,0 +1,30 @@
+{
+  "id": "2510.08744",
+  "title": "Graph Diffusion Transformers are In-Context Molecular Designers",
+  "abstract": "In-context learning allows large models to adapt to new tasks from a few\ndemonstrations, but it has shown limited success in molecular design. Existing\ndatabases such as ChEMBL contain molecular properties spanning millions of\nbiological assays, yet labeled data for each property remain scarce. To address\nthis limitation, we introduce demonstration-conditioned diffusion models\n(DemoDiff), which define task contexts using a small set of molecule-score\nexamples instead of text descriptions. These demonstrations guide a denoising\nTransformer to generate molecules aligned with target properties. For scalable\npretraining, we develop a new molecular tokenizer with Node Pair Encoding that\nrepresents molecules at the motif level, requiring 5.5times fewer nodes. We\ncurate a dataset containing millions of context tasks from multiple sources\ncovering both drugs and materials, and pretrain a 0.7-billion-parameter model\non it. Across 33 design tasks in six categories, DemoDiff matches or surpasses\nlanguage models 100-1000times larger and achieves an average rank of 3.63\ncompared to 5.25-10.20 for domain-specific approaches. These results position\nDemoDiff as a molecular foundation model for in-context molecular design. Our\ncode is available at https://github.com/liugangcode/DemoDiff.",
+  "hf_url": "https://huggingface.co/papers/2510.08744",
+  "arxiv_url": "https://arxiv.org/abs/2510.08744",
+  "published_at": "2025-10-09T18:56:57.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/liugangcode/DemoDiff",
+  "org": null,
+  "tags": [
+    "in-context learning",
+    "diffusion models",
+    "denoising Transformer",
+    "molecular tokenizer",
+    "Node Pair Encoding",
+    "molecular design",
+    "pretraining",
+    "foundation model"
+  ],
+  "authors": [
+    "Gang Liu",
+    "Jie Chen",
+    "Yihan Zhu",
+    "Michael Sun",
+    "Tengfei Luo",
+    "Nitesh V Chawla",
+    "Meng Jiang"
+  ]
+}

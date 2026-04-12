@@ -1,0 +1,31 @@
+{
+  "id": "2506.06962",
+  "title": "AR-RAG: Autoregressive Retrieval Augmentation for Image Generation",
+  "abstract": "We introduce Autoregressive Retrieval Augmentation (AR-RAG), a novel paradigm\nthat enhances image generation by autoregressively incorporating knearest\nneighbor retrievals at the patch level. Unlike prior methods that perform a\nsingle, static retrieval before generation and condition the entire generation\non fixed reference images, AR-RAG performs context-aware retrievals at each\ngeneration step, using prior-generated patches as queries to retrieve and\nincorporate the most relevant patch-level visual references, enabling the model\nto respond to evolving generation needs while avoiding limitations (e.g.,\nover-copying, stylistic bias, etc.) prevalent in existing methods. To realize\nAR-RAG, we propose two parallel frameworks: (1) Distribution-Augmentation in\nDecoding (DAiD), a training-free plug-and-use decoding strategy that directly\nmerges the distribution of model-predicted patches with the distribution of\nretrieved patches, and (2) Feature-Augmentation in Decoding (FAiD), a\nparameter-efficient fine-tuning method that progressively smooths the features\nof retrieved patches via multi-scale convolution operations and leverages them\nto augment the image generation process. We validate the effectiveness of\nAR-RAG on widely adopted benchmarks, including Midjourney-30K, GenEval and\nDPG-Bench, demonstrating significant performance gains over state-of-the-art\nimage generation models.",
+  "hf_url": "https://huggingface.co/papers/2506.06962",
+  "arxiv_url": "https://arxiv.org/abs/2506.06962",
+  "published_at": "2025-06-08T01:33:05.000Z",
+  "upvotes": 28,
+  "github_url": "https://github.com/PLUM-Lab/AR-RAG",
+  "org": null,
+  "tags": [
+    "Autoregressive Retrieval Augmentation",
+    "AR-RAG",
+    "Patch level",
+    "Distribution-Augmentation in Decoding",
+    "DAiD",
+    "Feature-Augmentation in Decoding",
+    "FAiD",
+    "parameter-efficient fine-tuning",
+    "multi-scale convolution operations",
+    "Midjourney-30K",
+    "GenEval",
+    "DPG-Bench"
+  ],
+  "authors": [
+    "Jingyuan Qi",
+    "Zhiyang Xu",
+    "Qifan Wang",
+    "Lifu Huang"
+  ]
+}

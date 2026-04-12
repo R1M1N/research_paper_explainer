@@ -1,0 +1,40 @@
+{
+  "id": "2508.02317",
+  "title": "VeOmni: Scaling Any Modality Model Training with Model-Centric\n  Distributed Recipe Zoo",
+  "abstract": "Recent advances in large language models (LLMs) have driven impressive\nprogress in omni-modal understanding and generation. However, training\nomni-modal LLMs remains a significant challenge due to the heterogeneous model\narchitectures required to process diverse modalities, necessitating\nsophisticated system design for efficient large-scale training. Existing\nframeworks typically entangle model definition with parallel logic, incurring\nlimited scalability and substantial engineering overhead for end-to-end\nomni-modal training. % We present \\veomni, a modular and efficient training\nframework to accelerate the development of omni-modal LLMs. \\veomni introduces\nmodel-centric distributed recipes that decouples communication from\ncomputation, enabling efficient 3D parallelism on omni-modal LLMs. \\veomni also\nfeatures a flexible configuration interface supporting seamless integration of\nnew modalities with minimal code change. % Using \\veomni, a omni-modal\nmixture-of-experts (MoE) model with 30B parameters can be trained with over\n2,800 tokens/sec/GPU throughput and scale to 160K context lengths via 3D\nparallelism on 128 GPUs, showcasing its superior efficiency and scalability for\ntraining large omni-modal LLMs.",
+  "hf_url": "https://huggingface.co/papers/2508.02317",
+  "arxiv_url": "https://arxiv.org/abs/2508.02317",
+  "published_at": "2025-08-04T11:33:04.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/ByteDance-Seed/VeOmni",
+  "org": null,
+  "tags": [
+    "large language models",
+    "omni-modal understanding",
+    "omni-modal generation",
+    "heterogeneous model architectures",
+    "parallel logic",
+    "model-centric distributed recipes",
+    "communication",
+    "computation",
+    "3D parallelism",
+    "flexible configuration interface",
+    "mixture-of-experts",
+    "tokens/sec/GPU throughput",
+    "context lengths"
+  ],
+  "authors": [
+    "Qianli Ma",
+    "Yaowei Zheng",
+    "Zhelun Shi",
+    "Zhongkai Zhao",
+    "Bin Jia",
+    "Ziyue Huang",
+    "Zhiqi Lin",
+    "Youjie Li",
+    "Jiacheng Yang",
+    "Yanghua Peng",
+    "Zhi Zhang",
+    "Xin Liu"
+  ]
+}

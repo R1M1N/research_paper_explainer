@@ -1,0 +1,36 @@
+{
+  "id": "2509.24510",
+  "title": "Specialization after Generalization: Towards Understanding Test-Time\n  Training in Foundation Models",
+  "abstract": "Recent empirical studies have explored the idea of continuing to train a\nmodel at test-time for a given task, known as test-time training (TTT), and\nhave found it to yield significant performance improvements. However, there is\nlimited understanding of why and when TTT is effective. Earlier explanations\nmostly focused on the observation that TTT may help when applied to\nout-of-distribution adaptation or used with privileged data. However, the\ngrowing scale of foundation models with most test data being in-distribution\nquestions these explanations. We instead posit that foundation models remain\nglobally underparameterized, with TTT providing a mechanism for specialization\nafter generalization, focusing capacity on concepts relevant to the test task.\nSpecifically, under the linear representation hypothesis, we propose a model in\nwhich TTT achieves a substantially smaller in-distribution test error than\nglobal training. We empirically validate our model's key assumptions by\ntraining a sparse autoencoder on ImageNet, showing that semantically related\ndata points are explained by only a few shared concepts. Finally, we perform\nscaling studies across image and language tasks that confirm the practical\nimplications of our model, identifying the regimes where specialization is most\neffective.",
+  "hf_url": "https://huggingface.co/papers/2509.24510",
+  "arxiv_url": "https://arxiv.org/abs/2509.24510",
+  "published_at": "2025-09-29T09:24:52.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/patrikwolf/ttt_theory",
+  "org": "lasgroup",
+  "tags": [
+    "test-time training",
+    "TTT",
+    "out-of-distribution adaptation",
+    "privileged data",
+    "foundation models",
+    "underparameterized",
+    "specialization",
+    "generalization",
+    "linear representation hypothesis",
+    "sparse autoencoder",
+    "ImageNet",
+    "semantically related data points",
+    "scaling studies",
+    "image tasks",
+    "language tasks"
+  ],
+  "authors": [
+    "Jonas H\u00fcbotter",
+    "Patrik Wolf",
+    "Alexander Shevchenko",
+    "Dennis J\u00fcni",
+    "Andreas Krause",
+    "Gil Kur"
+  ]
+}

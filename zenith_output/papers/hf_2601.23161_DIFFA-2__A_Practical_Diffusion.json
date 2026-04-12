@@ -1,0 +1,34 @@
+{
+  "id": "2601.23161",
+  "title": "DIFFA-2: A Practical Diffusion Large Language Model for General Audio Understanding",
+  "abstract": "Autoregressive (AR) large audio language models (LALMs) such as Qwen-2.5-Omni have achieved strong performance on audio understanding and interaction, but scaling them remains costly in data and computation, and strictly sequential decoding limits inference efficiency. Diffusion large language models (dLLMs) have recently been shown to make effective use of limited training data, and prior work on DIFFA indicates that replacing an AR backbone with a diffusion counterpart can substantially improve audio understanding under matched settings, albeit at a proof-of-concept scale without large-scale instruction tuning, preference alignment, or practical decoding schemes. We introduce DIFFA-2, a practical diffusion-based LALM for general audio understanding. DIFFA-2 upgrades the speech encoder, employs dual semantic and acoustic adapters, and is trained with a four-stage curriculum that combines semantic and acoustic alignment, large-scale supervised fine-tuning, and variance-reduced preference optimization, using only fully open-source corpora. Experiments on MMSU, MMAU, and MMAR show that DIFFA-2 consistently improves over DIFFA and is competitive to strong AR LALMs under practical training budgets, supporting diffusion-based modeling is a viable backbone for large-scale audio understanding. Our code is available at https://github.com/NKU-HLT/DIFFA.git.",
+  "hf_url": "https://huggingface.co/papers/2601.23161",
+  "arxiv_url": "https://arxiv.org/abs/2601.23161",
+  "published_at": "2026-01-30T16:44:23.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": "meituan-longcat",
+  "tags": [
+    "autoregressive models",
+    "large audio language models",
+    "diffusion models",
+    "speech encoder",
+    "dual semantic and acoustic adapters",
+    "four-stage curriculum",
+    "semantic alignment",
+    "acoustic alignment",
+    "supervised fine-tuning",
+    "preference optimization",
+    "variance-reduced optimization"
+  ],
+  "authors": [
+    "Jiaming Zhou",
+    "Xuxin Cheng",
+    "Shiwan Zhao",
+    "Yuhang Jia",
+    "Cao Liu",
+    "Ke Zeng",
+    "Xunliang Cai",
+    "Yong Qin"
+  ]
+}

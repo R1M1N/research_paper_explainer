@@ -1,0 +1,37 @@
+{
+  "id": "2510.05684",
+  "title": "D2E: Scaling Vision-Action Pretraining on Desktop Data for Transfer to\n  Embodied AI",
+  "abstract": "Large language models leverage internet-scale text data, yet embodied AI\nremains constrained by the prohibitive costs of physical trajectory collection.\nDesktop environments -- particularly gaming -- offer a compelling alternative:\nthey provide rich sensorimotor interactions at scale while maintaining the\nstructured observation-action coupling essential for embodied learning. We\npresent D2E (Desktop to Embodied AI), a framework that demonstrates desktop\ninteractions can serve as an effective pretraining substrate for robotics\nembodied AI tasks. Unlike prior work that remained domain-specific (e.g., VPT\nfor Minecraft) or kept data proprietary (e.g., SIMA), D2E establishes a\ncomplete pipeline from scalable desktop data collection to verified transfer in\nembodied domains. Our framework comprises three components: (1) the OWA Toolkit\nthat unifies diverse desktop interactions into a standardized format with 152x\ncompression, (2) the Generalist-IDM that achieves strong zero-shot\ngeneralization across unseen games through timestamp-based event prediction,\nenabling internet-scale pseudo-labeling, and (3) VAPT that transfers\ndesktop-pretrained representations to physical manipulation and navigation.\nUsing 1.3K+ hours of data (259 hours of human demonstrations, and 1K+ hours of\npseudo-labeled gameplay), we achieve a total of 96.6% success rate on LIBERO\nmanipulation and 83.3% on CANVAS navigation benchmarks. This validates that\nsensorimotor primitives in digital interactions exhibit sufficient invariance\nto transfer meaningfully to physical embodied tasks, establishing desktop\npretraining as a practical paradigm for robotics. We will make all our work\npublic, including the OWA toolkit, datasets of human-collected and\npseudo-labeled, and VAPT-trained models available at\nhttps://worv-ai.github.io/d2e/",
+  "hf_url": "https://huggingface.co/papers/2510.05684",
+  "arxiv_url": "https://arxiv.org/abs/2510.05684",
+  "published_at": "2025-10-07T08:40:33.000Z",
+  "upvotes": 143,
+  "github_url": "https://github.com/worv-ai/D2E",
+  "org": null,
+  "tags": [
+    "embodied AI",
+    "desktop environments",
+    "sensorimotor interactions",
+    "OWA Toolkit",
+    "Generalist-IDM",
+    "timestamp-based event prediction",
+    "zero-shot generalization",
+    "internet-scale pseudo-labeling",
+    "VAPT",
+    "LIBERO manipulation",
+    "CANVAS navigation",
+    "desktop pretraining"
+  ],
+  "authors": [
+    "Suwhan Choi",
+    "Jaeyoon Jung",
+    "Haebin Seong",
+    "Minchan Kim",
+    "Minyeong Kim",
+    "Yongjun Cho",
+    "Yoonshik Kim",
+    "Yubeen Park",
+    "Youngjae Yu",
+    "Yunsung Lee"
+  ]
+}

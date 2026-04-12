@@ -1,0 +1,35 @@
+{
+  "id": "2510.07151",
+  "title": "ELMUR: External Layer Memory with Update/Rewrite for Long-Horizon RL",
+  "abstract": "Real-world robotic agents must act under partial observability and long\nhorizons, where key cues may appear long before they affect decision making.\nHowever, most modern approaches rely solely on instantaneous information,\nwithout incorporating insights from the past. Standard recurrent or transformer\nmodels struggle with retaining and leveraging long-term dependencies: context\nwindows truncate history, while naive memory extensions fail under scale and\nsparsity. We propose ELMUR (External Layer Memory with Update/Rewrite), a\ntransformer architecture with structured external memory. Each layer maintains\nmemory embeddings, interacts with them via bidirectional cross-attention, and\nupdates them through an Least Recently Used (LRU) memory module using\nreplacement or convex blending. ELMUR extends effective horizons up to 100,000\ntimes beyond the attention window and achieves a 100% success rate on a\nsynthetic T-Maze task with corridors up to one million steps. In POPGym, it\noutperforms baselines on more than half of the tasks. On MIKASA-Robo\nsparse-reward manipulation tasks with visual observations, it nearly doubles\nthe performance of strong baselines. These results demonstrate that structured,\nlayer-local external memory offers a simple and scalable approach to decision\nmaking under partial observability.",
+  "hf_url": "https://huggingface.co/papers/2510.07151",
+  "arxiv_url": "https://arxiv.org/abs/2510.07151",
+  "published_at": "2025-10-08T15:50:34.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/CognitiveAISystems/RATE",
+  "org": null,
+  "tags": [
+    "recurrent models",
+    "transformer models",
+    "long-term dependencies",
+    "context windows",
+    "memory extensions",
+    "ELMUR",
+    "External Layer Memory",
+    "bidirectional cross-attention",
+    "Least Recently Used",
+    "LRU memory module",
+    "replacement",
+    "convex blending",
+    "T-Maze task",
+    "POPGym",
+    "MIKASA-Robo",
+    "sparse-reward manipulation tasks",
+    "visual observations"
+  ],
+  "authors": [
+    "Egor Cherepanov",
+    "Alexey K. Kovalev",
+    "Aleksandr I. Panov"
+  ]
+}

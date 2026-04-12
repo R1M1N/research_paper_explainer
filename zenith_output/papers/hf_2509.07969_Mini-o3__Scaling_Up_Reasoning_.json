@@ -1,0 +1,28 @@
+{
+  "id": "2509.07969",
+  "title": "Mini-o3: Scaling Up Reasoning Patterns and Interaction Turns for Visual\n  Search",
+  "abstract": "Recent advances in large multimodal models have leveraged image-based tools\nwith reinforcement learning to tackle visual problems. However, existing\nopen-source approaches often exhibit monotonous reasoning patterns and allow\nonly a limited number of interaction turns, making them inadequate for\ndifficult tasks that require trial-and-error exploration. In this work, we\naddress this limitation by scaling up tool-based interactions and introduce\nMini-o3, a system that executes deep, multi-turn reasoning -- spanning tens of\nsteps -- and achieves state-of-the-art performance on challenging visual search\ntasks. Our recipe for reproducing OpenAI o3-style behaviors comprises three key\ncomponents. First, we construct the Visual Probe Dataset, a collection of\nthousands of challenging visual search problems designed for exploratory\nreasoning. Second, we develop an iterative data collection pipeline to obtain\ncold-start trajectories that exhibit diverse reasoning patterns, including\ndepth-first search, trial-and-error, and goal maintenance. Third, we propose an\nover-turn masking strategy that prevents penalization of over-turn responses\n(those that hit the maximum number of turns) during reinforcement learning,\nthereby balancing training-time efficiency with test-time scalability. Despite\ntraining with an upper bound of only six interaction turns, our model generates\ntrajectories that naturally scale to tens of turns at inference time, with\naccuracy improving as the number of turns increases. Extensive experiments\ndemonstrate that Mini-o3 produces rich reasoning patterns and deep thinking\npaths, effectively solving challenging visual search problems.",
+  "hf_url": "https://huggingface.co/papers/2509.07969",
+  "arxiv_url": "https://arxiv.org/abs/2509.07969",
+  "published_at": "2025-09-09T17:54:21.000Z",
+  "upvotes": 59,
+  "github_url": "https://github.com/Mini-o3/Mini-o3",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "Visual Probe Dataset",
+    "iterative data collection pipeline",
+    "depth-first search",
+    "trial-and-error",
+    "goal maintenance",
+    "over-turn masking strategy"
+  ],
+  "authors": [
+    "Xin Lai",
+    "Junyi Li",
+    "Wei Li",
+    "Tao Liu",
+    "Tianjian Li",
+    "Hengshuang Zhao"
+  ]
+}

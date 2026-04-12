@@ -1,0 +1,33 @@
+{
+  "id": "2511.07070",
+  "title": "RedOne 2.0: Rethinking Domain-specific LLM Post-Training in Social\n  Networking Services",
+  "abstract": "As a key medium for human interaction and information exchange, social\nnetworking services (SNS) pose unique challenges for large language models\n(LLMs): heterogeneous workloads, fast-shifting norms and slang, and\nmultilingual, culturally diverse corpora that induce sharp distribution shift.\nSupervised fine-tuning (SFT) can specialize models but often triggers a\n``seesaw'' between in-distribution gains and out-of-distribution robustness,\nespecially for smaller models. To address these challenges, we introduce RedOne\n2.0, an SNS-oriented LLM trained with a progressive, RL-prioritized\npost-training paradigm designed for rapid and stable adaptation. The pipeline\nconsist in three stages: (1) Exploratory Learning on curated SNS corpora to\nestablish initial alignment and identify systematic weaknesses; (2) Targeted\nFine-Tuning that selectively applies SFT to the diagnosed gaps while mixing a\nsmall fraction of general data to mitigate forgetting; and (3) Refinement\nLearning that re-applies RL with SNS-centric signals to consolidate\nimprovements and harmonize trade-offs across tasks. Across various tasks\nspanning three categories, our 4B scale model delivers an average improvements\nabout 2.41 over the 7B sub-optimal baseline. Additionally, RedOne 2.0 achieves\naverage performance lift about 8.74 from the base model with less than half the\ndata required by SFT-centric method RedOne, evidencing superior data efficiency\nand stability at compact scales. Overall, RedOne 2.0 establishes a competitive,\ncost-effective baseline for domain-specific LLMs in SNS scenario, advancing\ncapability without sacrificing robustness.",
+  "hf_url": "https://huggingface.co/papers/2511.07070",
+  "arxiv_url": "https://arxiv.org/abs/2511.07070",
+  "published_at": "2025-11-10T13:04:34.000Z",
+  "upvotes": 20,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "supervised fine-tuning",
+    "RL-prioritized",
+    "exploratory learning",
+    "targeted fine-tuning",
+    "refinement learning",
+    "domain-specific LLMs"
+  ],
+  "authors": [
+    "Fei Zhao",
+    "Chonggang Lu",
+    "Haofu Qian",
+    "Fangcheng Shi",
+    "Zijie Meng",
+    "Jianzhao Huang",
+    "Xu Tang",
+    "Zheyong Xie",
+    "Zheyu Ye",
+    "Zhe Xu",
+    "Yao Hu",
+    "Shaosheng Cao"
+  ]
+}

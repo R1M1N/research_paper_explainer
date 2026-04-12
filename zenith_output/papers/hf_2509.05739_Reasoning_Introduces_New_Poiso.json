@@ -1,0 +1,31 @@
+{
+  "id": "2509.05739",
+  "title": "Reasoning Introduces New Poisoning Attacks Yet Makes Them More\n  Complicated",
+  "abstract": "Early research into data poisoning attacks against Large Language Models\n(LLMs) demonstrated the ease with which backdoors could be injected. More\nrecent LLMs add step-by-step reasoning, expanding the attack surface to include\nthe intermediate chain-of-thought (CoT) and its inherent trait of decomposing\nproblems into subproblems. Using these vectors for more stealthy poisoning, we\nintroduce ``decomposed reasoning poison'', in which the attacker modifies only\nthe reasoning path, leaving prompts and final answers clean, and splits the\ntrigger across multiple, individually harmless components.\n  Fascinatingly, while it remains possible to inject these decomposed poisons,\nreliably activating them to change final answers (rather than just the CoT) is\nsurprisingly difficult. This difficulty arises because the models can often\nrecover from backdoors that are activated within their thought processes.\nUltimately, it appears that an emergent form of backdoor robustness is\noriginating from the reasoning capabilities of these advanced LLMs, as well as\nfrom the architectural separation between reasoning and final answer\ngeneration.",
+  "hf_url": "https://huggingface.co/papers/2509.05739",
+  "arxiv_url": "https://arxiv.org/abs/2509.05739",
+  "published_at": "2025-09-06T15:06:18.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "data poisoning attacks",
+    "backdoors",
+    "step-by-step reasoning",
+    "chain-of-thought",
+    "decomposed reasoning poison",
+    "reasoning path",
+    "final answers",
+    "emergent backdoor robustness"
+  ],
+  "authors": [
+    "Hanna Foerster",
+    "Ilia Shumailov",
+    "Yiren Zhao",
+    "Harsh Chaudhari",
+    "Jamie Hayes",
+    "Robert Mullins",
+    "Yarin Gal"
+  ]
+}

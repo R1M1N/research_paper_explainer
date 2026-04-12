@@ -1,0 +1,31 @@
+{
+  "id": "2506.04120",
+  "title": "Splatting Physical Scenes: End-to-End Real-to-Sim from Imperfect Robot\n  Data",
+  "abstract": "Creating accurate, physical simulations directly from real-world robot motion\nholds great value for safe, scalable, and affordable robot learning, yet\nremains exceptionally challenging. Real robot data suffers from occlusions,\nnoisy camera poses, dynamic scene elements, which hinder the creation of\ngeometrically accurate and photorealistic digital twins of unseen objects. We\nintroduce a novel real-to-sim framework tackling all these challenges at once.\nOur key insight is a hybrid scene representation merging the photorealistic\nrendering of 3D Gaussian Splatting with explicit object meshes suitable for\nphysics simulation within a single representation. We propose an end-to-end\noptimization pipeline that leverages differentiable rendering and\ndifferentiable physics within MuJoCo to jointly refine all scene components -\nfrom object geometry and appearance to robot poses and physical parameters -\ndirectly from raw and imprecise robot trajectories. This unified optimization\nallows us to simultaneously achieve high-fidelity object mesh reconstruction,\ngenerate photorealistic novel views, and perform annotation-free robot pose\ncalibration. We demonstrate the effectiveness of our approach both in\nsimulation and on challenging real-world sequences using an ALOHA 2 bi-manual\nmanipulator, enabling more practical and robust real-to-simulation pipelines.",
+  "hf_url": "https://huggingface.co/papers/2506.04120",
+  "arxiv_url": "https://arxiv.org/abs/2506.04120",
+  "published_at": "2025-06-04T16:14:31.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "3D Gaussian Splatting",
+    "object meshes",
+    "physics simulation",
+    "differentiable rendering",
+    "differentiable physics",
+    "MuJoCo",
+    "scene reconstruction",
+    "photorealistic rendering",
+    "robot pose calibration",
+    "ALOHA 2"
+  ],
+  "authors": [
+    "Ben Moran",
+    "Mauro Comi",
+    "Steven Bohez",
+    "Tom Erez",
+    "Zhibin Li",
+    "Leonard Hasenclever"
+  ]
+}

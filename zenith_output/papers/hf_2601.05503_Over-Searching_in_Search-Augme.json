@@ -1,0 +1,34 @@
+{
+  "id": "2601.05503",
+  "title": "Over-Searching in Search-Augmented Large Language Models",
+  "abstract": "Search-augmented large language models (LLMs) excel at knowledge-intensive tasks by integrating external retrieval. However, they often over-search -- unnecessarily invoking search tool even when it does not improve response quality, which leads to computational inefficiency and hallucinations by incorporating irrelevant context. In this work, we conduct a systematic evaluation of over-searching across multiple dimensions, including query types, model categories, retrieval conditions, and multi-turn conversations. Our finding shows: (i) search generally improves answer accuracy on answerable queries but harms abstention on unanswerable ones; (ii) over-searching is more pronounced in complex reasoning models and deep research systems, is exacerbated by noisy retrieval, and compounds across turns in multi-turn conversations; and (iii) the composition of retrieved evidence is crucial, as the presence of negative evidence improves abstention. To quantify over-searching, we introduce Tokens Per Correctness (TPC), an evaluation metric that captures the performance-cost trade-off for search-augmented LLMs. Lastly, we investigate mitigation approaches at both the query and retrieval levels and release the OverSearchQA to foster continued research into efficient search-augmented LLMs.",
+  "hf_url": "https://huggingface.co/papers/2601.05503",
+  "arxiv_url": "https://arxiv.org/abs/2601.05503",
+  "published_at": "2026-01-09T03:24:46.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/ruoyuxie/OversearchQA",
+  "org": "apple",
+  "tags": [
+    "search-augmented large language models",
+    "over-searching",
+    "retrieval",
+    "hallucinations",
+    "Tokens Per Correctness",
+    "multi-turn conversations",
+    "answerable queries",
+    "unanswerable queries",
+    "complex reasoning models",
+    "deep research systems",
+    "noisy retrieval",
+    "negative evidence"
+  ],
+  "authors": [
+    "Roy Xie",
+    "Deepak Gopinath",
+    "David Qiu",
+    "Dong Lin",
+    "Haitian Sun",
+    "Saloni Potdar",
+    "Bhuwan Dhingra"
+  ]
+}

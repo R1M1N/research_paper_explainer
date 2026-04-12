@@ -1,0 +1,38 @@
+{
+  "id": "2511.03317",
+  "title": "Diffusion-SDPO: Safeguarded Direct Preference Optimization for Diffusion\n  Models",
+  "abstract": "Text-to-image diffusion models deliver high-quality images, yet aligning them\nwith human preferences remains challenging. We revisit diffusion-based Direct\nPreference Optimization (DPO) for these models and identify a critical\npathology: enlarging the preference margin does not necessarily improve\ngeneration quality. In particular, the standard Diffusion-DPO objective can\nincrease the reconstruction error of both winner and loser branches.\nConsequently, degradation of the less-preferred outputs can become sufficiently\nsevere that the preferred branch is also adversely affected even as the margin\ngrows. To address this, we introduce Diffusion-SDPO, a safeguarded update rule\nthat preserves the winner by adaptively scaling the loser gradient according to\nits alignment with the winner gradient. A first-order analysis yields a\nclosed-form scaling coefficient that guarantees the error of the preferred\noutput is non-increasing at each optimization step. Our method is simple,\nmodel-agnostic, broadly compatible with existing DPO-style alignment frameworks\nand adds only marginal computational overhead. Across standard text-to-image\nbenchmarks, Diffusion-SDPO delivers consistent gains over preference-learning\nbaselines on automated preference, aesthetic, and prompt alignment metrics.\nCode is publicly available at https://github.com/AIDC-AI/Diffusion-SDPO.",
+  "hf_url": "https://huggingface.co/papers/2511.03317",
+  "arxiv_url": "https://arxiv.org/abs/2511.03317",
+  "published_at": "2025-11-05T09:30:49.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/AIDC-AI/Diffusion-SDPO",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "Direct Preference Optimization (DPO)",
+    "preference margin",
+    "reconstruction error",
+    "winner branch",
+    "loser branch",
+    "Diffusion-SDPO",
+    "safeguarded update rule",
+    "adaptive scaling",
+    "winner gradient",
+    "loser gradient",
+    "alignment",
+    "closed-form scaling coefficient",
+    "automated preference",
+    "aesthetic",
+    "prompt alignment metrics"
+  ],
+  "authors": [
+    "Minghao Fu",
+    "Guo-Hua Wang",
+    "Tianyu Cui",
+    "Qing-Guo Chen",
+    "Zhao Xu",
+    "Weihua Luo",
+    "Kaifu Zhang"
+  ]
+}

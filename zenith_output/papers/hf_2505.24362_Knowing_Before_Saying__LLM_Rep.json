@@ -1,0 +1,27 @@
+{
+  "id": "2505.24362",
+  "title": "Knowing Before Saying: LLM Representations Encode Information About\n  Chain-of-Thought Success Before Completion",
+  "abstract": "We investigate whether the success of a zero-shot Chain-of-Thought (CoT)\nprocess can be predicted before completion. We discover that a probing\nclassifier, based on LLM representations, performs well even before a\nsingle token is generated, suggesting that crucial information about the\nreasoning process is already present in the initial steps representations. In\ncontrast, a strong BERT-based baseline, which relies solely on the generated\ntokens, performs worse, likely because it depends on shallow linguistic cues\nrather than deeper reasoning dynamics. Surprisingly, using later reasoning\nsteps does not always improve classification. When additional context is\nunhelpful, earlier representations resemble later ones more, suggesting LLMs\nencode key information early. This implies reasoning can often stop early\nwithout loss. To test this, we conduct early stopping experiments, showing that\ntruncating CoT reasoning still improves performance over not using CoT at all,\nthough a gap remains compared to full reasoning. However, approaches like\nsupervised learning or reinforcement learning designed to shorten CoT chains\ncould leverage our classifier's guidance to identify when early stopping is\neffective. Our findings provide insights that may support such methods, helping\nto optimize CoT's efficiency while preserving its benefits.",
+  "hf_url": "https://huggingface.co/papers/2505.24362",
+  "arxiv_url": "https://arxiv.org/abs/2505.24362",
+  "published_at": "2025-05-30T08:54:28.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/anum94/cotpred",
+  "org": null,
+  "tags": [
+    "zero-shot Chain-of-Thought",
+    "LLM representations",
+    "BERT-based baseline",
+    "shallow linguistic cues",
+    "deeper reasoning dynamics",
+    "early stopping experiments",
+    "supervised learning",
+    "reinforcement learning"
+  ],
+  "authors": [
+    "Anum Afzal",
+    "Florian Matthes",
+    "Gal Chechik",
+    "Yftah Ziser"
+  ]
+}

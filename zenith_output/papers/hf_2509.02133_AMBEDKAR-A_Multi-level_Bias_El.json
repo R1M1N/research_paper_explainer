@@ -1,0 +1,35 @@
+{
+  "id": "2509.02133",
+  "title": "AMBEDKAR-A Multi-level Bias Elimination through a Decoding Approach with\n  Knowledge Augmentation for Robust Constitutional Alignment of Language Models",
+  "abstract": "Large Language Models (LLMs) can inadvertently reflect societal biases\npresent in their training data, leading to harmful or prejudiced outputs. In\nthe Indian context, our empirical evaluations across a suite of models reveal\nthat biases around caste and religion are particularly salient. Yet, most\nexisting mitigation strategies are Western-centric and fail to address these\nlocal nuances. We propose AMBEDKAR, a framework inspired by the egalitarian\nvision of Dr B. R. Ambedkar, architect of the Indian Constitution, to guide LLM\noutputs toward fairness, neutrality, and inclusion in line with Articles 14 to\n17. Our approach introduces a Constitution-Aware Decoding Layer, guided by the\nAI Constitution of India and applied only at inference time, without any\nparameter updates to the base model. We incorporate a speculative decoding\nalgorithm that proactively reduces casteist and communal bias during\ngeneration. This mitigation layer operates directly within the decoding\nprocess, avoiding changes to model internals and lowering the computational and\ninfrastructural costs associated with retraining. We reinterpret speculative\ndecoding not merely as an efficiency tool but as a mechanism for fairness. In\nthis framework, a Small Language Model (SLM) acts as a potentially biased\ngenerator, while a constitutionally guided Large Language Model (LLM) serves as\nthe verifier. Rather than accelerating generation, the LLM enforces bias-robust\ntrajectories in the SLM outputs. This inversion of roles gives rise to a\nfairness-by-speculation paradigm. Our approach yields an absolute reduction of\nbias up to 26.41 percent compared to baseline. Our source code, datasets, and\nresults are available at https://anonymous.4open.science/r/AMBEDKAR-983B/",
+  "hf_url": "https://huggingface.co/papers/2509.02133",
+  "arxiv_url": "https://arxiv.org/abs/2509.02133",
+  "published_at": "2025-09-02T09:33:30.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "Small Language Model",
+    "SLM",
+    "Constitution-Aware Decoding Layer",
+    "speculative decoding",
+    "fairness",
+    "neutrality",
+    "inclusion",
+    "bias mitigation",
+    "AI Constitution of India",
+    "fairness-by-speculation"
+  ],
+  "authors": [
+    "Snehasis Mukhopadhyay",
+    "Aryan Kasat",
+    "Shivam Dubey",
+    "Rahul Karthikeyan",
+    "Dhruv Sood",
+    "Vinija Jain",
+    "Aman Chadha",
+    "Amitava Das"
+  ]
+}

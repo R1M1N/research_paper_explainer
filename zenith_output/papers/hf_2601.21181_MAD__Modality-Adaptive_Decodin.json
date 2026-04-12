@@ -1,0 +1,27 @@
+{
+  "id": "2601.21181",
+  "title": "MAD: Modality-Adaptive Decoding for Mitigating Cross-Modal Hallucinations in Multimodal Large Language Models",
+  "abstract": "Multimodal Large Language Models (MLLMs) suffer from cross-modal hallucinations, where one modality inappropriately influences generation about another, leading to fabricated output. This exposes a more fundamental deficiency in modality-interaction control. To address this, we propose Modality-Adaptive Decoding (MAD), a training-free method that adaptively weights modality-specific decoding branches based on task requirements. MAD leverages the model's inherent ability to self-assess modality relevance by querying which modalities are needed for each task. The extracted modality probabilities are then used to adaptively weight contrastive decoding branches, enabling the model to focus on relevant information while suppressing cross-modal interference. Extensive experiments on CMM and AVHBench demonstrate that MAD significantly reduces cross-modal hallucinations across multiple audio-visual language models (7.8\\% and 2.0\\% improvements for VideoLLaMA2-AV, 8.7\\% and 4.7\\% improvements for Qwen2.5-Omni). Our approach demonstrates that explicit modality awareness through self-assessment is crucial for robust multimodal reasoning, offering a principled extension to existing contrastive decoding methods. Our code is available at https://github.com/top-yun/MAD{https://github.com/top-yun/MAD}",
+  "hf_url": "https://huggingface.co/papers/2601.21181",
+  "arxiv_url": "https://arxiv.org/abs/2601.21181",
+  "published_at": "2026-01-29T02:30:32.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "cross-modal hallucinations",
+    "modality-interaction control",
+    "Modality-Adaptive Decoding",
+    "contrastive decoding",
+    "modality-specific decoding branches",
+    "self-assessment",
+    "modality probabilities"
+  ],
+  "authors": [
+    "Sangyun Chung",
+    "Se Yeon Kim",
+    "Youngchae Chee",
+    "Yong Man Ro"
+  ]
+}

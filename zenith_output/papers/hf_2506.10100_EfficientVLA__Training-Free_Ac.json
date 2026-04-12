@@ -1,0 +1,33 @@
+{
+  "id": "2506.10100",
+  "title": "EfficientVLA: Training-Free Acceleration and Compression for\n  Vision-Language-Action Models",
+  "abstract": "Vision-Language-Action (VLA) models, particularly diffusion-based\narchitectures, demonstrate transformative potential for embodied intelligence\nbut are severely hampered by high computational and memory demands stemming\nfrom extensive inherent and inference-time redundancies. While existing\nacceleration efforts often target isolated inefficiencies, such piecemeal\nsolutions typically fail to holistically address the varied computational and\nmemory bottlenecks across the entire VLA pipeline, thereby limiting practical\ndeployability. We introduce EfficientVLA, a structured and training-free\ninference acceleration framework that systematically eliminates these barriers\nby cohesively exploiting multifaceted redundancies. EfficientVLA\nsynergistically integrates three targeted strategies: (1) pruning of\nfunctionally inconsequential layers from the language module, guided by an\nanalysis of inter-layer redundancies; (2) optimizing the visual processing\npathway through a task-aware strategy that selects a compact, diverse set of\nvisual tokens, balancing task-criticality with informational coverage; and (3)\nalleviating temporal computational redundancy within the iterative\ndiffusion-based action head by strategically caching and reusing key\nintermediate features. We apply our method to a standard VLA model CogACT,\nyielding a 1.93X inference speedup and reduces FLOPs to 28.9%, with only a 0.6%\nsuccess rate drop in the SIMPLER benchmark.",
+  "hf_url": "https://huggingface.co/papers/2506.10100",
+  "arxiv_url": "https://arxiv.org/abs/2506.10100",
+  "published_at": "2025-06-11T18:34:57.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion-based architectures",
+    "inference acceleration framework",
+    "pruning",
+    "inter-layer redundancies",
+    "visual tokens",
+    "task-aware strategy",
+    "iterative diffusion-based action head",
+    "caching",
+    "FLOPs",
+    "SIMPLER benchmark"
+  ],
+  "authors": [
+    "Yantai Yang",
+    "Yuhao Wang",
+    "Zichen Wen",
+    "Luo Zhongwei",
+    "Chang Zou",
+    "Zhipeng Zhang",
+    "Chuan Wen",
+    "Linfeng Zhang"
+  ]
+}

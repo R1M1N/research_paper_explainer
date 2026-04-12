@@ -1,0 +1,42 @@
+{
+  "id": "2509.26633",
+  "title": "OmniRetarget: Interaction-Preserving Data Generation for Humanoid\n  Whole-Body Loco-Manipulation and Scene Interaction",
+  "abstract": "A dominant paradigm for teaching humanoid robots complex skills is to\nretarget human motions as kinematic references to train reinforcement learning\n(RL) policies. However, existing retargeting pipelines often struggle with the\nsignificant embodiment gap between humans and robots, producing physically\nimplausible artifacts like foot-skating and penetration. More importantly,\ncommon retargeting methods neglect the rich human-object and human-environment\ninteractions essential for expressive locomotion and loco-manipulation. To\naddress this, we introduce OmniRetarget, an interaction-preserving data\ngeneration engine based on an interaction mesh that explicitly models and\npreserves the crucial spatial and contact relationships between an agent, the\nterrain, and manipulated objects. By minimizing the Laplacian deformation\nbetween the human and robot meshes while enforcing kinematic constraints,\nOmniRetarget generates kinematically feasible trajectories. Moreover,\npreserving task-relevant interactions enables efficient data augmentation, from\na single demonstration to different robot embodiments, terrains, and object\nconfigurations. We comprehensively evaluate OmniRetarget by retargeting motions\nfrom OMOMO, LAFAN1, and our in-house MoCap datasets, generating over 8-hour\ntrajectories that achieve better kinematic constraint satisfaction and contact\npreservation than widely used baselines. Such high-quality data enables\nproprioceptive RL policies to successfully execute long-horizon (up to 30\nseconds) parkour and loco-manipulation skills on a Unitree G1 humanoid, trained\nwith only 5 reward terms and simple domain randomization shared by all tasks,\nwithout any learning curriculum.",
+  "hf_url": "https://huggingface.co/papers/2509.26633",
+  "arxiv_url": "https://arxiv.org/abs/2509.26633",
+  "published_at": "2025-09-30T17:59:02.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning (RL)",
+    "retargeting",
+    "embodiment gap",
+    "foot-skating",
+    "penetration",
+    "human-object interactions",
+    "human-environment interactions",
+    "interaction mesh",
+    "Laplacian deformation",
+    "kinematic constraints",
+    "data augmentation",
+    "proprioceptive RL policies",
+    "long-horizon skills",
+    "parkour",
+    "loco-manipulation",
+    "Unitree G1",
+    "reward terms",
+    "domain randomization"
+  ],
+  "authors": [
+    "Lujie Yang",
+    "Xiaoyu Huang",
+    "Zhen Wu",
+    "Angjoo Kanazawa",
+    "Pieter Abbeel",
+    "Carmelo Sferrazza",
+    "C. Karen Liu",
+    "Rocky Duan",
+    "Guanya Shi"
+  ]
+}

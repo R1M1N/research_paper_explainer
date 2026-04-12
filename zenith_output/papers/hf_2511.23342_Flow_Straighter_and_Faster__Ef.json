@@ -1,0 +1,34 @@
+{
+  "id": "2511.23342",
+  "title": "Flow Straighter and Faster: Efficient One-Step Generative Modeling via MeanFlow on Rectified Trajectories",
+  "abstract": "Flow-based generative models have recently demonstrated strong performance, yet sampling typically relies on expensive numerical integration of ordinary differential equations (ODEs). Rectified Flow enables one-step sampling by learning nearly straight probability paths, but achieving such straightness requires multiple computationally intensive reflow iterations. MeanFlow achieves one-step generation by directly modeling the average velocity over time; however, when trained on highly curved flows, it suffers from slow convergence and noisy supervision. To address these limitations, we propose Rectified MeanFlow, a framework that models the mean velocity field along the rectified trajectory using only a single reflow step. This eliminates the need for perfectly straightened trajectories while enabling efficient training. Furthermore, we introduce a simple yet effective truncation heuristic that aims to reduce residual curvature and further improve performance. Extensive experiments on ImageNet at 64, 256, and 512 resolutions show that Re-MeanFlow consistently outperforms prior one-step flow distillation and Rectified Flow methods in both sample quality and training efficiency. Code is available at https://github.com/Xinxi-Zhang/Re-MeanFlow.",
+  "hf_url": "https://huggingface.co/papers/2511.23342",
+  "arxiv_url": "https://arxiv.org/abs/2511.23342",
+  "published_at": "2025-11-28T16:50:08.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/Xinxi-Zhang/Re-MeanFlow",
+  "org": null,
+  "tags": [
+    "flow-based generative models",
+    "ordinary differential equations",
+    "Rectified Flow",
+    "MeanFlow",
+    "one-step sampling",
+    "probability paths",
+    "mean velocity field",
+    "reflow iterations",
+    "sample quality",
+    "training efficiency"
+  ],
+  "authors": [
+    "Xinxi Zhang",
+    "Shiwei Tan",
+    "Quang Nguyen",
+    "Quan Dao",
+    "Ligong Han",
+    "Xiaoxiao He",
+    "Tunyu Zhang",
+    "Alen Mrdovic",
+    "Dimitris Metaxas"
+  ]
+}

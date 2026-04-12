@@ -1,0 +1,22 @@
+{
+  "id": "2506.03517",
+  "title": "DenseDPO: Fine-Grained Temporal Preference Optimization for Video\n  Diffusion Models",
+  "abstract": "Direct Preference Optimization (DPO) has recently been applied as a\npost-training technique for text-to-video diffusion models. To obtain training\ndata, annotators are asked to provide preferences between two videos generated\nfrom independent noise. However, this approach prohibits fine-grained\ncomparisons, and we point out that it biases the annotators towards low-motion\nclips as they often contain fewer visual artifacts. In this work, we introduce\nDenseDPO, a method that addresses these shortcomings by making three\ncontributions. First, we create each video pair for DPO by denoising corrupted\ncopies of a ground truth video. This results in aligned pairs with similar\nmotion structures while differing in local details, effectively neutralizing\nthe motion bias. Second, we leverage the resulting temporal alignment to label\npreferences on short segments rather than entire clips, yielding a denser and\nmore precise learning signal. With only one-third of the labeled data, DenseDPO\ngreatly improves motion generation over vanilla DPO, while matching it in text\nalignment, visual quality, and temporal consistency. Finally, we show that\nDenseDPO unlocks automatic preference annotation using off-the-shelf Vision\nLanguage Models (VLMs): GPT accurately predicts segment-level preferences\nsimilar to task-specifically fine-tuned video reward models, and DenseDPO\ntrained on these labels achieves performance close to using human labels.",
+  "hf_url": "https://huggingface.co/papers/2506.03517",
+  "arxiv_url": "https://arxiv.org/abs/2506.03517",
+  "published_at": "2025-06-04T03:06:08.000Z",
+  "upvotes": 13,
+  "github_url": null,
+  "org": null,
+  "tags": [],
+  "authors": [
+    "Ziyi Wu",
+    "Anil Kag",
+    "Ivan Skorokhodov",
+    "Willi Menapace",
+    "Ashkan Mirzaei",
+    "Igor Gilitschenski",
+    "Sergey Tulyakov",
+    "Aliaksandr Siarohin"
+  ]
+}

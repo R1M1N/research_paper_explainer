@@ -1,0 +1,34 @@
+{
+  "id": "2505.15034",
+  "title": "RL Tango: Reinforcing Generator and Verifier Together for Language\n  Reasoning",
+  "abstract": "Reinforcement learning (RL) has recently emerged as a compelling approach for\nenhancing the reasoning capabilities of large language models (LLMs), where an\nLLM generator serves as a policy guided by a verifier (reward model). However,\ncurrent RL post-training methods for LLMs typically use verifiers that are\nfixed (rule-based or frozen pretrained) or trained discriminatively via\nsupervised fine-tuning (SFT). Such designs are susceptible to reward hacking\nand generalize poorly beyond their training distributions. To overcome these\nlimitations, we propose Tango, a novel framework that uses RL to concurrently\ntrain both an LLM generator and a verifier in an interleaved manner. A central\ninnovation of Tango is its generative, process-level LLM verifier, which is\ntrained via RL and co-evolves with the generator. Importantly, the verifier is\ntrained solely based on outcome-level verification correctness rewards without\nrequiring explicit process-level annotations. This generative RL-trained\nverifier exhibits improved robustness and superior generalization compared to\ndeterministic or SFT-trained verifiers, fostering effective mutual\nreinforcement with the generator. Extensive experiments demonstrate that both\ncomponents of Tango achieve state-of-the-art results among 7B/8B-scale models:\nthe generator attains best-in-class performance across five competition-level\nmath benchmarks and four challenging out-of-domain reasoning tasks, while the\nverifier leads on the ProcessBench dataset. Remarkably, both components exhibit\nparticularly substantial improvements on the most difficult mathematical\nreasoning problems. Code is at: https://github.com/kaiwenzha/rl-tango.",
+  "hf_url": "https://huggingface.co/papers/2505.15034",
+  "arxiv_url": "https://arxiv.org/abs/2505.15034",
+  "published_at": "2025-05-21T02:43:15.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/kaiwenzha/rl-tango",
+  "org": null,
+  "tags": [
+    "Reinforcement learning (RL)",
+    "large language models (LLMs)",
+    "policy",
+    "verifier",
+    "reward model",
+    "reward hacking",
+    "supervised fine-tuning (SFT)",
+    "generative",
+    "process-level",
+    "verification correctness rewards",
+    "mutual reinforcement",
+    "ProcessBench dataset",
+    "mathematical reasoning"
+  ],
+  "authors": [
+    "Kaiwen Zha",
+    "Zhengqi Gao",
+    "Maohao Shen",
+    "Zhang-Wei Hong",
+    "Duane S. Boning",
+    "Dina Katabi"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2507.12142",
+  "title": "RiemannLoRA: A Unified Riemannian Framework for Ambiguity-Free LoRA\n  Optimization",
+  "abstract": "Low-Rank Adaptation (LoRA) has become a widely adopted standard for\nparameter-efficient fine-tuning of large language models (LLMs), significantly\nreducing memory and computational demands. However, challenges remain,\nincluding finding optimal initialization strategies or mitigating\noverparametrization in low-rank matrix factorization. In this work, we propose\na novel approach that addresses both of the challenges simultaneously within a\nunified framework. Our method treats a set of fixed-rank LoRA matrices as a\nsmooth manifold. Considering adapters as elements on this manifold removes\noverparametrization, while determining the direction of the fastest loss\ndecrease along the manifold provides initialization. Special care is taken to\nobtain numerically stable and computationally efficient implementation of our\nmethod, using best practices from numerical linear algebra and Riemannian\noptimization. Experimental results on LLM and diffusion model architectures\ndemonstrate that RiemannLoRA consistently improves both convergence speed and\nfinal performance over standard LoRA and its state-of-the-art modifications.",
+  "hf_url": "https://huggingface.co/papers/2507.12142",
+  "arxiv_url": "https://arxiv.org/abs/2507.12142",
+  "published_at": "2025-07-16T11:17:12.000Z",
+  "upvotes": 37,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Low-Rank Adaptation",
+    "LoRA",
+    "parameter-efficient fine-tuning",
+    "large language models",
+    "low-rank matrix factorization",
+    "smooth manifold",
+    "Riemannian optimization",
+    "RiemannLoRA",
+    "convergence speed",
+    "final performance",
+    "diffusion models"
+  ],
+  "authors": [
+    "Vladimir Bogachev",
+    "Vladimir Aletov",
+    "Alexander Molozhavenko",
+    "Denis Bobkov",
+    "Vera Soboleva",
+    "Aibek Alanov",
+    "Maxim Rakhuba"
+  ]
+}

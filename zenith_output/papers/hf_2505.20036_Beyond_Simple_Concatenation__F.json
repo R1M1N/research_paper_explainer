@@ -1,0 +1,35 @@
+{
+  "id": "2505.20036",
+  "title": "Beyond Simple Concatenation: Fairly Assessing PLM Architectures for\n  Multi-Chain Protein-Protein Interactions Prediction",
+  "abstract": "Protein-protein interactions (PPIs) are fundamental to numerous cellular\nprocesses, and their characterization is vital for understanding disease\nmechanisms and guiding drug discovery. While protein language models (PLMs)\nhave demonstrated remarkable success in predicting protein structure and\nfunction, their application to sequence-based PPI binding affinity prediction\nremains relatively underexplored. This gap is often attributed to the scarcity\nof high-quality, rigorously refined datasets and the reliance on simple\nstrategies for concatenating protein representations. In this work, we address\nthese limitations. First, we introduce a meticulously curated version of the\nPPB-Affinity dataset of a total of 8,207 unique protein-protein interaction\nentries, by resolving annotation inconsistencies and duplicate entries for\nmulti-chain protein interactions. This dataset incorporates a stringent, less\nthan or equal to 30%, sequence identity threshold to ensure robust splitting\ninto training, validation, and test sets, minimizing data leakage. Second, we\npropose and systematically evaluate four architectures for adapting PLMs to PPI\nbinding affinity prediction: embeddings concatenation (EC), sequences\nconcatenation (SC), hierarchical pooling (HP), and pooled attention addition\n(PAD). These architectures were assessed using two training methods: full\nfine-tuning and a lightweight approach employing ConvBERT heads over frozen PLM\nfeatures. Our comprehensive experiments across multiple leading PLMs (ProtT5,\nESM2, Ankh, Ankh2, and ESM3) demonstrated that the HP and PAD architectures\nconsistently outperform conventional concatenation methods, achieving up to 12%\nincrease in terms of Spearman correlation. These results highlight the\nnecessity of sophisticated architectural designs to fully exploit the\ncapabilities of PLMs for nuanced PPI binding affinity prediction.",
+  "hf_url": "https://huggingface.co/papers/2505.20036",
+  "arxiv_url": "https://arxiv.org/abs/2505.20036",
+  "published_at": "2025-05-26T14:23:08.000Z",
+  "upvotes": 0,
+  "github_url": "https://github.com/Proteinea/ppiseq",
+  "org": null,
+  "tags": [
+    "protein language models",
+    "PPI binding affinity prediction",
+    "embeddings concatenation",
+    "sequences concatenation",
+    "hierarchical pooling",
+    "pooled attention addition",
+    "ProtT5",
+    "ESM2",
+    "Ankh",
+    "Ankh2",
+    "ESM3",
+    "Spearman correlation"
+  ],
+  "authors": [
+    "Hazem Alsamkary",
+    "Mohamed Elshaffei",
+    "Mohamed Soudy",
+    "Sara Ossman",
+    "Abdallah Amr",
+    "Nehal Adel Abdelsalam",
+    "Mohamed Elkerdawy",
+    "Ahmed Elnaggar"
+  ]
+}

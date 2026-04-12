@@ -1,0 +1,28 @@
+{
+  "id": "2602.10099",
+  "title": "Learning on the Manifold: Unlocking Standard Diffusion Transformers with Representation Encoders",
+  "abstract": "Leveraging representation encoders for generative modeling offers a path for efficient, high-fidelity synthesis. However, standard diffusion transformers fail to converge on these representations directly. While recent work attributes this to a capacity bottleneck proposing computationally expensive width scaling of diffusion transformers we demonstrate that the failure is fundamentally geometric. We identify Geometric Interference as the root cause: standard Euclidean flow matching forces probability paths through the low-density interior of the hyperspherical feature space of representation encoders, rather than following the manifold surface. To resolve this, we propose Riemannian Flow Matching with Jacobi Regularization (RJF). By constraining the generative process to the manifold geodesics and correcting for curvature-induced error propagation, RJF enables standard Diffusion Transformer architectures to converge without width scaling. Our method RJF enables the standard DiT-B architecture (131M parameters) to converge effectively, achieving an FID of 3.37 where prior methods fail to converge. Code: https://github.com/amandpkr/RJF",
+  "hf_url": "https://huggingface.co/papers/2602.10099",
+  "arxiv_url": "https://arxiv.org/abs/2602.10099",
+  "published_at": "2026-02-10T18:58:04.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/amandpkr/RJF",
+  "org": "JohnsHopkins",
+  "tags": [
+    "diffusion transformers",
+    "representation encoders",
+    "geometric interference",
+    "Euclidean flow matching",
+    "hyperspherical feature space",
+    "Riemannian flow matching",
+    "jacobi regularization",
+    "manifold geodesics",
+    "curvature-induced error propagation",
+    "Diffusion Transformer architectures",
+    "DiT-B"
+  ],
+  "authors": [
+    "Amandeep Kumar",
+    "Vishal M. Patel"
+  ]
+}

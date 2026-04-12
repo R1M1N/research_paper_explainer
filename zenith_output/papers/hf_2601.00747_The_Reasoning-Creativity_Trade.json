@@ -1,0 +1,31 @@
+{
+  "id": "2601.00747",
+  "title": "The Reasoning-Creativity Trade-off: Toward Creativity-Driven Problem Solving",
+  "abstract": "State-of-the-art large language model (LLM) pipelines rely on bootstrapped reasoning loops: sampling diverse chains of thought and reinforcing the highest-scoring ones, mainly optimizing correctness. We analyze how this design choice is sensitive to the collapse of the model's distribution over reasoning paths, slashing semantic entropy and undermining creative problem-solving. To analyze this failure, we introduce Distributional Creative Reasoning (DCR), a unified variational objective that casts training as gradient flow through probability measures on solution traces. STaR, GRPO, and DPO, as well as entropy bonuses, and other methods, all constitute special cases of the same loss. The framework delivers three core results: (i) the diversity decay theorem, describing how correctness-based objectives lead to distinct modes of diversity decay for STaR, GRPO, and DPO; (ii) designs that ensure convergence to a stable and diverse policy, effectively preventing collapse; and (iii) simple, actionable recipes to achieve this in practice. DCR thus offers the first principled recipe for LLMs that remain both correct and creative.",
+  "hf_url": "https://huggingface.co/papers/2601.00747",
+  "arxiv_url": "https://arxiv.org/abs/2601.00747",
+  "published_at": "2026-01-02T17:10:31.000Z",
+  "upvotes": 20,
+  "github_url": null,
+  "org": "CambUni",
+  "tags": [
+    "large language models",
+    "bootstrapped reasoning loops",
+    "chains of thought",
+    "reasoning paths",
+    "semantic entropy",
+    "Distributional Creative Reasoning",
+    "variational objective",
+    "gradient flow",
+    "probability measures",
+    "solution traces",
+    "STaR",
+    "GRPO",
+    "DPO",
+    "entropy bonuses"
+  ],
+  "authors": [
+    "Max Ruiz Luyten",
+    "Mihaela van der Schaar"
+  ]
+}

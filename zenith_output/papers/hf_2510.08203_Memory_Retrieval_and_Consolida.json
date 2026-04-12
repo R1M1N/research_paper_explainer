@@ -1,0 +1,25 @@
+{
+  "id": "2510.08203",
+  "title": "Memory Retrieval and Consolidation in Large Language Models through\n  Function Tokens",
+  "abstract": "The remarkable success of large language models (LLMs) stems from their\nability to consolidate vast amounts of knowledge into the memory during\npre-training and to retrieve it from the memory during inference, enabling\nadvanced capabilities such as knowledge memorization, instruction-following and\nreasoning. However, the mechanisms of memory retrieval and consolidation in\nLLMs remain poorly understood. In this paper, we propose the function token\nhypothesis to explain the workings of LLMs: During inference, function tokens\nactivate the most predictive features from context and govern next token\nprediction (memory retrieval). During pre-training, predicting the next tokens\n(usually content tokens) that follow function tokens increases the number of\nlearned features of LLMs and updates the model parameters (memory\nconsolidation). Function tokens here roughly correspond to function words in\nlinguistics, including punctuation marks, articles, prepositions, and\nconjunctions, in contrast to content tokens. We provide extensive experimental\nevidence supporting this hypothesis. Using bipartite graph analysis, we show\nthat a small number of function tokens activate the majority of features. Case\nstudies further reveal how function tokens activate the most predictive\nfeatures from context to direct next token prediction. We also find that during\npre-training, the training loss is dominated by predicting the next content\ntokens following function tokens, which forces the function tokens to select\nthe most predictive features from context.",
+  "hf_url": "https://huggingface.co/papers/2510.08203",
+  "arxiv_url": "https://arxiv.org/abs/2510.08203",
+  "published_at": "2025-10-09T13:31:20.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": "ByteDance-Seed",
+  "tags": [
+    "large language models",
+    "function tokens",
+    "memory retrieval",
+    "memory consolidation",
+    "next token prediction",
+    "bipartite graph analysis",
+    "content tokens"
+  ],
+  "authors": [
+    "Shaohua Zhang",
+    "Yuan Lin",
+    "Hang Li"
+  ]
+}

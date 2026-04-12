@@ -1,0 +1,30 @@
+{
+  "id": "2509.19170",
+  "title": "Soft Tokens, Hard Truths",
+  "abstract": "The use of continuous instead of discrete tokens during the Chain-of-Thought\n(CoT) phase of reasoning LLMs has garnered attention recently, based on the\nintuition that a continuous mixture of discrete tokens could simulate a\nsuperposition of several reasoning paths simultaneously. Theoretical results\nhave formally proven that continuous tokens have much greater expressivity and\ncan solve specific problems more efficiently. However, practical use of\ncontinuous tokens has been limited by strong training difficulties: previous\nworks either just use continuous tokens at inference time on a pre-trained\ndiscrete-token model, or must distill the continuous CoT from ground-truth\ndiscrete CoTs and face computational costs that limit the CoT to very few\ntokens.\n  This is the first work introducing a scalable method to learn continuous CoTs\nvia reinforcement learning (RL), without distilling from reference discrete\nCoTs. We use \"soft\" tokens: mixtures of tokens together with noise on the input\nembedding to provide RL exploration. Computational overhead is minimal,\nenabling us to learn continuous CoTs with hundreds of tokens. On math reasoning\nbenchmarks with Llama and Qwen models up to 8B, training with continuous CoTs\nmatch discrete-token CoTs for pass@1 and surpass them for pass@32, showing\ngreater CoT diversity. In systematic comparisons, the best-performing scenario\nis to train with continuous CoT tokens then use discrete tokens for inference,\nmeaning the \"soft\" models can be deployed in a standard way. Finally, we show\ncontinuous CoT RL training better preserves the predictions of the base model\non out-of-domain tasks, thus providing a softer touch to the base model.",
+  "hf_url": "https://huggingface.co/papers/2509.19170",
+  "arxiv_url": "https://arxiv.org/abs/2509.19170",
+  "published_at": "2025-09-23T15:43:47.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Chain-of-Thought (CoT)",
+    "continuous tokens",
+    "discrete tokens",
+    "reinforcement learning (RL)",
+    "soft tokens",
+    "noise on input embedding",
+    "math reasoning benchmarks",
+    "pass@1",
+    "pass@32",
+    "out-of-domain tasks"
+  ],
+  "authors": [
+    "Natasha Butt",
+    "Ariel Kwiatkowski",
+    "Ismail Labiad",
+    "Julia Kempe",
+    "Yann Ollivier"
+  ]
+}

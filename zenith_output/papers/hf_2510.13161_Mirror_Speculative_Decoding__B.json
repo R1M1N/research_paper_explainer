@@ -1,0 +1,34 @@
+{
+  "id": "2510.13161",
+  "title": "Mirror Speculative Decoding: Breaking the Serial Barrier in LLM\n  Inference",
+  "abstract": "Speculative decoding accelerates LLM inference by using a draft model to look\nahead, but gains are capped by the cost of autoregressive draft generation:\nincreasing draft size elevates acceptance rates but introduces additional\nlatency overhead exacerbating the speed-accuracy tradeoff. Prior methods\n(Medusa, Hydra, EAGLE) partially reduce draft cost but either degrade\nacceptance or introduce overheads that limit scaling. We present Mirror\nSpeculative Decoding (Mirror-SD), an inference algorithm that breaks the\nlatency-acceptance tradeoff. Mirror-SD launches branch-complete rollouts from\nearly-exit signals in parallel with the target model's suffix and explicitly\nmaps computation across heterogeneous accelerators (GPU and NPU) to exploit\ncross-device parallelism. The draft speculates forward continuations for the\ntarget to verify, while the target simultaneously speculates correction paths\nfor the draft, converting speculation into two complementary execution\npipelines. To further cut draft latency without weakening acceptance semantics,\nwe add speculative streaming so the draft emits multiple tokens per step. This\ndual strategy of parallel heterogeneous execution plus multi-token speculative\nstreaming pushes speculative decoding toward its ideal regime of high\nacceptance with low overhead. On SpecBench with server-scale models from 14B to\n66B parameters, Mirror-SD delivers consistent end-to-end gains, achieving\n2.8x-5.8x wall-time speedups across diverse tasks and a 30% average relative\nimprovement over the strongest baseline, EAGLE3.",
+  "hf_url": "https://huggingface.co/papers/2510.13161",
+  "arxiv_url": "https://arxiv.org/abs/2510.13161",
+  "published_at": "2025-10-15T05:22:57.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": "apple",
+  "tags": [
+    "speculative decoding",
+    "draft model",
+    "autoregressive draft generation",
+    "early-exit signals",
+    "branch-complete rollouts",
+    "heterogeneous accelerators",
+    "GPU",
+    "NPU",
+    "cross-device parallelism",
+    "speculative correction paths",
+    "speculative streaming",
+    "SpecBench",
+    "server-scale models"
+  ],
+  "authors": [
+    "Nikhil Bhendawade",
+    "Kumari Nishu",
+    "Arnav Kundu",
+    "Chris Bartels",
+    "Minsik Cho",
+    "Irina Belousova"
+  ]
+}

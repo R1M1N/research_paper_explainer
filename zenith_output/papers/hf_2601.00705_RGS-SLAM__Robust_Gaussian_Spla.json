@@ -1,0 +1,27 @@
+{
+  "id": "2601.00705",
+  "title": "RGS-SLAM: Robust Gaussian Splatting SLAM with One-Shot Dense Initialization",
+  "abstract": "We introduce RGS-SLAM, a robust Gaussian-splatting SLAM framework that replaces the residual-driven densification stage of GS-SLAM with a training-free correspondence-to-Gaussian initialization. Instead of progressively adding Gaussians as residuals reveal missing geometry, RGS-SLAM performs a one-shot triangulation of dense multi-view correspondences derived from DINOv3 descriptors refined through a confidence-aware inlier classifier, generating a well-distributed and structure-aware Gaussian seed prior to optimization. This initialization stabilizes early mapping and accelerates convergence by roughly 20\\%, yielding higher rendering fidelity in texture-rich and cluttered scenes while remaining fully compatible with existing GS-SLAM pipelines. Evaluated on the TUM RGB-D and Replica datasets, RGS-SLAM achieves competitive or superior localization and reconstruction accuracy compared with state-of-the-art Gaussian and point-based SLAM systems, sustaining real-time mapping performance at up to 925 FPS.",
+  "hf_url": "https://huggingface.co/papers/2601.00705",
+  "arxiv_url": "https://arxiv.org/abs/2601.00705",
+  "published_at": "2025-12-28T03:45:57.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/Breeze1124/RGS-SLAM",
+  "org": "NYCU",
+  "tags": [
+    "Gaussian-splatting",
+    "SLAM",
+    "densification",
+    "Gaussian seed",
+    "triangulation",
+    "DINOv3 descriptors",
+    "confidence-aware inlier classifier",
+    "rendering fidelity",
+    "real-time mapping"
+  ],
+  "authors": [
+    "Wei-Tse Cheng",
+    "Yen-Jen Chiou",
+    "Yuan-Fu Yang"
+  ]
+}

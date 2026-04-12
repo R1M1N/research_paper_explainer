@@ -1,0 +1,29 @@
+{
+  "id": "2503.09330",
+  "title": "Group-robust Machine Unlearning",
+  "abstract": "Machine unlearning is an emerging paradigm to remove the influence of\nspecific training data (i.e., the forget set) from a model while preserving its\nknowledge of the rest of the data (i.e., the retain set). Previous approaches\nassume the forget data to be uniformly distributed from all training\ndatapoints. However, if the data to unlearn is dominant in one group, we\nempirically show that performance for this group degrades, leading to fairness\nissues. This work tackles the overlooked problem of non-uniformly distributed\nforget sets, which we call group-robust machine unlearning, by presenting a\nsimple, effective strategy that mitigates the performance loss in dominant\ngroups via sample distribution reweighting. Moreover, we present MIU (Mutual\nInformation-aware Machine Unlearning), the first approach for group robustness\nin approximate machine unlearning. MIU minimizes the mutual information between\nmodel features and group information, achieving unlearning while reducing\nperformance degradation in the dominant group of the forget set. Additionally,\nMIU exploits sample distribution reweighting and mutual information calibration\nwith the original model to preserve group robustness. We conduct experiments on\nthree datasets and show that MIU outperforms standard methods, achieving\nunlearning without compromising model robustness. Source code available at\nhttps://github.com/tdemin16/group-robust_machine_unlearning.",
+  "hf_url": "https://huggingface.co/papers/2503.09330",
+  "arxiv_url": "https://arxiv.org/abs/2503.09330",
+  "published_at": "2025-03-12T12:24:05.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/tdemin16/group-robust_machine_unlearning",
+  "org": null,
+  "tags": [
+    "machine unlearning",
+    "forget set",
+    "retain set",
+    "group-robust machine unlearning",
+    "sample distribution reweighting",
+    "mutual information",
+    "MIU",
+    "group robustness",
+    "mutual information calibration"
+  ],
+  "authors": [
+    "Thomas De Min",
+    "Subhankar Roy",
+    "St\u00e9phane Lathuili\u00e8re",
+    "Elisa Ricci",
+    "Massimiliano Mancini"
+  ]
+}

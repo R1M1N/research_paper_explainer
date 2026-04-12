@@ -1,0 +1,29 @@
+{
+  "id": "2505.13988",
+  "title": "The Hallucination Tax of Reinforcement Finetuning",
+  "abstract": "Reinforcement finetuning (RFT) has become a standard approach for enhancing\nthe reasoning capabilities of large language models (LLMs). However, its impact\non model trustworthiness remains underexplored. In this work, we identify and\nsystematically study a critical side effect of RFT, which we term the\nhallucination tax: a degradation in refusal behavior causing models to produce\nhallucinated answers to unanswerable questions confidently. To investigate\nthis, we introduce SUM (Synthetic Unanswerable Math), a high-quality dataset of\nunanswerable math problems designed to probe models' ability to recognize an\nunanswerable question by reasoning from the insufficient or ambiguous\ninformation. Our results show that standard RFT training could reduce model\nrefusal rates by more than 80%, which significantly increases model's tendency\nto hallucinate. We further demonstrate that incorporating just 10% SUM during\nRFT substantially restores appropriate refusal behavior, with minimal accuracy\ntrade-offs on solvable tasks. Crucially, this approach enables LLMs to leverage\ninference-time compute to reason about their own uncertainty and knowledge\nboundaries, improving generalization not only to out-of-domain math problems\nbut also to factual question answering tasks.",
+  "hf_url": "https://huggingface.co/papers/2505.13988",
+  "arxiv_url": "https://arxiv.org/abs/2505.13988",
+  "published_at": "2025-05-20T06:36:45.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement finetuning (RFT)",
+    "large language models (LLMs)",
+    "hallucination tax",
+    "refusal behavior",
+    "SUM (Synthetic Unanswerable Math)",
+    "unanswerable math problems",
+    "solvable tasks",
+    "inference-time compute",
+    "knowledge boundaries",
+    "generalization",
+    "factual question answering tasks"
+  ],
+  "authors": [
+    "Linxin Song",
+    "Taiwei Shi",
+    "Jieyu Zhao"
+  ]
+}

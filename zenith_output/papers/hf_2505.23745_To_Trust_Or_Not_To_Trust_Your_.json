@@ -1,0 +1,28 @@
+{
+  "id": "2505.23745",
+  "title": "To Trust Or Not To Trust Your Vision-Language Model's Prediction",
+  "abstract": "Vision-Language Models (VLMs) have demonstrated strong capabilities in\naligning visual and textual modalities, enabling a wide range of applications\nin multimodal understanding and generation. While they excel in zero-shot and\ntransfer learning scenarios, VLMs remain susceptible to misclassification,\noften yielding confident yet incorrect predictions. This limitation poses a\nsignificant risk in safety-critical domains, where erroneous predictions can\nlead to severe consequences. In this work, we introduce TrustVLM, a\ntraining-free framework designed to address the critical challenge of\nestimating when VLM's predictions can be trusted. Motivated by the observed\nmodality gap in VLMs and the insight that certain concepts are more distinctly\nrepresented in the image embedding space, we propose a novel confidence-scoring\nfunction that leverages this space to improve misclassification detection. We\nrigorously evaluate our approach across 17 diverse datasets, employing 4\narchitectures and 2 VLMs, and demonstrate state-of-the-art performance, with\nimprovements of up to 51.87% in AURC, 9.14% in AUROC, and 32.42% in FPR95\ncompared to existing baselines. By improving the reliability of the model\nwithout requiring retraining, TrustVLM paves the way for safer deployment of\nVLMs in real-world applications. The code will be available at\nhttps://github.com/EPFL-IMOS/TrustVLM.",
+  "hf_url": "https://huggingface.co/papers/2505.23745",
+  "arxiv_url": "https://arxiv.org/abs/2505.23745",
+  "published_at": "2025-05-29T17:59:01.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/EPFL-IMOS/TrustVLM",
+  "org": null,
+  "tags": [
+    "Vision-Language Models",
+    "VLMs",
+    "modality gap",
+    "image embedding space",
+    "confidence-scoring function",
+    "AURC",
+    "AUROC",
+    "FPR95"
+  ],
+  "authors": [
+    "Hao Dong",
+    "Moru Liu",
+    "Jian Liang",
+    "Eleni Chatzi",
+    "Olga Fink"
+  ]
+}

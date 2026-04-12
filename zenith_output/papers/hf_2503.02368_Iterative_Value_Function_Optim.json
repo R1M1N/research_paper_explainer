@@ -1,0 +1,30 @@
+{
+  "id": "2503.02368",
+  "title": "Iterative Value Function Optimization for Guided Decoding",
+  "abstract": "While Reinforcement Learning from Human Feedback (RLHF) has become the\npredominant method for controlling language model outputs, it suffers from high\ncomputational costs and training instability. Guided decoding, especially\nvalue-guided methods, offers a cost-effective alternative by controlling\noutputs without re-training models. However, the accuracy of the value function\nis crucial for value-guided decoding, as inaccuracies can lead to suboptimal\ndecision-making and degraded performance. Existing methods struggle with\naccurately estimating the optimal value function, leading to less effective\ncontrol. We propose Iterative Value Function Optimization, a novel framework\nthat addresses these limitations through two key components: Monte Carlo Value\nEstimation, which reduces estimation variance by exploring diverse\ntrajectories, and Iterative On-Policy Optimization, which progressively\nimproves value estimation through collecting trajectories from value-guided\npolicies. Extensive experiments on text summarization, multi-turn dialogue, and\ninstruction following demonstrate the effectiveness of value-guided decoding\napproaches in aligning language models. These approaches not only achieve\nalignment but also significantly reduce computational costs by leveraging\nprincipled value function optimization for efficient and effective control.",
+  "hf_url": "https://huggingface.co/papers/2503.02368",
+  "arxiv_url": "https://arxiv.org/abs/2503.02368",
+  "published_at": "2025-03-04T07:49:10.000Z",
+  "upvotes": 15,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement Learning from Human Feedback (RLHF)",
+    "value-guided methods",
+    "value function",
+    "Monte Carlo Value Estimation",
+    "Iterative On-Policy Optimization",
+    "text summarization",
+    "multi-turn dialogue",
+    "instruction following"
+  ],
+  "authors": [
+    "Zhenhua Liu",
+    "Lijun Li",
+    "Ruizhe Chen",
+    "Yuxian Jiang",
+    "Tong Zhu",
+    "Wenliang Chen",
+    "Jing Shao"
+  ]
+}

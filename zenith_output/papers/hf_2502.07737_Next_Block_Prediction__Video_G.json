@@ -1,0 +1,28 @@
+{
+  "id": "2502.07737",
+  "title": "Next Block Prediction: Video Generation via Semi-Autoregressive Modeling",
+  "abstract": "Next-Token Prediction (NTP) is a de facto approach for autoregressive (AR)\nvideo generation, but it suffers from suboptimal unidirectional dependencies\nand slow inference speed. In this work, we propose a semi-autoregressive\n(semi-AR) framework, called Next-Block Prediction (NBP), for video generation.\nBy uniformly decomposing video content into equal-sized blocks (e.g., rows or\nframes), we shift the generation unit from individual tokens to blocks,\nallowing each token in the current block to simultaneously predict the\ncorresponding token in the next block. Unlike traditional AR modeling, our\nframework employs bidirectional attention within each block, enabling tokens to\ncapture more robust spatial dependencies. By predicting multiple tokens in\nparallel, NBP models significantly reduce the number of generation steps,\nleading to faster and more efficient inference. Our model achieves FVD scores\nof 103.3 on UCF101 and 25.5 on K600, outperforming the vanilla NTP model by an\naverage of 4.4. Furthermore, thanks to the reduced number of inference steps,\nthe NBP model generates 8.89 frames (128x128 resolution) per second, achieving\nan 11x speedup. We also explored model scales ranging from 700M to 3B\nparameters, observing significant improvements in generation quality, with FVD\nscores dropping from 103.3 to 55.3 on UCF101 and from 25.5 to 19.5 on K600,\ndemonstrating the scalability of our approach.",
+  "hf_url": "https://huggingface.co/papers/2502.07737",
+  "arxiv_url": "https://arxiv.org/abs/2502.07737",
+  "published_at": "2025-02-11T17:57:53.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/RenShuhuai-Andy/NBP",
+  "org": null,
+  "tags": [
+    "Next-Token Prediction",
+    "autoregressive",
+    "semi-autoregressive",
+    "Next-Block Prediction",
+    "bidirectional attention",
+    "FVD",
+    "UCF101",
+    "K600",
+    "video generation"
+  ],
+  "authors": [
+    "Shuhuai Ren",
+    "Shuming Ma",
+    "Xu Sun",
+    "Furu Wei"
+  ]
+}

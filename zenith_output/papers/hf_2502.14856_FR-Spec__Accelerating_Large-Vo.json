@@ -1,0 +1,35 @@
+{
+  "id": "2502.14856",
+  "title": "FR-Spec: Accelerating Large-Vocabulary Language Models via\n  Frequency-Ranked Speculative Sampling",
+  "abstract": "Speculative sampling has emerged as an important technique for accelerating\nthe auto-regressive generation process of large language models (LLMs) by\nutilizing a draft-then-verify mechanism to produce multiple tokens per forward\npass. While state-of-the-art speculative sampling methods use only a single\nlayer and a language modeling (LM) head as the draft model to achieve\nimpressive layer compression, their efficiency gains are substantially reduced\nfor large-vocabulary LLMs, such as Llama-3-8B with a vocabulary of 128k tokens.\nTo address this, we present FR-Spec, a frequency-ranked speculative sampling\nframework that optimizes draft candidate selection through vocabulary space\ncompression. By constraining the draft search to a frequency-prioritized token\nsubset, our method reduces LM Head computation overhead by 75% while ensuring\nthe equivalence of the final output distribution. Experiments across multiple\ndatasets demonstrate an average of 1.12times speedup over the\nstate-of-the-art speculative sampling method EAGLE-2.",
+  "hf_url": "https://huggingface.co/papers/2502.14856",
+  "arxiv_url": "https://arxiv.org/abs/2502.14856",
+  "published_at": "2025-02-20T18:58:10.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/thunlp/FR-Spec",
+  "org": null,
+  "tags": [
+    "speculative sampling",
+    "auto-regressive generation",
+    "large language models",
+    "draft-then-verify",
+    "vocabulary space compression",
+    "LM head",
+    "frequency-ranked speculative sampling",
+    "EAGLE-2"
+  ],
+  "authors": [
+    "Weilin Zhao",
+    "Tengyu Pan",
+    "Xu Han",
+    "Yudi Zhang",
+    "Ao Sun",
+    "Yuxiang Huang",
+    "Kaihuo Zhang",
+    "Weilun Zhao",
+    "Yuxuan Li",
+    "Jianyong Wang",
+    "Zhiyuan Liu",
+    "Maosong Sun"
+  ]
+}

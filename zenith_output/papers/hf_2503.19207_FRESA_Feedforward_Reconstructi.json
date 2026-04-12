@@ -1,0 +1,43 @@
+{
+  "id": "2503.19207",
+  "title": "FRESA:Feedforward Reconstruction of Personalized Skinned Avatars from\n  Few Images",
+  "abstract": "We present a novel method for reconstructing personalized 3D human avatars\nwith realistic animation from only a few images. Due to the large variations in\nbody shapes, poses, and cloth types, existing methods mostly require hours of\nper-subject optimization during inference, which limits their practical\napplications. In contrast, we learn a universal prior from over a thousand\nclothed humans to achieve instant feedforward generation and zero-shot\ngeneralization. Specifically, instead of rigging the avatar with shared\nskinning weights, we jointly infer personalized avatar shape, skinning weights,\nand pose-dependent deformations, which effectively improves overall geometric\nfidelity and reduces deformation artifacts. Moreover, to normalize pose\nvariations and resolve coupled ambiguity between canonical shapes and skinning\nweights, we design a 3D canonicalization process to produce pixel-aligned\ninitial conditions, which helps to reconstruct fine-grained geometric details.\nWe then propose a multi-frame feature aggregation to robustly reduce artifacts\nintroduced in canonicalization and fuse a plausible avatar preserving\nperson-specific identities. Finally, we train the model in an end-to-end\nframework on a large-scale capture dataset, which contains diverse human\nsubjects paired with high-quality 3D scans. Extensive experiments show that our\nmethod generates more authentic reconstruction and animation than\nstate-of-the-arts, and can be directly generalized to inputs from casually\ntaken phone photos. Project page and code is available at\nhttps://github.com/rongakowang/FRESA.",
+  "hf_url": "https://huggingface.co/papers/2503.19207",
+  "arxiv_url": "https://arxiv.org/abs/2503.19207",
+  "published_at": "2025-03-24T23:20:47.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/rongakowang/FRESA",
+  "org": null,
+  "tags": [
+    "3D human avatars",
+    "real-time reconstruction",
+    "universal prior",
+    "instant feedforward generation",
+    "personalized shape",
+    "skinning weights",
+    "pose-dependent deformations",
+    "geometric fidelity",
+    "deformation artifacts",
+    "3D canonicalization",
+    "multi-frame feature aggregation",
+    "end-to-end training",
+    "large-scale capture dataset",
+    "authentic reconstruction",
+    "animation"
+  ],
+  "authors": [
+    "Rong Wang",
+    "Fabian Prada",
+    "Ziyan Wang",
+    "Zhongshi Jiang",
+    "Chengxiang Yin",
+    "Junxuan Li",
+    "Shunsuke Saito",
+    "Igor Santesteban",
+    "Javier Romero",
+    "Rohan Joshi",
+    "Hongdong Li",
+    "Jason Saragih",
+    "Yaser Sheikh"
+  ]
+}

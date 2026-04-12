@@ -1,0 +1,29 @@
+{
+  "id": "2505.15781",
+  "title": "dKV-Cache: The Cache for Diffusion Language Models",
+  "abstract": "Diffusion Language Models (DLMs) have been seen as a promising competitor for\nautoregressive language models. However, diffusion language models have long\nbeen constrained by slow inference. A core challenge is that their\nnon-autoregressive architecture and bidirectional attention preclude the\nkey-value cache that accelerates decoding. We address this bottleneck by\nproposing a KV-cache-like mechanism, delayed KV-Cache, for the denoising\nprocess of DLMs. Our approach is motivated by the observation that different\ntokens have distinct representation dynamics throughout the diffusion process.\nAccordingly, we propose a delayed and conditioned caching strategy for key and\nvalue states. We design two complementary variants to cache key and value\nstep-by-step: (1) dKV-Cache-Decode, which provides almost lossless\nacceleration, and even improves performance on long sequences, suggesting that\nexisting DLMs may under-utilise contextual information during inference. (2)\ndKV-Cache-Greedy, which has aggressive caching with reduced lifespan, achieving\nhigher speed-ups with quadratic time complexity at the cost of some performance\ndegradation. dKV-Cache, in final, achieves from 2-10x speedup in inference,\nlargely narrowing the gap between ARs and DLMs. We evaluate our dKV-Cache on\nseveral benchmarks, delivering acceleration across general language\nunderstanding, mathematical, and code-generation benchmarks. Experiments\ndemonstrate that cache can also be used in DLMs, even in a training-free manner\nfrom current DLMs.",
+  "hf_url": "https://huggingface.co/papers/2505.15781",
+  "arxiv_url": "https://arxiv.org/abs/2505.15781",
+  "published_at": "2025-05-21T17:32:10.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/horseee/dkv-cache",
+  "org": null,
+  "tags": [
+    "Diffusion Language Models",
+    "KV-cache",
+    "non-autoregressive architecture",
+    "bidirectional attention",
+    "key-value states",
+    "token representation dynamics",
+    "dKV-Cache-Decode",
+    "dKV-Cache-Greedy",
+    "speedup",
+    "autoregressive models"
+  ],
+  "authors": [
+    "Xinyin Ma",
+    "Runpeng Yu",
+    "Gongfan Fang",
+    "Xinchao Wang"
+  ]
+}

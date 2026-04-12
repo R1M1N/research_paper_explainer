@@ -1,0 +1,30 @@
+{
+  "id": "2506.03643",
+  "title": "Images are Worth Variable Length of Representations",
+  "abstract": "Most existing vision encoders map images into a fixed-length sequence of\ntokens, overlooking the fact that different images contain varying amounts of\ninformation. For example, a visually complex image (e.g., a cluttered room)\ninherently carries more information and thus deserves more tokens than a simple\nimage (e.g., a blank wall). To address this inefficiency, we propose DOVE, a\ndynamic vision encoder that produces a variable number of visual tokens (i.e.,\ncontinuous representation vectors) to reconstruct each image. Our results show\nthat DOVE significantly reduces the average number of tokens while maintaining\nhigh reconstruction quality. In several linear probing and downstream\nmultimodal tasks, it outperforms existing autoencoder-based tokenization\nmethods when using far fewer tokens, capturing more expressive semantic\nfeatures compared to fixed-length encoding. We further extend DOVE with\nquery-conditioned tokenization. By guiding the model to focus on query-relevant\nregions, it achieves more efficient and targeted semantic extraction. Our code\nand checkpoints are available at https://dove-encoder.github.io/dove-encoder.",
+  "hf_url": "https://huggingface.co/papers/2506.03643",
+  "arxiv_url": "https://arxiv.org/abs/2506.03643",
+  "published_at": "2025-06-04T07:40:33.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "vision encoders",
+    "tokens",
+    "continuous representation vectors",
+    "dynamic vision encoder",
+    "reconstruction quality",
+    "linear probing",
+    "downstream multimodal tasks",
+    "autoencoder-based tokenization",
+    "query-conditioned tokenization",
+    "semantic extraction"
+  ],
+  "authors": [
+    "Lingjun Mao",
+    "Rodolfo Corona",
+    "Xin Liang",
+    "Wenhao Yan",
+    "Zineng Tang"
+  ]
+}

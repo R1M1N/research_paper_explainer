@@ -1,0 +1,26 @@
+{
+  "id": "2507.05163",
+  "title": "4DSloMo: 4D Reconstruction for High Speed Scene with Asynchronous\n  Capture",
+  "abstract": "Reconstructing fast-dynamic scenes from multi-view videos is crucial for\nhigh-speed motion analysis and realistic 4D reconstruction. However, the\nmajority of 4D capture systems are limited to frame rates below 30 FPS (frames\nper second), and a direct 4D reconstruction of high-speed motion from low FPS\ninput may lead to undesirable results. In this work, we propose a high-speed 4D\ncapturing system only using low FPS cameras, through novel capturing and\nprocessing modules. On the capturing side, we propose an asynchronous capture\nscheme that increases the effective frame rate by staggering the start times of\ncameras. By grouping cameras and leveraging a base frame rate of 25 FPS, our\nmethod achieves an equivalent frame rate of 100-200 FPS without requiring\nspecialized high-speed cameras. On processing side, we also propose a novel\ngenerative model to fix artifacts caused by 4D sparse-view reconstruction, as\nasynchrony reduces the number of viewpoints at each timestamp. Specifically, we\npropose to train a video-diffusion-based artifact-fix model for sparse 4D\nreconstruction, which refines missing details, maintains temporal consistency,\nand improves overall reconstruction quality. Experimental results demonstrate\nthat our method significantly enhances high-speed 4D reconstruction compared to\nsynchronous capture.",
+  "hf_url": "https://huggingface.co/papers/2507.05163",
+  "arxiv_url": "https://arxiv.org/abs/2507.05163",
+  "published_at": "2025-07-07T16:18:35.000Z",
+  "upvotes": 42,
+  "github_url": "https://github.com/OpenImagingLab/4DSloMo",
+  "org": null,
+  "tags": [
+    "asynchronous capture",
+    "video-diffusion-based artifact-fix model",
+    "sparse 4D reconstruction",
+    "temporal consistency"
+  ],
+  "authors": [
+    "Yutian Chen",
+    "Shi Guo",
+    "Tianshuo Yang",
+    "Lihe Ding",
+    "Xiuyuan Yu",
+    "Jinwei Gu",
+    "Tianfan Xue"
+  ]
+}

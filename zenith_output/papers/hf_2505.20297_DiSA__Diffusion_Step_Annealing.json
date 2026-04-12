@@ -1,0 +1,31 @@
+{
+  "id": "2505.20297",
+  "title": "DiSA: Diffusion Step Annealing in Autoregressive Image Generation",
+  "abstract": "An increasing number of autoregressive models, such as MAR, FlowAR, xAR, and\nHarmon adopt diffusion sampling to improve the quality of image generation.\nHowever, this strategy leads to low inference efficiency, because it usually\ntakes 50 to 100 steps for diffusion to sample a token. This paper explores how\nto effectively address this issue. Our key motivation is that as more tokens\nare generated during the autoregressive process, subsequent tokens follow more\nconstrained distributions and are easier to sample. To intuitively explain, if\na model has generated part of a dog, the remaining tokens must complete the dog\nand thus are more constrained. Empirical evidence supports our motivation: at\nlater generation stages, the next tokens can be well predicted by a multilayer\nperceptron, exhibit low variance, and follow closer-to-straight-line denoising\npaths from noise to tokens. Based on our finding, we introduce diffusion step\nannealing (DiSA), a training-free method which gradually uses fewer diffusion\nsteps as more tokens are generated, e.g., using 50 steps at the beginning and\ngradually decreasing to 5 steps at later stages. Because DiSA is derived from\nour finding specific to diffusion in autoregressive models, it is complementary\nto existing acceleration methods designed for diffusion alone. DiSA can be\nimplemented in only a few lines of code on existing models, and albeit simple,\nachieves 5-10times faster inference for MAR and Harmon and 1.4-2.5times\nfor FlowAR and xAR, while maintaining the generation quality.",
+  "hf_url": "https://huggingface.co/papers/2505.20297",
+  "arxiv_url": "https://arxiv.org/abs/2505.20297",
+  "published_at": "2025-05-26T17:59:57.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/qinyu-allen-zhao/disa",
+  "org": null,
+  "tags": [
+    "autoregressive models",
+    "MAR",
+    "FlowAR",
+    "xAR",
+    "Harmon",
+    "diffusion sampling",
+    "diffusion step annealing",
+    "DiSA",
+    "multilayer perceptron",
+    "denoising paths"
+  ],
+  "authors": [
+    "Qinyu Zhao",
+    "Jaskirat Singh",
+    "Ming Xu",
+    "Akshay Asthana",
+    "Stephen Gould",
+    "Liang Zheng"
+  ]
+}

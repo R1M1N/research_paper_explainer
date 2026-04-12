@@ -1,0 +1,40 @@
+{
+  "id": "2507.10524",
+  "title": "Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive\n  Token-Level Computation",
+  "abstract": "Scaling language models unlocks impressive capabilities, but the accompanying\ncomputational and memory demands make both training and deployment expensive.\nExisting efficiency efforts typically target either parameter sharing or\nadaptive computation, leaving open the question of how to attain both\nsimultaneously. We introduce Mixture-of-Recursions (MoR), a unified framework\nthat combines the two axes of efficiency inside a single Recursive Transformer.\nMoR reuses a shared stack of layers across recursion steps to achieve parameter\nefficiency, while lightweight routers enable adaptive token-level thinking by\ndynamically assigning different recursion depths to individual tokens. This\nallows MoR to focus quadratic attention computation only among tokens still\nactive at a given recursion depth, further improving memory access efficiency\nby selectively caching only their key-value pairs. Beyond these core\nmechanisms, we also propose a KV sharing variant that reuses KV pairs from the\nfirst recursion, specifically designed to decrease prefill latency and memory\nfootprint. Across model scales ranging from 135M to 1.7B parameters, MoR forms\na new Pareto frontier: at equal training FLOPs and smaller model sizes, it\nsignificantly lowers validation perplexity and improves few-shot accuracy,\nwhile delivering higher throughput compared with vanilla and existing recursive\nbaselines. These gains demonstrate that MoR is an effective path towards\nlarge-model quality without incurring large-model cost.",
+  "hf_url": "https://huggingface.co/papers/2507.10524",
+  "arxiv_url": "https://arxiv.org/abs/2507.10524",
+  "published_at": "2025-07-14T17:49:00.000Z",
+  "upvotes": 71,
+  "github_url": "https://github.com/raymin0223/mixture_of_recursions",
+  "org": null,
+  "tags": [
+    "Mixture-of-Recursions",
+    "MoR",
+    "Recursive Transformer",
+    "parameter efficiency",
+    "adaptive computation",
+    "lightweight routers",
+    "quadratic attention computation",
+    "key-value pairs",
+    "KV sharing",
+    "prefill latency",
+    "memory footprint",
+    "validation perplexity",
+    "few-shot accuracy",
+    "throughput"
+  ],
+  "authors": [
+    "Sangmin Bae",
+    "Yujin Kim",
+    "Reza Bayat",
+    "Sungnyun Kim",
+    "Jiyoun Ha",
+    "Tal Schuster",
+    "Adam Fisch",
+    "Hrayr Harutyunyan",
+    "Ziwei Ji",
+    "Aaron Courville",
+    "Se-Young Yun"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2502.06282",
+  "title": "Jakiro: Boosting Speculative Decoding with Decoupled Multi-Head via MoE",
+  "abstract": "Speculative decoding (SD) accelerates large language model inference by using\na smaller draft model to predict multiple tokens, which are then verified in\nparallel by the larger target model. However, the limited capacity of the draft\nmodel often necessitates tree-based sampling to improve prediction accuracy,\nwhere multiple candidates are generated at each step. We identify a key\nlimitation in this approach: the candidates at the same step are derived from\nthe same representation, limiting diversity and reducing overall effectiveness.\nTo address this, we propose Jakiro, leveraging Mixture of Experts (MoE), where\nindependent experts generate diverse predictions, effectively decoupling\ncorrelations among candidates. Furthermore, we introduce a hybrid inference\nstrategy, combining autoregressive decoding for initial tokens with parallel\ndecoding for subsequent stages, and enhance the latter with contrastive\nmechanism in features to improve accuracy. Our method significantly boosts\nprediction accuracy and achieves higher inference speedups. Extensive\nexperiments across diverse models validate the effectiveness and robustness of\nour approach, establishing a new SOTA in speculative decoding. Our codes are\navailable at https://github.com/haiduo/Jakiro.",
+  "hf_url": "https://huggingface.co/papers/2502.06282",
+  "arxiv_url": "https://arxiv.org/abs/2502.06282",
+  "published_at": "2025-02-10T09:24:06.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/haiduo/Jakiro",
+  "org": null,
+  "tags": [
+    "speculative decoding",
+    "draft model",
+    "target model",
+    "tree-based sampling",
+    "Mixture of Experts",
+    "independent experts",
+    "hybrid inference strategy",
+    "autoregressive decoding",
+    "parallel decoding",
+    "contrastive mechanism"
+  ],
+  "authors": [
+    "Haiduo Huang",
+    "Fuwei Yang",
+    "Zhenhua Liu",
+    "Yixing Xu",
+    "Jinze Li",
+    "Yang Liu",
+    "Xuanwu Yin",
+    "Dong Li",
+    "Pengju Ren",
+    "Emad Barsoum"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2602.09268",
+  "title": "Rethinking Global Text Conditioning in Diffusion Transformers",
+  "abstract": "Diffusion transformers typically incorporate textual information via attention layers and a modulation mechanism using a pooled text embedding. Nevertheless, recent approaches discard modulation-based text conditioning and rely exclusively on attention. In this paper, we address whether modulation-based text conditioning is necessary and whether it can provide any performance advantage. Our analysis shows that, in its conventional usage, the pooled embedding contributes little to overall performance, suggesting that attention alone is generally sufficient for faithfully propagating prompt information. However, we reveal that the pooled embedding can provide significant gains when used from a different perspective-serving as guidance and enabling controllable shifts toward more desirable properties. This approach is training-free, simple to implement, incurs negligible runtime overhead, and can be applied to various diffusion models, bringing improvements across diverse tasks, including text-to-image/video generation and image editing.",
+  "hf_url": "https://huggingface.co/papers/2602.09268",
+  "arxiv_url": "https://arxiv.org/abs/2602.09268",
+  "published_at": "2026-02-09T23:06:58.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/quickjkee/modulation-guidance",
+  "org": null,
+  "tags": [
+    "diffusion transformers",
+    "attention layers",
+    "modulation mechanism",
+    "pooled text embedding",
+    "text-to-image generation",
+    "image editing",
+    "controllable generation"
+  ],
+  "authors": [
+    "Nikita Starodubcev",
+    "Daniil Pakhomov",
+    "Zongze Wu",
+    "Ilya Drobyshevskiy",
+    "Yuchen Liu",
+    "Zhonghao Wang",
+    "Yuqian Zhou",
+    "Zhe Lin",
+    "Dmitry Baranchuk"
+  ]
+}

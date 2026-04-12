@@ -1,0 +1,28 @@
+{
+  "id": "2503.07677",
+  "title": "PLADIS: Pushing the Limits of Attention in Diffusion Models at Inference\n  Time by Leveraging Sparsity",
+  "abstract": "Diffusion models have shown impressive results in generating high-quality\nconditional samples using guidance techniques such as Classifier-Free Guidance\n(CFG). However, existing methods often require additional training or neural\nfunction evaluations (NFEs), making them incompatible with guidance-distilled\nmodels. Also, they rely on heuristic approaches that need identifying target\nlayers. In this work, we propose a novel and efficient method, termed PLADIS,\nwhich boosts pre-trained models (U-Net/Transformer) by leveraging sparse\nattention. Specifically, we extrapolate query-key correlations using softmax\nand its sparse counterpart in the cross-attention layer during inference,\nwithout requiring extra training or NFEs. By leveraging the noise robustness of\nsparse attention, our PLADIS unleashes the latent potential of text-to-image\ndiffusion models, enabling them to excel in areas where they once struggled\nwith newfound effectiveness. It integrates seamlessly with guidance techniques,\nincluding guidance-distilled models. Extensive experiments show notable\nimprovements in text alignment and human preference, offering a highly\nefficient and universally applicable solution.",
+  "hf_url": "https://huggingface.co/papers/2503.07677",
+  "arxiv_url": "https://arxiv.org/abs/2503.07677",
+  "published_at": "2025-03-10T07:23:19.000Z",
+  "upvotes": 86,
+  "github_url": "https://github.com/cubeyoung/PLADIS",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "Classifier-Free Guidance (CFG)",
+    "guidance-distilled models",
+    "neural function evaluations (NFEs)",
+    "PLADIS",
+    "U-Net",
+    "Transformer",
+    "sparse attention",
+    "softmax",
+    "cross-attention layer",
+    "text-to-image"
+  ],
+  "authors": [
+    "Kwanyoung Kim",
+    "Byeongsu Sim"
+  ]
+}

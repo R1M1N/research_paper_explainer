@@ -1,0 +1,37 @@
+{
+  "id": "2509.04406",
+  "title": "Few-step Flow for 3D Generation via Marginal-Data Transport Distillation",
+  "abstract": "Flow-based 3D generation models typically require dozens of sampling steps\nduring inference. Though few-step distillation methods, particularly\nConsistency Models (CMs), have achieved substantial advancements in\naccelerating 2D diffusion models, they remain under-explored for more complex\n3D generation tasks. In this study, we propose a novel framework, MDT-dist, for\nfew-step 3D flow distillation. Our approach is built upon a primary objective:\ndistilling the pretrained model to learn the Marginal-Data Transport. Directly\nlearning this objective needs to integrate the velocity fields, while this\nintegral is intractable to be implemented. Therefore, we propose two\noptimizable objectives, Velocity Matching (VM) and Velocity Distillation (VD),\nto equivalently convert the optimization target from the transport level to the\nvelocity and the distribution level respectively. Velocity Matching (VM) learns\nto stably match the velocity fields between the student and the teacher, but\ninevitably provides biased gradient estimates. Velocity Distillation (VD)\nfurther enhances the optimization process by leveraging the learned velocity\nfields to perform probability density distillation. When evaluated on the\npioneer 3D generation framework TRELLIS, our method reduces sampling steps of\neach flow transformer from 25 to 1 or 2, achieving 0.68s (1 step x 2) and 0.94s\n(2 steps x 2) latency with 9.0x and 6.5x speedup on A800, while preserving high\nvisual and geometric fidelity. Extensive experiments demonstrate that our\nmethod significantly outperforms existing CM distillation methods, and enables\nTRELLIS to achieve superior performance in few-step 3D generation.",
+  "hf_url": "https://huggingface.co/papers/2509.04406",
+  "arxiv_url": "https://arxiv.org/abs/2509.04406",
+  "published_at": "2025-09-04T17:24:31.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/Zanue/MDT-dist",
+  "org": null,
+  "tags": [
+    "flow-based 3D generation models",
+    "few-step distillation",
+    "Consistency Models",
+    "MDT-dist",
+    "Marginal-Data Transport",
+    "Velocity Matching",
+    "Velocity Distillation",
+    "TRELLIS",
+    "sampling steps",
+    "flow transformer",
+    "latency",
+    "speedup",
+    "visual fidelity",
+    "geometric fidelity"
+  ],
+  "authors": [
+    "Zanwei Zhou",
+    "Taoran Yi",
+    "Jiemin Fang",
+    "Chen Yang",
+    "Lingxi Xie",
+    "Xinggang Wang",
+    "Wei Shen",
+    "Qi Tian"
+  ]
+}

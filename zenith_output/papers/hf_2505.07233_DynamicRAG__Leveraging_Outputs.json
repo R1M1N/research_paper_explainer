@@ -1,0 +1,26 @@
+{
+  "id": "2505.07233",
+  "title": "DynamicRAG: Leveraging Outputs of Large Language Model as Feedback for\n  Dynamic Reranking in Retrieval-Augmented Generation",
+  "abstract": "Retrieval-augmented generation (RAG) systems combine large language models\n(LLMs) with external knowledge retrieval, making them highly effective for\nknowledge-intensive tasks. A crucial but often under-explored component of\nthese systems is the reranker, which refines retrieved documents to enhance\ngeneration quality and explainability. The challenge of selecting the optimal\nnumber of documents (k) remains unsolved: too few may omit critical\ninformation, while too many introduce noise and inefficiencies. Although recent\nstudies have explored LLM-based rerankers, they primarily leverage internal\nmodel knowledge and overlook the rich supervisory signals that LLMs can\nprovide, such as using response quality as feedback for optimizing reranking\ndecisions. In this paper, we propose DynamicRAG, a novel RAG framework where\nthe reranker dynamically adjusts both the order and number of retrieved\ndocuments based on the query. We model the reranker as an agent optimized\nthrough reinforcement learning (RL), using rewards derived from LLM output\nquality. Across seven knowledge-intensive datasets, DynamicRAG demonstrates\nsuperior performance, achieving state-of-the-art results. The model, data and\ncode are available at https://github.com/GasolSun36/DynamicRAG",
+  "hf_url": "https://huggingface.co/papers/2505.07233",
+  "arxiv_url": "https://arxiv.org/abs/2505.07233",
+  "published_at": "2025-05-12T05:19:01.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/GasolSun36/DynamicRAG",
+  "org": null,
+  "tags": [
+    "retrieval-augmented generation",
+    "LLMs",
+    "reranker",
+    "reinforcement learning",
+    "dynamic retrieval",
+    "document selection",
+    "LLM output quality"
+  ],
+  "authors": [
+    "Jiashuo Sun",
+    "Xianrui Zhong",
+    "Sizhe Zhou",
+    "Jiawei Han"
+  ]
+}

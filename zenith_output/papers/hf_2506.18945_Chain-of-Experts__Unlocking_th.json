@@ -1,0 +1,33 @@
+{
+  "id": "2506.18945",
+  "title": "Chain-of-Experts: Unlocking the Communication Power of\n  Mixture-of-Experts Models",
+  "abstract": "We propose Chain-of-Experts (CoE), a new Mixture-of-Experts (MoE)\narchitecture that introduces sequential expert communication within each layer.\nUnlike traditional MoE models, where experts operate independently in parallel,\nCoE processes tokens iteratively across a chain of experts inside a layer. To\nsupport dynamic expert selection across iterations, CoE employs a dedicated\nrouter at each iteration step within a layer. This design allows tokens to\nre-evaluate and select different experts during each iteration, rather than\nbeing statically assigned. As a result, CoE introduces a flexible routing\nmechanism that increases the diversity of expert combinations and enriches the\nmodel's representational capacity. CoE demonstrates improved performance under\nfixed compute: on math reasoning tasks, it reduces validation loss from 1.20 to\n1.12 compared to a standard MoE. Beyond performance, CoE offers a new scaling\naxis: depth through expert iteration, which complements conventional\nwidth/depth scaling. For example, using 2x iterations matches the performance\nof 3x expert selections (in width), while reducing memory usage by 17.6-42%\nrelative to other scaling strategies. Our analysis reveals that CoE's benefits\nstem from its iterative residual structure and enhanced expert specialization\nempowered by iterative routing, which together unlock more expressive\nrepresentations. Code is available at https://github.com/ZihanWang314/coe.",
+  "hf_url": "https://huggingface.co/papers/2506.18945",
+  "arxiv_url": "https://arxiv.org/abs/2506.18945",
+  "published_at": "2025-06-23T02:15:43.000Z",
+  "upvotes": 40,
+  "github_url": "https://github.com/ZihanWang314/coe",
+  "org": null,
+  "tags": [
+    "Chain-of-Experts",
+    "Mixture-of-Experts",
+    "sequential expert communication",
+    "dedicated router",
+    "expert iteration",
+    "iterative routing",
+    "iterative residual structure",
+    "expert specialization"
+  ],
+  "authors": [
+    "Zihan Wang",
+    "Rui Pan",
+    "Jiarui Yao",
+    "Robert Csordas",
+    "Linjie Li",
+    "Lu Yin",
+    "Jiajun Wu",
+    "Tong Zhang",
+    "Manling Li",
+    "Shiwei Liu"
+  ]
+}

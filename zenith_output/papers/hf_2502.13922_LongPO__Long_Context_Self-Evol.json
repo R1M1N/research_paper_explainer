@@ -1,0 +1,31 @@
+{
+  "id": "2502.13922",
+  "title": "LongPO: Long Context Self-Evolution of Large Language Models through\n  Short-to-Long Preference Optimization",
+  "abstract": "Large Language Models (LLMs) have demonstrated remarkable capabilities\nthrough pretraining and alignment. However, superior short-context LLMs may\nunderperform in long-context scenarios due to insufficient long-context\nalignment. This alignment process remains challenging due to the impracticality\nof human annotation for extended contexts and the difficulty in balancing\nshort- and long-context performance. To address these challenges, we introduce\nLongPO, that enables short-context LLMs to self-evolve to excel on long-context\ntasks by internally transferring short-context capabilities. LongPO harnesses\nLLMs to learn from self-generated short-to-long preference data, comprising\npaired responses generated for identical instructions with long-context inputs\nand their compressed short-context counterparts, respectively. This preference\nreveals capabilities and potentials of LLMs cultivated during short-context\nalignment that may be diminished in under-aligned long-context scenarios.\nAdditionally, LongPO incorporates a short-to-long KL constraint to mitigate\nshort-context performance decline during long-context alignment. When applied\nto Mistral-7B-Instruct-v0.2 from 128K to 512K context lengths, LongPO fully\nretains short-context performance and largely outperforms naive SFT and DPO in\nboth long- and short-context tasks. Specifically, \\ourMethod-trained models can\nachieve results on long-context benchmarks comparable to, or even surpassing,\nthose of superior LLMs (e.g., GPT-4-128K) that involve extensive long-context\nannotation and larger parameter scales.",
+  "hf_url": "https://huggingface.co/papers/2502.13922",
+  "arxiv_url": "https://arxiv.org/abs/2502.13922",
+  "published_at": "2025-02-19T17:59:03.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/DAMO-NLP-SG/LongPO",
+  "org": null,
+  "tags": [
+    "LongPO",
+    "LLMs",
+    "short-context",
+    "long-context",
+    "self-evolve",
+    "self-generated short-to-long preference data",
+    "KL constraint",
+    "SFT",
+    "DPO",
+    "context lengths",
+    "long-context benchmarks",
+    "GPT-4-128K"
+  ],
+  "authors": [
+    "Guanzheng Chen",
+    "Xin Li",
+    "Michael Qizhe Shieh",
+    "Lidong Bing"
+  ]
+}

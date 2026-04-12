@@ -1,0 +1,35 @@
+{
+  "id": "2508.21060",
+  "title": "Multi-View 3D Point Tracking",
+  "abstract": "We introduce the first data-driven multi-view 3D point tracker, designed to\ntrack arbitrary points in dynamic scenes using multiple camera views. Unlike\nexisting monocular trackers, which struggle with depth ambiguities and\nocclusion, or prior multi-camera methods that require over 20 cameras and\ntedious per-sequence optimization, our feed-forward model directly predicts 3D\ncorrespondences using a practical number of cameras (e.g., four), enabling\nrobust and accurate online tracking. Given known camera poses and either\nsensor-based or estimated multi-view depth, our tracker fuses multi-view\nfeatures into a unified point cloud and applies k-nearest-neighbors correlation\nalongside a transformer-based update to reliably estimate long-range 3D\ncorrespondences, even under occlusion. We train on 5K synthetic multi-view\nKubric sequences and evaluate on two real-world benchmarks: Panoptic Studio and\nDexYCB, achieving median trajectory errors of 3.1 cm and 2.0 cm, respectively.\nOur method generalizes well to diverse camera setups of 1-8 views with varying\nvantage points and video lengths of 24-150 frames. By releasing our tracker\nalongside training and evaluation datasets, we aim to set a new standard for\nmulti-view 3D tracking research and provide a practical tool for real-world\napplications. Project page available at https://ethz-vlg.github.io/mvtracker.",
+  "hf_url": "https://huggingface.co/papers/2508.21060",
+  "arxiv_url": "https://arxiv.org/abs/2508.21060",
+  "published_at": "2025-08-28T17:58:20.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/ethz-vlg/mvtracker",
+  "org": null,
+  "tags": [
+    "multi-view 3D point tracker",
+    "feed-forward model",
+    "transformer-based update",
+    "k-nearest-neighbors",
+    "multi-view features",
+    "unified point cloud",
+    "long-range 3D correspondences",
+    "Panoptic Studio",
+    "DexYCB",
+    "synthetic multi-view Kubric sequences"
+  ],
+  "authors": [
+    "Frano Raji\u010d",
+    "Haofei Xu",
+    "Marko Mihajlovic",
+    "Siyuan Li",
+    "Irem Demir",
+    "Emircan G\u00fcndo\u011fdu",
+    "Lei Ke",
+    "Sergey Prokudin",
+    "Marc Pollefeys",
+    "Siyu Tang"
+  ]
+}

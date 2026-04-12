@@ -1,0 +1,42 @@
+{
+  "id": "2509.24107",
+  "title": "Fathom-DeepResearch: Unlocking Long Horizon Information Retrieval and\n  Synthesis for SLMs",
+  "abstract": "Tool-integrated reasoning has emerged as a key focus for enabling agentic\napplications. Among these, DeepResearch Agents have gained significant\nattention for their strong performance on complex, open-ended\ninformation-seeking tasks. We introduce Fathom-DeepResearch, an agentic system\ncomposed of two specialized models. The first is Fathom-Search-4B, a DeepSearch\nmodel trained from Qwen3-4B and optimized for evidence-based investigation\nthrough live web search and targeted webpage querying. Its training combines\nthree advances: (i) DUETQA, a 5K-sample dataset generated via multi-agent\nself-play that enforces strict web-search dependence and heterogeneous source\ngrounding; (ii) RAPO, a zero-overhead extension of GRPO that stabilizes\nmulti-turn Reinforcement Learning with Verifiable Rewards through curriculum\npruning, reward-aware advantage scaling, and per-prompt replay buffers; and\n(iii) a steerable step-level reward that classifies each tool call by cognitive\nbehavior and marginal utility, enabling explicit control over search trajectory\nbreadth, depth, and horizon. These improvements enable reliable extension of\ntool-calling beyond 20 calls when warranted. The second is\nFathom-Synthesizer-4B, trained from Qwen3-4B, which converts multi-turn\nDeepSearch traces into structured, citation-dense DeepResearch Reports for\ncomprehensive synthesis. Evaluated on DeepSearch benchmarks (SimpleQA, FRAMES,\nWebWalker, Seal0, MuSiQue) and DeepResearch-Bench, the system achieves\nstate-of-the-art performance in the open-weights category while demonstrating\nstrong generalization to diverse reasoning tasks including HLE, AIME-25,\nGPQA-Diamond, and MedQA.",
+  "hf_url": "https://huggingface.co/papers/2509.24107",
+  "arxiv_url": "https://arxiv.org/abs/2509.24107",
+  "published_at": "2025-09-28T22:58:11.000Z",
+  "upvotes": 79,
+  "github_url": "https://github.com/FractalAIResearchLabs/Fathom-DeepResearch",
+  "org": "FractalAIResearch",
+  "tags": [
+    "DeepResearch Agents",
+    "Fathom-DeepResearch",
+    "Fathom-Search-4B",
+    "DeepSearch",
+    "Qwen3-4B",
+    "DUETQA",
+    "RAPO",
+    "GRPO",
+    "curriculum pruning",
+    "reward-aware advantage scaling",
+    "per-prompt replay buffers",
+    "steerable step-level reward",
+    "Fathom-Synthesizer-4B",
+    "DeepResearch Reports",
+    "SimpleQA",
+    "FRAMES",
+    "WebWalker",
+    "Seal0",
+    "MuSiQue",
+    "DeepResearch-Bench",
+    "HLE",
+    "AIME-25",
+    "GPQA-Diamond",
+    "MedQA"
+  ],
+  "authors": [
+    "Shreyas Singh",
+    "Kunal Singh",
+    "Pradeep Moturi"
+  ]
+}

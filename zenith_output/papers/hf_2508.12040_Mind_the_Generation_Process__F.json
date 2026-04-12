@@ -1,0 +1,33 @@
+{
+  "id": "2508.12040",
+  "title": "Mind the Generation Process: Fine-Grained Confidence Estimation During\n  LLM Generation",
+  "abstract": "While large language models (LLMs) have demonstrated remarkable performance\nacross diverse tasks, they fundamentally lack self-awareness and frequently\nexhibit overconfidence, assigning high confidence scores to incorrect\npredictions. Accurate confidence estimation is therefore critical for enhancing\nthe trustworthiness and reliability of LLM-generated outputs. However, existing\napproaches suffer from coarse-grained scoring mechanisms that fail to provide\nfine-grained, continuous confidence estimates throughout the generation\nprocess. To address these limitations, we introduce FineCE, a novel confidence\nestimation method that delivers accurate, fine-grained confidence scores during\ntext generation. Specifically, we first develop a comprehensive pipeline for\nconstructing training data that effectively captures the underlying\nprobabilistic distribution of LLM responses, and then train a model to predict\nconfidence scores for arbitrary text sequences in a supervised manner.\nFurthermore, we propose a Backward Confidence Integration (BCI) strategy that\nleverages information from the subsequent text to enhance confidence estimation\nfor the current sequence during inference. We also introduce three strategies\nfor identifying optimal positions to perform confidence estimation within the\ngeneration process. Extensive experiments on multiple benchmark datasets\ndemonstrate that FineCE consistently outperforms existing classical confidence\nestimation methods. Our code and all baselines used in the paper are available\non GitHub.",
+  "hf_url": "https://huggingface.co/papers/2508.12040",
+  "arxiv_url": "https://arxiv.org/abs/2508.12040",
+  "published_at": "2025-08-16T13:29:35.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/JinyiHan99/FineCE",
+  "org": null,
+  "tags": [
+    "large language models",
+    "confidence estimation",
+    "FineCE",
+    "probabilistic distribution",
+    "supervised learning",
+    "Backward Confidence Integration",
+    "BCI"
+  ],
+  "authors": [
+    "Jinyi Han",
+    "Tingyun Li",
+    "Shisong Chen",
+    "Jie Shi",
+    "Xinyi Wang",
+    "Guanglei Yue",
+    "Jiaqing Liang",
+    "Xin Lin",
+    "Liqian Wen",
+    "Zulong Chen",
+    "Yanghua Xiao"
+  ]
+}

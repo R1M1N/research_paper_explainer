@@ -1,0 +1,31 @@
+{
+  "id": "2502.15499",
+  "title": "Scale-Distribution Decoupling: Enabling Stable and Effective Training of\n  Large Language Models",
+  "abstract": "Training stability is a persistent challenge in the pre-training of large\nlanguage models (LLMs), particularly for architectures such as Post-Norm\nTransformers, which are prone to gradient explosion and dissipation. In this\npaper, we propose Scale-Distribution Decoupling (SDD), a novel approach that\nstabilizes training by explicitly decoupling the scale and distribution of the\nweight matrix in fully-connected layers. SDD applies a normalization mechanism\nto regulate activations and a learnable scaling vector to maintain\nwell-conditioned gradients, effectively preventing gradient explosion\nand dissipation. This separation improves optimization efficiency,\nparticularly in deep networks, by ensuring stable gradient propagation.\nExperimental results demonstrate that our method stabilizes training across\nvarious LLM architectures and outperforms existing techniques in different\nnormalization configurations. Furthermore, the proposed method is lightweight\nand compatible with existing frameworks, making it a practical solution for\nstabilizing LLM training. Code is available at https://github.com/kaihemo/SDD.",
+  "hf_url": "https://huggingface.co/papers/2502.15499",
+  "arxiv_url": "https://arxiv.org/abs/2502.15499",
+  "published_at": "2025-02-21T14:49:34.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/kaihemo/SDD",
+  "org": null,
+  "tags": [
+    "Training stability",
+    "Post-Norm Transformers",
+    "Scale-Distribution Decoupling",
+    "gradient explosion",
+    "gradient dissipation",
+    "normalization",
+    "scaling vector",
+    "well-conditioned gradients",
+    "deep networks",
+    "optimization efficiency"
+  ],
+  "authors": [
+    "Ya Wang",
+    "Zhijian Zhuo",
+    "Yutao Zeng",
+    "Xun Zhou",
+    "Jian Yang",
+    "Xiaoqing Li"
+  ]
+}

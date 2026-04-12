@@ -1,0 +1,39 @@
+{
+  "id": "2512.06032",
+  "title": "The SAM2-to-SAM3 Gap in the Segment Anything Model Family: Why Prompt-Based Expertise Fails in Concept-Driven Image Segmentation",
+  "abstract": "This paper investigates the fundamental discontinuity between the latest two Segment Anything Models: SAM2 and SAM3. We explain why the expertise in prompt-based segmentation of SAM2 does not transfer to the multimodal concept-driven paradigm of SAM3. SAM2 operates through spatial prompts points, boxes, and masks yielding purely geometric and temporal segmentation. In contrast, SAM3 introduces a unified vision-language architecture capable of open-vocabulary reasoning, semantic grounding, contrastive alignment, and exemplar-based concept understanding. We structure this analysis through five core components: (1) a Conceptual Break Between Prompt-Based and Concept-Based Segmentation, contrasting spatial prompt semantics of SAM2 with multimodal fusion and text-conditioned mask generation of SAM3; (2) Architectural Divergence, detailing pure vision-temporal design of SAM2 versus integration of vision-language encoders, geometry and exemplar encoders, fusion modules, DETR-style decoders, object queries, and ambiguity-handling via Mixture-of-Experts in SAM3; (3) Dataset and Annotation Differences, contrasting SA-V video masks with multimodal concept-annotated corpora of SAM3; (4) Training and Hyperparameter Distinctions, showing why SAM2 optimization knowledge does not apply to SAM3; and (5) Evaluation, Metrics, and Failure Modes, outlining the transition from geometric IoU metrics to semantic, open-vocabulary evaluation. Together, these analyses establish SAM3 as a new class of segmentation foundation model and chart future directions for the emerging concept-driven segmentation era.",
+  "hf_url": "https://huggingface.co/papers/2512.06032",
+  "arxiv_url": "https://arxiv.org/abs/2512.06032",
+  "published_at": "2025-12-04T16:27:18.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/Applied-AI-Research-Lab/The-SAM2-to-SAM3-Gap-in-the-Segment-Anything-Model-Family",
+  "org": "cornell",
+  "tags": [
+    "prompt-based segmentation",
+    "multimodal concept-driven paradigm",
+    "spatial prompts",
+    "boxes",
+    "masks",
+    "unified vision-language architecture",
+    "open-vocabulary reasoning",
+    "semantic grounding",
+    "contrastive alignment",
+    "exemplar-based concept understanding",
+    "vision-language encoders",
+    "geometry and exemplar encoders",
+    "fusion modules",
+    "DETR-style decoders",
+    "object queries",
+    "Mixture-of-Experts",
+    "SA-V video masks",
+    "multimodal concept-annotated corpora",
+    "geometric IoU metrics",
+    "semantic",
+    "open-vocabulary evaluation"
+  ],
+  "authors": [
+    "Ranjan Sapkota",
+    "Konstantinos I. Roumeliotis",
+    "Manoj Karkee"
+  ]
+}

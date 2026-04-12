@@ -1,0 +1,27 @@
+{
+  "id": "2503.01840",
+  "title": "EAGLE-3: Scaling up Inference Acceleration of Large Language Models via\n  Training-Time Test",
+  "abstract": "The sequential nature of modern LLMs makes them expensive and slow, and\nspeculative sampling has proven to be an effective solution to this problem.\nMethods like EAGLE perform autoregression at the feature level, reusing\ntop-layer features from the target model to achieve better results than vanilla\nspeculative sampling. A growing trend in the LLM community is scaling up\ntraining data to improve model intelligence without increasing inference costs.\nHowever, we observe that scaling up data provides limited improvements for\nEAGLE. We identify that this limitation arises from EAGLE's feature prediction\nconstraints. In this paper, we introduce EAGLE-3, which abandons feature\nprediction in favor of direct token prediction and replaces reliance on\ntop-layer features with multi-layer feature fusion via a technique named\ntraining-time test. These improvements significantly enhance performance and\nenable the draft model to fully benefit from scaling up training data. Our\nexperiments include both chat models and reasoning models, evaluated on five\ntasks. The results show that EAGLE-3 achieves a speedup ratio up to 6.5x, with\nabout 1.4x improvement over EAGLE-2. The code is available at\nhttps://github.com/SafeAILab/EAGLE.",
+  "hf_url": "https://huggingface.co/papers/2503.01840",
+  "arxiv_url": "https://arxiv.org/abs/2503.01840",
+  "published_at": "2025-03-03T18:59:04.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/safeailab/eagle",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "speculative sampling",
+    "EAGLE",
+    "feature level",
+    "top-layer features",
+    "multi-layer feature fusion",
+    "training-time test",
+    "token prediction"
+  ],
+  "authors": [
+    "Yuhui Li",
+    "Fangyun Wei",
+    "Chao Zhang",
+    "Hongyang Zhang"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2506.20911",
+  "title": "FaSTA^*: Fast-Slow Toolpath Agent with Subroutine Mining for Efficient\n  Multi-turn Image Editing",
+  "abstract": "We develop a cost-efficient neurosymbolic agent to address challenging\nmulti-turn image editing tasks such as \"Detect the bench in the image while\nrecoloring it to pink. Also, remove the cat for a clearer view and recolor the\nwall to yellow.'' It combines the fast, high-level subtask planning by large\nlanguage models (LLMs) with the slow, accurate, tool-use, and local A^*\nsearch per subtask to find a cost-efficient toolpath -- a sequence of calls to\nAI tools. To save the cost of A^* on similar subtasks, we perform inductive\nreasoning on previously successful toolpaths via LLMs to continuously\nextract/refine frequently used subroutines and reuse them as new tools for\nfuture tasks in an adaptive fast-slow planning, where the higher-level\nsubroutines are explored first, and only when they fail, the low-level A^*\nsearch is activated. The reusable symbolic subroutines considerably save\nexploration cost on the same types of subtasks applied to similar images,\nyielding a human-like fast-slow toolpath agent \"FaSTA^*'': fast subtask\nplanning followed by rule-based subroutine selection per subtask is attempted\nby LLMs at first, which is expected to cover most tasks, while slow A^*\nsearch is only triggered for novel and challenging subtasks. By comparing with\nrecent image editing approaches, we demonstrate FaSTA^* is significantly more\ncomputationally efficient while remaining competitive with the state-of-the-art\nbaseline in terms of success rate.",
+  "hf_url": "https://huggingface.co/papers/2506.20911",
+  "arxiv_url": "https://arxiv.org/abs/2506.20911",
+  "published_at": "2025-06-26T00:33:43.000Z",
+  "upvotes": 41,
+  "github_url": "https://github.com/tianyi-lab/FaSTAR",
+  "org": null,
+  "tags": [
+    "neurosymbolic agent",
+    "LLM",
+    "A$^*$ search",
+    "subtask planning",
+    "toolpath",
+    "inductive reasoning",
+    "symbolic subroutines",
+    "adaptive fast-slow planning"
+  ],
+  "authors": [
+    "Advait Gupta",
+    "Rishie Raj",
+    "Dang Nguyen",
+    "Tianyi Zhou"
+  ]
+}

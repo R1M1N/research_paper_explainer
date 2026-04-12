@@ -1,0 +1,43 @@
+{
+  "id": "2508.03686",
+  "title": "CompassVerifier: A Unified and Robust Verifier for LLMs Evaluation and\n  Outcome Reward",
+  "abstract": "Answer verification is crucial not only for evaluating large language models\n(LLMs) by matching their unstructured outputs against standard answers, but\nalso serves as the reward model to guide LLM optimization. Most evaluation\nframeworks rely on regularized matching or employ general LLMs for answer\nverification, which demands extensive, repetitive customization for regex rules\nor evaluation prompts. Two fundamental limitations persist in current\nmethodologies: 1) the absence of comprehensive benchmarks that systematically\nevaluate verification capabilities across different LLMs; and 2) the nascent\nstage of verifier development, where existing approaches lack both the\nrobustness to handle complex edge cases and the generalizability across\ndifferent domains. In this work, we develop CompassVerifier, an accurate and\nrobust lightweight verifier model for evaluation and outcome reward. It\ndemonstrates multi-domain competency spanning math, knowledge, and diverse\nreasoning tasks, with the capability to process various answer types, including\nmulti-subproblems, formulas, and sequence answers, while effectively\nidentifying abnormal/invalid responses. We introduce VerifierBench benchmark\ncomprising model outputs collected from multiple data sources, augmented\nthrough manual analysis of metaerror patterns to enhance CompassVerifier. We\nanticipate that CompassVerifier and VerifierBench will facilitate answer\nverification, evaluation protocols, and reinforcement learning research. Code\nand dataset are available at https://github.com/open-compass/CompassVerifier.",
+  "hf_url": "https://huggingface.co/papers/2508.03686",
+  "arxiv_url": "https://arxiv.org/abs/2508.03686",
+  "published_at": "2025-08-05T17:55:24.000Z",
+  "upvotes": 39,
+  "github_url": "https://github.com/open-compass/CompassVerifier",
+  "org": "opencompass",
+  "tags": [
+    "LLMs",
+    "answer verification",
+    "reward model",
+    "evaluation frameworks",
+    "regex rules",
+    "evaluation prompts",
+    "benchmarks",
+    "verifier development",
+    "multi-domain competency",
+    "math",
+    "knowledge",
+    "reasoning tasks",
+    "multi-subproblems",
+    "formulas",
+    "sequence answers",
+    "abnormal/invalid responses",
+    "VerifierBench"
+  ],
+  "authors": [
+    "Shudong Liu",
+    "Hongwei Liu",
+    "Junnan Liu",
+    "Linchen Xiao",
+    "Songyang Gao",
+    "Chengqi Lyu",
+    "Yuzhe Gu",
+    "Wenwei Zhang",
+    "Derek F. Wong",
+    "Songyang Zhang",
+    "Kai Chen"
+  ]
+}

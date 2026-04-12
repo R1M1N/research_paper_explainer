@@ -1,0 +1,26 @@
+{
+  "id": "2510.16136",
+  "title": "GuideFlow3D: Optimization-Guided Rectified Flow For Appearance Transfer",
+  "abstract": "Transferring appearance to 3D assets using different representations of the\nappearance object - such as images or text - has garnered interest due to its\nwide range of applications in industries like gaming, augmented reality, and\ndigital content creation. However, state-of-the-art methods still fail when the\ngeometry between the input and appearance objects is significantly different. A\nstraightforward approach is to directly apply a 3D generative model, but we\nshow that this ultimately fails to produce appealing results. Instead, we\npropose a principled approach inspired by universal guidance. Given a\npretrained rectified flow model conditioned on image or text, our training-free\nmethod interacts with the sampling process by periodically adding guidance.\nThis guidance can be modeled as a differentiable loss function, and we\nexperiment with two different types of guidance including part-aware losses for\nappearance and self-similarity. Our experiments show that our approach\nsuccessfully transfers texture and geometric details to the input 3D asset,\noutperforming baselines both qualitatively and quantitatively. We also show\nthat traditional metrics are not suitable for evaluating the task due to their\ninability of focusing on local details and comparing dissimilar inputs, in\nabsence of ground truth data. We thus evaluate appearance transfer quality with\na GPT-based system objectively ranking outputs, ensuring robust and human-like\nassessment, as further confirmed by our user study. Beyond showcased scenarios,\nour method is general and could be extended to different types of diffusion\nmodels and guidance functions.",
+  "hf_url": "https://huggingface.co/papers/2510.16136",
+  "arxiv_url": "https://arxiv.org/abs/2510.16136",
+  "published_at": "2025-10-17T18:22:04.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/GradientSpaces/GuideFlow3D",
+  "org": "gradient-spaces",
+  "tags": [
+    "rectified flow model",
+    "guidance",
+    "differentiable loss function",
+    "part-aware losses",
+    "self-similarity",
+    "GPT-based system",
+    "diffusion models"
+  ],
+  "authors": [
+    "Sayan Deb Sarkar",
+    "Sinisa Stekovic",
+    "Vincent Lepetit",
+    "Iro Armeni"
+  ]
+}

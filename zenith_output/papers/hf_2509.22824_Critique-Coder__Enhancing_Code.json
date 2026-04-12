@@ -1,0 +1,28 @@
+{
+  "id": "2509.22824",
+  "title": "Critique-Coder: Enhancing Coder Models by Critique Reinforcement\n  Learning",
+  "abstract": "Reinforcement Learning (RL) has emerged as a popular training paradigm,\nparticularly when paired with reasoning models. While effective, it primarily\nfocuses on generating responses and lacks mechanisms to explicitly foster\ncritique or reflection. Several recent studies, like Critique-Fine-Tuning (CFT)\nand Critique-Guided-Distillation (CGD) have shown the benefits of explicitly\nteaching LLMs how to critique. Motivated by them, we propose Critique\nReinforcement Learning (CRL), where the model is tasked with generating a\ncritique for a given (question, solution) pair. The reward is determined solely\nby whether the final judgment label c in {True, False}\nof the generated critique aligns with the ground-truth judgment c^*. Building\non this point, we introduce Critique-Coder, which is trained on a\nhybrid of RL and CRL by substituting 20\\% of the standard RL data with CRL\ndata. We fine-tune multiple models (Critique-Coder) and evaluate them\non different benchmarks to show their advantages over RL-only models. We show\nthat Critique-Coder consistently outperforms RL-only baselines on all\nthe evaluated benchmarks. Notably, our Critique-Coder-8B can reach\nover 60\\% on LiveCodeBench (v5), outperforming other reasoning models like\nDeepCoder-14B and GPT-o1. Beyond code generation, Critique-Coder also\ndemonstrates enhanced general reasoning abilities, as evidenced by its better\nperformance on logic reasoning tasks from the BBEH dataset. This indicates that\nthe application of CRL on coding datasets enhances general reasoning and\ncritique abilities, which are transferable across a broad range of tasks.\nHence, we believe that CRL works as a great complement to standard RL for LLM\nreasoning.",
+  "hf_url": "https://huggingface.co/papers/2509.22824",
+  "arxiv_url": "https://arxiv.org/abs/2509.22824",
+  "published_at": "2025-09-26T18:30:49.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/TIGER-AI-Lab/Critique-Coder",
+  "org": "TIGER-Lab",
+  "tags": [
+    "Reinforcement Learning (RL)",
+    "Critique-Fine-Tuning (CFT)",
+    "Critique-Guided-Distillation (CGD)",
+    "Critique Reinforcement Learning (CRL)",
+    "Critique-Coder",
+    "LiveCodeBench",
+    "DeepCoder-14B",
+    "GPT-o1",
+    "BBEH dataset"
+  ],
+  "authors": [
+    "Chi Ruan",
+    "Dongfu Jiang",
+    "Yubo Wang",
+    "Wenhu Chen"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2503.17069",
+  "title": "PVChat: Personalized Video Chat with One-Shot Learning",
+  "abstract": "Video large language models (ViLLMs) excel in general video understanding,\ne.g., recognizing activities like talking and eating, but struggle with\nidentity-aware comprehension, such as \"Wilson is receiving chemotherapy\" or\n\"Tom is discussing with Sarah\", limiting their applicability in smart\nhealthcare and smart home environments. To address this limitation, we propose\na one-shot learning framework PVChat, the first personalized ViLLM that enables\nsubject-aware question answering (QA) from a single video for each subject. Our\napproach optimizes a Mixture-of-Heads (MoH) enhanced ViLLM on a synthetically\naugmented video-QA dataset, leveraging a progressive image-to-video learning\nstrategy. Specifically, we introduce an automated augmentation pipeline that\nsynthesizes identity-preserving positive samples and retrieves hard negatives\nfrom existing video corpora, generating a diverse training dataset with four QA\ntypes: existence, appearance, action, and location inquiries. To enhance\nsubject-specific learning, we propose a ReLU Routing MoH attention mechanism,\nalongside two novel objectives: (1) Smooth Proximity Regularization for\nprogressive learning through exponential distance scaling and (2) Head\nActivation Enhancement for balanced attention routing. Finally, we adopt a\ntwo-stage training strategy, transitioning from image pre-training to video\nfine-tuning, enabling a gradual learning process from static attributes to\ndynamic representations. We evaluate PVChat on diverse datasets covering\nmedical scenarios, TV series, anime, and real-world footage, demonstrating its\nsuperiority in personalized feature understanding after learning from a single\nvideo, compared to state-of-the-art ViLLMs.",
+  "hf_url": "https://huggingface.co/papers/2503.17069",
+  "arxiv_url": "https://arxiv.org/abs/2503.17069",
+  "published_at": "2025-03-21T11:50:06.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Mixture-of-Heads",
+    "ReLU Routing MoH attention mechanism",
+    "Smooth Proximity Regularization",
+    "Head Activation Enhancement",
+    "progressive image-to-video learning",
+    "identity-preserving positive samples",
+    "hard negatives",
+    "existence",
+    "appearance",
+    "action",
+    "location inquiries",
+    "personalized ViLLM",
+    "one-shot learning framework"
+  ],
+  "authors": [
+    "Yufei Shi",
+    "Weilong Yan",
+    "Gang Xu",
+    "Yumeng Li",
+    "Yuchen Li",
+    "Zhenxi Li",
+    "Fei Richard Yu",
+    "Ming Li",
+    "Si Yong Yeo"
+  ]
+}

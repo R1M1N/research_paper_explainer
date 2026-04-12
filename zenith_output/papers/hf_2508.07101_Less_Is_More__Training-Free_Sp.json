@@ -1,0 +1,29 @@
+{
+  "id": "2508.07101",
+  "title": "Less Is More: Training-Free Sparse Attention with Global Locality for\n  Efficient Reasoning",
+  "abstract": "Large reasoning models achieve strong performance through test-time scaling\nbut incur substantial computational overhead, particularly from excessive token\ngeneration when processing short input prompts. While sparse attention\nmechanisms can reduce latency and memory usage, existing approaches suffer from\nsignificant accuracy degradation due to accumulated errors during\nlong-generation reasoning. These methods generally require either high token\nretention rates or expensive retraining. We introduce LessIsMore, a\ntraining-free sparse attention mechanism for reasoning tasks, which leverages\nglobal attention patterns rather than relying on traditional head-specific\nlocal optimizations. LessIsMore aggregates token selections from local\nattention heads with recent contextual information, enabling unified cross-head\ntoken ranking for future decoding layers. This unified selection improves\ngeneralization and efficiency by avoiding the need to maintain separate token\nsubsets per head. Evaluation across diverse reasoning tasks and benchmarks\nshows that LessIsMore preserves -- and in some cases improves -- accuracy while\nachieving a 1.1times average decoding speed-up compared to full attention.\nMoreover, LessIsMore attends to 2times fewer tokens without accuracy loss,\nachieving a 1.13times end-to-end speed-up compared to existing sparse\nattention methods.",
+  "hf_url": "https://huggingface.co/papers/2508.07101",
+  "arxiv_url": "https://arxiv.org/abs/2508.07101",
+  "published_at": "2025-08-09T21:10:33.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/DerrickYLJ/LessIsMore",
+  "org": null,
+  "tags": [
+    "sparse attention mechanisms",
+    "global attention patterns",
+    "local attention heads",
+    "token ranking",
+    "decoding speed-up",
+    "end-to-end speed-up"
+  ],
+  "authors": [
+    "Lijie Yang",
+    "Zhihao Zhang",
+    "Arti Jain",
+    "Shijie Cao",
+    "Baihong Yuan",
+    "Yiwei Chen",
+    "Zhihao Jia",
+    "Ravi Netravali"
+  ]
+}

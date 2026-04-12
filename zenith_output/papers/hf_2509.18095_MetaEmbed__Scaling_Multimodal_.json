@@ -1,0 +1,28 @@
+{
+  "id": "2509.18095",
+  "title": "MetaEmbed: Scaling Multimodal Retrieval at Test-Time with Flexible Late\n  Interaction",
+  "abstract": "Universal multimodal embedding models have achieved great success in\ncapturing semantic relevance between queries and candidates. However, current\nmethods either condense queries and candidates into a single vector,\npotentially limiting the expressiveness for fine-grained information, or\nproduce too many vectors that are prohibitively expensive for multi-vector\nretrieval. In this work, we introduce MetaEmbed, a new framework for multimodal\nretrieval that rethinks how multimodal embeddings are constructed and\ninteracted with at scale. During training, a fixed number of learnable Meta\nTokens are appended to the input sequence. At test-time, their last-layer\ncontextualized representations serve as compact yet expressive multi-vector\nembeddings. Through the proposed Matryoshka Multi-Vector Retrieval training,\nMetaEmbed learns to organize information by granularity across multiple\nvectors. As a result, we enable test-time scaling in multimodal retrieval,\nwhere users can balance retrieval quality against efficiency demands by\nselecting the number of tokens used for indexing and retrieval interactions.\nExtensive evaluations on the Massive Multimodal Embedding Benchmark (MMEB) and\nthe Visual Document Retrieval Benchmark (ViDoRe) confirm that MetaEmbed\nachieves state-of-the-art retrieval performance while scaling robustly to\nmodels with 32B parameters.",
+  "hf_url": "https://huggingface.co/papers/2509.18095",
+  "arxiv_url": "https://arxiv.org/abs/2509.18095",
+  "published_at": "2025-09-22T17:59:42.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "MetaEmbed",
+    "Meta Tokens",
+    "multimodal embeddings",
+    "Matryoshka Multi-Vector Retrieval",
+    "Massive Multimodal Embedding Benchmark",
+    "Visual Document Retrieval Benchmark"
+  ],
+  "authors": [
+    "Zilin Xiao",
+    "Qi Ma",
+    "Mengting Gu",
+    "Chun-cheng Jason Chen",
+    "Xintao Chen",
+    "Vicente Ordonez",
+    "Vijai Mohan"
+  ]
+}

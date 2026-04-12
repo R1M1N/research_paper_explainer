@@ -1,0 +1,29 @@
+{
+  "id": "2503.13834",
+  "title": "See-Saw Modality Balance: See Gradient, and Sew Impaired Vision-Language\n  Balance to Mitigate Dominant Modality Bias",
+  "abstract": "Vision-language (VL) models have demonstrated strong performance across\nvarious tasks. However, these models often rely on a specific modality for\npredictions, leading to \"dominant modality bias.'' This bias significantly\nhurts performance, especially when one modality is impaired. In this study, we\nanalyze model behavior under dominant modality bias and theoretically show that\nunaligned gradients or differences in gradient magnitudes prevent balanced\nconvergence of the loss. Based on these findings, we propose a novel framework,\nBalGrad to mitigate dominant modality bias. Our approach includes\ninter-modality gradient reweighting, adjusting the gradient of KL divergence\nbased on each modality's contribution, and inter-task gradient projection to\nalign task directions in a non-conflicting manner. Experiments on UPMC\nFood-101, Hateful Memes, and MM-IMDb datasets confirm that BalGrad effectively\nalleviates over-reliance on specific modalities when making predictions.",
+  "hf_url": "https://huggingface.co/papers/2503.13834",
+  "arxiv_url": "https://arxiv.org/abs/2503.13834",
+  "published_at": "2025-03-18T02:17:41.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "modality bias",
+    "unaligned gradients",
+    "gradient magnitudes",
+    "inter-modality gradient reweighting",
+    "KL divergence",
+    "inter-task gradient projection",
+    "UPMC Food-101",
+    "Hateful Memes",
+    "MM-IMDb"
+  ],
+  "authors": [
+    "JuneHyoung Kwon",
+    "MiHyeon Kim",
+    "Eunju Lee",
+    "Juhwan Choi",
+    "YoungBin Kim"
+  ]
+}

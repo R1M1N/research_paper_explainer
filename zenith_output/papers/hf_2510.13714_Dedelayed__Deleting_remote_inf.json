@@ -1,0 +1,33 @@
+{
+  "id": "2510.13714",
+  "title": "Dedelayed: Deleting remote inference delay via on-device correction",
+  "abstract": "Remote inference allows lightweight devices to leverage powerful cloud\nmodels. However, communication network latency makes predictions stale and\nunsuitable for real-time tasks. To address this, we introduce Dedelayed, a\ndelay-corrective method that mitigates arbitrary remote inference delays,\nallowing the local device to produce low-latency outputs in real time. Our\nmethod employs a lightweight local model that processes the current frame and\nfuses in features that a heavyweight remote model computes from past frames. On\nvideo from the BDD100K driving dataset, Dedelayed improves semantic\nsegmentation accuracy over the stronger of the local-only and remote-only\nbaselines across all realistic communication network delays beyond 33 ms.\nWithout incurring additional delay, it improves accuracy by 6.4 mIoU compared\nto fully local inference and 9.8 mIoU compared to remote inference, for a\nround-trip delay of 100 ms. The advantage grows under longer delays and\nhigher-motion scenes, as delay-mitigated split inference sustains accuracy more\neffectively, providing clear advantages for real-time tasks that must remain\naligned with the current world state.",
+  "hf_url": "https://huggingface.co/papers/2510.13714",
+  "arxiv_url": "https://arxiv.org/abs/2510.13714",
+  "published_at": "2025-10-15T16:13:44.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "remote inference",
+    "lightweight devices",
+    "cloud models",
+    "communication network latency",
+    "delay-corrective method",
+    "local model",
+    "remote model",
+    "BDD100K driving dataset",
+    "semantic segmentation accuracy",
+    "mIoU",
+    "round-trip delay",
+    "high-motion scenes",
+    "split inference"
+  ],
+  "authors": [
+    "Dan Jacobellis",
+    "Mateen Ulhaq",
+    "Fabien Racap\u00e9",
+    "Hyomin Choi",
+    "Neeraja J. Yadwadkar"
+  ]
+}

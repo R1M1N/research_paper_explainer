@@ -1,0 +1,28 @@
+{
+  "id": "2602.05258",
+  "title": "CoPE: Clipped RoPE as A Scalable Free Lunch for Long Context LLMs",
+  "abstract": "Rotary Positional Embedding (RoPE) is a key component of context scaling in Large Language Models (LLMs). While various methods have been proposed to adapt RoPE to longer contexts, their guiding principles generally fall into two categories: (1) out-of-distribution (OOD) mitigation, which scales RoPE frequencies to accommodate unseen positions, and (2) Semantic Modeling, which posits that the attention scores computed with RoPE should always prioritize semantically similar tokens. In this work, we unify these seemingly distinct objectives through a minimalist intervention, namely CoPE: soft clipping lowfrequency components of RoPE. CoPE not only eliminates OOD outliers and refines semantic signals, but also prevents spectral leakage caused by hard clipping. Extensive experiments demonstrate that simply applying our soft clipping strategy to RoPE yields significant performance gains that scale up to 256k context length, validating our theoretical analysis and establishing CoPE as a new state-of-the-art for length generalization. Our code, data, and models are available at https://github.com/hrlics/CoPE.",
+  "hf_url": "https://huggingface.co/papers/2602.05258",
+  "arxiv_url": "https://arxiv.org/abs/2602.05258",
+  "published_at": "2026-02-05T03:31:14.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/hrlics/CoPE",
+  "org": "CarnegieMellonU",
+  "tags": [
+    "Rotary Positional Embedding",
+    "context scaling",
+    "Large Language Models",
+    "out-of-distribution mitigation",
+    "Semantic Modeling",
+    "attention scores",
+    "spectral leakage",
+    "soft clipping",
+    "length generalization"
+  ],
+  "authors": [
+    "Haoran Li",
+    "Sucheng Ren",
+    "Alan Yuille",
+    "Feng Wang"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2510.21800",
+  "title": "MARS-M: When Variance Reduction Meets Matrices",
+  "abstract": "Matrix-based preconditioned optimizers, such as Muon, have recently been\nshown to be more efficient than scalar-based optimizers for training\nlarge-scale neural networks, including large language models (LLMs). On the\nother hand, recent benchmarks on optimizers for LLM pre-training have\ndemonstrated that variance-reduction techniques such as MARS can achieve\nsubstantial speedups over standard optimizers that do not employ variance\nreduction. In this paper, to achieve the best of both worlds, we introduce\nMARS-M, a new optimizer that integrates the variance reduction technique in\nMARS with Muon. Under standard regularity conditions, we prove that Muon-M\nconverges to a first-order stationary point at a rate of\nmathcal{O}(T^{-1/3}), which improves upon\nmathcal{O}(T^{-1/4}) rate attained by Muon. Our empirical results on\nlanguage modeling and computer vision tasks demonstrate that MARS-M\nconsistently yields lower losses and improved performance across various\ndownstream benchmarks. The implementation of MARS-M is available at\nhttps://github.com/AGI-Arena/MARS/MARS_M.",
+  "hf_url": "https://huggingface.co/papers/2510.21800",
+  "arxiv_url": "https://arxiv.org/abs/2510.21800",
+  "published_at": "2025-10-20T16:49:22.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": "UCLA",
+  "tags": [
+    "Muon",
+    "MARS",
+    "variance reduction",
+    "first-order stationary point",
+    "language modeling",
+    "computer vision"
+  ],
+  "authors": [
+    "Yifeng Liu",
+    "Angela Yuan",
+    "Quanquan Gu"
+  ]
+}

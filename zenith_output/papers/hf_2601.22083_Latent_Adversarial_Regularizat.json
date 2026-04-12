@@ -1,0 +1,33 @@
+{
+  "id": "2601.22083",
+  "title": "Latent Adversarial Regularization for Offline Preference Optimization",
+  "abstract": "Learning from human feedback typically relies on preference optimization that constrains policy updates through token-level regularization. However, preference optimization for language models is particularly challenging because token-space similarity does not imply semantic or behavioral similarity. To address this challenge, we leverage latent-space regularization for language model preference optimization. We introduce GANPO, which achieves latent-space regularization by penalizing divergence between the internal representations of a policy model and a reference model. Given that latent representations are not associated with explicit probability densities, we adopt an adversarial approach inspired by GANs to minimize latent-space divergence. We integrate GANPO as a regularizer into existing offline preference optimization objectives. Experiments across multiple model architectures and tasks show consistent improvements from latent-space regularization. Further, by comparing GANPO-induced inferential biases with those from token-level regularization, we find that GANPO provides more robust structural feedback under distributional shift and noise while maintaining comparable downstream performance with minor computational overhead.",
+  "hf_url": "https://huggingface.co/papers/2601.22083",
+  "arxiv_url": "https://arxiv.org/abs/2601.22083",
+  "published_at": "2026-01-29T18:21:57.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/enyijiang/GANPO",
+  "org": "StanfordUniversity",
+  "tags": [
+    "preference optimization",
+    "language models",
+    "latent-space regularization",
+    "token-level regularization",
+    "policy model",
+    "reference model",
+    "adversarial approach",
+    "GANs",
+    "latent-space divergence",
+    "offline preference optimization",
+    "distributional shift",
+    "computational overhead"
+  ],
+  "authors": [
+    "Enyi Jiang",
+    "Yibo Jacky Zhang",
+    "Yinglun Xu",
+    "Andreas Haupt",
+    "Nancy Amato",
+    "Sanmi Koyejo"
+  ]
+}

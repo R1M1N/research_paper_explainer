@@ -1,0 +1,28 @@
+{
+  "id": "2510.04910",
+  "title": "Glocal Information Bottleneck for Time Series Imputation",
+  "abstract": "Time Series Imputation (TSI), which aims to recover missing values in\ntemporal data, remains a fundamental challenge due to the complex and often\nhigh-rate missingness in real-world scenarios. Existing models typically\noptimize the point-wise reconstruction loss, focusing on recovering numerical\nvalues (local information). However, we observe that under high missing rates,\nthese models still perform well in the training phase yet produce poor\nimputations and distorted latent representation distributions (global\ninformation) in the inference phase. This reveals a critical optimization\ndilemma: current objectives lack global guidance, leading models to overfit\nlocal noise and fail to capture global information of the data. To address this\nissue, we propose a new training paradigm, Glocal Information Bottleneck\n(Glocal-IB). Glocal-IB is model-agnostic and extends the standard IB framework\nby introducing a Global Alignment loss, derived from a tractable mutual\ninformation approximation. This loss aligns the latent representations of\nmasked inputs with those of their originally observed counterparts. It helps\nthe model retain global structure and local details while suppressing noise\ncaused by missing values, giving rise to better generalization under high\nmissingness. Extensive experiments on nine datasets confirm that Glocal-IB\nleads to consistently improved performance and aligned latent representations\nunder missingness. Our code implementation is available in\nhttps://github.com/Muyiiiii/NeurIPS-25-Glocal-IB.",
+  "hf_url": "https://huggingface.co/papers/2510.04910",
+  "arxiv_url": "https://arxiv.org/abs/2510.04910",
+  "published_at": "2025-10-06T15:24:44.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/Muyiiiii/NeurIPS-25-Glocal-IB",
+  "org": null,
+  "tags": [
+    "Time Series Imputation",
+    "Glocal Information Bottleneck",
+    "Global Alignment loss",
+    "mutual information approximation",
+    "latent representations",
+    "overfitting",
+    "local noise",
+    "generalization"
+  ],
+  "authors": [
+    "Jie Yang",
+    "Kexin Zhang",
+    "Guibin Zhang",
+    "Philip S. Yu",
+    "Kaize Ding"
+  ]
+}

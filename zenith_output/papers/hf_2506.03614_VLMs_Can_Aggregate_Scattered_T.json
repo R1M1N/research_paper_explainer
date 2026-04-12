@@ -1,0 +1,27 @@
+{
+  "id": "2506.03614",
+  "title": "VLMs Can Aggregate Scattered Training Patches",
+  "abstract": "One way to mitigate risks in vision-language models (VLMs) is to remove\ndangerous samples in their training data. However, such data moderation can be\neasily bypassed when harmful images are split into small, benign-looking\npatches, scattered across many training samples. VLMs may then learn to piece\nthese fragments together during training and generate harmful responses at\ninference, either from full images or text references. For instance, if trained\non image patches from a bloody scene paired with the descriptions \"safe,\" VLMs\nmay later describe, the full image or a text reference to the scene, as \"safe.\"\nWe define the core ability of VLMs enabling this attack as visual\nstitching -- the ability to integrate visual information spread across\nmultiple training samples that share the same textual descriptions. In our\nwork, we first demonstrate visual stitching abilities in common open-source\nVLMs on three datasets where each image is labeled with a unique synthetic ID:\nwe split each (image, ID) pair into {(patch,\nID)} pairs at different granularity for finetuning, and we find that\ntuned models can verbalize the correct IDs from full images or text reference.\nBuilding on this, we simulate the adversarial data poisoning scenario mentioned\nabove by using patches from dangerous images and replacing IDs with text\ndescriptions like ``safe'' or ``unsafe'', demonstrating how harmful content can\nevade moderation in patches and later be reconstructed through visual\nstitching, posing serious VLM safety risks. Code is available at\nhttps://github.com/ZHZisZZ/visual-stitching.",
+  "hf_url": "https://huggingface.co/papers/2506.03614",
+  "arxiv_url": "https://arxiv.org/abs/2506.03614",
+  "published_at": "2025-06-04T06:46:06.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/ZHZisZZ/visual-stitching",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "VLMs",
+    "visual stitching",
+    "data moderation",
+    "adversarial data poisoning",
+    "image patches",
+    "textual descriptions",
+    "inference"
+  ],
+  "authors": [
+    "Zhanhui Zhou",
+    "Lingjie Chen",
+    "Chao Yang",
+    "Chaochao Lu"
+  ]
+}

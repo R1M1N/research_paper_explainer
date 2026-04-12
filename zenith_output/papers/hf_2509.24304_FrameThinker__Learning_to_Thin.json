@@ -1,0 +1,42 @@
+{
+  "id": "2509.24304",
+  "title": "FrameThinker: Learning to Think with Long Videos via Multi-Turn Frame\n  Spotlighting",
+  "abstract": "While Large Vision-Language Models (LVLMs) have achieved substantial progress\nin video understanding, their application to long video reasoning is hindered\nby uniform frame sampling and static textual reasoning, which are inefficient\nand struggle to handle visually intensive video tasks. To overcome these\nchallenges, in this paper, we introduce the concept of thinking with long\nvideos and propose a novel framework FrameThinker. Within this framework, LVLMs\nare able to iteratively interrogate video content. Developing such video\nreasoning capabilities in LVLMs presents notable challenges, particularly in\nadapting the model to new video actions (e.g. select frame), and designing\nreward functions to guide LVLMs to adopt the newly introduced action. To solve\nthese challenges, we propose a two-phase training strategy, first employing\nSupervised Fine-Tuning (SFT) to instill fundamental action capabilities,\nfollowed by Reinforcement Learning (RL) to optimize a strategic decision-making\npolicy. Notably, in this RL phase, we conduct an in-depth and comprehensive\nexploration of the reward design for each action and format reward. Extensive\nexperiments on reasoning benchmarks like Video-Holmes, LongVideo-Reason, and\nlong-video understanding benchmarks such as LongVideoBench, MLVU, VideoMME, and\nLVBench, demonstrate that FrameThinker achieves a significant average\nimprovement of +10.4% over baselines while drastically reducing the number of\nprocessed frames. Most notably, our 7B model, FrameThinker establishes a new\nstate-of-the-art on LongVideo-Reason, achieving 76.1% accuracy using an average\nof only 20.6 frames. This not only outperforms the competitive LongVILA-R1\n(72.0%) but does so with over 20x fewer frames (vs. 512), demonstrating\nunparalleled efficiency and effectiveness.",
+  "hf_url": "https://huggingface.co/papers/2509.24304",
+  "arxiv_url": "https://arxiv.org/abs/2509.24304",
+  "published_at": "2025-09-29T05:36:58.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/lcqysl/FrameThinker-RL",
+  "org": null,
+  "tags": [
+    "Large Vision-Language Models",
+    "LVLMs",
+    "video understanding",
+    "long video reasoning",
+    "frame sampling",
+    "textual reasoning",
+    "FrameThinker",
+    "iterative interrogation",
+    "video reasoning capabilities",
+    "Supervised Fine-Tuning",
+    "SFT",
+    "Reinforcement Learning",
+    "RL",
+    "reward functions",
+    "Video-Holmes",
+    "LongVideo-Reason",
+    "LongVideoBench",
+    "MLVU",
+    "VideoMME",
+    "LVBench",
+    "LongVILA-R1"
+  ],
+  "authors": [
+    "Zefeng He",
+    "Xiaoye Qu",
+    "Yafu Li",
+    "Siyuan Huang",
+    "Daizong Liu",
+    "Yu Cheng"
+  ]
+}

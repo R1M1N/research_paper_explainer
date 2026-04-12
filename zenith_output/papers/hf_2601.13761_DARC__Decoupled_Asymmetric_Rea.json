@@ -1,0 +1,33 @@
+{
+  "id": "2601.13761",
+  "title": "DARC: Decoupled Asymmetric Reasoning Curriculum for LLM Evolution",
+  "abstract": "Self-play with large language models has emerged as a promising paradigm for achieving self-improving artificial intelligence. However, existing self-play frameworks often suffer from optimization instability, due to (i) non-stationary objectives induced by solver-dependent reward feedback for the Questioner, and (ii) bootstrapping errors from self-generated pseudo-labels used to supervise the Solver. To mitigate these challenges, we introduce DARC (Decoupled Asymmetric Reasoning Curriculum), a two-stage framework that stabilizes the self-evolution process. First, we train the Questioner to synthesize difficulty-calibrated questions, conditioned on explicit difficulty levels and external corpora. Second, we train the Solver with an asymmetric self-distillation mechanism, where a document-augmented teacher generates high-quality pseudo-labels to supervise the student Solver that lacks document access. Empirical results demonstrate that DARC is model-agnostic, yielding an average improvement of 10.9 points across nine reasoning benchmarks and three backbone models. Moreover, DARC consistently outperforms all baselines and approaches the performance of fully supervised models without relying on human annotations.The code is available at https://github.com/RUCBM/DARC.",
+  "hf_url": "https://huggingface.co/papers/2601.13761",
+  "arxiv_url": "https://arxiv.org/abs/2601.13761",
+  "published_at": "2026-01-20T09:12:27.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/RUCBM/DARC",
+  "org": "RUC",
+  "tags": [
+    "self-play",
+    "large language models",
+    "optimization instability",
+    "non-stationary objectives",
+    "bootstrapping errors",
+    "self-generated pseudo-labels",
+    "Questioner",
+    "Solver",
+    "decoupled asymmetric reasoning curriculum",
+    "self-distillation",
+    "document-augmented teacher",
+    "self-evolution process",
+    "reasoning benchmarks",
+    "backbone models",
+    "fully supervised models"
+  ],
+  "authors": [
+    "Shengda Fan",
+    "Xuyan Ye",
+    "Yankai Lin"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2510.07314",
+  "title": "GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations",
+  "abstract": "Nuclear fusion plays a pivotal role in the quest for reliable and sustainable\nenergy production. A major roadblock to viable fusion power is understanding\nplasma turbulence, which significantly impairs plasma confinement, and is vital\nfor next-generation reactor design. Plasma turbulence is governed by the\nnonlinear gyrokinetic equation, which evolves a 5D distribution function over\ntime. Due to its high computational cost, reduced-order models are often\nemployed in practice to approximate turbulent transport of energy. However,\nthey omit nonlinear effects unique to the full 5D dynamics. To tackle this, we\nintroduce GyroSwin, the first scalable 5D neural surrogate that can model 5D\nnonlinear gyrokinetic simulations, thereby capturing the physical phenomena\nneglected by reduced models, while providing accurate estimates of turbulent\nheat transport.GyroSwin (i) extends hierarchical Vision Transformers to 5D,\n(ii) introduces cross-attention and integration modules for latent\n3Dleftrightarrow5D interactions between electrostatic potential fields and\nthe distribution function, and (iii) performs channelwise mode separation\ninspired by nonlinear physics. We demonstrate that GyroSwin outperforms widely\nused reduced numerics on heat flux prediction, captures the turbulent energy\ncascade, and reduces the cost of fully resolved nonlinear gyrokinetics by three\norders of magnitude while remaining physically verifiable. GyroSwin shows\npromising scaling laws, tested up to one billion parameters, paving the way for\nscalable neural surrogates for gyrokinetic simulations of plasma turbulence.",
+  "hf_url": "https://huggingface.co/papers/2510.07314",
+  "arxiv_url": "https://arxiv.org/abs/2510.07314",
+  "published_at": "2025-10-08T17:59:10.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/ml-jku/neural-gyrokinetics",
+  "org": "JKU",
+  "tags": [
+    "gyrokinetic equation",
+    "reduced-order models",
+    "neural surrogate",
+    "Vision Transformers",
+    "cross-attention",
+    "integration modules",
+    "channelwise mode separation",
+    "heat flux prediction",
+    "turbulent energy cascade",
+    "nonlinear gyrokinetics",
+    "scalable neural surrogates"
+  ],
+  "authors": [
+    "Fabian Paischer",
+    "Gianluca Galletti",
+    "William Hornsby",
+    "Paul Setinek",
+    "Lorenzo Zanisi",
+    "Naomi Carey",
+    "Stanislas Pamela",
+    "Johannes Brandstetter"
+  ]
+}

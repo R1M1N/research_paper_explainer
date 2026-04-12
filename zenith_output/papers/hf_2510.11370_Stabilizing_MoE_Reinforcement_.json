@@ -1,0 +1,30 @@
+{
+  "id": "2510.11370",
+  "title": "Stabilizing MoE Reinforcement Learning by Aligning Training and\n  Inference Routers",
+  "abstract": "Reinforcement learning (RL) has emerged as a crucial approach for enhancing\nthe capabilities of large language models. However, in Mixture-of-Experts (MoE)\nmodels, the routing mechanism often introduces instability, even leading to\ncatastrophic RL training collapse. We analyze the training-inference\nconsistency of MoE models and identify a notable discrepancy in routing\nbehaviors between the two phases. Moreover, even under identical conditions,\nthe routing framework can yield divergent expert selections across repeated\nforward passes. To address this foundational inconsistency, we propose Rollout\nRouting Replay (R3), a method that records routing distributions from the\ninference engine and replays them during training. R3 significantly reduces\ntraining-inference policy KL divergence and mitigates extreme discrepancies\nwithout compromising training speed. Extensive experiments on various settings\nconfirm that R3 succeeds in stabilizing RL training, preventing collapse and\noutperforming methods such as GSPO and TIS. We believe this work can offer a\nnew solution for stabilizing RL in MoE models.",
+  "hf_url": "https://huggingface.co/papers/2510.11370",
+  "arxiv_url": "https://arxiv.org/abs/2510.11370",
+  "published_at": "2025-10-13T13:11:27.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "XiaomiMiMo",
+  "tags": [
+    "Mixture-of-Experts",
+    "routing mechanism",
+    "reinforcement learning",
+    "training-inference consistency",
+    "Rollout Routing Replay",
+    "KL divergence",
+    "GSPO",
+    "TIS"
+  ],
+  "authors": [
+    "Wenhan Ma",
+    "Hailin Zhang",
+    "Liang Zhao",
+    "Yifan Song",
+    "Yudong Wang",
+    "Zhifang Sui",
+    "Fuli Luo"
+  ]
+}

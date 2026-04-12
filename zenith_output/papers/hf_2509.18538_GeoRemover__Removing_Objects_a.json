@@ -1,0 +1,30 @@
+{
+  "id": "2509.18538",
+  "title": "GeoRemover: Removing Objects and Their Causal Visual Artifacts",
+  "abstract": "Towards intelligent image editing, object removal should eliminate both the\ntarget object and its causal visual artifacts, such as shadows and reflections.\nHowever, existing image appearance-based methods either follow strictly\nmask-aligned training and fail to remove these causal effects which are not\nexplicitly masked, or adopt loosely mask-aligned strategies that lack\ncontrollability and may unintentionally over-erase other objects. We identify\nthat these limitations stem from ignoring the causal relationship between an\nobject's geometry presence and its visual effects. To address this limitation,\nwe propose a geometry-aware two-stage framework that decouples object removal\ninto (1) geometry removal and (2) appearance rendering. In the first stage, we\nremove the object directly from the geometry (e.g., depth) using strictly\nmask-aligned supervision, enabling structure-aware editing with strong\ngeometric constraints. In the second stage, we render a photorealistic RGB\nimage conditioned on the updated geometry, where causal visual effects are\nconsidered implicitly as a result of the modified 3D geometry. To guide\nlearning in the geometry removal stage, we introduce a preference-driven\nobjective based on positive and negative sample pairs, encouraging the model to\nremove objects as well as their causal visual artifacts while avoiding new\nstructural insertions. Extensive experiments demonstrate that our method\nachieves state-of-the-art performance in removing both objects and their\nassociated artifacts on two popular benchmarks. The code is available at\nhttps://github.com/buxiangzhiren/GeoRemover.",
+  "hf_url": "https://huggingface.co/papers/2509.18538",
+  "arxiv_url": "https://arxiv.org/abs/2509.18538",
+  "published_at": "2025-09-23T02:04:19.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/buxiangzhiren/GeoRemover",
+  "org": null,
+  "tags": [
+    "geometry-aware framework",
+    "geometry removal",
+    "appearance rendering",
+    "mask-aligned supervision",
+    "preference-driven objective",
+    "positive and negative sample pairs",
+    "photorealistic RGB image",
+    "3D geometry",
+    "structural insertions"
+  ],
+  "authors": [
+    "Zixin Zhu",
+    "Haoxiang Li",
+    "Xuelu Feng",
+    "He Wu",
+    "Chunming Qiao",
+    "Junsong Yuan"
+  ]
+}

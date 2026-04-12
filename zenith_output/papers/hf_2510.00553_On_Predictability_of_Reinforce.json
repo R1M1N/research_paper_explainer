@@ -1,0 +1,31 @@
+{
+  "id": "2510.00553",
+  "title": "On Predictability of Reinforcement Learning Dynamics for Large Language\n  Models",
+  "abstract": "Recent advances in reasoning capabilities of large language models (LLMs) are\nlargely driven by reinforcement learning (RL), yet the underlying parameter\ndynamics during RL training remain poorly understood. This work identifies two\nfundamental properties of RL-induced parameter updates in LLMs: (1) Rank-1\nDominance, where the top singular subspace of the parameter update matrix\nnearly fully determines reasoning improvements, recovering over 99\\% of\nperformance gains; and (2) Rank-1 Linear Dynamics, where this dominant subspace\nevolves linearly throughout training, enabling accurate prediction from early\ncheckpoints. Extensive experiments across 8 LLMs and 7 algorithms validate the\ngeneralizability of these properties. More importantly, based on these\nfindings, we propose AlphaRL, a plug-in acceleration framework that\nextrapolates the final parameter update using a short early training window,\nachieving up to 2.5 speedup while retaining \\textgreater 96\\% of reasoning\nperformance without extra modules or hyperparameter tuning. This positions our\nfinding as a versatile and practical tool for large-scale RL, opening a path\ntoward principled, interpretable, and efficient training paradigm for LLMs.",
+  "hf_url": "https://huggingface.co/papers/2510.00553",
+  "arxiv_url": "https://arxiv.org/abs/2510.00553",
+  "published_at": "2025-10-01T06:13:50.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/caiyuchen-ustc/Alpha-RL",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "parameter updates",
+    "Rank-1 Dominance",
+    "singular subspace",
+    "Rank-1 Linear Dynamics",
+    "AlphaRL",
+    "large language models"
+  ],
+  "authors": [
+    "Yuchen Cai",
+    "Ding Cao",
+    "Xin Xu",
+    "Zijun Yao",
+    "Yuqing Huang",
+    "Zhenyu Tan",
+    "Benyi Zhang",
+    "Guiquan Liu",
+    "Junfeng Fang"
+  ]
+}

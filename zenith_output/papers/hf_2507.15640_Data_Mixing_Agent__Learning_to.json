@@ -1,0 +1,32 @@
+{
+  "id": "2507.15640",
+  "title": "Data Mixing Agent: Learning to Re-weight Domains for Continual\n  Pre-training",
+  "abstract": "Continual pre-training on small-scale task-specific data is an effective\nmethod for improving large language models in new target fields, yet it risks\ncatastrophic forgetting of their original capabilities. A common solution is to\nre-weight training data mixtures from source and target fields on a domain\nspace to achieve balanced performance. Previous domain reweighting strategies\nrely on manual designation with certain heuristics based on human intuition or\nempirical results. In this work, we prove that more general heuristics can be\nparameterized by proposing Data Mixing Agent, the first model-based, end-to-end\nframework that learns to re-weight domains. The agent learns generalizable\nheuristics through reinforcement learning on large quantities of data mixing\ntrajectories with corresponding feedback from an evaluation environment.\nExperiments in continual pre-training on math reasoning show that Data Mixing\nAgent outperforms strong baselines in achieving balanced performance across\nsource and target field benchmarks. Furthermore, it generalizes well across\nunseen source fields, target models, and domain spaces without retraining.\nDirect application to the code generation field also indicates its adaptability\nacross target domains. Further analysis showcases the agents' well-aligned\nheuristics with human intuitions and their efficiency in achieving superior\nmodel performance with less source-field data.",
+  "hf_url": "https://huggingface.co/papers/2507.15640",
+  "arxiv_url": "https://arxiv.org/abs/2507.15640",
+  "published_at": "2025-07-21T14:01:54.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "continual pre-training",
+    "large language models",
+    "catastrophic forgetting",
+    "domain reweighting",
+    "reinforcement learning",
+    "data mixing trajectories",
+    "evaluation environment",
+    "math reasoning",
+    "code generation",
+    "model performance"
+  ],
+  "authors": [
+    "Kailai Yang",
+    "Xiao Liu",
+    "Lei Ji",
+    "Hao Li",
+    "Yeyun Gong",
+    "Peng Cheng",
+    "Mao Yang"
+  ]
+}

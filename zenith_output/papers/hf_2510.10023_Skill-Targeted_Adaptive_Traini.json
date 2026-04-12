@@ -1,0 +1,37 @@
+{
+  "id": "2510.10023",
+  "title": "Skill-Targeted Adaptive Training",
+  "abstract": "Language models often show little to no improvement (i.e., \"saturation\") when\ntrained via vanilla supervised fine-tuning (SFT) on data similar to what they\nsaw in their training set (e.g., MATH). We introduce a new fine-tuning\nstrategy, STAT, to train such a student model by using the metacognition\nability of a stronger large language model (LLM) as the teacher. The teacher\nuses the task dataset to create a list of skills needed for the task, and then\nlabels each data point with its required skills (Didolkar et al., 2024). By\nmonitoring the student's answers, the teacher creates a Missing-Skill-Profile\nfor the student, tracking how often they failed to apply each skill in their\nresponses. We use this idea to build a modified training set in one of two\nways. In STAT-Sel, the teacher uses an existing set of training examples but\nadaptively reweights them according to the Missing-Skill-Profile. In STAT-Syn,\nthe teacher synthesizes additional examples involving missing skills. Across\nextensive experiments on Llama and Qwen models, our methods yield improvements\nof up to 7.5% on MATH, whereas SFT provides only limited gains. Furthermore,\nSTAT enhances performance on out-of-distribution benchmarks (e.g., AIME24/25,\nAMC23, etc.) by an average of 4.6%. Crucially, we find that STAT is\ncomplementary to RL via GRPO (Shao et al., 2024): after the model is improved\nusing STAT to address skill gaps, GRPO continues to add further gains. We\nconclude that skill-targeted adaptive training should broadly improve current\ntraining pipelines. Our code is available at:\nhttps://github.com/princeton-pli/STAT.",
+  "hf_url": "https://huggingface.co/papers/2510.10023",
+  "arxiv_url": "https://arxiv.org/abs/2510.10023",
+  "published_at": "2025-10-11T05:02:36.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/princeton-pli/STAT",
+  "org": "PrincetonUniversity",
+  "tags": [
+    "vanilla supervised fine-tuning",
+    "SFT",
+    "STAT",
+    "metacognition",
+    "large language model",
+    "LLM",
+    "task dataset",
+    "skills",
+    "Missing-Skill-Profile",
+    "STAT-Sel",
+    "STAT-Syn",
+    "Llama",
+    "Qwen",
+    "MATH",
+    "AIME24/25",
+    "AMC23",
+    "RL",
+    "GRPO"
+  ],
+  "authors": [
+    "Yinghui He",
+    "Abhishek Panigrahi",
+    "Yong Lin",
+    "Sanjeev Arora"
+  ]
+}

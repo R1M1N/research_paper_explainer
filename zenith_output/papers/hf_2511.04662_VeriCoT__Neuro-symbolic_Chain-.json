@@ -1,0 +1,36 @@
+{
+  "id": "2511.04662",
+  "title": "VeriCoT: Neuro-symbolic Chain-of-Thought Validation via Logical\n  Consistency Checks",
+  "abstract": "LLMs can perform multi-step reasoning through Chain-of-Thought (CoT), but\nthey cannot reliably verify their own logic. Even when they reach correct\nanswers, the underlying reasoning may be flawed, undermining trust in\nhigh-stakes scenarios. To mitigate this issue, we introduce VeriCoT, a\nneuro-symbolic method that extracts and verifies formal logical arguments from\nCoT reasoning. VeriCoT formalizes each CoT reasoning step into first-order\nlogic and identifies premises that ground the argument in source context,\ncommonsense knowledge, or prior reasoning steps. The symbolic representation\nenables automated solvers to verify logical validity while the NL premises\nallow humans and systems to identify ungrounded or fallacious reasoning steps.\nExperiments on the ProofWriter, LegalBench, and BioASQ datasets show VeriCoT\neffectively identifies flawed reasoning, and serves as a strong predictor of\nfinal answer correctness. We also leverage VeriCoT's verification signal for\n(1) inference-time self-reflection, (2) supervised fine-tuning (SFT) on\nVeriCoT-distilled datasets and (3) preference fine-tuning (PFT) with direct\npreference optimization (DPO) using verification-based pairwise rewards,\nfurther improving reasoning validity and accuracy.",
+  "hf_url": "https://huggingface.co/papers/2511.04662",
+  "arxiv_url": "https://arxiv.org/abs/2511.04662",
+  "published_at": "2025-11-06T18:50:08.000Z",
+  "upvotes": 36,
+  "github_url": null,
+  "org": "AWS",
+  "tags": [
+    "Chain-of-Thought",
+    "VeriCoT",
+    "neuro-symbolic method",
+    "first-order logic",
+    "formal logical arguments",
+    "source context",
+    "commonsense knowledge",
+    "automated solvers",
+    "inference-time self-reflection",
+    "supervised fine-tuning",
+    "preference fine-tuning",
+    "direct preference optimization",
+    "verification-based pairwise rewards"
+  ],
+  "authors": [
+    "Yu Feng",
+    "Nathaniel Weir",
+    "Kaj Bostrom",
+    "Sam Bayless",
+    "Darion Cassel",
+    "Sapana Chaudhary",
+    "Benjamin Kiesl-Reiter",
+    "Huzefa Rangwala"
+  ]
+}

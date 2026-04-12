@@ -1,0 +1,29 @@
+{
+  "id": "2508.05257",
+  "title": "MoBE: Mixture-of-Basis-Experts for Compressing MoE-based LLMs",
+  "abstract": "The Mixture-of-Experts (MoE) architecture has become a predominant paradigm\nfor scaling large language models (LLMs). Despite offering strong performance\nand computational efficiency, large MoE-based LLMs like DeepSeek-V3-0324 and\nKimi-K2-Instruct present serious challenges due to substantial memory\nrequirements in deployment. While recent works have explored MoE compression to\naddress this issue, existing methods often suffer from considerable accuracy\ndrops (e.g., 7-14% relatively) even at modest compression rates. This paper\nintroduces a novel Mixture-of-Basis-Experts (MoBE) method that achieves model\ncompression while incurring minimal accuracy drops. Specifically, each up/gate\nmatrix in an expert is decomposed via a rank decomposition as W = AB, where\nmatrix A is unique to each expert. The relatively larger matrix B is further\nre-parameterized as a linear combination of basis matrices {Bi} shared across\nall experts within a given MoE layer. The factorization is learned by\nminimizing the reconstruction error relative to the original weight matrices.\nExperiments demonstrate that MoBE achieves notably lower accuracy drops\ncompared to prior works. For instance, MoBE can reduce the parameter counts of\nQwen3-235B-A22B-2507, DeepSeek-V3-0324 (671B) and Kimi-K2-Instruct (1T) by\n24%-30% with only 1%-2% accuracy drop (about 2% drops when measured\nrelatively).",
+  "hf_url": "https://huggingface.co/papers/2508.05257",
+  "arxiv_url": "https://arxiv.org/abs/2508.05257",
+  "published_at": "2025-08-07T10:48:24.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/inclusionAI/MoBE",
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts",
+    "MoE",
+    "Mixture-of-Basis-Experts",
+    "MoBE",
+    "rank decomposition",
+    "basis matrices",
+    "reconstruction error",
+    "parameter counts",
+    "accuracy drops"
+  ],
+  "authors": [
+    "Xiaodong Chen",
+    "Mingming Ha",
+    "Zhenzhong Lan",
+    "Jing Zhang",
+    "Jianguo Li"
+  ]
+}

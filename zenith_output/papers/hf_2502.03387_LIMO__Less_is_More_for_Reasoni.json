@@ -1,0 +1,28 @@
+{
+  "id": "2502.03387",
+  "title": "LIMO: Less is More for Reasoning",
+  "abstract": "We present a fundamental discovery that challenges our understanding of how\ncomplex reasoning emerges in large language models. While conventional wisdom\nsuggests that sophisticated reasoning tasks demand extensive training data\n(>100,000 examples), we demonstrate that complex mathematical reasoning\nabilities can be effectively elicited with surprisingly few examples. Through\ncomprehensive experiments, our proposed model LIMO demonstrates unprecedented\nperformance in mathematical reasoning. With merely 817 curated training\nsamples, LIMO achieves 57.1% accuracy on AIME and 94.8% on MATH, improving from\nprevious SFT-based models' 6.5% and 59.2% respectively, while only using 1% of\nthe training data required by previous approaches. LIMO demonstrates\nexceptional out-of-distribution generalization, achieving 40.5% absolute\nimprovement across 10 diverse benchmarks, outperforming models trained on 100x\nmore data, challenging the notion that SFT leads to memorization rather than\ngeneralization. Based on these results, we propose the Less-Is-More Reasoning\nHypothesis (LIMO Hypothesis): In foundation models where domain knowledge has\nbeen comprehensively encoded during pre-training, sophisticated reasoning\ncapabilities can emerge through minimal but precisely orchestrated\ndemonstrations of cognitive processes. This hypothesis posits that the\nelicitation threshold for complex reasoning is determined by two key factors:\n(1) the completeness of the model's encoded knowledge foundation during\npre-training, and (2) the effectiveness of post-training examples as \"cognitive\ntemplates\" that show the model how to utilize its knowledge base to solve\ncomplex reasoning tasks. To facilitate reproducibility and future research in\ndata-efficient reasoning, we release LIMO as a comprehensive open-source suite\nat https://github.com/GAIR-NLP/LIMO.",
+  "hf_url": "https://huggingface.co/papers/2502.03387",
+  "arxiv_url": "https://arxiv.org/abs/2502.03387",
+  "published_at": "2025-02-05T17:23:45.000Z",
+  "upvotes": 62,
+  "github_url": "https://github.com/gair-nlp/limo",
+  "org": null,
+  "tags": [
+    "LIMO",
+    "LIMO Hypothesis",
+    "pre-training",
+    "foundation models",
+    "encoded knowledge",
+    "cognitive templates",
+    "data-efficient reasoning"
+  ],
+  "authors": [
+    "Yixin Ye",
+    "Zhen Huang",
+    "Yang Xiao",
+    "Ethan Chern",
+    "Shijie Xia",
+    "Pengfei Liu"
+  ]
+}

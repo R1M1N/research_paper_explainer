@@ -1,0 +1,33 @@
+{
+  "id": "2505.17561",
+  "title": "Model Already Knows the Best Noise: Bayesian Active Noise Selection via\n  Attention in Video Diffusion Model",
+  "abstract": "The choice of initial noise significantly affects the quality and prompt\nalignment of video diffusion models, where different noise seeds for the same\nprompt can lead to drastically different generations. While recent methods rely\non externally designed priors such as frequency filters or inter-frame\nsmoothing, they often overlook internal model signals that indicate which noise\nseeds are inherently preferable. To address this, we propose ANSE (Active Noise\nSelection for Generation), a model-aware framework that selects high-quality\nnoise seeds by quantifying attention-based uncertainty. At its core is BANSA\n(Bayesian Active Noise Selection via Attention), an acquisition function that\nmeasures entropy disagreement across multiple stochastic attention samples to\nestimate model confidence and consistency. For efficient inference-time\ndeployment, we introduce a Bernoulli-masked approximation of BANSA that enables\nscore estimation using a single diffusion step and a subset of attention\nlayers. Experiments on CogVideoX-2B and 5B demonstrate that ANSE improves video\nquality and temporal coherence with only an 8% and 13% increase in inference\ntime, respectively, providing a principled and generalizable approach to noise\nselection in video diffusion. See our project page:\nhttps://anse-project.github.io/anse-project/",
+  "hf_url": "https://huggingface.co/papers/2505.17561",
+  "arxiv_url": "https://arxiv.org/abs/2505.17561",
+  "published_at": "2025-05-23T07:09:10.000Z",
+  "upvotes": 31,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "video diffusion models",
+    "noise seeds",
+    "prompt alignment",
+    "external priors",
+    "frequency filters",
+    "inter-frame smoothing",
+    "ANSE",
+    "Active Noise Selection for Generation",
+    "BANSA",
+    "Bayesian Active Noise Selection via Attention",
+    "acquisition function",
+    "entropy disagreement",
+    "stochastic attention samples",
+    "score estimation",
+    "diffusion step",
+    "temporal coherence"
+  ],
+  "authors": [
+    "Kwanyoung Kim",
+    "Sanghyun Kim"
+  ]
+}

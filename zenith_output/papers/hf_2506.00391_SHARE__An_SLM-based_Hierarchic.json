@@ -1,0 +1,30 @@
+{
+  "id": "2506.00391",
+  "title": "SHARE: An SLM-based Hierarchical Action CorREction Assistant for\n  Text-to-SQL",
+  "abstract": "Current self-correction approaches in text-to-SQL face two critical\nlimitations: 1) Conventional self-correction methods rely on recursive\nself-calls of LLMs, resulting in multiplicative computational overhead, and 2)\nLLMs struggle to implement effective error detection and correction for\ndeclarative SQL queries, as they fail to demonstrate the underlying reasoning\npath. In this work, we propose SHARE, an SLM-based Hierarchical Action\ncorREction assistant that enables LLMs to perform more precise error\nlocalization and efficient correction. SHARE orchestrates three specialized\nSmall Language Models (SLMs) in a sequential pipeline, where it first\ntransforms declarative SQL queries into stepwise action trajectories that\nreveal underlying reasoning, followed by a two-phase granular refinement. We\nfurther propose a novel hierarchical self-evolution strategy for data-efficient\ntraining. Experimental results demonstrate that SHARE effectively enhances\nself-correction capabilities while proving robust across various LLMs.\nFurthermore, our comprehensive analysis shows that SHARE maintains strong\nperformance even in low-resource training settings, which is particularly\nvaluable for text-to-SQL applications with data privacy constraints.",
+  "hf_url": "https://huggingface.co/papers/2506.00391",
+  "arxiv_url": "https://arxiv.org/abs/2506.00391",
+  "published_at": "2025-05-31T04:51:12.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/quge2023/SHARE",
+  "org": null,
+  "tags": [
+    "self-correction",
+    "LLMs",
+    "SLM-based",
+    "hierarchical action correction",
+    "stepwise action trajectories",
+    "granular refinement",
+    "hierarchical self-evolution strategy",
+    "data-efficient training"
+  ],
+  "authors": [
+    "Ge Qu",
+    "Jinyang Li",
+    "Bowen Qin",
+    "Xiaolong Li",
+    "Nan Huo",
+    "Chenhao Ma",
+    "Reynold Cheng"
+  ]
+}

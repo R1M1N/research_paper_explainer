@@ -1,0 +1,37 @@
+{
+  "id": "2505.23359",
+  "title": "VideoReasonBench: Can MLLMs Perform Vision-Centric Complex Video\n  Reasoning?",
+  "abstract": "Recent studies have shown that long chain-of-thought (CoT) reasoning can\nsignificantly enhance the performance of large language models (LLMs) on\ncomplex tasks. However, this benefit is yet to be demonstrated in the domain of\nvideo understanding, since most existing benchmarks lack the reasoning depth\nrequired to demonstrate the advantages of extended CoT chains. While recent\nefforts have proposed benchmarks aimed at video reasoning, the tasks are often\nknowledge-driven and do not rely heavily on visual content. To bridge this gap,\nwe introduce VideoReasonBench, a benchmark designed to evaluate vision-centric,\ncomplex video reasoning. To ensure visual richness and high reasoning\ncomplexity, each video in VideoReasonBench depicts a sequence of fine-grained\noperations on a latent state that is only visible in part of the video. The\nquestions evaluate three escalating levels of video reasoning skills: recalling\nobserved visual information, inferring the content of latent states, and\npredicting information beyond the video. Under such task setting, models have\nto precisely recall multiple operations in the video, and perform step-by-step\nreasoning to get correct final answers for these questions. Using\nVideoReasonBench, we comprehensively evaluate 18 state-of-the-art multimodal\nLLMs (MLLMs), finding that most perform poorly on complex video reasoning,\ne.g., GPT-4o achieves only 6.9% accuracy, while the thinking-enhanced\nGemini-2.5-Pro significantly outperforms others with 56.0% accuracy. Our\ninvestigations on \"test-time scaling\" further reveal that extended thinking\nbudget, while offering none or minimal benefits on existing video benchmarks,\nis essential for improving the performance on VideoReasonBench.",
+  "hf_url": "https://huggingface.co/papers/2505.23359",
+  "arxiv_url": "https://arxiv.org/abs/2505.23359",
+  "published_at": "2025-05-29T11:33:43.000Z",
+  "upvotes": 38,
+  "github_url": "https://github.com/llyx97/video_reason_bench",
+  "org": null,
+  "tags": [
+    "long chain-of-thought reasoning",
+    "large language models",
+    "video understanding",
+    "VideoReasonBench",
+    "vision-centric",
+    "complex video reasoning",
+    "latent state",
+    "visual reasoning",
+    "step-by-step reasoning",
+    "multimodal language models",
+    "thinking-enhanced models",
+    "test-time scaling"
+  ],
+  "authors": [
+    "Yuanxin Liu",
+    "Kun Ouyang",
+    "Haoning Wu",
+    "Yi Liu",
+    "Lin Sui",
+    "Xinhao Li",
+    "Yan Zhong",
+    "Y. Charles",
+    "Xinyu Zhou",
+    "Xu Sun"
+  ]
+}

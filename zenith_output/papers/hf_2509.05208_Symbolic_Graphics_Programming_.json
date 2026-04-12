@@ -1,0 +1,35 @@
+{
+  "id": "2509.05208",
+  "title": "Symbolic Graphics Programming with Large Language Models",
+  "abstract": "Large language models (LLMs) excel at program synthesis, yet their ability to\nproduce symbolic graphics programs (SGPs) that render into precise visual\ncontent remains underexplored. We study symbolic graphics programming, where\nthe goal is to generate an SGP from a natural-language description. This task\nalso serves as a lens into how LLMs understand the visual world by prompting\nthem to generate images rendered from SGPs. Among various SGPs, our paper\nsticks to scalable vector graphics (SVGs). We begin by examining the extent to\nwhich LLMs can generate SGPs. To this end, we introduce SGP-GenBench, a\ncomprehensive benchmark covering object fidelity, scene fidelity, and\ncompositionality (attribute binding, spatial relations, numeracy). On\nSGP-GenBench, we discover that frontier proprietary models substantially\noutperform open-source models, and performance correlates well with general\ncoding capabilities. Motivated by this gap, we aim to improve LLMs' ability to\ngenerate SGPs. We propose a reinforcement learning (RL) with verifiable rewards\napproach, where a format-validity gate ensures renderable SVG, and a\ncross-modal reward aligns text and the rendered image via strong vision\nencoders (e.g., SigLIP for text-image and DINO for image-image). Applied to\nQwen-2.5-7B, our method substantially improves SVG generation quality and\nsemantics, achieving performance on par with frontier systems. We further\nanalyze training dynamics, showing that RL induces (i) finer decomposition of\nobjects into controllable primitives and (ii) contextual details that improve\nscene coherence. Our results demonstrate that symbolic graphics programming\noffers a precise and interpretable lens on cross-modal grounding.",
+  "hf_url": "https://huggingface.co/papers/2509.05208",
+  "arxiv_url": "https://arxiv.org/abs/2509.05208",
+  "published_at": "2025-09-05T16:10:53.000Z",
+  "upvotes": 47,
+  "github_url": "https://github.com/Sphere-AI-Lab/SGP-RL",
+  "org": null,
+  "tags": [
+    "symbolic graphics programs",
+    "SGPs",
+    "scalable vector graphics",
+    "SVGs",
+    "SGP-GenBench",
+    "reinforcement learning",
+    "RL",
+    "format-validity gate",
+    "cross-modal reward",
+    "SigLIP",
+    "DINO",
+    "Qwen-2.5-7B",
+    "cross-modal grounding"
+  ],
+  "authors": [
+    "Yamei Chen",
+    "Haoquan Zhang",
+    "Yangyi Huang",
+    "Zeju Qiu",
+    "Kaipeng Zhang",
+    "Yandong Wen",
+    "Weiyang Liu"
+  ]
+}

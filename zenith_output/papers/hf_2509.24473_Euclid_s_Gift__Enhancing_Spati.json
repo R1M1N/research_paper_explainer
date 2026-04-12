@@ -1,0 +1,33 @@
+{
+  "id": "2509.24473",
+  "title": "Euclid's Gift: Enhancing Spatial Perception and Reasoning in\n  Vision-Language Models via Geometric Surrogate Tasks",
+  "abstract": "Spatial intelligence spans a rich suite of abilities, including visualising\nand transforming shapes, mentally rotating objects, judging relational\npositions and containment, and estimating numerosity. However, it still remains\na critical unresolved challenge for Multimodal Large Language Models (MLLMs).To\nfill this gap, we propose to treat Euclidean geometry problem-solving as a\nsurrogate task. Specifically, we meticulously constructed a curated multimodal\ndataset, called Euclid30K, comprising approximately 30K plane and solid\ngeometry problems. To enable the model to acquire and apply Euclidean\nprinciples from these geometry problems, we employed Group Relative Policy\nOptimization (GRPO) to finetune the Qwen2.5VL family and RoboBrain2.0 family,\ninspiring the models to identify shapes, count, and relate entities, and\nperform multi-step deductive reasoning using Euclidean principles. Our\nexperiments demonstrate that the resulting models achieve substantial zero-shot\ngains across four spatial reasoning benchmarks (Super-CLEVR, Omni3DBench,\nVSI-Bench, and MindCube) without any task-specific adaptations. Notably, after\ntraining on the Euclid30K, the mean VSI-Bench accuracy of all evaluated models\nrose from 34.5% to 40.5%, improving by 5.5 percentage points. Among them,\nRoboBrain2.0-Euclid-7B achieves 49.6\\% accuracy, surpassing the previous\nstate-of-the-art model, Spatial-MLLM.To our knowledge, this is the first\nsystematic study showing that geometry-centric fine-tuning can confer\nvision-language models with broadly transferable spatial skills. Code and\nEuclid30K dataset can be found in https://zgca-ai4edu.github.io/Euclids_Gift.",
+  "hf_url": "https://huggingface.co/papers/2509.24473",
+  "arxiv_url": "https://arxiv.org/abs/2509.24473",
+  "published_at": "2025-09-29T08:49:21.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/LiamLian0727/Euclids_Gift",
+  "org": "ZGCA",
+  "tags": [
+    "Euclidean geometry",
+    "Group Relative Policy Optimization (GRPO)",
+    "Qwen2.5VL",
+    "RoboBrain2.0",
+    "zero-shot gains",
+    "spatial reasoning benchmarks",
+    "Super-CLEVR",
+    "Omni3DBench",
+    "VSI-Bench",
+    "MindCube",
+    "vision-language models"
+  ],
+  "authors": [
+    "Shijie Lian",
+    "Changti Wu",
+    "Laurence Tianruo Yang",
+    "Hang Yuan",
+    "Bin Yu",
+    "Lei Zhang",
+    "Kai Chen"
+  ]
+}

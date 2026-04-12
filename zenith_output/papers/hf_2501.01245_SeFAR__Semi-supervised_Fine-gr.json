@@ -1,0 +1,31 @@
+{
+  "id": "2501.01245",
+  "title": "SeFAR: Semi-supervised Fine-grained Action Recognition with Temporal\n  Perturbation and Learning Stabilization",
+  "abstract": "Human action understanding is crucial for the advancement of multimodal\nsystems. While recent developments, driven by powerful large language models\n(LLMs), aim to be general enough to cover a wide range of categories, they\noften overlook the need for more specific capabilities. In this work, we\naddress the more challenging task of Fine-grained Action Recognition (FAR),\nwhich focuses on detailed semantic labels within shorter temporal duration\n(e.g., \"salto backward tucked with 1 turn\"). Given the high costs of annotating\nfine-grained labels and the substantial data needed for fine-tuning LLMs, we\npropose to adopt semi-supervised learning (SSL). Our framework, SeFAR,\nincorporates several innovative designs to tackle these challenges.\nSpecifically, to capture sufficient visual details, we construct Dual-level\ntemporal elements as more effective representations, based on which we design a\nnew strong augmentation strategy for the Teacher-Student learning paradigm\nthrough involving moderate temporal perturbation. Furthermore, to handle the\nhigh uncertainty within the teacher model's predictions for FAR, we propose the\nAdaptive Regulation to stabilize the learning process. Experiments show that\nSeFAR achieves state-of-the-art performance on two FAR datasets, FineGym and\nFineDiving, across various data scopes. It also outperforms other\nsemi-supervised methods on two classical coarse-grained datasets, UCF101 and\nHMDB51. Further analysis and ablation studies validate the effectiveness of our\ndesigns. Additionally, we show that the features extracted by our SeFAR could\nlargely promote the ability of multimodal foundation models to understand\nfine-grained and domain-specific semantics.",
+  "hf_url": "https://huggingface.co/papers/2501.01245",
+  "arxiv_url": "https://arxiv.org/abs/2501.01245",
+  "published_at": "2025-01-02T13:12:12.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/kylehuang9/sefar",
+  "org": null,
+  "tags": [
+    "fine-grained action recognition",
+    "semi-supervised learning",
+    "dual-level temporal elements",
+    "teacher-student learning paradigm",
+    "temporal perturbation",
+    "adaptive regulation",
+    "FineGym",
+    "FineDiving",
+    "UCF101",
+    "HMDB51"
+  ],
+  "authors": [
+    "Yongle Huang",
+    "Haodong Chen",
+    "Zhenbang Xu",
+    "Zihan Jia",
+    "Haozhou Sun",
+    "Dian Shao"
+  ]
+}

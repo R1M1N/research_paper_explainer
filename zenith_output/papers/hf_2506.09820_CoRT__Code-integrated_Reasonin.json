@@ -1,0 +1,39 @@
+{
+  "id": "2506.09820",
+  "title": "CoRT: Code-integrated Reasoning within Thinking",
+  "abstract": "Large Reasoning Models (LRMs) like o1 and DeepSeek-R1 have shown remarkable\nprogress in natural language reasoning with long chain-of-thought (CoT), yet\nthey remain inefficient or inaccurate when handling complex mathematical\noperations. Addressing these limitations through computational tools (e.g.,\ncomputation libraries and symbolic solvers) is promising, but it introduces a\ntechnical challenge: Code Interpreter (CI) brings external knowledge beyond the\nmodel's internal text representations, thus the direct combination is not\nefficient. This paper introduces CoRT, a post-training framework for teaching\nLRMs to leverage CI effectively and efficiently. As a first step, we address\nthe data scarcity issue by synthesizing code-integrated reasoning data through\nHint-Engineering, which strategically inserts different hints at appropriate\npositions to optimize LRM-CI interaction. We manually create 30 high-quality\nsamples, upon which we post-train models ranging from 1.5B to 32B parameters,\nwith supervised fine-tuning, rejection fine-tuning and reinforcement learning.\nOur experimental results demonstrate that Hint-Engineering models achieve 4\\%\nand 8\\% absolute improvements on DeepSeek-R1-Distill-Qwen-32B and\nDeepSeek-R1-Distill-Qwen-1.5B respectively, across five challenging\nmathematical reasoning datasets. Furthermore, Hint-Engineering models use about\n30\\% fewer tokens for the 32B model and 50\\% fewer tokens for the 1.5B model\ncompared with the natural language models. The models and code are available at\nhttps://github.com/ChengpengLi1003/CoRT.",
+  "hf_url": "https://huggingface.co/papers/2506.09820",
+  "arxiv_url": "https://arxiv.org/abs/2506.09820",
+  "published_at": "2025-06-11T14:59:02.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/chengpengli1003/cort",
+  "org": null,
+  "tags": [
+    "Large Reasoning Models",
+    "LRMs",
+    "DeepSeek-R1",
+    "chain-of-thought",
+    "CoT",
+    "complex mathematical operations",
+    "Code Interpreter",
+    "CI",
+    "Hint-Engineering",
+    "supervised fine-tuning",
+    "rejection fine-tuning",
+    "reinforcement learning",
+    "mathematical reasoning datasets"
+  ],
+  "authors": [
+    "Chengpeng Li",
+    "Zhengyang Tang",
+    "Ziniu Li",
+    "Mingfeng Xue",
+    "Keqin Bao",
+    "Tian Ding",
+    "Ruoyu Sun",
+    "Benyou Wang",
+    "Xiang Wang",
+    "Junyang Lin",
+    "Dayiheng Liu"
+  ]
+}

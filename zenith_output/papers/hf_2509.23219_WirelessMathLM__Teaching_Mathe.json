@@ -1,0 +1,40 @@
+{
+  "id": "2509.23219",
+  "title": "WirelessMathLM: Teaching Mathematical Reasoning for LLMs in Wireless\n  Communications with Reinforcement Learning",
+  "abstract": "Large language models (LLMs) excel at general mathematical reasoning but fail\ncatastrophically on specialized technical mathematics. In wireless\ncommunications, where problems require precise manipulation of\ninformation-theoretic bounds, optimization constraints, and signal processing\nformulations, even state-of-the-art models struggle to achieve competent\nperformance. We present WirelessMathLM, demonstrating that compact models\n(0.5B-7B parameters) can match or exceed much larger models through\ndomain-specific reinforcement learning with verifiable rewards. Our key insight\nis that wireless mathematics problems possess a unique property--verifiable\ncorrectness--that enables effective reinforcement learning without human\nfeedback. We construct WirelessMathBench-XL, a comprehensive benchmark of 4,027\nproblems from 970 papers. Using Group Relative Policy Optimization (GRPO) with\nbinary verification rewards, we train models directly from base checkpoints\nwithout supervised warm-start. Our 7B model achieves 39.5% accuracy on\nWirelessMathBench-XL, approaching GPT-4o (40.4%) while using about 100 times\nfewer parameters than DeepSeek-R1 (671B, 57.4%). Remarkably, GRPO training\nnearly doubles performance across all model scales (0.5B +11%, 3B +103%, 7B\n+81%), with positive transfer to general mathematics benchmarks--our models\ngain +8.4 points on average across MATH, Minerva-Math, OlympiadBench, AMC, and\nAIME without any training on these tasks.",
+  "hf_url": "https://huggingface.co/papers/2509.23219",
+  "arxiv_url": "https://arxiv.org/abs/2509.23219",
+  "published_at": "2025-09-27T09:58:03.000Z",
+  "upvotes": 19,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large language models",
+    "wireless communications",
+    "information-theoretic bounds",
+    "optimization constraints",
+    "signal processing",
+    "domain-specific reinforcement learning",
+    "verifiable rewards",
+    "WirelessMathLM",
+    "WirelessMathBench-XL",
+    "Group Relative Policy Optimization",
+    "GRPO",
+    "binary verification rewards",
+    "DeepSeek-R1",
+    "MATH",
+    "Minerva-Math",
+    "OlympiadBench",
+    "AMC",
+    "AIME"
+  ],
+  "authors": [
+    "Xin Li",
+    "Mengbing Liu",
+    "Yiyang Zhu",
+    "Wenhe Zhang",
+    "Li Wei",
+    "Jiancheng An",
+    "Chau Yuen"
+  ]
+}

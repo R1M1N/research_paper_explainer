@@ -1,0 +1,41 @@
+{
+  "id": "2512.16229",
+  "title": "LoPA: Scaling dLLM Inference via Lookahead Parallel Decoding",
+  "abstract": "Diffusion Large Language Models (dLLMs) have demonstrated significant potential for high-speed inference. However, current confidence-driven decoding strategies are constrained by limited parallelism, typically achieving only 1--3 tokens per forward pass (TPF). In this work, we identify that the degree of parallelism during dLLM inference is highly sensitive to the Token Filling Order (TFO). Then, we introduce Lookahead PArallel Decoding LoPA, a training-free, plug-and-play algorithm, to identify a superior TFO and hence accelerate inference. LoPA concurrently explores distinct candidate TFOs via parallel branches, and selects the one with the highest potential for future parallelism based on branch confidence. We apply LoPA to the state-of-the-art D2F model and observe a substantial enhancement in decoding efficiency. Notably, LoPA increases the TPF of D2F-Dream to 10.1 on the GSM8K while maintaining performance superior to the Dream baseline. Furthermore, to facilitate this unprecedented degree of parallelism, we develop a specialized multi-device inference system featuring Branch Parallelism (BP), which achieves a single-sample throughput of 1073.9 tokens per second under multi-GPU deployment. The code is available at https://github.com/zhijie-group/LoPA.",
+  "hf_url": "https://huggingface.co/papers/2512.16229",
+  "arxiv_url": "https://arxiv.org/abs/2512.16229",
+  "published_at": "2025-12-18T06:22:01.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/zhijie-group/LoPA",
+  "org": "SJTU-DENG-Lab",
+  "tags": [
+    "Diffusion Large Language Models",
+    "dLLMs",
+    "confidence-driven decoding",
+    "Token Filling Order",
+    "TFO",
+    "Lookahead PArallel Decoding",
+    "LoPA",
+    "branch confidence",
+    "D2F model",
+    "GSM8K",
+    "Dream baseline",
+    "Branch Parallelism",
+    "BP",
+    "multi-device inference system",
+    "single-sample throughput"
+  ],
+  "authors": [
+    "Chenkai Xu",
+    "Yijie Jin",
+    "Jiajun Li",
+    "Yi Tu",
+    "Guoping Long",
+    "Dandan Tu",
+    "Mingcong Song",
+    "Hongjie Si",
+    "Tianqi Hou",
+    "Junchi Yan",
+    "Zhijie Deng"
+  ]
+}

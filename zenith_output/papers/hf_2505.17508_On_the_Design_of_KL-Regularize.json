@@ -1,0 +1,36 @@
+{
+  "id": "2505.17508",
+  "title": "On the Design of KL-Regularized Policy Gradient Algorithms for LLM\n  Reasoning",
+  "abstract": "Policy gradient algorithms have been successfully applied to enhance the\nreasoning capabilities of large language models (LLMs). Despite the widespread\nuse of Kullback-Leibler (KL) regularization in policy gradient algorithms to\nstabilize training, the systematic exploration of how different KL divergence\nformulations can be estimated and integrated into surrogate loss functions for\nonline reinforcement learning (RL) presents a nuanced and systematically\nexplorable design space. In this paper, we propose regularized policy gradient\n(RPG), a systematic framework for deriving and analyzing KL-regularized policy\ngradient methods in the online RL setting. We derive policy gradients and\ncorresponding surrogate loss functions for objectives regularized by both\nforward and reverse KL divergences, considering both normalized and\nunnormalized policy distributions. Furthermore, we present derivations for\nfully differentiable loss functions as well as REINFORCE-style gradient\nestimators, accommodating diverse algorithmic needs. We conduct extensive\nexperiments on RL for LLM reasoning using these methods, showing improved or\ncompetitive results in terms of training stability and performance compared to\nstrong baselines such as GRPO, REINFORCE++, and DAPO. The code is available at\nhttps://github.com/complex-reasoning/RPG.",
+  "hf_url": "https://huggingface.co/papers/2505.17508",
+  "arxiv_url": "https://arxiv.org/abs/2505.17508",
+  "published_at": "2025-05-23T06:01:21.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/complex-reasoning/RPG",
+  "org": "math-ai",
+  "tags": [
+    "policy gradient algorithms",
+    "KL regularization",
+    "KL divergence",
+    "surrogate loss functions",
+    "online reinforcement learning",
+    "full differentiable loss functions",
+    "REINFORCE-style gradient estimators",
+    "GRPO",
+    "REINFORCE++",
+    "DAPO",
+    "regularized policy gradient (RPG)",
+    "forward KL divergence",
+    "reverse KL divergence",
+    "normalized policy distributions",
+    "unnormalized policy distributions"
+  ],
+  "authors": [
+    "Yifan Zhang",
+    "Yifeng Liu",
+    "Huizhuo Yuan",
+    "Yang Yuan",
+    "Quanquan Gu",
+    "Andrew C Yao"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2508.00367",
+  "title": "Representation Shift: Unifying Token Compression with FlashAttention",
+  "abstract": "Transformers have demonstrated remarkable success across vision, language,\nand video. Yet, increasing task complexity has led to larger models and more\ntokens, raising the quadratic cost of self-attention and the overhead of GPU\nmemory access. To reduce the computation cost of self-attention, prior work has\nproposed token compression techniques that drop redundant or less informative\ntokens. Meanwhile, fused attention kernels such as FlashAttention have been\ndeveloped to alleviate memory overhead by avoiding attention map construction\nand its associated I/O to HBM. This, however, makes it incompatible with most\ntraining-free token compression methods, which rely on attention maps to\ndetermine token importance. Here, we propose Representation Shift, a\ntraining-free, model-agnostic metric that measures the degree of change in each\ntoken's representation. This seamlessly integrates token compression with\nFlashAttention, without attention maps or retraining. Our method further\ngeneralizes beyond Transformers to CNNs and state space models. Extensive\nexperiments show that Representation Shift enables effective token compression\ncompatible with FlashAttention, yielding significant speedups of up to 5.5% and\n4.4% in video-text retrieval and video QA, respectively. Code is available at\nhttps://github.com/mlvlab/Representation-Shift.",
+  "hf_url": "https://huggingface.co/papers/2508.00367",
+  "arxiv_url": "https://arxiv.org/abs/2508.00367",
+  "published_at": "2025-08-01T06:53:55.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/mlvlab/Representation-Shift",
+  "org": null,
+  "tags": [
+    "Transformers",
+    "self-attention",
+    "token compression",
+    "FlashAttention",
+    "token importance",
+    "Representation Shift",
+    "CNNs",
+    "state space models",
+    "video-text retrieval",
+    "video QA"
+  ],
+  "authors": [
+    "Joonmyung Choi",
+    "Sanghyeok Lee",
+    "Byungoh Ko",
+    "Eunseo Kim",
+    "Jihyung Kil",
+    "Hyunwoo J. Kim"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2506.22432",
+  "title": "Shape-for-Motion: Precise and Consistent Video Editing with 3D Proxy",
+  "abstract": "Recent advances in deep generative modeling have unlocked unprecedented\nopportunities for video synthesis. In real-world applications, however, users\noften seek tools to faithfully realize their creative editing intentions with\nprecise and consistent control. Despite the progress achieved by existing\nmethods, ensuring fine-grained alignment with user intentions remains an open\nand challenging problem. In this work, we present Shape-for-Motion, a novel\nframework that incorporates a 3D proxy for precise and consistent video\nediting. Shape-for-Motion achieves this by converting the target object in the\ninput video to a time-consistent mesh, i.e., a 3D proxy, allowing edits to be\nperformed directly on the proxy and then inferred back to the video frames. To\nsimplify the editing process, we design a novel Dual-Propagation Strategy that\nallows users to perform edits on the 3D mesh of a single frame, and the edits\nare then automatically propagated to the 3D meshes of the other frames. The 3D\nmeshes for different frames are further projected onto the 2D space to produce\nthe edited geometry and texture renderings, which serve as inputs to a\ndecoupled video diffusion model for generating edited results. Our framework\nsupports various precise and physically-consistent manipulations across the\nvideo frames, including pose editing, rotation, scaling, translation, texture\nmodification, and object composition. Our approach marks a key step toward\nhigh-quality, controllable video editing workflows. Extensive experiments\ndemonstrate the superiority and effectiveness of our approach. Project page:\nhttps://shapeformotion.github.io/",
+  "hf_url": "https://huggingface.co/papers/2506.22432",
+  "arxiv_url": "https://arxiv.org/abs/2506.22432",
+  "published_at": "2025-06-27T17:59:01.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/yuhaoliu7456/Shape-for-Motion",
+  "org": null,
+  "tags": [
+    "3D proxy",
+    "Dual-Propagation Strategy",
+    "3D meshes",
+    "2D space",
+    "video diffusion model",
+    "pose editing",
+    "rotation",
+    "scaling",
+    "translation",
+    "texture modification",
+    "object composition"
+  ],
+  "authors": [
+    "Yuhao Liu",
+    "Tengfei Wang",
+    "Fang Liu",
+    "Zhenwei Wang",
+    "Rynson W. H. Lau"
+  ]
+}

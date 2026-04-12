@@ -1,0 +1,43 @@
+{
+  "id": "2602.03510",
+  "title": "Semantic Routing: Exploring Multi-Layer LLM Feature Weighting for Diffusion Transformers",
+  "abstract": "Recent DiT-based text-to-image models increasingly adopt LLMs as text encoders, yet text conditioning remains largely static and often utilizes only a single LLM layer, despite pronounced semantic hierarchy across LLM layers and non-stationary denoising dynamics over both diffusion time and network depth. To better match the dynamic process of DiT generation and thereby enhance the diffusion model's generative capability, we introduce a unified normalized convex fusion framework equipped with lightweight gates to systematically organize multi-layer LLM hidden states via time-wise, depth-wise, and joint fusion. Experiments establish Depth-wise Semantic Routing as the superior conditioning strategy, consistently improving text-image alignment and compositional generation (e.g., +9.97 on the GenAI-Bench Counting task). Conversely, we find that purely time-wise fusion can paradoxically degrade visual generation fidelity. We attribute this to a train-inference trajectory mismatch: under classifier-free guidance, nominal timesteps fail to track the effective SNR, causing semantically mistimed feature injection during inference. Overall, our results position depth-wise routing as a strong and effective baseline and highlight the critical need for trajectory-aware signals to enable robust time-dependent conditioning.",
+  "hf_url": "https://huggingface.co/papers/2602.03510",
+  "arxiv_url": "https://arxiv.org/abs/2602.03510",
+  "published_at": "2026-02-03T13:30:13.000Z",
+  "upvotes": 27,
+  "github_url": null,
+  "org": "KlingTeam",
+  "tags": [
+    "DiT-based text-to-image models",
+    "LLMs",
+    "text encoders",
+    "diffusion models",
+    "normalized convex fusion",
+    "lightweight gates",
+    "multi-layer LLM hidden states",
+    "time-wise fusion",
+    "depth-wise fusion",
+    "joint fusion",
+    "classifier-free guidance",
+    "effective SNR",
+    "semantic hierarchy",
+    "generative capability",
+    "text-image alignment",
+    "compositional generation",
+    "Depth-wise Semantic Routing",
+    "train-inference trajectory mismatch"
+  ],
+  "authors": [
+    "Bozhou Li",
+    "Yushuo Guan",
+    "Haolin Li",
+    "Bohan Zeng",
+    "Yiyan Ji",
+    "Yue Ding",
+    "Pengfei Wan",
+    "Kun Gai",
+    "Yuanxing Zhang",
+    "Wentao Zhang"
+  ]
+}

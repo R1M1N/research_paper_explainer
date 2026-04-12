@@ -1,0 +1,27 @@
+{
+  "id": "2510.24211",
+  "title": "MC-SJD : Maximal Coupling Speculative Jacobi Decoding for Autoregressive\n  Visual Generation Acceleration",
+  "abstract": "While autoregressive (AR) modeling has recently emerged as a new paradigm in\nvisual generation, its practical adoption is severely constrained by the slow\ninference speed of per-token generation, which often requires thousands of\nsteps to produce a single sample. To address this challenge, we propose MC-SJD,\na training-free, lossless parallel decoding framework designed to accelerate AR\nvisual generation by extending the recently introduced Speculative Jacobi\nDecoding (SJD). Although SJD shows strong potential for accelerating AR\ngeneration, we demonstrate that token instability across iterations\nsignificantly reduces the acceptance rate, a limitation that primarily arises\nfrom the independent sampling process used during draft token generation. To\novercome this, we introduce MC-SJD, an information-theoretic approach based on\ncoupling, which substantially accelerates standard SJD by maximizing the\nprobability of sampling identical draft tokens across consecutive iterations,\nall while preserving its lossless property. Remarkably, this method requires\nonly a single-line modification to the existing algorithm, yet achieves\nsubstantial performance gains, delivering up to a ~4.2x acceleration in image\ngeneration and ~13.3x acceleration in video generation compared to standard AR\ndecoding, without any degradation in output quality.",
+  "hf_url": "https://huggingface.co/papers/2510.24211",
+  "arxiv_url": "https://arxiv.org/abs/2510.24211",
+  "published_at": "2025-10-28T09:26:27.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "autoregressive modeling",
+    "parallel decoding",
+    "Speculative Jacobi Decoding",
+    "token instability",
+    "information-theoretic approach",
+    "coupling",
+    "image generation",
+    "video generation"
+  ],
+  "authors": [
+    "Junhyuk So",
+    "Hyunho Kook",
+    "Chaeyeon Jang",
+    "Eunhyeok Park"
+  ]
+}

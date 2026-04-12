@@ -1,0 +1,32 @@
+{
+  "id": "2503.17760",
+  "title": "CODA: Repurposing Continuous VAEs for Discrete Tokenization",
+  "abstract": "Discrete visual tokenizers transform images into a sequence of tokens,\nenabling token-based visual generation akin to language models. However, this\nprocess is inherently challenging, as it requires both compressing visual\nsignals into a compact representation and discretizing them into a fixed set of\ncodes. Traditional discrete tokenizers typically learn the two tasks jointly,\noften leading to unstable training, low codebook utilization, and limited\nreconstruction quality. In this paper, we introduce\nCODA(COntinuous-to-Discrete Adaptation), a\nframework that decouples compression and discretization. Instead of training\ndiscrete tokenizers from scratch, CODA adapts off-the-shelf continuous VAEs --\nalready optimized for perceptual compression -- into discrete tokenizers via a\ncarefully designed discretization process. By primarily focusing on\ndiscretization, CODA ensures stable and efficient training while retaining the\nstrong visual fidelity of continuous VAEs. Empirically, with 6\ntimes less training budget than standard VQGAN, our approach achieves a\nremarkable codebook utilization of 100% and notable reconstruction FID (rFID)\nof 0.43 and 1.34 for 8 times and 16 times\ncompression on ImageNet 256times 256 benchmark.",
+  "hf_url": "https://huggingface.co/papers/2503.17760",
+  "arxiv_url": "https://arxiv.org/abs/2503.17760",
+  "published_at": "2025-03-22T12:59:00.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/LeapLabTHU/CODA",
+  "org": null,
+  "tags": [
+    "discrete visual tokenizers",
+    "token-based visual generation",
+    "language models",
+    "compression",
+    "discretization",
+    "continuous VAEs",
+    "perceptual compression",
+    "codebook utilization",
+    "reconstruction FID",
+    "ImageNet benchmark"
+  ],
+  "authors": [
+    "Zeyu Liu",
+    "Zanlin Ni",
+    "Yeguo Hua",
+    "Xin Deng",
+    "Xiao Ma",
+    "Cheng Zhong",
+    "Gao Huang"
+  ]
+}

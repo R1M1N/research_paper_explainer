@@ -1,0 +1,29 @@
+{
+  "id": "2506.02294",
+  "title": "Improving Knowledge Distillation Under Unknown Covariate Shift Through\n  Confidence-Guided Data Augmentation",
+  "abstract": "Large foundation models trained on extensive datasets demonstrate strong\nzero-shot capabilities in various domains. To replicate their success when data\nand model size are constrained, knowledge distillation has become an\nestablished tool for transferring knowledge from foundation models to small\nstudent networks. However, the effectiveness of distillation is critically\nlimited by the available training data. This work addresses the common\npractical issue of covariate shift in knowledge distillation, where spurious\nfeatures appear during training but not at test time. We ask the question: when\nthese spurious features are unknown, yet a robust teacher is available, is it\npossible for a student to also become robust to them? We address this problem\nby introducing a novel diffusion-based data augmentation strategy that\ngenerates images by maximizing the disagreement between the teacher and the\nstudent, effectively creating challenging samples that the student struggles\nwith. Experiments demonstrate that our approach significantly improves worst\ngroup and mean group accuracy on CelebA and SpuCo Birds as well as the spurious\nmAUC on spurious ImageNet under covariate shift, outperforming state-of-the-art\ndiffusion-based data augmentation baselines",
+  "hf_url": "https://huggingface.co/papers/2506.02294",
+  "arxiv_url": "https://arxiv.org/abs/2506.02294",
+  "published_at": "2025-06-02T22:15:59.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "knowledge distillation",
+    "diffusion-based data augmentation",
+    "covariate shift",
+    "teacher-student model",
+    "CelebA",
+    "SpuCo Birds",
+    "spurious ImageNet",
+    "mean group accuracy",
+    "worst group accuracy",
+    "spurious mAUC"
+  ],
+  "authors": [
+    "Niclas Popp",
+    "Kevin Alexander Laube",
+    "Matthias Hein",
+    "Lukas Schott"
+  ]
+}

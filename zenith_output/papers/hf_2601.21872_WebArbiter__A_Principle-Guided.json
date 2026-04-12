@@ -1,0 +1,31 @@
+{
+  "id": "2601.21872",
+  "title": "WebArbiter: A Principle-Guided Reasoning Process Reward Model for Web Agents",
+  "abstract": "Web agents hold great potential for automating complex computer tasks, yet their interactions involve long-horizon, sequential decision-making with irreversible actions. In such settings, outcome-based supervision is sparse and delayed, often rewarding incorrect trajectories and failing to support inference-time scaling. This motivates the use of Process Reward Models (WebPRMs) for web navigation, but existing approaches remain limited: scalar WebPRMs collapse progress into coarse, weakly grounded signals, while checklist-based WebPRMs rely on brittle template matching that fails under layout or semantic changes and often mislabels superficially correct actions as successful, providing little insight or interpretability. To address these challenges, we introduce WebArbiter, a reasoning-first, principle-inducing WebPRM that formulates reward modeling as text generation, producing structured justifications that conclude with a preference verdict and identify the action most conducive to task completion under the current context. Training follows a two-stage pipeline: reasoning distillation equips the model with coherent principle-guided reasoning, and reinforcement learning corrects teacher biases by directly aligning verdicts with correctness, enabling stronger generalization. To support systematic evaluation, we release WebPRMBench, a comprehensive benchmark spanning four diverse web environments with rich tasks and high-quality preference annotations. On WebPRMBench, WebArbiter-7B outperforms the strongest baseline, GPT-5, by 9.1 points. In reward-guided trajectory search on WebArena-Lite, it surpasses the best prior WebPRM by up to 7.2 points, underscoring its robustness and practical value in real-world complex web tasks.",
+  "hf_url": "https://huggingface.co/papers/2601.21872",
+  "arxiv_url": "https://arxiv.org/abs/2601.21872",
+  "published_at": "2026-01-29T15:39:50.000Z",
+  "upvotes": 0,
+  "github_url": null,
+  "org": "LMU",
+  "tags": [
+    "WebPRMs",
+    "text generation",
+    "preference verdicts",
+    "reasoning distillation",
+    "reinforcement learning",
+    "reward modeling",
+    "web navigation",
+    "structured justifications",
+    "trajectory search",
+    "WebPRMBench",
+    "WebArena-Lite"
+  ],
+  "authors": [
+    "Yao Zhang",
+    "Shijie Tang",
+    "Zeyu Li",
+    "Zhen Han",
+    "Volker Tresp"
+  ]
+}

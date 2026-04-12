@@ -1,0 +1,27 @@
+{
+  "id": "2506.04956",
+  "title": "FEAT: Full-Dimensional Efficient Attention Transformer for Medical Video\n  Generation",
+  "abstract": "Synthesizing high-quality dynamic medical videos remains a significant\nchallenge due to the need for modeling both spatial consistency and temporal\ndynamics. Existing Transformer-based approaches face critical limitations,\nincluding insufficient channel interactions, high computational complexity from\nself-attention, and coarse denoising guidance from timestep embeddings when\nhandling varying noise levels. In this work, we propose FEAT, a\nfull-dimensional efficient attention Transformer, which addresses these issues\nthrough three key innovations: (1) a unified paradigm with sequential\nspatial-temporal-channel attention mechanisms to capture global dependencies\nacross all dimensions, (2) a linear-complexity design for attention mechanisms\nin each dimension, utilizing weighted key-value attention and global channel\nattention, and (3) a residual value guidance module that provides fine-grained\npixel-level guidance to adapt to different noise levels. We evaluate FEAT on\nstandard benchmarks and downstream tasks, demonstrating that FEAT-S, with only\n23\\% of the parameters of the state-of-the-art model Endora, achieves\ncomparable or even superior performance. Furthermore, FEAT-L surpasses all\ncomparison methods across multiple datasets, showcasing both superior\neffectiveness and scalability. Code is available at\nhttps://github.com/Yaziwel/FEAT.",
+  "hf_url": "https://huggingface.co/papers/2506.04956",
+  "arxiv_url": "https://arxiv.org/abs/2506.04956",
+  "published_at": "2025-06-05T12:31:02.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/Yaziwel/FEAT",
+  "org": null,
+  "tags": [
+    "Transformer-based approaches",
+    "sequential spatial-temporal-channel attention mechanisms",
+    "linear-complexity design",
+    "weighted key-value attention",
+    "global channel attention",
+    "residual value guidance module"
+  ],
+  "authors": [
+    "Huihan Wang",
+    "Zhiwen Yang",
+    "Hui Zhang",
+    "Dan Zhao",
+    "Bingzheng Wei",
+    "Yan Xu"
+  ]
+}

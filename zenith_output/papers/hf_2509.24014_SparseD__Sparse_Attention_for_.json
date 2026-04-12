@@ -1,0 +1,32 @@
+{
+  "id": "2509.24014",
+  "title": "SparseD: Sparse Attention for Diffusion Language Models",
+  "abstract": "While diffusion language models (DLMs) offer a promising alternative to\nautoregressive models (ARs), existing open-source DLMs suffer from high\ninference latency. This bottleneck is mainly due to the attention's quadratic\ncomplexity with respect to context length in computing all query-key pairs.\nIntuitively, to reduce this complexity, a natural strategy is to restrict\nattention to sparse patterns that retain only the most relevant connections.\nSuch approaches are well-established in ARs, where attention follows fixed and\nclearly defined sparse patterns. However, in DLMs, we observe distinct sparsity\nbehaviors: (1) attention patterns vary across heads, (2) attention patterns in\neach head remain highly similar across denoising steps, and (3) early denoising\nsteps are critical for generation. These findings render sparse attention\nmethods designed for ARs largely incompatible with DLMs, as they fail to\ncapture head-specific structures and risk degrading generation when applied in\nearly denoising steps. To address these challenges, we propose SparseD, a novel\nsparse attention method for DLMs. Leveraging the observations, SparseD only\nrequires pre-computing head-specific sparse patterns one time, and reuses them\nacross all steps. This prevents recomputing sparse patterns at each denoising\nstep. Meanwhile, SparseD uses full attention in the early steps, then switches\nto sparse attention later to maintain generation quality. Together, these\nestablish SparseD as a practical and efficient solution for deploying DLMs in\nlong-context applications. Experimental results demonstrate that SparseD\nachieves lossless acceleration, delivering up to 1.50times speedup over\nFlashAttention at a 64k context length with 1,024 denoising steps.",
+  "hf_url": "https://huggingface.co/papers/2509.24014",
+  "arxiv_url": "https://arxiv.org/abs/2509.24014",
+  "published_at": "2025-09-28T18:10:10.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/INV-WZQ/SparseD",
+  "org": null,
+  "tags": [
+    "diffusion language models",
+    "autoregressive models",
+    "attention",
+    "quadratic complexity",
+    "context length",
+    "query-key pairs",
+    "sparse attention",
+    "denoising steps",
+    "SparseD",
+    "head-specific structures",
+    "generation quality",
+    "FlashAttention"
+  ],
+  "authors": [
+    "Zeqing Wang",
+    "Gongfan Fang",
+    "Xinyin Ma",
+    "Xingyi Yang",
+    "Xinchao Wang"
+  ]
+}

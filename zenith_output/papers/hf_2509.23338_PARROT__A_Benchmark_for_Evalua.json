@@ -1,0 +1,32 @@
+{
+  "id": "2509.23338",
+  "title": "PARROT: A Benchmark for Evaluating LLMs in Cross-System SQL Translation",
+  "abstract": "Large language models (LLMS) have shown increasing effectiveness in\nText-to-SQL tasks. However, another closely related problem, Cross-System SQL\nTranslation (a.k.a., SQL-to-SQL), which adapts a query written for one database\nsystem (e.g., MySQL) into its equivalent one for another system (e.g.,\nClickHouse), is of great practical importance but remains underexplored.\nExisting SQL benchmarks are not well-suited for SQL-to-SQL evaluation, which\n(1) focus on a limited set of database systems (often just SQLite) and (2)\ncannot capture many system-specific SQL dialects (e.g., customized functions,\ndata types, and syntax rules). Thus, in this paper, we introduce PARROT, a\nPractical And Realistic BenchmaRk for CrOss-System SQL Translation. PARROT\ncomprises 598 translation pairs from 38 open-source benchmarks and real-world\nbusiness services, specifically prepared to challenge system-specific SQL\nunderstanding (e.g., LLMS achieve lower than 38.53% accuracy on average). We\nalso provide multiple benchmark variants, including PARROT-Diverse with 28,003\ntranslations (for extensive syntax testing) and PARROT-Simple with 5,306\nrepresentative samples (for focused stress testing), covering 22\nproduction-grade database systems. To promote future research, we release a\npublic leaderboard and source code at: https://code4db.github.io/parrot-bench/.",
+  "hf_url": "https://huggingface.co/papers/2509.23338",
+  "arxiv_url": "https://arxiv.org/abs/2509.23338",
+  "published_at": "2025-09-27T14:41:13.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/weAIDB/PARROT",
+  "org": "SJTU",
+  "tags": [
+    "Large language models",
+    "Text-to-SQL",
+    "Cross-System SQL Translation",
+    "SQL-to-SQL",
+    "database systems",
+    "SQL dialects",
+    "PARROT",
+    "benchmark",
+    "system-specific SQL",
+    "public leaderboard"
+  ],
+  "authors": [
+    "Wei Zhou",
+    "Guoliang Li",
+    "Haoyu Wang",
+    "Yuxing Han",
+    "Xufei Wu",
+    "Fan Wu",
+    "Xuanhe Zhou"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2602.01734",
+  "title": "MSign: An Optimizer Preventing Training Instability in Large Language Models via Stable Rank Restoration",
+  "abstract": "Training instability remains a critical challenge in large language model (LLM) pretraining, often manifesting as sudden gradient explosions that waste significant computational resources. We study training failures in a 5M-parameter NanoGPT model scaled via \u03bcP, identifying two key phenomena preceding collapse: (1) rapid decline in weight matrix stable rank (ratio of squared Frobenius norm to squared spectral norm), and (2) increasing alignment between adjacent layer Jacobians. We prove theoretically that these two conditions jointly cause exponential gradient norm growth with network depth. To break this instability mechanism, we propose MSign, a new optimizer that periodically applies matrix sign operations to restore stable rank. Experiments on models from 5M to 3B parameters demonstrate that MSign effectively prevents training failures with a computational overhead of less than 7.0%.",
+  "hf_url": "https://huggingface.co/papers/2602.01734",
+  "arxiv_url": "https://arxiv.org/abs/2602.01734",
+  "published_at": "2026-02-02T07:18:45.000Z",
+  "upvotes": 32,
+  "github_url": null,
+  "org": "microsoft",
+  "tags": [
+    "large language model",
+    "pretraining",
+    "gradient explosions",
+    "weight matrix stable rank",
+    "Frobenius norm",
+    "spectral norm",
+    "Jacobian",
+    "matrix sign operations",
+    "optimizer"
+  ],
+  "authors": [
+    "Lianhai Ren",
+    "Yucheng Ding",
+    "Xiao Liu",
+    "Qianxiao Li",
+    "Peng Cheng",
+    "Yeyun Gong"
+  ]
+}

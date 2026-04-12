@@ -1,0 +1,32 @@
+{
+  "id": "2503.02812",
+  "title": "Q-Filters: Leveraging QK Geometry for Efficient KV Cache Compression",
+  "abstract": "Autoregressive language models rely on a Key-Value (KV) Cache, which avoids\nre-computing past hidden states during generation, making it faster. As model\nsizes and context lengths grow, the KV Cache becomes a significant memory\nbottleneck, which calls for compression methods that limit its size during\ngeneration. In this paper, we discover surprising properties of Query (Q) and\nKey (K) vectors that allow us to efficiently approximate attention scores\nwithout computing the attention maps. We propose Q-Filters, a training-free KV\nCache compression method that filters out less crucial Key-Value pairs based on\na single context-agnostic projection. Contrarily to many alternatives,\nQ-Filters is compatible with FlashAttention, as it does not require direct\naccess to attention weights. Experimental results in long-context settings\ndemonstrate that Q-Filters is competitive with attention-based compression\nmethods such as SnapKV in retrieval tasks while consistently outperforming\nefficient compression schemes such as Streaming-LLM in generation setups.\nNotably, Q-Filters achieves a 99% accuracy in the needle-in-a-haystack task\nwith a x32 compression level while reducing the generation perplexity drop by\nup to 65% in text generation compared to Streaming-LLM.",
+  "hf_url": "https://huggingface.co/papers/2503.02812",
+  "arxiv_url": "https://arxiv.org/abs/2503.02812",
+  "published_at": "2025-03-04T17:37:49.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/NathanGodey/qfilters",
+  "org": null,
+  "tags": [
+    "Key-Value Cache",
+    "autoregressive language models",
+    "Query vectors",
+    "Key vectors",
+    "attention scores",
+    "FlashAttention",
+    "SnapKV",
+    "Streaming-LLM",
+    "needle-in-a-haystack task",
+    "generation perplexity"
+  ],
+  "authors": [
+    "Nathan Godey",
+    "Alessio Devoto",
+    "Yu Zhao",
+    "Simone Scardapane",
+    "Pasquale Minervini",
+    "\u00c9ric de la Clergerie",
+    "Beno\u00eet Sagot"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2512.09106",
+  "title": "Learning Unmasking Policies for Diffusion Language Models",
+  "abstract": "Diffusion (Large) Language Models (dLLMs) now match the downstream performance of their autoregressive counterparts on many tasks, while holding the promise of being more efficient during inference. One particularly successful variant is masked discrete diffusion, in which a buffer filled with special mask tokens is progressively replaced with tokens sampled from the model's vocabulary. Efficiency can be gained by unmasking several tokens in parallel, but doing too many at once risks degrading the generation quality. Thus, one critical design aspect of dLLMs is the sampling procedure that selects, at each step of the diffusion process, which tokens to replace. Indeed, recent work has found that heuristic strategies such as confidence thresholding lead to both higher quality and token throughput compared to random unmasking. However, such heuristics have downsides: they require manual tuning, and we observe that their performance degrades with larger buffer sizes. In this work, we instead propose to train sampling procedures using reinforcement learning. Specifically, we formalize masked diffusion sampling as a Markov decision process in which the dLLM serves as the environment, and propose a lightweight policy architecture based on a single-layer transformer that maps dLLM token confidences to unmasking decisions. Our experiments show that these trained policies match the performance of state-of-the-art heuristics when combined with semi-autoregressive generation, while outperforming them in the full diffusion setting. We also examine the transferability of these policies, finding that they can generalize to new underlying dLLMs and longer sequence lengths. However, we also observe that their performance degrades when applied to out-of-domain data, and that fine-grained tuning of the accuracy-efficiency trade-off can be challenging with our approach.",
+  "hf_url": "https://huggingface.co/papers/2512.09106",
+  "arxiv_url": "https://arxiv.org/abs/2512.09106",
+  "published_at": "2025-12-09T20:44:33.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": "apple",
+  "tags": [
+    "diffusion (large) language models",
+    "masked discrete diffusion",
+    "buffer",
+    "mask tokens",
+    "sampling procedure",
+    "confidence thresholding",
+    "reinforcement learning",
+    "Markov decision process",
+    "single-layer transformer",
+    "semi-autoregressive generation",
+    "full diffusion setting",
+    "transferability",
+    "out-of-domain data",
+    "accuracy-efficiency trade-off"
+  ],
+  "authors": [
+    "Metod Jazbec",
+    "Theo X. Olausson",
+    "Louis B\u00e9thune",
+    "Pierre Ablin",
+    "Michael Kirchhof",
+    "Joao Monterio",
+    "Victor Turrisi",
+    "Jason Ramapuram",
+    "Marco Cuturi"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2509.25339",
+  "title": "VisualOverload: Probing Visual Understanding of VLMs in Really Dense\n  Scenes",
+  "abstract": "Is basic visual understanding really solved in state-of-the-art VLMs? We\npresent VisualOverload, a slightly different visual question answering (VQA)\nbenchmark comprising 2,720 question-answer pairs, with privately held\nground-truth responses. Unlike prior VQA datasets that typically focus on near\nglobal image understanding, VisualOverload challenges models to perform simple,\nknowledge-free vision tasks in densely populated (or, overloaded) scenes. Our\ndataset consists of high-resolution scans of public-domain paintings that are\npopulated with multiple figures, actions, and unfolding subplots set against\nelaborately detailed backdrops. We manually annotated these images with\nquestions across six task categories to probe for a thorough understanding of\nthe scene. We hypothesize that current benchmarks overestimate the performance\nof VLMs, and encoding and reasoning over details is still a challenging task\nfor them, especially if they are confronted with densely populated scenes.\nIndeed, we observe that even the best model (o3) out of 37 tested models only\nachieves 19.6% accuracy on our hardest test split and overall 69.5% accuracy on\nall questions. Beyond a thorough evaluation, we complement our benchmark with\nan error analysis that reveals multiple failure modes, including a lack of\ncounting skills, failure in OCR, and striking logical inconsistencies under\ncomplex tasks. Altogether, VisualOverload exposes a critical gap in current\nvision models and offers a crucial resource for the community to develop better\nmodels.\n  Benchmark: http://paulgavrikov.github.io/visualoverload",
+  "hf_url": "https://huggingface.co/papers/2509.25339",
+  "arxiv_url": "https://arxiv.org/abs/2509.25339",
+  "published_at": "2025-09-29T18:00:25.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/paulgavrikov/visualoverload",
+  "org": null,
+  "tags": [
+    "visual question answering",
+    "VQA",
+    "densely populated scenes",
+    "high-resolution scans",
+    "public-domain paintings",
+    "manual annotation",
+    "task categories",
+    "error analysis",
+    "counting skills",
+    "OCR",
+    "logical inconsistencies",
+    "vision models"
+  ],
+  "authors": [
+    "Paul Gavrikov",
+    "Wei Lin",
+    "M. Jehanzeb Mirza",
+    "Soumya Jahagirdar",
+    "Muhammad Huzaifa",
+    "Sivan Doveh",
+    "Serena Yeung-Levy",
+    "James Glass",
+    "Hilde Kuehne"
+  ]
+}

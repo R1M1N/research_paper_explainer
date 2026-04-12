@@ -1,0 +1,36 @@
+{
+  "id": "2502.11748",
+  "title": "ILIAS: Instance-Level Image retrieval At Scale",
+  "abstract": "This work introduces ILIAS, a new test dataset for Instance-Level Image\nretrieval At Scale. It is designed to evaluate the ability of current and\nfuture foundation models and retrieval techniques to recognize particular\nobjects. The key benefits over existing datasets include large scale, domain\ndiversity, accurate ground truth, and a performance that is far from saturated.\nILIAS includes query and positive images for 1,000 object instances, manually\ncollected to capture challenging conditions and diverse domains. Large-scale\nretrieval is conducted against 100 million distractor images from YFCC100M. To\navoid false negatives without extra annotation effort, we include only query\nobjects confirmed to have emerged after 2014, i.e. the compilation date of\nYFCC100M. An extensive benchmarking is performed with the following\nobservations: i) models fine-tuned on specific domains, such as landmarks or\nproducts, excel in that domain but fail on ILIAS ii) learning a linear\nadaptation layer using multi-domain class supervision results in performance\nimprovements, especially for vision-language models iii) local descriptors in\nretrieval re-ranking are still a key ingredient, especially in the presence of\nsevere background clutter iv) the text-to-image performance of the\nvision-language foundation models is surprisingly close to the corresponding\nimage-to-image case. website: https://vrg.fel.cvut.cz/ilias/",
+  "hf_url": "https://huggingface.co/papers/2502.11748",
+  "arxiv_url": "https://arxiv.org/abs/2502.11748",
+  "published_at": "2025-02-17T12:42:38.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/ilias-vrg/ilias",
+  "org": null,
+  "tags": [
+    "Instance-Level Image retrieval",
+    "ILIAS",
+    "foundation models",
+    "retrieval techniques",
+    "ground truth",
+    "YFCC100M",
+    "multi-domain class supervision",
+    "local descriptors",
+    "vision-language models",
+    "text-to-image",
+    "image-to-image"
+  ],
+  "authors": [
+    "Giorgos Kordopatis-Zilos",
+    "Vladan Stojni\u0107",
+    "Anna Manko",
+    "Pavel \u0160uma",
+    "Nikolaos-Antonios Ypsilantis",
+    "Nikos Efthymiadis",
+    "Zakaria Laskar",
+    "Ji\u0159\u00ed Matas",
+    "Ond\u0159ej Chum",
+    "Giorgos Tolias"
+  ]
+}

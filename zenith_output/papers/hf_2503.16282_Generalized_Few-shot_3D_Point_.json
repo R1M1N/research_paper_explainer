@@ -1,0 +1,30 @@
+{
+  "id": "2503.16282",
+  "title": "Generalized Few-shot 3D Point Cloud Segmentation with Vision-Language\n  Model",
+  "abstract": "Generalized few-shot 3D point cloud segmentation (GFS-PCS) adapts models to\nnew classes with few support samples while retaining base class segmentation.\nExisting GFS-PCS methods enhance prototypes via interacting with support or\nquery features but remain limited by sparse knowledge from few-shot samples.\nMeanwhile, 3D vision-language models (3D VLMs), generalizing across open-world\nnovel classes, contain rich but noisy novel class knowledge. In this work, we\nintroduce a GFS-PCS framework that synergizes dense but noisy pseudo-labels\nfrom 3D VLMs with precise yet sparse few-shot samples to maximize the strengths\nof both, named GFS-VL. Specifically, we present a prototype-guided pseudo-label\nselection to filter low-quality regions, followed by an adaptive infilling\nstrategy that combines knowledge from pseudo-label contexts and few-shot\nsamples to adaptively label the filtered, unlabeled areas. Additionally, we\ndesign a novel-base mix strategy to embed few-shot samples into training\nscenes, preserving essential context for improved novel class learning.\nMoreover, recognizing the limited diversity in current GFS-PCS benchmarks, we\nintroduce two challenging benchmarks with diverse novel classes for\ncomprehensive generalization evaluation. Experiments validate the effectiveness\nof our framework across models and datasets. Our approach and benchmarks\nprovide a solid foundation for advancing GFS-PCS in the real world. The code is\nat https://github.com/ZhaochongAn/GFS-VL",
+  "hf_url": "https://huggingface.co/papers/2503.16282",
+  "arxiv_url": "https://arxiv.org/abs/2503.16282",
+  "published_at": "2025-03-20T16:10:33.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/ZhaochongAn/GFS-VL",
+  "org": null,
+  "tags": [
+    "few-shot 3D point cloud segmentation",
+    "GFS-PCS",
+    "3D vision-language models",
+    "3D VLMs",
+    "prototype-guided pseudo-label selection",
+    "adaptive infilling strategy",
+    "novel-base mix strategy",
+    "benchmarks"
+  ],
+  "authors": [
+    "Zhaochong An",
+    "Guolei Sun",
+    "Yun Liu",
+    "Runjia Li",
+    "Junlin Han",
+    "Ender Konukoglu",
+    "Serge Belongie"
+  ]
+}

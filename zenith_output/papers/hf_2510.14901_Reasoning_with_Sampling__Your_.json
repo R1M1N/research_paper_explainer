@@ -1,0 +1,26 @@
+{
+  "id": "2510.14901",
+  "title": "Reasoning with Sampling: Your Base Model is Smarter Than You Think",
+  "abstract": "Frontier reasoning models have exhibited incredible capabilities across a\nwide array of disciplines, driven by posttraining large language models (LLMs)\nwith reinforcement learning (RL). However, despite the widespread success of\nthis paradigm, much of the literature has been devoted to disentangling truly\nnovel behaviors that emerge during RL but are not present in the base models.\nIn our work, we approach this question from a different angle, instead asking\nwhether comparable reasoning capabilites can be elicited from base models at\ninference time by pure sampling, without any additional training. Inspired by\nMarkov chain Monte Carlo (MCMC) techniques for sampling from sharpened\ndistributions, we propose a simple iterative sampling algorithm leveraging the\nbase models' own likelihoods. Over different base models, we show that our\nalgorithm offers substantial boosts in reasoning that nearly match and even\noutperform those from RL on a wide variety of single-shot tasks, including\nMATH500, HumanEval, and GPQA. Moreover, our sampler avoids the collapse in\ndiversity over multiple samples that is characteristic of RL-posttraining.\nCrucially, our method does not require training, curated datasets, or a\nverifier, suggesting broad applicability beyond easily verifiable domains.",
+  "hf_url": "https://huggingface.co/papers/2510.14901",
+  "arxiv_url": "https://arxiv.org/abs/2510.14901",
+  "published_at": "2025-10-16T17:18:11.000Z",
+  "upvotes": 48,
+  "github_url": "https://github.com/aakaran/reasoning-with-sampling",
+  "org": "Harvard",
+  "tags": [
+    "posttraining large language models",
+    "reinforcement learning",
+    "Markov chain Monte Carlo",
+    "iterative sampling algorithm",
+    "likelihoods",
+    "MATH500",
+    "HumanEval",
+    "GPQA",
+    "diversity collapse"
+  ],
+  "authors": [
+    "Aayush Karan",
+    "Yilun Du"
+  ]
+}

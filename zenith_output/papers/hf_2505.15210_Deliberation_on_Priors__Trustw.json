@@ -1,0 +1,41 @@
+{
+  "id": "2505.15210",
+  "title": "Deliberation on Priors: Trustworthy Reasoning of Large Language Models\n  on Knowledge Graphs",
+  "abstract": "Knowledge graph-based retrieval-augmented generation seeks to mitigate\nhallucinations in Large Language Models (LLMs) caused by insufficient or\noutdated knowledge. However, existing methods often fail to fully exploit the\nprior knowledge embedded in knowledge graphs (KGs), particularly their\nstructural information and explicit or implicit constraints. The former can\nenhance the faithfulness of LLMs' reasoning, while the latter can improve the\nreliability of response generation. Motivated by these, we propose a\ntrustworthy reasoning framework, termed Deliberation over Priors (DP), which\nsufficiently utilizes the priors contained in KGs. Specifically, DP adopts a\nprogressive knowledge distillation strategy that integrates structural priors\ninto LLMs through a combination of supervised fine-tuning and Kahneman-Tversky\noptimization, thereby improving the faithfulness of relation path generation.\nFurthermore, our framework employs a reasoning-introspection strategy, which\nguides LLMs to perform refined reasoning verification based on extracted\nconstraint priors, ensuring the reliability of response generation. Extensive\nexperiments on three benchmark datasets demonstrate that DP achieves new\nstate-of-the-art performance, especially a Hit@1 improvement of 13% on the\nComplexWebQuestions dataset, and generates highly trustworthy responses. We\nalso conduct various analyses to verify its flexibility and practicality. The\ncode is available at https://github.com/reml-group/Deliberation-on-Priors.",
+  "hf_url": "https://huggingface.co/papers/2505.15210",
+  "arxiv_url": "https://arxiv.org/abs/2505.15210",
+  "published_at": "2025-05-21T07:38:45.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/reml-group/Deliberation-on-Priors",
+  "org": null,
+  "tags": [
+    "knowledge graph-based retrieval-augmented generation",
+    "Large Language Models (LLMs)",
+    "knowledge graphs (KGs)",
+    "structural information",
+    "explicit constraints",
+    "implicit constraints",
+    "trustworthworthy reasoning framework",
+    "Deliberation over Priors (DP)",
+    "progressive knowledge distillation",
+    "supervised fine-tuning",
+    "Kahneman-Tversky optimization",
+    "relation path generation",
+    "reasoning-introspection strategy",
+    "ComplexWebQuestions dataset",
+    "Hit@1 improvement"
+  ],
+  "authors": [
+    "Jie Ma",
+    "Ning Qu",
+    "Zhitao Gao",
+    "Rui Xing",
+    "Jun Liu",
+    "Hongbin Pei",
+    "Jiang Xie",
+    "Linyun Song",
+    "Pinghui Wang",
+    "Jing Tao",
+    "Zhou Su"
+  ]
+}

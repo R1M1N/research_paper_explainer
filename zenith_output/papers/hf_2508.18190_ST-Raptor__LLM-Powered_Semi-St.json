@@ -1,0 +1,34 @@
+{
+  "id": "2508.18190",
+  "title": "ST-Raptor: LLM-Powered Semi-Structured Table Question Answering",
+  "abstract": "Semi-structured tables, widely used in real-world applications (e.g.,\nfinancial reports, medical records, transactional orders), often involve\nflexible and complex layouts (e.g., hierarchical headers and merged cells).\nThese tables generally rely on human analysts to interpret table layouts and\nanswer relevant natural language questions, which is costly and inefficient. To\nautomate the procedure, existing methods face significant challenges. First,\nmethods like NL2SQL require converting semi-structured tables into structured\nones, which often causes substantial information loss. Second, methods like\nNL2Code and multi-modal LLM QA struggle to understand the complex layouts of\nsemi-structured tables and cannot accurately answer corresponding questions. To\nthis end, we propose ST-Raptor, a tree-based framework for semi-structured\ntable question answering using large language models. First, we introduce the\nHierarchical Orthogonal Tree (HO-Tree), a structural model that captures\ncomplex semi-structured table layouts, along with an effective algorithm for\nconstructing the tree. Second, we define a set of basic tree operations to\nguide LLMs in executing common QA tasks. Given a user question, ST-Raptor\ndecomposes it into simpler sub-questions, generates corresponding tree\noperation pipelines, and conducts operation-table alignment for accurate\npipeline execution. Third, we incorporate a two-stage verification mechanism:\nforward validation checks the correctness of execution steps, while backward\nvalidation evaluates answer reliability by reconstructing queries from\npredicted answers. To benchmark the performance, we present SSTQA, a dataset of\n764 questions over 102 real-world semi-structured tables. Experiments show that\nST-Raptor outperforms nine baselines by up to 20% in answer accuracy. The code\nis available at https://github.com/weAIDB/ST-Raptor.",
+  "hf_url": "https://huggingface.co/papers/2508.18190",
+  "arxiv_url": "https://arxiv.org/abs/2508.18190",
+  "published_at": "2025-08-25T16:48:51.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/weAIDB/ST-Raptor",
+  "org": null,
+  "tags": [
+    "Hierarchical Orthogonal Tree",
+    "tree-based framework",
+    "large language models",
+    "semi-structured tables",
+    "tree operations",
+    "query decomposition",
+    "operation-table alignment",
+    "forward validation",
+    "backward validation",
+    "SSTQA dataset"
+  ],
+  "authors": [
+    "Zirui Tang",
+    "Boyu Niu",
+    "Xuanhe Zhou",
+    "Boxiu Li",
+    "Wei Zhou",
+    "Jiannan Wang",
+    "Guoliang Li",
+    "Xinyi Zhang",
+    "Fan Wu"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2503.05066",
+  "title": "Capacity-Aware Inference: Mitigating the Straggler Effect in Mixture of\n  Experts",
+  "abstract": "The Mixture of Experts (MoE) is an effective architecture for scaling large\nlanguage models by leveraging sparse expert activation, optimizing the\ntrade-off between performance and efficiency. However, under expert\nparallelism, MoE suffers from inference inefficiencies due to imbalanced\ntoken-to-expert assignment, where some experts are overloaded while others\nremain underutilized. This imbalance leads to poor resource utilization and\nincreased latency, as the most burdened expert dictates the overall delay, a\nphenomenon we define as the \\textit{Straggler Effect}. To mitigate\nthis, we propose Capacity-Aware Inference, including two key techniques: (1)\n\\textit{Capacity-Aware Token Drop}, which discards overloaded tokens\nto regulate the maximum latency of MoE, and (2) \\textit{Capacity-Aware\nToken Reroute}, which reallocates overflowed tokens to underutilized experts,\nbalancing the token distribution. These techniques collectively optimize both\nhigh-load and low-load expert utilization, leading to a more efficient MoE\ninference pipeline. Extensive experiments demonstrate the effectiveness of our\nmethods, showing significant improvements in inference efficiency, e.g., 0.2\\%\naverage performance increase and a 1.94times inference speedup on\nMixtral-8times7B-Instruct.",
+  "hf_url": "https://huggingface.co/papers/2503.05066",
+  "arxiv_url": "https://arxiv.org/abs/2503.05066",
+  "published_at": "2025-03-07T01:11:39.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Mixture of Experts",
+    "MoE",
+    "sparse expert activation",
+    "token-to-expert assignment",
+    "Straggler Effect",
+    "Capacity-Aware Inference",
+    "Capacity-Aware Token Drop",
+    "Capacity-Aware Token Reroute"
+  ],
+  "authors": [
+    "Shwai He",
+    "Weilin Cai",
+    "Jiayi Huang",
+    "Ang Li"
+  ]
+}

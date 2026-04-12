@@ -1,0 +1,33 @@
+{
+  "id": "2506.05551",
+  "title": "When Semantics Mislead Vision: Mitigating Large Multimodal Models\n  Hallucinations in Scene Text Spotting and Understanding",
+  "abstract": "Large Multimodal Models (LMMs) have achieved impressive progress in visual\nperception and reasoning. However, when confronted with visually ambiguous or\nnon-semantic scene text, they often struggle to accurately spot and understand\nthe content, frequently generating semantically plausible yet visually\nincorrect answers, which we refer to as semantic hallucination. In this work,\nwe investigate the underlying causes of semantic hallucination and identify a\nkey finding: Transformer layers in LLM with stronger attention focus on scene\ntext regions are less prone to producing semantic hallucinations. Thus, we\npropose a training-free semantic hallucination mitigation framework comprising\ntwo key components: (1) ZoomText, a coarse-to-fine strategy that identifies\npotential text regions without external detectors; and (2) Grounded Layer\nCorrection, which adaptively leverages the internal representations from layers\nless prone to hallucination to guide decoding, correcting hallucinated outputs\nfor non-semantic samples while preserving the semantics of meaningful ones. To\nenable rigorous evaluation, we introduce TextHalu-Bench, a benchmark of over\n1,730 samples spanning both semantic and non-semantic cases, with manually\ncurated question-answer pairs designed to probe model hallucinations. Extensive\nexperiments demonstrate that our method not only effectively mitigates semantic\nhallucination but also achieves strong performance on public benchmarks for\nscene text spotting and understanding.",
+  "hf_url": "https://huggingface.co/papers/2506.05551",
+  "arxiv_url": "https://arxiv.org/abs/2506.05551",
+  "published_at": "2025-06-05T19:53:19.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/shuyansy/MLLM-Semantic-Hallucination",
+  "org": null,
+  "tags": [
+    "Transformers",
+    "attention focus",
+    "semantic hallucination",
+    "ZoomText",
+    "Grounded Layer Correction",
+    "TextHalu-Bench",
+    "scene text spotting",
+    "scene text understanding"
+  ],
+  "authors": [
+    "Yan Shu",
+    "Hangui Lin",
+    "Yexin Liu",
+    "Yan Zhang",
+    "Gangyan Zeng",
+    "Yan Li",
+    "Yu Zhou",
+    "Ser-Nam Lim",
+    "Harry Yang",
+    "Nicu Sebe"
+  ]
+}

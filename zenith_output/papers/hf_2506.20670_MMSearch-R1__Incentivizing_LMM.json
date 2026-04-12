@@ -1,0 +1,34 @@
+{
+  "id": "2506.20670",
+  "title": "MMSearch-R1: Incentivizing LMMs to Search",
+  "abstract": "Robust deployment of large multimodal models (LMMs) in real-world scenarios\nrequires access to external knowledge sources, given the complexity and dynamic\nnature of real-world information. Existing approaches such as\nretrieval-augmented generation (RAG) and prompt engineered search agents rely\non rigid pipelines, often leading to inefficient or excessive search behaviors.\nWe present MMSearch-R1, the first end-to-end reinforcement learning framework\nthat enables LMMs to perform on-demand, multi-turn search in real-world\nInternet environments. Our framework integrates both image and text search\ntools, allowing the model to reason about when and how to invoke them guided by\nan outcome-based reward with a search penalty. To support training, We collect\na multimodal search VQA dataset through a semi-automated pipeline that covers\ndiverse visual and textual knowledge needs and curate a search-balanced subset\nwith both search-required and search-free samples, which proves essential for\nshaping efficient and on-demand search behavior. Extensive experiments on\nknowledge-intensive and info-seeking VQA tasks show that our model not only\noutperforms RAG-based baselines of the same model size, but also matches the\nperformance of a larger RAG-based model while reducing search calls by over\n30%. We further analyze key empirical findings to offer actionable insights for\nadvancing research in multimodal search.",
+  "hf_url": "https://huggingface.co/papers/2506.20670",
+  "arxiv_url": "https://arxiv.org/abs/2506.20670",
+  "published_at": "2025-06-25T17:59:42.000Z",
+  "upvotes": 64,
+  "github_url": "https://github.com/EvolvingLMMs-Lab/multimodal-search-r1",
+  "org": null,
+  "tags": [
+    "multimodal models",
+    "retrieval-augmented generation",
+    "prompt engineered search agents",
+    "reinforcement learning",
+    "image search",
+    "text search",
+    "outcome-based reward",
+    "search penalty",
+    "multimodal search VQA dataset",
+    "knowledge-intensive VQA tasks",
+    "info-seeking VQA tasks"
+  ],
+  "authors": [
+    "Jinming Wu",
+    "Zihao Deng",
+    "Wei Li",
+    "Yiding Liu",
+    "Bo You",
+    "Bo Li",
+    "Zejun Ma",
+    "Ziwei Liu"
+  ]
+}

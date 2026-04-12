@@ -1,0 +1,26 @@
+{
+  "id": "2509.19228",
+  "title": "CompLLM: Compression for Long Context Q&A",
+  "abstract": "Large Language Models (LLMs) face significant computational challenges when\nprocessing long contexts due to the quadratic complexity of self-attention.\nWhile soft context compression methods, which map input text to smaller latent\nrepresentations, have shown promise, their real-world adoption is limited.\nExisting techniques typically compress the context as a single unit, which\nleads to quadratic compression complexity and an inability to reuse\ncomputations across queries with overlapping contexts. In this work, we\nintroduce CompLLM, a soft compression technique designed for practical\ndeployment. Instead of processing the context holistically, CompLLM divides it\ninto segments and compresses each one independently. This simple design choice\nyields three critical properties: efficiency, as the compression step scales\nlinearly with the context length; scalability, enabling models trained on short\nsequences (e.g., 1k tokens) to generalize to contexts of 100k tokens; and\nreusability, allowing compressed segments to be cached and reused across\ndifferent queries. Our experiments show that with a 2x compression rate, at\nhigh context lengths CompLLM speeds up Time To First Token (TTFT) by up to 4x\nand reduces the KV cache size by 50%. Furthermore, CompLLM achieves performance\ncomparable to that obtained with the uncompressed context, and even surpasses\nit on very long sequences, demonstrating its effectiveness and practical\nutility.",
+  "hf_url": "https://huggingface.co/papers/2509.19228",
+  "arxiv_url": "https://arxiv.org/abs/2509.19228",
+  "published_at": "2025-09-23T16:49:43.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": "amazon",
+  "tags": [
+    "self-attention",
+    "soft context compression",
+    "latent representations",
+    "CompLLM",
+    "context segments",
+    "Time To First Token",
+    "KV cache"
+  ],
+  "authors": [
+    "Gabriele Berton",
+    "Jayakrishnan Unnikrishnan",
+    "Son Tran",
+    "Mubarak Shah"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2503.22879",
+  "title": "Quamba2: A Robust and Scalable Post-training Quantization Framework for\n  Selective State Space Models",
+  "abstract": "State Space Models (SSMs) are emerging as a compelling alternative to\nTransformers because of their consistent memory usage and high performance.\nDespite this, scaling up SSMs on cloud services or limited-resource devices is\nchallenging due to their storage requirements and computational power. To\novercome this, quantizing SSMs with low bit-width data formats can reduce model\nsize and benefit from hardware acceleration. As SSMs are prone to\nquantization-induced errors, recent efforts have focused on optimizing a\nparticular model or bit-width for efficiency without sacrificing performance.\nHowever, distinct bit-width configurations are essential for different\nscenarios, like W4A8 for boosting large-batch decoding speed, and W4A16 for\nenhancing generation speed in short prompt applications for a single user. To\nthis end, we present Quamba2, compatible with W8A8, W4A8, and W4A16 for both\nMamba1 and Mamba2 backbones, addressing the growing demand for SSM deployment\non various platforms. Based on the channel order preserving and activation\npersistence of SSMs, we propose an offline approach to quantize inputs of a\nlinear recurrence in 8-bit by sorting and clustering for input x, combined\nwith a per-state-group quantization for input-dependent parameters B and C.\nTo ensure compute-invariance in the SSM output, we rearrange weights offline\naccording to the clustering sequence. The experiments show that Quamba2-8B\noutperforms several state-of-the-art SSM quantization methods and delivers\n1.3times and 3times speed-ups in the pre-filling and generation stages,\nrespectively, while offering 4times memory reduction with only a 1.6%\naverage accuracy drop. The evaluation on MMLU shows the generalizability and\nrobustness of our framework. The code and quantized models will be released at:\nhttps://github.com/enyac-group/Quamba.",
+  "hf_url": "https://huggingface.co/papers/2503.22879",
+  "arxiv_url": "https://arxiv.org/abs/2503.22879",
+  "published_at": "2025-03-28T21:10:39.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/enyac-group/Quamba",
+  "org": "ut-enyac",
+  "tags": [
+    "state space models (SSMs)",
+    "quantization",
+    "low bit-width data formats",
+    "hardware acceleration",
+    "quantization-induced errors",
+    "W4A8",
+    "W4A16",
+    "Mamba1",
+    "Mamba2",
+    "channel order preserving",
+    "activation persistence",
+    "offline approach",
+    "linear recurrence",
+    "per-state-group quantization",
+    "compute-invariance",
+    "speed-ups",
+    "memory reduction",
+    "MMLU",
+    "Quamba2-8B"
+  ],
+  "authors": [
+    "Hung-Yueh Chiang",
+    "Chi-Chih Chang",
+    "Natalia Frumkin",
+    "Kai-Chiang Wu",
+    "Mohamed S. Abdelfattah",
+    "Diana Marculescu"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2502.16825",
+  "title": "Finding the Sweet Spot: Preference Data Construction for Scaling\n  Preference Optimization",
+  "abstract": "Iterative data generation and model retraining are widely used to align large\nlanguage models (LLMs). It typically involves a policy model to generate\non-policy responses and a reward model to guide training data selection. Direct\nPreference Optimization (DPO) further enhances this process by constructing\npreference pairs of chosen and rejected responses. In this work, we aim to\nscale up the number of on-policy samples via repeated random sampling to\nimprove alignment performance. Conventional practice selects the sample with\nthe highest reward as chosen and the lowest as rejected for DPO. However, our\nexperiments reveal that this strategy leads to a decline in performance\nas the sample size increases. To address this, we investigate preference data\nconstruction through the lens of underlying normal distribution of sample\nrewards. We categorize the reward space into seven representative points and\nsystematically explore all 21 (C_7^2) pairwise combinations. Through\nevaluations on four models using AlpacaEval 2, we find that selecting the\nrejected response at reward position mu - 2sigma rather than the minimum\nreward, is crucial for optimal performance. We finally introduce a scalable\npreference data construction strategy that consistently enhances model\nperformance as the sample scale increases.",
+  "hf_url": "https://huggingface.co/papers/2502.16825",
+  "arxiv_url": "https://arxiv.org/abs/2502.16825",
+  "published_at": "2025-02-24T04:22:57.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "policy model",
+    "reward model",
+    "Direct Preference Optimization",
+    "DPO",
+    "on-policy samples",
+    "preference pairs",
+    "reward space",
+    "AlpacaEval",
+    "normal distribution",
+    "sample rewards"
+  ],
+  "authors": [
+    "Yao Xiao",
+    "Hai Ye",
+    "Linyao Chen",
+    "Hwee Tou Ng",
+    "Lidong Bing",
+    "Xiaoli Li",
+    "Roy Ka-wei Lee"
+  ]
+}

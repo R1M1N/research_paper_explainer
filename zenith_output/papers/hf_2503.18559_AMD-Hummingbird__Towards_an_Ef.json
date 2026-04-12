@@ -1,0 +1,25 @@
+{
+  "id": "2503.18559",
+  "title": "AMD-Hummingbird: Towards an Efficient Text-to-Video Model",
+  "abstract": "Text-to-Video (T2V) generation has attracted significant attention for its\nability to synthesize realistic videos from textual descriptions. However,\nexisting models struggle to balance computational efficiency and high visual\nquality, particularly on resource-limited devices, e.g.,iGPUs and mobile\nphones. Most prior work prioritizes visual fidelity while overlooking the need\nfor smaller, more efficient models suitable for real-world deployment. To\naddress this challenge, we propose a lightweight T2V framework, termed\nHummingbird, which prunes existing models and enhances visual quality through\nvisual feedback learning. Our approach reduces the size of the U-Net from 1.4\nbillion to 0.7 billion parameters, significantly improving efficiency while\npreserving high-quality video generation. Additionally, we introduce a novel\ndata processing pipeline that leverages Large Language Models (LLMs) and Video\nQuality Assessment (VQA) models to enhance the quality of both text prompts and\nvideo data. To support user-driven training and style customization, we\npublicly release the full training code, including data processing and model\ntraining. Extensive experiments show that our method achieves a 31X speedup\ncompared to state-of-the-art models such as VideoCrafter2, while also attaining\nthe highest overall score on VBench. Moreover, our method supports the\ngeneration of videos with up to 26 frames, addressing the limitations of\nexisting U-Net-based methods in long video generation. Notably, the entire\ntraining process requires only four GPUs, yet delivers performance competitive\nwith existing leading methods. Hummingbird presents a practical and efficient\nsolution for T2V generation, combining high performance, scalability, and\nflexibility for real-world applications.",
+  "hf_url": "https://huggingface.co/papers/2503.18559",
+  "arxiv_url": "https://arxiv.org/abs/2503.18559",
+  "published_at": "2025-03-24T11:13:33.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/amd-aig-aima/amd-hummingbird-t2v",
+  "org": null,
+  "tags": [
+    "U-Net",
+    "large language models",
+    "video quality assessment",
+    "visual feedback learning"
+  ],
+  "authors": [
+    "Takashi Isobe",
+    "He Cui",
+    "Dong Zhou",
+    "Mengmeng Ge",
+    "Dong Li",
+    "Emad Barsoum"
+  ]
+}

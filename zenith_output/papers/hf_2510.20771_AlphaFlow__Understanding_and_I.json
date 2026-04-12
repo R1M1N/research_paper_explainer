@@ -1,0 +1,33 @@
+{
+  "id": "2510.20771",
+  "title": "AlphaFlow: Understanding and Improving MeanFlow Models",
+  "abstract": "MeanFlow has recently emerged as a powerful framework for few-step generative\nmodeling trained from scratch, but its success is not yet fully understood. In\nthis work, we show that the MeanFlow objective naturally decomposes into two\nparts: trajectory flow matching and trajectory consistency. Through gradient\nanalysis, we find that these terms are strongly negatively correlated, causing\noptimization conflict and slow convergence. Motivated by these insights, we\nintroduce alpha-Flow, a broad family of objectives that unifies trajectory\nflow matching, Shortcut Model, and MeanFlow under one formulation. By adopting\na curriculum strategy that smoothly anneals from trajectory flow matching to\nMeanFlow, alpha-Flow disentangles the conflicting objectives, and achieves\nbetter convergence. When trained from scratch on class-conditional ImageNet-1K\n256x256 with vanilla DiT backbones, alpha-Flow consistently outperforms\nMeanFlow across scales and settings. Our largest alpha-Flow-XL/2+ model\nachieves new state-of-the-art results using vanilla DiT backbones, with FID\nscores of 2.58 (1-NFE) and 2.15 (2-NFE).",
+  "hf_url": "https://huggingface.co/papers/2510.20771",
+  "arxiv_url": "https://arxiv.org/abs/2510.20771",
+  "published_at": "2025-10-23T17:45:06.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/snap-research/alphaflow",
+  "org": "snap-research",
+  "tags": [
+    "MeanFlow",
+    "trajectory flow matching",
+    "trajectory consistency",
+    "gradient analysis",
+    "$\\alpha$-Flow",
+    "Shortcut Model",
+    "curriculum strategy",
+    "class-conditional",
+    "ImageNet-1K",
+    "DiT backbones",
+    "FID scores"
+  ],
+  "authors": [
+    "Huijie Zhang",
+    "Aliaksandr Siarohin",
+    "Willi Menapace",
+    "Michael Vasilkovsky",
+    "Sergey Tulyakov",
+    "Qing Qu",
+    "Ivan Skorokhodov"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2512.20619",
+  "title": "SemanticGen: Video Generation in Semantic Space",
+  "abstract": "State-of-the-art video generative models typically learn the distribution of video latents in the VAE space and map them to pixels using a VAE decoder. While this approach can generate high-quality videos, it suffers from slow convergence and is computationally expensive when generating long videos. In this paper, we introduce SemanticGen, a novel solution to address these limitations by generating videos in the semantic space. Our main insight is that, due to the inherent redundancy in videos, the generation process should begin in a compact, high-level semantic space for global planning, followed by the addition of high-frequency details, rather than directly modeling a vast set of low-level video tokens using bi-directional attention. SemanticGen adopts a two-stage generation process. In the first stage, a diffusion model generates compact semantic video features, which define the global layout of the video. In the second stage, another diffusion model generates VAE latents conditioned on these semantic features to produce the final output. We observe that generation in the semantic space leads to faster convergence compared to the VAE latent space. Our method is also effective and computationally efficient when extended to long video generation. Extensive experiments demonstrate that SemanticGen produces high-quality videos and outperforms state-of-the-art approaches and strong baselines.",
+  "hf_url": "https://huggingface.co/papers/2512.20619",
+  "arxiv_url": "https://arxiv.org/abs/2512.20619",
+  "published_at": "2025-12-23T18:59:56.000Z",
+  "upvotes": 93,
+  "github_url": null,
+  "org": "KlingTeam",
+  "tags": [
+    "VAE space",
+    "VAE decoder",
+    "semantic space",
+    "diffusion model",
+    "semantic video features",
+    "bi-directional attention"
+  ],
+  "authors": [
+    "Jianhong Bai",
+    "Xiaoshi Wu",
+    "Xintao Wang",
+    "Fu Xiao",
+    "Yuanxing Zhang",
+    "Qinghe Wang",
+    "Xiaoyu Shi",
+    "Menghan Xia",
+    "Zuozhu Liu",
+    "Haoji Hu",
+    "Pengfei Wan",
+    "Kun Gai"
+  ]
+}

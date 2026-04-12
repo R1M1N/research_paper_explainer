@@ -1,0 +1,29 @@
+{
+  "id": "2502.05003",
+  "title": "QuEST: Stable Training of LLMs with 1-Bit Weights and Activations",
+  "abstract": "One approach to reducing the massive costs of large language models (LLMs) is\nthe use of quantized or sparse representations for training or deployment.\nWhile post-training compression methods are very popular, the question of\nobtaining even more accurate compressed models by directly training over such\nrepresentations, i.e., Quantization-Aware Training (QAT), is still open: for\nexample, a recent study (arXiv:2411.04330v2) put the \"optimal\" bit-width at\nwhich models can be trained using QAT, while staying accuracy-competitive with\nstandard FP16/BF16 precision, at 8-bits weights and activations.\n  We advance this state-of-the-art via a new method called QuEST, which is\nPareto-competitive with FP16, i.e., it provides better accuracy at lower model\nsize, while training models with weights and activations in 4-bits or less.\nMoreover, QuEST allows stable training with 1-bit weights and activations.\nQuEST achieves this by improving two key aspects of QAT methods: (1) accurate\nand fast quantization of the (continuous) distributions of weights and\nactivations via Hadamard normalization and MSE-optimal fitting; (2) a new trust\ngradient estimator based on the idea of explicitly minimizing the error between\nthe noisy gradient computed over quantized states and the \"true\" (but unknown)\nfull-precision gradient. Experiments on Llama-type architectures show that\nQuEST induces stable scaling laws across the entire range of hardware-supported\nprecisions, and can be extended to sparse representations. We provide GPU\nkernel support showing that models produced by QuEST can be executed\nefficiently. Our code is available at https://github.com/IST-DASLab/QuEST.",
+  "hf_url": "https://huggingface.co/papers/2502.05003",
+  "arxiv_url": "https://arxiv.org/abs/2502.05003",
+  "published_at": "2025-02-07T15:23:34.000Z",
+  "upvotes": 44,
+  "github_url": "https://github.com/IST-DASLab/QuEST",
+  "org": "ISTA-DASLab",
+  "tags": [
+    "Quantization-Aware Training (QAT)",
+    "QuEST",
+    "Hadamard normalization",
+    "MSE-optimal fitting",
+    "trust gradient estimator",
+    "Llama-type architectures",
+    "scaling laws",
+    "sparse representations"
+  ],
+  "authors": [
+    "Andrei Panferov",
+    "Jiale Chen",
+    "Soroush Tabesh",
+    "Roberto L. Castro",
+    "Mahdi Nikdan",
+    "Dan Alistarh"
+  ]
+}

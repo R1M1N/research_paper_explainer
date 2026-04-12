@@ -1,0 +1,41 @@
+{
+  "id": "2512.12967",
+  "title": "QwenLong-L1.5: Post-Training Recipe for Long-Context Reasoning and Memory Management",
+  "abstract": "We introduce QwenLong-L1.5, a model that achieves superior long-context reasoning capabilities through systematic post-training innovations. The key technical breakthroughs of QwenLong-L1.5 are as follows: (1) Long-Context Data Synthesis Pipeline: We develop a systematic synthesis framework that generates challenging reasoning tasks requiring multi-hop grounding over globally distributed evidence. By deconstructing documents into atomic facts and their underlying relationships, and then programmatically composing verifiable reasoning questions, our approach creates high-quality training data at scale, moving substantially beyond simple retrieval tasks to enable genuine long-range reasoning capabilities. (2) Stabilized Reinforcement Learning for Long-Context Training: To overcome the critical instability in long-context RL, we introduce task-balanced sampling with task-specific advantage estimation to mitigate reward bias, and propose Adaptive Entropy-Controlled Policy Optimization (AEPO) that dynamically regulates exploration-exploitation trade-offs. (3) Memory-Augmented Architecture for Ultra-Long Contexts: Recognizing that even extended context windows cannot accommodate arbitrarily long sequences, we develop a memory management framework with multi-stage fusion RL training that seamlessly integrates single-pass reasoning with iterative memory-based processing for tasks exceeding 4M tokens. Based on Qwen3-30B-A3B-Thinking, QwenLong-L1.5 achieves performance comparable to GPT-5 and Gemini-2.5-Pro on long-context reasoning benchmarks, surpassing its baseline by 9.90 points on average. On ultra-long tasks (1M~4M tokens), QwenLong-L1.5's memory-agent framework yields a 9.48-point gain over the agent baseline. Additionally, the acquired long-context reasoning ability translates to enhanced performance in general domains like scientific reasoning, memory tool using, and extended dialogue.",
+  "hf_url": "https://huggingface.co/papers/2512.12967",
+  "arxiv_url": "https://arxiv.org/abs/2512.12967",
+  "published_at": "2025-12-15T04:11:11.000Z",
+  "upvotes": 108,
+  "github_url": "https://github.com/Tongyi-Zhiwen/Qwen-Doc",
+  "org": "AlibabaTongyiLab",
+  "tags": [
+    "Long-Context Data Synthesis Pipeline",
+    "atomic facts",
+    "verifiable reasoning questions",
+    "Stabilized Reinforcement Learning",
+    "task-balanced sampling",
+    "task-specific advantage estimation",
+    "Adaptive Entropy-Controlled Policy Optimization",
+    "Memory-Augmented Architecture",
+    "multi-stage fusion RL training",
+    "single-pass reasoning",
+    "iterative memory-based processing",
+    "memory-agent framework"
+  ],
+  "authors": [
+    "Weizhou Shen",
+    "Ziyi Yang",
+    "Chenliang Li",
+    "Zhiyuan Lu",
+    "Miao Peng",
+    "Huashan Sun",
+    "Yingcheng Shi",
+    "Shengyi Liao",
+    "Shaopeng Lai",
+    "Bo Zhang",
+    "Dayiheng Liu",
+    "Fei Huang",
+    "Jingren Zhou",
+    "Ming Yan"
+  ]
+}

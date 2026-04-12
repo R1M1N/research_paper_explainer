@@ -1,0 +1,29 @@
+{
+  "id": "2504.19395",
+  "title": "ICL CIPHERS: Quantifying \"Learning'' in In-Context Learning via\n  Substitution Ciphers",
+  "abstract": "Recent works have suggested that In-Context Learning (ICL) operates in dual\nmodes, i.e. task retrieval (remember learned patterns from pre-training) and\ntask learning (inference-time ``learning'' from demonstrations). However,\ndisentangling these the two modes remains a challenging goal. We introduce ICL\nCIPHERS, a class of task reformulations based on substitution ciphers borrowed\nfrom classic cryptography. In this approach, a subset of tokens in the\nin-context inputs are substituted with other (irrelevant) tokens, rendering\nEnglish sentences less comprehensible to human eye. However, by design, there\nis a latent, fixed pattern to this substitution, making it reversible. This\nbijective (reversible) cipher ensures that the task remains a well-defined task\nin some abstract sense, despite the transformations. It is a curious question\nif LLMs can solve ICL CIPHERS with a BIJECTIVE mapping, which requires\ndeciphering the latent cipher. We show that LLMs are better at solving ICL\nCIPHERS with BIJECTIVE mappings than the NON-BIJECTIVE (irreversible) baseline,\nproviding a novel approach to quantify ``learning'' in ICL. While this gap is\nsmall, it is consistent across the board on four datasets and six models.\nFinally, we examine LLMs' internal representations and identify evidence in\ntheir ability to decode the ciphered inputs.",
+  "hf_url": "https://huggingface.co/papers/2504.19395",
+  "arxiv_url": "https://arxiv.org/abs/2504.19395",
+  "published_at": "2025-04-28T00:05:29.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/jhu-CLSP/icl-ciphers",
+  "org": null,
+  "tags": [
+    "In-Context Learning",
+    "task retrieval",
+    "task learning",
+    "substitution ciphers",
+    "bijective mapping",
+    "irreducible mapping",
+    "ICL CIPHERS",
+    "internal representations",
+    "LLMs"
+  ],
+  "authors": [
+    "Zhouxiang Fang",
+    "Aayush Mishra",
+    "Muhan Gao",
+    "Anqi Liu",
+    "Daniel Khashabi"
+  ]
+}

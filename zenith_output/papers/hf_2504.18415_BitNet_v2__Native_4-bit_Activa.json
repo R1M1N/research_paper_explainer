@@ -1,0 +1,27 @@
+{
+  "id": "2504.18415",
+  "title": "BitNet v2: Native 4-bit Activations with Hadamard Transformation for\n  1-bit LLMs",
+  "abstract": "Efficient deployment of 1-bit Large Language Models (LLMs) is hindered by\nactivation outliers, which complicate quantization to low bit-widths. We\nintroduce BitNet v2, a novel framework enabling native 4-bit activation\nquantization for 1-bit LLMs. To tackle outliers in attention and feed-forward\nnetwork activations, we propose H-BitLinear, a module applying an online\nHadamard transformation prior to activation quantization. This transformation\nsmooths sharp activation distributions into more Gaussian-like forms, suitable\nfor low-bit representation. Experiments show BitNet v2 trained from scratch\nwith 8-bit activations matches BitNet b1.58 performance. Crucially, BitNet v2\nachieves minimal performance degradation when trained with native 4-bit\nactivations, significantly reducing memory footprint and computational cost for\nbatched inference.",
+  "hf_url": "https://huggingface.co/papers/2504.18415",
+  "arxiv_url": "https://arxiv.org/abs/2504.18415",
+  "published_at": "2025-04-25T15:17:52.000Z",
+  "upvotes": 49,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMS",
+    "BitNet",
+    "H-BitLinear",
+    "Hadamard transformation",
+    "activation quantization",
+    "activation outliers",
+    "attention network",
+    "feed-forward network"
+  ],
+  "authors": [
+    "Hongyu Wang",
+    "Shuming Ma",
+    "Furu Wei"
+  ]
+}

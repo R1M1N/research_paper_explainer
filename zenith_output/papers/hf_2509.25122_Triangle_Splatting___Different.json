@@ -1,0 +1,35 @@
+{
+  "id": "2509.25122",
+  "title": "Triangle Splatting+: Differentiable Rendering with Opaque Triangles",
+  "abstract": "Reconstructing 3D scenes and synthesizing novel views has seen rapid progress\nin recent years. Neural Radiance Fields demonstrated that continuous volumetric\nradiance fields can achieve high-quality image synthesis, but their long\ntraining and rendering times limit practicality. 3D Gaussian Splatting (3DGS)\naddressed these issues by representing scenes with millions of Gaussians,\nenabling real-time rendering and fast optimization. However, Gaussian\nprimitives are not natively compatible with the mesh-based pipelines used in VR\nheadsets, and real-time graphics applications. Existing solutions attempt to\nconvert Gaussians into meshes through post-processing or two-stage pipelines,\nwhich increases complexity and degrades visual quality. In this work, we\nintroduce Triangle Splatting+, which directly optimizes triangles, the\nfundamental primitive of computer graphics, within a differentiable splatting\nframework. We formulate triangle parametrization to enable connectivity through\nshared vertices, and we design a training strategy that enforces opaque\ntriangles. The final output is immediately usable in standard graphics engines\nwithout post-processing. Experiments on the Mip-NeRF360 and Tanks & Temples\ndatasets show that Triangle Splatting+achieves state-of-the-art performance in\nmesh-based novel view synthesis. Our method surpasses prior splatting\napproaches in visual fidelity while remaining efficient and fast to training.\nMoreover, the resulting semi-connected meshes support downstream applications\nsuch as physics-based simulation or interactive walkthroughs. The project page\nis https://trianglesplatting2.github.io/trianglesplatting2/.",
+  "hf_url": "https://huggingface.co/papers/2509.25122",
+  "arxiv_url": "https://arxiv.org/abs/2509.25122",
+  "published_at": "2025-09-29T17:43:46.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/trianglesplatting2/triangle-splatting2",
+  "org": null,
+  "tags": [
+    "Neural Radiance Fields",
+    "3D Gaussian Splatting",
+    "differentiable splatting",
+    "triangle parametrization",
+    "opaque triangles",
+    "mesh-based novel view synthesis",
+    "Mip-NeRF360",
+    "Tanks & Temples",
+    "semi-connected meshes",
+    "physics-based simulation",
+    "interactive walkthroughs"
+  ],
+  "authors": [
+    "Jan Held",
+    "Renaud Vandeghen",
+    "Sanghyun Son",
+    "Daniel Rebain",
+    "Matheus Gadelha",
+    "Yi Zhou",
+    "Ming C. Lin",
+    "Marc Van Droogenbroeck",
+    "Andrea Tagliasacchi"
+  ]
+}

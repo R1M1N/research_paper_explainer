@@ -1,0 +1,27 @@
+{
+  "id": "2601.10201",
+  "title": "PRL: Process Reward Learning Improves LLMs' Reasoning Ability and Broadens the Reasoning Boundary",
+  "abstract": "Improving the reasoning abilities of Large Language Models (LLMs) has been a continuous topic recently. But most relevant works are based on outcome rewards at the trajectory level, missing fine-grained supervision during the reasoning process. Other existing training frameworks that try to combine process signals together to optimize LLMs also rely heavily on tedious additional steps like MCTS, training a separate reward model, etc., doing harm to the training efficiency. Moreover, the intuition behind the process signals design lacks rigorous theoretical support, leaving the understanding of the optimization mechanism opaque. In this paper, we propose Process Reward Learning (PRL), which decomposes the entropy regularized reinforcement learning objective into intermediate steps, with rigorous process rewards that could be assigned to models accordingly. Starting from theoretical motivation, we derive the formulation of PRL that is essentially equivalent to the objective of reward maximization plus a KL-divergence penalty term between the policy model and a reference model. However, PRL could turn the outcome reward into process supervision signals, which helps better guide the exploration during RL optimization. From our experiment results, we demonstrate that PRL not only improves the average performance for LLMs' reasoning ability measured by average @ n, but also broadens the reasoning boundary by improving the pass @ n metric. Extensive experiments show the effectiveness of PRL could be verified and generalized.",
+  "hf_url": "https://huggingface.co/papers/2601.10201",
+  "arxiv_url": "https://arxiv.org/abs/2601.10201",
+  "published_at": "2026-01-15T09:01:53.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/MaxwellJryao/Process-Reward-Learning",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "reinforcement learning",
+    "entropy regularization",
+    "reward maximization",
+    "KL-divergence penalty",
+    "process rewards",
+    "reasoning ability",
+    "pass@n",
+    "average@n"
+  ],
+  "authors": [
+    "Jiarui Yao",
+    "Ruida Wang",
+    "Tong Zhang"
+  ]
+}

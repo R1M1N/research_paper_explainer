@@ -1,0 +1,29 @@
+{
+  "id": "2506.08592",
+  "title": "Dense Retrievers Can Fail on Simple Queries: Revealing The Granularity\n  Dilemma of Embeddings",
+  "abstract": "This work focuses on an observed limitation of text encoders: embeddings may\nnot be able to recognize fine-grained entities or events within the semantics,\nresulting in failed dense retrieval on even simple cases. To examine such\nbehaviors, we first introduce a new evaluation dataset in Chinese, named\nCapRetrieval, whose passages are image captions, and queries are phrases\ninquiring entities or events in various forms. Zero-shot evaluation suggests\nthat encoders may fail on these fine-grained matching, regardless of training\nsources or model sizes. Aiming for enhancement, we proceed to finetune encoders\nwith our proposed data generation strategies, which obtains the best\nperformance on CapRetrieval. Within this process, we further identify an issue\nof granularity dilemma, a challenge for embeddings to express fine-grained\nsalience while aligning with overall semantics. Our dataset, code and models in\nthis work are publicly released at https://github.com/lxucs/CapRetrieval.",
+  "hf_url": "https://huggingface.co/papers/2506.08592",
+  "arxiv_url": "https://arxiv.org/abs/2506.08592",
+  "published_at": "2025-06-10T09:00:33.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/lxucs/CapRetrieval",
+  "org": null,
+  "tags": [
+    "text encoders",
+    "embeddings",
+    "fine-grained entities",
+    "events",
+    "dense retrieval",
+    "zero-shot evaluation",
+    "data generation strategies",
+    "granularity dilemma"
+  ],
+  "authors": [
+    "Liyan Xu",
+    "Zhenlin Su",
+    "Mo Yu",
+    "Jiangnan Li",
+    "Fandong Meng",
+    "Jie Zhou"
+  ]
+}

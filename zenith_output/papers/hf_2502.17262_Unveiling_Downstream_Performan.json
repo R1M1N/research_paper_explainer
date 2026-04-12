@@ -1,0 +1,28 @@
+{
+  "id": "2502.17262",
+  "title": "Unveiling Downstream Performance Scaling of LLMs: A Clustering-Based\n  Perspective",
+  "abstract": "The rapid advancements in computing dramatically increase the scale and cost\nof training Large Language Models (LLMs). Accurately predicting downstream task\nperformance prior to model training is crucial for efficient resource\nallocation, yet remains challenging due to two primary constraints: (1) the\n\"emergence phenomenon\", wherein downstream performance metrics become\nmeaningful only after extensive training, which limits the ability to use\nsmaller models for prediction; (2) Uneven task difficulty distributions and the\nabsence of consistent scaling laws, resulting in substantial metric\nvariability. Existing performance prediction methods suffer from limited\naccuracy and reliability, thereby impeding the assessment of potential LLM\ncapabilities. To address these challenges, we propose a\nClustering-On-Difficulty (COD) downstream performance prediction framework. COD\nfirst constructs a predictable support subset by clustering tasks based on\ndifficulty features, strategically excluding non-emergent and non-scalable\nclusters. The scores on the selected subset serve as effective intermediate\npredictors of downstream performance on the full evaluation set. With\ntheoretical support, we derive a mapping function that transforms performance\nmetrics from the predictable subset to the full evaluation set, thereby\nensuring accurate extrapolation of LLM downstream performance. The proposed\nmethod has been applied to predict performance scaling for a 70B LLM, providing\nactionable insights for training resource allocation and assisting in\nmonitoring the training process. Notably, COD achieves remarkable predictive\naccuracy on the 70B LLM by leveraging an ensemble of small models,\ndemonstrating an absolute mean deviation of 1.36% across eight important LLM\nevaluation benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2502.17262",
+  "arxiv_url": "https://arxiv.org/abs/2502.17262",
+  "published_at": "2025-02-24T15:44:57.000Z",
+  "upvotes": 22,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "Clustering-On-Difficulty",
+    "performance prediction",
+    "emergence phenomenon",
+    "scaling laws",
+    "ensemble of small models",
+    "performance metrics",
+    "training resource allocation"
+  ],
+  "authors": [
+    "Chengyin Xu",
+    "Kaiyuan Chen",
+    "Xiao Li",
+    "Ke Shen",
+    "Chenggang Li"
+  ]
+}

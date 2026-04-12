@@ -1,0 +1,27 @@
+{
+  "id": "2505.23926",
+  "title": "Point-MoE: Towards Cross-Domain Generalization in 3D Semantic\n  Segmentation via Mixture-of-Experts",
+  "abstract": "While scaling laws have transformed natural language processing and computer\nvision, 3D point cloud understanding has yet to reach that stage. This can be\nattributed to both the comparatively smaller scale of 3D datasets, as well as\nthe disparate sources of the data itself. Point clouds are captured by diverse\nsensors (e.g., depth cameras, LiDAR) across varied domains (e.g., indoor,\noutdoor), each introducing unique scanning patterns, sampling densities, and\nsemantic biases. Such domain heterogeneity poses a major barrier towards\ntraining unified models at scale, especially under the realistic constraint\nthat domain labels are typically inaccessible at inference time. In this work,\nwe propose Point-MoE, a Mixture-of-Experts architecture designed to enable\nlarge-scale, cross-domain generalization in 3D perception. We show that\nstandard point cloud backbones degrade significantly in performance when\ntrained on mixed-domain data, whereas Point-MoE with a simple top-k routing\nstrategy can automatically specialize experts, even without access to domain\nlabels. Our experiments demonstrate that Point-MoE not only outperforms strong\nmulti-domain baselines but also generalizes better to unseen domains. This work\nhighlights a scalable path forward for 3D understanding: letting the model\ndiscover structure in diverse 3D data, rather than imposing it via manual\ncuration or domain supervision.",
+  "hf_url": "https://huggingface.co/papers/2505.23926",
+  "arxiv_url": "https://arxiv.org/abs/2505.23926",
+  "published_at": "2025-05-29T18:21:47.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts",
+    "Point-MoE",
+    "point cloud backbones",
+    "3D perception",
+    "domain heterogeneity",
+    "domain labels",
+    "top-k routing",
+    "multi-domain baselines"
+  ],
+  "authors": [
+    "Xuweiyi Chen",
+    "Wentao Zhou",
+    "Aruni RoyChowdhury",
+    "Zezhou Cheng"
+  ]
+}

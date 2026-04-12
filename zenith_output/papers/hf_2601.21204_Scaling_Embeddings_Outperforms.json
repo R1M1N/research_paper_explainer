@@ -1,0 +1,41 @@
+{
+  "id": "2601.21204",
+  "title": "Scaling Embeddings Outperforms Scaling Experts in Language Models",
+  "abstract": "While Mixture-of-Experts (MoE) architectures have become the standard for sparsity scaling in large language models, they increasingly face diminishing returns and system-level bottlenecks. In this work, we explore embedding scaling as a potent, orthogonal dimension for scaling sparsity. Through a comprehensive analysis and experiments, we identify specific regimes where embedding scaling achieves a superior Pareto frontier compared to expert scaling. We systematically characterize the critical architectural factors governing this efficacy -- ranging from parameter budgeting to the interplay with model width and depth. Moreover, by integrating tailored system optimizations and speculative decoding, we effectively convert this sparsity into tangible inference speedups. Guided by these insights, we introduce LongCat-Flash-Lite, a 68.5B parameter model with ~3B activated trained from scratch. Despite allocating over 30B parameters to embeddings, LongCat-Flash-Lite not only surpasses parameter-equivalent MoE baselines but also exhibits exceptional competitiveness against existing models of comparable scale, particularly in agentic and coding domains.",
+  "hf_url": "https://huggingface.co/papers/2601.21204",
+  "arxiv_url": "https://arxiv.org/abs/2601.21204",
+  "published_at": "2026-01-29T03:11:19.000Z",
+  "upvotes": 99,
+  "github_url": null,
+  "org": "meituan-longcat",
+  "tags": [
+    "Mixture-of-Experts",
+    "sparsity scaling",
+    "embedding scaling",
+    "Pareto frontier",
+    "parameter budgeting",
+    "model width",
+    "model depth",
+    "system optimizations",
+    "speculative decoding",
+    "LongCat-Flash-Lite"
+  ],
+  "authors": [
+    "Hong Liu",
+    "Jiaqi Zhang",
+    "Chao Wang",
+    "Xing Hu",
+    "Linkun Lyu",
+    "Jiaqi Sun",
+    "Xurui Yang",
+    "Bo Wang",
+    "Fengcun Li",
+    "Yulei Qian",
+    "Lingtong Si",
+    "Yerui Sun",
+    "Rumei Li",
+    "Peng Pei",
+    "Yuchen Xie",
+    "Xunliang Cai"
+  ]
+}

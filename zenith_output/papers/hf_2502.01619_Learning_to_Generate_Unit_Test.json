@@ -1,0 +1,34 @@
+{
+  "id": "2502.01619",
+  "title": "Learning to Generate Unit Tests for Automated Debugging",
+  "abstract": "Unit tests (UTs) play an instrumental role in assessing code correctness as\nwell as providing feedback to a large language model (LLM) as it iteratively\ndebugs faulty code, motivating automated test generation. However, we uncover a\ntrade-off between generating unit test inputs that reveal errors when given a\nfaulty code and correctly predicting the unit test output without access to the\ngold solution. To address this trade-off, we propose UTGen, which teaches LLMs\nto generate unit test inputs that reveal errors along with their correct\nexpected outputs based on task descriptions and candidate code. We integrate\nUTGen into UTDebug, a robust debugging pipeline that uses generated tests to\nhelp LLMs debug effectively. Since model-generated tests can provide noisy\nsignals (e.g., from incorrectly predicted outputs), UTDebug (i) scales UTGen\nvia test-time compute to improve UT output prediction, and (ii) validates and\nback-tracks edits based on multiple generated UTs to avoid overfitting. We show\nthat UTGen outperforms UT generation baselines by 7.59% based on a metric\nmeasuring the presence of both error-revealing UT inputs and correct UT\noutputs. When used with UTDebug, we find that feedback from UTGen's unit tests\nimproves pass@1 accuracy of Qwen-2.5 7B on HumanEvalFix and our own harder\ndebugging split of MBPP+ by over 3% and 12.35% (respectively) over other\nLLM-based UT generation baselines.",
+  "hf_url": "https://huggingface.co/papers/2502.01619",
+  "arxiv_url": "https://arxiv.org/abs/2502.01619",
+  "published_at": "2025-02-03T18:51:43.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/archiki/utgendebug",
+  "org": null,
+  "tags": [
+    "LLM",
+    "unit tests",
+    "UTGen",
+    "UTDebug",
+    "task descriptions",
+    "candidate code",
+    "error-revealing inputs",
+    "noisy signals",
+    "validation",
+    "back-tracking",
+    "pass@1 accuracy",
+    "HumanEvalFix",
+    "debugging split",
+    "MBPP+"
+  ],
+  "authors": [
+    "Archiki Prasad",
+    "Elias Stengel-Eskin",
+    "Justin Chih-Yao Chen",
+    "Zaid Khan",
+    "Mohit Bansal"
+  ]
+}

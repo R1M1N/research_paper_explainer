@@ -1,0 +1,26 @@
+{
+  "id": "2505.22586",
+  "title": "Precise In-Parameter Concept Erasure in Large Language Models",
+  "abstract": "Large language models (LLMs) often acquire knowledge during pretraining that\nis undesirable in downstream deployments, e.g., sensitive information or\ncopyrighted content. Existing approaches for removing such knowledge rely on\nfine-tuning, training low-rank adapters or fact-level editing, but these are\neither too coarse, too shallow, or ineffective. In this work, we propose PISCES\n(Precise In-parameter Suppression for Concept EraSure), a novel framework for\nprecisely erasing entire concepts from model parameters by directly editing\ndirections that encode them in parameter space. PISCES uses a disentangler\nmodel to decompose MLP vectors into interpretable features, identifies those\nassociated with a target concept using automated interpretability techniques,\nand removes them from model parameters. Experiments on Gemma 2 and Llama 3.1\nover various concepts show that PISCES achieves modest gains in efficacy over\nleading erasure methods, reducing accuracy on the target concept to as low as\n7.7%, while dramatically improving erasure specificity (by up to 31%) and\nrobustness (by up to 38%). Overall, these results demonstrate that\nfeature-based in-parameter editing enables a more precise and reliable approach\nfor removing conceptual knowledge in language models.",
+  "hf_url": "https://huggingface.co/papers/2505.22586",
+  "arxiv_url": "https://arxiv.org/abs/2505.22586",
+  "published_at": "2025-05-28T16:58:23.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/yoavgur/PISCES",
+  "org": null,
+  "tags": [
+    "PISCES",
+    "Precise In-parameter Suppression for Concept EraSure",
+    "MLP vectors",
+    "disentangler model",
+    "automated interpretability techniques",
+    "feature-based in-parameter editing"
+  ],
+  "authors": [
+    "Yoav Gur-Arieh",
+    "Clara Suslik",
+    "Yihuai Hong",
+    "Fazl Barez",
+    "Mor Geva"
+  ]
+}

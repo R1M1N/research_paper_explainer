@@ -1,0 +1,37 @@
+{
+  "id": "2509.10696",
+  "title": "Struct-Bench: A Benchmark for Differentially Private Structured Text\n  Generation",
+  "abstract": "Differentially private (DP) synthetic data generation is a promising\ntechnique for utilizing private datasets that otherwise cannot be exposed for\nmodel training or other analytics. While much research literature has focused\non generating private unstructured text and image data, in enterprise settings,\nstructured data (e.g., tabular) is more common, often including natural\nlanguage fields or components. Existing synthetic data evaluation techniques\n(e.g., FID) struggle to capture the structural properties and correlations of\nsuch datasets. In this work, we propose Struct-Bench, a framework and benchmark\nfor evaluating synthetic datasets derived from structured datasets that contain\nnatural language data. The Struct-Bench framework requires users to provide a\nrepresentation of their dataset structure as a Context-Free Grammar (CFG). Our\nbenchmark comprises 5 real-world and 2 synthetically generated datasets, each\nannotated with CFGs. We show that these datasets demonstrably present a great\nchallenge even for state-of-the-art DP synthetic data generation methods.\nStruct-Bench also includes reference implementations of different metrics and a\nleaderboard, thereby providing researchers a standardized evaluation platform\nto benchmark and investigate privacy-preserving synthetic data generation\nmethods. Further, we also present a case study showing how to use Struct-Bench\nto improve the synthetic data quality of Private Evolution (PE) on structured\ndata. The benchmark and the leaderboard have been publicly made available at\nhttps://struct-bench.github.io.",
+  "hf_url": "https://huggingface.co/papers/2509.10696",
+  "arxiv_url": "https://arxiv.org/abs/2509.10696",
+  "published_at": "2025-09-12T21:18:13.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/struct-bench/structpe",
+  "org": null,
+  "tags": [
+    "differentially private",
+    "synthetic data generation",
+    "structured data",
+    "tabular data",
+    "natural language data",
+    "Context-Free Grammar",
+    "CFG",
+    "Struct-Bench",
+    "benchmark",
+    "privacy-preserving",
+    "Private Evolution",
+    "PE"
+  ],
+  "authors": [
+    "Shuaiqi Wang",
+    "Vikas Raunak",
+    "Arturs Backurs",
+    "Victor Reis",
+    "Pei Zhou",
+    "Sihao Chen",
+    "Longqi Yang",
+    "Zinan Lin",
+    "Sergey Yekhanin",
+    "Giulia Fanti"
+  ]
+}

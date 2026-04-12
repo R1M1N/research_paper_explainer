@@ -1,0 +1,34 @@
+{
+  "id": "2506.18631",
+  "title": "ReDit: Reward Dithering for Improved LLM Policy Optimization",
+  "abstract": "DeepSeek-R1 has successfully enhanced Large Language Model (LLM) reasoning\ncapabilities through its rule-based reward system. While it's a ''perfect''\nreward system that effectively mitigates reward hacking, such reward functions\nare often discrete. Our experimental observations suggest that discrete rewards\ncan lead to gradient anomaly, unstable optimization, and slow convergence. To\naddress this issue, we propose ReDit (Reward Dithering), a method that dithers\nthe discrete reward signal by adding simple random noise. With this perturbed\nreward, exploratory gradients are continuously provided throughout the learning\nprocess, enabling smoother gradient updates and accelerating convergence. The\ninjected noise also introduces stochasticity into flat reward regions,\nencouraging the model to explore novel policies and escape local optima.\nExperiments across diverse tasks demonstrate the effectiveness and efficiency\nof ReDit. On average, ReDit achieves performance comparable to vanilla GRPO\nwith only approximately 10% the training steps, and furthermore, still exhibits\na 4% performance improvement over vanilla GRPO when trained for a similar\nduration. Visualizations confirm significant mitigation of gradient issues with\nReDit. Moreover, theoretical analyses are provided to further validate these\nadvantages.",
+  "hf_url": "https://huggingface.co/papers/2506.18631",
+  "arxiv_url": "https://arxiv.org/abs/2506.18631",
+  "published_at": "2025-06-23T13:36:24.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/kithib/ReDit",
+  "org": null,
+  "tags": [
+    "rule-based reward system",
+    "reward hacking",
+    "discrete rewards",
+    "gradient anomaly",
+    "unstable optimization",
+    "slow convergence",
+    "random noise",
+    "exploratory gradients",
+    "flat reward regions",
+    "local optima",
+    "vanilla GRPO",
+    "performance improvement",
+    "gradient issues"
+  ],
+  "authors": [
+    "Chenxing Wei",
+    "Jiarui Yu",
+    "Ying Tiffany He",
+    "Hande Dong",
+    "Yao Shu",
+    "Fei Yu"
+  ]
+}

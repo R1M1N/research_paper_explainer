@@ -1,0 +1,28 @@
+{
+  "id": "2502.09245",
+  "title": "You Do Not Fully Utilize Transformer's Representation Capacity",
+  "abstract": "In contrast to RNNs, which compress previous tokens into a single hidden\nstate, Transformers can attend to all previous tokens directly. However,\nstandard Transformers only use representations from the immediately preceding\nlayer. In this paper, we show that this design choice causes representation\ncollapse and leads to suboptimal performance. To address this issue, we\nintroduce Layer-Integrated Memory (LIMe), a simple yet powerful approach that\npreserves the model's overall memory footprint while expanding its\nrepresentational capacity by allowing access to hidden states from earlier\nlayers. Through extensive experiments across various architectures and\ndifferent lookup mechanisms, we demonstrate consistent performance improvements\non a wide range of tasks. Moreover, our analysis of the learned representation\ndynamics and our exploration of depthwise circuits reveal how LIMe integrates\ninformation across layers, pointing to promising directions for future\nresearch.",
+  "hf_url": "https://huggingface.co/papers/2502.09245",
+  "arxiv_url": "https://arxiv.org/abs/2502.09245",
+  "published_at": "2025-02-13T12:00:50.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/corl-team/lime",
+  "org": null,
+  "tags": [
+    "Transformers",
+    "RNNs",
+    "hidden state",
+    "representation collapse",
+    "Layer-Integrated Memory",
+    "LIMe",
+    "learned representation dynamics",
+    "depthwise circuits"
+  ],
+  "authors": [
+    "Gleb Gerasimov",
+    "Yaroslav Aksenov",
+    "Nikita Balagansky",
+    "Viacheslav Sinii",
+    "Daniil Gavrilov"
+  ]
+}

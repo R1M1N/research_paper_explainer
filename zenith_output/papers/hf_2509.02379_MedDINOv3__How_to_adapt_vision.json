@@ -1,0 +1,29 @@
+{
+  "id": "2509.02379",
+  "title": "MedDINOv3: How to adapt vision foundation models for medical image\n  segmentation?",
+  "abstract": "Accurate segmentation of organs and tumors in CT and MRI scans is essential\nfor diagnosis, treatment planning, and disease monitoring. While deep learning\nhas advanced automated segmentation, most models remain task-specific, lacking\ngeneralizability across modalities and institutions. Vision foundation models\n(FMs) pretrained on billion-scale natural images offer powerful and\ntransferable representations. However, adapting them to medical imaging faces\ntwo key challenges: (1) the ViT backbone of most foundation models still\nunderperform specialized CNNs on medical image segmentation, and (2) the large\ndomain gap between natural and medical images limits transferability. We\nintroduce MedDINOv3, a simple and effective framework for adapting\nDINOv3 to medical segmentation. We first revisit plain ViTs and design a simple\nand effective architecture with multi-scale token aggregation. Then, we perform\ndomain-adaptive pretraining on CT-3M, a curated collection of 3.87M\naxial CT slices, using a multi-stage DINOv3 recipe to learn robust dense\nfeatures. MedDINOv3 matches or exceeds state-of-the-art performance across four\nsegmentation benchmarks, demonstrating the potential of vision foundation\nmodels as unified backbones for medical image segmentation. The code is\navailable at https://github.com/ricklisz/MedDINOv3.",
+  "hf_url": "https://huggingface.co/papers/2509.02379",
+  "arxiv_url": "https://arxiv.org/abs/2509.02379",
+  "published_at": "2025-09-02T14:44:43.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/ricklisz/MedDINOv3",
+  "org": null,
+  "tags": [
+    "ViT",
+    "CNN",
+    "vision foundation models",
+    "DINOv3",
+    "multi-scale token aggregation",
+    "domain-adaptive pretraining",
+    "CT-3M",
+    "dense features",
+    "medical image segmentation"
+  ],
+  "authors": [
+    "Yuheng Li",
+    "Yizhou Wu",
+    "Yuxiang Lai",
+    "Mingzhe Hu",
+    "Xiaofeng Yang"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2502.04411",
+  "title": "Mediator: Memory-efficient LLM Merging with Less Parameter Conflicts and\n  Uncertainty Based Routing",
+  "abstract": "Model merging aggregates Large Language Models (LLMs) finetuned on different\ntasks into a stronger one. However, parameter conflicts between models leads to\nperformance degradation in averaging. While model routing addresses this issue\nby selecting individual models during inference, it imposes excessive storage\nand compute costs, and fails to leverage the common knowledge from different\nmodels. In this work, we observe that different layers exhibit varying levels\nof parameter conflicts. Building on this insight, we average layers with\nminimal parameter conflicts and use a novel task-level expert routing for\nlayers with significant conflicts. To further reduce storage costs, inspired by\ntask arithmetic sparsity, we decouple multiple fine-tuned experts into a dense\nexpert and several sparse experts. Considering the out-of-distribution samples,\nwe select and merge appropriate experts based on the task uncertainty of the\ninput data. We conduct extensive experiments on both LLaMA and Qwen with\nvarying parameter scales, and evaluate on real-world reasoning tasks. Results\ndemonstrate that our method consistently achieves significant performance\nimprovements while requiring less system cost compared to existing methods.",
+  "hf_url": "https://huggingface.co/papers/2502.04411",
+  "arxiv_url": "https://arxiv.org/abs/2502.04411",
+  "published_at": "2025-02-06T11:26:30.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Model merging",
+    "Large Language Models",
+    "LLMs",
+    "parameter conflicts",
+    "model routing",
+    "layer-wise averaging",
+    "task-level expert routing",
+    "task arithmetic sparsity",
+    "dense expert",
+    "sparse experts",
+    "out-of-distribution samples",
+    "task uncertainty",
+    "LLaMA",
+    "Qwen"
+  ],
+  "authors": [
+    "Kunfeng Lai",
+    "Zhenheng Tang",
+    "Xinglin Pan",
+    "Peijie Dong",
+    "Xiang Liu",
+    "Haolan Chen",
+    "Li Shen",
+    "Bo Li",
+    "Xiaowen Chu"
+  ]
+}

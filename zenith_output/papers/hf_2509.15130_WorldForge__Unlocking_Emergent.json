@@ -1,0 +1,41 @@
+{
+  "id": "2509.15130",
+  "title": "WorldForge: Unlocking Emergent 3D/4D Generation in Video Diffusion Model\n  via Training-Free Guidance",
+  "abstract": "Recent video diffusion models demonstrate strong potential in spatial\nintelligence tasks due to their rich latent world priors. However, this\npotential is hindered by their limited controllability and geometric\ninconsistency, creating a gap between their strong priors and their practical\nuse in 3D/4D tasks. As a result, current approaches often rely on retraining or\nfine-tuning, which risks degrading pretrained knowledge and incurs high\ncomputational costs. To address this, we propose WorldForge, a training-free,\ninference-time framework composed of three tightly coupled modules. Intra-Step\nRecursive Refinement introduces a recursive refinement mechanism during\ninference, which repeatedly optimizes network predictions within each denoising\nstep to enable precise trajectory injection. Flow-Gated Latent Fusion leverages\noptical flow similarity to decouple motion from appearance in the latent space\nand selectively inject trajectory guidance into motion-related channels.\nDual-Path Self-Corrective Guidance compares guided and unguided denoising paths\nto adaptively correct trajectory drift caused by noisy or misaligned structural\nsignals. Together, these components inject fine-grained, trajectory-aligned\nguidance without training, achieving both accurate motion control and\nphotorealistic content generation. Extensive experiments across diverse\nbenchmarks validate our method's superiority in realism, trajectory\nconsistency, and visual fidelity. This work introduces a novel plug-and-play\nparadigm for controllable video synthesis, offering a new perspective on\nleveraging generative priors for spatial intelligence.",
+  "hf_url": "https://huggingface.co/papers/2509.15130",
+  "arxiv_url": "https://arxiv.org/abs/2509.15130",
+  "published_at": "2025-09-18T16:40:47.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/Westlake-AGI-Lab/WorldForge",
+  "org": null,
+  "tags": [
+    "video diffusion models",
+    "spatial intelligence tasks",
+    "latent world priors",
+    "controllability",
+    "geometric inconsistency",
+    "retraining",
+    "fine-tuning",
+    "WorldForge",
+    "inference-time framework",
+    "Intra-Step Recursive Refinement",
+    "denoising step",
+    "Flow-Gated Latent Fusion",
+    "optical flow similarity",
+    "Dual-Path Self-Corrective Guidance",
+    "trajectory injection",
+    "trajectory drift",
+    "photorealistic content generation",
+    "trajectory consistency",
+    "visual fidelity",
+    "plug-and-play paradigm",
+    "generative priors"
+  ],
+  "authors": [
+    "Chenxi Song",
+    "Yanming Yang",
+    "Tong Zhao",
+    "Ruibo Li",
+    "Chi Zhang"
+  ]
+}

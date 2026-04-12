@@ -1,0 +1,33 @@
+{
+  "id": "2503.17361",
+  "title": "Gumbel-Softmax Flow Matching with Straight-Through Guidance for\n  Controllable Biological Sequence Generation",
+  "abstract": "Flow matching in the continuous simplex has emerged as a promising strategy\nfor DNA sequence design, but struggles to scale to higher simplex dimensions\nrequired for peptide and protein generation. We introduce Gumbel-Softmax Flow\nand Score Matching, a generative framework on the simplex based on a novel\nGumbel-Softmax interpolant with a time-dependent temperature. Using this\ninterpolant, we introduce Gumbel-Softmax Flow Matching by deriving a\nparameterized velocity field that transports from smooth categorical\ndistributions to distributions concentrated at a single vertex of the simplex.\nWe alternatively present Gumbel-Softmax Score Matching which learns to regress\nthe gradient of the probability density. Our framework enables high-quality,\ndiverse generation and scales efficiently to higher-dimensional simplices. To\nenable training-free guidance, we propose Straight-Through Guided Flows\n(STGFlow), a classifier-based guidance method that leverages straight-through\nestimators to steer the unconditional velocity field toward optimal vertices of\nthe simplex. STGFlow enables efficient inference-time guidance using\nclassifiers pre-trained on clean sequences, and can be used with any discrete\nflow method. Together, these components form a robust framework for\ncontrollable de novo sequence generation. We demonstrate state-of-the-art\nperformance in conditional DNA promoter design, sequence-only protein\ngeneration, and target-binding peptide design for rare disease treatment.",
+  "hf_url": "https://huggingface.co/papers/2503.17361",
+  "arxiv_url": "https://arxiv.org/abs/2503.17361",
+  "published_at": "2025-03-21T17:59:43.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Gumbel-Softmax Flow",
+    "Score Matching",
+    "time-dependent temperature",
+    "parameterized velocity field",
+    "categorical distributions",
+    "gradient of the probability density",
+    "Straight-Through Guided Flows",
+    "STGFlow",
+    "straight-through estimators",
+    "discrete flow method",
+    "sequence generation",
+    "DNA promoter design",
+    "protein generation",
+    "target-binding peptide design"
+  ],
+  "authors": [
+    "Sophia Tang",
+    "Yinuo Zhang",
+    "Alexander Tong",
+    "Pranam Chatterjee"
+  ]
+}

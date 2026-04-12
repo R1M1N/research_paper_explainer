@@ -1,0 +1,33 @@
+{
+  "id": "2505.15791",
+  "title": "VARD: Efficient and Dense Fine-Tuning for Diffusion Models with\n  Value-based RL",
+  "abstract": "Diffusion models have emerged as powerful generative tools across various\ndomains, yet tailoring pre-trained models to exhibit specific desirable\nproperties remains challenging. While reinforcement learning (RL) offers a\npromising solution,current methods struggle to simultaneously achieve stable,\nefficient fine-tuning and support non-differentiable rewards. Furthermore,\ntheir reliance on sparse rewards provides inadequate supervision during\nintermediate steps, often resulting in suboptimal generation quality. To\naddress these limitations, dense and differentiable signals are required\nthroughout the diffusion process. Hence, we propose VAlue-based Reinforced\nDiffusion (VARD): a novel approach that first learns a value function\npredicting expection of rewards from intermediate states, and subsequently uses\nthis value function with KL regularization to provide dense supervision\nthroughout the generation process. Our method maintains proximity to the\npretrained model while enabling effective and stable training via\nbackpropagation. Experimental results demonstrate that our approach facilitates\nbetter trajectory guidance, improves training efficiency and extends the\napplicability of RL to diffusion models optimized for complex,\nnon-differentiable reward functions.",
+  "hf_url": "https://huggingface.co/papers/2505.15791",
+  "arxiv_url": "https://arxiv.org/abs/2505.15791",
+  "published_at": "2025-05-21T17:44:37.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "reinforcement learning",
+    "stable fine-tuning",
+    "non-differentiable rewards",
+    "sparse rewards",
+    "value function",
+    "dense supervision",
+    "KL regularization",
+    "backpropagation",
+    "trajectory guidance",
+    "training efficiency"
+  ],
+  "authors": [
+    "Fengyuan Dai",
+    "Zifeng Zhuang",
+    "Yufei Huang",
+    "Siteng Huang",
+    "Bangyan Liao",
+    "Donglin Wang",
+    "Fajie Yuan"
+  ]
+}

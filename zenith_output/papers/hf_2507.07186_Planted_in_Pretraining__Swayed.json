@@ -1,0 +1,26 @@
+{
+  "id": "2507.07186",
+  "title": "Planted in Pretraining, Swayed by Finetuning: A Case Study on the\n  Origins of Cognitive Biases in LLMs",
+  "abstract": "Large language models (LLMs) exhibit cognitive biases -- systematic\ntendencies of irrational decision-making, similar to those seen in humans.\nPrior work has found that these biases vary across models and can be amplified\nby instruction tuning. However, it remains unclear if these differences in\nbiases stem from pretraining, finetuning, or even random noise due to training\nstochasticity. We propose a two-step causal experimental approach to\ndisentangle these factors. First, we finetune models multiple times using\ndifferent random seeds to study how training randomness affects over 30\ncognitive biases. Second, we introduce cross-tuning -- swapping\ninstruction datasets between models to isolate bias sources. This swap uses\ndatasets that led to different bias patterns, directly testing whether biases\nare dataset-dependent. Our findings reveal that while training randomness\nintroduces some variability, biases are mainly shaped by pretraining: models\nwith the same pretrained backbone exhibit more similar bias patterns than those\nsharing only finetuning data. These insights suggest that understanding biases\nin finetuned models requires considering their pretraining origins beyond\nfinetuning effects. This perspective can guide future efforts to develop\nprincipled strategies for evaluating and mitigating bias in LLMs.",
+  "hf_url": "https://huggingface.co/papers/2507.07186",
+  "arxiv_url": "https://arxiv.org/abs/2507.07186",
+  "published_at": "2025-07-09T18:01:14.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/itay1itzhak/planted-in-pretraining",
+  "org": null,
+  "tags": [
+    "large language models",
+    "cognitive biases",
+    "instruction tuning",
+    "pretraining",
+    "finetuning",
+    "training randomness",
+    "cross-tuning",
+    "bias patterns"
+  ],
+  "authors": [
+    "Itay Itzhak",
+    "Yonatan Belinkov",
+    "Gabriel Stanovsky"
+  ]
+}

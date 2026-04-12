@@ -1,0 +1,39 @@
+{
+  "id": "2504.21233",
+  "title": "Phi-4-Mini-Reasoning: Exploring the Limits of Small Reasoning Language\n  Models in Math",
+  "abstract": "Chain-of-Thought (CoT) significantly enhances formal reasoning capabilities\nin Large Language Models (LLMs) by training them to explicitly generate\nintermediate reasoning steps. While LLMs readily benefit from such techniques,\nimproving reasoning in Small Language Models (SLMs) remains challenging due to\ntheir limited model capacity. Recent work by Deepseek-R1 demonstrates that\ndistillation from LLM-generated synthetic data can substantially improve the\nreasoning ability of SLM. However, the detailed modeling recipe is not\ndisclosed. In this work, we present a systematic training recipe for SLMs that\nconsists of four steps: (1) large-scale mid-training on diverse distilled\nlong-CoT data, (2) supervised fine-tuning on high-quality long-CoT data, (3)\nRollout DPO leveraging a carefully curated preference dataset, and (4)\nReinforcement Learning (RL) with Verifiable Reward. We apply our method on\nPhi-4-Mini, a compact 3.8B-parameter model. The resulting Phi-4-Mini-Reasoning\nmodel exceeds, on math reasoning tasks, much larger reasoning models, e.g.,\noutperforming DeepSeek-R1-Distill-Qwen-7B by 3.2 points and\nDeepSeek-R1-Distill-Llama-8B by 7.7 points on Math-500. Our results validate\nthat a carefully designed training recipe, with large-scale high-quality CoT\ndata, is effective to unlock strong reasoning capabilities even in\nresource-constrained small models.",
+  "hf_url": "https://huggingface.co/papers/2504.21233",
+  "arxiv_url": "https://arxiv.org/abs/2504.21233",
+  "published_at": "2025-04-30T00:04:35.000Z",
+  "upvotes": 49,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Chain-of-Thought",
+    "Large Language Models",
+    "Small Language Models",
+    "distillation",
+    "large-scale mid-training",
+    "supervised fine-tuning",
+    "Rollout DPO",
+    "Reinforcement Learning",
+    "Verifiable Reward",
+    "math reasoning tasks"
+  ],
+  "authors": [
+    "Haoran Xu",
+    "Baolin Peng",
+    "Hany Awadalla",
+    "Dongdong Chen",
+    "Yen-Chun Chen",
+    "Mei Gao",
+    "Young Jin Kim",
+    "Yunsheng Li",
+    "Liliang Ren",
+    "Yelong Shen",
+    "Shuohang Wang",
+    "Weijian Xu",
+    "Jianfeng Gao",
+    "Weizhu Chen"
+  ]
+}

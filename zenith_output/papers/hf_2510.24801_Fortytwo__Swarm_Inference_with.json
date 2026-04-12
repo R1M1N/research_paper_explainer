@@ -1,0 +1,37 @@
+{
+  "id": "2510.24801",
+  "title": "Fortytwo: Swarm Inference with Peer-Ranked Consensus",
+  "abstract": "As centralized AI hits compute ceilings and diminishing returns from\never-larger training runs, meeting demand requires an inference layer that\nscales horizontally in both capacity and capability. We present Fortytwo, a\nnovel protocol that leverages swarm intelligence principles and distributed\npairwise ranking consensus to achieve superior performance in AI inference. Our\napproach reimagines collaboration among AI nodes using swarm inference: a\npeer-ranked, reputation-weighted consensus across heterogeneous models that\nsurfaces the highest-quality responses. Using pairwise ranking with a custom\nBradley-Terry-style aggregation model, we demonstrate that swarm inference\nsubstantially outperforms majority voting, achieving 85.90% on GPQA Diamond\nversus 68.69% for majority voting with the same model set - an improvement of\n+17.21 percentage points (approximately +25.1% relative). The protocol\nincorporates on-chain reputation so node influence adapts to demonstrated\naccuracy over time, yielding a meritocratic consensus that filters low-quality\nor malicious participants. To resist Sybil attacks, Fortytwo employs\nproof-of-capability in its consensus: nodes must successfully complete\ncalibration/test requests and stake reputation to enter ranking rounds, making\nmulti-identity attacks economically unattractive while preserving openness.\nAcross six challenging benchmarks, including GPQA Diamond, LiveCodeBench, and\nAIME, our evaluation indicates higher accuracy and strong resilience to\nadversarial and noisy free-form prompting (e.g., prompt-injection degradation\nof only 0.12% versus 6.20% for a monolithic single-model baseline), while\nretaining practical deployability. Together, these results establish a\nfoundation for decentralized AI systems - democratizing access to high-quality\ninference through collective intelligence without sacrificing reliability or\nsecurity.",
+  "hf_url": "https://huggingface.co/papers/2510.24801",
+  "arxiv_url": "https://arxiv.org/abs/2510.24801",
+  "published_at": "2025-10-27T23:19:48.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "Fortytwo-Network",
+  "tags": [
+    "swarm intelligence",
+    "distributed pairwise ranking consensus",
+    "swarm inference",
+    "peer-ranked",
+    "reputation-weighted consensus",
+    "heterogeneous models",
+    "Bradley-Terry-style aggregation model",
+    "GPQA Diamond",
+    "majority voting",
+    "on-chain reputation",
+    "proof-of-capability",
+    "Sybil attacks",
+    "LiveCodeBench",
+    "AIME",
+    "prompt-injection degradation",
+    "decentralized AI systems",
+    "collective intelligence"
+  ],
+  "authors": [
+    "Vladyslav Larin",
+    "Ihor Naumenko",
+    "Aleksei Ivashov",
+    "Ivan Nikitin",
+    "Alexander Firsov"
+  ]
+}

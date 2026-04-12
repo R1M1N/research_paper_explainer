@@ -1,0 +1,30 @@
+{
+  "id": "2510.18234",
+  "title": "DeepSeek-OCR: Contexts Optical Compression",
+  "abstract": "We present DeepSeek-OCR as an initial investigation into the feasibility of\ncompressing long contexts via optical 2D mapping. DeepSeek-OCR consists of two\ncomponents: DeepEncoder and DeepSeek3B-MoE-A570M as the decoder. Specifically,\nDeepEncoder serves as the core engine, designed to maintain low activations\nunder high-resolution input while achieving high compression ratios to ensure\nan optimal and manageable number of vision tokens. Experiments show that when\nthe number of text tokens is within 10 times that of vision tokens (i.e., a\ncompression ratio < 10x), the model can achieve decoding (OCR) precision of\n97%. Even at a compression ratio of 20x, the OCR accuracy still remains at\nabout 60%. This shows considerable promise for research areas such as\nhistorical long-context compression and memory forgetting mechanisms in LLMs.\nBeyond this, DeepSeek-OCR also demonstrates high practical value. On\nOmniDocBench, it surpasses GOT-OCR2.0 (256 tokens/page) using only 100 vision\ntokens, and outperforms MinerU2.0 (6000+ tokens per page on average) while\nutilizing fewer than 800 vision tokens. In production, DeepSeek-OCR can\ngenerate training data for LLMs/VLMs at a scale of 200k+ pages per day (a\nsingle A100-40G). Codes and model weights are publicly accessible at\nhttp://github.com/deepseek-ai/DeepSeek-OCR.",
+  "hf_url": "https://huggingface.co/papers/2510.18234",
+  "arxiv_url": "https://arxiv.org/abs/2510.18234",
+  "published_at": "2025-10-21T02:41:44.000Z",
+  "upvotes": 92,
+  "github_url": "https://github.com/deepseek-ai/DeepSeek-OCR",
+  "org": "deepseek-ai",
+  "tags": [
+    "DeepSeek-OCR",
+    "DeepEncoder",
+    "DeepSeek3B-MoE-A570M",
+    "optical 2D mapping",
+    "vision tokens",
+    "OCR precision",
+    "compression ratio",
+    "OmniDocBench",
+    "GOT-OCR2.0",
+    "MinerU2.0",
+    "LLMs",
+    "VLMs"
+  ],
+  "authors": [
+    "Haoran Wei",
+    "Yaofeng Sun",
+    "Yukun Li"
+  ]
+}

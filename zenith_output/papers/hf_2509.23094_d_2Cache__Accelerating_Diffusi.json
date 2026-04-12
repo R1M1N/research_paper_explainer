@@ -1,0 +1,33 @@
+{
+  "id": "2509.23094",
+  "title": "d^2Cache: Accelerating Diffusion-Based LLMs via Dual Adaptive Caching",
+  "abstract": "Diffusion-based large language models (dLLMs), despite their promising\nperformance, still suffer from inferior inference efficiency. This is because\ndLLMs rely on bidirectional attention and cannot directly benefit from the\nstandard key-value (KV) cache as autoregressive models (ARMs) do. To tackle\nthis issue, we introduce Dual aDaptive Cache (d^2Cache), which is a\ntraining-free approximate KV cache framework for accelerating dLLM inference.\nd^2Cache features a two-stage fine-grained selection strategy to identify\ntokens and adaptively update their KV states at each decoding step, while\ncaching the KV states of the remaining tokens for reuse. Furthermore,\nd^2Cache naturally offers a more reliable decoding alternative, which can\nenable quasi left-to-right generation and mitigate premature overconfidence in\ntokens at the end of the sequence. Extensive experimental results on two\nrepresentative dLLMs (\\ie, LLaDA and Dream) demonstrate that d^2Cache not\nonly achieves substantial inference speedups, but also yields consistent\nimprovements in generation quality. The code is available at\nhttps://github.com/Kamichanw/d2Cache.",
+  "hf_url": "https://huggingface.co/papers/2509.23094",
+  "arxiv_url": "https://arxiv.org/abs/2509.23094",
+  "published_at": "2025-09-27T04:07:23.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/Kamichanw/d2Cache",
+  "org": null,
+  "tags": [
+    "diffusion-based large language models",
+    "dLLMs",
+    "bidirectional attention",
+    "key-value cache",
+    "autoregressive models",
+    "Dual aDaptive Cache",
+    "d\u00b2Cache",
+    "two-stage fine-grained selection",
+    "quasi left-to-right generation",
+    "LLaDA",
+    "Dream"
+  ],
+  "authors": [
+    "Yuchu Jiang",
+    "Yue Cai",
+    "Xiangzhong Luo",
+    "Jiale Fu",
+    "Jiarui Wang",
+    "Chonghan Liu",
+    "Xu Yang"
+  ]
+}

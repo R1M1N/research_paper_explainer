@@ -1,0 +1,35 @@
+{
+  "id": "2502.15885",
+  "title": "DOEI: Dual Optimization of Embedding Information for Attention-Enhanced\n  Class Activation Maps",
+  "abstract": "Weakly supervised semantic segmentation (WSSS) typically utilizes limited\nsemantic annotations to obtain initial Class Activation Maps (CAMs). However,\ndue to the inadequate coupling between class activation responses and semantic\ninformation in high-dimensional space, the CAM is prone to object co-occurrence\nor under-activation, resulting in inferior recognition accuracy. To tackle this\nissue, we propose DOEI, Dual Optimization of Embedding Information, a novel\napproach that reconstructs embedding representations through semantic-aware\nattention weight matrices to optimize the expression capability of embedding\ninformation. Specifically, DOEI amplifies tokens with high confidence and\nsuppresses those with low confidence during the class-to-patch interaction.\nThis alignment of activation responses with semantic information strengthens\nthe propagation and decoupling of target features, enabling the generated\nembeddings to more accurately represent target features in high-level semantic\nspace. In addition, we propose a hybrid-feature alignment module in DOEI that\ncombines RGB values, embedding-guided features, and self-attention weights to\nincrease the reliability of candidate tokens. Comprehensive experiments show\nthat DOEI is an effective plug-and-play module that empowers state-of-the-art\nvisual transformer-based WSSS models to significantly improve the quality of\nCAMs and segmentation performance on popular benchmarks, including PASCAL VOC\n(+3.6%, +1.5%, +1.2% mIoU) and MS COCO (+1.2%, +1.6% mIoU). Code will be\navailable at https://github.com/AIGeeksGroup/DOEI.",
+  "hf_url": "https://huggingface.co/papers/2502.15885",
+  "arxiv_url": "https://arxiv.org/abs/2502.15885",
+  "published_at": "2025-02-21T19:06:01.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/AIGeeksGroup/DOEI",
+  "org": null,
+  "tags": [
+    "Class Activation Maps",
+    "Dual Optimization of Embedding Information",
+    "semantic-aware attention weight matrices",
+    "class-to-patch interaction",
+    "hybrid-feature alignment module",
+    "embedding-guided features",
+    "self-attention weights",
+    "visual transformer-based WSSS models",
+    "mIoU",
+    "PASCAL VOC",
+    "MS COCO"
+  ],
+  "authors": [
+    "Hongjie Zhu",
+    "Zeyu Zhang",
+    "Guansong Pang",
+    "Xu Wang",
+    "Shimin Wen",
+    "Yu Bai",
+    "Daji Ergu",
+    "Ying Cai",
+    "Yang Zhao"
+  ]
+}

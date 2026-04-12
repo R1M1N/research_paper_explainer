@@ -1,0 +1,29 @@
+{
+  "id": "2506.21103",
+  "title": "Learning to Skip the Middle Layers of Transformers",
+  "abstract": "Conditional computation is a popular strategy to make Transformers more\nefficient. Existing methods often target individual modules (e.g.,\nmixture-of-experts layers) or skip layers independently of one another.\nHowever, interpretability research has demonstrated that the middle layers of\nTransformers exhibit greater redundancy, and that early layers aggregate\ninformation into token positions. Guided by these insights, we propose a novel\narchitecture that dynamically skips a variable number of layers from the middle\noutward. In particular, a learned gating mechanism determines whether to bypass\na symmetric span of central blocks based on the input, and a gated attention\nmechanism prevents subsequent tokens from attending to skipped token positions.\nResidual norms are controlled with a 'sandwich' or 'perilayernorm' scheme and\ngate sparsity with an adaptive regularization loss. We had aimed to reduce\ncompute requirements for 'simpler' tokens and potentially foster an emergent\nmulti-level representational hierarchy but, at the scales investigated, our\napproach does not achieve improvements in the trade-off between validation\ncross-entropy and estimated FLOPs compared to dense baselines with fewer\nlayers. We release our code at https://github.com/tim-lawson/skip-middle.",
+  "hf_url": "https://huggingface.co/papers/2506.21103",
+  "arxiv_url": "https://arxiv.org/abs/2506.21103",
+  "published_at": "2025-06-26T09:01:19.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/tim-lawson/skip-middle",
+  "org": null,
+  "tags": [
+    "conditional computation",
+    "Transformers",
+    "mixture-of-experts layers",
+    "skip layers",
+    "gating mechanism",
+    "gated attention mechanism",
+    "residual norms",
+    "sandwich normalization",
+    "perilayernorm",
+    "adaptive regularization loss",
+    "token positions",
+    "multi-level representational hierarchy"
+  ],
+  "authors": [
+    "Tim Lawson",
+    "Laurence Aitchison"
+  ]
+}

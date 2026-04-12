@@ -1,0 +1,36 @@
+{
+  "id": "2509.05668",
+  "title": "Llama-GENBA-10B: A Trilingual Large Language Model for German, English\n  and Bavarian",
+  "abstract": "We present Llama-GENBA-10B, a trilingual foundation model addressing\nEnglish-centric bias in large language models. Built on Llama 3.1-8B and scaled\nto 10B parameters, Llama-GENBA-10B is continuously pretrained on 164B tokens\n(82B English, 82B German, and 80M Bavarian), balancing resources while\npreventing English dominance. Targeted at the German NLP community, the model\nalso promotes Bavarian as a low-resource language. Development tackled four\nchallenges: (1) curating a multilingual corpus despite Bavarian scarcity, (2)\ncreating a unified tokenizer for English, German, and Bavarian, (3) optimizing\narchitecture and language-ratio hyperparameters for cross-lingual transfer, and\n(4) establishing the first standardized trilingual evaluation suite by\ntranslating German benchmarks into Bavarian. Evaluations show that\nLlama-GENBA-10B achieves strong cross-lingual performance, with the fine-tuned\nvariant surpassing Apertus-8B-2509 and gemma-2-9b in Bavarian and establishing\nitself as the best model in its class for this language, while also\noutperforming EuroLLM in English and matching its results in German. Training\non the Cerebras CS-2 demonstrated efficient large-scale multilingual\npretraining with documented energy use, offering a blueprint for inclusive\nfoundation models that integrate low-resource languages.",
+  "hf_url": "https://huggingface.co/papers/2509.05668",
+  "arxiv_url": "https://arxiv.org/abs/2509.05668",
+  "published_at": "2025-09-06T10:12:52.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "trilingual foundation model",
+    "Llama 3.1-8B",
+    "Llama-GENBA-10B",
+    "multilingual corpus",
+    "unified tokenizer",
+    "cross-lingual transfer",
+    "trilingual evaluation suite",
+    "fine-tuned variant",
+    "Apertus-8B-2509",
+    "gemma-2-9b",
+    "EuroLLM",
+    "Cerebras CS-2",
+    "large-scale multilingual pretraining"
+  ],
+  "authors": [
+    "Michael Hoffmann",
+    "Jophin John",
+    "Stefan Schweter",
+    "Gokul Ramakrishnan",
+    "Hoi-Fong Mak",
+    "Alice Zhang",
+    "Dmitry Gaynullin",
+    "Nicolay J. Hammer"
+  ]
+}

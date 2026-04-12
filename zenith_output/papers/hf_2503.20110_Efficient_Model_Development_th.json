@@ -1,0 +1,26 @@
+{
+  "id": "2503.20110",
+  "title": "Efficient Model Development through Fine-tuning Transfer",
+  "abstract": "Modern LLMs struggle with efficient updates, as each new pretrained model\nversion requires repeating expensive alignment processes. This challenge also\napplies to domain- or language-specific models, where fine-tuning on\nspecialized data must be redone for every new base model release. In this\npaper, we explore the transfer of fine-tuning updates between model versions.\nSpecifically, we derive the diff vector from one source model version, which\nrepresents the weight changes from fine-tuning, and apply it to the base model\nof a different target version. Through empirical evaluations on various\nopen-weight model versions, we show that transferring diff vectors can\nsignificantly improve the target base model, often achieving performance\ncomparable to its fine-tuned counterpart. For example, reusing the fine-tuning\nupdates from Llama 3.0 8B leads to an absolute accuracy improvement of 10.7% on\nGPQA over the base Llama 3.1 8B without additional training, surpassing Llama\n3.1 8B Instruct. In a multilingual model development setting, we show that this\napproach can significantly increase performance on target-language tasks\nwithout retraining, achieving an absolute improvement of 4.7% and 15.5% on\nGlobal MMLU for Malagasy and Turkish, respectively, compared to Llama 3.1 8B\nInstruct. Our controlled experiments reveal that fine-tuning transfer is most\neffective when the source and target models are linearly connected in the\nparameter space. Additionally, we demonstrate that fine-tuning transfer offers\na stronger and more computationally efficient starting point for further\nfine-tuning. Finally, we propose an iterative recycling-then-finetuning\napproach for continuous model development, which improves both efficiency and\neffectiveness. Our findings suggest that fine-tuning transfer is a viable\nstrategy to reduce training costs while maintaining model performance.",
+  "hf_url": "https://huggingface.co/papers/2503.20110",
+  "arxiv_url": "https://arxiv.org/abs/2503.20110",
+  "published_at": "2025-03-25T23:24:43.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/pjlintw/finetuning-transfer",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "fine-tuning",
+    "diff vector",
+    "parameter space",
+    "fine-tuning transfer",
+    "iterative recycling-then-finetuning"
+  ],
+  "authors": [
+    "Pin-Jie Lin",
+    "Rishab Balasubramanian",
+    "Fengyuan Liu",
+    "Nikhil Kandpal",
+    "Tu Vu"
+  ]
+}

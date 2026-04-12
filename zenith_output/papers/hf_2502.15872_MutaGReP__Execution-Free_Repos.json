@@ -1,0 +1,29 @@
+{
+  "id": "2502.15872",
+  "title": "MutaGReP: Execution-Free Repository-Grounded Plan Search for Code-Use",
+  "abstract": "When a human requests an LLM to complete a coding task using functionality\nfrom a large code repository, how do we provide context from the repo to the\nLLM? One approach is to add the entire repo to the LLM's context window.\nHowever, most tasks involve only fraction of symbols from a repo, longer\ncontexts are detrimental to the LLM's reasoning abilities, and context windows\nare not unlimited. Alternatively, we could emulate the human ability to\nnavigate a large repo, pick out the right functionality, and form a plan to\nsolve the task. We propose MutaGReP (Mutation-guided Grounded Repository Plan\nSearch), an approach to search for plans that decompose a user request into\nnatural language steps grounded in the codebase. MutaGReP performs neural tree\nsearch in plan space, exploring by mutating plans and using a symbol retriever\nfor grounding. On the challenging LongCodeArena benchmark, our plans use less\nthan 5% of the 128K context window for GPT-4o but rival the coding performance\nof GPT-4o with a context window filled with the repo. Plans produced by\nMutaGReP allow Qwen 2.5 Coder 32B and 72B to match the performance of GPT-4o\nwith full repo context and enable progress on the hardest LongCodeArena tasks.\nProject page: zaidkhan.me/MutaGReP",
+  "hf_url": "https://huggingface.co/papers/2502.15872",
+  "arxiv_url": "https://arxiv.org/abs/2502.15872",
+  "published_at": "2025-02-21T18:58:17.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/codezakh/MutaGReP",
+  "org": null,
+  "tags": [
+    "neural tree search",
+    "plan space",
+    "mutating plans",
+    "symbol retriever",
+    "LongCodeArena benchmark",
+    "GPT-4o",
+    "Qwen 2.5 Coder 32B",
+    "Qwen 2.5 Coder 72B"
+  ],
+  "authors": [
+    "Zaid Khan",
+    "Ali Farhadi",
+    "Ranjay Krishna",
+    "Luca Weihs",
+    "Mohit Bansal",
+    "Tanmay Gupta"
+  ]
+}

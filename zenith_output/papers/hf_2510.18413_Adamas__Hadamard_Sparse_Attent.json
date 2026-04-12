@@ -1,0 +1,29 @@
+{
+  "id": "2510.18413",
+  "title": "Adamas: Hadamard Sparse Attention for Efficient Long-Context Inference",
+  "abstract": "Large language models (LLMs) now support context windows of hundreds of\nthousands to millions of tokens, enabling applications such as long-document\nsummarization, large-scale code synthesis, multi-document question answering\nand persistent multi-turn dialogue. However, such extended contexts exacerbate\nthe quadratic cost of self-attention, leading to severe latency in\nautoregressive decoding. Existing sparse attention methods alleviate these\ncosts but rely on heuristic patterns that struggle to recall critical key-value\n(KV) pairs for each query, resulting in accuracy degradation. We introduce\nAdamas, a lightweight yet highly accurate sparse attention mechanism designed\nfor long-context inference. Adamas applies the Hadamard transform,\nbucketization and 2-bit compression to produce compact representations, and\nleverages Manhattan-distance estimation for efficient top-k selections.\nExperiments show that Adamas matches the accuracy of full attention with only a\n64-token budget, achieves near-lossless performance at 128, and supports up to\n8x higher sparsity than prior state-of-the-art (SOTA) methods while delivering\nup to 4.4x self-attention and 1.5x end-to-end speedups on 32K-length sequences.\nRemarkably, Adamas attains comparable or even lower perplexity than full\nattention, underscoring its effectiveness in maintaining accuracy under\naggressive sparsity.",
+  "hf_url": "https://huggingface.co/papers/2510.18413",
+  "arxiv_url": "https://arxiv.org/abs/2510.18413",
+  "published_at": "2025-10-21T08:44:47.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/FibonaccciYan/Adamas",
+  "org": null,
+  "tags": [
+    "Hadamard transform",
+    "bucketization",
+    "2-bit compression",
+    "Manhattan-distance estimation",
+    "sparse attention",
+    "self-attention",
+    "perplexity"
+  ],
+  "authors": [
+    "Siyuan Yan",
+    "Guo-Qing Jiang",
+    "Yuchen Zhang",
+    "Xiaoxing Ma",
+    "Ran Zhu",
+    "Chun Cao",
+    "Jingwei Xu"
+  ]
+}

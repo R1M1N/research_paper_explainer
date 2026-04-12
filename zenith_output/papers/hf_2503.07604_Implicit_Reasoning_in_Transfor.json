@@ -1,0 +1,30 @@
+{
+  "id": "2503.07604",
+  "title": "Implicit Reasoning in Transformers is Reasoning through Shortcuts",
+  "abstract": "Test-time compute is emerging as a new paradigm for enhancing language\nmodels' complex multi-step reasoning capabilities, as demonstrated by the\nsuccess of OpenAI's o1 and o3, as well as DeepSeek's R1. Compared to explicit\nreasoning in test-time compute, implicit reasoning is more inference-efficient,\nrequiring fewer generated tokens. However, why does the advanced reasoning\ncapability fail to emerge in the implicit reasoning style? In this work, we\ntrain GPT-2 from scratch on a curated multi-step mathematical reasoning dataset\nand conduct analytical experiments to investigate how language models perform\nimplicit reasoning in multi-step tasks. Our findings reveal: 1) Language models\ncan perform step-by-step reasoning and achieve high accuracy in both in-domain\nand out-of-domain tests via implicit reasoning. However, this capability only\nemerges when trained on fixed-pattern data. 2) Conversely, implicit reasoning\nabilities emerging from training on unfixed-pattern data tend to overfit a\nspecific pattern and fail to generalize further. Notably, this limitation is\nalso observed in state-of-the-art large language models. These findings suggest\nthat language models acquire implicit reasoning through shortcut learning,\nenabling strong performance on tasks with similar patterns while lacking\ngeneralization.",
+  "hf_url": "https://huggingface.co/papers/2503.07604",
+  "arxiv_url": "https://arxiv.org/abs/2503.07604",
+  "published_at": "2025-03-10T17:58:31.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/TianheL/LM-Implicit-Reasoning",
+  "org": null,
+  "tags": [
+    "test-time compute",
+    "implicit reasoning",
+    "GPT-2",
+    "multi-step mathematical reasoning",
+    "step-by-step reasoning",
+    "in-domain tests",
+    "out-of-domain tests",
+    "fixed-pattern data",
+    "unfixed-pattern data",
+    "shortcut learning",
+    "generalization"
+  ],
+  "authors": [
+    "Tianhe Lin",
+    "Jian Xie",
+    "Siyu Yuan",
+    "Deqing Yang"
+  ]
+}

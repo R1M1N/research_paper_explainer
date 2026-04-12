@@ -1,0 +1,38 @@
+{
+  "id": "2510.22907",
+  "title": "Language Server CLI Empowers Language Agents with Process Rewards",
+  "abstract": "Large language models routinely hallucinate APIs and mislocalize edits, while\nlanguage servers compute verified, IDE-grade facts about real code. We present\nLanser-CLI, a CLI-first orchestration layer that pins and mediates a Language\nServer Protocol (LSP) server for coding agents and CI, exposing deterministic,\nreplayable workflows. Our position is that language servers provide not only\nstructural information (definitions, references, types, diagnostics) but also\nan actionable process reward: machine-checked, step-wise signals that align an\nagent's planning loop with program reality. In this work, Lanser-CLI\ncontributes: (i) a robust addressing scheme beyond brittle \"file:line:col\" via\na Selector DSL (symbolic, AST-path, and content-anchored selectors) with a\nprincipled relocation algorithm; (ii) deterministic Analysis Bundles that\nnormalize Language Server responses and capture environment/capability metadata\nwith stable content hashes; (iii) a safety envelope for mutating operations\n(rename, code actions) with preview, workspace jails, and Git-aware,\ntransactional apply; and (iv) a process-reward functional derived from Language\nServer facts (diagnostic deltas, disambiguation confidence, and safe-apply\nchecks) that is computable online and replayable offline. We formalize\ndeterminism under frozen snapshots and establish a monotonicity property for\nthe process reward, making it suitable for process supervision and\ncounterfactual analysis. Project Page:\nhttps://github.com/yifanzhang-pro/lanser-cli",
+  "hf_url": "https://huggingface.co/papers/2510.22907",
+  "arxiv_url": "https://arxiv.org/abs/2510.22907",
+  "published_at": "2025-10-27T01:25:20.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/yifanzhang-pro/lanser-cli",
+  "org": null,
+  "tags": [
+    "Language Server Protocol",
+    "LSP",
+    "coding agents",
+    "CI",
+    "Selector DSL",
+    "AST-path",
+    "content-anchored selectors",
+    "Analysis Bundles",
+    "safety envelope",
+    "preview",
+    "workspace jails",
+    "Git-aware",
+    "transactional apply",
+    "diagnostic deltas",
+    "disambiguation confidence",
+    "safe-apply checks",
+    "determinism",
+    "frozen snapshots",
+    "monotonicity property",
+    "process supervision",
+    "counterfactual analysis"
+  ],
+  "authors": [
+    "Yifan Zhang",
+    "Lanser Contributors"
+  ]
+}

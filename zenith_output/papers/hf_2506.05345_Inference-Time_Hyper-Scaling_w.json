@@ -1,0 +1,28 @@
+{
+  "id": "2506.05345",
+  "title": "Inference-Time Hyper-Scaling with KV Cache Compression",
+  "abstract": "Inference-time scaling trades efficiency for increased reasoning accuracy by\ngenerating longer or more parallel sequences. However, in Transformer LLMs,\ngeneration cost is bottlenecked by the size of the key-value (KV) cache, rather\nthan the number of generated tokens. Hence, we explore inference-time\nhyper-scaling: by compressing the KV cache, we can generate more tokens within\nthe same compute budget and further improve the accuracy of scaled inference.\nThe success of this approach, however, hinges on the ability of compression\nmethods to preserve accuracy even at high compression ratios. To make\nhyper-scaling practical, we introduce Dynamic Memory Sparsification (DMS), a\nnovel method for sparsifying KV caches that only requires 1K training steps to\nachieve 8times compression, while maintaining better accuracy than\ntraining-free sparse attention. Instead of prematurely discarding cached\ntokens, DMS delays token eviction, implicitly merging representations and\npreserving critical information. We demonstrate the effectiveness of\ninference-time hyper-scaling with DMS on multiple families of LLMs, showing\nthat it boosts accuracy for comparable inference runtime and memory load. For\ninstance, we enhance Qwen-R1 32B by an average of 9.1 points on AIME 24, 7.6 on\nGPQA, and 9.6 on LiveCodeBench across compute budgets.",
+  "hf_url": "https://huggingface.co/papers/2506.05345",
+  "arxiv_url": "https://arxiv.org/abs/2506.05345",
+  "published_at": "2025-06-05T17:59:55.000Z",
+  "upvotes": 30,
+  "github_url": null,
+  "org": "nvidia",
+  "tags": [
+    "inference-time hyper-scaling",
+    "key-value (KV) cache",
+    "Dynamic Memory Sparsification (DMS)",
+    "token eviction",
+    "representation merging",
+    "AIME 24",
+    "GPQA",
+    "LiveCodeBench",
+    "Qwen-R1 32B"
+  ],
+  "authors": [
+    "Adrian \u0141a\u0144cucki",
+    "Konrad Staniszewski",
+    "Piotr Nawrot",
+    "Edoardo M. Ponti"
+  ]
+}

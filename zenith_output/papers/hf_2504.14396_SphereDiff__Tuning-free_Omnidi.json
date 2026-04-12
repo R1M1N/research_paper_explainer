@@ -1,0 +1,25 @@
+{
+  "id": "2504.14396",
+  "title": "SphereDiff: Tuning-free Omnidirectional Panoramic Image and Video\n  Generation via Spherical Latent Representation",
+  "abstract": "The increasing demand for AR/VR applications has highlighted the need for\nhigh-quality 360-degree panoramic content. However, generating high-quality\n360-degree panoramic images and videos remains a challenging task due to the\nsevere distortions introduced by equirectangular projection (ERP). Existing\napproaches either fine-tune pretrained diffusion models on limited ERP datasets\nor attempt tuning-free methods that still rely on ERP latent representations,\nleading to discontinuities near the poles. In this paper, we introduce\nSphereDiff, a novel approach for seamless 360-degree panoramic image and video\ngeneration using state-of-the-art diffusion models without additional tuning.\nWe define a spherical latent representation that ensures uniform distribution\nacross all perspectives, mitigating the distortions inherent in ERP. We extend\nMultiDiffusion to spherical latent space and propose a spherical latent\nsampling method to enable direct use of pretrained diffusion models. Moreover,\nwe introduce distortion-aware weighted averaging to further improve the\ngeneration quality in the projection process. Our method outperforms existing\napproaches in generating 360-degree panoramic content while maintaining high\nfidelity, making it a robust solution for immersive AR/VR applications. The\ncode is available here. https://github.com/pmh9960/SphereDiff",
+  "hf_url": "https://huggingface.co/papers/2504.14396",
+  "arxiv_url": "https://arxiv.org/abs/2504.14396",
+  "published_at": "2025-04-19T19:59:11.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/pmh9960/SphereDiff",
+  "org": "kaist-ai",
+  "tags": [
+    "spherical latent representation",
+    "MultiDiffusion",
+    "equirectangular projection",
+    "distortion-aware weighted averaging",
+    "SphereDiff"
+  ],
+  "authors": [
+    "Minho Park",
+    "Taewoong Kang",
+    "Jooyeol Yun",
+    "Sungwon Hwang",
+    "Jaegul Choo"
+  ]
+}

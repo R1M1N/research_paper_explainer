@@ -1,0 +1,30 @@
+{
+  "id": "2508.05988",
+  "title": "Pruning the Unsurprising: Efficient Code Reasoning via First-Token\n  Surprisal",
+  "abstract": "Recently, Large Reasoning Models (LRMs) have demonstrated remarkable\ncapabilities in code reasoning by scaling up the length of Chain-of-Thought\n(CoT). However, excessively long reasoning traces introduce substantial\nchallenges in terms of training cost, inference latency, and deployment\nfeasibility. While various CoT compression approaches have emerged to address\nthis challenge, they face inherent trade-offs: token-level methods often\ndisrupt syntactic and logical coherence, while step-level methods based on\nperplexity fail to reliably capture the logically critical reasoning steps. In\nthis paper, we propose ASAP (Anchor-guided, Surprisal-based Pruning), a novel\ncoarse-to-fine framework for CoT compression. ASAP first performs anchor-guided\npruning to preserve the core reasoning structure, which efficiently reduces the\nsearch space for subsequent processing. It then enables a logic-aware pruning\nby selecting logically essential reasoning steps based on a novel first-token\nsurprisal metric. Finally, ASAP teaches models to autonomously generate and\nleverage these concise CoTs at inference time, enabling efficient reasoning in\ncoding tasks. Experiments show that ASAP achieves state-of-the-art accuracy\nacross multiple code generation benchmarks while substantially reducing\ntraining and inference costs. On the challenging LiveCodeBench v4_v5 benchmark,\nour approach reduces token generation by 23.5% and inference latency by 43.5%\ncompared to the strongest baseline, while achieving a competitive accuracy of\n36.19% in Pass@1. Our results highlight a promising direction for building\npowerful and efficient LRMs.",
+  "hf_url": "https://huggingface.co/papers/2508.05988",
+  "arxiv_url": "https://arxiv.org/abs/2508.05988",
+  "published_at": "2025-08-08T03:46:21.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/Zengwh02/ASAP",
+  "org": null,
+  "tags": [
+    "Large Reasoning Models",
+    "Chain-of-Thought",
+    "CoT compression",
+    "anchor-guided pruning",
+    "logic-aware pruning",
+    "first-token surprisal metric",
+    "LiveCodeBench",
+    "Pass@1"
+  ],
+  "authors": [
+    "Wenhao Zeng",
+    "Yaoning Wang",
+    "Chao Hu",
+    "Yuling Shi",
+    "Chengcheng Wan",
+    "Hongyu Zhang",
+    "Xiaodong Gu"
+  ]
+}

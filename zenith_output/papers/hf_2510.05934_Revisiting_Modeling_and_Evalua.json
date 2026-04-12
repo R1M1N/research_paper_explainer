@@ -1,0 +1,24 @@
+{
+  "id": "2510.05934",
+  "title": "Revisiting Modeling and Evaluation Approaches in Speech Emotion\n  Recognition: Considering Subjectivity of Annotators and Ambiguity of Emotions",
+  "abstract": "Over the past two decades, speech emotion recognition (SER) has received\ngrowing attention. To train SER systems, researchers collect emotional speech\ndatabases annotated by crowdsourced or in-house raters who select emotions from\npredefined categories. However, disagreements among raters are common.\nConventional methods treat these disagreements as noise, aggregating labels\ninto a single consensus target. While this simplifies SER as a single-label\ntask, it ignores the inherent subjectivity of human emotion perception. This\ndissertation challenges such assumptions and asks: (1) Should minority\nemotional ratings be discarded? (2) Should SER systems learn from only a few\nindividuals' perceptions? (3) Should SER systems predict only one emotion per\nsample?\n  Psychological studies show that emotion perception is subjective and\nambiguous, with overlapping emotional boundaries. We propose new modeling and\nevaluation perspectives: (1) Retain all emotional ratings and represent them\nwith soft-label distributions. Models trained on individual annotator ratings\nand jointly optimized with standard SER systems improve performance on\nconsensus-labeled tests. (2) Redefine SER evaluation by including all emotional\ndata and allowing co-occurring emotions (e.g., sad and angry). We propose an\n``all-inclusive rule'' that aggregates all ratings to maximize diversity in\nlabel representation. Experiments on four English emotion databases show\nsuperior performance over majority and plurality labeling. (3) Construct a\npenalization matrix to discourage unlikely emotion combinations during\ntraining. Integrating it into loss functions further improves performance.\nOverall, embracing minority ratings, multiple annotators, and multi-emotion\npredictions yields more robust and human-aligned SER systems.",
+  "hf_url": "https://huggingface.co/papers/2510.05934",
+  "arxiv_url": "https://arxiv.org/abs/2510.05934",
+  "published_at": "2025-10-07T13:45:09.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": "NTHUcc",
+  "tags": [
+    "speech emotion recognition",
+    "emotional speech databases",
+    "soft-label distributions",
+    "co-occurring emotions",
+    "all-inclusive rule",
+    "penalization matrix",
+    "loss functions"
+  ],
+  "authors": [
+    "Huang-Cheng Chou",
+    "Chi-Chun Lee"
+  ]
+}

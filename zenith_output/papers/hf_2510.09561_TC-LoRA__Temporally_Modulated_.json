@@ -1,0 +1,32 @@
+{
+  "id": "2510.09561",
+  "title": "TC-LoRA: Temporally Modulated Conditional LoRA for Adaptive Diffusion\n  Control",
+  "abstract": "Current controllable diffusion models typically rely on fixed architectures\nthat modify intermediate activations to inject guidance conditioned on a new\nmodality. This approach uses a static conditioning strategy for a dynamic,\nmulti-stage denoising process, limiting the model's ability to adapt its\nresponse as the generation evolves from coarse structure to fine detail. We\nintroduce TC-LoRA (Temporally Modulated Conditional LoRA), a new paradigm that\nenables dynamic, context-aware control by conditioning the model's weights\ndirectly. Our framework uses a hypernetwork to generate LoRA adapters\non-the-fly, tailoring weight modifications for the frozen backbone at each\ndiffusion step based on time and the user's condition. This mechanism enables\nthe model to learn and execute an explicit, adaptive strategy for applying\nconditional guidance throughout the entire generation process. Through\nexperiments on various data domains, we demonstrate that this dynamic,\nparametric control significantly enhances generative fidelity and adherence to\nspatial conditions compared to static, activation-based methods. TC-LoRA\nestablishes an alternative approach in which the model's conditioning strategy\nis modified through a deeper functional adaptation of its weights, allowing\ncontrol to align with the dynamic demands of the task and generative stage.",
+  "hf_url": "https://huggingface.co/papers/2510.09561",
+  "arxiv_url": "https://arxiv.org/abs/2510.09561",
+  "published_at": "2025-10-10T17:13:02.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": "nvidia",
+  "tags": [
+    "diffusion models",
+    "TC-LoRA",
+    "Temporally Modulated Conditional LoRA",
+    "hypernetwork",
+    "LoRA adapters",
+    "generative fidelity",
+    "spatial conditions",
+    "dynamic conditioning",
+    "static conditioning",
+    "activation-based methods"
+  ],
+  "authors": [
+    "Minkyoung Cho",
+    "Ruben Ohana",
+    "Christian Jacobsen",
+    "Adityan Jothi",
+    "Min-Hung Chen",
+    "Z. Morley Mao",
+    "Ethem Can"
+  ]
+}

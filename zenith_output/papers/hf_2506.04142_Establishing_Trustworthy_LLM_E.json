@@ -1,0 +1,34 @@
+{
+  "id": "2506.04142",
+  "title": "Establishing Trustworthy LLM Evaluation via Shortcut Neuron Analysis",
+  "abstract": "The development of large language models (LLMs) depends on trustworthy\nevaluation. However, most current evaluations rely on public benchmarks, which\nare prone to data contamination issues that significantly compromise fairness.\nPrevious researches have focused on constructing dynamic benchmarks to address\ncontamination. However, continuously building new benchmarks is costly and\ncyclical. In this work, we aim to tackle contamination by analyzing the\nmechanisms of contaminated models themselves. Through our experiments, we\ndiscover that the overestimation of contaminated models is likely due to\nparameters acquiring shortcut solutions in training. We further propose a novel\nmethod for identifying shortcut neurons through comparative and causal\nanalysis. Building on this, we introduce an evaluation method called shortcut\nneuron patching to suppress shortcut neurons. Experiments validate the\neffectiveness of our approach in mitigating contamination. Additionally, our\nevaluation results exhibit a strong linear correlation with MixEval, a recently\nreleased trustworthy benchmark, achieving a Spearman coefficient (rho)\nexceeding 0.95. This high correlation indicates that our method closely reveals\ntrue capabilities of the models and is trustworthy. We conduct further\nexperiments to demonstrate the generalizability of our method across various\nbenchmarks and hyperparameter settings. Code:\nhttps://github.com/GaryStack/Trustworthy-Evaluation",
+  "hf_url": "https://huggingface.co/papers/2506.04142",
+  "arxiv_url": "https://arxiv.org/abs/2506.04142",
+  "published_at": "2025-06-04T16:33:44.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/GaryStack/Trustworthy-Evaluation",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "trustworthy evaluation",
+    "data contamination",
+    "benchmarks",
+    "dynamic benchmarks",
+    "shortcut solutions",
+    "shortcut neurons",
+    "comparative analysis",
+    "causal analysis",
+    "shortcut neuron patching",
+    "MixEval",
+    "Spearman coefficient"
+  ],
+  "authors": [
+    "Kejian Zhu",
+    "Shangqing Tu",
+    "Zhuoran Jin",
+    "Lei Hou",
+    "Juanzi Li",
+    "Jun Zhao"
+  ]
+}

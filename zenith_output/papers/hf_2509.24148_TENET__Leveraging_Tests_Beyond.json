@@ -1,0 +1,31 @@
+{
+  "id": "2509.24148",
+  "title": "TENET: Leveraging Tests Beyond Validation for Code Generation",
+  "abstract": "Test-Driven Development (TDD) is a widely adopted software engineering\npractice that requires developers to create and execute tests alongside code\nimplementation, ensuring that software behavior is continuously validated and\nrefined. In the era of vibe coding, where developers increasingly delegate code\nwriting to large language models (LLMs) by specifying high-level intentions,\nTDD becomes even more crucial, as test cases serve as executable specifications\nthat explicitly define and verify intended functionality beyond what\nnatural-language descriptions and code context can convey. While vibe coding\nunder TDD is promising, there are three main challenges: (1) selecting a small\nyet effective test suite to improve the generation accuracy and control the\nexecution workload, (2) retrieving context such as relevant code effectively,\nand (3) systematically using test feedback for effective code refinement. To\naddress these challenges, we introduce TENET, an LLM agent for generating\nfunctions in complex real-world repositories under the TDD setting. TENET\nfeatures three components: (1) a novel test harness mechanism that selects a\nconcise test suite to maximize diversity of target usage scenarios; (2) a\ntailored agent toolset that performs efficient retrieval of relevant code with\ninteractive debugging; and (3) a reflection-based refinement workflow that\niteratively analyzes failures, replenishes context, and applies code\nrefinement. TENET achieves 69.08% and 81.77% Pass@1 on RepoCod and RepoEval\nbenchmarks, outperforming the best agentic baselines by 9.49 and 2.17\npercentage points, respectively. In addition, this is the first study of\ntest-driven code generation with repository-level context, examining how\ndifferent aspects of test suites affect the performance of LLM agents under the\nTDD setting.",
+  "hf_url": "https://huggingface.co/papers/2509.24148",
+  "arxiv_url": "https://arxiv.org/abs/2509.24148",
+  "published_at": "2025-09-29T00:53:16.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "lt-asset",
+  "tags": [
+    "Test-Driven Development (TDD)",
+    "large language models (LLMs)",
+    "test cases",
+    "executable specifications",
+    "test suite",
+    "context retrieval",
+    "code refinement",
+    "test harness",
+    "reflection-based refinement",
+    "RepoCod",
+    "RepoEval"
+  ],
+  "authors": [
+    "Yiran Hu",
+    "Nan Jiang",
+    "Shanchao Liang",
+    "Yi Wu",
+    "Lin Tan"
+  ]
+}

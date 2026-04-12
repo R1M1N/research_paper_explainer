@@ -1,0 +1,21 @@
+{
+  "id": "2602.13191",
+  "title": "CoPE-VideoLM: Codec Primitives For Efficient Video Language Models",
+  "abstract": "Video Language Models (VideoLMs) empower AI systems to understand temporal dynamics in videos. To fit to the maximum context window constraint, current methods use keyframe sampling which can miss both macro-level events and micro-level details due to the sparse temporal coverage. Furthermore, processing full images and their tokens for each frame incurs substantial computational overhead. To address these limitations, we propose to leverage video codec primitives (specifically motion vectors and residuals) which natively encode video redundancy and sparsity without requiring expensive full-image encoding for most frames. To this end, we introduce lightweight transformer-based encoders that aggregate codec primitives and align their representations with image encoder embeddings through a pre-training strategy that accelerates convergence during end-to-end fine-tuning. Our approach reduces the time-to-first-token by up to 86% and token usage by up to 93% compared to standard VideoLMs. Moreover, by varying the keyframe and codec primitive densities we are able to maintain or exceed performance on 14 diverse video understanding benchmarks spanning general question answering, temporal reasoning, long-form understanding, and spatial scene understanding.",
+  "hf_url": "https://huggingface.co/papers/2602.13191",
+  "arxiv_url": "https://arxiv.org/abs/2602.13191",
+  "published_at": "2026-02-13T18:57:31.000Z",
+  "upvotes": 28,
+  "github_url": null,
+  "org": "microsoft",
+  "tags": [],
+  "authors": [
+    "Sayan Deb Sarkar",
+    "R\u00e9mi Pautrat",
+    "Ondrej Miksik",
+    "Marc Pollefeys",
+    "Iro Armeni",
+    "Mahdi Rad",
+    "Mihai Dusmanu"
+  ]
+}

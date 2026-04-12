@@ -1,0 +1,30 @@
+{
+  "id": "2505.12306",
+  "title": "Bidirectional LMs are Better Knowledge Memorizers? A Benchmark for\n  Real-world Knowledge Injection",
+  "abstract": "Despite significant advances in large language models (LLMs), their knowledge\nmemorization capabilities remain underexplored, due to the lack of standardized\nand high-quality test ground. In this paper, we introduce a novel, real-world\nand large-scale knowledge injection benchmark that evolves continuously over\ntime without requiring human intervention. Specifically, we propose WikiDYK,\nwhich leverages recently-added and human-written facts from Wikipedia's \"Did\nYou Know...\" entries. These entries are carefully selected by expert Wikipedia\neditors based on criteria such as verifiability and clarity. Each entry is\nconverted into multiple question-answer pairs spanning diverse task formats\nfrom easy cloze prompts to complex multi-hop questions. WikiDYK contains 12,290\nfacts and 77,180 questions, which is also seamlessly extensible with future\nupdates from Wikipedia editors. Extensive experiments using continued\npre-training reveal a surprising insight: despite their prevalence in modern\nLLMs, Causal Language Models (CLMs) demonstrate significantly weaker knowledge\nmemorization capabilities compared to Bidirectional Language Models (BiLMs),\nexhibiting a 23% lower accuracy in terms of reliability. To compensate for the\nsmaller scales of current BiLMs, we introduce a modular collaborative framework\nutilizing ensembles of BiLMs as external knowledge repositories to integrate\nwith LLMs. Experiment shows that our framework further improves the reliability\naccuracy by up to 29.1%.",
+  "hf_url": "https://huggingface.co/papers/2505.12306",
+  "arxiv_url": "https://arxiv.org/abs/2505.12306",
+  "published_at": "2025-05-18T08:39:05.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/zhang-yu-wei/WikiDYK",
+  "org": null,
+  "tags": [
+    "large language models",
+    "knowledge injection benchmark",
+    "Causal Language Models",
+    "Bidirectional Language Models",
+    "knowledge memorization",
+    "WikiDYK",
+    "modular collaborative framework"
+  ],
+  "authors": [
+    "Yuwei Zhang",
+    "Wenhao Yu",
+    "Shangbin Feng",
+    "Yifan Zhu",
+    "Letian Peng",
+    "Jayanth Srinivasa",
+    "Gaowen Liu",
+    "Jingbo Shang"
+  ]
+}

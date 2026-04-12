@@ -1,0 +1,24 @@
+{
+  "id": "2601.23039",
+  "title": "Avoiding Premature Collapse: Adaptive Annealing for Entropy-Regularized Structural Inference",
+  "abstract": "Differentiable matching layers and residual connection paradigms, often implemented via entropy-regularized Optimal Transport (OT), serve as critical mechanisms in structural prediction and architectural scaling. However, recovering discrete permutations or maintaining identity mappings via annealing \u03b5to 0 is notoriously unstable. In this work, we identify a fundamental mechanism for this failure: Premature Mode Collapse. By analyzing the non-normal dynamics of the Sinkhorn fixed-point map, we reveal a theoretical thermodynamic speed limit: standard exponential cooling outpaces the contraction rate of the inference operator, which degrades as O(1/\u03b5). To address this, we propose Efficient Piecewise Hybrid Adaptive Stability Control (EPH-ASC), an adaptive scheduling algorithm that monitors the stability of the inference process. We demonstrate that EPH-ASC is essential for stabilizing Manifold-Constrained Hyper-Connections (mHC) during large-scale training on the FineWeb-Edu dataset, effectively preventing late-stage gradient explosions by enforcing a linear stability law.",
+  "hf_url": "https://huggingface.co/papers/2601.23039",
+  "arxiv_url": "https://arxiv.org/abs/2601.23039",
+  "published_at": "2026-01-30T14:47:18.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Optimal Transport",
+    "entropy-regularized Optimal Transport",
+    "Sinkhorn fixed-point map",
+    "mode collapse",
+    "adaptive scheduling algorithm",
+    "manifold-constrained hyper-connections",
+    "gradient explosions",
+    "stability analysis"
+  ],
+  "authors": [
+    "Yizhi Liu"
+  ]
+}

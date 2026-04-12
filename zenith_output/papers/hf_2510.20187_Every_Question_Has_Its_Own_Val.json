@@ -1,0 +1,35 @@
+{
+  "id": "2510.20187",
+  "title": "Every Question Has Its Own Value: Reinforcement Learning with Explicit\n  Human Values",
+  "abstract": "We propose Reinforcement Learning with Explicit Human Values (RLEV), a method\nthat aligns Large Language Model (LLM) optimization directly with quantifiable\nhuman value signals. While Reinforcement Learning with Verifiable Rewards\n(RLVR) effectively trains models in objective domains using binary correctness\nrewards, it overlooks that not all tasks are equally significant. RLEV extends\nthis framework by incorporating human-defined value signals directly into the\nreward function. Using exam-style data with explicit ground-truth value labels,\nRLEV consistently outperforms correctness-only baselines across multiple RL\nalgorithms and model scales. Crucially, RLEV policies not only improve\nvalue-weighted accuracy but also learn a value-sensitive termination policy:\nconcise for low-value prompts, thorough for high-value ones. We demonstrate\nthis behavior stems from value-weighted gradient amplification on\nend-of-sequence tokens. Ablation studies confirm the gain is causally linked to\nvalue alignment. RLEV remains robust under noisy value signals, such as\ndifficulty-based labels, demonstrating that optimizing for an explicit utility\nfunction offers a practical path to aligning LLMs with human priorities.",
+  "hf_url": "https://huggingface.co/papers/2510.20187",
+  "arxiv_url": "https://arxiv.org/abs/2510.20187",
+  "published_at": "2025-10-23T04:15:22.000Z",
+  "upvotes": 19,
+  "github_url": null,
+  "org": "tencent",
+  "tags": [
+    "Reinforcement Learning with Explicit Human Values (RLEV)",
+    "Large Language Model (LLM)",
+    "Reinforcement Learning with Verifiable Rewards (RLVR)",
+    "value signals",
+    "reward function",
+    "exam-style data",
+    "value-weighted accuracy",
+    "value-sensitive termination policy",
+    "gradient amplification",
+    "end-of-sequence tokens",
+    "ablation studies",
+    "value alignment",
+    "noisy value signals",
+    "utility function"
+  ],
+  "authors": [
+    "Dian Yu",
+    "Yulai Zhao",
+    "Kishan Panaganti",
+    "Linfeng Song",
+    "Haitao Mi",
+    "Dong Yu"
+  ]
+}

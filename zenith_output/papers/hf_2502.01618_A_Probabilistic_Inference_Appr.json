@@ -1,0 +1,29 @@
+{
+  "id": "2502.01618",
+  "title": "A Probabilistic Inference Approach to Inference-Time Scaling of LLMs\n  using Particle-Based Monte Carlo Methods",
+  "abstract": "Large language models (LLMs) have achieved significant performance gains via\nscaling up model sizes and/or data. However, recent evidence suggests\ndiminishing returns from such approaches, motivating scaling the computation\nspent at inference time. Existing inference-time scaling methods, usually with\nreward models, cast the task as a search problem, which tends to be vulnerable\nto reward hacking as a consequence of approximation errors in reward models. In\nthis paper, we instead cast inference-time scaling as a probabilistic inference\ntask and leverage sampling-based techniques to explore the typical set of the\nstate distribution of a state-space model with an approximate likelihood,\nrather than optimize for its mode directly. We propose a novel inference-time\nscaling approach by adapting particle-based Monte Carlo methods to this task.\nOur empirical evaluation demonstrates that our methods have a 4-16x better\nscaling rate over our deterministic search counterparts on various challenging\nmathematical reasoning tasks. Using our approach, we show that\nQwen2.5-Math-1.5B-Instruct can surpass GPT-4o accuracy in only 4 rollouts,\nwhile Qwen2.5-Math-7B-Instruct scales to o1 level accuracy in only 32 rollouts.\nOur work not only presents an effective method to inference-time scaling, but\nalso connects the rich literature in probabilistic inference with\ninference-time scaling of LLMs to develop more robust algorithms in future\nwork. Code and further information is available at\nhttps://probabilistic-inference-scaling.github.io.",
+  "hf_url": "https://huggingface.co/papers/2502.01618",
+  "arxiv_url": "https://arxiv.org/abs/2502.01618",
+  "published_at": "2025-02-03T18:50:50.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/Red-Hat-AI-Innovation-Team/its_hub",
+  "org": null,
+  "tags": [
+    "large language models (LLMs)",
+    "inference-time scaling",
+    "probabilistic inference",
+    "particle-based Monte Carlo methods",
+    "state-space model",
+    "approximate likelihood",
+    "reward models",
+    "reward hacking",
+    "rollouts"
+  ],
+  "authors": [
+    "Isha Puri",
+    "Shivchander Sudalairaj",
+    "Guangxuan Xu",
+    "Kai Xu",
+    "Akash Srivastava"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2509.25301",
+  "title": "Flash-Searcher: Fast and Effective Web Agents via DAG-Based Parallel\n  Execution",
+  "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities in\ncomplex reasoning tasks when equipped with external tools. However, current\nframeworks predominantly rely on sequential processing, leading to inefficient\nexecution particularly for tasks requiring extensive tool interaction. This\npaper introduces Flash-Searcher, a novel parallel agent reasoning framework\nthat fundamentally reimagines the execution paradigm from sequential chains to\ndirected acyclic graphs (DAGs). Flash-Searcher decomposes complex tasks into\nsubtasks with explicit dependencies, enabling concurrent execution of\nindependent reasoning paths while maintaining logical constraints. Through\ndynamic workflow optimization, our framework continuously refines the execution\ngraph based on intermediate results, effectively integrating summary module.\nComprehensive evaluations across multiple benchmarks demonstrate that\nFlash-Searcher consistently outperforms existing approaches. Specifically, it\nachieves 67.7% accuracy on BrowseComp and 83% on xbench-DeepSearch, while\nreducing agent execution steps by up to 35% compared to current frameworks.\nFurthermore, when distilling this parallel reasoning pipeline into single\nmodels, we observe substantial performance gains across diverse backbone\narchitectures, underscoring the generalizability of our methodology. Our work\nthus represents a significant advance in agent architecture design, offering a\nmore scalable and efficient paradigm for complex reasoning tasks.",
+  "hf_url": "https://huggingface.co/papers/2509.25301",
+  "arxiv_url": "https://arxiv.org/abs/2509.25301",
+  "published_at": "2025-09-29T17:39:30.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/OPPO-PersonalAI/Flash-Searcher",
+  "org": "PersonalAILab",
+  "tags": [
+    "parallel agent reasoning framework",
+    "directed acyclic graphs (DAGs)",
+    "subtasks",
+    "explicit dependencies",
+    "concurrent execution",
+    "dynamic workflow optimization",
+    "summary module",
+    "BrowseComp",
+    "xbench-DeepSearch",
+    "agent execution steps",
+    "distilling",
+    "backbone architectures"
+  ],
+  "authors": [
+    "Tianrui Qin",
+    "Qianben Chen",
+    "Sinuo Wang",
+    "He Xing",
+    "King Zhu",
+    "He Zhu",
+    "Dingfeng Shi",
+    "Xinxin Liu",
+    "Ge Zhang",
+    "Jiaheng Liu",
+    "Yuchen Eleanor Jiang",
+    "Xitong Gao",
+    "Wangchunshu Zhou"
+  ]
+}

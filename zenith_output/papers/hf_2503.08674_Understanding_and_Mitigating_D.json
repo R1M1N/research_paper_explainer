@@ -1,0 +1,23 @@
+{
+  "id": "2503.08674",
+  "title": "Understanding and Mitigating Distribution Shifts For Machine Learning\n  Force Fields",
+  "abstract": "Machine Learning Force Fields (MLFFs) are a promising alternative to\nexpensive ab initio quantum mechanical molecular simulations. Given the\ndiversity of chemical spaces that are of interest and the cost of generating\nnew data, it is important to understand how MLFFs generalize beyond their\ntraining distributions. In order to characterize and better understand\ndistribution shifts in MLFFs, we conduct diagnostic experiments on chemical\ndatasets, revealing common shifts that pose significant challenges, even for\nlarge foundation models trained on extensive data. Based on these observations,\nwe hypothesize that current supervised training methods inadequately regularize\nMLFFs, resulting in overfitting and learning poor representations of\nout-of-distribution systems. We then propose two new methods as initial steps\nfor mitigating distribution shifts for MLFFs. Our methods focus on test-time\nrefinement strategies that incur minimal computational cost and do not use\nexpensive ab initio reference labels. The first strategy, based on spectral\ngraph theory, modifies the edges of test graphs to align with graph structures\nseen during training. Our second strategy improves representations for\nout-of-distribution systems at test-time by taking gradient steps using an\nauxiliary objective, such as a cheap physical prior. Our test-time refinement\nstrategies significantly reduce errors on out-of-distribution systems,\nsuggesting that MLFFs are capable of and can move towards modeling diverse\nchemical spaces, but are not being effectively trained to do so. Our\nexperiments establish clear benchmarks for evaluating the generalization\ncapabilities of the next generation of MLFFs. Our code is available at\nhttps://tkreiman.github.io/projects/mlff_distribution_shifts/.",
+  "hf_url": "https://huggingface.co/papers/2503.08674",
+  "arxiv_url": "https://arxiv.org/abs/2503.08674",
+  "published_at": "2025-03-11T17:54:29.000Z",
+  "upvotes": 0,
+  "github_url": "https://github.com/ASK-Berkeley/MLFF-distribution-shifts",
+  "org": null,
+  "tags": [
+    "MLFFs",
+    "ab initio quantum mechanical molecular simulations",
+    "distribution shifts",
+    "spectral graph theory",
+    "auxiliary objective",
+    "out-of-distribution systems"
+  ],
+  "authors": [
+    "Tobias Kreiman",
+    "Aditi S. Krishnapriyan"
+  ]
+}

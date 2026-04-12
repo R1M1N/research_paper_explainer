@@ -1,0 +1,26 @@
+{
+  "id": "2503.22622",
+  "title": "Zero4D: Training-Free 4D Video Generation From Single Video Using\n  Off-the-Shelf Video Diffusion Model",
+  "abstract": "Recently, multi-view or 4D video generation has emerged as a significant\nresearch topic. Nonetheless, recent approaches to 4D generation still struggle\nwith fundamental limitations, as they primarily rely on harnessing multiple\nvideo diffusion models with additional training or compute-intensive training\nof a full 4D diffusion model with limited real-world 4D data and large\ncomputational costs. To address these challenges, here we propose the first\ntraining-free 4D video generation method that leverages the off-the-shelf video\ndiffusion models to generate multi-view videos from a single input video. Our\napproach consists of two key steps: (1) By designating the edge frames in the\nspatio-temporal sampling grid as key frames, we first synthesize them using a\nvideo diffusion model, leveraging a depth-based warping technique for guidance.\nThis approach ensures structural consistency across the generated frames,\npreserving spatial and temporal coherence. (2) We then interpolate the\nremaining frames using a video diffusion model, constructing a fully populated\nand temporally coherent sampling grid while preserving spatial and temporal\nconsistency. Through this approach, we extend a single video into a multi-view\nvideo along novel camera trajectories while maintaining spatio-temporal\nconsistency. Our method is training-free and fully utilizes an off-the-shelf\nvideo diffusion model, offering a practical and effective solution for\nmulti-view video generation.",
+  "hf_url": "https://huggingface.co/papers/2503.22622",
+  "arxiv_url": "https://arxiv.org/abs/2503.22622",
+  "published_at": "2025-03-28T17:14:48.000Z",
+  "upvotes": 18,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "video diffusion models",
+    "multi-view video generation",
+    "4D video generation",
+    "spatio-temporal sampling grid",
+    "key frames",
+    "depth-based warping",
+    "spatial coherence",
+    "temporal coherence"
+  ],
+  "authors": [
+    "Jangho Park",
+    "Taesung Kwon",
+    "Jong Chul Ye"
+  ]
+}

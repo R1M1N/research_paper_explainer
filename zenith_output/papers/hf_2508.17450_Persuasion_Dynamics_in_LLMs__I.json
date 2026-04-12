@@ -1,0 +1,33 @@
+{
+  "id": "2508.17450",
+  "title": "Persuasion Dynamics in LLMs: Investigating Robustness and Adaptability\n  in Knowledge and Safety with DuET-PD",
+  "abstract": "Large Language Models (LLMs) can struggle to balance gullibility to\nmisinformation and resistance to valid corrections in persuasive dialogues, a\ncritical challenge for reliable deployment. We introduce DuET-PD (Dual\nEvaluation for Trust in Persuasive Dialogues), a framework evaluating\nmulti-turn stance-change dynamics across dual dimensions: persuasion type\n(corrective/misleading) and domain (knowledge via MMLU-Pro, and safety via\nSALAD-Bench). We find that even a state-of-the-art model like GPT-4o achieves\nonly 27.32% accuracy in MMLU-Pro under sustained misleading persuasions.\nMoreover, results reveal a concerning trend of increasing sycophancy in newer\nopen-source models. To address this, we introduce Holistic DPO, a training\napproach balancing positive and negative persuasion examples. Unlike prompting\nor resist-only training, Holistic DPO enhances both robustness to\nmisinformation and receptiveness to corrections, improving\nLlama-3.1-8B-Instruct's accuracy under misleading persuasion in safety contexts\nfrom 4.21% to 76.54%. These contributions offer a pathway to developing more\nreliable and adaptable LLMs for multi-turn dialogue. Code is available at\nhttps://github.com/Social-AI-Studio/DuET-PD.",
+  "hf_url": "https://huggingface.co/papers/2508.17450",
+  "arxiv_url": "https://arxiv.org/abs/2508.17450",
+  "published_at": "2025-08-24T17:08:37.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/Social-AI-Studio/DuET-PD",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "DuET-PD",
+    "stance-change dynamics",
+    "persuasion type",
+    "domain",
+    "MMLU-Pro",
+    "SALAD-Bench",
+    "GPT-4o",
+    "sycophancy",
+    "Holistic DPO",
+    "robustness",
+    "receptiveness",
+    "Llama-3.1-8B-Instruct"
+  ],
+  "authors": [
+    "Bryan Chen Zhengyu Tan",
+    "Daniel Wai Kit Chin",
+    "Zhengyuan Liu",
+    "Nancy F. Chen",
+    "Roy Ka-Wei Lee"
+  ]
+}

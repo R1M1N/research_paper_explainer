@@ -1,0 +1,33 @@
+{
+  "id": "2505.17618",
+  "title": "Scaling Image and Video Generation via Test-Time Evolutionary Search",
+  "abstract": "As the marginal cost of scaling computation (data and parameters) during\nmodel pre-training continues to increase substantially, test-time scaling (TTS)\nhas emerged as a promising direction for improving generative model performance\nby allocating additional computation at inference time. While TTS has\ndemonstrated significant success across multiple language tasks, there remains\na notable gap in understanding the test-time scaling behaviors of image and\nvideo generative models (diffusion-based or flow-based models). Although recent\nworks have initiated exploration into inference-time strategies for vision\ntasks, these approaches face critical limitations: being constrained to\ntask-specific domains, exhibiting poor scalability, or falling into reward\nover-optimization that sacrifices sample diversity. In this paper, we propose\nEvolutionary Search (EvoSearch), a novel, generalist, and\nefficient TTS method that effectively enhances the scalability of both image\nand video generation across diffusion and flow models, without requiring\nadditional training or model expansion. EvoSearch reformulates test-time\nscaling for diffusion and flow models as an evolutionary search problem,\nleveraging principles from biological evolution to efficiently explore and\nrefine the denoising trajectory. By incorporating carefully designed selection\nand mutation mechanisms tailored to the stochastic differential equation\ndenoising process, EvoSearch iteratively generates higher-quality offspring\nwhile preserving population diversity. Through extensive evaluation across both\ndiffusion and flow architectures for image and video generation tasks, we\ndemonstrate that our method consistently outperforms existing approaches,\nachieves higher diversity, and shows strong generalizability to unseen\nevaluation metrics. Our project is available at the website\nhttps://tinnerhrhe.github.io/evosearch.",
+  "hf_url": "https://huggingface.co/papers/2505.17618",
+  "arxiv_url": "https://arxiv.org/abs/2505.17618",
+  "published_at": "2025-05-23T08:25:46.000Z",
+  "upvotes": 41,
+  "github_url": "https://github.com/tinnerhrhe/EvoSearch-codes",
+  "org": null,
+  "tags": [
+    "test-time scaling",
+    "TTS",
+    "image generation",
+    "video generation",
+    "diffusion models",
+    "flow-based models",
+    "denoising trajectory",
+    "stochastic differential equation",
+    "selection",
+    "mutation",
+    "EvoSearch"
+  ],
+  "authors": [
+    "Haoran He",
+    "Jiajun Liang",
+    "Xintao Wang",
+    "Pengfei Wan",
+    "Di Zhang",
+    "Kun Gai",
+    "Ling Pan"
+  ]
+}

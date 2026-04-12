@@ -1,0 +1,32 @@
+{
+  "id": "2509.25454",
+  "title": "DeepSearch: Overcome the Bottleneck of Reinforcement Learning with\n  Verifiable Rewards via Monte Carlo Tree Search",
+  "abstract": "Although RLVR has become an essential component for developing advanced\nreasoning skills in LLMs, contemporary studies have documented training\nplateaus that emerge following thousands of optimization steps, demonstrating\nnotable decreases in performance gains despite increased computational\ninvestment. This limitation stems from the sparse exploration patterns inherent\nin current RLVR practices, where models rely on limited rollouts that often\nmiss critical reasoning paths and fail to provide systematic coverage of the\nsolution space. We present DeepSearch, a framework that integrates Monte Carlo\nTree Search directly into RLVR training. In contrast to existing methods that\nrely on tree search only at inference, DeepSearch embeds structured search into\nthe training loop, enabling systematic exploration and fine-grained credit\nassignment across reasoning steps. Through training-time exploration,\nDeepSearch addresses the fundamental bottleneck of insufficient exploration,\nwhich leads to diminishing performance improvements over prolonged training\nsteps. Our contributions include: (1) a global frontier selection strategy that\nprioritizes promising nodes across the search tree, (2) selection with\nentropy-based guidance that identifies confident paths for supervision, and (3)\nadaptive replay buffer training with solution caching for efficiency.\nExperiments on mathematical reasoning benchmarks show that DeepSearch achieves\n62.95% average accuracy and establishes a new state-of-the-art for 1.5B\nreasoning models - using 5.7x fewer GPU hours than extended training\napproaches. These results highlight the importance of strategic exploration\nover brute-force scaling and demonstrate the promise of algorithmic innovation\nfor advancing RLVR methodologies. DeepSearch establishes a new direction for\nscaling reasoning capabilities through systematic search rather than prolonged\ncomputation.",
+  "hf_url": "https://huggingface.co/papers/2509.25454",
+  "arxiv_url": "https://arxiv.org/abs/2509.25454",
+  "published_at": "2025-09-29T20:00:29.000Z",
+  "upvotes": 146,
+  "github_url": "https://github.com/smiles724/DeepSearch",
+  "org": "stanfordnlp",
+  "tags": [
+    "RLVR",
+    "Monte Carlo Tree Search",
+    "training loop",
+    "systematic exploration",
+    "credit assignment",
+    "global frontier selection",
+    "entropy-based guidance",
+    "adaptive replay buffer",
+    "solution caching",
+    "mathematical reasoning benchmarks"
+  ],
+  "authors": [
+    "Fang Wu",
+    "Weihao Xuan",
+    "Heli Qi",
+    "Ximing Lu",
+    "Aaron Tu",
+    "Li Erran Li",
+    "Yejin Choi"
+  ]
+}

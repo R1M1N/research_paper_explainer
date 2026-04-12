@@ -1,0 +1,25 @@
+{
+  "id": "2506.11274",
+  "title": "Learning a Continue-Thinking Token for Enhanced Test-Time Scaling",
+  "abstract": "Test-time scaling has emerged as an effective approach for improving language\nmodel performance by utilizing additional compute at inference time. Recent\nstudies have shown that overriding end-of-thinking tokens (e.g., replacing\n\"</think>\" with \"Wait\") can extend reasoning steps and improve accuracy. In\nthis work, we explore whether a dedicated continue-thinking token can be\nlearned to trigger extended reasoning. We augment a distilled version of\nDeepSeek-R1 with a single learned \"<|continue-thinking|>\" token, training only\nits embedding via reinforcement learning while keeping the model weights\nfrozen. Our experiments show that this learned token achieves improved accuracy\non standard math benchmarks compared to both the baseline model and a test-time\nscaling approach that uses a fixed token (e.g., \"Wait\") for budget forcing. In\nparticular, we observe that in cases where the fixed-token approach enhances\nthe base model's accuracy, our method achieves a markedly greater improvement.\nFor example, on the GSM8K benchmark, the fixed-token approach yields a 1.3%\nabsolute improvement in accuracy, whereas our learned-token method achieves a\n4.2% improvement over the base model that does not use budget forcing.",
+  "hf_url": "https://huggingface.co/papers/2506.11274",
+  "arxiv_url": "https://arxiv.org/abs/2506.11274",
+  "published_at": "2025-06-12T20:28:54.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/liranringel/learning-continue-thinking-token",
+  "org": null,
+  "tags": [
+    "test-time scaling",
+    "language model",
+    "end-of-thinking tokens",
+    "continue-thinking token",
+    "reinforcement learning",
+    "distilled version",
+    "GSM8K benchmark"
+  ],
+  "authors": [
+    "Liran Ringel",
+    "Elad Tolochinsky",
+    "Yaniv Romano"
+  ]
+}

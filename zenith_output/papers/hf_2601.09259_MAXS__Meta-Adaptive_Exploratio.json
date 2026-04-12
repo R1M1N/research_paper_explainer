@@ -1,0 +1,35 @@
+{
+  "id": "2601.09259",
+  "title": "MAXS: Meta-Adaptive Exploration with LLM Agents",
+  "abstract": "Large Language Model (LLM) Agents exhibit inherent reasoning abilities through the collaboration of multiple tools. However, during agent inference, existing methods often suffer from (i) locally myopic generation, due to the absence of lookahead, and (ii) trajectory instability, where minor early errors can escalate into divergent reasoning paths. These issues make it difficult to balance global effectiveness and computational efficiency. To address these two issues, we propose meta-adaptive exploration with LLM agents https://github.com/exoskeletonzj/MAXS, a meta-adaptive reasoning framework based on LLM Agents that flexibly integrates tool execution and reasoning planning. MAXS employs a lookahead strategy to extend reasoning paths a few steps ahead, estimating the advantage value of tool usage, and combines step consistency variance and inter-step trend slopes to jointly select stable, consistent, and high-value reasoning steps. Additionally, we introduce a trajectory convergence mechanism that controls computational cost by halting further rollouts once path consistency is achieved, enabling a balance between resource efficiency and global effectiveness in multi-tool reasoning. We conduct extensive empirical studies across three base models (MiMo-VL-7B, Qwen2.5-VL-7B, Qwen2.5-VL-32B) and five datasets, demonstrating that MAXS consistently outperforms existing methods in both performance and inference efficiency. Further analysis confirms the effectiveness of our lookahead strategy and tool usage.",
+  "hf_url": "https://huggingface.co/papers/2601.09259",
+  "arxiv_url": "https://arxiv.org/abs/2601.09259",
+  "published_at": "2026-01-14T07:48:00.000Z",
+  "upvotes": 95,
+  "github_url": "https://github.com/exoskeletonzj/MAXS",
+  "org": "XianJiaotongUniversity",
+  "tags": [
+    "LLM agents",
+    "tool execution",
+    "reasoning planning",
+    "lookahead strategy",
+    "advantage value",
+    "step consistency variance",
+    "inter-step trend slopes",
+    "trajectory convergence",
+    "multi-tool reasoning",
+    "inference efficiency"
+  ],
+  "authors": [
+    "Jian Zhang",
+    "Zhiyuan Wang",
+    "Zhangqi Wang",
+    "Yu He",
+    "Haoran Luo",
+    "li yuan",
+    "Lingling Zhang",
+    "Rui Mao",
+    "Qika Lin",
+    "Jun Liu"
+  ]
+}

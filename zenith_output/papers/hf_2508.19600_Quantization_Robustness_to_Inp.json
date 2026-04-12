@@ -1,0 +1,33 @@
+{
+  "id": "2508.19600",
+  "title": "Quantization Robustness to Input Degradations for Object Detection",
+  "abstract": "Post-training quantization (PTQ) is crucial for deploying efficient object\ndetection models, like YOLO, on resource-constrained devices. However, the\nimpact of reduced precision on model robustness to real-world input\ndegradations such as noise, blur, and compression artifacts is a significant\nconcern. This paper presents a comprehensive empirical study evaluating the\nrobustness of YOLO models (nano to extra-large scales) across multiple\nprecision formats: FP32, FP16 (TensorRT), Dynamic UINT8 (ONNX), and Static INT8\n(TensorRT). We introduce and evaluate a degradation-aware calibration strategy\nfor Static INT8 PTQ, where the TensorRT calibration process is exposed to a mix\nof clean and synthetically degraded images. Models were benchmarked on the COCO\ndataset under seven distinct degradation conditions (including various types\nand levels of noise, blur, low contrast, and JPEG compression) and a\nmixed-degradation scenario. Results indicate that while Static INT8 TensorRT\nengines offer substantial speedups (~1.5-3.3x) with a moderate accuracy drop\n(~3-7% mAP50-95) on clean data, the proposed degradation-aware calibration did\nnot yield consistent, broad improvements in robustness over standard clean-data\ncalibration across most models and degradations. A notable exception was\nobserved for larger model scales under specific noise conditions, suggesting\nmodel capacity may influence the efficacy of this calibration approach. These\nfindings highlight the challenges in enhancing PTQ robustness and provide\ninsights for deploying quantized detectors in uncontrolled environments. All\ncode and evaluation tables are available at https://github.com/AllanK24/QRID.",
+  "hf_url": "https://huggingface.co/papers/2508.19600",
+  "arxiv_url": "https://arxiv.org/abs/2508.19600",
+  "published_at": "2025-08-27T06:20:38.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/AllanK24/QRID",
+  "org": null,
+  "tags": [
+    "post-training quantization",
+    "YOLO",
+    "FP32",
+    "FP16",
+    "Dynamic UINT8",
+    "Static INT8",
+    "TensorRT",
+    "calibration",
+    "degradation-aware",
+    "COCO dataset",
+    "noise",
+    "blur",
+    "low contrast",
+    "JPEG compression",
+    "mAP50-95"
+  ],
+  "authors": [
+    "Toghrul Karimov",
+    "Hassan Imani",
+    "Allan Kazakov"
+  ]
+}

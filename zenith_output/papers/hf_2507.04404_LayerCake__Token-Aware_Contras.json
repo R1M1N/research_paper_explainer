@@ -1,0 +1,42 @@
+{
+  "id": "2507.04404",
+  "title": "LayerCake: Token-Aware Contrastive Decoding within Large Language Model\n  Layers",
+  "abstract": "Large language models (LLMs) excel at natural language understanding and\ngeneration but remain vulnerable to factual errors, limiting their reliability\nin knowledge-intensive tasks. While decoding-time strategies provide a\npromising efficient solution without training, existing methods typically treat\ntoken-level and layer-level signals in isolation, overlooking the joint\ndynamics between them. In this work, we introduce a token-aware,\nlayer-localized contrastive decoding method that aligns specific token types\nwith their most influential transformer layers to improve factual generation.\nThrough empirical attention analysis, we identify two key patterns: punctuation\ntokens receive dominant attention in early layers, while conceptual tokens\ngovern semantic reasoning in intermediate layers. By selectively suppressing\nattention to these token types at their respective depths, we achieve the\ninduction of controlled factual degradation and derive contrastive signals to\nguide the final factual decoding. Our method requires no additional training or\nmodel modification, and experiments demonstrate that our method consistently\nimproves factuality across multiple LLMs and various benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2507.04404",
+  "arxiv_url": "https://arxiv.org/abs/2507.04404",
+  "published_at": "2025-07-06T14:35:43.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/Styxiian/LayerCake",
+  "org": null,
+  "tags": [
+    "large language models",
+    "natural language understanding",
+    "natural language generation",
+    "factual errors",
+    "decoding-time strategies",
+    "token-level signals",
+    "layer-level signals",
+    "token-aware",
+    "layer-localized",
+    "contrastive decoding",
+    "transformer layers",
+    "punctuation tokens",
+    "conceptual tokens",
+    "semantic reasoning",
+    "attention analysis",
+    "factual generation",
+    "factual decoding"
+  ],
+  "authors": [
+    "Jingze Zhu",
+    "Yongliang Wu",
+    "Wenbo Zhu",
+    "Jiawang Cao",
+    "Yanqiang Zheng",
+    "Jiawei Chen",
+    "Xu Yang",
+    "Bernt Schiele",
+    "Jonas Fischer",
+    "Xinting Hu"
+  ]
+}

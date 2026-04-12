@@ -1,0 +1,32 @@
+{
+  "id": "2508.04280",
+  "title": "Enhancing Vision-Language Model Training with Reinforcement Learning in\n  Synthetic Worlds for Real-World Success",
+  "abstract": "Interactive multimodal agents must convert raw visual observations into\ncoherent sequences of language-conditioned actions -- a capability that current\nvision-language models (VLMs) still lack. Earlier reinforcement-learning (RL)\nefforts could, in principle, endow VLMs with such skills, but they have seldom\ntested whether the learned behaviours generalize beyond their training\nsimulators, and they depend either on brittle hyperparameter tuning or on\ndense-reward environments with low state variability. We introduce\nVision-Language Decoupled Actor-Critic (VL-DAC), a lightweight,\nhyperparameter-free RL algorithm. VL-DAC applies PPO updates to action tokens\nwhile learning value only at the environment-step level: an arrangement, to our\nknowledge, not previously explored for large VLMs or LLMs. This simple\ndecoupling removes unstable weighting terms and yields faster, more reliable\nconvergence. Training a single VLM with VL-DAC in one inexpensive simulator at\na time (MiniWorld, Gym-Cards, ALFWorld, or WebShop) already produces policies\nthat generalize widely: +50\\% relative on BALROG (game-centric agentic\ncontrol), +5\\% relative on the hardest part of VSI-Bench (spatial planning),\nand +2\\% on VisualWebBench (web navigation), all without degrading general\nimage understanding accuracy. These results provide the first evidence that a\nsimple RL algorithm can train VLMs entirely in cheap synthetic worlds while\ndelivering measurable gains on real-image agentic, spatial-reasoning, and\nweb-navigation benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2508.04280",
+  "arxiv_url": "https://arxiv.org/abs/2508.04280",
+  "published_at": "2025-08-06T10:08:48.000Z",
+  "upvotes": 35,
+  "github_url": "https://github.com/corl-team/VL-DAC",
+  "org": null,
+  "tags": [
+    "Vision-Language Decoupled Actor-Critic (VL-DAC)",
+    "PPO updates",
+    "action tokens",
+    "value learning",
+    "MiniWorld",
+    "Gym-Cards",
+    "ALFWorld",
+    "WebShop",
+    "BALROG",
+    "VSI-Bench",
+    "VisualWebBench",
+    "general image understanding accuracy"
+  ],
+  "authors": [
+    "George Bredis",
+    "Stanislav Dereka",
+    "Viacheslav Sinii",
+    "Ruslan Rakhimov",
+    "Daniil Gavrilov"
+  ]
+}

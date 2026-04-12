@@ -1,0 +1,37 @@
+{
+  "id": "2512.19680",
+  "title": "VA-\u03c0: Variational Policy Alignment for Pixel-Aware Autoregressive Generation",
+  "abstract": "Autoregressive (AR) visual generation relies on tokenizers to map images to and from discrete sequences. However, tokenizers are trained to reconstruct clean images from ground-truth tokens, while AR generators are optimized only for token likelihood. This misalignment leads to generated token sequences that may decode into low-quality images, without direct supervision from the pixel space. We propose VA-\u03c0, a lightweight post-training framework that directly optimizes AR models with a principled pixel-space objective. VA-\u03c0 formulates the generator-tokenizer alignment as a variational optimization, deriving an evidence lower bound (ELBO) that unifies pixel reconstruction and autoregressive modeling. To optimize under the discrete token space, VA-\u03c0 introduces a reinforcement-based alignment strategy that treats the AR generator as a policy, uses pixel-space reconstruction quality as its intrinsic reward. The reward is measured by how well the predicted token sequences can reconstruct the original image under teacher forcing, giving the model direct pixel-level guidance without expensive free-running sampling. The regularization term of the ELBO serves as a natural regularizer, maintaining distributional consistency of tokens. VA-\u03c0 enables rapid adaptation of existing AR generators, without neither tokenizer retraining nor external reward models. With only 1% ImageNet-1K data and 25 minutes of tuning, it reduces FID from 14.36 to 7.65 and improves IS from 86.55 to 116.70 on LlamaGen-XXL, while also yielding notable gains in the text-to-image task on GenEval for both visual generation model (LlamaGen: from 0.306 to 0.339) and unified multi-modal model (Janus-Pro: from 0.725 to 0.744). Code is available at https://github.com/Lil-Shake/VA-Pi.",
+  "hf_url": "https://huggingface.co/papers/2512.19680",
+  "arxiv_url": "https://arxiv.org/abs/2512.19680",
+  "published_at": "2025-12-22T18:54:30.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/Lil-Shake/VA-Pi",
+  "org": null,
+  "tags": [
+    "autoregressive (AR) visual generation",
+    "tokenizers",
+    "discrete sequences",
+    "evidence lower bound (ELBO)",
+    "reinforcement-based alignment",
+    "policy",
+    "intrinsic reward",
+    "teacher forcing",
+    "distributional consistency",
+    "FID",
+    "IS",
+    "LlamaGen-XXL",
+    "GenEval",
+    "LlamaGen",
+    "Janus-Pro"
+  ],
+  "authors": [
+    "Xinyao Liao",
+    "Qiyuan He",
+    "Kai Xu",
+    "Xiaoye Qu",
+    "Yicong Li",
+    "Wei Wei",
+    "Angela Yao"
+  ]
+}

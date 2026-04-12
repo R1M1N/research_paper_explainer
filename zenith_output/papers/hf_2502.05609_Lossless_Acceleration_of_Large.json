@@ -1,0 +1,34 @@
+{
+  "id": "2502.05609",
+  "title": "Lossless Acceleration of Large Language Models with Hierarchical\n  Drafting based on Temporal Locality in Speculative Decoding",
+  "abstract": "Accelerating inference in Large Language Models (LLMs) is critical for\nreal-time interactions, as they have been widely incorporated into real-world\nservices. Speculative decoding, a fully algorithmic solution, has gained\nattention for improving inference speed by drafting and verifying tokens,\nthereby generating multiple tokens in a single forward pass. However, current\ndrafting strategies usually require significant fine-tuning or have\ninconsistent performance across tasks. To address these challenges, we propose\nHierarchy Drafting (HD), a novel lossless drafting approach that organizes\nvarious token sources into multiple databases in a hierarchical framework based\non temporal locality. In the drafting step, HD sequentially accesses multiple\ndatabases to obtain draft tokens from the highest to the lowest locality,\nensuring consistent acceleration across diverse tasks and minimizing drafting\nlatency. Our experiments on Spec-Bench using LLMs with 7B and 13B parameters\ndemonstrate that HD outperforms existing database drafting methods, achieving\nrobust inference speedups across model sizes, tasks, and temperatures.",
+  "hf_url": "https://huggingface.co/papers/2502.05609",
+  "arxiv_url": "https://arxiv.org/abs/2502.05609",
+  "published_at": "2025-02-08T15:32:53.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/zomss/Hierarchy_Drafting",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "speculative decoding",
+    "forwarding pass",
+    "Hierarchy Drafting",
+    "HD",
+    "hierarchical framework",
+    "temporal locality",
+    "draft tokens",
+    "Spec-Bench"
+  ],
+  "authors": [
+    "Sukmin Cho",
+    "Sangjin Choi",
+    "Taeho Hwang",
+    "Jeongyeon Seo",
+    "Soyeong Jeong",
+    "Huije Lee",
+    "Hoyun Song",
+    "Jong C. Park",
+    "Youngjin Kwon"
+  ]
+}

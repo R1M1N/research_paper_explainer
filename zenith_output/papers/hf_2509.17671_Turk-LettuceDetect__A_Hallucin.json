@@ -1,0 +1,32 @@
+{
+  "id": "2509.17671",
+  "title": "Turk-LettuceDetect: A Hallucination Detection Models for Turkish RAG\n  Applications",
+  "abstract": "The widespread adoption of Large Language Models (LLMs) has been hindered by\ntheir tendency to hallucinate, generating plausible but factually incorrect\ninformation. While Retrieval-Augmented Generation (RAG) systems attempt to\naddress this issue by grounding responses in external knowledge, hallucination\nremains a persistent challenge, particularly for morphologically complex,\nlow-resource languages like Turkish. This paper introduces Turk-LettuceDetect,\nthe first suite of hallucination detection models specifically designed for\nTurkish RAG applications. Building on the LettuceDetect framework, we formulate\nhallucination detection as a token-level classification task and fine-tune\nthree distinct encoder architectures: a Turkish-specific ModernBERT,\nTurkEmbed4STS, and multilingual EuroBERT. These models were trained on a\nmachine-translated version of the RAGTruth benchmark dataset containing 17,790\ninstances across question answering, data-to-text generation, and summarization\ntasks. Our experimental results show that the ModernBERT-based model achieves\nan F1-score of 0.7266 on the complete test set, with particularly strong\nperformance on structured tasks. The models maintain computational efficiency\nwhile supporting long contexts up to 8,192 tokens, making them suitable for\nreal-time deployment. Comparative analysis reveals that while state-of-the-art\nLLMs demonstrate high recall, they suffer from low precision due to\nover-generation of hallucinated content, underscoring the necessity of\nspecialized detection mechanisms. By releasing our models and translated\ndataset, this work addresses a critical gap in multilingual NLP and establishes\na foundation for developing more reliable and trustworthy AI applications for\nTurkish and other languages.",
+  "hf_url": "https://huggingface.co/papers/2509.17671",
+  "arxiv_url": "https://arxiv.org/abs/2509.17671",
+  "published_at": "2025-09-22T12:14:11.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "Retrieval-Augmented Generation (RAG)",
+    "hallucination detection",
+    "token-level classification",
+    "ModernBERT",
+    "TurkEmbed4STS",
+    "EuroBERT",
+    "RAGTruth benchmark dataset",
+    "F1-score",
+    "computational efficiency",
+    "long contexts",
+    "multilingual NLP"
+  ],
+  "authors": [
+    "Selva Ta\u015f",
+    "Mahmut El Huseyni",
+    "\u00d6zay Ezerceli",
+    "Reyhan Bayraktar",
+    "Fatma Bet\u00fcl Terzio\u011flu"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2503.00200",
+  "title": "Unified Video Action Model",
+  "abstract": "A unified video and action model holds significant promise for robotics,\nwhere videos provide rich scene information for action prediction, and actions\nprovide dynamics information for video prediction. However, effectively\ncombining video generation and action prediction remains challenging, and\ncurrent video generation-based methods struggle to match the performance of\ndirect policy learning in action accuracy and inference speed. To bridge this\ngap, we introduce the Unified Video Action model (UVA), which jointly optimizes\nvideo and action predictions to achieve both high accuracy and efficient action\ninference. The key lies in learning a joint video-action latent representation\nand decoupling video-action decoding. The joint latent representation bridges\nthe visual and action domains, effectively modeling the relationship between\nvideo and action sequences. Meanwhile, the decoupled decoding, powered by two\nlightweight diffusion heads, enables high-speed action inference by bypassing\nvideo generation during inference. Such a unified framework further enables\nversatile functionality through masked input training. By selectively masking\nactions or videos, a single model can tackle diverse tasks beyond policy\nlearning, such as forward and inverse dynamics modeling and video generation.\nVia an extensive set of experiments, we demonstrate that UVA can serve as a\ngeneral-purpose solution for a wide range of robotics tasks, such as policy\nlearning, forward/inverse dynamics and video observation prediction, without\ncompromising performance compared to methods tailored for specific\napplications. Results are best viewed on\nhttps://unified-video-action-model.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2503.00200",
+  "arxiv_url": "https://arxiv.org/abs/2503.00200",
+  "published_at": "2025-02-28T21:38:17.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/ShuangLI59/unified_video_action",
+  "org": null,
+  "tags": [
+    "Unified Video Action model",
+    "UVA",
+    "joint latent representation",
+    "decoupled decoding",
+    "diffusion heads",
+    "masked input training",
+    "forward dynamics modeling",
+    "inverse dynamics modeling",
+    "video generation",
+    "robotics tasks"
+  ],
+  "authors": [
+    "Shuang Li",
+    "Yihuai Gao",
+    "Dorsa Sadigh",
+    "Shuran Song"
+  ]
+}

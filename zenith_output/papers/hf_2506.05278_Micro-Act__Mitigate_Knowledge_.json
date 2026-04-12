@@ -1,0 +1,38 @@
+{
+  "id": "2506.05278",
+  "title": "Micro-Act: Mitigate Knowledge Conflict in Question Answering via\n  Actionable Self-Reasoning",
+  "abstract": "Retrieval-Augmented Generation (RAG) systems commonly suffer from Knowledge\nConflicts, where retrieved external knowledge contradicts the inherent,\nparametric knowledge of large language models (LLMs). It adversely affects\nperformance on downstream tasks such as question answering (QA). Existing\napproaches often attempt to mitigate conflicts by directly comparing two\nknowledge sources in a side-by-side manner, but this can overwhelm LLMs with\nextraneous or lengthy contexts, ultimately hindering their ability to identify\nand mitigate inconsistencies. To address this issue, we propose Micro-Act a\nframework with a hierarchical action space that automatically perceives context\ncomplexity and adaptively decomposes each knowledge source into a sequence of\nfine-grained comparisons. These comparisons are represented as actionable\nsteps, enabling reasoning beyond the superficial context. Through extensive\nexperiments on five benchmark datasets, Micro-Act consistently achieves\nsignificant increase in QA accuracy over state-of-the-art baselines across all\n5 datasets and 3 conflict types, especially in temporal and semantic types\nwhere all baselines fail significantly. More importantly, Micro-Act exhibits\nrobust performance on non-conflict questions simultaneously, highlighting its\npractical value in real-world RAG applications.",
+  "hf_url": "https://huggingface.co/papers/2506.05278",
+  "arxiv_url": "https://arxiv.org/abs/2506.05278",
+  "published_at": "2025-06-05T17:33:02.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/nan-huo/micro-act",
+  "org": null,
+  "tags": [
+    "Retrieval-Augmented Generation",
+    "Knowledge Conflicts",
+    "large language models",
+    "parametric knowledge",
+    "question answering",
+    "hierarchical action space",
+    "context complexity",
+    "fine-grained comparisons",
+    "actionable steps",
+    "benchmark datasets",
+    "QA accuracy",
+    "conflict types",
+    "temporal conflicts",
+    "semantic conflicts",
+    "non-conflict questions"
+  ],
+  "authors": [
+    "Nan Huo",
+    "Jinyang Li",
+    "Bowen Qin",
+    "Ge Qu",
+    "Xiaolong Li",
+    "Xiaodong Li",
+    "Chenhao Ma",
+    "Reynold Cheng"
+  ]
+}

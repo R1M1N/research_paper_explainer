@@ -1,0 +1,36 @@
+{
+  "id": "2506.16054",
+  "title": "PAROAttention: Pattern-Aware ReOrdering for Efficient Sparse and\n  Quantized Attention in Visual Generation Models",
+  "abstract": "In visual generation, the quadratic complexity of attention mechanisms\nresults in high memory and computational costs, especially for longer token\nsequences required in high-resolution image or multi-frame video generation. To\naddress this, prior research has explored techniques such as sparsification and\nquantization. However, these techniques face significant challenges under low\ndensity and reduced bitwidths. Through systematic analysis, we identify that\nthe core difficulty stems from the dispersed and irregular characteristics of\nvisual attention patterns. Therefore, instead of introducing specialized\nsparsification and quantization design to accommodate such patterns, we propose\nan alternative strategy: *reorganizing* the attention pattern to alleviate the\nchallenges. Inspired by the local aggregation nature of visual feature\nextraction, we design a novel **Pattern-Aware token ReOrdering (PARO)**\ntechnique, which unifies the diverse attention patterns into a\nhardware-friendly block-wise pattern. This unification substantially simplifies\nand enhances both sparsification and quantization. We evaluate the\nperformance-efficiency trade-offs of various design choices and finalize a\nmethodology tailored for the unified pattern. Our approach, **PAROAttention**,\nachieves video and image generation with lossless metrics, and nearly identical\nresults from full-precision (FP) baselines, while operating at notably lower\ndensity (~20%-30%) and bitwidth (**INT8/INT4**), achieving a **1.9x** to\n**2.7x** end-to-end latency speedup.",
+  "hf_url": "https://huggingface.co/papers/2506.16054",
+  "arxiv_url": "https://arxiv.org/abs/2506.16054",
+  "published_at": "2025-06-19T06:25:02.000Z",
+  "upvotes": 60,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "attention mechanisms",
+    "sparsification",
+    "quantization",
+    "visual attention patterns",
+    "Pattern-Aware token ReOrdering (PARO)",
+    "local aggregation",
+    "hardware-friendly block-wise pattern",
+    "end-to-end latency speedup",
+    "INT8/INT4",
+    "PAROAttention"
+  ],
+  "authors": [
+    "Tianchen Zhao",
+    "Ke Hong",
+    "Xinhao Yang",
+    "Xuefeng Xiao",
+    "Huixia Li",
+    "Feng Ling",
+    "Ruiqi Xie",
+    "Siqi Chen",
+    "Hongyu Zhu",
+    "Yichong Zhang",
+    "Yu Wang"
+  ]
+}

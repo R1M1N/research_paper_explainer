@@ -1,0 +1,28 @@
+{
+  "id": "2503.18948",
+  "title": "Equivariant Image Modeling",
+  "abstract": "Current generative models, such as autoregressive and diffusion approaches,\ndecompose high-dimensional data distribution learning into a series of simpler\nsubtasks. However, inherent conflicts arise during the joint optimization of\nthese subtasks, and existing solutions fail to resolve such conflicts without\nsacrificing efficiency or scalability. We propose a novel equivariant image\nmodeling framework that inherently aligns optimization targets across subtasks\nby leveraging the translation invariance of natural visual signals. Our method\nintroduces (1) column-wise tokenization which enhances translational symmetry\nalong the horizontal axis, and (2) windowed causal attention which enforces\nconsistent contextual relationships across positions. Evaluated on\nclass-conditioned ImageNet generation at 256x256 resolution, our approach\nachieves performance comparable to state-of-the-art AR models while using fewer\ncomputational resources. Systematic analysis demonstrates that enhanced\nequivariance reduces inter-task conflicts, significantly improving zero-shot\ngeneralization and enabling ultra-long image synthesis. This work establishes\nthe first framework for task-aligned decomposition in generative modeling,\noffering insights into efficient parameter sharing and conflict-free\noptimization. The code and models are publicly available at\nhttps://github.com/drx-code/EquivariantModeling.",
+  "hf_url": "https://huggingface.co/papers/2503.18948",
+  "arxiv_url": "https://arxiv.org/abs/2503.18948",
+  "published_at": "2025-03-24T17:59:57.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/drx-code/EquivariantModeling",
+  "org": null,
+  "tags": [
+    "equivariant image modeling",
+    "column-wise tokenization",
+    "windowed causal attention",
+    "generative modeling",
+    "autoregressive models",
+    "diffusion approaches",
+    "zero-shot generalization"
+  ],
+  "authors": [
+    "Ruixiao Dong",
+    "Mengde Xu",
+    "Zigang Geng",
+    "Li Li",
+    "Han Hu",
+    "Shuyang Gu"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2505.20698",
+  "title": "Sparsified State-Space Models are Efficient Highway Networks",
+  "abstract": "State-space models (SSMs) offer a promising architecture for sequence\nmodeling, providing an alternative to Transformers by replacing expensive\nself-attention with linear recurrences. In this paper, we propose a simple yet\neffective trick to enhance SSMs within given computational budgets by\nsparsifying them. Our intuition is that tokens in SSMs are highly redundant due\nto gradual recurrent updates, and dense recurrence operations block the\ndelivery of past information. In particular, we observe that upper layers of\nSSMs tend to be more redundant as they encode global information, while lower\nlayers encode local information. Motivated by this, we introduce Simba, a\nhierarchical sparsification method for SSMs based on token pruning. Simba\nsparsifies upper layers more than lower layers, encouraging the upper layers to\nbehave like highways. To achieve this, we propose a novel token pruning\ncriterion for SSMs, measuring the global impact of tokens on the final output\nby accumulating local recurrences. We demonstrate that Simba outperforms the\nbaseline model, Mamba, with the same FLOPS in various natural language tasks.\nMoreover, we illustrate the effect of highways, showing that Simba not only\nenhances efficiency but also improves the information flow across long\nsequences. Code is available at https://github.com/woominsong/Simba.",
+  "hf_url": "https://huggingface.co/papers/2505.20698",
+  "arxiv_url": "https://arxiv.org/abs/2505.20698",
+  "published_at": "2025-05-27T04:07:23.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/woominsong/simba",
+  "org": null,
+  "tags": [
+    "state-space models",
+    "sequence modeling",
+    "self-attention",
+    "linear recurrences",
+    "sparsification",
+    "token pruning",
+    "hierarchical sparsification",
+    "Simba",
+    "global information",
+    "local information",
+    "highways",
+    "FLOPS",
+    "natural language tasks"
+  ],
+  "authors": [
+    "Woomin Song",
+    "Jihoon Tack",
+    "Sangwoo Mo",
+    "Seunghyuk Oh",
+    "Jinwoo Shin"
+  ]
+}

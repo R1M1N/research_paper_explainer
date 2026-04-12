@@ -1,0 +1,34 @@
+{
+  "id": "2504.02792",
+  "title": "Unified World Models: Coupling Video and Action Diffusion for\n  Pretraining on Large Robotic Datasets",
+  "abstract": "Imitation learning has emerged as a promising approach towards building\ngeneralist robots. However, scaling imitation learning for large robot\nfoundation models remains challenging due to its reliance on high-quality\nexpert demonstrations. Meanwhile, large amounts of video data depicting a wide\nrange of environments and diverse behaviors are readily available. This data\nprovides a rich source of information about real-world dynamics and\nagent-environment interactions. Leveraging this data directly for imitation\nlearning, however, has proven difficult due to the lack of action annotation\nrequired for most contemporary methods. In this work, we present Unified World\nModels (UWM), a framework that allows for leveraging both video and action data\nfor policy learning. Specifically, a UWM integrates an action diffusion process\nand a video diffusion process within a unified transformer architecture, where\nindependent diffusion timesteps govern each modality. We show that by simply\ncontrolling each diffusion timestep, UWM can flexibly represent a policy, a\nforward dynamics, an inverse dynamics, and a video generator. Through simulated\nand real-world experiments, we show that: (1) UWM enables effective pretraining\non large-scale multitask robot datasets with both dynamics and action\npredictions, resulting in more generalizable and robust policies than imitation\nlearning, (2) UWM naturally facilitates learning from action-free video data\nthrough independent control of modality-specific diffusion timesteps, further\nimproving the performance of finetuned policies. Our results suggest that UWM\noffers a promising step toward harnessing large, heterogeneous datasets for\nscalable robot learning, and provides a simple unification between the often\ndisparate paradigms of imitation learning and world modeling. Videos and code\nare available at https://weirdlabuw.github.io/uwm/.",
+  "hf_url": "https://huggingface.co/papers/2504.02792",
+  "arxiv_url": "https://arxiv.org/abs/2504.02792",
+  "published_at": "2025-04-03T17:38:59.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/WEIRDLabUW/unified-world-model",
+  "org": null,
+  "tags": [
+    "Unified World Models (UWM)",
+    "action diffusion process",
+    "video diffusion process",
+    "unified transformer architecture",
+    "diffusion timesteps",
+    "policy learning",
+    "forward dynamics",
+    "inverse dynamics",
+    "video generator",
+    "pretraining",
+    "multitask robot datasets",
+    "policy generalization",
+    "policy robustness"
+  ],
+  "authors": [
+    "Chuning Zhu",
+    "Raymond Yu",
+    "Siyuan Feng",
+    "Benjamin Burchfiel",
+    "Paarth Shah",
+    "Abhishek Gupta"
+  ]
+}

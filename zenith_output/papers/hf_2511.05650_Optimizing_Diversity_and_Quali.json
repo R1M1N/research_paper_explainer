@@ -1,0 +1,36 @@
+{
+  "id": "2511.05650",
+  "title": "Optimizing Diversity and Quality through Base-Aligned Model Collaboration",
+  "abstract": "Alignment has greatly improved large language models (LLMs)' output quality at the cost of diversity, yielding highly similar outputs across generations. We propose Base-Aligned Model Collaboration (BACo), an inference-time token-level model collaboration framework that dynamically combines a base LLM with its aligned counterpart to optimize diversity and quality. Inspired by prior work (Fei et al., 2025), BACo employs routing strategies that determine, at each token, from which model to decode based on next-token prediction uncertainty and predicted contents' semantic role. Prior diversity-promoting methods, such as retraining, prompt engineering, and multi-sampling methods, improve diversity but often degrade quality or require costly decoding or post-training. In contrast, BACo achieves both high diversity and quality post hoc within a single pass, while offering strong controllability. We explore a family of routing strategies, across three open-ended generation tasks and 13 metrics covering diversity and quality, BACo consistently surpasses state-of-the-art inference-time baselines. With our best router, BACo achieves a 21.3% joint improvement in diversity and quality. Human evaluations also mirror these improvements. The results suggest that collaboration between base and aligned models can optimize and control diversity and quality.",
+  "hf_url": "https://huggingface.co/papers/2511.05650",
+  "arxiv_url": "https://arxiv.org/abs/2511.05650",
+  "published_at": "2025-11-07T19:00:01.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/YichenZW/base-align-collab",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "Base-Aligned Model Collaboration",
+    "BACo",
+    "token-level model collaboration",
+    "routing strategies",
+    "next-token prediction uncertainty",
+    "semantic role",
+    "diversity-promoting methods",
+    "retraining",
+    "prompt engineering",
+    "multi-sampling methods",
+    "open-ended generation tasks",
+    "quality metrics",
+    "diversity metrics"
+  ],
+  "authors": [
+    "Yichen Wang",
+    "Chenghao Yang",
+    "Tenghao Huang",
+    "Muhao Chen",
+    "Jonathan May",
+    "Mina Lee"
+  ]
+}

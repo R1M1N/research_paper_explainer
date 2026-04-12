@@ -1,0 +1,27 @@
+{
+  "id": "2501.02260",
+  "title": "MagicFace: High-Fidelity Facial Expression Editing with Action-Unit\n  Control",
+  "abstract": "We address the problem of facial expression editing by controling the\nrelative variation of facial action-unit (AU) from the same person. This\nenables us to edit this specific person's expression in a fine-grained,\ncontinuous and interpretable manner, while preserving their identity, pose,\nbackground and detailed facial attributes. Key to our model, which we dub\nMagicFace, is a diffusion model conditioned on AU variations and an ID encoder\nto preserve facial details of high consistency. Specifically, to preserve the\nfacial details with the input identity, we leverage the power of pretrained\nStable-Diffusion models and design an ID encoder to merge appearance features\nthrough self-attention. To keep background and pose consistency, we introduce\nan efficient Attribute Controller by explicitly informing the model of current\nbackground and pose of the target. By injecting AU variations into a denoising\nUNet, our model can animate arbitrary identities with various AU combinations,\nyielding superior results in high-fidelity expression editing compared to other\nfacial expression editing works. Code is publicly available at\nhttps://github.com/weimengting/MagicFace.",
+  "hf_url": "https://huggingface.co/papers/2501.02260",
+  "arxiv_url": "https://arxiv.org/abs/2501.02260",
+  "published_at": "2025-01-04T11:28:49.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/weimengting/magicface",
+  "org": null,
+  "tags": [
+    "diffusion model",
+    "ID encoder",
+    "self-attention",
+    "facial expression editing",
+    "facial action-unit",
+    "denoising UNet",
+    "Attribute Controller"
+  ],
+  "authors": [
+    "Mengting Wei",
+    "Tuomas Varanka",
+    "Xingxun Jiang",
+    "Huai-Qian Khor",
+    "Guoying Zhao"
+  ]
+}

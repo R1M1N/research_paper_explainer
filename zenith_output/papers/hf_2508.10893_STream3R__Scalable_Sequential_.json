@@ -1,0 +1,39 @@
+{
+  "id": "2508.10893",
+  "title": "STream3R: Scalable Sequential 3D Reconstruction with Causal Transformer",
+  "abstract": "We present STream3R, a novel approach to 3D reconstruction that reformulates\npointmap prediction as a decoder-only Transformer problem. Existing\nstate-of-the-art methods for multi-view reconstruction either depend on\nexpensive global optimization or rely on simplistic memory mechanisms that\nscale poorly with sequence length. In contrast, STream3R introduces an\nstreaming framework that processes image sequences efficiently using causal\nattention, inspired by advances in modern language modeling. By learning\ngeometric priors from large-scale 3D datasets, STream3R generalizes well to\ndiverse and challenging scenarios, including dynamic scenes where traditional\nmethods often fail. Extensive experiments show that our method consistently\noutperforms prior work across both static and dynamic scene benchmarks.\nMoreover, STream3R is inherently compatible with LLM-style training\ninfrastructure, enabling efficient large-scale pretraining and fine-tuning for\nvarious downstream 3D tasks. Our results underscore the potential of causal\nTransformer models for online 3D perception, paving the way for real-time 3D\nunderstanding in streaming environments. More details can be found in our\nproject page: https://nirvanalan.github.io/projects/stream3r.",
+  "hf_url": "https://huggingface.co/papers/2508.10893",
+  "arxiv_url": "https://arxiv.org/abs/2508.10893",
+  "published_at": "2025-08-14T17:58:05.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/NIRVANALAN/STream3R",
+  "org": null,
+  "tags": [
+    "Transformer",
+    "causal attention",
+    "3D reconstruction",
+    "pointmap prediction",
+    "multi-view reconstruction",
+    "global optimization",
+    "memory mechanisms",
+    "geometric priors",
+    "LLM-style training",
+    "pretraining",
+    "fine-tuning",
+    "online 3D perception",
+    "real-time 3D understanding",
+    "streaming environments"
+  ],
+  "authors": [
+    "Yushi Lan",
+    "Yihang Luo",
+    "Fangzhou Hong",
+    "Shangchen Zhou",
+    "Honghua Chen",
+    "Zhaoyang Lyu",
+    "Shuai Yang",
+    "Bo Dai",
+    "Chen Change Loy",
+    "Xingang Pan"
+  ]
+}

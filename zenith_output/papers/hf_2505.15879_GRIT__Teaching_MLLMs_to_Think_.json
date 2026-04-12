@@ -1,0 +1,34 @@
+{
+  "id": "2505.15879",
+  "title": "GRIT: Teaching MLLMs to Think with Images",
+  "abstract": "Recent studies have demonstrated the efficacy of using Reinforcement Learning\n(RL) in building reasoning models that articulate chains of thoughts prior to\nproducing final answers. However, despite ongoing advances that aim at enabling\nreasoning for vision-language tasks, existing open-source visual reasoning\nmodels typically generate reasoning content with pure natural language, lacking\nexplicit integration of visual information. This limits their ability to\nproduce clearly articulated and visually grounded reasoning chains. To this\nend, we propose Grounded Reasoning with Images and Texts (GRIT), a novel method\nfor training MLLMs to think with images. GRIT introduces a grounded reasoning\nparadigm, in which models generate reasoning chains that interleave natural\nlanguage and explicit bounding box coordinates. These coordinates point to\nregions of the input image that the model consults during its reasoning\nprocess. Additionally, GRIT is equipped with a reinforcement learning approach,\nGRPO-GR, built upon the GRPO algorithm. GRPO-GR employs robust rewards focused\non the final answer accuracy and format of the grounded reasoning output, which\neliminates the need for data with reasoning chain annotations or explicit\nbounding box labels. As a result, GRIT achieves exceptional data efficiency,\nrequiring as few as 20 image-question-answer triplets from existing datasets.\nComprehensive evaluations demonstrate that GRIT effectively trains MLLMs to\nproduce coherent and visually grounded reasoning chains, showing a successful\nunification of reasoning and grounding abilities.",
+  "hf_url": "https://huggingface.co/papers/2505.15879",
+  "arxiv_url": "https://arxiv.org/abs/2505.15879",
+  "published_at": "2025-05-21T17:54:49.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/eric-ai-lab/GRIT",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning",
+    "RL",
+    "MLLMs",
+    "reasoning chains",
+    "interleave natural language",
+    "bounding box coordinates",
+    "GRPO-GR",
+    "GRPO",
+    "grounded reasoning output",
+    "reasoning and grounding abilities"
+  ],
+  "authors": [
+    "Yue Fan",
+    "Xuehai He",
+    "Diji Yang",
+    "Kaizhi Zheng",
+    "Ching-Chen Kuo",
+    "Yuting Zheng",
+    "Sravana Jyothi Narayanaraju",
+    "Xinze Guan",
+    "Xin Eric Wang"
+  ]
+}

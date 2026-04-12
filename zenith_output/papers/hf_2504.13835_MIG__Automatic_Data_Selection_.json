@@ -1,0 +1,32 @@
+{
+  "id": "2504.13835",
+  "title": "MIG: Automatic Data Selection for Instruction Tuning by Maximizing\n  Information Gain in Semantic Space",
+  "abstract": "Data quality and diversity are key to the construction of effective\ninstruction-tuning datasets. % With the increasing availability of open-source\ninstruction-tuning datasets, it is advantageous to automatically select\nhigh-quality and diverse subsets from a vast amount of data. % Existing methods\ntypically prioritize instance quality and use heuristic rules to maintain\ndiversity. % However, this absence of a comprehensive view of the entire\ncollection often leads to suboptimal results. % Moreover, heuristic rules\ngenerally focus on distance or clustering within the embedding space, which\nfails to accurately capture the intent of complex instructions in the semantic\nspace. % To bridge this gap, we propose a unified method for quantifying the\ninformation content of datasets. This method models the semantic space by\nconstructing a label graph and quantifies diversity based on the distribution\nof information within the graph. % Based on such a measurement, we further\nintroduce an efficient sampling method that selects data samples iteratively to\nMaximize the Information Gain (MIG) in semantic\nspace. % Experiments on various datasets and base models demonstrate that MIG\nconsistently outperforms state-of-the-art methods. % Notably, the model\nfine-tuned with 5\\% Tulu3 data sampled by MIG achieves comparable performance\nto the official SFT model trained on the full dataset, with improvements of\n+5.73\\% on AlpacaEval and +6.89\\% on Wildbench.",
+  "hf_url": "https://huggingface.co/papers/2504.13835",
+  "arxiv_url": "https://arxiv.org/abs/2504.13835",
+  "published_at": "2025-04-18T17:59:46.000Z",
+  "upvotes": 38,
+  "github_url": "https://github.com/yichengchen24/MIG",
+  "org": null,
+  "tags": [
+    "label graph",
+    "information content",
+    "semantic space",
+    "MIG (Maximize the Information Gain)",
+    "sampling method",
+    "instruction-tuning datasets",
+    "dataset diversity",
+    "dataset quality",
+    "heuristic rules",
+    "AlpacaEval",
+    "Wildbench"
+  ],
+  "authors": [
+    "Yicheng Chen",
+    "Yining Li",
+    "Kai Hu",
+    "Zerun Ma",
+    "Haochen Ye",
+    "Kai Chen"
+  ]
+}

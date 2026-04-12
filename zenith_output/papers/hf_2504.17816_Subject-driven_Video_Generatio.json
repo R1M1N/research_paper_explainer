@@ -1,0 +1,32 @@
+{
+  "id": "2504.17816",
+  "title": "Subject-driven Video Generation via Disentangled Identity and Motion",
+  "abstract": "We propose to train a subject-driven customized video generation model\nthrough decoupling the subject-specific learning from temporal dynamics in\nzero-shot without additional tuning. A traditional method for video\ncustomization that is tuning-free often relies on large, annotated video\ndatasets, which are computationally expensive and require extensive annotation.\nIn contrast to the previous approach, we introduce the use of an image\ncustomization dataset directly on training video customization models,\nfactorizing the video customization into two folds: (1) identity injection\nthrough image customization dataset and (2) temporal modeling preservation with\na small set of unannotated videos through the image-to-video training method.\nAdditionally, we employ random image token dropping with randomized image\ninitialization during image-to-video fine-tuning to mitigate the copy-and-paste\nissue. To further enhance learning, we introduce stochastic switching during\njoint optimization of subject-specific and temporal features, mitigating\ncatastrophic forgetting. Our method achieves strong subject consistency and\nscalability, outperforming existing video customization models in zero-shot\nsettings, demonstrating the effectiveness of our framework.",
+  "hf_url": "https://huggingface.co/papers/2504.17816",
+  "arxiv_url": "https://arxiv.org/abs/2504.17816",
+  "published_at": "2025-04-23T06:48:31.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/carpedkm/disentangled-subject-to-vid",
+  "org": null,
+  "tags": [
+    "identity injection",
+    "image customization dataset",
+    "temporal modeling",
+    "image-to-video training",
+    "random image token dropping",
+    "stochastic switching",
+    "catastrophic forgetting",
+    "subject consistency",
+    "scalability",
+    "zero-shot settings"
+  ],
+  "authors": [
+    "Daneul Kim",
+    "Jingxu Zhang",
+    "Wonjoon Jin",
+    "Sunghyun Cho",
+    "Qi Dai",
+    "Jaesik Park",
+    "Chong Luo"
+  ]
+}

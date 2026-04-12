@@ -1,0 +1,31 @@
+{
+  "id": "2602.12036",
+  "title": "Composition-RL: Compose Your Verifiable Prompts for Reinforcement Learning of Large Language Models",
+  "abstract": "Large-scale verifiable prompts underpin the success of Reinforcement Learning with Verifiable Rewards (RLVR), but they contain many uninformative examples and are costly to expand further. Recent studies focus on better exploiting limited training data by prioritizing hard prompts whose rollout pass rate is 0. However, easy prompts with a pass rate of 1 also become increasingly prevalent as training progresses, thereby reducing the effective data size. To mitigate this, we propose Composition-RL, a simple yet useful approach for better utilizing limited verifiable prompts targeting pass-rate-1 prompts. More specifically, Composition-RL automatically composes multiple problems into a new verifiable question and uses these compositional prompts for RL training. Extensive experiments across model sizes from 4B to 30B show that Composition-RL consistently improves reasoning capability over RL trained on the original dataset. Performance can be further boosted with a curriculum variant of Composition-RL that gradually increases compositional depth over training. Additionally, Composition-RL enables more effective cross-domain RL by composing prompts drawn from different domains. Codes, datasets, and models are available at https://github.com/XinXU-USTC/Composition-RL.",
+  "hf_url": "https://huggingface.co/papers/2602.12036",
+  "arxiv_url": "https://arxiv.org/abs/2602.12036",
+  "published_at": "2026-02-12T15:03:37.000Z",
+  "upvotes": 91,
+  "github_url": "https://github.com/XinXU-USTC/Composition-RL",
+  "org": "Tencent-Hunyuan",
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "verifiable prompts",
+    "pass rate",
+    "compositional prompts",
+    "curriculum learning",
+    "cross-domain RL"
+  ],
+  "authors": [
+    "Xin Xu",
+    "Clive Bai",
+    "Kai Yang",
+    "Tianhao Chen",
+    "Yangkun Chen",
+    "Weijie Liu",
+    "Hao Chen",
+    "Yang Wang",
+    "Saiyong Yang",
+    "Can Yang"
+  ]
+}

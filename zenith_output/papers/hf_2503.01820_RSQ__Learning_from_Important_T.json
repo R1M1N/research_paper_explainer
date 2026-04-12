@@ -1,0 +1,30 @@
+{
+  "id": "2503.01820",
+  "title": "RSQ: Learning from Important Tokens Leads to Better Quantized LLMs",
+  "abstract": "Layer-wise quantization is a key technique for efficiently compressing large\nmodels without expensive retraining. Previous methods typically quantize the\nweights of each layer by \"uniformly\" optimizing the layer reconstruction loss\nacross all output tokens. However, in this paper, we demonstrate that\nbetter-quantized models can be obtained by prioritizing learning from important\ntokens (e.g. which have large attention scores). Building on this finding, we\npropose RSQ (Rotate, Scale, then Quantize), which (1) applies rotations\n(orthogonal transformation) to the model to mitigate outliers (those with\nexceptionally large magnitude), (2) scales the token feature based on its\nimportance, and (3) quantizes the model using the GPTQ framework with the\nsecond-order statistics computed by scaled tokens. To compute token importance,\nwe explore both heuristic and dynamic strategies. Based on a thorough analysis\nof all approaches, we adopt attention concentration, which uses attention\nscores of each token as its importance, as the best approach. We demonstrate\nthat RSQ consistently outperforms baseline methods across multiple downstream\ntasks and three model families: LLaMA3, Mistral, and Qwen2.5. Additionally,\nmodels quantized with RSQ achieve superior performance on long-context tasks,\nfurther highlighting its effectiveness. Lastly, RSQ demonstrates\ngeneralizability across various setups, including different model sizes,\ncalibration datasets, bit precisions, and quantization methods.",
+  "hf_url": "https://huggingface.co/papers/2503.01820",
+  "arxiv_url": "https://arxiv.org/abs/2503.01820",
+  "published_at": "2025-03-03T18:46:33.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/ylsung/rsq",
+  "org": null,
+  "tags": [
+    "layer-wise quantization",
+    "layer reconstruction loss",
+    "token importance",
+    "orthogonal transformation",
+    "GPTQ framework",
+    "attention concentration",
+    "long-context tasks",
+    "LLaMA3",
+    "Mistral",
+    "Qwen2.5"
+  ],
+  "authors": [
+    "Yi-Lin Sung",
+    "Prateek Yadav",
+    "Jialu Li",
+    "Jaehong Yoon",
+    "Mohit Bansal"
+  ]
+}

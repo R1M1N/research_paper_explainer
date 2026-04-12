@@ -1,0 +1,33 @@
+{
+  "id": "2503.22655",
+  "title": "Unicorn: Text-Only Data Synthesis for Vision Language Model Training",
+  "abstract": "Training vision-language models (VLMs) typically requires large-scale,\nhigh-quality image-text pairs, but collecting or synthesizing such data is\ncostly. In contrast, text data is abundant and inexpensive, prompting the\nquestion: can high-quality multimodal training data be synthesized purely from\ntext? To tackle this, we propose a cross-integrated three-stage multimodal data\nsynthesis framework, which generates two datasets: Unicorn-1.2M and\nUnicorn-471K-Instruction. In Stage 1: Diverse Caption Data Synthesis, we\nconstruct 1.2M semantically diverse high-quality captions by expanding sparse\ncaption seeds using large language models (LLMs). In Stage 2:\nInstruction-Tuning Data Generation, we further process 471K captions into\nmulti-turn instruction-tuning tasks to support complex reasoning. Finally, in\nStage 3: Modality Representation Transfer, these textual captions\nrepresentations are transformed into visual representations, resulting in\ndiverse synthetic image representations. This three-stage process enables us to\nconstruct Unicorn-1.2M for pretraining and Unicorn-471K-Instruction for\ninstruction-tuning, without relying on real images. By eliminating the\ndependency on real images while maintaining data quality and diversity, our\nframework offers a cost-effective and scalable solution for VLMs training. Code\nis available at https://github.com/Yu-xm/Unicorn.git.",
+  "hf_url": "https://huggingface.co/papers/2503.22655",
+  "arxiv_url": "https://arxiv.org/abs/2503.22655",
+  "published_at": "2025-03-28T17:43:00.000Z",
+  "upvotes": 39,
+  "github_url": "https://github.com/Yu-xm/Unicorn",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "multimodal data synthesis",
+    "large language models",
+    "diverse caption data synthesis",
+    "instruction-tuning data generation",
+    "modality representation transfer",
+    "Unicorn-1.2M",
+    "Unicorn-471K-Instruction"
+  ],
+  "authors": [
+    "Xiaomin Yu",
+    "Pengxiang Ding",
+    "Wenjie Zhang",
+    "Siteng Huang",
+    "Songyang Gao",
+    "Chengwei Qin",
+    "Kejian Wu",
+    "Zhaoxin Fan",
+    "Ziyue Qiao",
+    "Donglin Wang"
+  ]
+}

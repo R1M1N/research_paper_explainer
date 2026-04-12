@@ -1,0 +1,28 @@
+{
+  "id": "2507.02778",
+  "title": "Self-Correction Bench: Revealing and Addressing the Self-Correction\n  Blind Spot in LLMs",
+  "abstract": "Although large language models (LLMs) have become transformative, they still\nmake mistakes and can explore unproductive reasoning paths. Self-correction is\nan important capability for a trustworthy LLM, particularly an autoregressive\nLLM. While LLMs can identify error in user input, they exhibit a systematic\n'Self-Correction Blind Spot' - failing to correct identical error in their own\noutputs. To systematically study this phenomenon, we introduce Self-Correction\nBench, a systematic framework to measure this phenomenon through controlled\nerror injection at three complexity levels. Testing 14 models, we find an\naverage 64.5% blind spot rate. We find multiple evidences that this limitation\nrelates to training data composition: human training demonstrations\npredominantly show error-free responses rather than error-correction sequences,\nunlike RL-trained models that learn error correction through outcome feedback.\nRemarkably, simply appending \"Wait\" reduces blind spots by 89.3%, suggesting\nthat the capability exists but requires activation. Our work highlights a\ncritical limitation in current LLMs and offers potential avenues for improving\ntheir reliability and trustworthiness.",
+  "hf_url": "https://huggingface.co/papers/2507.02778",
+  "arxiv_url": "https://arxiv.org/abs/2507.02778",
+  "published_at": "2025-07-03T16:41:30.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/kenhktsui/self-correction-bench",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "self-correction",
+    "autoregressive LLMs",
+    "self-correction blind spot",
+    "self-correction bench",
+    "error injection",
+    "training data composition",
+    "human training demonstrations",
+    "RL-trained models",
+    "error correction",
+    "outcome feedback"
+  ],
+  "authors": [
+    "Ken Tsui"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2510.07656",
+  "title": "MONKEY: Masking ON KEY-Value Activation Adapter for Personalization",
+  "abstract": "Personalizing diffusion models allows users to generate new images that\nincorporate a given subject, allowing more control than a text prompt. These\nmodels often suffer somewhat when they end up just recreating the subject\nimage, and ignoring the text prompt. We observe that one popular method for\npersonalization, the IP-Adapter automatically generates masks that we\ndefinitively segment the subject from the background during inference. We\npropose to use this automatically generated mask on a second pass to mask the\nimage tokens, thus restricting them to the subject, not the background,\nallowing the text prompt to attend to the rest of the image. For text prompts\ndescribing locations and places, this produces images that accurately depict\nthe subject while definitively matching the prompt. We compare our method to a\nfew other test time personalization methods, and find our method displays high\nprompt and source image alignment.",
+  "hf_url": "https://huggingface.co/papers/2510.07656",
+  "arxiv_url": "https://arxiv.org/abs/2510.07656",
+  "published_at": "2025-10-09T01:20:06.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/jamesBaker361/monkey",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "IP-Adapter",
+    "masks",
+    "image tokens",
+    "prompt and source image alignment"
+  ],
+  "authors": [
+    "James Baker"
+  ]
+}

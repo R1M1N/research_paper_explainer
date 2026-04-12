@@ -1,0 +1,36 @@
+{
+  "id": "2505.18129",
+  "title": "One RL to See Them All: Visual Triple Unified Reinforcement Learning",
+  "abstract": "Reinforcement learning (RL) has significantly advanced the reasoning\ncapabilities of vision-language models (VLMs). However, the use of RL beyond\nreasoning tasks remains largely unexplored, especially for perceptionintensive\ntasks like object detection and grounding. We propose V-Triune, a Visual Triple\nUnified Reinforcement Learning system that enables VLMs to jointly learn visual\nreasoning and perception tasks within a single training pipeline. V-Triune\ncomprises triple complementary components: Sample-Level Data Formatting (to\nunify diverse task inputs), Verifier-Level Reward Computation (to deliver\ncustom rewards via specialized verifiers) , and Source-Level Metric Monitoring\n(to diagnose problems at the data-source level). We further introduce a novel\nDynamic IoU reward, which provides adaptive, progressive, and definite feedback\nfor perception tasks handled by V-Triune. Our approach is instantiated within\noff-the-shelf RL training framework using open-source 7B and 32B backbone\nmodels. The resulting model, dubbed Orsta (One RL to See Them All),\ndemonstrates consistent improvements across both reasoning and perception\ntasks. This broad capability is significantly shaped by its training on a\ndiverse dataset, constructed around four representative visual reasoning tasks\n(Math, Puzzle, Chart, and Science) and four visual perception tasks (Grounding,\nDetection, Counting, and OCR). Subsequently, Orsta achieves substantial gains\non MEGA-Bench Core, with improvements ranging from +2.1 to an impressive +14.1\nacross its various 7B and 32B model variants, with performance benefits\nextending to a wide range of downstream tasks. These results highlight the\neffectiveness and scalability of our unified RL approach for VLMs. The V-Triune\nsystem, along with the Orsta models, is publicly available at\nhttps://github.com/MiniMax-AI.",
+  "hf_url": "https://huggingface.co/papers/2505.18129",
+  "arxiv_url": "https://arxiv.org/abs/2505.18129",
+  "published_at": "2025-05-23T17:41:14.000Z",
+  "upvotes": 62,
+  "github_url": "https://github.com/MiniMax-AI/One-RL-to-See-Them-All",
+  "org": null,
+  "tags": [
+    "visual triple unified reinforcement learning",
+    "sample-level data formatting",
+    "verifier-level reward computation",
+    "source-level metric monitoring",
+    "dynamic IoU reward",
+    "reinforcement learning",
+    "vision-language models",
+    "object detection",
+    "grounding",
+    "Orsta",
+    "MEGA-Bench Core"
+  ],
+  "authors": [
+    "Yan Ma",
+    "Linge Du",
+    "Xuyang Shen",
+    "Shaoxiang Chen",
+    "Pengfei Li",
+    "Qibing Ren",
+    "Lizhuang Ma",
+    "Yuchao Dai",
+    "Pengfei Liu",
+    "Junjie Yan"
+  ]
+}

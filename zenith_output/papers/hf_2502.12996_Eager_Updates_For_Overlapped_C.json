@@ -1,0 +1,23 @@
+{
+  "id": "2502.12996",
+  "title": "Eager Updates For Overlapped Communication and Computation in DiLoCo",
+  "abstract": "Distributed optimization methods such as DiLoCo have been shown to be\neffective in training very large models across multiple distributed workers,\nsuch as datacenters. These methods split updates into two parts: an inner\noptimization phase, where the workers independently execute multiple\noptimization steps on their own local data, and an outer optimization step,\nwhere the inner updates are synchronized. While such approaches require orders\nof magnitude less communication than standard data-parallel training, in\nsettings where the workers are datacenters, even the limited communication\nrequirements of these approaches can still cause significant slow downs due to\nthe blocking necessary at each outer optimization step. In this paper, we\ninvestigate techniques to mitigate this issue by overlapping communication with\ncomputation in a manner that allows the outer optimization step to fully\noverlap with the inner optimization phase. We show that a particular variant,\ndubbed eager updates, provides competitive performance with standard DiLoCo in\nsettings with low bandwidth between workers.",
+  "hf_url": "https://huggingface.co/papers/2502.12996",
+  "arxiv_url": "https://arxiv.org/abs/2502.12996",
+  "published_at": "2025-02-18T16:16:14.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "DiLoCo",
+    "distributed optimization",
+    "inner optimization phase",
+    "outer optimization step",
+    "eager updates"
+  ],
+  "authors": [
+    "Satyen Kale",
+    "Arthur Douillard",
+    "Yanislav Donchev"
+  ]
+}

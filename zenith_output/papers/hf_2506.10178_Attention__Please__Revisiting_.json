@@ -1,0 +1,40 @@
+{
+  "id": "2506.10178",
+  "title": "Attention, Please! Revisiting Attentive Probing for Masked Image\n  Modeling",
+  "abstract": "As fine-tuning (FT) becomes increasingly impractical at scale, probing is\nemerging as the preferred evaluation protocol for self-supervised learning\n(SSL). Yet, the standard linear probing (LP) fails to adequately reflect the\npotential of models trained with Masked Image Modeling (MIM), due to the\ndistributed nature of patch tokens. This motivates the need for attentive\nprobing, an alternative that uses attention to selectively aggregate\npatch-level features. Despite its growing adoption, attentive probing remains\nunder-explored, with existing methods suffering from excessive parameterization\nand poor computational efficiency.\n  In this work, we revisit attentive probing through the lens of the\naccuracy-efficiency trade-off. We conduct a systematic study of existing\nmethods, analyzing their mechanisms and benchmarking their performance. We\nintroduce efficient probing (EP), a multi-query cross-attention mechanism that\neliminates redundant projections, reduces the number of trainable parameters,\nand achieves up to a 10times speed-up over conventional multi-head\nattention. Despite its simplicity, EP outperforms LP and prior attentive\nprobing approaches across seven benchmarks, generalizes well beyond MIM to\ndiverse pre-training paradigms, produces interpretable attention maps, and\nachieves strong gains in low-shot and layer-wise settings. Code available at\nhttps://github.com/billpsomas/efficient-probing.",
+  "hf_url": "https://huggingface.co/papers/2506.10178",
+  "arxiv_url": "https://arxiv.org/abs/2506.10178",
+  "published_at": "2025-06-11T21:10:26.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/billpsomas/efficient-probing",
+  "org": null,
+  "tags": [
+    "fine-tuning",
+    "self-supervised learning",
+    "Masked Image Modeling",
+    "linear probing",
+    "attentive probing",
+    "patch tokens",
+    "attention",
+    "patch-level features",
+    "multi-query cross-attention",
+    "parameterization",
+    "computational efficiency",
+    "accuracy-efficiency trade-off",
+    "benchmarks",
+    "multi-head attention",
+    "low-shot",
+    "layer-wise"
+  ],
+  "authors": [
+    "Bill Psomas",
+    "Dionysis Christopoulos",
+    "Eirini Baltzi",
+    "Ioannis Kakogeorgiou",
+    "Tilemachos Aravanis",
+    "Nikos Komodakis",
+    "Konstantinos Karantzalos",
+    "Yannis Avrithis",
+    "Giorgos Tolias"
+  ]
+}

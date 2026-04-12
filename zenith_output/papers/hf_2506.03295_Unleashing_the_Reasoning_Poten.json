@@ -1,0 +1,30 @@
+{
+  "id": "2506.03295",
+  "title": "Unleashing the Reasoning Potential of Pre-trained LLMs by Critique\n  Fine-Tuning on One Problem",
+  "abstract": "We have witnessed that strong LLMs like Qwen-Math, MiMo, and Phi-4 possess\nimmense reasoning potential inherited from the pre-training stage. With\nreinforcement learning (RL), these models can improve dramatically on reasoning\ntasks. Recent studies have shown that even RL on a single problem can unleash\nthese models' reasoning capabilities. However, RL is not only expensive but\nalso unstable. Even one-shot RL requires hundreds of GPU hours. This raises a\ncritical question: Is there a more efficient way to unleash the reasoning\npotential of these powerful base LLMs? In this work, we demonstrate that\nCritique Fine-Tuning (CFT) on only one problem can effectively unleash the\nreasoning potential of LLMs. Our method constructs critique data by collecting\ndiverse model-generated solutions to a single problem and using teacher LLMs to\nprovide detailed critiques. We fine-tune Qwen and Llama family models, ranging\nfrom 1.5B to 14B parameters, on the CFT data and observe significant\nperformance gains across diverse reasoning tasks. For example, with just 5 GPU\nhours of training, Qwen-Math-7B-CFT show an average improvement of 15% on six\nmath benchmarks and 16% on three logic reasoning benchmarks. These results are\ncomparable to or even surpass the results from RL with 20x less compute.\nAblation studies reveal the robustness of one-shot CFT across different prompt\nproblems. These results highlight one-shot CFT as a simple, general, and\ncompute-efficient approach to unleashing the reasoning capabilities of modern\nLLMs.",
+  "hf_url": "https://huggingface.co/papers/2506.03295",
+  "arxiv_url": "https://arxiv.org/abs/2506.03295",
+  "published_at": "2025-06-03T18:35:52.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/TIGER-AI-Lab/One-Shot-CFT",
+  "org": null,
+  "tags": [
+    "Critique Fine-Tuning",
+    "teacher LLMs",
+    "Qwen-Math",
+    "Llama family models",
+    "reasoning tasks",
+    "one-shot CFT",
+    "performance gains",
+    "logic reasoning benchmarks",
+    "math benchmarks",
+    "prompt problems"
+  ],
+  "authors": [
+    "Yubo Wang",
+    "Ping Nie",
+    "Kai Zou",
+    "Lijun Wu",
+    "Wenhu Chen"
+  ]
+}

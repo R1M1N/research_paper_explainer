@@ -1,0 +1,33 @@
+{
+  "id": "2510.17509",
+  "title": "Annotation-Efficient Universal Honesty Alignment",
+  "abstract": "Honesty alignment-the ability of large language models (LLMs) to recognize\ntheir knowledge boundaries and express calibrated confidence-is essential for\ntrustworthy deployment. Existing methods either rely on training-free\nconfidence estimation (e.g., token probabilities, self-consistency) or\ntraining-based calibration with correctness annotations. While effective,\nachieving universal honesty alignment with training-based calibration requires\ncostly, large-scale labeling. To support annotation-efficient training, we\nintroduce Elicitation-Then-Calibration (EliCal), a two-stage framework that\nfirst elicits internal confidence using inexpensive self-consistency\nsupervision, then calibrates this confidence with a small set of correctness\nannotations. To support a large-scale study, we release HonestyBench, a\nbenchmark covering ten free-form QA datasets with 560k training and 70k\nevaluation instances annotated with correctness and self-consistency signals.\nExperiments show that EliCal achieves near-optimal alignment with only 1k\ncorrectness annotations (0.18% of full supervision) and better alignment\nperformance on unseen MMLU tasks than the calibration-only baseline, offering a\nscalable solution toward universal honesty alignment in LLMs.",
+  "hf_url": "https://huggingface.co/papers/2510.17509",
+  "arxiv_url": "https://arxiv.org/abs/2510.17509",
+  "published_at": "2025-10-20T13:05:22.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/Trustworthy-Information-Access/Annotation-Efficient-Universal-Honesty-Alignment",
+  "org": null,
+  "tags": [
+    "large language models",
+    "honesty alignment",
+    "confidence estimation",
+    "self-consistency",
+    "calibration",
+    "correctness annotations",
+    "Elicitation-Then-Calibration",
+    "EliCal",
+    "HonestyBench",
+    "free-form QA datasets",
+    "MMLU tasks"
+  ],
+  "authors": [
+    "Shiyu Ni",
+    "Keping Bi",
+    "Jiafeng Guo",
+    "Minghao Tang",
+    "Jingtong Wu",
+    "Zengxin Han",
+    "Xueqi Cheng"
+  ]
+}

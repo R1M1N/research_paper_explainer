@@ -1,0 +1,30 @@
+{
+  "id": "2503.15567",
+  "title": "Towards Unified Latent Space for 3D Molecular Latent Diffusion Modeling",
+  "abstract": "3D molecule generation is crucial for drug discovery and material science,\nrequiring models to process complex multi-modalities, including atom types,\nchemical bonds, and 3D coordinates. A key challenge is integrating these\nmodalities of different shapes while maintaining SE(3) equivariance for 3D\ncoordinates. To achieve this, existing approaches typically maintain separate\nlatent spaces for invariant and equivariant modalities, reducing efficiency in\nboth training and sampling. In this work, we propose Unified\nVariational Auto-Encoder for 3D Molecular Latent\nDiffusion Modeling (UAE-3D), a multi-modal VAE that compresses 3D\nmolecules into latent sequences from a unified latent space, while maintaining\nnear-zero reconstruction error. This unified latent space eliminates the\ncomplexities of handling multi-modality and equivariance when performing latent\ndiffusion modeling. We demonstrate this by employing the Diffusion\nTransformer--a general-purpose diffusion model without any molecular inductive\nbias--for latent generation. Extensive experiments on GEOM-Drugs and QM9\ndatasets demonstrate that our method significantly establishes new benchmarks\nin both de novo and conditional 3D molecule generation, achieving\nleading efficiency and quality.",
+  "hf_url": "https://huggingface.co/papers/2503.15567",
+  "arxiv_url": "https://arxiv.org/abs/2503.15567",
+  "published_at": "2025-03-19T08:56:13.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/lyc0930/UAE-3D",
+  "org": null,
+  "tags": [
+    "SE(3) equivariance",
+    "latent sequences",
+    "unified latent space",
+    "near-zero reconstruction error",
+    "latent diffusion modeling",
+    "Diffusion Transformer",
+    "de novo molecule generation",
+    "conditional molecule generation"
+  ],
+  "authors": [
+    "Yanchen Luo",
+    "Zhiyuan Liu",
+    "Yi Zhao",
+    "Sihang Li",
+    "Kenji Kawaguchi",
+    "Tat-Seng Chua",
+    "Xiang Wang"
+  ]
+}

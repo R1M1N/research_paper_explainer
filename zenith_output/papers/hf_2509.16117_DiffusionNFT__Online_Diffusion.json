@@ -1,0 +1,37 @@
+{
+  "id": "2509.16117",
+  "title": "DiffusionNFT: Online Diffusion Reinforcement with Forward Process",
+  "abstract": "Online reinforcement learning (RL) has been central to post-training language\nmodels, but its extension to diffusion models remains challenging due to\nintractable likelihoods. Recent works discretize the reverse sampling process\nto enable GRPO-style training, yet they inherit fundamental drawbacks,\nincluding solver restrictions, forward-reverse inconsistency, and complicated\nintegration with classifier-free guidance (CFG). We introduce Diffusion\nNegative-aware FineTuning (DiffusionNFT), a new online RL paradigm that\noptimizes diffusion models directly on the forward process via flow matching.\nDiffusionNFT contrasts positive and negative generations to define an implicit\npolicy improvement direction, naturally incorporating reinforcement signals\ninto the supervised learning objective. This formulation enables training with\narbitrary black-box solvers, eliminates the need for likelihood estimation, and\nrequires only clean images rather than sampling trajectories for policy\noptimization. DiffusionNFT is up to 25times more efficient than FlowGRPO in\nhead-to-head comparisons, while being CFG-free. For instance, DiffusionNFT\nimproves the GenEval score from 0.24 to 0.98 within 1k steps, while FlowGRPO\nachieves 0.95 with over 5k steps and additional CFG employment. By leveraging\nmultiple reward models, DiffusionNFT significantly boosts the performance of\nSD3.5-Medium in every benchmark tested.",
+  "hf_url": "https://huggingface.co/papers/2509.16117",
+  "arxiv_url": "https://arxiv.org/abs/2509.16117",
+  "published_at": "2025-09-19T16:09:33.000Z",
+  "upvotes": 22,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "online reinforcement learning",
+    "diffusion models",
+    "GRPO-style training",
+    "reverse sampling process",
+    "flow matching",
+    "implicit policy improvement",
+    "supervised learning objective",
+    "black-box solvers",
+    "likelihood estimation",
+    "GenEval score",
+    "reward models",
+    "SD3.5-Medium"
+  ],
+  "authors": [
+    "Kaiwen Zheng",
+    "Huayu Chen",
+    "Haotian Ye",
+    "Haoxiang Wang",
+    "Qinsheng Zhang",
+    "Kai Jiang",
+    "Hang Su",
+    "Stefano Ermon",
+    "Jun Zhu",
+    "Ming-Yu Liu"
+  ]
+}

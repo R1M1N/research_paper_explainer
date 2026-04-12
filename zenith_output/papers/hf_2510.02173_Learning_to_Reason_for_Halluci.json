@@ -1,0 +1,35 @@
+{
+  "id": "2510.02173",
+  "title": "Learning to Reason for Hallucination Span Detection",
+  "abstract": "Large language models (LLMs) often generate hallucinations -- unsupported\ncontent that undermines reliability. While most prior works frame hallucination\ndetection as a binary task, many real-world applications require identifying\nhallucinated spans, which is a multi-step decision making process. This\nnaturally raises the question of whether explicit reasoning can help the\ncomplex task of detecting hallucination spans. To answer this question, we\nfirst evaluate pretrained models with and without Chain-of-Thought (CoT)\nreasoning, and show that CoT reasoning has the potential to generate at least\none correct answer when sampled multiple times. Motivated by this, we propose\nRL4HS, a reinforcement learning framework that incentivizes reasoning with a\nspan-level reward function. RL4HS builds on Group Relative Policy Optimization\nand introduces Class-Aware Policy Optimization to mitigate reward imbalance\nissue. Experiments on the RAGTruth benchmark (summarization, question\nanswering, data-to-text) show that RL4HS surpasses pretrained reasoning models\nand supervised fine-tuning, demonstrating the necessity of reinforcement\nlearning with span-level rewards for detecting hallucination spans.",
+  "hf_url": "https://huggingface.co/papers/2510.02173",
+  "arxiv_url": "https://arxiv.org/abs/2510.02173",
+  "published_at": "2025-10-02T16:24:28.000Z",
+  "upvotes": 19,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Chain-of-Thought",
+    "reinforcement learning",
+    "span-level reward function",
+    "Group Relative Policy Optimization",
+    "Class-Aware Policy Optimization",
+    "RAGTruth benchmark",
+    "summarization",
+    "question answering",
+    "data-to-text",
+    "hallucination span detection"
+  ],
+  "authors": [
+    "Hsuan Su",
+    "Ting-Yao Hu",
+    "Hema Swetha Koppula",
+    "Kundan Krishna",
+    "Hadi Pouransari",
+    "Cheng-Yu Hsieh",
+    "Cem Koc",
+    "Joseph Yitan Cheng",
+    "Oncel Tuzel",
+    "Raviteja Vemulapalli"
+  ]
+}

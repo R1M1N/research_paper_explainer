@@ -1,0 +1,35 @@
+{
+  "id": "2505.16673",
+  "title": "R1-ShareVL: Incentivizing Reasoning Capability of Multimodal Large\n  Language Models via Share-GRPO",
+  "abstract": "In this work, we aim to incentivize the reasoning ability of Multimodal Large\nLanguage Models (MLLMs) via reinforcement learning (RL) and develop an\neffective approach that mitigates the sparse reward and advantage vanishing\nissues during RL. To this end, we propose Share-GRPO, a novel RL approach that\ntackle these issues by exploring and sharing diverse reasoning trajectories\nover expanded question space. Specifically, Share-GRPO first expands the\nquestion space for a given question via data transformation techniques, and\nthen encourages MLLM to effectively explore diverse reasoning trajectories over\nthe expanded question space and shares the discovered reasoning trajectories\nacross the expanded questions during RL. In addition, Share-GRPO also shares\nreward information during advantage computation, which estimates solution\nadvantages hierarchically across and within question variants, allowing more\naccurate estimation of relative advantages and improving the stability of\npolicy training. Extensive evaluations over six widely-used reasoning\nbenchmarks showcase the superior performance of our method. Code will be\navailable at https://github.com/HJYao00/R1-ShareVL.",
+  "hf_url": "https://huggingface.co/papers/2505.16673",
+  "arxiv_url": "https://arxiv.org/abs/2505.16673",
+  "published_at": "2025-05-22T13:39:32.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/hjyao00/r1-sharevl",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "reinforcement learning",
+    "sparse reward",
+    "advantage vanishing",
+    "Share-GRPO",
+    "data transformation techniques",
+    "reasoning trajectories",
+    "question space",
+    "hierarchical advantage computation"
+  ],
+  "authors": [
+    "Huanjin Yao",
+    "Qixiang Yin",
+    "Jingyi Zhang",
+    "Min Yang",
+    "Yibo Wang",
+    "Wenhao Wu",
+    "Fei Su",
+    "Li Shen",
+    "Minghui Qiu",
+    "Dacheng Tao",
+    "Jiaxing Huang"
+  ]
+}

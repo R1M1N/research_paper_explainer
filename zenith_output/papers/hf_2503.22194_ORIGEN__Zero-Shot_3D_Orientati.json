@@ -1,0 +1,28 @@
+{
+  "id": "2503.22194",
+  "title": "ORIGEN: Zero-Shot 3D Orientation Grounding in Text-to-Image Generation",
+  "abstract": "We introduce ORIGEN, the first zero-shot method for 3D orientation grounding\nin text-to-image generation across multiple objects and diverse categories.\nWhile previous work on spatial grounding in image generation has mainly focused\non 2D positioning, it lacks control over 3D orientation. To address this, we\npropose a reward-guided sampling approach using a pretrained discriminative\nmodel for 3D orientation estimation and a one-step text-to-image generative\nflow model. While gradient-ascent-based optimization is a natural choice for\nreward-based guidance, it struggles to maintain image realism. Instead, we\nadopt a sampling-based approach using Langevin dynamics, which extends gradient\nascent by simply injecting random noise--requiring just a single additional\nline of code. Additionally, we introduce adaptive time rescaling based on the\nreward function to accelerate convergence. Our experiments show that ORIGEN\noutperforms both training-based and test-time guidance methods across\nquantitative metrics and user studies.",
+  "hf_url": "https://huggingface.co/papers/2503.22194",
+  "arxiv_url": "https://arxiv.org/abs/2503.22194",
+  "published_at": "2025-03-28T07:23:12.000Z",
+  "upvotes": 25,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "zero-shot method",
+    "3D orientation grounding",
+    "text-to-image generation",
+    "reward-guided sampling",
+    "pretrained discriminative model",
+    "one-step generative flow model",
+    "Langevin dynamics",
+    "adaptive time rescaling"
+  ],
+  "authors": [
+    "Yunhong Min",
+    "Daehyeon Choi",
+    "Kyeongmin Yeo",
+    "Jihyun Lee",
+    "Minhyuk Sung"
+  ]
+}

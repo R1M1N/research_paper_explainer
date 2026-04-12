@@ -1,0 +1,28 @@
+{
+  "id": "2509.11177",
+  "title": "Optimal Brain Restoration for Joint Quantization and Sparsification of\n  LLMs",
+  "abstract": "Recent advances in Large Language Model (LLM) compression, such as\nquantization and pruning, have achieved notable success. However, as these\ntechniques gradually approach their respective limits, relying on a single\nmethod for further compression has become increasingly challenging. In this\nwork, we explore an alternative solution by combining quantization and\nsparsity. This joint approach, though promising, introduces new difficulties\ndue to the inherently conflicting requirements on weight distributions:\nquantization favors compact ranges, while pruning benefits from high variance.\nTo attack this problem, we propose Optimal Brain Restoration (OBR), a general\nand training-free framework that aligns pruning and quantization by error\ncompensation between both. OBR minimizes performance degradation on downstream\ntasks by building on a second-order Hessian objective, which is then\nreformulated into a tractable problem through surrogate approximation and\nultimately reaches a closed-form solution via group error compensation.\nExperiments show that OBR enables aggressive W4A4KV4 quantization with 50%\nsparsity on existing LLMs, and delivers up to 4.72x speedup and 6.4x memory\nreduction compared to the FP16-dense baseline.",
+  "hf_url": "https://huggingface.co/papers/2509.11177",
+  "arxiv_url": "https://arxiv.org/abs/2509.11177",
+  "published_at": "2025-09-14T09:17:19.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/csguoh/OBR",
+  "org": null,
+  "tags": [
+    "quantization",
+    "pruning",
+    "Optimal Brain Restoration (OBR)",
+    "second-order Hessian objective",
+    "surrogate approximation",
+    "group error compensation",
+    "W4A4KV4 quantization",
+    "speedup",
+    "memory reduction",
+    "FP16-dense baseline"
+  ],
+  "authors": [
+    "Hang Guo",
+    "Yawei Li",
+    "Luca Benini"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2508.17580",
+  "title": "UQ: Assessing Language Models on Unsolved Questions",
+  "abstract": "Benchmarks shape progress in AI research. A useful benchmark should be both\ndifficult and realistic: questions should challenge frontier models while also\nreflecting real-world usage. Yet, current paradigms face a difficulty-realism\ntension: exam-style benchmarks are often made artificially difficult with\nlimited real-world value, while benchmarks based on real user interaction often\nskew toward easy, high-frequency problems. In this work, we explore a radically\ndifferent paradigm: assessing models on unsolved questions. Rather than a\nstatic benchmark scored once, we curate unsolved questions and evaluate models\nasynchronously over time with validator-assisted screening and community\nverification. We introduce UQ, a testbed of 500 challenging, diverse questions\nsourced from Stack Exchange, spanning topics from CS theory and math to sci-fi\nand history, probing capabilities including reasoning, factuality, and\nbrowsing. UQ is difficult and realistic by construction: unsolved questions are\noften hard and naturally arise when humans seek answers, thus solving them\nyields direct real-world value. Our contributions are threefold: (1) UQ-Dataset\nand its collection pipeline combining rule-based filters, LLM judges, and human\nreview to ensure question quality (e.g., well-defined and difficult); (2)\nUQ-Validators, compound validation strategies that leverage the\ngenerator-validator gap to provide evaluation signals and pre-screen candidate\nsolutions for human review; and (3) UQ-Platform, an open platform where experts\ncollectively verify questions and solutions. The top model passes UQ-validation\non only 15% of questions, and preliminary human verification has already\nidentified correct answers among those that passed. UQ charts a path for\nevaluating frontier models on real-world, open-ended challenges, where success\npushes the frontier of human knowledge. We release UQ at\nhttps://uq.stanford.edu.",
+  "hf_url": "https://huggingface.co/papers/2508.17580",
+  "arxiv_url": "https://arxiv.org/abs/2508.17580",
+  "published_at": "2025-08-25T01:07:59.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/uq-project/UQ",
+  "org": null,
+  "tags": [
+    "unsolved questions",
+    "UQ",
+    "UQ-Dataset",
+    "UQ-Validators",
+    "UQ-Platform",
+    "generator-validator gap",
+    "human verification",
+    "reasoning",
+    "factuality",
+    "browsing"
+  ],
+  "authors": [
+    "Fan Nie",
+    "Ken Ziyu Liu",
+    "Zihao Wang",
+    "Rui Sun",
+    "Wei Liu",
+    "Weijia Shi",
+    "Huaxiu Yao",
+    "Linjun Zhang",
+    "Andrew Y. Ng",
+    "James Zou",
+    "Sanmi Koyejo",
+    "Yejin Choi",
+    "Percy Liang",
+    "Niklas Muennighoff"
+  ]
+}

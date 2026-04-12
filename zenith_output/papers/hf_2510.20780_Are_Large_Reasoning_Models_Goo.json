@@ -1,0 +1,28 @@
+{
+  "id": "2510.20780",
+  "title": "Are Large Reasoning Models Good Translation Evaluators? Analysis and\n  Performance Boost",
+  "abstract": "Recent advancements in large reasoning models (LRMs) have introduced an\nintermediate \"thinking\" process prior to generating final answers, improving\ntheir reasoning capabilities on complex downstream tasks. However, the\npotential of LRMs as evaluators for machine translation (MT) quality remains\nunderexplored. We provides the first systematic analysis of LRM-as-a-judge in\nMT evaluation. We identify key challenges, revealing LRMs require tailored\nevaluation materials, tend to \"overthink\" simpler instances and have issues\nwith scoring mechanisms leading to overestimation. To address these, we propose\nto calibrate LRM thinking by training them on synthetic, human-like thinking\ntrajectories. Our experiments on WMT24 Metrics benchmarks demonstrate that this\napproach largely reduces thinking budgets by ~35x while concurrently improving\nevaluation performance across different LRM scales from 7B to 32B (e.g.,\nR1-Distill-Qwen-7B achieves a +8.7 correlation point improvement). These\nfindings highlight the potential of efficiently calibrated LRMs to advance\nfine-grained automatic MT evaluation.",
+  "hf_url": "https://huggingface.co/papers/2510.20780",
+  "arxiv_url": "https://arxiv.org/abs/2510.20780",
+  "published_at": "2025-10-23T17:48:36.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/NLP2CT/ThinMQM",
+  "org": null,
+  "tags": [
+    "large reasoning models",
+    "thinking process",
+    "machine translation",
+    "evaluation",
+    "synthetic thinking trajectories",
+    "WMT24 Metrics",
+    "correlation point improvement"
+  ],
+  "authors": [
+    "Runzhe Zhan",
+    "Zhihong Huang",
+    "Xinyi Yang",
+    "Lidia S. Chao",
+    "Min Yang",
+    "Derek F. Wong"
+  ]
+}

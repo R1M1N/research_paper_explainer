@@ -1,0 +1,37 @@
+{
+  "id": "2509.02534",
+  "title": "Jointly Reinforcing Diversity and Quality in Language Model Generations",
+  "abstract": "Post-training of Large Language Models (LMs) often prioritizes accuracy and\nhelpfulness at the expense of diversity. This creates a tension: while\npost-training improves response quality, it also sharpens output distributions\nand reduces the range of ideas, limiting the usefulness of LMs in creative and\nexploratory tasks such as brainstorming, storytelling, or problem solving. We\naddress this challenge with Diversity-Aware Reinforcement Learning (DARLING), a\nframework that jointly optimizes for response quality and semantic diversity.\nAt its core, DARLING introduces a learned partition function to measure\ndiversity beyond surface-level lexical variations. This diversity signal is\nthen combined with a quality reward during online reinforcement learning,\nencouraging models to generate outputs that are both high-quality and distinct.\nExperiments across multiple model families and sizes show that DARLING\ngeneralizes to two regimes: non-verifiable tasks (instruction following and\ncreative writing) and verifiable tasks (competition math). On five benchmarks\nin the first setting, DARLING consistently outperforms quality-only RL\nbaselines, producing outputs that are simultaneously of higher quality and\nnovelty. In the second setting, DARLING achieves higher pass@1 (solution\nquality) and pass@k (solution variety). Most strikingly, explicitly optimizing\nfor diversity catalyzes exploration in online RL, which manifests itself as\nhigher-quality responses.",
+  "hf_url": "https://huggingface.co/papers/2509.02534",
+  "arxiv_url": "https://arxiv.org/abs/2509.02534",
+  "published_at": "2025-09-02T17:38:47.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/facebookresearch/darling",
+  "org": "facebook",
+  "tags": [
+    "Diversity-Aware Reinforcement Learning",
+    "DARLING",
+    "learned partition function",
+    "semantic diversity",
+    "quality reward",
+    "online reinforcement learning",
+    "non-verifiable tasks",
+    "verifiable tasks",
+    "instruction following",
+    "creative writing",
+    "competition math",
+    "pass@1",
+    "pass@k",
+    "exploration"
+  ],
+  "authors": [
+    "Tianjian Li",
+    "Yiming Zhang",
+    "Ping Yu",
+    "Swarnadeep Saha",
+    "Daniel Khashabi",
+    "Jason Weston",
+    "Jack Lanchantin",
+    "Tianlu Wang"
+  ]
+}

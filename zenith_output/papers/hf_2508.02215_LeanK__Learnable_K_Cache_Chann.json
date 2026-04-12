@@ -1,0 +1,32 @@
+{
+  "id": "2508.02215",
+  "title": "LeanK: Learnable K Cache Channel Pruning for Efficient Decoding",
+  "abstract": "Large language models (LLMs) enable long-context tasks but face efficiency\nchallenges due to the growing key-value (KV) cache. We propose LeanK, a\nlearning-based method that prunes unimportant key (K) cache channels by\nleveraging static channel sparsity. With a novel two-stage training process,\nLeanK learns channel-wise static mask that could satisfy specific sparsity\nratio and hardware alignment requirement. LeanK reduces GPU memory and\naccelerates decoding without sacrificing accuracy. Experiments demonstrate up\nto 70% K cache and 16%-18% V cache memory reduction. Custom decoding kernel\nenables 1.3x speedup for attention computation. We also provide insights into\nmodel channels and attention heads during long-context inference by analyzing\nthe learned importance distribution. Our code is available at\nhttps://aka.ms/LeanK.",
+  "hf_url": "https://huggingface.co/papers/2508.02215",
+  "arxiv_url": "https://arxiv.org/abs/2508.02215",
+  "published_at": "2025-08-04T09:08:43.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "key-value cache",
+    "channel sparsity",
+    "two-stage training",
+    "channel-wise static mask",
+    "GPU memory",
+    "decoding speedup",
+    "attention computation",
+    "long-context inference",
+    "importance distribution"
+  ],
+  "authors": [
+    "Yike Zhang",
+    "Zhiyuan He",
+    "Huiqiang Jiang",
+    "Chengruidong Zhang",
+    "Yuqing Yang",
+    "Jianyong Wang",
+    "Lili Qiu"
+  ]
+}

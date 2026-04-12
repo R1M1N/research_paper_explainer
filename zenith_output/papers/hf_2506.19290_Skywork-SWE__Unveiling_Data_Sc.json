@@ -1,0 +1,40 @@
+{
+  "id": "2506.19290",
+  "title": "Skywork-SWE: Unveiling Data Scaling Laws for Software Engineering in\n  LLMs",
+  "abstract": "Software engineering (SWE) has recently emerged as a crucial testbed for\nnext-generation LLM agents, demanding inherent capabilities in two critical\ndimensions: sustained iterative problem-solving (e.g., >50 interaction rounds)\nand long-context dependency resolution (e.g., >32k tokens). However, the data\ncuration process in SWE remains notoriously time-consuming, as it heavily\nrelies on manual annotation for code file filtering and the setup of dedicated\nruntime environments to execute and validate unit tests. Consequently, most\nexisting datasets are limited to only a few thousand GitHub-sourced instances.\nTo this end, we propose an incremental, automated data-curation pipeline that\nsystematically scales both the volume and diversity of SWE datasets. Our\ndataset comprises 10,169 real-world Python task instances from 2,531 distinct\nGitHub repositories, each accompanied by a task specified in natural language\nand a dedicated runtime-environment image for automated unit-test validation.\nWe have carefully curated over 8,000 successfully runtime-validated training\ntrajectories from our proposed SWE dataset. When fine-tuning the Skywork-SWE\nmodel on these trajectories, we uncover a striking data scaling phenomenon: the\ntrained model's performance for software engineering capabilities in LLMs\ncontinues to improve as the data size increases, showing no signs of\nsaturation. Notably, our Skywork-SWE model achieves 38.0% pass@1 accuracy on\nthe SWE-bench Verified benchmark without using verifiers or multiple rollouts,\nestablishing a new state-of-the-art (SOTA) among the Qwen2.5-Coder-32B-based\nLLMs built on the OpenHands agent framework. Furthermore, with the\nincorporation of test-time scaling techniques, the performance further improves\nto 47.0% accuracy, surpassing the previous SOTA results for sub-32B parameter\nmodels. We release the Skywork-SWE-32B model checkpoint to accelerate future\nresearch.",
+  "hf_url": "https://huggingface.co/papers/2506.19290",
+  "arxiv_url": "https://arxiv.org/abs/2506.19290",
+  "published_at": "2025-06-24T03:53:36.000Z",
+  "upvotes": 53,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLM agents",
+    "iterative problem-solving",
+    "long-context dependency resolution",
+    "code file filtering",
+    "unit tests",
+    "runtime environments",
+    "data-curation pipeline",
+    "software engineering capabilities",
+    "Skywork-SWE model",
+    "SWE-bench Verified",
+    "pass@1 accuracy",
+    "OpenHands agent framework",
+    "test-time scaling techniques",
+    "parameter-efficient fine-tuning"
+  ],
+  "authors": [
+    "Liang Zeng",
+    "Yongcong Li",
+    "Yuzhen Xiao",
+    "Changshi Li",
+    "Chris Yuhao Liu",
+    "Rui Yan",
+    "Tianwen Wei",
+    "Jujie He",
+    "Xuchen Song",
+    "Yang Liu",
+    "Yahui Zhou"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2510.13678",
+  "title": "FlashWorld: High-quality 3D Scene Generation within Seconds",
+  "abstract": "We propose FlashWorld, a generative model that produces 3D scenes from a\nsingle image or text prompt in seconds, 10~100times faster than previous\nworks while possessing superior rendering quality. Our approach shifts from the\nconventional multi-view-oriented (MV-oriented) paradigm, which generates\nmulti-view images for subsequent 3D reconstruction, to a 3D-oriented approach\nwhere the model directly produces 3D Gaussian representations during multi-view\ngeneration. While ensuring 3D consistency, 3D-oriented method typically suffers\npoor visual quality. FlashWorld includes a dual-mode pre-training phase\nfollowed by a cross-mode post-training phase, effectively integrating the\nstrengths of both paradigms. Specifically, leveraging the prior from a video\ndiffusion model, we first pre-train a dual-mode multi-view diffusion model,\nwhich jointly supports MV-oriented and 3D-oriented generation modes. To bridge\nthe quality gap in 3D-oriented generation, we further propose a cross-mode\npost-training distillation by matching distribution from consistent 3D-oriented\nmode to high-quality MV-oriented mode. This not only enhances visual quality\nwhile maintaining 3D consistency, but also reduces the required denoising steps\nfor inference. Also, we propose a strategy to leverage massive single-view\nimages and text prompts during this process to enhance the model's\ngeneralization to out-of-distribution inputs. Extensive experiments demonstrate\nthe superiority and efficiency of our method.",
+  "hf_url": "https://huggingface.co/papers/2510.13678",
+  "arxiv_url": "https://arxiv.org/abs/2510.13678",
+  "published_at": "2025-10-15T15:35:48.000Z",
+  "upvotes": 73,
+  "github_url": "https://github.com/imlixinyang/FlashWorld",
+  "org": null,
+  "tags": [
+    "generative model",
+    "3D scenes",
+    "single image",
+    "text prompt",
+    "3D Gaussian representations",
+    "MV-oriented paradigm",
+    "3D-oriented approach",
+    "dual-mode pre-training",
+    "cross-mode post-training",
+    "video diffusion model",
+    "multi-view diffusion model",
+    "cross-mode post-training distillation",
+    "denoising steps",
+    "single-view images",
+    "out-of-distribution inputs"
+  ],
+  "authors": [
+    "Xinyang Li",
+    "Tengfei Wang",
+    "Zixiao Gu",
+    "Shengchuan Zhang",
+    "Chunchao Guo",
+    "Liujuan Cao"
+  ]
+}

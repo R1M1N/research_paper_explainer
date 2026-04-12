@@ -1,0 +1,28 @@
+{
+  "id": "2503.01328",
+  "title": "PipeOffload: Improving Scalability of Pipeline Parallelism with Memory\n  Optimization",
+  "abstract": "Pipeline parallelism (PP) is widely used for training large language models\n(LLMs), yet its scalability is often constrained by high activation memory\nconsumption as the number of in-flight microbatches grows with the degree of\nPP. In this paper, we focus on addressing this challenge by leveraging the\nunder-explored memory offload strategy in PP. With empirical study, we discover\nthat in the majority of standard configurations, at least half, and potentially\nall, of the activations can be offloaded with negligible overhead. In the cases\nwhere full overload is not possible, we introduce a novel selective offload\nstrategy that decreases peak activation memory in a better-than-linear manner.\nFurthermore, we integrate memory offload with other techniques to jointly\nconsider overall throughput and memory limitation. Our experiments proves that\nthe per-device activation memory effectively reduces with the total number of\nstages, making PP a stronger alternative than TP, offering up to a 19\\%\nacceleration with even lower memory consumption. The implementation is\nopen-sourced at\nhttps://github.com/sail-sg/zero-bubble-pipeline-parallelism{this url}.",
+  "hf_url": "https://huggingface.co/papers/2503.01328",
+  "arxiv_url": "https://arxiv.org/abs/2503.01328",
+  "published_at": "2025-03-03T09:11:06.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/sail-sg/zero-bubble",
+  "org": null,
+  "tags": [
+    "pipeline parallelism",
+    "large language models",
+    "activation memory",
+    "memory offload",
+    "selective offload strategy",
+    "throughput",
+    "memory limitation",
+    "zero-bubble pipeline parallelism"
+  ],
+  "authors": [
+    "Xinyi Wan",
+    "Penghui Qi",
+    "Guangxing Huang",
+    "Jialin Li",
+    "Min Lin"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2506.06199",
+  "title": "3DFlowAction: Learning Cross-Embodiment Manipulation from 3D Flow World\n  Model",
+  "abstract": "Manipulation has long been a challenging task for robots, while humans can\neffortlessly perform complex interactions with objects, such as hanging a cup\non the mug rack. A key reason is the lack of a large and uniform dataset for\nteaching robots manipulation skills. Current robot datasets often record robot\naction in different action spaces within a simple scene. This hinders the robot\nto learn a unified and robust action representation for different robots within\ndiverse scenes. Observing how humans understand a manipulation task, we find\nthat understanding how the objects should move in the 3D space is a critical\nclue for guiding actions. This clue is embodiment-agnostic and suitable for\nboth humans and different robots. Motivated by this, we aim to learn a 3D flow\nworld model from both human and robot manipulation data. This model predicts\nthe future movement of the interacting objects in 3D space, guiding action\nplanning for manipulation. Specifically, we synthesize a large-scale 3D optical\nflow dataset, named ManiFlow-110k, through a moving object auto-detect\npipeline. A video diffusion-based world model then learns manipulation physics\nfrom these data, generating 3D optical flow trajectories conditioned on\nlanguage instructions. With the generated 3D object optical flow, we propose a\nflow-guided rendering mechanism, which renders the predicted final state and\nleverages GPT-4o to assess whether the predicted flow aligns with the task\ndescription. This equips the robot with a closed-loop planning ability.\nFinally, we consider the predicted 3D optical flow as constraints for an\noptimization policy to determine a chunk of robot actions for manipulation.\nExtensive experiments demonstrate strong generalization across diverse robotic\nmanipulation tasks and reliable cross-embodiment adaptation without\nhardware-specific training.",
+  "hf_url": "https://huggingface.co/papers/2506.06199",
+  "arxiv_url": "https://arxiv.org/abs/2506.06199",
+  "published_at": "2025-06-06T16:00:31.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/Hoyyyaard/3DFlowAction",
+  "org": null,
+  "tags": [
+    "3D flow world model",
+    "moving object auto-detect pipeline",
+    "video diffusion-based world model",
+    "3D optical flow dataset",
+    "ManiFlow-110k",
+    "3D optical flow trajectories",
+    "flow-guided rendering mechanism",
+    "GPT-4o",
+    "closed-loop planning",
+    "optimization policy",
+    "cross-embodiment adaptation"
+  ],
+  "authors": [
+    "Hongyan Zhi",
+    "Peihao Chen",
+    "Siyuan Zhou",
+    "Yubo Dong",
+    "Quanxi Wu",
+    "Lei Han",
+    "Mingkui Tan"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2506.21594",
+  "title": "Gazal-R1: Achieving State-of-the-Art Medical Reasoning with\n  Parameter-Efficient Two-Stage Training",
+  "abstract": "We present Gazal-R1, a 32-billion-parameter language model that achieves\nstate-of-the-art performance in medical reasoning while providing transparent,\nstep-by-step explanations for clinical decision-making. Built upon Qwen3 32B,\nour model demonstrates that strategic training can enable mid-sized models to\noutperform significantly larger counterparts in specialized domains. We\ndeveloped a novel two-stage training pipeline: first, supervised fine-tuning on\na carefully curated dataset of 107,033 synthetic medical reasoning examples\nthat teaches structured clinical thinking, enhanced by advanced\nparameter-efficient techniques including Weight-Decomposed Low-Rank Adaptation\n(DoRA) and Rank-Stabilized LoRA (rsLoRA); second, reinforcement learning using\nGroup Relative Policy Optimization (GRPO) with a sophisticated multi-component\nreward system that refines accuracy, format adherence, and reasoning quality.\nGazal-R1 achieves exceptional performance across medical benchmarks, scoring\n87.1% on MedQA, 81.6% on MMLU Pro (Medical), and 79.6% on PubMedQA, surpassing\nmodels up to 12x larger. Beyond its strong empirical results, this work\nprovides detailed insights into the challenges of training reasoning-capable\nmodels in specialized domains, including issues with reward hacking, training\ninstability, and the fundamental tension between factual recall and detailed\nreasoning. Our methodology offers a reproducible framework for developing\nhigh-capability, domain-specific language models that balance performance,\nefficiency, and explainability.",
+  "hf_url": "https://huggingface.co/papers/2506.21594",
+  "arxiv_url": "https://arxiv.org/abs/2506.21594",
+  "published_at": "2025-06-18T09:44:21.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Weight-Decomposed Low-Rank Adaptation (DoRA)",
+    "Rank-Stabilized LoRA (rsLoRA)",
+    "Group Relative Policy Optimization (GRPO)",
+    "MedQA",
+    "MMLU Pro (Medical)",
+    "PubMedQA",
+    "reasoning-capable models",
+    "reward hacking",
+    "training instability"
+  ],
+  "authors": [
+    "Ahmed M. Adly",
+    "Mostafa Samy",
+    "Amr Fawzy"
+  ]
+}

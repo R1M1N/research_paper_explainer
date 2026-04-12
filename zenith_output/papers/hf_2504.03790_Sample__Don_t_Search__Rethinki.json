@@ -1,0 +1,35 @@
+{
+  "id": "2504.03790",
+  "title": "Sample, Don't Search: Rethinking Test-Time Alignment for Language Models",
+  "abstract": "Increasing test-time computation has emerged as a promising direction for\nimproving language model performance, particularly in scenarios where model\nfinetuning is impractical or impossible due to computational constraints or\nprivate model weights. However, existing test-time search methods using a\nreward model (RM) often degrade in quality as compute scales, due to the\nover-optimization of what are inherently imperfect reward proxies. We introduce\nQAlign, a new test-time alignment approach. As we scale test-time compute,\nQAlign converges to sampling from the optimal aligned distribution for each\nindividual prompt. By adopting recent advances in Markov chain Monte Carlo for\ntext generation, our method enables better-aligned outputs without modifying\nthe underlying model or even requiring logit access. We demonstrate the\neffectiveness of QAlign on mathematical reasoning benchmarks (GSM8K and\nGSM-Symbolic) using a task-specific RM, showing consistent improvements over\nexisting test-time compute methods like best-of-n and majority voting.\nFurthermore, when applied with more realistic RMs trained on the Tulu 3\npreference dataset, QAlign outperforms direct preference optimization (DPO),\nbest-of-n, majority voting, and weighted majority voting on a diverse range of\ndatasets (GSM8K, MATH500, IFEval, MMLU-Redux, and TruthfulQA). A practical\nsolution to aligning language models at test time using additional computation\nwithout degradation, our approach expands the limits of the capability that can\nbe obtained from off-the-shelf language models without further training.",
+  "hf_url": "https://huggingface.co/papers/2504.03790",
+  "arxiv_url": "https://arxiv.org/abs/2504.03790",
+  "published_at": "2025-04-04T00:41:40.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/goncalorafaria/qalign",
+  "org": null,
+  "tags": [
+    "test-time computation",
+    "language model performance",
+    "reward model",
+    "QAlign",
+    "test-time search methods",
+    "Markov chain Monte Carlo",
+    "text generation",
+    "GSM8K",
+    "GSM-Symbolic",
+    "Tulu 3",
+    "preference dataset",
+    "direct preference optimization (DPO)",
+    "best-of-n",
+    "majority voting",
+    "weighted majority voting",
+    "IFEval",
+    "MMLU-Redux",
+    "TruthfulQA"
+  ],
+  "authors": [
+    "Gon\u00e7alo Faria",
+    "Noah A. Smith"
+  ]
+}

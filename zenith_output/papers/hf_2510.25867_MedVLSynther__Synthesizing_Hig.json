@@ -1,0 +1,31 @@
+{
+  "id": "2510.25867",
+  "title": "MedVLSynther: Synthesizing High-Quality Visual Question Answering from\n  Medical Documents with Generator-Verifier LMMs",
+  "abstract": "Large Multimodal Models (LMMs) are increasingly capable of answering medical\nquestions that require joint reasoning over images and text, yet training\ngeneral medical VQA systems is impeded by the lack of large, openly usable,\nhigh-quality corpora. We present MedVLSynther, a rubric-guided\ngenerator-verifier framework that synthesizes high-quality multiple-choice VQA\nitems directly from open biomedical literature by conditioning on figures,\ncaptions, and in-text references. The generator produces self-contained stems\nand parallel, mutually exclusive options under a machine-checkable JSON schema;\na multi-stage verifier enforces essential gates (self-containment, single\ncorrect answer, clinical validity, image-text consistency), awards fine-grained\npositive points, and penalizes common failure modes before acceptance. Applying\nthis pipeline to PubMed Central yields MedSynVQA: 13,087 audited questions over\n14,803 images spanning 13 imaging modalities and 28 anatomical regions.\nTraining open-weight LMMs with reinforcement learning using verifiable rewards\nimproves accuracy across six medical VQA benchmarks, achieving averages of\n55.85 (3B) and 58.15 (7B), with up to 77.57 on VQA-RAD and 67.76 on PathVQA,\noutperforming strong medical LMMs. A Ablations verify that both generation and\nverification are necessary and that more verified data consistently helps, and\na targeted contamination analysis detects no leakage from evaluation suites. By\noperating entirely on open literature and open-weight models, MedVLSynther\noffers an auditable, reproducible, and privacy-preserving path to scalable\nmedical VQA training data.",
+  "hf_url": "https://huggingface.co/papers/2510.25867",
+  "arxiv_url": "https://arxiv.org/abs/2510.25867",
+  "published_at": "2025-10-29T18:10:44.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/UCSC-VLAA/MedVLSynther",
+  "org": "UCSC-VLAA",
+  "tags": [
+    "multimodal models",
+    "VQA",
+    "MedVLSynther",
+    "generator-verifier framework",
+    "biomedical literature",
+    "JSON schema",
+    "reinforcement learning",
+    "MedSynVQA",
+    "VQA-RAD",
+    "PathVQA",
+    "privacy-preserving"
+  ],
+  "authors": [
+    "Xiaoke Huang",
+    "Ningsen Wang",
+    "Hui Liu",
+    "Xianfeng Tang",
+    "Yuyin Zhou"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2510.09606",
+  "title": "SpaceVista: All-Scale Visual Spatial Reasoning from mm to km",
+  "abstract": "With the current surge in spatial reasoning explorations, researchers have\nmade significant progress in understanding indoor scenes, but still struggle\nwith diverse applications such as robotics and autonomous driving. This paper\naims to advance all-scale spatial reasoning across diverse scenarios by\ntackling two key challenges: 1) the heavy reliance on indoor 3D scans and\nlabor-intensive manual annotations for dataset curation; 2) the absence of\neffective all-scale scene modeling, which often leads to overfitting to\nindividual scenes. In this paper, we introduce a holistic solution that\nintegrates a structured spatial reasoning knowledge system, scale-aware\nmodeling, and a progressive training paradigm, as the first attempt to broaden\nthe all-scale spatial intelligence of MLLMs to the best of our knowledge. Using\na task-specific, specialist-driven automated pipeline, we curate over 38K video\nscenes across 5 spatial scales to create SpaceVista-1M, a dataset comprising\napproximately 1M spatial QA pairs spanning 19 diverse task types. While\nspecialist models can inject useful domain knowledge, they are not reliable for\nevaluation. We then build an all-scale benchmark with precise annotations by\nmanually recording, retrieving, and assembling video-based data. However, naive\ntraining with SpaceVista-1M often yields suboptimal results due to the\npotential knowledge conflict. Accordingly, we introduce SpaceVista-7B, a\nspatial reasoning model that accepts dense inputs beyond semantics and uses\nscale as an anchor for scale-aware experts and progressive rewards. Finally,\nextensive evaluations across 5 benchmarks, including our SpaceVista-Bench,\ndemonstrate competitive performance, showcasing strong generalization across\nall scales and scenarios. Our dataset, model, and benchmark will be released on\nhttps://peiwensun2000.github.io/mm2km .",
+  "hf_url": "https://huggingface.co/papers/2510.09606",
+  "arxiv_url": "https://arxiv.org/abs/2510.09606",
+  "published_at": "2025-10-10T17:59:46.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/PeiwenSun2000/SpaceVista",
+  "org": null,
+  "tags": [
+    "structured spatial reasoning",
+    "scale-aware modeling",
+    "progressive training",
+    "spatial QA pairs",
+    "spatial reasoning model",
+    "scale-aware experts",
+    "progressive rewards",
+    "SpaceVista-1M",
+    "SpaceVista-7B",
+    "SpaceVista-Bench"
+  ],
+  "authors": [
+    "Peiwen Sun",
+    "Shiqiang Lang",
+    "Dongming Wu",
+    "Yi Ding",
+    "Kaituo Feng",
+    "Huadai Liu",
+    "Zhen Ye",
+    "Rui Liu",
+    "Yun-Hui Liu",
+    "Jianan Wang",
+    "Xiangyu Yue"
+  ]
+}

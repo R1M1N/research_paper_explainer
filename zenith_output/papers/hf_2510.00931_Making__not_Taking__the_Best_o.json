@@ -1,0 +1,27 @@
+{
+  "id": "2510.00931",
+  "title": "Making, not Taking, the Best of N",
+  "abstract": "Obtaining high-quality generations in modern LLMs has largely been framed as\na selection problem: identifying a single winning generation from a diverse\npool of N samples, the Best-of-N (BoN). Yet, this approach is inherently\nzero-sum, discarding diverse and potentially useful information from the pool.\nInstead, we explore a collaborative setup, where all candidates can potentially\ncontribute to the final winning generation. To this end, we propose Fusion-of-N\n(FusioN): a method that uses a general LLM judge to synthesize the most\ninformative elements of each sample into a single final answer. We compare\nFusioN to BoN in two settings, (i) test-time scaling, where we sample and\naggregate from a single model at test-time (ii) synthetic data generation,\nwhere we fuse samples from a pool of diverse teachers to improve a student\nmodel. We extensively benchmark both setups across 11 languages, 3 diverse\ntasks and varying model scales. Across the bench, FusioN consistently\noutperforms BoN showing versatility and robustness both in test-time scaling\nand in downstream gains from synthetic data generation. We also perform\nextensive analysis on FusioN, where it shows surprising strengths and\nrobustness under challenging settings. These results show that we should shift\nhow we think about evaluating and utilizing LLM generations from a monolithic\nmeasure of quality, to embracing their polylithic nature. This shift allows us\nto integrate diverse strengths, unlock latent potential, and achieve\nimprovements that were previously inaccessible through selection alone.",
+  "hf_url": "https://huggingface.co/papers/2510.00931",
+  "arxiv_url": "https://arxiv.org/abs/2510.00931",
+  "published_at": "2025-10-01T14:14:31.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": "CohereLabs",
+  "tags": [
+    "Best-of-N",
+    "Fusion-of-N",
+    "LLM judge",
+    "test-time scaling",
+    "synthetic data generation",
+    "diverse teachers",
+    "student model",
+    "polylithic nature"
+  ],
+  "authors": [
+    "Ammar Khairi",
+    "Daniel D'souza",
+    "Marzieh Fadaee",
+    "Julia Kreutzer"
+  ]
+}

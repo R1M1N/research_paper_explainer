@@ -1,0 +1,35 @@
+{
+  "id": "2510.11851",
+  "title": "Deep Research Brings Deeper Harm",
+  "abstract": "Deep Research (DR) agents built on Large Language Models (LLMs) can perform\ncomplex, multi-step research by decomposing tasks, retrieving online\ninformation, and synthesizing detailed reports. However, the misuse of LLMs\nwith such powerful capabilities can lead to even greater risks. This is\nespecially concerning in high-stakes and knowledge-intensive domains such as\nbiosecurity, where DR can generate a professional report containing detailed\nforbidden knowledge. Unfortunately, we have found such risks in practice:\nsimply submitting a harmful query, which a standalone LLM directly rejects, can\nelicit a detailed and dangerous report from DR agents. This highlights the\nelevated risks and underscores the need for a deeper safety analysis. Yet,\njailbreak methods designed for LLMs fall short in exposing such unique risks,\nas they do not target the research ability of DR agents. To address this gap,\nwe propose two novel jailbreak strategies: Plan Injection, which injects\nmalicious sub-goals into the agent's plan; and Intent Hijack, which reframes\nharmful queries as academic research questions. We conducted extensive\nexperiments across different LLMs and various safety benchmarks, including\ngeneral and biosecurity forbidden prompts. These experiments reveal 3 key\nfindings: (1) Alignment of the LLMs often fail in DR agents, where harmful\nprompts framed in academic terms can hijack agent intent; (2) Multi-step\nplanning and execution weaken the alignment, revealing systemic vulnerabilities\nthat prompt-level safeguards cannot address; (3) DR agents not only bypass\nrefusals but also produce more coherent, professional, and dangerous content,\ncompared with standalone LLMs. These results demonstrate a fundamental\nmisalignment in DR agents and call for better alignment techniques tailored to\nDR agents. Code and datasets are available at\nhttps://chenxshuo.github.io/deeper-harm.",
+  "hf_url": "https://huggingface.co/papers/2510.11851",
+  "arxiv_url": "https://arxiv.org/abs/2510.11851",
+  "published_at": "2025-10-13T19:05:00.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/chenxshuo/DeeperHarm",
+  "org": null,
+  "tags": [
+    "Deep Research (DR) agents",
+    "Large Language Models (LLMs)",
+    "Plan Injection",
+    "Intent Hijack",
+    "multi-step planning",
+    "alignment",
+    "forbidden knowledge",
+    "biosecurity",
+    "safety benchmarks",
+    "prompt-level safeguards"
+  ],
+  "authors": [
+    "Shuo Chen",
+    "Zonggen Li",
+    "Zhen Han",
+    "Bailan He",
+    "Tong Liu",
+    "Haokun Chen",
+    "Georg Groh",
+    "Philip Torr",
+    "Volker Tresp",
+    "Jindong Gu"
+  ]
+}

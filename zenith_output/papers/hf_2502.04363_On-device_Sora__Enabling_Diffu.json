@@ -1,0 +1,32 @@
+{
+  "id": "2502.04363",
+  "title": "On-device Sora: Enabling Diffusion-Based Text-to-Video Generation for\n  Mobile Devices",
+  "abstract": "We present On-device Sora, a first pioneering solution for diffusion-based\non-device text-to-video generation that operates efficiently on\nsmartphone-grade devices. Building on Open-Sora, On-device Sora applies three\nnovel techniques to address the challenges of diffusion-based text-to-video\ngeneration on computation- and memory-limited mobile devices. First, Linear\nProportional Leap (LPL) reduces the excessive denoising steps required in video\ndiffusion through an efficient leap-based approach. Second, Temporal Dimension\nToken Merging (TDTM) minimizes intensive token-processing computation in\nattention layers by merging consecutive tokens along the temporal dimension.\nThird, Concurrent Inference with Dynamic Loading (CI-DL) dynamically partitions\nlarge models into smaller blocks and loads them into memory for concurrent\nmodel inference, effectively addressing the challenges of limited device\nmemory. We implement On-device Sora on the iPhone 15 Pro, and the experimental\nevaluations demonstrate that it is capable of generating high-quality videos on\nthe device, comparable to those produced by Open-Sora running on high-end GPUs.\nThese results show that On-device Sora enables efficient and high-quality video\ngeneration on resource-constrained mobile devices, expanding accessibility,\nensuring user privacy, reducing dependence on cloud infrastructure, and\nlowering associated costs. We envision the proposed On-device Sora as a\nsignificant first step toward democratizing state-of-the-art generative\ntechnologies, enabling video generation capabilities on commodity mobile and\nembedded devices. The code implementation is publicly available at an GitHub\nrepository: https://github.com/eai-lab/On-device-Sora.",
+  "hf_url": "https://huggingface.co/papers/2502.04363",
+  "arxiv_url": "https://arxiv.org/abs/2502.04363",
+  "published_at": "2025-02-05T05:42:29.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/eai-lab/On-device-Sora",
+  "org": null,
+  "tags": [
+    "diffusion-based text-to-video generation",
+    "smartphone-grade devices",
+    "Open-Sora",
+    "Linear Proportional Leap",
+    "Temporal Dimension Token Merging",
+    "Concurrent Inference with Dynamic Loading",
+    "iPhone 15 Pro",
+    "video diffusion",
+    "attention layers",
+    "model inference",
+    "resource-constrained mobile devices"
+  ],
+  "authors": [
+    "Bosung Kim",
+    "Kyuhwan Lee",
+    "Isu Jeong",
+    "Jungmin Cheon",
+    "Yeojin Lee",
+    "Seulki Lee"
+  ]
+}

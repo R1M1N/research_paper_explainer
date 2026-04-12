@@ -1,0 +1,32 @@
+{
+  "id": "2506.11930",
+  "title": "Feedback Friction: LLMs Struggle to Fully Incorporate External Feedback",
+  "abstract": "Recent studies have shown LLMs possess some ability to improve their\nresponses when given external feedback. However, it remains unclear how\neffectively and thoroughly these models can incorporate extrinsic feedback. In\nan ideal scenario, if LLMs receive near-perfect and complete feedback, we would\nexpect them to fully integrate the feedback and change their incorrect answers\nto correct ones. In this paper, we systematically investigate LLMs' ability to\nincorporate feedback by designing a controlled experimental environment. For\neach problem, a solver model attempts a solution, then a feedback generator\nwith access to near-complete ground-truth answers produces targeted feedback,\nafter which the solver tries again. We evaluate this pipeline across a diverse\nrange of tasks, including math reasoning, knowledge reasoning, scientific\nreasoning, and general multi-domain evaluations with state-of-the-art language\nmodels including Claude 3.7 (with and without extended thinking). Surprisingly,\neven under these near-ideal conditions, solver models consistently show\nresistance to feedback, a limitation that we term FEEDBACK FRICTION. To\nmitigate this limitation, we experiment with sampling-based strategies like\nprogressive temperature increases and explicit rejection of previously\nattempted incorrect answers, which yield improvements but still fail to help\nmodels achieve target performance. We also perform a rigorous exploration of\npotential causes of FEEDBACK FRICTION, ruling out factors such as model\noverconfidence and data familiarity. We hope that highlighting this issue in\nLLMs and ruling out several apparent causes will help future research in\nself-improvement.",
+  "hf_url": "https://huggingface.co/papers/2506.11930",
+  "arxiv_url": "https://arxiv.org/abs/2506.11930",
+  "published_at": "2025-06-13T16:31:51.000Z",
+  "upvotes": 53,
+  "github_url": "https://github.com/JHU-CLSP/Feedback-Friction",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "feedback generation",
+    "solver models",
+    "math reasoning",
+    "knowledge reasoning",
+    "scientific reasoning",
+    "state-of-the-art language models",
+    "Claude 3.7",
+    "extended thinking",
+    "feedback friction",
+    "progressive temperature increases",
+    "explicit rejection"
+  ],
+  "authors": [
+    "Dongwei Jiang",
+    "Alvin Zhang",
+    "Andrew Wang",
+    "Nicholas Andrews",
+    "Daniel Khashabi"
+  ]
+}

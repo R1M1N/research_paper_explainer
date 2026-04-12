@@ -1,0 +1,36 @@
+{
+  "id": "2501.18427",
+  "title": "SANA 1.5: Efficient Scaling of Training-Time and Inference-Time Compute\n  in Linear Diffusion Transformer",
+  "abstract": "This paper presents SANA-1.5, a linear Diffusion Transformer for efficient\nscaling in text-to-image generation. Building upon SANA-1.0, we introduce three\nkey innovations: (1) Efficient Training Scaling: A depth-growth paradigm that\nenables scaling from 1.6B to 4.8B parameters with significantly reduced\ncomputational resources, combined with a memory-efficient 8-bit optimizer. (2)\nModel Depth Pruning: A block importance analysis technique for efficient model\ncompression to arbitrary sizes with minimal quality loss. (3) Inference-time\nScaling: A repeated sampling strategy that trades computation for model\ncapacity, enabling smaller models to match larger model quality at inference\ntime. Through these strategies, SANA-1.5 achieves a text-image alignment score\nof 0.72 on GenEval, which can be further improved to 0.80 through inference\nscaling, establishing a new SoTA on GenEval benchmark. These innovations enable\nefficient model scaling across different compute budgets while maintaining high\nquality, making high-quality image generation more accessible.",
+  "hf_url": "https://huggingface.co/papers/2501.18427",
+  "arxiv_url": "https://arxiv.org/abs/2501.18427",
+  "published_at": "2025-01-30T15:31:48.000Z",
+  "upvotes": 24,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Diffusion Transformer",
+    "depth-growth paradigm",
+    "memory-efficient optimizer",
+    "model depth pruning",
+    "block importance analysis",
+    "repeated sampling strategy",
+    "text-image alignment",
+    "GenEval benchmark"
+  ],
+  "authors": [
+    "Enze Xie",
+    "Junsong Chen",
+    "Yuyang Zhao",
+    "Jincheng Yu",
+    "Ligeng Zhu",
+    "Yujun Lin",
+    "Zhekai Zhang",
+    "Muyang Li",
+    "Junyu Chen",
+    "Han Cai",
+    "Bingchen Liu",
+    "Daquan Zhou",
+    "Song Han"
+  ]
+}

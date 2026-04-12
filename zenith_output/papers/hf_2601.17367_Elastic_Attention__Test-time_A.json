@@ -1,0 +1,33 @@
+{
+  "id": "2601.17367",
+  "title": "Elastic Attention: Test-time Adaptive Sparsity Ratios for Efficient Transformers",
+  "abstract": "The quadratic complexity of standard attention mechanisms poses a significant scalability bottleneck for large language models (LLMs) in long-context scenarios. While hybrid attention strategies that combine sparse and full attention within a single model offer a viable solution, they typically employ static computation ratios (i.e., fixed proportions of sparse versus full attention) and fail to adapt to the varying sparsity sensitivities of downstream tasks during inference. To address this issue, we propose Elastic Attention, which allows the model to dynamically adjust its overall sparsity based on the input. This is achieved by integrating a lightweight Attention Router into the existing pretrained model, which dynamically assigns each attention head to different computation modes. Within only 12 hours of training on 8xA800 GPUs, our method enables models to achieve both strong performance and efficient inference. Experiments across three long-context benchmarks on widely-used LLMs demonstrate the superiority of our method.",
+  "hf_url": "https://huggingface.co/papers/2601.17367",
+  "arxiv_url": "https://arxiv.org/abs/2601.17367",
+  "published_at": "2026-01-24T08:22:07.000Z",
+  "upvotes": 33,
+  "github_url": "https://github.com/LCM-Lab/Elastic-Attention",
+  "org": "SUDA",
+  "tags": [
+    "standard attention mechanisms",
+    "sparse attention",
+    "full attention",
+    "hybrid attention strategies",
+    "attention router",
+    "attention heads",
+    "long-context scenarios",
+    "pretrained models",
+    "computational efficiency"
+  ],
+  "authors": [
+    "Zecheng Tang",
+    "Quantong Qiu",
+    "Yi Yang",
+    "Zhiyi Hong",
+    "Haiya Xiang",
+    "Kebin Liu",
+    "Qingqing Dang",
+    "Juntao Li",
+    "Min Zhang"
+  ]
+}

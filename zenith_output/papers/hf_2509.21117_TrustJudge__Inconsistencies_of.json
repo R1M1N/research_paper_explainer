@@ -1,0 +1,37 @@
+{
+  "id": "2509.21117",
+  "title": "TrustJudge: Inconsistencies of LLM-as-a-Judge and How to Alleviate Them",
+  "abstract": "The adoption of Large Language Models (LLMs) as automated evaluators\n(LLM-as-a-judge) has revealed critical inconsistencies in current evaluation\nframeworks. We identify two fundamental types of inconsistencies: (1)\nScore-Comparison Inconsistency, where lower-rated responses outperform\nhigher-scored ones in pairwise comparisons, and (2) Pairwise Transitivity\nInconsistency, manifested through circular preference chains (A>B>C>A) and\nequivalence contradictions (A=B=C\\neq A). We argue that these issues come from\ninformation loss in discrete rating systems and ambiguous tie judgments during\npairwise evaluation. We propose TrustJudge, a probabilistic framework that\naddresses these limitations through two key innovations: 1)\ndistribution-sensitive scoring that computes continuous expectations from\ndiscrete rating probabilities, preserving information entropy for more precise\nscoring, and 2) likelihood-aware aggregation that resolves transitivity\nviolations using bidirectional preference probabilities or perplexity. We also\nformalize the theoretical limitations of current LLM-as-a-judge frameworks and\ndemonstrate how TrustJudge's components overcome them. When evaluated with\nLlama-3.1-70B-Instruct as judge using our dataset, TrustJudge reduces\nScore-Comparison inconsistency by 8.43% (from 23.32% to 14.89%) and Pairwise\nTransitivity inconsistency by 10.82% (from 15.22% to 4.40%), while maintaining\nhigher evaluation accuracy. Our work provides the first systematic analysis of\nevaluation framework inconsistencies in LLM-as-a-judge paradigms, offering both\ntheoretical insights and practical solutions for reliable automated assessment.\nThe framework demonstrates consistent improvements across various model\narchitectures and scales, enabling more trustworthy LLM evaluation without\nrequiring additional training or human annotations. The codes can be found at\nhttps://github.com/TrustJudge/TrustJudge.",
+  "hf_url": "https://huggingface.co/papers/2509.21117",
+  "arxiv_url": "https://arxiv.org/abs/2509.21117",
+  "published_at": "2025-09-25T13:04:29.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/TrustJudge/TrustJudge",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLM-as-a-judge",
+    "Score-Comparison Inconsistency",
+    "Pairwise Transitivity Inconsistency",
+    "distribution-sensitive scoring",
+    "likelihood-aware aggregation",
+    "TrustJudge",
+    "Llama-3.1-70B-Instruct"
+  ],
+  "authors": [
+    "Yidong Wang",
+    "Yunze Song",
+    "Tingyuan Zhu",
+    "Xuanwang Zhang",
+    "Zhuohao Yu",
+    "Hao Chen",
+    "Chiyu Song",
+    "Qiufeng Wang",
+    "Cunxiang Wang",
+    "Zhen Wu",
+    "Xinyu Dai",
+    "Yue Zhang",
+    "Wei Ye",
+    "Shikun Zhang"
+  ]
+}

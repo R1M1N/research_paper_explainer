@@ -1,0 +1,26 @@
+{
+  "id": "2505.22645",
+  "title": "Characterizing Bias: Benchmarking Large Language Models in Simplified\n  versus Traditional Chinese",
+  "abstract": "While the capabilities of Large Language Models (LLMs) have been studied in\nboth Simplified and Traditional Chinese, it is yet unclear whether LLMs exhibit\ndifferential performance when prompted in these two variants of written\nChinese. This understanding is critical, as disparities in the quality of LLM\nresponses can perpetuate representational harms by ignoring the different\ncultural contexts underlying Simplified versus Traditional Chinese, and can\nexacerbate downstream harms in LLM-facilitated decision-making in domains such\nas education or hiring. To investigate potential LLM performance disparities,\nwe design two benchmark tasks that reflect real-world scenarios: regional term\nchoice (prompting the LLM to name a described item which is referred to\ndifferently in Mainland China and Taiwan), and regional name choice (prompting\nthe LLM to choose who to hire from a list of names in both Simplified and\nTraditional Chinese). For both tasks, we audit the performance of 11 leading\ncommercial LLM services and open-sourced models -- spanning those primarily\ntrained on English, Simplified Chinese, or Traditional Chinese. Our analyses\nindicate that biases in LLM responses are dependent on both the task and\nprompting language: while most LLMs disproportionately favored Simplified\nChinese responses in the regional term choice task, they surprisingly favored\nTraditional Chinese names in the regional name choice task. We find that these\ndisparities may arise from differences in training data representation, written\ncharacter preferences, and tokenization of Simplified and Traditional Chinese.\nThese findings highlight the need for further analysis of LLM biases; as such,\nwe provide an open-sourced benchmark dataset to foster reproducible evaluations\nof future LLM behavior across Chinese language variants\n(https://github.com/brucelyu17/SC-TC-Bench).",
+  "hf_url": "https://huggingface.co/papers/2505.22645",
+  "arxiv_url": "https://arxiv.org/abs/2505.22645",
+  "published_at": "2025-05-28T17:56:49.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/brucelyu17/SC-TC-Bench",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "LLM-facilitated decision-making",
+    "regional term choice",
+    "regional name choice",
+    "open-sourced benchmark dataset",
+    "SC-TC-Bench"
+  ],
+  "authors": [
+    "Hanjia Lyu",
+    "Jiebo Luo",
+    "Jian Kang",
+    "Allison Koenecke"
+  ]
+}

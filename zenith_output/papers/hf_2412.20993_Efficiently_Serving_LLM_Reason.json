@@ -1,0 +1,32 @@
+{
+  "id": "2412.20993",
+  "title": "Efficiently Serving LLM Reasoning Programs with Certaindex",
+  "abstract": "The rapid evolution of large language models (LLMs) has unlocked their\ncapabilities in advanced reasoning tasks like mathematical problem-solving,\ncode generation, and legal analysis. Central to this progress are\ninference-time reasoning algorithms, which refine outputs by exploring multiple\nsolution paths, at the cost of increasing compute demands and response\nlatencies. Existing serving systems fail to adapt to the scaling behaviors of\nthese algorithms or the varying difficulty of queries, leading to inefficient\nresource use and unmet latency targets.\n  We present Dynasor, a system that optimizes inference-time compute for LLM\nreasoning queries. Unlike traditional engines, Dynasor tracks and schedules\nrequests within reasoning queries and uses Certaindex, a proxy that measures\nstatistical reasoning progress based on model certainty, to guide compute\nallocation dynamically. Dynasor co-adapts scheduling with reasoning progress:\nit allocates more compute to hard queries, reduces compute for simpler ones,\nand terminates unpromising queries early, balancing accuracy, latency, and\ncost. On diverse datasets and algorithms, Dynasor reduces compute by up to 50%\nin batch processing and sustaining 3.3x higher query rates or 4.7x tighter\nlatency SLOs in online serving.",
+  "hf_url": "https://huggingface.co/papers/2412.20993",
+  "arxiv_url": "https://arxiv.org/abs/2412.20993",
+  "published_at": "2024-12-30T14:57:53.000Z",
+  "upvotes": 36,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "inference-time reasoning",
+    "Dynasor",
+    "Certaindex",
+    "compute allocation",
+    "query difficulty",
+    "reasoning progress",
+    "compute reduction",
+    "query rates",
+    "latency SLOs"
+  ],
+  "authors": [
+    "Yichao Fu",
+    "Junda Chen",
+    "Siqi Zhu",
+    "Zheyu Fu",
+    "Zhongdongming Dai",
+    "Aurick Qiao",
+    "Hao Zhang"
+  ]
+}

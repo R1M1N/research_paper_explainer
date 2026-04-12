@@ -1,0 +1,29 @@
+{
+  "id": "2510.14077",
+  "title": "ERGO: Entropy-guided Resetting for Generation Optimization in Multi-turn\n  Language Models",
+  "abstract": "Large Language Models (LLMs) suffer significant performance degradation in\nmulti-turn conversations when information is presented incrementally. Given\nthat multi-turn conversations characterize everyday interactions with LLMs,\nthis degradation poses a severe challenge to real world usability. We\nhypothesize that abrupt increases in model uncertainty signal misalignment in\nmulti-turn LLM interactions, and we exploit this insight to dynamically realign\nconversational context. We introduce ERGO (Entropy-guided Resetting for\nGeneration Optimization), which continuously quantifies internal uncertainty\nvia Shannon entropy over next token distributions and triggers adaptive prompt\nconsolidation when a sharp spike in entropy is detected. By treating\nuncertainty as a first class signal rather than a nuisance to eliminate, ERGO\nembraces variability in language and modeling, representing and responding to\nuncertainty. In multi-turn tasks with incrementally revealed instructions, ERGO\nyields a 56.6% average performance gain over standard baselines, increases\naptitude (peak performance capability) by 24.7%, and decreases unreliability\n(variability in performance) by 35.3%, demonstrating that uncertainty aware\ninterventions can improve both accuracy and reliability in conversational AI.",
+  "hf_url": "https://huggingface.co/papers/2510.14077",
+  "arxiv_url": "https://arxiv.org/abs/2510.14077",
+  "published_at": "2025-10-15T20:33:08.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/haziq-exe/ERGO",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "multi-turn conversations",
+    "model uncertainty",
+    "Shannon entropy",
+    "adaptive prompt consolidation",
+    "entropy-guided resetting",
+    "uncertainty-aware interventions"
+  ],
+  "authors": [
+    "Haziq Mohammad Khalid",
+    "Athikash Jeyaganthan",
+    "Timothy Do",
+    "Yicheng Fu",
+    "Sean O'Brien",
+    "Vasu Sharma",
+    "Kevin Zhu"
+  ]
+}

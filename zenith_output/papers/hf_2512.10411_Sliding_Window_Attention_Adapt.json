@@ -1,0 +1,28 @@
+{
+  "id": "2512.10411",
+  "title": "Sliding Window Attention Adaptation",
+  "abstract": "The self-attention mechanism in Transformer-based Large Language Models (LLMs) scales quadratically with input length, making long-context inference expensive. Sliding window attention (SWA) reduces this cost to linear complexity, but naively enabling complete SWA at inference-time for models pretrained with full attention (FA) causes severe long-context performance degradation due to training-inference mismatch. This makes us wonder: Can FA-pretrained LLMs be well adapted to SWA without pretraining? We investigate this by proposing Sliding Window Attention Adaptation (SWAA), a set of practical recipes that combine five methods for better adaptation: (1) applying SWA only during prefilling; (2) preserving \"sink\" tokens; (3) interleaving FA/SWA layers; (4) chain-of-thought (CoT); and (5) fine-tuning. Our experiments show that SWA adaptation is feasible while non-trivial: no single method suffices, yet specific synergistic combinations effectively recover the original long-context performance. We further analyze the performance-efficiency trade-offs of different SWAA configurations and provide recommended recipes for diverse scenarios. Our code is available at https://github.com/yuyijiong/sliding-window-attention-adaptation",
+  "hf_url": "https://huggingface.co/papers/2512.10411",
+  "arxiv_url": "https://arxiv.org/abs/2512.10411",
+  "published_at": "2025-12-11T08:21:24.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/yuyijiong/sliding-window-attention-adaptation",
+  "org": "OregonStateUniversity",
+  "tags": [
+    "self-attention mechanism",
+    "Transformer-based Large Language Models (LLMs)",
+    "sliding window attention (SWA)",
+    "full attention (FA)",
+    "Sliding Window Attention Adaptation (SWAA)",
+    "prefilling",
+    "sink tokens",
+    "chain-of-thought (CoT)"
+  ],
+  "authors": [
+    "Yijiong Yu",
+    "Jiale Liu",
+    "Qingyun Wu",
+    "Huazheng Wang",
+    "Ji Pei"
+  ]
+}

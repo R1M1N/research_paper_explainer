@@ -1,0 +1,28 @@
+{
+  "id": "2506.06905",
+  "title": "Meta-Adaptive Prompt Distillation for Few-Shot Visual Question Answering",
+  "abstract": "Large Multimodal Models (LMMs) often rely on in-context learning (ICL) to\nperform new tasks with minimal supervision. However, ICL performance,\nespecially in smaller LMMs, is inconsistent and does not always improve\nmonotonically with increasing examples. We hypothesize that this occurs due to\nthe LMM being overwhelmed by additional information present in the image\nembeddings, which is not required for the downstream task. To address this, we\npropose a meta-learning approach that provides an alternative for inducing\nfew-shot capabilities in LMMs, using a fixed set of soft prompts that are\ndistilled from task-relevant image features and can be adapted at test time\nusing a few examples. To facilitate this distillation, we introduce an\nattention-mapper module that can be easily integrated with the popular LLaVA\nv1.5 architecture and is jointly learned with soft prompts, enabling task\nadaptation in LMMs under low-data regimes with just a few gradient steps.\nEvaluation on the VL-ICL Bench shows that our method consistently outperforms\nICL and related prompt-tuning approaches, even under image perturbations,\nimproving task induction and reasoning across visual question answering tasks.",
+  "hf_url": "https://huggingface.co/papers/2506.06905",
+  "arxiv_url": "https://arxiv.org/abs/2506.06905",
+  "published_at": "2025-06-07T19:37:22.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/akashgupta97/MAPD",
+  "org": null,
+  "tags": [
+    "in-context learning",
+    "meta-learning",
+    "soft prompts",
+    "attention-mapper module",
+    "LLaVA",
+    "few-shot capabilities",
+    "task adaptation",
+    "low-data regimes",
+    "gradient steps",
+    "visual question answering"
+  ],
+  "authors": [
+    "Akash Gupta",
+    "Amos Storkey",
+    "Mirella Lapata"
+  ]
+}

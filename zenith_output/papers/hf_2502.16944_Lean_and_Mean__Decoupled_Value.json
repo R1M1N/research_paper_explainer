@@ -1,0 +1,35 @@
+{
+  "id": "2502.16944",
+  "title": "Lean and Mean: Decoupled Value Policy Optimization with Global Value\n  Guidance",
+  "abstract": "Proximal Policy Optimization (PPO)-based Reinforcement Learning from Human\nFeedback (RLHF) is essential for aligning large language models (LLMs) with\nhuman preferences. It requires joint training of an actor and critic with a\npretrained, fixed reward model for guidance. This approach increases\ncomputational complexity and instability due to actor-critic interdependence.\nAdditionally, PPO lacks access to true environment rewards in LLM tasks,\nlimiting its adaptability. Under such conditions, pretraining a value model or\na reward model becomes equivalent, as both provide fixed supervisory signals\nwithout new ground-truth feedback. To address these issues, we propose\nDecoupled Value Policy Optimization (DVPO), a lean framework that\nreplaces traditional reward modeling with a pretrained global value model\n(GVM). The GVM is conditioned on policy trajectories and predicts token-level\nreturn-to-go estimates. By decoupling value model from policy training (via\nfrozen GVM-driven RL objectives), DVPO eliminates actor-critic interdependence,\nreducing GPU memory usage by 40\\% and training time by 35\\% compared to\nconventional RLHF. Experiments across benchmarks show DVPO outperforms\nefficient RLHF methods (e.g., DPO) while matching state-of-the-art PPO in\nperformance.",
+  "hf_url": "https://huggingface.co/papers/2502.16944",
+  "arxiv_url": "https://arxiv.org/abs/2502.16944",
+  "published_at": "2025-02-24T08:11:33.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Proximal Policy Optimization",
+    "Reinforcement Learning from Human Feedback",
+    "large language models",
+    "actor-critic",
+    "pretraining",
+    "global value model",
+    "token-level",
+    "return-to-go",
+    "DVPO",
+    "decoupled value model",
+    "RLHF"
+  ],
+  "authors": [
+    "Chenghua Huang",
+    "Lu Wang",
+    "Fangkai Yang",
+    "Pu Zhao",
+    "Zhixu Li",
+    "Qingwei Lin",
+    "Dongmei Zhang",
+    "Saravan Rajmohan",
+    "Qi Zhang"
+  ]
+}

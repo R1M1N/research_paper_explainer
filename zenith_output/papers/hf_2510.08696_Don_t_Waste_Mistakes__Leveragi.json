@@ -1,0 +1,33 @@
+{
+  "id": "2510.08696",
+  "title": "Don't Waste Mistakes: Leveraging Negative RL-Groups via Confidence\n  Reweighting",
+  "abstract": "Reinforcement learning with verifiable rewards (RLVR) has become a standard\nrecipe for improving large language models (LLMs) on reasoning tasks, with\nGroup Relative Policy Optimization (GRPO) widely used in practice. Yet GRPO\nwastes substantial compute on negative groups: groups in which no sampled\nresponse is correct yield zero advantage and thus no gradient. We ask whether\nnegative groups can be leveraged without extra supervision. Starting from a\nmaximum-likelihood (MLE) objective in reward modeling, we show that the MLE\ngradient is equivalent to a policy gradient for a modified value function. This\nvalue function adds a confidence-weighted penalty on incorrect responses,\nimposing larger penalties on more confident mistakes. We refer to this as\nLikelihood Estimation with Negative Samples\n(LENS). LENS modifies GRPO to assign non-zero, confidence-dependent\nrewards to incorrect generations, making negative groups informative and\nconverting previously wasted samples into useful gradient updates. On the MATH\nbenchmark with Llama-3.1-8B and Qwen-2.5-3B, the proposed variant consistently\noutperforms GRPO baseline, with significant gains on harder items. These\nresults demonstrate a principled and practical way to \"rescue\" negative groups,\nimproving efficiency and performance in RLVR.",
+  "hf_url": "https://huggingface.co/papers/2510.08696",
+  "arxiv_url": "https://arxiv.org/abs/2510.08696",
+  "published_at": "2025-10-09T18:01:44.000Z",
+  "upvotes": 15,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement learning with verifiable rewards",
+    "RLVR",
+    "Group Relative Policy Optimization",
+    "GRPO",
+    "maximum-likelihood",
+    "MLE",
+    "policy gradient",
+    "value function",
+    "confidence-weighted penalty",
+    "LENS",
+    "MATH benchmark",
+    "Llama-3.1-8B",
+    "Qwen-2.5-3B"
+  ],
+  "authors": [
+    "Yunzhen Feng",
+    "Parag Jain",
+    "Anthony Hartshorn",
+    "Yaqi Duan",
+    "Julia Kempe"
+  ]
+}

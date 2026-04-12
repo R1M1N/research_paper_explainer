@@ -1,0 +1,43 @@
+{
+  "id": "2509.06923",
+  "title": "Staying in the Sweet Spot: Responsive Reasoning Evolution via\n  Capability-Adaptive Hint Scaffolding",
+  "abstract": "Reinforcement learning with verifiable rewards (RLVR) has achieved remarkable\nsuccess in enhancing the reasoning capabilities of large language models\n(LLMs). However, existing RLVR methods often suffer from exploration\ninefficiency due to mismatches between the training data's difficulty and the\nmodel's capability. LLMs fail to discover viable reasoning paths when problems\nare overly difficult, while learning little new capability when problems are\ntoo simple. In this work, we formalize the impact of problem difficulty by\nquantifying the relationship between loss descent speed and rollout accuracy.\nBuilding on this analysis, we propose SEELE, a novel supervision-aided RLVR\nframework that dynamically adjusts problem difficulty to stay within the\nhigh-efficiency region. SEELE augments each training sample by appending a hint\n(part of a full solution) after the original problem. Unlike previous\nhint-based approaches, SEELE deliberately and adaptively adjusts the hint\nlength for each problem to achieve an optimal difficulty. To determine the\noptimal hint length, SEELE employs a multi-round rollout sampling strategy. In\neach round, it fits an item response theory model to the accuracy-hint pairs\ncollected in preceding rounds to predict the required hint length for the next\nround. This instance-level, real-time difficulty adjustment aligns problem\ndifficulty with the evolving model capability, thereby improving exploration\nefficiency. Experimental results show that SEELE outperforms Group Relative\nPolicy Optimization (GRPO) and Supervised Fine-tuning (SFT) by +11.8 and +10.5\npoints, respectively, and surpasses the best previous supervision-aided\napproach by +3.6 points on average across six math reasoning benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2509.06923",
+  "arxiv_url": "https://arxiv.org/abs/2509.06923",
+  "published_at": "2025-09-08T17:36:21.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/ChillingDream/seele",
+  "org": null,
+  "tags": [
+    "reinforcement learning with verifiable rewards",
+    "RLVR",
+    "large language models",
+    "LLMs",
+    "exploration inefficiency",
+    "problem difficulty",
+    "loss descent speed",
+    "rollout accuracy",
+    "SEELE",
+    "supervision-aided RLVR",
+    "hint length",
+    "multi-round rollout sampling",
+    "item response theory model",
+    "Group Relative Policy Optimization",
+    "GRPO",
+    "Supervised Fine-tuning",
+    "SFT"
+  ],
+  "authors": [
+    "Ziheng Li",
+    "Zexu Sun",
+    "Jinman Zhao",
+    "Erxue Min",
+    "Yongcheng Zeng",
+    "Hui Wu",
+    "Hengyi Cai",
+    "Shuaiqiang Wang",
+    "Dawei Yin",
+    "Xu Chen",
+    "Zhi-Hong Deng"
+  ]
+}

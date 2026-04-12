@@ -1,0 +1,35 @@
+{
+  "id": "2504.21850",
+  "title": "COMPACT: COMPositional Atomic-to-Complex Visual Capability Tuning",
+  "abstract": "Multimodal Large Language Models (MLLMs) excel at simple vision-language\ntasks but struggle when faced with complex tasks that require multiple\ncapabilities, such as simultaneously recognizing objects, counting them, and\nunderstanding their spatial relationships. This might be partially the result\nof the fact that Visual Instruction Tuning (VIT), a critical training step for\nMLLMs, has traditionally focused on scaling data volume, but not the\ncompositional complexity of training examples. We propose COMPACT\n(COMPositional Atomic-to-complex visual Capability Tuning), which generates a\ntraining dataset explicitly controlling for the compositional complexity of the\ntraining examples. The data from COMPACT allows MLLMs to train on combinations\nof atomic capabilities to learn complex capabilities more efficiently. Across\nall benchmarks, COMPACT achieves comparable performance to the LLaVA-665k VIT\nwhile using less than 10% of its data budget, and even outperforms it on\nseveral, especially those involving complex multi-capability tasks. For\nexample, COMPACT achieves substantial 83.3% improvement on MMStar and 94.0%\nimprovement on MM-Vet compared to the full-scale VIT on particularly complex\nquestions that require four or more atomic capabilities. COMPACT offers a\nscalable, data-efficient, visual compositional tuning recipe to improve on\ncomplex visual-language tasks.",
+  "hf_url": "https://huggingface.co/papers/2504.21850",
+  "arxiv_url": "https://arxiv.org/abs/2504.21850",
+  "published_at": "2025-04-30T17:57:22.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/princetonvisualai/compact",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "MLLMs",
+    "simple vision-language tasks",
+    "complex tasks",
+    "object recognition",
+    "counting",
+    "spatial relationships",
+    "Visual Instruction Tuning",
+    "VIT",
+    "compositional complexity",
+    "atomic capabilities",
+    "complex capabilities",
+    "benchmarks",
+    "LLaVA-665k",
+    "MMStar",
+    "MM-Vet"
+  ],
+  "authors": [
+    "Xindi Wu",
+    "Hee Seung Hwang",
+    "Polina Kirichenko",
+    "Olga Russakovsky"
+  ]
+}

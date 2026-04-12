@@ -1,0 +1,26 @@
+{
+  "id": "2601.06993",
+  "title": "Can Textual Reasoning Improve the Performance of MLLMs on Fine-grained Visual Classification?",
+  "abstract": "Multi-modal large language models (MLLMs) exhibit strong general-purpose capabilities, yet still struggle on Fine-Grained Visual Classification (FGVC), a core perception task that requires subtle visual discrimination and is crucial for many real-world applications. A widely adopted strategy for boosting performance on challenging tasks such as math and coding is Chain-of-Thought (CoT) reasoning. However, several prior works have reported that CoT can actually harm performance on visual perception tasks. These studies, though, examine the issue from relatively narrow angles and leave open why CoT degrades perception-heavy performance. We systematically re-examine the role of CoT in FGVC through the lenses of zero-shot evaluation and multiple training paradigms. Across these settings, we uncover a central paradox: the degradation induced by CoT is largely driven by the reasoning length, in which longer textual reasoning consistently lowers classification accuracy. We term this phenomenon the ``Cost of Thinking''. Building on this finding, we make two key contributions: (1) \\alg, a simple and general plug-and-play normalization method for multi-reward optimization that balances heterogeneous reward signals, and (2) ReFine-RFT, a framework that combines ensemble rewards with \\alg to constrain reasoning length while providing dense accuracy-oriented feedback. Extensive experiments demonstrate the effectiveness of our findings and the proposed ReFine-RFT, achieving state-of-the-art performance across FGVC benchmarks. Code and models are available at https://github.com/jiezhu23/ReFine-RFT{Project Link}.",
+  "hf_url": "https://huggingface.co/papers/2601.06993",
+  "arxiv_url": "https://arxiv.org/abs/2601.06993",
+  "published_at": "2026-01-11T17:07:47.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/jiezhu23/ReFine-RFT",
+  "org": null,
+  "tags": [
+    "multi-modal large language models",
+    "fine-grained visual classification",
+    "chain-of-thought reasoning",
+    "zero-shot evaluation",
+    "multi-reward optimization",
+    "ensemble rewards",
+    "reasoning length",
+    "ReFine-RFT"
+  ],
+  "authors": [
+    "Jie Zhu",
+    "Yiyang Su",
+    "Xiaoming Liu"
+  ]
+}

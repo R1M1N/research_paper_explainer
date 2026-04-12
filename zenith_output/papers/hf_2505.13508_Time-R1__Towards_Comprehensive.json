@@ -1,0 +1,30 @@
+{
+  "id": "2505.13508",
+  "title": "Time-R1: Towards Comprehensive Temporal Reasoning in LLMs",
+  "abstract": "Large Language Models (LLMs) demonstrate impressive capabilities but lack\nrobust temporal intelligence, struggling to integrate reasoning about the past\nwith predictions and plausible generations of the future. Meanwhile, existing\nmethods typically target isolated temporal skills, such as question answering\nabout past events or basic forecasting, and exhibit poor generalization,\nparticularly when dealing with events beyond their knowledge cutoff or\nrequiring creative foresight. To address these limitations, we introduce\nTime-R1, the first framework to endow a moderate-sized (3B-parameter)\nLLM with comprehensive temporal abilities: understanding, prediction, and\ncreative generation. Our approach features a novel three-stage development\npath; the first two constitute a reinforcement learning (RL)\ncurriculum driven by a meticulously designed dynamic rule-based reward system.\nThis framework progressively builds (1) foundational temporal understanding and\nlogical event-time mappings from historical data, (2) future event prediction\nskills for events beyond its knowledge cutoff, and finally (3) enables\nremarkable generalization to creative future scenario generation without any\nfine-tuning. Strikingly, experiments demonstrate that Time-R1 outperforms\nmodels over 200 times larger, including the state-of-the-art 671B DeepSeek-R1,\non highly challenging future event prediction and creative scenario generation\nbenchmarks. This work provides strong evidence that thoughtfully engineered,\nprogressive RL fine-tuning allows smaller, efficient models to achieve superior\ntemporal performance, offering a practical and scalable path towards truly\ntime-aware AI. To foster further research, we also release Time-Bench,\na large-scale multi-task temporal reasoning dataset derived from 10 years of\nnews data, and our series of Time-R1 checkpoints.",
+  "hf_url": "https://huggingface.co/papers/2505.13508",
+  "arxiv_url": "https://arxiv.org/abs/2505.13508",
+  "published_at": "2025-05-16T13:46:28.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/ulab-uiuc/Time-R1",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "reinforcement learning",
+    "RL curriculum",
+    "rule-based reward system",
+    "temporal understanding",
+    "event-time mappings",
+    "future event prediction",
+    "creative scenario generation",
+    "Time-Bench",
+    "Time-R1 checkpoints"
+  ],
+  "authors": [
+    "Zijia Liu",
+    "Peixuan Han",
+    "Haofei Yu",
+    "Haoru Li",
+    "Jiaxuan You"
+  ]
+}

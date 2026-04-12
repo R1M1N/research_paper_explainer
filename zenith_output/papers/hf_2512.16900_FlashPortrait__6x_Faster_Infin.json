@@ -1,0 +1,35 @@
+{
+  "id": "2512.16900",
+  "title": "FlashPortrait: 6x Faster Infinite Portrait Animation with Adaptive Latent Prediction",
+  "abstract": "Current diffusion-based acceleration methods for long-portrait animation struggle to ensure identity (ID) consistency. This paper presents FlashPortrait, an end-to-end video diffusion transformer capable of synthesizing ID-preserving, infinite-length videos while achieving up to 6x acceleration in inference speed. In particular, FlashPortrait begins by computing the identity-agnostic facial expression features with an off-the-shelf extractor. It then introduces a Normalized Facial Expression Block to align facial features with diffusion latents by normalizing them with their respective means and variances, thereby improving identity stability in facial modeling. During inference, FlashPortrait adopts a dynamic sliding-window scheme with weighted blending in overlapping areas, ensuring smooth transitions and ID consistency in long animations. In each context window, based on the latent variation rate at particular timesteps and the derivative magnitude ratio among diffusion layers, FlashPortrait utilizes higher-order latent derivatives at the current timestep to directly predict latents at future timesteps, thereby skipping several denoising steps and achieving 6x speed acceleration. Experiments on benchmarks show the effectiveness of FlashPortrait both qualitatively and quantitatively.",
+  "hf_url": "https://huggingface.co/papers/2512.16900",
+  "arxiv_url": "https://arxiv.org/abs/2512.16900",
+  "published_at": "2025-12-18T18:56:05.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/Francis-Rings/FlashPortrait",
+  "org": "Fudan-University",
+  "tags": [
+    "video diffusion transformer",
+    "ID-preserving",
+    "infinite-length videos",
+    "identity-agnostic facial expression features",
+    "Normalized Facial Expression Block",
+    "diffusion latents",
+    "dynamic sliding-window scheme",
+    "weighted blending",
+    "latent variation rate",
+    "derivative magnitude ratio",
+    "higher-order latent derivatives"
+  ],
+  "authors": [
+    "Shuyuan Tu",
+    "Yueming Pan",
+    "Yinming Huang",
+    "Xintong Han",
+    "Zhen Xing",
+    "Qi Dai",
+    "Kai Qiu",
+    "Chong Luo",
+    "Zuxuan Wu"
+  ]
+}

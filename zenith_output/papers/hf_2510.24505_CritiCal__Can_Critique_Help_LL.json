@@ -1,0 +1,36 @@
+{
+  "id": "2510.24505",
+  "title": "CritiCal: Can Critique Help LLM Uncertainty or Confidence Calibration?",
+  "abstract": "Accurate confidence calibration in Large Language Models (LLMs) is critical\nfor safe use in high-stakes domains, where clear verbalized confidence enhances\nuser trust. Traditional methods that mimic reference confidence expressions\noften fail to capture the reasoning needed for accurate confidence assessment.\nWe propose natural language critiques as a solution, ideally suited for\nconfidence calibration, as precise gold confidence labels are hard to obtain\nand often require multiple generations. This paper studies how natural language\ncritiques can enhance verbalized confidence, addressing: (1) What to critique:\nuncertainty (question-focused) or confidence (answer-specific)? Analysis shows\nconfidence suits multiple-choice tasks, while uncertainty excels in open-ended\nscenarios. (2) How to critique: self-critique or critique calibration training?\nWe propose Self-Critique, enabling LLMs to critique and optimize their\nconfidence beyond mere accuracy, and CritiCal, a novel Critique Calibration\ntraining method that leverages natural language critiques to improve confidence\ncalibration, moving beyond direct numerical optimization. Experiments show that\nCritiCal significantly outperforms Self-Critique and other competitive\nbaselines, even surpassing its teacher model, GPT-4o, in complex reasoning\ntasks. CritiCal also shows robust generalization in out-of-distribution\nsettings, advancing LLM's reliability.",
+  "hf_url": "https://huggingface.co/papers/2510.24505",
+  "arxiv_url": "https://arxiv.org/abs/2510.24505",
+  "published_at": "2025-10-28T15:16:06.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/HKUST-KnowComp/CritiCal",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "confidence calibration",
+    "natural language critiques",
+    "self-critique",
+    "CritiCal",
+    "confidence assessment",
+    "uncertainty",
+    "multiple-choice tasks",
+    "open-ended scenarios",
+    "complex reasoning tasks",
+    "out-of-distribution settings"
+  ],
+  "authors": [
+    "Qing Zong",
+    "Jiayu Liu",
+    "Tianshi Zheng",
+    "Chunyang Li",
+    "Baixuan Xu",
+    "Haochen Shi",
+    "Weiqi Wang",
+    "Zhaowei Wang",
+    "Chunkit Chan",
+    "Yangqiu Song"
+  ]
+}

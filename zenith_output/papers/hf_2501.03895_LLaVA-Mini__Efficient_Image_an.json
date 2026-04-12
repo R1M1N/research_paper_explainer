@@ -1,0 +1,30 @@
+{
+  "id": "2501.03895",
+  "title": "LLaVA-Mini: Efficient Image and Video Large Multimodal Models with One\n  Vision Token",
+  "abstract": "The advent of real-time large multimodal models (LMMs) like GPT-4o has\nsparked considerable interest in efficient LMMs. LMM frameworks typically\nencode visual inputs into vision tokens (continuous representations) and\nintegrate them and textual instructions into the context of large language\nmodels (LLMs), where large-scale parameters and numerous context tokens\n(predominantly vision tokens) result in substantial computational overhead.\nPrevious efforts towards efficient LMMs always focus on replacing the LLM\nbackbone with smaller models, while neglecting the crucial issue of token\nquantity. In this paper, we introduce LLaVA-Mini, an efficient LMM with minimal\nvision tokens. To achieve a high compression ratio of vision tokens while\npreserving visual information, we first analyze how LMMs understand vision\ntokens and find that most vision tokens only play a crucial role in the early\nlayers of LLM backbone, where they mainly fuse visual information into text\ntokens. Building on this finding, LLaVA-Mini introduces modality pre-fusion to\nfuse visual information into text tokens in advance, thereby facilitating the\nextreme compression of vision tokens fed to LLM backbone into one token.\nLLaVA-Mini is a unified large multimodal model that can support the\nunderstanding of images, high-resolution images, and videos in an efficient\nmanner. Experiments across 11 image-based and 7 video-based benchmarks\ndemonstrate that LLaVA-Mini outperforms LLaVA-v1.5 with just 1 vision token\ninstead of 576. Efficiency analyses reveal that LLaVA-Mini can reduce FLOPs by\n77%, deliver low-latency responses within 40 milliseconds, and process over\n10,000 frames of video on the GPU hardware with 24GB of memory.",
+  "hf_url": "https://huggingface.co/papers/2501.03895",
+  "arxiv_url": "https://arxiv.org/abs/2501.03895",
+  "published_at": "2025-01-07T16:03:14.000Z",
+  "upvotes": 52,
+  "github_url": "https://github.com/ictnlp/llava-mini",
+  "org": null,
+  "tags": [
+    "real-time large multimodal models",
+    "LMMs",
+    "GPT-4o",
+    "vision tokens",
+    "text tokens",
+    "large language models",
+    "LLM",
+    "token quantity",
+    "modality pre-fusion",
+    "FLOPs",
+    "low-latency responses"
+  ],
+  "authors": [
+    "Shaolei Zhang",
+    "Qingkai Fang",
+    "Zhe Yang",
+    "Yang Feng"
+  ]
+}

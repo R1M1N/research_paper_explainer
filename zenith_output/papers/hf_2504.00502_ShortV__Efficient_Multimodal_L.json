@@ -1,0 +1,30 @@
+{
+  "id": "2504.00502",
+  "title": "ShortV: Efficient Multimodal Large Language Models by Freezing Visual\n  Tokens in Ineffective Layers",
+  "abstract": "Multimodal Large Language Models (MLLMs) suffer from high computational costs\ndue to their massive size and the large number of visual tokens. In this paper,\nwe investigate layer-wise redundancy in MLLMs by introducing a novel metric,\nLayer Contribution (LC), which quantifies the impact of a layer's\ntransformations on visual and text tokens, respectively. The calculation of LC\ninvolves measuring the divergence in model output that results from removing\nthe layer's transformations on the specified tokens. Our pilot experiment\nreveals that many layers of MLLMs exhibit minimal contribution during the\nprocessing of visual tokens. Motivated by this observation, we propose ShortV,\na training-free method that leverages LC to identify ineffective layers, and\nfreezes visual token updates in these layers. Experiments show that ShortV can\nfreeze visual token in approximately 60\\% of the MLLM layers, thereby\ndramatically reducing computational costs related to updating visual tokens.\nFor example, it achieves a 50\\% reduction in FLOPs on LLaVA-NeXT-13B while\nmaintaining superior performance. The code will be publicly available at\nhttps://github.com/icip-cas/ShortV",
+  "hf_url": "https://huggingface.co/papers/2504.00502",
+  "arxiv_url": "https://arxiv.org/abs/2504.00502",
+  "published_at": "2025-04-01T07:47:55.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/icip-cas/ShortV",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models (MLLMs)",
+    "Layer Contribution (LC)",
+    "visual tokens",
+    "text tokens",
+    "layer-wise redundancy",
+    "FLOPs"
+  ],
+  "authors": [
+    "Qianhao Yuan",
+    "Qingyu Zhang",
+    "Yanjiang Liu",
+    "Jiawei Chen",
+    "Yaojie Lu",
+    "Hongyu Lin",
+    "Jia Zheng",
+    "Xianpei Han",
+    "Le Sun"
+  ]
+}

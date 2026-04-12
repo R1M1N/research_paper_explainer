@@ -1,0 +1,34 @@
+{
+  "id": "2503.10635",
+  "title": "A Frustratingly Simple Yet Highly Effective Attack Baseline: Over 90%\n  Success Rate Against the Strong Black-box Models of GPT-4.5/4o/o1",
+  "abstract": "Despite promising performance on open-source large vision-language models\n(LVLMs), transfer-based targeted attacks often fail against black-box\ncommercial LVLMs. Analyzing failed adversarial perturbations reveals that the\nlearned perturbations typically originate from a uniform distribution and lack\nclear semantic details, resulting in unintended responses. This critical\nabsence of semantic information leads commercial LVLMs to either ignore the\nperturbation entirely or misinterpret its embedded semantics, thereby causing\nthe attack to fail. To overcome these issues, we notice that identifying core\nsemantic objects is a key objective for models trained with various datasets\nand methodologies. This insight motivates our approach that refines semantic\nclarity by encoding explicit semantic details within local regions, thus\nensuring interoperability and capturing finer-grained features, and by\nconcentrating modifications on semantically rich areas rather than applying\nthem uniformly. To achieve this, we propose a simple yet highly effective\nsolution: at each optimization step, the adversarial image is cropped randomly\nby a controlled aspect ratio and scale, resized, and then aligned with the\ntarget image in the embedding space. Experimental results confirm our\nhypothesis. Our adversarial examples crafted with local-aggregated\nperturbations focused on crucial regions exhibit surprisingly good\ntransferability to commercial LVLMs, including GPT-4.5, GPT-4o,\nGemini-2.0-flash, Claude-3.5-sonnet, Claude-3.7-sonnet, and even reasoning\nmodels like o1, Claude-3.7-thinking and Gemini-2.0-flash-thinking. Our approach\nachieves success rates exceeding 90% on GPT-4.5, 4o, and o1, significantly\noutperforming all prior state-of-the-art attack methods. Our optimized\nadversarial examples under different configurations and training code are\navailable at https://github.com/VILA-Lab/M-Attack.",
+  "hf_url": "https://huggingface.co/papers/2503.10635",
+  "arxiv_url": "https://arxiv.org/abs/2503.10635",
+  "published_at": "2025-03-13T17:59:55.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/vila-lab/m-attack",
+  "org": null,
+  "tags": [
+    "adversarial perturbations",
+    "semantic information",
+    "embedding space",
+    "local-aggregated perturbations",
+    "vision-language large models",
+    "GPT-4.5",
+    "GPT-4o",
+    "Gemini-2.0-flash",
+    "Claude-3.5-sonnet",
+    "Claude-3.7-sonnet",
+    "reasoning models",
+    "o1",
+    "Claude-3.7-thinking",
+    "Gemini-2.0-flash-thinking"
+  ],
+  "authors": [
+    "Zhaoyi Li",
+    "Xiaohan Zhao",
+    "Dong-Dong Wu",
+    "Jiacheng Cui",
+    "Zhiqiang Shen"
+  ]
+}

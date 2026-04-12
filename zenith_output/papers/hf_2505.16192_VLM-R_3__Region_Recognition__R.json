@@ -1,0 +1,29 @@
+{
+  "id": "2505.16192",
+  "title": "VLM-R^3: Region Recognition, Reasoning, and Refinement for Enhanced\n  Multimodal Chain-of-Thought",
+  "abstract": "Recently, reasoning-based MLLMs have achieved a degree of success in\ngenerating long-form textual reasoning chains. However, they still struggle\nwith complex tasks that necessitate dynamic and iterative focusing on and\nrevisiting of visual regions to achieve precise grounding of textual reasoning\nin visual evidence. We introduce VLM-R^3 (Visual\nLanguage Model with Region Recognition and\nReasoning), a framework that equips an MLLM with the ability to (i)\ndecide when additional visual evidence is needed, (ii) determine\nwhere to ground within the image, and (iii) seamlessly weave the\nrelevant sub-image content back into an interleaved chain-of-thought. The core\nof our method is Region-Conditioned Reinforcement Policy Optimization\n(R-GRPO), a training paradigm that rewards the model for selecting informative\nregions, formulating appropriate transformations (e.g.\\ crop, zoom), and\nintegrating the resulting visual context into subsequent reasoning steps. To\nbootstrap this policy, we compile a modest but carefully curated Visuo-Lingual\nInterleaved Rationale (VLIR) corpus that provides step-level supervision on\nregion selection and textual justification. Extensive experiments on MathVista,\nScienceQA, and other benchmarks show that VLM-R^3 sets a new state of the art\nin zero-shot and few-shot settings, with the largest gains appearing on\nquestions demanding subtle spatial reasoning or fine-grained visual cue\nextraction.",
+  "hf_url": "https://huggingface.co/papers/2505.16192",
+  "arxiv_url": "https://arxiv.org/abs/2505.16192",
+  "published_at": "2025-05-22T03:50:13.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "VLM-R3",
+    "Region-Conditioned Reinforcement Policy Optimization (R-GRPO)",
+    "Visuo-Lingual Interleaved Rationale (VLIR) corpus",
+    "MathVista",
+    "ScienceQA"
+  ],
+  "authors": [
+    "Chaoya Jiang",
+    "Yongrui Heng",
+    "Wei Ye",
+    "Han Yang",
+    "Haiyang Xu",
+    "Ming Yan",
+    "Ji Zhang",
+    "Fei Huang",
+    "Shikun Zhang"
+  ]
+}

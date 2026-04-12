@@ -1,0 +1,26 @@
+{
+  "id": "2502.15082",
+  "title": "UPCORE: Utility-Preserving Coreset Selection for Balanced Unlearning",
+  "abstract": "User specifications or legal frameworks often require information to be\nremoved from pretrained models, including large language models (LLMs). This\nrequires deleting or \"forgetting\" a set of data points from an already-trained\nmodel, which typically degrades its performance on other data points. Thus, a\nbalance must be struck between removing information and keeping the model's\nother abilities intact, with a failure to balance this trade-off leading to\npoor deletion or an unusable model. To this end, we propose UPCORE\n(Utility-Preserving Coreset Selection), a method-agnostic data selection\nframework for mitigating collateral damage during unlearning. Finding that the\nmodel damage is correlated with the variance of the model's representations on\nthe forget set, we selectively prune the forget set to remove outliers, thereby\nminimizing model degradation after unlearning. We evaluate UPCORE across three\nstandard unlearning methods consistently achieving a superior balance between\nthe competing objectives of deletion efficacy and model preservation. To better\nevaluate this trade-off, we introduce a new metric, measuring the\narea-under-the-curve (AUC) across standard metrics. We find that UPCORE\nimproves both standard metrics and AUC, benefitting from positive transfer\nbetween the coreset and pruned points while reducing negative transfer from the\nforget set to points outside of it.",
+  "hf_url": "https://huggingface.co/papers/2502.15082",
+  "arxiv_url": "https://arxiv.org/abs/2502.15082",
+  "published_at": "2025-02-20T22:51:10.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/vaidehi99/upcore",
+  "org": null,
+  "tags": [
+    "unlearning",
+    "pretrained models",
+    "LLMs",
+    "UPCORE",
+    "coreset selection",
+    "model degradation",
+    "variance",
+    "AUC"
+  ],
+  "authors": [
+    "Vaidehi Patil",
+    "Elias Stengel-Eskin",
+    "Mohit Bansal"
+  ]
+}

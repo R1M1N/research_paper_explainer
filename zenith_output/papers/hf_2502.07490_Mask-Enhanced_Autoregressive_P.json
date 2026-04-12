@@ -1,0 +1,34 @@
+{
+  "id": "2502.07490",
+  "title": "Mask-Enhanced Autoregressive Prediction: Pay Less Attention to Learn\n  More",
+  "abstract": "Large Language Models (LLMs) are discovered to suffer from accurately\nretrieving key information. To address this, we propose Mask-Enhanced\nAutoregressive Prediction (MEAP), a simple yet effective training paradigm that\nseamlessly integrates Masked Language Modeling (MLM) into Next-Token Prediction\n(NTP) to enhance the latter's in-context retrieval capabilities. Specifically,\nMEAP first randomly masks a small fraction of input tokens and then directly\nperforms the standard next-token prediction autoregressive using a decoder-only\nTransformer. MEAP eliminates the need for bidirectional attention or\nencoder-decoder architectures for MLM, incurring no additional computational\noverhead during pre-training or inference. Intensive experiments demonstrate\nthat MEAP substantially outperforms NTP on key information retrieval and\nlong-context reasoning tasks, while performing on par or better on commonsense\nreasoning tasks. The benefits of MEAP also extend to supervised fine-tuning,\nwhere it shows remarkable advantages in lost-in-the-middle scenarios,\noutperforming NTP by 11.77 percentage points. Our analysis indicates that\nMEAP's effectiveness arises from its ability to promote more distinguishable\nattention scores by concentrating on a reduced set of non-masked tokens. This\nmechanism improves the model's focus on task-relevant signals while mitigating\nthe influence of peripheral context. These findings position MEAP as a\npromising training paradigm for large language models.",
+  "hf_url": "https://huggingface.co/papers/2502.07490",
+  "arxiv_url": "https://arxiv.org/abs/2502.07490",
+  "published_at": "2025-02-11T11:49:03.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/scitix/MEAP",
+  "org": null,
+  "tags": [
+    "Mask-Enhanced Autoregressive Prediction",
+    "Masked Language Modeling",
+    "Next-Token Prediction",
+    "decoder-only Transformer",
+    "bidirectional attention",
+    "encoder-decoder architectures",
+    "key information retrieval",
+    "long-context reasoning",
+    "commonsense reasoning",
+    "supervised fine-tuning",
+    "lost-in-the-middle scenarios",
+    "attention scores"
+  ],
+  "authors": [
+    "Xialie Zhuang",
+    "Zhikai Jia",
+    "Jianjin Li",
+    "Zhenyu Zhang",
+    "Li Shen",
+    "Zheng Cao",
+    "Shiwei Liu"
+  ]
+}

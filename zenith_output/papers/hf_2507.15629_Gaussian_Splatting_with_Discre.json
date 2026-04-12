@@ -1,0 +1,27 @@
+{
+  "id": "2507.15629",
+  "title": "Gaussian Splatting with Discretized SDF for Relightable Assets",
+  "abstract": "3D Gaussian splatting (3DGS) has shown its detailed expressive ability and\nhighly efficient rendering speed in the novel view synthesis (NVS) task. The\napplication to inverse rendering still faces several challenges, as the\ndiscrete nature of Gaussian primitives makes it difficult to apply geometry\nconstraints. Recent works introduce the signed distance field (SDF) as an extra\ncontinuous representation to regularize the geometry defined by Gaussian\nprimitives. It improves the decomposition quality, at the cost of increasing\nmemory usage and complicating training. Unlike these works, we introduce a\ndiscretized SDF to represent the continuous SDF in a discrete manner by\nencoding it within each Gaussian using a sampled value. This approach allows us\nto link the SDF with the Gaussian opacity through an SDF-to-opacity\ntransformation, enabling rendering the SDF via splatting and avoiding the\ncomputational cost of ray marching.The key challenge is to regularize the\ndiscrete samples to be consistent with the underlying SDF, as the discrete\nrepresentation can hardly apply the gradient-based constraints (\\eg Eikonal\nloss). For this, we project Gaussians onto the zero-level set of SDF and\nenforce alignment with the surface from splatting, namely a projection-based\nconsistency loss. Thanks to the discretized SDF, our method achieves higher\nrelighting quality, while requiring no extra memory beyond GS and avoiding\ncomplex manually designed optimization. The experiments reveal that our method\noutperforms existing Gaussian-based inverse rendering methods. Our code is\navailable at https://github.com/NK-CS-ZZL/DiscretizedSDF.",
+  "hf_url": "https://huggingface.co/papers/2507.15629",
+  "arxiv_url": "https://arxiv.org/abs/2507.15629",
+  "published_at": "2025-07-21T13:52:33.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/NK-CS-ZZL/DiscretizedSDF",
+  "org": null,
+  "tags": [
+    "Gaussian splatting",
+    "novel view synthesis",
+    "inverse rendering",
+    "signed distance field",
+    "SDF",
+    "Gaussian primitives",
+    "geometry constraints",
+    "Eikonal loss",
+    "projection-based consistency loss"
+  ],
+  "authors": [
+    "Zuo-Liang Zhu",
+    "Jian Yang",
+    "Beibei Wang"
+  ]
+}

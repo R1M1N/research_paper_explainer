@@ -1,0 +1,27 @@
+{
+  "id": "2502.06155",
+  "title": "Efficient-vDiT: Efficient Video Diffusion Transformers With Attention\n  Tile",
+  "abstract": "Despite the promise of synthesizing high-fidelity videos, Diffusion\nTransformers (DiTs) with 3D full attention suffer from expensive inference due\nto the complexity of attention computation and numerous sampling steps. For\nexample, the popular Open-Sora-Plan model consumes more than 9 minutes for\ngenerating a single video of 29 frames. This paper addresses the inefficiency\nissue from two aspects: 1) Prune the 3D full attention based on the redundancy\nwithin video data; We identify a prevalent tile-style repetitive pattern in the\n3D attention maps for video data, and advocate a new family of sparse 3D\nattention that holds a linear complexity w.r.t. the number of video frames. 2)\nShorten the sampling process by adopting existing multi-step consistency\ndistillation; We split the entire sampling trajectory into several segments and\nperform consistency distillation within each one to activate few-step\ngeneration capacities. We further devise a three-stage training pipeline to\nconjoin the low-complexity attention and few-step generation capacities.\nNotably, with 0.1% pretraining data, we turn the Open-Sora-Plan-1.2 model into\nan efficient one that is 7.4x -7.8x faster for 29 and 93 frames 720p video\ngeneration with a marginal performance trade-off in VBench. In addition, we\ndemonstrate that our approach is amenable to distributed inference, achieving\nan additional 3.91x speedup when running on 4 GPUs with sequence parallelism.",
+  "hf_url": "https://huggingface.co/papers/2502.06155",
+  "arxiv_url": "https://arxiv.org/abs/2502.06155",
+  "published_at": "2025-02-10T05:00:56.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Diffusion Transformers",
+    "3D full attention",
+    "sparse 3D attention",
+    "multi-step consistency distillation",
+    "sequence parallelism"
+  ],
+  "authors": [
+    "Hangliang Ding",
+    "Dacheng Li",
+    "Runlong Su",
+    "Peiyuan Zhang",
+    "Zhijie Deng",
+    "Ion Stoica",
+    "Hao Zhang"
+  ]
+}

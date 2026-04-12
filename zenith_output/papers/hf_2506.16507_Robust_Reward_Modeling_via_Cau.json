@@ -1,0 +1,39 @@
+{
+  "id": "2506.16507",
+  "title": "Robust Reward Modeling via Causal Rubrics",
+  "abstract": "Reward models (RMs) are fundamental to aligning Large Language Models (LLMs)\nvia human feedback, yet they often suffer from reward hacking. They tend to\nlatch on to superficial or spurious attributes, such as response length or\nformatting, mistaking these cues learned from correlations in training data for\nthe true causal drivers of quality (e.g., factuality, relevance). This occurs\nbecause standard training objectives struggle to disentangle these factors,\nleading to brittle RMs and misaligned policies. We introduce Crome (Causally\nRobust Reward Modeling), a novel framework grounded in an explicit causal model\ndesigned to mitigate reward hacking. Crome employs the following synthetic\ntargeted augmentations during training: (1) Causal Augmentations, which are\npairs that differ along specific causal attributes, to enforce sensitivity\nalong each causal attribute individually, and (2) Neutral Augmentations, which\nare tie-label pairs varying primarily in spurious attributes, to enforce\ninvariance along spurious attributes. Notably, our augmentations are produced\nwithout any knowledge of spurious factors, via answer interventions only along\ncausal rubrics, that are identified by querying an oracle LLM. Empirically,\nCrome significantly outperforms standard baselines on RewardBench, improving\naverage accuracy by up to 5.4% and achieving gains of up to 13.2% and 7.2% in\nspecific categories. The robustness of Crome is further testified by the\nconsistent gains obtained in a Best-of-N inference setting across increasing N,\nacross various benchmarks, including the popular RewardBench (covering chat,\nchat-hard, safety, and reasoning tasks), the safety-focused WildGuardTest, and\nthe reasoning-specific GSM8k.",
+  "hf_url": "https://huggingface.co/papers/2506.16507",
+  "arxiv_url": "https://arxiv.org/abs/2506.16507",
+  "published_at": "2025-06-19T17:59:47.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reward models",
+    "Large Language Models",
+    "reward hacking",
+    "causal model",
+    "causal augmentations",
+    "neutral augmentations",
+    "answer interventions",
+    "oracle LLM",
+    "RewardBench",
+    "WildGuardTest",
+    "GSM8k",
+    "Best-of-N inference"
+  ],
+  "authors": [
+    "Pragya Srivastava",
+    "Harman Singh",
+    "Rahul Madhavan",
+    "Gandharv Patil",
+    "Sravanti Addepalli",
+    "Arun Suggala",
+    "Rengarajan Aravamudhan",
+    "Soumya Sharma",
+    "Anirban Laha",
+    "Aravindan Raghuveer",
+    "Karthikeyan Shanmugam",
+    "Doina Precup"
+  ]
+}

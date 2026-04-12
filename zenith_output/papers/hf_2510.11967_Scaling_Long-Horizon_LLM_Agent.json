@@ -1,0 +1,31 @@
+{
+  "id": "2510.11967",
+  "title": "Scaling Long-Horizon LLM Agent via Context-Folding",
+  "abstract": "Large language model (LLM) agents are fundamentally constrained by context\nlength on long-horizon tasks. We introduce Context-Folding, a framework that\nempowers agents to actively manage their working context. An agent can\nprocedurally branch into a sub-trajectory to handle a subtask and then fold it\nupon completion, collapsing the intermediate steps while retaining a concise\nsummary of the outcome. To make this behavior learnable, we develop an\nend-to-end reinforcement learning framework FoldGRPO with specific process\nrewards to encourage effective task decomposition and context management. On\ncomplex long-horizon tasks (Deep Research and SWE), our folding agent matches\nor outperforms the ReAct baselines while using an active context 10times\nsmaller and significantly outperforms models that rely on summarization-based\ncontext management.",
+  "hf_url": "https://huggingface.co/papers/2510.11967",
+  "arxiv_url": "https://arxiv.org/abs/2510.11967",
+  "published_at": "2025-10-13T22:00:58.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/sunnweiwei/FoldAgent",
+  "org": "ByteDance-Seed",
+  "tags": [
+    "Context-Folding",
+    "reinforcement learning",
+    "FoldGRPO",
+    "task decomposition",
+    "context management",
+    "Deep Research",
+    "SWE",
+    "ReAct baselines",
+    "summarization-based context management"
+  ],
+  "authors": [
+    "Weiwei Sun",
+    "Miao Lu",
+    "Zhan Ling",
+    "Kang Liu",
+    "Xuesong Yao",
+    "Yiming Yang",
+    "Jiecao Chen"
+  ]
+}

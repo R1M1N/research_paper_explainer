@@ -1,0 +1,28 @@
+{
+  "id": "2505.18545",
+  "title": "B-score: Detecting biases in large language models using response\n  history",
+  "abstract": "Large language models (LLMs) often exhibit strong biases, e.g, against women\nor in favor of the number 7. We investigate whether LLMs would be able to\noutput less biased answers when allowed to observe their prior answers to the\nsame question in a multi-turn conversation. To understand which types of\nquestions invite more biased answers, we test LLMs on our proposed set of\nquestions that span 9 topics and belong to three types: (1) Subjective; (2)\nRandom; and (3) Objective. Interestingly, LLMs are able to \"de-bias\" themselves\nin a multi-turn conversation in response to questions that seek an Random,\nunbiased answer. Furthermore, we propose B-score, a novel metric that is\neffective in detecting biases to Subjective, Random, Easy, and Hard questions.\nOn MMLU, HLE, and CSQA, leveraging B-score substantially improves the\nverification accuracy of LLM answers (i.e, accepting LLM correct answers and\nrejecting incorrect ones) compared to using verbalized confidence scores or the\nfrequency of single-turn answers alone. Code and data are available at:\nhttps://b-score.github.io.",
+  "hf_url": "https://huggingface.co/papers/2505.18545",
+  "arxiv_url": "https://arxiv.org/abs/2505.18545",
+  "published_at": "2025-05-24T06:23:52.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/anvo25/b-score",
+  "org": null,
+  "tags": [
+    "large language models",
+    "biases",
+    "multi-turn conversation",
+    "B-score",
+    "MMLU",
+    "HLE",
+    "CSQA",
+    "verification accuracy",
+    "verbalized confidence scores"
+  ],
+  "authors": [
+    "An Vo",
+    "Mohammad Reza Taesiri",
+    "Daeyoung Kim",
+    "Anh Totti Nguyen"
+  ]
+}

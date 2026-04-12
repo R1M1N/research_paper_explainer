@@ -1,0 +1,25 @@
+{
+  "id": "2509.23115",
+  "title": "RHYTHM: Reasoning with Hierarchical Temporal Tokenization for Human\n  Mobility",
+  "abstract": "Predicting human mobility is inherently challenging due to complex long-range\ndependencies and multi-scale periodic behaviors. To address this, we introduce\nRHYTHM (Reasoning with Hierarchical Temporal Tokenization for Human Mobility),\na unified framework that leverages large language models (LLMs) as\ngeneral-purpose spatio-temporal predictors and trajectory reasoners.\nMethodologically, RHYTHM employs temporal tokenization to partition each\ntrajectory into daily segments and encode them as discrete tokens with\nhierarchical attention that captures both daily and weekly dependencies,\nthereby significantly reducing the sequence length while preserving cyclical\ninformation. Additionally, we enrich token representations by adding\npre-computed prompt embeddings for trajectory segments and prediction targets\nvia a frozen LLM, and feeding these combined embeddings back into the LLM\nbackbone to capture complex interdependencies. Computationally, RHYTHM freezes\nthe pretrained LLM's backbone to reduce attention complexity and memory cost.\nWe evaluate our model against state-of-the-art methods using three real-world\ndatasets. Notably, RHYTHM achieves a 2.4% improvement in overall accuracy, a\n5.0% increase on weekends, and a 24.6% reduction in training time. Code is\npublicly available at https://github.com/he-h/rhythm.",
+  "hf_url": "https://huggingface.co/papers/2509.23115",
+  "arxiv_url": "https://arxiv.org/abs/2509.23115",
+  "published_at": "2025-09-27T04:55:56.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/he-h/rhythm",
+  "org": "northwestern-university",
+  "tags": [
+    "temporal tokenization",
+    "hierarchical attention",
+    "pre-computed prompt embeddings",
+    "frozen LLM",
+    "spatio-temporal predictors",
+    "trajectory reasoners"
+  ],
+  "authors": [
+    "Haoyu He",
+    "Haozheng Luo",
+    "Yan Chen",
+    "Qi R. Wang"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2508.04440",
+  "title": "StepFun-Formalizer: Unlocking the Autoformalization Potential of LLMs\n  through Knowledge-Reasoning Fusion",
+  "abstract": "Autoformalization aims to translate natural-language mathematical statements\ninto a formal language. While LLMs have accelerated progress in this area,\nexisting methods still suffer from low accuracy. We identify two key abilities\nfor effective autoformalization: comprehensive mastery of formal-language\ndomain knowledge, and reasoning capability of natural language problem\nunderstanding and informal-formal alignment. Without the former, a model cannot\nidentify the correct formal objects; without the latter, it struggles to\ninterpret real-world contexts and map them precisely into formal expressions.\nTo address these gaps, we introduce ThinkingF, a data synthesis and training\npipeline that improves both abilities. First, we construct two datasets: one by\ndistilling and selecting large-scale examples rich in formal knowledge, and\nanother by generating informal-to-formal reasoning trajectories guided by\nexpert-designed templates. We then apply SFT and RLVR with these datasets to\nfurther fuse and refine the two abilities. The resulting 7B and 32B models\nexhibit both comprehensive formal knowledge and strong informal-to-formal\nreasoning. Notably, StepFun-Formalizer-32B achieves SOTA BEq@1 scores of 40.5%\non FormalMATH-Lite and 26.7% on ProverBench, surpassing all prior\ngeneral-purpose and specialized models.",
+  "hf_url": "https://huggingface.co/papers/2508.04440",
+  "arxiv_url": "https://arxiv.org/abs/2508.04440",
+  "published_at": "2025-08-06T13:28:22.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/stepfun-ai/StepFun-Formalizer",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "autoformalization",
+    "formal-language domain knowledge",
+    "natural language problem understanding",
+    "informal-formal alignment",
+    "data synthesis",
+    "training pipeline",
+    "SFT",
+    "RLVR",
+    "FormalMATH-Lite",
+    "ProverBench",
+    "StepFun-Formalizer"
+  ],
+  "authors": [
+    "Yutong Wu",
+    "Di Huang",
+    "Ruosi Wan",
+    "Yue Peng",
+    "Shijie Shang",
+    "Chenrui Cao",
+    "Lei Qi",
+    "Rui Zhang",
+    "Zidong Du",
+    "Jie Yan",
+    "Xing Hu"
+  ]
+}

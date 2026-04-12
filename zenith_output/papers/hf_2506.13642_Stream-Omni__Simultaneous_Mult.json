@@ -1,0 +1,31 @@
+{
+  "id": "2506.13642",
+  "title": "Stream-Omni: Simultaneous Multimodal Interactions with Large\n  Language-Vision-Speech Model",
+  "abstract": "The emergence of GPT-4o-like large multimodal models (LMMs) has raised the\nexploration of integrating text, vision, and speech modalities to support more\nflexible multimodal interaction. Existing LMMs typically concatenate\nrepresentation of modalities along the sequence dimension and feed them into a\nlarge language model (LLM) backbone. While sequence-dimension concatenation is\nstraightforward for modality integration, it often relies heavily on\nlarge-scale data to learn modality alignments. In this paper, we aim to model\nthe relationships between modalities more purposefully, thereby achieving more\nefficient and flexible modality alignments. To this end, we propose\nStream-Omni, a large language-vision-speech model with efficient modality\nalignments, which can simultaneously support interactions under various\nmodality combinations. Stream-Omni employs LLM as the backbone and aligns the\nvision and speech to the text based on their relationships. For vision that is\nsemantically complementary to text, Stream-Omni uses sequence-dimension\nconcatenation to achieve vision-text alignment. For speech that is semantically\nconsistent with text, Stream-Omni introduces a CTC-based layer-dimension\nmapping to achieve speech-text alignment. In this way, Stream-Omni can achieve\nmodality alignments with less data (especially speech), enabling the transfer\nof text capabilities to other modalities. Experiments on various benchmarks\ndemonstrate that Stream-Omni achieves strong performance on visual\nunderstanding, speech interaction, and vision-grounded speech interaction\ntasks. Owing to the layer-dimensional mapping, Stream-Omni can simultaneously\nprovide intermediate text outputs (such as ASR transcriptions and model\nresponses) during speech interaction, offering users a comprehensive multimodal\nexperience.",
+  "hf_url": "https://huggingface.co/papers/2506.13642",
+  "arxiv_url": "https://arxiv.org/abs/2506.13642",
+  "published_at": "2025-06-16T16:06:45.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/ictnlp/Stream-Omni",
+  "org": null,
+  "tags": [
+    "GPT-4o-like",
+    "large multimodal models",
+    "LLM backbone",
+    "modality alignments",
+    "sequence-dimension concatenation",
+    "CTC-based layer-dimension mapping",
+    "visual understanding",
+    "speech interaction",
+    "vision-grounded speech interaction",
+    "ASR transcriptions",
+    "model responses"
+  ],
+  "authors": [
+    "Shaolei Zhang",
+    "Shoutao Guo",
+    "Qingkai Fang",
+    "Yan Zhou",
+    "Yang Feng"
+  ]
+}

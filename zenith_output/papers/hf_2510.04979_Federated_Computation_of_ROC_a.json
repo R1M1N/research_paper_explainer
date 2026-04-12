@@ -1,0 +1,24 @@
+{
+  "id": "2510.04979",
+  "title": "Federated Computation of ROC and PR Curves",
+  "abstract": "Receiver Operating Characteristic (ROC) and Precision-Recall (PR) curves are\nfundamental tools for evaluating machine learning classifiers, offering\ndetailed insights into the trade-offs between true positive rate vs. false\npositive rate (ROC) or precision vs. recall (PR). However, in Federated\nLearning (FL) scenarios, where data is distributed across multiple clients,\ncomputing these curves is challenging due to privacy and communication\nconstraints. Specifically, the server cannot access raw prediction scores and\nclass labels, which are used to compute the ROC and PR curves in a centralized\nsetting. In this paper, we propose a novel method for approximating ROC and PR\ncurves in a federated setting by estimating quantiles of the prediction score\ndistribution under distributed differential privacy. We provide theoretical\nbounds on the Area Error (AE) between the true and estimated curves,\ndemonstrating the trade-offs between approximation accuracy, privacy, and\ncommunication cost. Empirical results on real-world datasets demonstrate that\nour method achieves high approximation accuracy with minimal communication and\nstrong privacy guarantees, making it practical for privacy-preserving model\nevaluation in federated systems.",
+  "hf_url": "https://huggingface.co/papers/2510.04979",
+  "arxiv_url": "https://arxiv.org/abs/2510.04979",
+  "published_at": "2025-10-06T16:16:46.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/xuefeng-xu/fedcurve",
+  "org": null,
+  "tags": [
+    "Receiver Operating Characteristic (ROC)",
+    "Precision-Recall (PR) curves",
+    "Federated Learning (FL)",
+    "distributed differential privacy",
+    "quantiles",
+    "prediction score distribution",
+    "Area Error (AE)"
+  ],
+  "authors": [
+    "Xuefeng Xu",
+    "Graham Cormode"
+  ]
+}

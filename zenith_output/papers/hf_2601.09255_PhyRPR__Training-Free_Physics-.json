@@ -1,0 +1,24 @@
+{
+  "id": "2601.09255",
+  "title": "PhyRPR: Training-Free Physics-Constrained Video Generation",
+  "abstract": "Recent diffusion-based video generation models can synthesize visually plausible videos, yet they often struggle to satisfy physical constraints. A key reason is that most existing approaches remain single-stage: they entangle high-level physical understanding with low-level visual synthesis, making it hard to generate content that require explicit physical reasoning. To address this limitation, we propose a training-free three-stage pipeline,PhyRPR:Phy\\uline{Reason}--Phy\\uline{Plan}--Phy\\uline{Refine}, which decouples physical understanding from visual synthesis. Specifically, PhyReason uses a large multimodal model for physical state reasoning and an image generator for keyframe synthesis; PhyPlan deterministically synthesizes a controllable coarse motion scaffold; and PhyRefine injects this scaffold into diffusion sampling via a latent fusion strategy to refine appearance while preserving the planned dynamics. This staged design enables explicit physical control during generation. Extensive experiments under physics constraints show that our method consistently improves physical plausibility and motion controllability.",
+  "hf_url": "https://huggingface.co/papers/2601.09255",
+  "arxiv_url": "https://arxiv.org/abs/2601.09255",
+  "published_at": "2026-01-14T07:41:56.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "video generation",
+    "physical reasoning",
+    "motion scaffolding",
+    "latent fusion strategy"
+  ],
+  "authors": [
+    "Yibo Zhao",
+    "Hengjia Li",
+    "Xiaofei He",
+    "Boxi Wu"
+  ]
+}

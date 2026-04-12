@@ -1,0 +1,33 @@
+{
+  "id": "2503.22329",
+  "title": "A Refined Analysis of Massive Activations in LLMs",
+  "abstract": "Motivated in part by their relevance for low-precision training and\nquantization, massive activations in large language models (LLMs) have recently\nemerged as a topic of interest. However, existing analyses are limited in\nscope, and generalizability across architectures is unclear. This paper helps\naddress some of these gaps by conducting an analysis of massive activations\nacross a broad range of LLMs, including both GLU-based and non-GLU-based\narchitectures. Our findings challenge several prior assumptions, most\nimportantly: (1) not all massive activations are detrimental, i.e. suppressing\nthem does not lead to an explosion of perplexity or a collapse in downstream\ntask performance; (2) proposed mitigation strategies such as Attention KV bias\nare model-specific and ineffective in certain cases. We consequently\ninvestigate novel hybrid mitigation strategies; in particular pairing Target\nVariance Rescaling (TVR) with Attention KV bias or Dynamic Tanh (DyT)\nsuccessfully balances the mitigation of massive activations with preserved\ndownstream model performance in the scenarios we investigated. Our code is\navailable at: https://github.com/bluorion-com/refine_massive_activations.",
+  "hf_url": "https://huggingface.co/papers/2503.22329",
+  "arxiv_url": "https://arxiv.org/abs/2503.22329",
+  "published_at": "2025-03-28T11:08:34.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/bluorion-com/refine_massive_activations",
+  "org": null,
+  "tags": [
+    "low-precision training",
+    "quantization",
+    "massive activations",
+    "large language models",
+    "LLMs",
+    "GLU-based",
+    "non-GLU-based",
+    "perplexity",
+    "downstream task performance",
+    "Attention KV bias",
+    "Target Variance Rescaling",
+    "TVR",
+    "Dynamic Tanh",
+    "DyT"
+  ],
+  "authors": [
+    "Louis Owen",
+    "Nilabhra Roy Chowdhury",
+    "Abhay Kumar",
+    "Fabian G\u00fcra"
+  ]
+}

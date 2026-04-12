@@ -1,0 +1,34 @@
+{
+  "id": "2503.10613",
+  "title": "CoSTAast: Cost-Sensitive Toolpath Agent for Multi-turn Image Editing",
+  "abstract": "Text-to-image models like stable diffusion and DALLE-3 still struggle with\nmulti-turn image editing. We decompose such a task as an agentic workflow\n(path) of tool use that addresses a sequence of subtasks by AI tools of varying\ncosts. Conventional search algorithms require expensive exploration to find\ntool paths. While large language models (LLMs) possess prior knowledge of\nsubtask planning, they may lack accurate estimations of capabilities and costs\nof tools to determine which to apply in each subtask. Can we combine the\nstrengths of both LLMs and graph search to find cost-efficient tool paths? We\npropose a three-stage approach \"CoSTA*\" that leverages LLMs to create a subtask\ntree, which helps prune a graph of AI tools for the given task, and then\nconducts A* search on the small subgraph to find a tool path. To better balance\nthe total cost and quality, CoSTA* combines both metrics of each tool on every\nsubtask to guide the A* search. Each subtask's output is then evaluated by a\nvision-language model (VLM), where a failure will trigger an update of the\ntool's cost and quality on the subtask. Hence, the A* search can recover from\nfailures quickly to explore other paths. Moreover, CoSTA* can automatically\nswitch between modalities across subtasks for a better cost-quality trade-off.\nWe build a novel benchmark of challenging multi-turn image editing, on which\nCoSTA* outperforms state-of-the-art image-editing models or agents in terms of\nboth cost and quality, and performs versatile trade-offs upon user preference.",
+  "hf_url": "https://huggingface.co/papers/2503.10613",
+  "arxiv_url": "https://arxiv.org/abs/2503.10613",
+  "published_at": "2025-03-13T17:55:45.000Z",
+  "upvotes": 79,
+  "github_url": "https://github.com/tianyi-lab/CoSTAR",
+  "org": null,
+  "tags": [
+    "stable diffusion",
+    "DALLE-3",
+    "multi-turn image editing",
+    "agentic workflow",
+    "tool use",
+    "subtasks",
+    "large language models (LLMs)",
+    "graph search",
+    "A* search",
+    "subtask tree",
+    "subgraph",
+    "vision-language model (VLM)",
+    "cost-efficient tool paths",
+    "cost-quality trade-off",
+    "multi-turn image editing benchmark"
+  ],
+  "authors": [
+    "Advait Gupta",
+    "NandaKiran Velaga",
+    "Dang Nguyen",
+    "Tianyi Zhou"
+  ]
+}

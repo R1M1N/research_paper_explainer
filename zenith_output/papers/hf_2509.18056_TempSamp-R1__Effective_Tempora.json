@@ -1,0 +1,31 @@
+{
+  "id": "2509.18056",
+  "title": "TempSamp-R1: Effective Temporal Sampling with Reinforcement Fine-Tuning\n  for Video LLMs",
+  "abstract": "This paper introduces TempSamp-R1, a new reinforcement fine-tuning framework\ndesigned to improve the effectiveness of adapting multimodal large language\nmodels (MLLMs) to video temporal grounding tasks. We reveal that existing\nreinforcement learning methods, such as Group Relative Policy Optimization\n(GRPO), rely on on-policy sampling for policy updates. However, in tasks with\nlarge temporal search spaces, this strategy becomes both inefficient and\nlimited in performance, as it often fails to identify temporally accurate\nsolutions. To address this limitation, TempSamp-R1 leverages ground-truth\nannotations as off-policy supervision to provide temporally precise guidance,\neffectively compensating for the sparsity and misalignment in on-policy\nsolutions. To further stabilize training and reduce variance in reward-based\nupdates, TempSamp-R1 provides a non-linear soft advantage computation method\nthat dynamically reshapes the reward feedback via an asymmetric transformation.\nBy employing a hybrid Chain-of-Thought (CoT) training paradigm, TempSamp-R1\noptimizes a single unified model to support both CoT and non-CoT inference\nmodes, enabling efficient handling of queries with varying reasoning\ncomplexity. Experimental results demonstrate that TempSamp-R1 outperforms\nGRPO-based baselines, establishing new state-of-the-art performance on\nbenchmark datasets: Charades-STA (R1@0.7: 52.9%, +2.7%), ActivityNet Captions\n(R1@0.5: 56.0%, +5.3%), and QVHighlights (mAP: 30.0%, +3.0%). Moreover,\nTempSamp-R1 shows robust few-shot generalization capabilities under limited\ndata. Code: https://github.com/HVision-NKU/TempSamp-R1",
+  "hf_url": "https://huggingface.co/papers/2509.18056",
+  "arxiv_url": "https://arxiv.org/abs/2509.18056",
+  "published_at": "2025-09-22T17:30:15.000Z",
+  "upvotes": 27,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement fine-tuning",
+    "multimodal large language models",
+    "video temporal grounding",
+    "Group Relative Policy Optimization",
+    "on-policy sampling",
+    "off-policy supervision",
+    "non-linear soft advantage computation",
+    "Chain-of-Thought training",
+    "few-shot generalization"
+  ],
+  "authors": [
+    "Yunheng Li",
+    "Jing Cheng",
+    "Shaoyong Jia",
+    "Hangyi Kuang",
+    "Shaohui Jiao",
+    "Qibin Hou",
+    "Ming-Ming Cheng"
+  ]
+}

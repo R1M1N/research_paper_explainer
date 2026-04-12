@@ -1,0 +1,32 @@
+{
+  "id": "2501.02690",
+  "title": "GS-DiT: Advancing Video Generation with Pseudo 4D Gaussian Fields\n  through Efficient Dense 3D Point Tracking",
+  "abstract": "4D video control is essential in video generation as it enables the use of\nsophisticated lens techniques, such as multi-camera shooting and dolly zoom,\nwhich are currently unsupported by existing methods. Training a video Diffusion\nTransformer (DiT) directly to control 4D content requires expensive multi-view\nvideos. Inspired by Monocular Dynamic novel View Synthesis (MDVS) that\noptimizes a 4D representation and renders videos according to different 4D\nelements, such as camera pose and object motion editing, we bring pseudo 4D\nGaussian fields to video generation. Specifically, we propose a novel framework\nthat constructs a pseudo 4D Gaussian field with dense 3D point tracking and\nrenders the Gaussian field for all video frames. Then we finetune a pretrained\nDiT to generate videos following the guidance of the rendered video, dubbed as\nGS-DiT. To boost the training of the GS-DiT, we also propose an efficient Dense\n3D Point Tracking (D3D-PT) method for the pseudo 4D Gaussian field\nconstruction. Our D3D-PT outperforms SpatialTracker, the state-of-the-art\nsparse 3D point tracking method, in accuracy and accelerates the inference\nspeed by two orders of magnitude. During the inference stage, GS-DiT can\ngenerate videos with the same dynamic content while adhering to different\ncamera parameters, addressing a significant limitation of current video\ngeneration models. GS-DiT demonstrates strong generalization capabilities and\nextends the 4D controllability of Gaussian splatting to video generation beyond\njust camera poses. It supports advanced cinematic effects through the\nmanipulation of the Gaussian field and camera intrinsics, making it a powerful\ntool for creative video production. Demos are available at\nhttps://wkbian.github.io/Projects/GS-DiT/.",
+  "hf_url": "https://huggingface.co/papers/2501.02690",
+  "arxiv_url": "https://arxiv.org/abs/2501.02690",
+  "published_at": "2025-01-05T23:55:33.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/wkbian/GS-DiT",
+  "org": null,
+  "tags": [
+    "Diffusion Transformer (DiT)",
+    "pseudo 4D Gaussian fields",
+    "dense 3D point tracking",
+    "efficient Dense 3D Point Tracking (D3D-PT)",
+    "Gaussian splatting",
+    "4D video control",
+    "camera poses",
+    "camera intrinsics",
+    "video generation",
+    "cinematic effects",
+    "dynamic content"
+  ],
+  "authors": [
+    "Weikang Bian",
+    "Zhaoyang Huang",
+    "Xiaoyu Shi",
+    "Yijin Li",
+    "Fu-Yun Wang",
+    "Hongsheng Li"
+  ]
+}

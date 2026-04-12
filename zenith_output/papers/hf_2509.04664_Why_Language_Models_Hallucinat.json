@@ -1,0 +1,23 @@
+{
+  "id": "2509.04664",
+  "title": "Why Language Models Hallucinate",
+  "abstract": "Like students facing hard exam questions, large language models sometimes\nguess when uncertain, producing plausible yet incorrect statements instead of\nadmitting uncertainty. Such \"hallucinations\" persist even in state-of-the-art\nsystems and undermine trust. We argue that language models hallucinate because\nthe training and evaluation procedures reward guessing over acknowledging\nuncertainty, and we analyze the statistical causes of hallucinations in the\nmodern training pipeline. Hallucinations need not be mysterious -- they\noriginate simply as errors in binary classification. If incorrect statements\ncannot be distinguished from facts, then hallucinations in pretrained language\nmodels will arise through natural statistical pressures. We then argue that\nhallucinations persist due to the way most evaluations are graded -- language\nmodels are optimized to be good test-takers, and guessing when uncertain\nimproves test performance. This \"epidemic\" of penalizing uncertain responses\ncan only be addressed through a socio-technical mitigation: modifying the\nscoring of existing benchmarks that are misaligned but dominate leaderboards,\nrather than introducing additional hallucination evaluations. This change may\nsteer the field toward more trustworthy AI systems.",
+  "hf_url": "https://huggingface.co/papers/2509.04664",
+  "arxiv_url": "https://arxiv.org/abs/2509.04664",
+  "published_at": "2025-09-04T21:26:31.000Z",
+  "upvotes": 196,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "hallucinations",
+    "binary classification",
+    "uncertain responses",
+    "trustworthy AI systems"
+  ],
+  "authors": [
+    "Adam Tauman Kalai",
+    "Ofir Nachum",
+    "Santosh S. Vempala",
+    "Edwin Zhang"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2505.16170",
+  "title": "When Do LLMs Admit Their Mistakes? Understanding the Role of Model\n  Belief in Retraction",
+  "abstract": "Can large language models (LLMs) admit their mistakes when they should know\nbetter? In this work, we define the behavior of acknowledging errors in\npreviously generated answers as \"retraction\" and aim to understand when and why\nLLMs choose to retract. We first construct model-specific datasets to evaluate\nwhether a model will retract an incorrect answer that contradicts its own\nparametric knowledge. While LLMs are capable of retraction, they do so only\ninfrequently. We demonstrate that retraction is closely tied to previously\nidentified indicators of models' internal belief: models fail to retract wrong\nanswers that they \"believe\" to be factually correct. Steering experiments\nfurther demonstrate that internal belief causally influences model retraction.\nIn particular, when the model does not believe its answer, this not only\nencourages the model to attempt to verify the answer, but also alters attention\nbehavior during self-verification. Finally, we demonstrate that simple\nsupervised fine-tuning significantly improves retraction performance by helping\nthe model learn more accurate internal beliefs. Code and datasets are available\non https://github.com/ayyyq/llm-retraction.",
+  "hf_url": "https://huggingface.co/papers/2505.16170",
+  "arxiv_url": "https://arxiv.org/abs/2505.16170",
+  "published_at": "2025-05-22T03:16:00.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/ayyyq/llm-retraction",
+  "org": null,
+  "tags": [
+    "retraction",
+    "model-specific datasets",
+    "parametric knowledge",
+    "internal belief",
+    "self-verification",
+    "attention behavior",
+    "supervised fine-tuning"
+  ],
+  "authors": [
+    "Yuqing Yang",
+    "Robin Jia"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2503.22230",
+  "title": "Exploring Data Scaling Trends and Effects in Reinforcement Learning from\n  Human Feedback",
+  "abstract": "Reinforcement Learning from Human Feedback (RLHF) is crucial for aligning\nlarge language models with human preferences. While recent research has focused\non algorithmic improvements, the importance of prompt-data construction has\nbeen overlooked. This paper addresses this gap by exploring data-driven\nbottlenecks in RLHF performance scaling, particularly reward hacking and\ndecreasing response diversity. We introduce a hybrid reward system combining\nreasoning task verifiers (RTV) and a generative reward model (GenRM) to\nmitigate reward hacking. We also propose a novel prompt-selection method,\nPre-PPO, to maintain response diversity and enhance learning effectiveness.\nAdditionally, we find that prioritizing mathematical and coding tasks early in\nRLHF training significantly improves performance. Experiments across two model\nsizes validate our methods' effectiveness and scalability. Results show that\nRTV is most resistant to reward hacking, followed by GenRM with ground truth,\nand then GenRM with SFT Best-of-N responses. Our strategies enable rapid\ncapture of subtle task-specific distinctions, leading to substantial\nimprovements in overall RLHF performance. This work highlights the importance\nof careful data construction and provides practical methods to overcome\nperformance barriers in RLHF.",
+  "hf_url": "https://huggingface.co/papers/2503.22230",
+  "arxiv_url": "https://arxiv.org/abs/2503.22230",
+  "published_at": "2025-03-28T08:26:41.000Z",
+  "upvotes": 45,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement Learning from Human Feedback (RLHF)",
+    "reasoning task verifiers (RTV)",
+    "generative reward model (GenRM)",
+    "Pre-PPO",
+    "reward hacking",
+    "response diversity",
+    "mathematical tasks",
+    "coding tasks",
+    "SFT Best-of-N responses"
+  ],
+  "authors": [
+    "Wei Shen",
+    "Guanlin Liu",
+    "Zheng Wu",
+    "Ruofei Zhu",
+    "Qingping Yang",
+    "Chao Xin",
+    "Yu Yue",
+    "Lin Yan"
+  ]
+}

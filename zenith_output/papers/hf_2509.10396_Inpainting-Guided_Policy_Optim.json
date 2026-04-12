@@ -1,0 +1,43 @@
+{
+  "id": "2509.10396",
+  "title": "Inpainting-Guided Policy Optimization for Diffusion Large Language\n  Models",
+  "abstract": "Masked diffusion large language models (dLLMs) are emerging as promising\nalternatives to autoregressive LLMs, offering competitive performance while\nsupporting unique generation capabilities such as inpainting. We explore how\ninpainting can inform RL algorithm design for dLLMs. Aligning LLMs with\nreinforcement learning faces an exploration challenge: sparse reward signals\nand sample waste when models fail to discover correct solutions. While this\ninefficiency affects LLMs broadly, dLLMs offer a distinctive opportunity--their\ninpainting ability can guide exploration. We introduce IGPO (Inpainting Guided\nPolicy Optimization), an RL framework that strategically inserts partial\nground-truth reasoning traces during online sampling. Unlike providing full\nsolutions, inpainting steers exploration toward promising trajectory spaces\nwhile preserving self-generated reasoning, bridging supervised fine-tuning and\nreinforcement learning. We apply IGPO to group-based optimization methods such\nas GRPO, where exploration failures cause zero advantages and gradients. IGPO\nrestores meaningful gradients while improving sample efficiency. We also\npropose supervised fine-tuning on synthetically rewritten concise traces that\nbetter align with dLLM generation patterns. With additional techniques\nincluding entropy-based filtering, our training recipe yields substantial gains\nacross three mathematical benchmarks--GSM8K, Math500, and AMC--achieving new\nstate-of-the-art results for full-attention masked dLLMs.",
+  "hf_url": "https://huggingface.co/papers/2509.10396",
+  "arxiv_url": "https://arxiv.org/abs/2509.10396",
+  "published_at": "2025-09-12T16:44:31.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "masked diffusion large language models",
+    "dLLMs",
+    "autoregressive LLMs",
+    "inpainting",
+    "RL algorithm design",
+    "reinforcement learning",
+    "sparse reward signals",
+    "sample waste",
+    "IGPO",
+    "Inpainting Guided Policy Optimization",
+    "GRPO",
+    "group-based optimization methods",
+    "entropy-based filtering",
+    "GSM8K",
+    "Math500",
+    "AMC",
+    "full-attention masked dLLMs"
+  ],
+  "authors": [
+    "Siyan Zhao",
+    "Mengchen Liu",
+    "Jing Huang",
+    "Miao Liu",
+    "Chenyu Wang",
+    "Bo Liu",
+    "Yuandong Tian",
+    "Guan Pang",
+    "Sean Bell",
+    "Aditya Grover",
+    "Feiyu Chen"
+  ]
+}

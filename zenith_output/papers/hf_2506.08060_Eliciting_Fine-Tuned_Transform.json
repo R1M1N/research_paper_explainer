@@ -1,0 +1,23 @@
+{
+  "id": "2506.08060",
+  "title": "Eliciting Fine-Tuned Transformer Capabilities via Inference-Time\n  Techniques",
+  "abstract": "Large language models have transformed natural language processing, yet\nsupervised fine-tuning (SFT) remains computationally intensive. This paper\nformally proves that capabilities acquired through SFT can be approximated by a\nbase transformer model using inference-time techniques, specifically in-context\nlearning (ICL), without altering model parameters, under idealized assumptions\nincluding unbounded computational resources and access to the fine-tuning\ndataset. We extend these results to practical scenarios with finite context\nlengths and partial dataset access. For text generation tasks with fixed output\nlength l, datasets of size Oleft( m V{varepsilon^2} log\nm{delta} right) or, with bounded context, Oleft( l\nlog V{varepsilon^2} log 1{delta} right) suffice to approximate\nfine-tuned behavior across m contexts within error varepsilon, where V\nis the vocabulary size and delta is the failure probability. For linear\nclassification, datasets of size Oleft( d{varepsilon}\nright) or, with fixed context, Oleft( 1{varepsilon^2} log\n1{delta} right) are sufficient, where d is the input dimension.\nGrounded in the Turing completeness of transformers, these results provide a\ntheoretical foundation for resource-efficient deployment of large language\nmodels, with practical techniques like retrieval-augmented generation bridging\ntheory to real-world applications.",
+  "hf_url": "https://huggingface.co/papers/2506.08060",
+  "arxiv_url": "https://arxiv.org/abs/2506.08060",
+  "published_at": "2025-06-09T08:37:19.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": "algorithmicsuperintelligence",
+  "tags": [
+    "supervised fine-tuning",
+    "in-context learning",
+    "base transformer model",
+    "Turing completeness",
+    "retrieval-augmented generation",
+    "text generation",
+    "linear classification"
+  ],
+  "authors": [
+    "Asankhaya Sharma"
+  ]
+}

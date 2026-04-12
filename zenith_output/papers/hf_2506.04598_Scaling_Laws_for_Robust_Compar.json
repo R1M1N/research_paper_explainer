@@ -1,0 +1,35 @@
+{
+  "id": "2506.04598",
+  "title": "Scaling Laws for Robust Comparison of Open Foundation Language-Vision\n  Models and Datasets",
+  "abstract": "In studies of transferable learning, scaling laws are obtained for various\nimportant foundation models to predict their properties and performance at\nlarger scales. We show here how scaling law derivation can also be used for\nmodel and dataset comparison, allowing to decide which procedure is to be\npreferred for pre-training. For the first time, full scaling laws based on\ndense measurements across a wide span of model and samples seen scales are\nderived for two important language-vision learning procedures, CLIP and MaMMUT,\nthat use either contrastive only or contrastive and captioning text generative\nloss. Ensuring sufficient prediction accuracy for held out points, we use\nderived scaling laws to compare both models, obtaining evidence for MaMMUT's\nstronger improvement with scale and better sample efficiency than standard\nCLIP. To strengthen validity of the comparison, we show scaling laws for\nvarious downstream tasks, classification, retrieval, and segmentation, and for\ndifferent open datasets, DataComp, DFN and Re-LAION, observing consistently the\nsame trends. We show that comparison can also be performed when deriving\nscaling laws with a constant learning rate schedule, reducing compute cost.\nAccurate derivation of scaling laws provides thus means to perform model and\ndataset comparison across scale spans, avoiding misleading conclusions based on\nmeasurements from single reference scales only, paving the road for systematic\ncomparison and improvement of open foundation models and datasets for their\ncreation. We release all the pre-trained models with their intermediate\ncheckpoints, including openMaMMUT-L/14, which achieves 80.3% zero-shot\nImageNet-1k accuracy, trained on 12.8B samples from DataComp-1.4B. Code for\nreproducing experiments in the paper and raw experiments data can be found at\nhttps://github.com/LAION-AI/scaling-laws-for-comparison.",
+  "hf_url": "https://huggingface.co/papers/2506.04598",
+  "arxiv_url": "https://arxiv.org/abs/2506.04598",
+  "published_at": "2025-06-05T03:35:59.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/laion-ai/scaling-laws-for-comparison",
+  "org": null,
+  "tags": [
+    "scaling laws",
+    "transferable learning",
+    "CLIP",
+    "MaMMUT",
+    "contrastive loss",
+    "captioning text generative loss",
+    "model comparison",
+    "dataset comparison",
+    "zero-shot accuracy",
+    "DataComp",
+    "DFN",
+    "Re-LAION",
+    "learning rate schedule"
+  ],
+  "authors": [
+    "Marianna Nezhurina",
+    "Tomer Porian",
+    "Giovanni Pucceti",
+    "Tommie Kerssies",
+    "Romain Beaumont",
+    "Mehdi Cherti",
+    "Jenia Jitsev"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2510.17928",
+  "title": "EvoSyn: Generalizable Evolutionary Data Synthesis for Verifiable\n  Learning",
+  "abstract": "Reliable verifiable data has become a key driver of capability gains in\nmodern language models, enabling stable reinforcement learning with verifiable\nrewards and effective distillation that transfers competence across math,\ncoding, and agentic tasks. Yet constructing generalizable synthetic verifiable\ndata remains difficult due to hallucination-prone generation, and weak or\ntrivial verification artifacts that fail to separate strong from weak\nsolutions. Existing approaches often rely on task-specific heuristics or\npost-hoc filters that do not transfer across domains and lack a principled,\nuniversal evaluator of verifiability. In this work, we introduce an\nevolutionary, task-agnostic, strategy-guided, executably-checkable data\nsynthesis framework that, from minimal seed supervision, jointly synthesizes\nproblems, diverse candidate solutions, and verification artifacts, and\niteratively discovers strategies via a consistency-based evaluator that\nenforces agreement between human-annotated and strategy-induced checks. This\npipeline upgrades filtering into principled synthesis: it reliably assembles\ncoherent, verifiable training instances and generalizes without domain-specific\nrules. Our experiments demonstrate the effectiveness of the proposed approach\nunder both RLVR and model distillation training paradigms. The results show\nthat training with our synthesized data yields significant improvements on both\nthe LiveCodeBench and AgentBench-OS tasks, highlighting the robust\ngeneralization of our framework.",
+  "hf_url": "https://huggingface.co/papers/2510.17928",
+  "arxiv_url": "https://arxiv.org/abs/2510.17928",
+  "published_at": "2025-10-20T11:56:35.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/kinza99/openevolve",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "verifiable rewards",
+    "distillation",
+    "synthetic verifiable data",
+    "hallucination-prone generation",
+    "verification artifacts",
+    "task-agnostic",
+    "strategy-guided",
+    "executably-checkable",
+    "consistency-based evaluator",
+    "RLVR",
+    "LiveCodeBench",
+    "AgentBench-OS"
+  ],
+  "authors": [
+    "He Du",
+    "Bowen Li",
+    "Aijun Yang",
+    "Siyang He",
+    "Qipeng Guo",
+    "Dacheng Tao"
+  ]
+}

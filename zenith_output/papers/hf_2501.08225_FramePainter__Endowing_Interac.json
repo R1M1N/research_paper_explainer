@@ -1,0 +1,32 @@
+{
+  "id": "2501.08225",
+  "title": "FramePainter: Endowing Interactive Image Editing with Video Diffusion\n  Priors",
+  "abstract": "Interactive image editing allows users to modify images through visual\ninteraction operations such as drawing, clicking, and dragging. Existing\nmethods construct such supervision signals from videos, as they capture how\nobjects change with various physical interactions. However, these models are\nusually built upon text-to-image diffusion models, so necessitate (i) massive\ntraining samples and (ii) an additional reference encoder to learn real-world\ndynamics and visual consistency. In this paper, we reformulate this task as an\nimage-to-video generation problem, so that inherit powerful video diffusion\npriors to reduce training costs and ensure temporal consistency. Specifically,\nwe introduce FramePainter as an efficient instantiation of this formulation.\nInitialized with Stable Video Diffusion, it only uses a lightweight sparse\ncontrol encoder to inject editing signals. Considering the limitations of\ntemporal attention in handling large motion between two frames, we further\npropose matching attention to enlarge the receptive field while encouraging\ndense correspondence between edited and source image tokens. We highlight the\neffectiveness and efficiency of FramePainter across various of editing signals:\nit domainantly outperforms previous state-of-the-art methods with far less\ntraining data, achieving highly seamless and coherent editing of images, \\eg,\nautomatically adjust the reflection of the cup. Moreover, FramePainter also\nexhibits exceptional generalization in scenarios not present in real-world\nvideos, \\eg, transform the clownfish into shark-like shape. Our code will be\navailable at https://github.com/YBYBZhang/FramePainter.",
+  "hf_url": "https://huggingface.co/papers/2501.08225",
+  "arxiv_url": "https://arxiv.org/abs/2501.08225",
+  "published_at": "2025-01-14T16:09:16.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/ybybzhang/framepainter",
+  "org": null,
+  "tags": [
+    "image-to-video generation",
+    "video diffusion priors",
+    "FramePainter",
+    "Stable Video Diffusion",
+    "sparse control encoder",
+    "matching attention",
+    "temporal attention",
+    "dense correspondence",
+    "image editing",
+    "real-world dynamics",
+    "visual consistency"
+  ],
+  "authors": [
+    "Yabo Zhang",
+    "Xinpeng Zhou",
+    "Yihan Zeng",
+    "Hang Xu",
+    "Hui Li",
+    "Wangmeng Zuo"
+  ]
+}

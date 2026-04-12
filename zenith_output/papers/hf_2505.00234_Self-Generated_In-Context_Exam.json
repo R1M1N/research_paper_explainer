@@ -1,0 +1,27 @@
+{
+  "id": "2505.00234",
+  "title": "Self-Generated In-Context Examples Improve LLM Agents for Sequential\n  Decision-Making Tasks",
+  "abstract": "Many methods for improving Large Language Model (LLM) agents for sequential\ndecision-making tasks depend on task-specific knowledge engineering--such as\nprompt tuning, curated in-context examples, or customized observation and\naction spaces. Using these approaches, agent performance improves with the\nquality or amount of knowledge engineering invested. Instead, we investigate\nhow LLM agents can automatically improve their performance by learning\nin-context from their own successful experiences on similar tasks. Rather than\nrelying on task-specific knowledge engineering, we focus on constructing and\nrefining a database of self-generated examples. We demonstrate that even a\nnaive accumulation of successful trajectories across training tasks boosts test\nperformance on three benchmarks: ALFWorld (73% to 89%), Wordcraft (55% to 64%),\nand InterCode-SQL (75% to 79%)--matching the performance the initial agent\nachieves if allowed two to three attempts per task. We then introduce two\nextensions: (1) database-level selection through population-based training to\nidentify high-performing example collections, and (2) exemplar-level selection\nthat retains individual trajectories based on their empirical utility as\nin-context examples. These extensions further enhance performance, achieving\n91% on ALFWorld--matching more complex approaches that employ task-specific\ncomponents and prompts. Our results demonstrate that automatic trajectory\ndatabase construction offers a compelling alternative to labor-intensive\nknowledge engineering.",
+  "hf_url": "https://huggingface.co/papers/2505.00234",
+  "arxiv_url": "https://arxiv.org/abs/2505.00234",
+  "published_at": "2025-05-01T00:48:12.000Z",
+  "upvotes": 26,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Model",
+    "prompt tuning",
+    "in-context examples",
+    "successful trajectories",
+    "population-based training",
+    "exemplar-level selection",
+    "ALFWorld",
+    "Wordcraft",
+    "InterCode-SQL"
+  ],
+  "authors": [
+    "Vishnu Sarukkai",
+    "Zhiqiang Xie",
+    "Kayvon Fatahalian"
+  ]
+}

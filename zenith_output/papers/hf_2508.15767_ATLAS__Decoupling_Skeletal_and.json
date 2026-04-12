@@ -1,0 +1,43 @@
+{
+  "id": "2508.15767",
+  "title": "ATLAS: Decoupling Skeletal and Shape Parameters for Expressive\n  Parametric Human Modeling",
+  "abstract": "Parametric body models offer expressive 3D representation of humans across a\nwide range of poses, shapes, and facial expressions, typically derived by\nlearning a basis over registered 3D meshes. However, existing human mesh\nmodeling approaches struggle to capture detailed variations across diverse body\nposes and shapes, largely due to limited training data diversity and\nrestrictive modeling assumptions. Moreover, the common paradigm first optimizes\nthe external body surface using a linear basis, then regresses internal\nskeletal joints from surface vertices. This approach introduces problematic\ndependencies between internal skeleton and outer soft tissue, limiting direct\ncontrol over body height and bone lengths. To address these issues, we present\nATLAS, a high-fidelity body model learned from 600k high-resolution scans\ncaptured using 240 synchronized cameras. Unlike previous methods, we explicitly\ndecouple the shape and skeleton bases by grounding our mesh representation in\nthe human skeleton. This decoupling enables enhanced shape expressivity,\nfine-grained customization of body attributes, and keypoint fitting independent\nof external soft-tissue characteristics. ATLAS outperforms existing methods by\nfitting unseen subjects in diverse poses more accurately, and quantitative\nevaluations show that our non-linear pose correctives more effectively capture\ncomplex poses compared to linear models.",
+  "hf_url": "https://huggingface.co/papers/2508.15767",
+  "arxiv_url": "https://arxiv.org/abs/2508.15767",
+  "published_at": "2025-08-21T17:58:56.000Z",
+  "upvotes": 17,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "parametric body models",
+    "3D representation",
+    "human mesh modeling",
+    "basis",
+    "registered 3D meshes",
+    "training data diversity",
+    "modeling assumptions",
+    "external body surface",
+    "linear basis",
+    "internal skeletal joints",
+    "surface vertices",
+    "decoupling",
+    "human skeleton",
+    "shape expressivity",
+    "body attributes",
+    "keypoint fitting",
+    "non-linear pose correctives",
+    "complex poses"
+  ],
+  "authors": [
+    "Jinhyung Park",
+    "Javier Romero",
+    "Shunsuke Saito",
+    "Fabian Prada",
+    "Takaaki Shiratori",
+    "Yichen Xu",
+    "Federica Bogo",
+    "Shoou-I Yu",
+    "Kris Kitani",
+    "Rawal Khirodkar"
+  ]
+}

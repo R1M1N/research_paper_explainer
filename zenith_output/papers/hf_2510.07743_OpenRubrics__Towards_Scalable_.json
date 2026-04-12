@@ -1,0 +1,35 @@
+{
+  "id": "2510.07743",
+  "title": "OpenRubrics: Towards Scalable Synthetic Rubric Generation for Reward\n  Modeling and LLM Alignment",
+  "abstract": "Reward modeling lies at the core of reinforcement learning from human\nfeedback (RLHF), yet most existing reward models rely on scalar or pairwise\njudgments that fail to capture the multifaceted nature of human preferences.\nRecent studies have explored rubrics-as-rewards (RaR) that uses structured\nnatural language criteria that capture multiple dimensions of response quality.\nHowever, producing rubrics that are both reliable and scalable remains a key\nchallenge. In this work, we introduce OpenRubrics, a diverse, large-scale\ncollection of (prompt, rubric) pairs for training rubric-generation and\nrubric-based reward models. To elicit discriminative and comprehensive\nevaluation signals, we introduce Contrastive Rubric Generation (CRG), which\nderives both hard rules (explicit constraints) and principles (implicit\nqualities) by contrasting preferred and rejected responses. We further improve\nreliability by enforcing preference-label consistency via rejection sampling to\nremove noisy rubrics. Across multiple reward-modeling benchmarks, our\nrubric-based reward model, Rubric-RM, surpasses strong size-matched baselines\nby 6.8%. These gains transfer to policy models on instruction-following and\nbiomedical benchmarks. Our results show that rubrics provide scalable alignment\nsignals that narrow the gap between costly human evaluation and automated\nreward modeling, enabling a new principle-driven paradigm for LLM alignment.",
+  "hf_url": "https://huggingface.co/papers/2510.07743",
+  "arxiv_url": "https://arxiv.org/abs/2510.07743",
+  "published_at": "2025-10-09T03:31:26.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": "OpenRubrics",
+  "tags": [
+    "reinforcement learning from human feedback",
+    "reward models",
+    "rubrics-as-rewards",
+    "structured natural language criteria",
+    "Contrastive Rubric Generation",
+    "hard rules",
+    "principles",
+    "preference-label consistency",
+    "rejection sampling",
+    "Rubric-RM",
+    "instruction-following",
+    "biomedical benchmarks",
+    "LLM alignment"
+  ],
+  "authors": [
+    "Tianci Liu",
+    "Ran Xu",
+    "Tony Yu",
+    "Ilgee Hong",
+    "Carl Yang",
+    "Tuo Zhao",
+    "Haoyu Wang"
+  ]
+}

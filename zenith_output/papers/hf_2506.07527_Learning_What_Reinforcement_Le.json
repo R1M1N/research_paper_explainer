@@ -1,0 +1,35 @@
+{
+  "id": "2506.07527",
+  "title": "Learning What Reinforcement Learning Can't: Interleaved Online\n  Fine-Tuning for Hardest Questions",
+  "abstract": "Recent advances in large language model (LLM) reasoning have shown that\nsophisticated behaviors such as planning and self-reflection can emerge through\nreinforcement learning (RL). However, despite these successes, RL in its\ncurrent form remains insufficient to induce capabilities that exceed the\nlimitations of the base model, as it is primarily optimized based on existing\nknowledge of the model rather than facilitating the acquisition of new\ninformation. To address this limitation, we employ supervised fine-tuning (SFT)\nto learn what RL cannot, which enables the incorporation of new knowledge and\nreasoning patterns by leveraging high-quality demonstration data. We analyze\nthe training dynamics of RL and SFT for LLM reasoning and find that RL excels\nat maintaining and improving performance on questions within the model's\noriginal capabilities, while SFT is more effective at enabling progress on\nquestions beyond the current scope of the model. Motivated by the complementary\nstrengths of RL and SFT, we introduce a novel training approach,\nReLIFT (Reinforcement Learning Interleaved\nwith Online Fine-Tuning). In ReLIFT, the model is primarily\ntrained using RL, but when it encounters challenging questions, high-quality\nsolutions are collected for fine-tuning, and the training process alternates\nbetween RL and fine-tuning to enhance the model's reasoning abilities. ReLIFT\nachieves an average improvement of over +5.2 points across five\ncompetition-level benchmarks and one out-of-distribution benchmark compared to\nother zero-RL models. Furthermore, we demonstrate that ReLIFT outperforms both\nRL and SFT while using only 13\\% of the detailed demonstration data,\nhighlighting its scalability. These results provide compelling evidence that\nReLIFT overcomes the fundamental limitations of RL and underscores the\nsignificant potential.",
+  "hf_url": "https://huggingface.co/papers/2506.07527",
+  "arxiv_url": "https://arxiv.org/abs/2506.07527",
+  "published_at": "2025-06-09T08:11:20.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/TheRoadQaQ/ReLIFT",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "supervised fine-tuning",
+    "ReLIFT",
+    "large language model",
+    "reasoning",
+    "training dynamics",
+    "zero-RL models",
+    "competition-level benchmarks",
+    "out-of-distribution benchmark"
+  ],
+  "authors": [
+    "Lu Ma",
+    "Hao Liang",
+    "Meiyi Qiang",
+    "Lexiang Tang",
+    "Xiaochen Ma",
+    "Zhen Hao Wong",
+    "Junbo Niu",
+    "Chengyu Shen",
+    "Runming He",
+    "Bin Cui",
+    "Wentao Zhang"
+  ]
+}

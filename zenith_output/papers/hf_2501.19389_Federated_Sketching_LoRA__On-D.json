@@ -1,0 +1,26 @@
+{
+  "id": "2501.19389",
+  "title": "Federated Sketching LoRA: On-Device Collaborative Fine-Tuning of Large\n  Language Models",
+  "abstract": "Fine-tuning large language models (LLMs) on devices is attracting increasing\ninterest. Recent works have fused low-rank adaptation (LoRA) techniques with\nfederated fine-tuning to mitigate challenges associated with device model sizes\nand data scarcity. Still, the heterogeneity of computational resources remains\na critical bottleneck: while higher-rank modules generally enhance performance,\nvarying device capabilities constrain LoRA's feasible rank range. Existing\napproaches attempting to resolve this issue either lack analytical\njustification or impose additional computational overhead, leaving a wide gap\nfor an efficient and theoretically-grounded solution. To address these\nchallenges, we propose federated sketching LoRA (FSLoRA), which leverages a\nsketching mechanism to enable devices to selectively update submatrices of\nglobal LoRA modules maintained by the server. By adjusting the sketching\nratios, which determine the ranks of the submatrices on the devices, FSLoRA\nflexibly adapts to device-specific communication and computational constraints.\nWe provide a rigorous convergence analysis of FSLoRA that characterizes how the\nsketching ratios affect the convergence rate. Through comprehensive experiments\non multiple datasets and LLM models, we demonstrate FSLoRA's superior\nperformance compared to various baselines.",
+  "hf_url": "https://huggingface.co/papers/2501.19389",
+  "arxiv_url": "https://arxiv.org/abs/2501.19389",
+  "published_at": "2025-01-31T18:44:35.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/wenzhifang/Federated-Sketching-LoRA-Implementation",
+  "org": null,
+  "tags": [
+    "low-rank adaptation",
+    "federated fine-tuning",
+    "sketching mechanism",
+    "FSLoRA",
+    "submatrices",
+    "convergence analysis"
+  ],
+  "authors": [
+    "Wenzhi Fang",
+    "Dong-Jun Han",
+    "Liangqi Yuan",
+    "Seyyedali Hosseinalipour",
+    "Christopher G. Brinton"
+  ]
+}

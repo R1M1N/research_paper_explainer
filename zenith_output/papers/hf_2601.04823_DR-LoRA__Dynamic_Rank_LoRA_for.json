@@ -1,0 +1,29 @@
+{
+  "id": "2601.04823",
+  "title": "DR-LoRA: Dynamic Rank LoRA for Mixture-of-Experts Adaptation",
+  "abstract": "Mixture-of-Experts (MoE) has become a prominent paradigm for scaling Large Language Models (LLMs). Parameter-efficient fine-tuning (PEFT), such as LoRA, is widely adopted to adapt pretrained MoE LLMs to downstream tasks. However, existing approaches assign identical LoRA ranks to all experts, overlooking the intrinsic functional specialization within MoE LLMs. This uniform allocation leads to resource mismatch, task-relevant experts are under-provisioned while less relevant ones receive redundant parameters. We propose a Dynamic Rank LoRA framework named DR-LoRA, which dynamically grows expert LoRA ranks during fine-tuning based on task-specific demands. DR-LoRA employs an Expert Saliency Scoring mechanism that integrates expert routing frequency and LoRA rank importance to quantify each expert's demand for additional capacity. Experts with higher saliency scores are prioritized for rank expansion, enabling the automatic formation of a heterogeneous rank distribution tailored to the target task. Experiments on multiple benchmarks demonstrate that DR-LoRA consistently outperforms standard LoRA and static allocation strategies under the same parameter budget, achieving superior task performance with more efficient parameter utilization.",
+  "hf_url": "https://huggingface.co/papers/2601.04823",
+  "arxiv_url": "https://arxiv.org/abs/2601.04823",
+  "published_at": "2026-01-08T10:58:51.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts",
+    "Large Language Models",
+    "parameter-efficient fine-tuning",
+    "LoRA",
+    "dynamic rank allocation",
+    "expert routing frequency",
+    "expert saliency scoring",
+    "heterogeneous rank distribution"
+  ],
+  "authors": [
+    "Guanzhi Deng",
+    "Bo Li",
+    "Ronghao Chen",
+    "Huacan Wang",
+    "Linqi Song",
+    "Lijie Wen"
+  ]
+}

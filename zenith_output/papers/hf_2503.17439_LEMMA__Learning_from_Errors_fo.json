@@ -1,0 +1,41 @@
+{
+  "id": "2503.17439",
+  "title": "LEMMA: Learning from Errors for MatheMatical Advancement in LLMs",
+  "abstract": "Large language models (LLMs) have demonstrated remarkable reasoning\ncapability in solving mathematical problems. However, existing approaches\nprimarily focus on improving the quality of correct training data, e.g.,\ndistilling high-quality correct solutions from advanced models, neglecting the\nvalue contained in error data, potentially hindering the model's reflective\nability. Though some studies attempt to leverage error data, they often involve\ncomplex mechanisms, such as Monte Carlo Tree Search (MCTS) to explore error\nnodes. In this work, we propose to enhance LLMs' reasoning ability by Learning\nfrom Errors for Mathematical Advancement (LEMMA). LEMMA constructs data\nconsisting of an incorrect solution with an erroneous step and a reflection\nconnection to a correct solution for fine-tuning. Specifically, we\nsystematically analyze the model-generated error types and introduce an\nerror-type grounded mistake augmentation method to collect diverse and\nrepresentative errors. Correct solutions are either from fixing the errors or\ngenerating a fresh start. Through a model-aware smooth reflection connection,\nthe erroneous solution is transferred to the correct one. By fine-tuning on the\nconstructed dataset, the model is able to self-correct errors autonomously\nwithin the generation process without relying on external critique models.\nExperimental results demonstrate that LEMMA achieves significant performance\nimprovements over other strong baselines.",
+  "hf_url": "https://huggingface.co/papers/2503.17439",
+  "arxiv_url": "https://arxiv.org/abs/2503.17439",
+  "published_at": "2025-03-21T17:59:10.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/pzs19/LEMMA",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "mathematical problems",
+    "training data",
+    "error data",
+    "reflection ability",
+    "Monte Carlo Tree Search",
+    "MCTS",
+    "Learning from Errors for Mathematical Advancement",
+    "LEMMA",
+    "mistake augmentation",
+    "correct solutions",
+    "reflection connection",
+    "self-correction",
+    "generation process",
+    "baseline methods"
+  ],
+  "authors": [
+    "Zhuoshi Pan",
+    "Yu Li",
+    "Honglin Lin",
+    "Qizhi Pei",
+    "Zinan Tang",
+    "Wei Wu",
+    "Chenlin Ming",
+    "H. Vicky Zhao",
+    "Conghui He",
+    "Lijun Wu"
+  ]
+}

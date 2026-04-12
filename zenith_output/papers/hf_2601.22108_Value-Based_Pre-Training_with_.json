@@ -1,0 +1,30 @@
+{
+  "id": "2601.22108",
+  "title": "Value-Based Pre-Training with Downstream Feedback",
+  "abstract": "Can a small amount of verified goal information steer the expensive self-supervised pretraining of foundation models? Standard pretraining optimizes a fixed proxy objective (e.g., next-token prediction), which can misallocate compute away from downstream capabilities of interest. We introduce V-Pretraining: a value-based, modality-agnostic method for controlled continued pretraining in which a lightweight task designer reshapes the pretraining task to maximize the value of each gradient step. For example, consider self-supervised learning (SSL) with sample augmentation. The V-Pretraining task designer selects pretraining tasks (e.g., augmentations) for which the pretraining loss gradient is aligned with a gradient computed over a downstream task (e.g., image segmentation). This helps steer pretraining towards relevant downstream capabilities. Notably, the pretrained model is never updated on downstream task labels; they are used only to shape the pretraining task. Under matched learner update budgets, V-Pretraining of 0.5B--7B language models improves reasoning (GSM8K test Pass@1) by up to 18% relative over standard next-token prediction using only 12% of GSM8K training examples as feedback. In vision SSL, we improve the state-of-the-art results on ADE20K by up to 1.07 mIoU and reduce NYUv2 RMSE while improving ImageNet linear accuracy, and we provide pilot evidence of improved token efficiency in continued pretraining.",
+  "hf_url": "https://huggingface.co/papers/2601.22108",
+  "arxiv_url": "https://arxiv.org/abs/2601.22108",
+  "published_at": "2026-01-29T18:38:09.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": "CarnegieMellonU",
+  "tags": [
+    "self-supervised learning",
+    "pretraining",
+    "proxy objective",
+    "gradient alignment",
+    "value-based pretraining",
+    "downstream task",
+    "sample augmentation",
+    "next-token prediction",
+    "GSM8K",
+    "ADE20K",
+    "NYUv2",
+    "ImageNet",
+    "token efficiency"
+  ],
+  "authors": [
+    "Shuqi Ke",
+    "Giulia Fanti"
+  ]
+}

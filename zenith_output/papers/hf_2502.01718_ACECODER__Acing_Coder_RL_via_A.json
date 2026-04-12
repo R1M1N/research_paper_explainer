@@ -1,0 +1,38 @@
+{
+  "id": "2502.01718",
+  "title": "ACECODER: Acing Coder RL via Automated Test-Case Synthesis",
+  "abstract": "Most progress in recent coder models has been driven by supervised\nfine-tuning (SFT), while the potential of reinforcement learning (RL) remains\nlargely unexplored, primarily due to the lack of reliable reward data/model in\nthe code domain. In this paper, we address this challenge by leveraging\nautomated large-scale test-case synthesis to enhance code model training.\nSpecifically, we design a pipeline that generates extensive (question,\ntest-cases) pairs from existing code data. Using these test cases, we construct\npreference pairs based on pass rates over sampled programs to train reward\nmodels with Bradley-Terry loss. It shows an average of 10-point improvement for\nLlama-3.1-8B-Ins and 5-point improvement for Qwen2.5-Coder-7B-Ins through\nbest-of-32 sampling, making the 7B model on par with 236B DeepSeek-V2.5.\nFurthermore, we conduct reinforcement learning with both reward models and\ntest-case pass rewards, leading to consistent improvements across HumanEval,\nMBPP, BigCodeBench, and LiveCodeBench (V4). Notably, we follow the R1-style\ntraining to start from Qwen2.5-Coder-base directly and show that our RL\ntraining can improve model on HumanEval-plus by over 25\\% and MBPP-plus by 6\\%\nfor merely 80 optimization steps. We believe our results highlight the huge\npotential of reinforcement learning in coder models.",
+  "hf_url": "https://huggingface.co/papers/2502.01718",
+  "arxiv_url": "https://arxiv.org/abs/2502.01718",
+  "published_at": "2025-02-03T18:46:04.000Z",
+  "upvotes": 28,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "automated large-scale test-case synthesis",
+    "preference pairs",
+    "Bradley-Terry loss",
+    "reward models",
+    "Llama-3.1-8B-Ins",
+    "Qwen2.5-Coder-7B-Ins",
+    "DeepSeek-V2.5",
+    "best-of-32 sampling",
+    "HumanEval",
+    "MBPP",
+    "BigCodeBench",
+    "LiveCodeBench",
+    "R1-style training",
+    "HumanEval-plus",
+    "MBPP-plus"
+  ],
+  "authors": [
+    "Huaye Zeng",
+    "Dongfu Jiang",
+    "Haozhe Wang",
+    "Ping Nie",
+    "Xiaotong Chen",
+    "Wenhu Chen"
+  ]
+}

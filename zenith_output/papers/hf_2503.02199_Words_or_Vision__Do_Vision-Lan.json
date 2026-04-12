@@ -1,0 +1,30 @@
+{
+  "id": "2503.02199",
+  "title": "Words or Vision: Do Vision-Language Models Have Blind Faith in Text?",
+  "abstract": "Vision-Language Models (VLMs) excel in integrating visual and textual\ninformation for vision-centric tasks, but their handling of inconsistencies\nbetween modalities is underexplored. We investigate VLMs' modality preferences\nwhen faced with visual data and varied textual inputs in vision-centered\nsettings. By introducing textual variations to four vision-centric tasks and\nevaluating ten Vision-Language Models (VLMs), we discover a ``blind faith\nin text'' phenomenon: VLMs disproportionately trust textual data over visual\ndata when inconsistencies arise, leading to significant performance drops under\ncorrupted text and raising safety concerns. We analyze factors influencing this\ntext bias, including instruction prompts, language model size, text relevance,\ntoken order, and the interplay between visual and textual certainty. While\ncertain factors, such as scaling up the language model size, slightly mitigate\ntext bias, others like token order can exacerbate it due to positional biases\ninherited from language models. To address this issue, we explore supervised\nfine-tuning with text augmentation and demonstrate its effectiveness in\nreducing text bias. Additionally, we provide a theoretical analysis suggesting\nthat the blind faith in text phenomenon may stem from an imbalance of pure text\nand multi-modal data during training. Our findings highlight the need for\nbalanced training and careful consideration of modality interactions in VLMs to\nenhance their robustness and reliability in handling multi-modal data\ninconsistencies.",
+  "hf_url": "https://huggingface.co/papers/2503.02199",
+  "arxiv_url": "https://arxiv.org/abs/2503.02199",
+  "published_at": "2025-03-04T02:21:07.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/d-ailin/blind-faith-in-text",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "VLMs",
+    "modality preferences",
+    "vision-centric tasks",
+    "text bias",
+    "instruction prompts",
+    "token order",
+    "cross-modal certainty",
+    "blind faith in text",
+    "supervised fine-tuning",
+    "text augmentation"
+  ],
+  "authors": [
+    "Ailin Deng",
+    "Tri Cao",
+    "Zhirui Chen",
+    "Bryan Hooi"
+  ]
+}

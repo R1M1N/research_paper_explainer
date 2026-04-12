@@ -1,0 +1,38 @@
+{
+  "id": "2511.18659",
+  "title": "CLaRa: Bridging Retrieval and Generation with Continuous Latent Reasoning",
+  "abstract": "Retrieval-augmented generation (RAG) enhances large language models (LLMs) with external knowledge but still suffers from long contexts and disjoint retrieval-generation optimization. In this work, we propose CLaRa (Continuous Latent Reasoning), a unified framework that performs embedding-based compression and joint optimization in a shared continuous space. To obtain semantically rich and retrievable compressed vectors, we introduce SCP, a key-preserving data synthesis framework using QA and paraphrase supervision. CLaRa then trains the reranker and generator end-to-end via a single language modeling loss, with gradients flowing through both modules using a differentiable top-k estimator. Theoretically, this unified optimization aligns retrieval relevance with answer quality. Experiments across multiple QA benchmarks show that CLaRa achieves state-of-the-art compression and reranking performance, often surpassing text-based fine-tuned baselines.",
+  "hf_url": "https://huggingface.co/papers/2511.18659",
+  "arxiv_url": "https://arxiv.org/abs/2511.18659",
+  "published_at": "2025-11-24T00:11:14.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/apple/ml-clara",
+  "org": "apple",
+  "tags": [
+    "RAG",
+    "large language models",
+    "external knowledge",
+    "long contexts",
+    "disjoint retrieval-generation optimization",
+    "CLaRa",
+    "continuous latent reasoning",
+    "embedding-based compression",
+    "joint optimization",
+    "shared continuous space",
+    "SCP",
+    "key-preserving data synthesis",
+    "QA",
+    "paraphrase supervision",
+    "reranker",
+    "generator",
+    "differentiable top-k estimator"
+  ],
+  "authors": [
+    "Jie He",
+    "Richard He Bai",
+    "Sinead Williamson",
+    "Jeff Z. Pan",
+    "Navdeep Jaitly",
+    "Yizhe Zhang"
+  ]
+}

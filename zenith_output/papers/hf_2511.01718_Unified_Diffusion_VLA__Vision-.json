@@ -1,0 +1,34 @@
+{
+  "id": "2511.01718",
+  "title": "Unified Diffusion VLA: Vision-Language-Action Model via Joint Discrete\n  Denoising Diffusion Process",
+  "abstract": "Vision-language-action (VLA) models aim to understand natural language\ninstructions and visual observations and to execute corresponding actions as an\nembodied agent. Recent work integrates future images into the\nunderstanding-acting loop, yielding unified VLAs that jointly understand,\ngenerate, and act -- reading text and images and producing future images and\nactions. However, these models either rely on external experts for modality\nunification or treat image generation and action prediction as separate\nprocesses, limiting the benefits of direct synergy between these tasks. Our\ncore philosophy is to optimize generation and action jointly through a\nsynchronous denoising process, where the iterative refinement enables actions\nto evolve from initialization, under constant and sufficient visual guidance.\nWe ground this philosophy in our proposed Unified Diffusion VLA and Joint\nDiscrete Denoising Diffusion Process (JD3P), which is a joint diffusion process\nthat integrates multiple modalities into a single denoising trajectory to serve\nas the key mechanism enabling understanding, generation, and acting to be\nintrinsically synergistic. Our model and theory are built on a unified\ntokenized space of all modalities and a hybrid attention mechanism. We further\npropose a two-stage training pipeline and several inference-time techniques\nthat optimize performance and efficiency. Our approach achieves\nstate-of-the-art performance on benchmarks such as CALVIN, LIBERO, and\nSimplerEnv with 4times faster inference than autoregressive methods, and we\ndemonstrate its effectiveness through in-depth analysis and real-world\nevaluations. Our project page is available at\nhttps://irpn-eai.github.io/UD-VLA.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2511.01718",
+  "arxiv_url": "https://arxiv.org/abs/2511.01718",
+  "published_at": "2025-11-03T16:26:54.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/OpenHelix-Team/UD-VLA",
+  "org": "HKUSTGZ",
+  "tags": [
+    "Unified Diffusion VLA",
+    "Joint Discrete Denoising Diffusion Process",
+    "JD3P",
+    "synchronous denoising process",
+    "unified tokenized space",
+    "hybrid attention mechanism",
+    "two-stage training pipeline",
+    "inference-time techniques",
+    "CALVIN",
+    "LIBERO",
+    "SimplerEnv"
+  ],
+  "authors": [
+    "Jiayi Chen",
+    "Wenxuan Song",
+    "Pengxiang Ding",
+    "Ziyang Zhou",
+    "Han Zhao",
+    "Feilong Tang",
+    "Donglin Wang",
+    "Haoang Li"
+  ]
+}

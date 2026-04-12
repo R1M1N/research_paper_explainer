@@ -1,0 +1,32 @@
+{
+  "id": "2508.06905",
+  "title": "MultiRef: Controllable Image Generation with Multiple Visual References",
+  "abstract": "Visual designers naturally draw inspiration from multiple visual references,\ncombining diverse elements and aesthetic principles to create artwork. However,\ncurrent image generative frameworks predominantly rely on single-source inputs\n-- either text prompts or individual reference images. In this paper, we focus\non the task of controllable image generation using multiple visual references.\nWe introduce MultiRef-bench, a rigorous evaluation framework comprising 990\nsynthetic and 1,000 real-world samples that require incorporating visual\ncontent from multiple reference images. The synthetic samples are synthetically\ngenerated through our data engine RefBlend, with 10 reference types and 33\nreference combinations. Based on RefBlend, we further construct a dataset\nMultiRef containing 38k high-quality images to facilitate further research. Our\nexperiments across three interleaved image-text models (i.e., OmniGen, ACE, and\nShow-o) and six agentic frameworks (e.g., ChatDiT and LLM + SD) reveal that\neven state-of-the-art systems struggle with multi-reference conditioning, with\nthe best model OmniGen achieving only 66.6% in synthetic samples and 79.0% in\nreal-world cases on average compared to the golden answer. These findings\nprovide valuable directions for developing more flexible and human-like\ncreative tools that can effectively integrate multiple sources of visual\ninspiration. The dataset is publicly available at: https://multiref.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2508.06905",
+  "arxiv_url": "https://arxiv.org/abs/2508.06905",
+  "published_at": "2025-08-09T09:36:21.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/Dipsy0830/MultiRef-code",
+  "org": null,
+  "tags": [
+    "MultiRef-bench",
+    "RefBlend",
+    "MultiRef",
+    "OmniGen",
+    "ACE",
+    "Show-o",
+    "ChatDiT",
+    "LLM + SD"
+  ],
+  "authors": [
+    "Ruoxi Chen",
+    "Dongping Chen",
+    "Siyuan Wu",
+    "Sinan Wang",
+    "Shiyun Lang",
+    "Petr Sushko",
+    "Gaoyang Jiang",
+    "Yao Wan",
+    "Ranjay Krishna"
+  ]
+}

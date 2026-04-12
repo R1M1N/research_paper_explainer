@@ -1,0 +1,34 @@
+{
+  "id": "2501.13926",
+  "title": "Can We Generate Images with CoT? Let's Verify and Reinforce Image\n  Generation Step by Step",
+  "abstract": "Chain-of-Thought (CoT) reasoning has been extensively explored in large\nmodels to tackle complex understanding tasks. However, it still remains an open\nquestion whether such strategies can be applied to verifying and reinforcing\nimage generation scenarios. In this paper, we provide the first comprehensive\ninvestigation of the potential of CoT reasoning to enhance autoregressive image\ngeneration. We focus on three techniques: scaling test-time computation for\nverification, aligning model preferences with Direct Preference Optimization\n(DPO), and integrating these techniques for complementary effects. Our results\ndemonstrate that these approaches can be effectively adapted and combined to\nsignificantly improve image generation performance. Furthermore, given the\npivotal role of reward models in our findings, we propose the Potential\nAssessment Reward Model (PARM) and PARM++, specialized for autoregressive image\ngeneration. PARM adaptively assesses each generation step through a potential\nassessment approach, merging the strengths of existing reward models, and\nPARM++ further introduces a reflection mechanism to self-correct the generated\nunsatisfactory image. Using our investigated reasoning strategies, we enhance a\nbaseline model, Show-o, to achieve superior results, with a significant +24%\nimprovement on the GenEval benchmark, surpassing Stable Diffusion 3 by +15%. We\nhope our study provides unique insights and paves a new path for integrating\nCoT reasoning with autoregressive image generation. Code and models are\nreleased at https://github.com/ZiyuGuo99/Image-Generation-CoT",
+  "hf_url": "https://huggingface.co/papers/2501.13926",
+  "arxiv_url": "https://arxiv.org/abs/2501.13926",
+  "published_at": "2025-01-23T18:59:43.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/ZiyuGuo99/Image-Generation-CoT",
+  "org": null,
+  "tags": [
+    "Chain-of-Thought reasoning",
+    "autoregressive image generation",
+    "scaling test-time computation",
+    "Direct Preference Optimization",
+    "potential assessment",
+    "reflection mechanism",
+    "reward models",
+    "PARM",
+    "PARM++",
+    "Show-o",
+    "GenEval benchmark",
+    "Stable Diffusion 3"
+  ],
+  "authors": [
+    "Ziyu Guo",
+    "Renrui Zhang",
+    "Chengzhuo Tong",
+    "Zhizheng Zhao",
+    "Peng Gao",
+    "Hongsheng Li",
+    "Pheng-Ann Heng"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2506.14245",
+  "title": "Reinforcement Learning with Verifiable Rewards Implicitly Incentivizes\n  Correct Reasoning in Base LLMs",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as a\npromising paradigm for advancing the reasoning capabilities of Large Language\nModels (LLMs). However, a critical paradox clouds its efficacy: RLVR-tuned\nmodels often underperform their base models on the Pass@K metric for\nsolution-finding, leading to the hypothesis that RLVR merely re-weights\nexisting reasoning paths at the cost of reasoning diversity. In this work, we\nresolve this contradiction by identifying the source of the problem: the\nPass@K metric itself is a flawed measure of reasoning, as it credits correct\nfinal answers that probably arise from inaccurate or incomplete chains of\nthought (CoTs). To address this, we introduce a more precise evaluation metric,\nCoT-Pass@K, which mandates that both the reasoning path and the final\nanswer be correct. We provide a new theoretical foundation that formalizes how\nRLVR, unlike traditional RL, is uniquely structured to incentivize logical\nintegrity. Our empirical results are supportive: using CoT-Pass@K, we\nobserve that RLVR can incentivize the generalization of correct reasoning for\nall values of K. Furthermore, by analyzing the training dynamics, we find\nthat this enhanced reasoning capability emerges early in the training process\nand smoothly generalizes. Our work provides a clear perspective on the role of\nRLVR, offers a more reliable method for its evaluation, and confirms its\npotential to genuinely advance machine reasoning.",
+  "hf_url": "https://huggingface.co/papers/2506.14245",
+  "arxiv_url": "https://arxiv.org/abs/2506.14245",
+  "published_at": "2025-06-17T07:06:56.000Z",
+  "upvotes": 45,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "LLMS",
+    "Pass@K",
+    "chains of thought",
+    "CoT-Pass@K",
+    "logical integrity",
+    "machine reasoning",
+    "training dynamics"
+  ],
+  "authors": [
+    "Xumeng Wen",
+    "Zihan Liu",
+    "Shun Zheng",
+    "Zhijian Xu",
+    "Shengyu Ye",
+    "Zhirong Wu",
+    "Xiao Liang",
+    "Yang Wang",
+    "Junjie Li",
+    "Ziming Miao",
+    "Jiang Bian",
+    "Mao Yang"
+  ]
+}

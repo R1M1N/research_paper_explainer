@@ -1,0 +1,36 @@
+{
+  "id": "2510.13940",
+  "title": "Less is More: Improving LLM Reasoning with Minimal Test-Time\n  Intervention",
+  "abstract": "Recent progress in large language models (LLMs) has focused on test-time\nscaling to improve reasoning via increased inference computation, but often at\nthe cost of efficiency. We revisit test-time behavior and uncover a simple yet\nunderexplored phenomenon: reasoning uncertainty is highly localized-only a\nsmall subset of high-entropy tokens dominantly affects output correctness.\nMotivated by this, we propose Minimal Test-Time Intervention (MTI), a\ntraining-free framework that enhances reasoning accuracy and stability with\nminimal overhead. MTI includes: (i) Selective CFG intervention, applying\nclassifier-free guidance only at uncertain positions; and (ii) Lightweight\nnegative-prompt guidance, reusing the main model's KV cache to approximate\nunconditional decoding efficiently. MTI yields consistent gains across general,\ncoding, and STEM tasks-e.g., +1.35% average improvement on eight benchmarks for\nQwen3-8B-Base and +5% on AIME2024 using Qwen3-32B-Reasoning-while remaining\nhighly efficient.",
+  "hf_url": "https://huggingface.co/papers/2510.13940",
+  "arxiv_url": "https://arxiv.org/abs/2510.13940",
+  "published_at": "2025-10-15T17:59:45.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/EnVision-Research/MTI",
+  "org": "HKUSTGZ",
+  "tags": [
+    "large language models",
+    "test-time scaling",
+    "reasoning uncertainty",
+    "high-entropy tokens",
+    "Minimal Test-Time Intervention",
+    "Selective CFG intervention",
+    "classifier-free guidance",
+    "Lightweight negative-prompt guidance",
+    "KV cache",
+    "unconditional decoding",
+    "Qwen3-8B-Base",
+    "Qwen3-32B-Reasoning",
+    "AIME2024"
+  ],
+  "authors": [
+    "Zhen Yang",
+    "Mingyang Zhang",
+    "Feng Chen",
+    "Ganggui Ding",
+    "Liang Hou",
+    "Xin Tao",
+    "Pengfei Wan",
+    "Ying-Cong Chen"
+  ]
+}

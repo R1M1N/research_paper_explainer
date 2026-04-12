@@ -1,0 +1,34 @@
+{
+  "id": "2502.06049",
+  "title": "LM2: Large Memory Models",
+  "abstract": "This paper introduces the Large Memory Model (LM2), a decoder-only\nTransformer architecture enhanced with an auxiliary memory module that aims to\naddress the limitations of standard Transformers in multi-step reasoning,\nrelational argumentation, and synthesizing information distributed over long\ncontexts. The proposed LM2 incorporates a memory module that acts as a\ncontextual representation repository, interacting with input tokens via cross\nattention and updating through gating mechanisms. To preserve the Transformers\ngeneral-purpose capabilities, LM2 maintains the original information flow while\nintegrating a complementary memory pathway. Experimental results on the\nBABILong benchmark demonstrate that the LM2model outperforms both the\nmemory-augmented RMT model by 37.1% and the baseline Llama-3.2 model by 86.3%\non average across tasks. LM2 exhibits exceptional capabilities in multi-hop\ninference, numerical reasoning, and large-context question-answering. On the\nMMLU dataset, it achieves a 5.0% improvement over a pre-trained vanilla model,\ndemonstrating that its memory module does not degrade performance on general\ntasks. Further, in our analysis, we explore the memory interpretability,\neffectiveness of memory modules, and test-time behavior. Our findings emphasize\nthe importance of explicit memory in enhancing Transformer architectures.",
+  "hf_url": "https://huggingface.co/papers/2502.06049",
+  "arxiv_url": "https://arxiv.org/abs/2502.06049",
+  "published_at": "2025-02-09T22:11:42.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/convergence-ai/lm2",
+  "org": null,
+  "tags": [
+    "Transformer architecture",
+    "memory module",
+    "cross attention",
+    "gating mechanisms",
+    "multi-hop inference",
+    "numerical reasoning",
+    "large-context question-answering",
+    "MMLU dataset",
+    "memory interpretability",
+    "memory module effectiveness",
+    "test-time behavior"
+  ],
+  "authors": [
+    "Jikun Kang",
+    "Wenqi Wu",
+    "Filippos Christianos",
+    "Alex J. Chan",
+    "Fraser Greenlee",
+    "George Thomas",
+    "Marvin Purtorab",
+    "Andy Toulis"
+  ]
+}

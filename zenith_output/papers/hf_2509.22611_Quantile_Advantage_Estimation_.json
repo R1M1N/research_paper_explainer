@@ -1,0 +1,34 @@
+{
+  "id": "2509.22611",
+  "title": "Quantile Advantage Estimation for Entropy-Safe Reasoning",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) strengthens LLM\nreasoning, but training often oscillates between {entropy collapse} and\n{entropy explosion}. We trace both hazards to the mean baseline used in\nvalue-free RL (e.g., GRPO and DAPO), which improperly penalizes\nnegative-advantage samples under reward outliers. We propose {Quantile\nAdvantage Estimation} (QAE), replacing the mean with a group-wise K-quantile\nbaseline. QAE induces a response-level, two-regime gate: on hard queries (p <=\n1 - K) it reinforces rare successes, while on easy queries (p > 1 - K) it\ntargets remaining failures. Under first-order softmax updates, we prove\n{two-sided entropy safety}, giving lower and upper bounds on one-step entropy\nchange that curb explosion and prevent collapse. Empirically, this minimal\nmodification stabilizes entropy, sparsifies credit assignment (with tuned K,\nroughly 80% of responses receive zero advantage), and yields sustained pass@1\ngains on Qwen3-8B/14B-Base across AIME 2024/2025 and AMC 2023. These results\nidentify {baseline design} -- rather than token-level heuristics -- as the\nprimary mechanism for scaling RLVR.",
+  "hf_url": "https://huggingface.co/papers/2509.22611",
+  "arxiv_url": "https://arxiv.org/abs/2509.22611",
+  "published_at": "2025-09-26T17:37:52.000Z",
+  "upvotes": 118,
+  "github_url": "https://github.com/junkangwu/QAE",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "entropy collapse",
+    "entropy explosion",
+    "value-free RL",
+    "GRPO",
+    "DAPO",
+    "Quantile Advantage Estimation",
+    "K-quantile baseline",
+    "two-sided entropy safety",
+    "pass@1",
+    "AIME",
+    "AMC",
+    "baseline design"
+  ],
+  "authors": [
+    "Junkang Wu",
+    "Kexin Huang",
+    "Jiancan Wu",
+    "An Zhang",
+    "Xiang Wang",
+    "Xiangnan He"
+  ]
+}

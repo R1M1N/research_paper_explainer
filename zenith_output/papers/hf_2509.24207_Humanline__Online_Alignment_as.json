@@ -1,0 +1,27 @@
+{
+  "id": "2509.24207",
+  "title": "Humanline: Online Alignment as Perceptual Loss",
+  "abstract": "Online alignment (e.g., GRPO) is generally more performant than offline\nalignment (e.g., DPO) -- but why? Drawing on prospect theory from behavioral\neconomics, we propose a human-centric explanation. We prove that online\non-policy sampling better approximates the human-perceived distribution of what\nthe model can produce, and PPO/GRPO-style clipping -- originally introduced to\njust stabilize training -- recovers a perceptual bias in how humans perceive\nprobability. In this sense, PPO/GRPO act as perceptual losses already. Our\ntheory further suggests that the online/offline dichotomy is itself incidental\nto maximizing human utility, since we can achieve the same effect by\nselectively training on any data in a manner that mimics human perception,\nrather than restricting ourselves to online on-policy data. Doing so would\nallow us to post-train more quickly, cheaply, and flexibly without sacrificing\nperformance. To this end, we propose a design pattern that explicitly\nincorporates perceptual distortions of probability into objectives like\nDPO/KTO/GRPO, creating humanline variants of them. Surprisingly, we find that\nthese humanline variants, even when trained with offline off-policy data, can\nmatch the performance of their online counterparts on both verifiable and\nunverifiable tasks.",
+  "hf_url": "https://huggingface.co/papers/2509.24207",
+  "arxiv_url": "https://arxiv.org/abs/2509.24207",
+  "published_at": "2025-09-29T02:41:16.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": "PrincetonUniversity",
+  "tags": [
+    "GRPO",
+    "DPO",
+    "prospect theory",
+    "on-policy sampling",
+    "PPO",
+    "perceptual bias",
+    "perceptual losses",
+    "humanline variants",
+    "KTO"
+  ],
+  "authors": [
+    "Sijia Liu",
+    "Niklas Muennighoff",
+    "Kawin Ethayarajh"
+  ]
+}

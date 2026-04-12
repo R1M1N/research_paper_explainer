@@ -1,0 +1,33 @@
+{
+  "id": "2510.11602",
+  "title": "Deconstructing Attention: Investigating Design Principles for Effective\n  Language Modeling",
+  "abstract": "The success of Transformer language models is widely credited to their\ndot-product attention mechanism, which interweaves a set of key design\nprinciples: mixing information across positions (enabling multi-token\ninteractions), sequence-dependent activations (where attention weights adapt to\neach input), a specific mathematical form (dot-product similarities plus\nsoftmax weighting), and coupling of queries and keys to evolving hidden states\n(grounding attention in the current layer). However, the necessity of each of\nthese principles remains largely untested. In this work, we systematically\ndeconstruct attention by designing controlled variants that selectively relax\nthese principles, applied both uniformly across all layers and in hybrid\narchitectures where only some layers retain standard attention. Our empirical\nanalysis reveals that mechanisms for mixing tokens are indispensable, as their\nabsence collapses models to near-random behavior, while the exact mathematical\nform and sequence dependency can be substantially relaxed, especially when\npreserved in just a subset of layers. Surprisingly, even variants that fail in\nisolation can achieve robust performance when interleaved with standard\nattention, highlighting a cooperative effect. These findings deepen our\nunderstanding of what truly underpins attention's effectiveness and open new\navenues for simplifying language models without sacrificing performance.",
+  "hf_url": "https://huggingface.co/papers/2510.11602",
+  "arxiv_url": "https://arxiv.org/abs/2510.11602",
+  "published_at": "2025-10-13T16:42:14.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/HUIYINXUE/DeconAttn",
+  "org": null,
+  "tags": [
+    "Transformer language models",
+    "dot-product attention mechanism",
+    "key design principles",
+    "multi-token interactions",
+    "sequence-dependent activations",
+    "dot-product similarities",
+    "softmax weighting",
+    "queries",
+    "keys",
+    "hidden states",
+    "controlled variants",
+    "hybrid architectures",
+    "empirical analysis",
+    "token mixing",
+    "cooperative effect"
+  ],
+  "authors": [
+    "Huiyin Xue",
+    "Nafise Sadat Moosavi",
+    "Nikolaos Aletras"
+  ]
+}

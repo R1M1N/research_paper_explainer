@@ -1,0 +1,26 @@
+{
+  "id": "2504.07092",
+  "title": "Are We Done with Object-Centric Learning?",
+  "abstract": "Object-centric learning (OCL) seeks to learn representations that only encode\nan object, isolated from other objects or background cues in a scene. This\napproach underpins various aims, including out-of-distribution (OOD)\ngeneralization, sample-efficient composition, and modeling of structured\nenvironments. Most research has focused on developing unsupervised mechanisms\nthat separate objects into discrete slots in the representation space,\nevaluated using unsupervised object discovery. However, with recent\nsample-efficient segmentation models, we can separate objects in the pixel\nspace and encode them independently. This achieves remarkable zero-shot\nperformance on OOD object discovery benchmarks, is scalable to foundation\nmodels, and can handle a variable number of slots out-of-the-box. Hence, the\ngoal of OCL methods to obtain object-centric representations has been largely\nachieved. Despite this progress, a key question remains: How does the ability\nto separate objects within a scene contribute to broader OCL objectives, such\nas OOD generalization? We address this by investigating the OOD generalization\nchallenge caused by spurious background cues through the lens of OCL. We\npropose a novel, training-free probe called Object-Centric\nClassification with Applied Masks (OCCAM), demonstrating that\nsegmentation-based encoding of individual objects significantly outperforms\nslot-based OCL methods. However, challenges in real-world applications remain.\nWe provide the toolbox for the OCL community to use scalable object-centric\nrepresentations, and focus on practical applications and fundamental questions,\nsuch as understanding object perception in human cognition. Our code is\navailable https://github.com/AlexanderRubinstein/OCCAM{here}.",
+  "hf_url": "https://huggingface.co/papers/2504.07092",
+  "arxiv_url": "https://arxiv.org/abs/2504.07092",
+  "published_at": "2025-04-09T17:59:05.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/AlexanderRubinstein/OCCAM",
+  "org": null,
+  "tags": [
+    "object-centric learning (OCL)",
+    "out-of-distribution (OOD) generalization",
+    "unsupervised object discovery",
+    "pixel space",
+    "segmentation models",
+    "slot-based OCL",
+    "Object-Centric Classification with Applied Masks (OCCAM)"
+  ],
+  "authors": [
+    "Alexander Rubinstein",
+    "Ameya Prabhu",
+    "Matthias Bethge",
+    "Seong Joon Oh"
+  ]
+}

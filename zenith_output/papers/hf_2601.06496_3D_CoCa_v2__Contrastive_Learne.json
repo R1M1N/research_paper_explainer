@@ -1,0 +1,25 @@
+{
+  "id": "2601.06496",
+  "title": "3D CoCa v2: Contrastive Learners with Test-Time Search for Generalizable Spatial Intelligence",
+  "abstract": "Spatial intelligence refers to the ability to perceive, reason about, and describe objects and their relationships within three-dimensional environments, forming a foundation for embodied perception and scene understanding. 3D captioning aims to describe 3D scenes in natural language; however, it remains challenging due to the sparsity and irregularity of point clouds and, more critically, the weak grounding and limited out-of-distribution (OOD) generalization of existing captioners across drastically different environments, including indoor and outdoor 3D scenes. To address this challenge, we propose 3D CoCa v2, a generalizable 3D captioning framework that unifies contrastive vision-language learning with 3D caption generation and further improves robustness via test-time search (TTS) without updating the captioner parameters. 3D CoCa v2 builds on a frozen CLIP-based semantic prior, a spatially-aware 3D scene encoder for geometry, and a multimodal decoder jointly optimized with contrastive and captioning objectives, avoiding external detectors or handcrafted proposals. At inference, TTS produces diverse caption candidates and performs reward-guided selection using a compact scene summary. Experiments show improvements over 3D CoCa of +1.50 CIDEr@0.5IoU on ScanRefer and +1.61 CIDEr@0.5IoU on Nr3D, and +3.8 CIDEr@0.25 in zero-shot OOD evaluation on TOD3Cap. Code will be released at https://github.com/AIGeeksGroup/3DCoCav2.",
+  "hf_url": "https://huggingface.co/papers/2601.06496",
+  "arxiv_url": "https://arxiv.org/abs/2601.06496",
+  "published_at": "2026-01-10T09:13:10.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/AIGeeksGroup/3DCoCav2",
+  "org": "PekingUniversity",
+  "tags": [
+    "3D captioning",
+    "contrastive vision-language learning",
+    "spatially-aware 3D scene encoder",
+    "multimodal decoder",
+    "test-time search",
+    "zero-shot OOD evaluation",
+    "CLIP-based semantic prior"
+  ],
+  "authors": [
+    "Hao Tang",
+    "Ting Huang",
+    "Zeyu Zhang"
+  ]
+}

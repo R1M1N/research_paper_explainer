@@ -1,0 +1,24 @@
+{
+  "id": "2503.16924",
+  "title": "Optimized Minimal 3D Gaussian Splatting",
+  "abstract": "3D Gaussian Splatting (3DGS) has emerged as a powerful representation for\nreal-time, high-performance rendering, enabling a wide range of applications.\nHowever, representing 3D scenes with numerous explicit Gaussian primitives\nimposes significant storage and memory overhead. Recent studies have shown that\nhigh-quality rendering can be achieved with a substantially reduced number of\nGaussians when represented with high-precision attributes. Nevertheless,\nexisting 3DGS compression methods still rely on a relatively large number of\nGaussians, focusing primarily on attribute compression. This is because a\nsmaller set of Gaussians becomes increasingly sensitive to lossy attribute\ncompression, leading to severe quality degradation. Since the number of\nGaussians is directly tied to computational costs, it is essential to reduce\nthe number of Gaussians effectively rather than only optimizing storage. In\nthis paper, we propose Optimized Minimal Gaussians representation (OMG), which\nsignificantly reduces storage while using a minimal number of primitives.\nFirst, we determine the distinct Gaussian from the near ones, minimizing\nredundancy without sacrificing quality. Second, we propose a compact and\nprecise attribute representation that efficiently captures both continuity and\nirregularity among primitives. Additionally, we propose a sub-vector\nquantization technique for improved irregularity representation, maintaining\nfast training with a negligible codebook size. Extensive experiments\ndemonstrate that OMG reduces storage requirements by nearly 50% compared to the\nprevious state-of-the-art and enables 600+ FPS rendering while maintaining high\nrendering quality. Our source code is available at\nhttps://maincold2.github.io/omg/.",
+  "hf_url": "https://huggingface.co/papers/2503.16924",
+  "arxiv_url": "https://arxiv.org/abs/2503.16924",
+  "published_at": "2025-03-21T07:41:45.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/maincold2/OMG",
+  "org": null,
+  "tags": [
+    "Gaussian primitives",
+    "3D Gaussian Splatting",
+    "attribute compression",
+    "distinct Gaussian",
+    "sub-vector quantization",
+    "high-precision attributes"
+  ],
+  "authors": [
+    "Joo Chan Lee",
+    "Jong Hwan Ko",
+    "Eunbyung Park"
+  ]
+}

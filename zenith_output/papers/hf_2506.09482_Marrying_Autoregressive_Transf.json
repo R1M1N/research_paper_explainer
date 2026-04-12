@@ -1,0 +1,29 @@
+{
+  "id": "2506.09482",
+  "title": "Marrying Autoregressive Transformer and Diffusion with Multi-Reference\n  Autoregression",
+  "abstract": "We introduce TransDiff, the first image generation model that marries\nAutoregressive (AR) Transformer with diffusion models. In this joint modeling\nframework, TransDiff encodes labels and images into high-level semantic\nfeatures and employs a diffusion model to estimate the distribution of image\nsamples. On the ImageNet 256x256 benchmark, TransDiff significantly outperforms\nother image generation models based on standalone AR Transformer or diffusion\nmodels. Specifically, TransDiff achieves a Fr\\'echet Inception Distance (FID)\nof 1.61 and an Inception Score (IS) of 293.4, and further provides x2 faster\ninference latency compared to state-of-the-art methods based on AR Transformer\nand x112 faster inference compared to diffusion-only models. Furthermore,\nbuilding on the TransDiff model, we introduce a novel image generation paradigm\ncalled Multi-Reference Autoregression (MRAR), which performs autoregressive\ngeneration by predicting the next image. MRAR enables the model to reference\nmultiple previously generated images, thereby facilitating the learning of more\ndiverse representations and improving the quality of generated images in\nsubsequent iterations. By applying MRAR, the performance of TransDiff is\nimproved, with the FID reduced from 1.61 to 1.42. We expect TransDiff to open\nup a new frontier in the field of image generation.",
+  "hf_url": "https://huggingface.co/papers/2506.09482",
+  "arxiv_url": "https://arxiv.org/abs/2506.09482",
+  "published_at": "2025-06-11T07:50:31.000Z",
+  "upvotes": 45,
+  "github_url": "https://github.com/TransDiff/TransDiff",
+  "org": null,
+  "tags": [
+    "Autoregressive (AR) Transformer",
+    "diffusion models",
+    "high-level semantic features",
+    "Fr\\'echet Inception Distance (FID)",
+    "Inception Score (IS)",
+    "Multi-Reference Autoregression (MRAR)"
+  ],
+  "authors": [
+    "Dingcheng Zhen",
+    "Qian Qiao",
+    "Tan Yu",
+    "Kangxi Wu",
+    "Ziwei Zhang",
+    "Siyuan Liu",
+    "Shunshun Yin",
+    "Ming Tao"
+  ]
+}

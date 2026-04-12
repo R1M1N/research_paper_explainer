@@ -1,0 +1,37 @@
+{
+  "id": "2506.09967",
+  "title": "Resa: Transparent Reasoning Models via SAEs",
+  "abstract": "How cost-effectively can we elicit strong reasoning in language models by\nleveraging their underlying representations? We answer this question with Resa,\na family of 1.5B reasoning models trained via a novel and efficient sparse\nautoencoder tuning (SAE-Tuning) procedure. This method first trains an SAE to\ncapture reasoning abilities from a source model, and then uses the trained SAE\nto guide a standard supervised fine-tuning process to elicit such abilities in\na target model, all using verified question-answer data without any reasoning\ntraces. Notably, when applied to certain base models before further RL\npost-training, SAE-Tuning retains >97% of its RL-trained counterpart's\nreasoning performance while reducing training costs by >2000x to roughly \\1\nand training time by >450x to around 20 minutes. Furthermore, when applied to\nlightly RL-trained models (e.g., within 1 hour on 2 GPUs), it enables reasoning\nperformance such as 43.33% Pass@1 on AIME24 and 90% Pass@1 on AMC23 for only\naround 1 additional cost. Surprisingly, the reasoning abilities extracted via\nSAEs are potentially both generalizable and modular. Generality means abilities\nextracted from one dataset still elevate performance on a larger and\noverlapping corpus. Modularity means abilities extracted from Qwen or Qwen-Math\ncan be attached to the R1-Distill model at test time, without any retraining,\nand yield comparable gains. Extensive ablations validate these findings and all\nartifacts are fully open-sourced.",
+  "hf_url": "https://huggingface.co/papers/2506.09967",
+  "arxiv_url": "https://arxiv.org/abs/2506.09967",
+  "published_at": "2025-06-11T17:44:01.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/shangshang-wang/Resa",
+  "org": null,
+  "tags": [
+    "sparse autoencoder tuning",
+    "SAE-Tuning",
+    "reasoning models",
+    "verification",
+    "sparse autoencoders",
+    "supervised fine-tuning",
+    "RL post-training",
+    "Pass@1",
+    "AIME24",
+    "AMC23",
+    "generality",
+    "modularity",
+    "R1-Distill",
+    "Qwen",
+    "Qwen-Math"
+  ],
+  "authors": [
+    "Shangshang Wang",
+    "Julian Asilis",
+    "\u00d6mer Faruk Akg\u00fcl",
+    "Enes Burak Bilgin",
+    "Ollie Liu",
+    "Deqing Fu",
+    "Willie Neiswanger"
+  ]
+}

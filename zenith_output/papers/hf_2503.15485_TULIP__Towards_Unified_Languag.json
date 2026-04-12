@@ -1,0 +1,42 @@
+{
+  "id": "2503.15485",
+  "title": "TULIP: Towards Unified Language-Image Pretraining",
+  "abstract": "Despite the recent success of image-text contrastive models like CLIP and\nSigLIP, these models often struggle with vision-centric tasks that demand\nhigh-fidelity image understanding, such as counting, depth estimation, and\nfine-grained object recognition. These models, by performing language\nalignment, tend to prioritize high-level semantics over visual understanding,\nweakening their image understanding. On the other hand, vision-focused models\nare great at processing visual information but struggle to understand language,\nlimiting their flexibility for language-driven tasks. In this work, we\nintroduce TULIP, an open-source, drop-in replacement for existing CLIP-like\nmodels. Our method leverages generative data augmentation, enhanced image-image\nand text-text contrastive learning, and image/text reconstruction\nregularization to learn fine-grained visual features while preserving global\nsemantic alignment. Our approach, scaling to over 1B parameters, outperforms\nexisting state-of-the-art (SOTA) models across multiple benchmarks,\nestablishing a new SOTA zero-shot performance on ImageNet-1K, delivering up to\na 2times enhancement over SigLIP on RxRx1 in linear probing for few-shot\nclassification, and improving vision-language models, achieving over 3times\nhigher scores than SigLIP on MMVP. Our code/checkpoints are available at\nhttps://tulip-berkeley.github.io",
+  "hf_url": "https://huggingface.co/papers/2503.15485",
+  "arxiv_url": "https://arxiv.org/abs/2503.15485",
+  "published_at": "2025-03-19T17:58:57.000Z",
+  "upvotes": 49,
+  "github_url": "https://github.com/tulip-berkeley/open_clip",
+  "org": null,
+  "tags": [
+    "CLIP",
+    "SigLIP",
+    "vision-centric tasks",
+    "high-fidelity image understanding",
+    "counting",
+    "depth estimation",
+    "fine-grained object recognition",
+    "language alignment",
+    "generative data augmentation",
+    "image-image contrastive learning",
+    "text-text contrastive learning",
+    "image/text reconstruction regularization",
+    "ImageNet-1K",
+    "RxRx1",
+    "zero-shot performance",
+    "few-shot classification",
+    "vision-language models",
+    "MMVP"
+  ],
+  "authors": [
+    "Zineng Tang",
+    "Long Lian",
+    "Seun Eisape",
+    "XuDong Wang",
+    "Roei Herzig",
+    "Adam Yala",
+    "Alane Suhr",
+    "Trevor Darrell",
+    "David M. Chan"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2507.07984",
+  "title": "OST-Bench: Evaluating the Capabilities of MLLMs in Online\n  Spatio-temporal Scene Understanding",
+  "abstract": "Recent advances in multimodal large language models (MLLMs) have shown\nremarkable capabilities in integrating vision and language for complex\nreasoning. While most existing benchmarks evaluate models under offline\nsettings with a fixed set of pre-recorded inputs, we introduce OST-Bench, a\nbenchmark designed to evaluate Online Spatio-Temporal understanding from the\nperspective of an agent actively exploring a scene. The Online aspect\nemphasizes the need to process and reason over incrementally acquired\nobservations, while the Spatio-Temporal component requires integrating current\nvisual inputs with historical memory to support dynamic spatial reasoning.\nOST-Bench better reflects the challenges of real-world embodied perception.\nBuilt on an efficient data collection pipeline, OST-Bench consists of 1.4k\nscenes and 10k question-answer pairs collected from ScanNet, Matterport3D, and\nARKitScenes. We evaluate several leading MLLMs on OST-Bench and observe that\nthey fall short on tasks requiring complex spatio-temporal reasoning. Under the\nonline setting, their accuracy declines as the exploration horizon extends and\nthe memory grows. Through further experimental analysis, we identify common\nerror patterns across models and find that both complex clue-based spatial\nreasoning demands and long-term memory retrieval requirements significantly\ndrop model performance along two separate axes, highlighting the core\nchallenges that must be addressed to improve online embodied reasoning. To\nfoster further research and development in the field, our codes, dataset, and\nbenchmark are available. Our project page is:\nhttps://rbler1234.github.io/OSTBench.github.io/",
+  "hf_url": "https://huggingface.co/papers/2507.07984",
+  "arxiv_url": "https://arxiv.org/abs/2507.07984",
+  "published_at": "2025-07-10T17:56:07.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/OpenRobotLab/OST-Bench",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "MLLMs",
+    "OST-Bench",
+    "Online Spatio-Temporal understanding",
+    "ScanNet",
+    "Matterport3D",
+    "ARKitScenes",
+    "spatio-temporal reasoning",
+    "long-term memory retrieval"
+  ],
+  "authors": [
+    "JingLi Lin",
+    "Chenming Zhu",
+    "Runsen Xu",
+    "Xiaohan Mao",
+    "Xihui Liu",
+    "Tai Wang",
+    "Jiangmiao Pang"
+  ]
+}

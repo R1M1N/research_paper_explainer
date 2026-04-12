@@ -1,0 +1,31 @@
+{
+  "id": "2403.14614",
+  "title": "AdaIR: Adaptive All-in-One Image Restoration via Frequency Mining and\n  Modulation",
+  "abstract": "In the image acquisition process, various forms of degradation, including\nnoise, haze, and rain, are frequently introduced. These degradations typically\narise from the inherent limitations of cameras or unfavorable ambient\nconditions. To recover clean images from degraded versions, numerous\nspecialized restoration methods have been developed, each targeting a specific\ntype of degradation. Recently, all-in-one algorithms have garnered significant\nattention by addressing different types of degradations within a single model\nwithout requiring prior information of the input degradation type. However,\nthese methods purely operate in the spatial domain and do not delve into the\ndistinct frequency variations inherent to different degradation types. To\naddress this gap, we propose an adaptive all-in-one image restoration network\nbased on frequency mining and modulation. Our approach is motivated by the\nobservation that different degradation types impact the image content on\ndifferent frequency subbands, thereby requiring different treatments for each\nrestoration task. Specifically, we first mine low- and high-frequency\ninformation from the input features, guided by the adaptively decoupled spectra\nof the degraded image. The extracted features are then modulated by a\nbidirectional operator to facilitate interactions between different frequency\ncomponents. Finally, the modulated features are merged into the original input\nfor a progressively guided restoration. With this approach, the model achieves\nadaptive reconstruction by accentuating the informative frequency subbands\naccording to different input degradations. Extensive experiments demonstrate\nthat the proposed method achieves state-of-the-art performance on different\nimage restoration tasks, including denoising, dehazing, deraining, motion\ndeblurring, and low-light image enhancement. Our code is available at\nhttps://github.com/c-yn/AdaIR.",
+  "hf_url": "https://huggingface.co/papers/2403.14614",
+  "arxiv_url": "https://arxiv.org/abs/2403.14614",
+  "published_at": "2024-03-21T17:58:14.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/c-yn/adair",
+  "org": null,
+  "tags": [
+    "frequency mining",
+    "frequency modulation",
+    "bidirectional operator",
+    "frequency subbands",
+    "adaptive reconstruction",
+    "denoising",
+    "dehazing",
+    "deraining",
+    "motion deblurring",
+    "low-light image enhancement"
+  ],
+  "authors": [
+    "Yuning Cui",
+    "Syed Waqas Zamir",
+    "Salman Khan",
+    "Alois Knoll",
+    "Mubarak Shah",
+    "Fahad Shahbaz Khan"
+  ]
+}

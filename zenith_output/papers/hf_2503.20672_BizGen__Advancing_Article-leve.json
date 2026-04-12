@@ -1,0 +1,36 @@
+{
+  "id": "2503.20672",
+  "title": "BizGen: Advancing Article-level Visual Text Rendering for Infographics\n  Generation",
+  "abstract": "Recently, state-of-the-art text-to-image generation models, such as Flux and\nIdeogram 2.0, have made significant progress in sentence-level visual text\nrendering. In this paper, we focus on the more challenging scenarios of\narticle-level visual text rendering and address a novel task of generating\nhigh-quality business content, including infographics and slides, based on user\nprovided article-level descriptive prompts and ultra-dense layouts. The\nfundamental challenges are twofold: significantly longer context lengths and\nthe scarcity of high-quality business content data.\n  In contrast to most previous works that focus on a limited number of\nsub-regions and sentence-level prompts, ensuring precise adherence to\nultra-dense layouts with tens or even hundreds of sub-regions in business\ncontent is far more challenging. We make two key technical contributions: (i)\nthe construction of scalable, high-quality business content dataset, i.e.,\nInfographics-650K, equipped with ultra-dense layouts and prompts by\nimplementing a layer-wise retrieval-augmented infographic generation scheme;\nand (ii) a layout-guided cross attention scheme, which injects tens of\nregion-wise prompts into a set of cropped region latent space according to the\nultra-dense layouts, and refine each sub-regions flexibly during inference\nusing a layout conditional CFG.\n  We demonstrate the strong results of our system compared to previous SOTA\nsystems such as Flux and SD3 on our BizEval prompt set. Additionally, we\nconduct thorough ablation experiments to verify the effectiveness of each\ncomponent. We hope our constructed Infographics-650K and BizEval can encourage\nthe broader community to advance the progress of business content generation.",
+  "hf_url": "https://huggingface.co/papers/2503.20672",
+  "arxiv_url": "https://arxiv.org/abs/2503.20672",
+  "published_at": "2025-03-26T16:04:57.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/1230young/bizgen",
+  "org": null,
+  "tags": [
+    "text-to-image generation",
+    "Flux",
+    "Ideogram 2.0",
+    "article-level visual text rendering",
+    "infographics",
+    "slides",
+    "ultra-dense layouts",
+    "Infographics-650K",
+    "layer-wise retrieval-augmented infographic generation",
+    "layout-guided cross attention",
+    "CFG",
+    "BizEval"
+  ],
+  "authors": [
+    "Yuyang Peng",
+    "Shishi Xiao",
+    "Keming Wu",
+    "Qisheng Liao",
+    "Bohan Chen",
+    "Kevin Lin",
+    "Danqing Huang",
+    "Ji Li",
+    "Yuhui Yuan"
+  ]
+}

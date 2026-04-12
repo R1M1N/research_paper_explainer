@@ -1,0 +1,32 @@
+{
+  "id": "2501.03059",
+  "title": "Through-The-Mask: Mask-based Motion Trajectories for Image-to-Video\n  Generation",
+  "abstract": "We consider the task of Image-to-Video (I2V) generation, which involves\ntransforming static images into realistic video sequences based on a textual\ndescription. While recent advancements produce photorealistic outputs, they\nfrequently struggle to create videos with accurate and consistent object\nmotion, especially in multi-object scenarios. To address these limitations, we\npropose a two-stage compositional framework that decomposes I2V generation\ninto: (i) An explicit intermediate representation generation stage, followed by\n(ii) A video generation stage that is conditioned on this representation. Our\nkey innovation is the introduction of a mask-based motion trajectory as an\nintermediate representation, that captures both semantic object information and\nmotion, enabling an expressive but compact representation of motion and\nsemantics. To incorporate the learned representation in the second stage, we\nutilize object-level attention objectives. Specifically, we consider a spatial,\nper-object, masked-cross attention objective, integrating object-specific\nprompts into corresponding latent space regions and a masked spatio-temporal\nself-attention objective, ensuring frame-to-frame consistency for each object.\nWe evaluate our method on challenging benchmarks with multi-object and\nhigh-motion scenarios and empirically demonstrate that the proposed method\nachieves state-of-the-art results in temporal coherence, motion realism, and\ntext-prompt faithfulness. Additionally, we introduce \\benchmark, a new\nchallenging benchmark for single-object and multi-object I2V generation, and\ndemonstrate our method's superiority on this benchmark. Project page is\navailable at https://guyyariv.github.io/TTM/.",
+  "hf_url": "https://huggingface.co/papers/2501.03059",
+  "arxiv_url": "https://arxiv.org/abs/2501.03059",
+  "published_at": "2025-01-06T14:49:26.000Z",
+  "upvotes": 22,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "image-to-video generation",
+    "intermediate representation",
+    "mask-based motion trajectory",
+    "object-level attention",
+    "masked-cross attention",
+    "masked spatio-temporal self-attention",
+    "temporal coherence",
+    "motion realism",
+    "text-prompt faithfulness"
+  ],
+  "authors": [
+    "Guy Yariv",
+    "Yuval Kirstain",
+    "Amit Zohar",
+    "Shelly Sheynin",
+    "Yaniv Taigman",
+    "Yossi Adi",
+    "Sagie Benaim",
+    "Adam Polyak"
+  ]
+}

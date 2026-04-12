@@ -1,0 +1,30 @@
+{
+  "id": "2511.10643",
+  "title": "Black-Box On-Policy Distillation of Large Language Models",
+  "abstract": "Black-box distillation creates student large language models (LLMs) by learning from a proprietary teacher model's text outputs alone, without access to its internal logits or parameters. In this work, we introduce Generative Adversarial Distillation (GAD), which enables on-policy and black-box distillation. GAD frames the student LLM as a generator and trains a discriminator to distinguish its responses from the teacher LLM's, creating a minimax game. The discriminator acts as an on-policy reward model that co-evolves with the student, providing stable, adaptive feedback. Experimental results show that GAD consistently surpasses the commonly used sequence-level knowledge distillation. In particular, Qwen2.5-14B-Instruct (student) trained with GAD becomes comparable to its teacher, GPT-5-Chat, on the LMSYS-Chat automatic evaluation. The results establish GAD as a promising and effective paradigm for black-box LLM distillation.",
+  "hf_url": "https://huggingface.co/papers/2511.10643",
+  "arxiv_url": "https://arxiv.org/abs/2511.10643",
+  "published_at": "2025-11-13T18:58:37.000Z",
+  "upvotes": 52,
+  "github_url": null,
+  "org": "MicrosoftResearch",
+  "tags": [
+    "black-box distillation",
+    "large language models (LLMs)",
+    "Generative Adversarial Distillation (GAD)",
+    "generator",
+    "discriminator",
+    "minimax game",
+    "on-policy reward model",
+    "sequence-level knowledge distillation",
+    "LMSYS-Chat automatic evaluation"
+  ],
+  "authors": [
+    "Tianzhu Ye",
+    "Li Dong",
+    "Zewen Chi",
+    "Xun Wu",
+    "Shaohan Huang",
+    "Furu Wei"
+  ]
+}

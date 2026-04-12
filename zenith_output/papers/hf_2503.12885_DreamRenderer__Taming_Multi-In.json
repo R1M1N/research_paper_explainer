@@ -1,0 +1,32 @@
+{
+  "id": "2503.12885",
+  "title": "DreamRenderer: Taming Multi-Instance Attribute Control in Large-Scale\n  Text-to-Image Models",
+  "abstract": "Image-conditioned generation methods, such as depth- and canny-conditioned\napproaches, have demonstrated remarkable abilities for precise image synthesis.\nHowever, existing models still struggle to accurately control the content of\nmultiple instances (or regions). Even state-of-the-art models like FLUX and\n3DIS face challenges, such as attribute leakage between instances, which limits\nuser control. To address these issues, we introduce DreamRenderer, a\ntraining-free approach built upon the FLUX model. DreamRenderer enables users\nto control the content of each instance via bounding boxes or masks, while\nensuring overall visual harmony. We propose two key innovations: 1) Bridge\nImage Tokens for Hard Text Attribute Binding, which uses replicated image\ntokens as bridge tokens to ensure that T5 text embeddings, pre-trained solely\non text data, bind the correct visual attributes for each instance during Joint\nAttention; 2) Hard Image Attribute Binding applied only to vital layers.\nThrough our analysis of FLUX, we identify the critical layers responsible for\ninstance attribute rendering and apply Hard Image Attribute Binding only in\nthese layers, using soft binding in the others. This approach ensures precise\ncontrol while preserving image quality. Evaluations on the COCO-POS and\nCOCO-MIG benchmarks demonstrate that DreamRenderer improves the Image Success\nRatio by 17.7% over FLUX and enhances the performance of layout-to-image models\nlike GLIGEN and 3DIS by up to 26.8%. Project Page:\nhttps://limuloo.github.io/DreamRenderer/.",
+  "hf_url": "https://huggingface.co/papers/2503.12885",
+  "arxiv_url": "https://arxiv.org/abs/2503.12885",
+  "published_at": "2025-03-17T07:30:16.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/limuloo/DreamRenderer",
+  "org": null,
+  "tags": [
+    "depth-conditioned",
+    "canny-conditioned",
+    "attribute leakage",
+    "DreamRenderer",
+    "Bridge Image Tokens",
+    "T5 text embeddings",
+    "Joint Attention",
+    "Hard Image Attribute Binding",
+    "COCO-POS",
+    "COCO-MIG",
+    "Image Success Ratio",
+    "GLIGEN",
+    "3DIS"
+  ],
+  "authors": [
+    "Dewei Zhou",
+    "Mingwei Li",
+    "Zongxin Yang",
+    "Yi Yang"
+  ]
+}

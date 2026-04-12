@@ -1,0 +1,29 @@
+{
+  "id": "2512.10655",
+  "title": "CAPTAIN: Semantic Feature Injection for Memorization Mitigation in Text-to-Image Diffusion Models",
+  "abstract": "Diffusion models can unintentionally reproduce training examples, raising privacy and copyright concerns as these systems are increasingly deployed at scale. Existing inference-time mitigation methods typically manipulate classifier-free guidance (CFG) or perturb prompt embeddings; however, they often struggle to reduce memorization without compromising alignment with the conditioning prompt. We introduce CAPTAIN, a training-free framework that mitigates memorization by directly modifying latent features during denoising. CAPTAIN first applies frequency-based noise initialization to reduce the tendency to replicate memorized patterns early in the denoising process. It then identifies the optimal denoising timesteps for feature injection and localizes memorized regions. Finally, CAPTAIN injects semantically aligned features from non-memorized reference images into localized latent regions, suppressing memorization while preserving prompt fidelity and visual quality. Our experiments show that CAPTAIN achieves substantial reductions in memorization compared to CFG-based baselines while maintaining strong alignment with the intended prompt.",
+  "hf_url": "https://huggingface.co/papers/2512.10655",
+  "arxiv_url": "https://arxiv.org/abs/2512.10655",
+  "published_at": "2025-12-11T14:01:47.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": "IVUL-KAUST",
+  "tags": [
+    "diffusion models",
+    "classifier-free guidance",
+    "prompt embeddings",
+    "latent features",
+    "denoising",
+    "frequency-based noise initialization",
+    "denoising timesteps",
+    "feature injection",
+    "memorized patterns",
+    "semantically aligned features",
+    "reference images"
+  ],
+  "authors": [
+    "Tong Zhang",
+    "Carlos Hinojosa",
+    "Bernard Ghanem"
+  ]
+}

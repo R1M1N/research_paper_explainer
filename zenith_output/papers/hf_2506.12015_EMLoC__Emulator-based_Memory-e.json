@@ -1,0 +1,28 @@
+{
+  "id": "2506.12015",
+  "title": "EMLoC: Emulator-based Memory-efficient Fine-tuning with LoRA Correction",
+  "abstract": "Open-source foundation models have seen rapid adoption and development,\nenabling powerful general-purpose capabilities across diverse domains. However,\nfine-tuning large foundation models for domain-specific or personalized tasks\nremains prohibitively expensive for most users due to the significant memory\noverhead beyond that of inference. We introduce EMLoC, an Emulator-based\nMemory-efficient fine-tuning framework with LoRA Correction, which enables\nmodel fine-tuning within the same memory budget required for inference. EMLoC\nconstructs a task-specific light-weight emulator using activation-aware\nsingular value decomposition (SVD) on a small downstream calibration set.\nFine-tuning then is performed on this lightweight emulator via LoRA. To tackle\nthe misalignment between the original model and the compressed emulator, we\npropose a novel compensation algorithm to correct the fine-tuned LoRA module,\nwhich thus can be merged into the original model for inference. EMLoC supports\nflexible compression ratios and standard training pipelines, making it\nadaptable to a wide range of applications. Extensive experiments demonstrate\nthat EMLoC outperforms other baselines across multiple datasets and modalities.\nMoreover, without quantization, EMLoC enables fine-tuning of a 38B model on a\nsingle 24GB consumer GPU-bringing efficient and practical model adaptation to\nindividual users.",
+  "hf_url": "https://huggingface.co/papers/2506.12015",
+  "arxiv_url": "https://arxiv.org/abs/2506.12015",
+  "published_at": "2025-06-13T17:59:58.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/hsi-che-lin/EMLoC",
+  "org": null,
+  "tags": [
+    "activation-aware singular value decomposition",
+    "SVD",
+    "Emulator-based Memory-efficient fine-tuning framework",
+    "LoRA Correction",
+    "LoRA",
+    "fine-tuning",
+    "model fine-tuning",
+    "standard training pipelines",
+    "model adaptation"
+  ],
+  "authors": [
+    "Hsi-Che Lin",
+    "Yu-Chu Yu",
+    "Kai-Po Chang",
+    "Yu-Chiang Frank Wang"
+  ]
+}

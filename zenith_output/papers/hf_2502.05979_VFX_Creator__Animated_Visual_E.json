@@ -1,0 +1,32 @@
+{
+  "id": "2502.05979",
+  "title": "VFX Creator: Animated Visual Effect Generation with Controllable\n  Diffusion Transformer",
+  "abstract": "Crafting magic and illusions is one of the most thrilling aspects of\nfilmmaking, with visual effects (VFX) serving as the powerhouse behind\nunforgettable cinematic experiences. While recent advances in generative\nartificial intelligence have driven progress in generic image and video\nsynthesis, the domain of controllable VFX generation remains relatively\nunderexplored. In this work, we propose a novel paradigm for animated VFX\ngeneration as image animation, where dynamic effects are generated from\nuser-friendly textual descriptions and static reference images.\n  Our work makes two primary contributions: (i) Open-VFX, the first\nhigh-quality VFX video dataset spanning 15 diverse effect categories, annotated\nwith textual descriptions, instance segmentation masks for spatial\nconditioning, and start-end timestamps for temporal control. (ii) VFX Creator,\na simple yet effective controllable VFX generation framework based on a Video\nDiffusion Transformer. The model incorporates a spatial and temporal\ncontrollable LoRA adapter, requiring minimal training videos. Specifically, a\nplug-and-play mask control module enables instance-level spatial manipulation,\nwhile tokenized start-end motion timestamps embedded in the diffusion process,\nalongside the text encoder, allow precise temporal control over effect timing\nand pace.\n  Extensive experiments on the Open-VFX test set demonstrate the superiority of\nthe proposed system in generating realistic and dynamic effects, achieving\nstate-of-the-art performance and generalization ability in both spatial and\ntemporal controllability. Furthermore, we introduce a specialized metric to\nevaluate the precision of temporal control. By bridging traditional VFX\ntechniques with generative approaches, VFX Creator unlocks new possibilities\nfor efficient and high-quality video effect generation, making advanced VFX\naccessible to a broader audience.",
+  "hf_url": "https://huggingface.co/papers/2502.05979",
+  "arxiv_url": "https://arxiv.org/abs/2502.05979",
+  "published_at": "2025-02-09T18:12:25.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/vfx-creator0/VFXCreator",
+  "org": null,
+  "tags": [
+    "Video Diffusion Transformer",
+    "LoRA adapter",
+    "instance-level spatial manipulation",
+    "tokenized start-end motion timestamps",
+    "diffusion process",
+    "text encoder",
+    "temporal control",
+    "spatial condition",
+    "temporal controllability",
+    "metric for temporal control"
+  ],
+  "authors": [
+    "Xinyu Liu",
+    "Ailing Zeng",
+    "Wei Xue",
+    "Harry Yang",
+    "Wenhan Luo",
+    "Qifeng Liu",
+    "Yike Guo"
+  ]
+}

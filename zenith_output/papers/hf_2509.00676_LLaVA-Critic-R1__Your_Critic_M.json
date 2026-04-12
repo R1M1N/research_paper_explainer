@@ -1,0 +1,34 @@
+{
+  "id": "2509.00676",
+  "title": "LLaVA-Critic-R1: Your Critic Model is Secretly a Strong Policy Model",
+  "abstract": "In vision-language modeling, critic models are typically trained to evaluate\noutputs -- assigning scalar scores or pairwise preferences -- rather than to\ngenerate responses. This separation from policy models, which produce the\nresponses, is so entrenched that critics are rarely considered for direct\npolicy use. In this work, we challenge this convention. We propose to\nreorganize preference-labeled critic datasets into verifiable training signals\nand perform reinforcement learning directly on a base generative model,\nproducing LLaVA-Critic-R1, a multimodal critic trained to optimize preference\njudgments while retaining full generation ability. Surprisingly,\nLLaVA-Critic-R1 emerges not only as a top-performing critic but also as a\ncompetitive policy model -- matching or surpassing specialized reasoning VLMs\ntrained with in-domain data across 26 visual reasoning and understanding\nbenchmarks, with an average gain of +5.7% over its base model (Qwen-2.5-VL-7B).\nExtending this approach to existing strong reasoning VLMs yields\nLLaVA-Critic-R1+, which further advances policy performance without sacrificing\ncritic quality, achieving a SoTA performance of 71.9 on MMMU at the 7B scale.\nFinally, we show that the enhanced critic ability benefits inference: applying\nself-critique at test time yields an average +13.8% improvement on five\nrepresentative reasoning tasks without additional training. Our results reveal\nthat RL training on critic data can produce a unified model excelling at both\nevaluation and generation, offering a simple path toward scalable,\nself-improving multimodal systems.",
+  "hf_url": "https://huggingface.co/papers/2509.00676",
+  "arxiv_url": "https://arxiv.org/abs/2509.00676",
+  "published_at": "2025-08-31T03:08:02.000Z",
+  "upvotes": 85,
+  "github_url": "https://github.com/LLaVA-VL/LLaVA-NeXT",
+  "org": null,
+  "tags": [
+    "critic models",
+    "preference-labeled datasets",
+    "reinforcement learning",
+    "generative model",
+    "LLaVA-Critic-R1",
+    "multimodal critic",
+    "visual reasoning",
+    "understanding benchmarks",
+    "Qwen-2.5-VL-7B",
+    "LLaVA-Critic-R1+",
+    "self-critique",
+    "MMMU"
+  ],
+  "authors": [
+    "Xiyao Wang",
+    "Chunyuan Li",
+    "Jianwei Yang",
+    "Kai Zhang",
+    "Bo Liu",
+    "Tianyi Xiong",
+    "Furong Huang"
+  ]
+}

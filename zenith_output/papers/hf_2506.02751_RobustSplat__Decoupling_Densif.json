@@ -1,0 +1,33 @@
+{
+  "id": "2506.02751",
+  "title": "RobustSplat: Decoupling Densification and Dynamics for Transient-Free\n  3DGS",
+  "abstract": "3D Gaussian Splatting (3DGS) has gained significant attention for its\nreal-time, photo-realistic rendering in novel-view synthesis and 3D modeling.\nHowever, existing methods struggle with accurately modeling scenes affected by\ntransient objects, leading to artifacts in the rendered images. We identify\nthat the Gaussian densification process, while enhancing scene detail capture,\nunintentionally contributes to these artifacts by growing additional Gaussians\nthat model transient disturbances. To address this, we propose RobustSplat, a\nrobust solution based on two critical designs. First, we introduce a delayed\nGaussian growth strategy that prioritizes optimizing static scene structure\nbefore allowing Gaussian splitting/cloning, mitigating overfitting to transient\nobjects in early optimization. Second, we design a scale-cascaded mask\nbootstrapping approach that first leverages lower-resolution feature similarity\nsupervision for reliable initial transient mask estimation, taking advantage of\nits stronger semantic consistency and robustness to noise, and then progresses\nto high-resolution supervision to achieve more precise mask prediction.\nExtensive experiments on multiple challenging datasets show that our method\noutperforms existing methods, clearly demonstrating the robustness and\neffectiveness of our method. Our project page is\nhttps://fcyycf.github.io/RobustSplat/.",
+  "hf_url": "https://huggingface.co/papers/2506.02751",
+  "arxiv_url": "https://arxiv.org/abs/2506.02751",
+  "published_at": "2025-06-03T11:13:48.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/fcyycf/RobustSplat",
+  "org": null,
+  "tags": [
+    "Gaussian Splatting",
+    "novel-view synthesis",
+    "3D modeling",
+    "Gaussian densification",
+    "transient objects",
+    "Gaussian growth",
+    "delayed Gaussian growth",
+    "scale-cascaded mask bootstrapping",
+    "feature similarity",
+    "mask prediction"
+  ],
+  "authors": [
+    "Chuanyu Fu",
+    "Yuqi Zhang",
+    "Kunbin Yao",
+    "Guanying Chen",
+    "Yuan Xiong",
+    "Chuan Huang",
+    "Shuguang Cui",
+    "Xiaochun Cao"
+  ]
+}

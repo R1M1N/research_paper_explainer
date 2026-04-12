@@ -1,0 +1,26 @@
+{
+  "id": "2505.21097",
+  "title": "Thinker: Learning to Think Fast and Slow",
+  "abstract": "Recent studies show that the reasoning capabilities of Large Language Models\n(LLMs) can be improved by applying Reinforcement Learning (RL) to\nquestion-answering (QA) tasks in areas such as math and coding. With a long\ncontext length, LLMs may learn to perform search, as indicated by the\nself-correction behavior observed in DeepSeek R1. However, this search behavior\nis often imprecise and lacks confidence, resulting in long, redundant responses\nand highlighting deficiencies in intuition and verification. Inspired by the\nDual Process Theory in psychology, we introduce a simple modification to the QA\ntask that includes four stages: Fast Thinking, where the LLM must answer within\na strict token budget; Verification, where the model evaluates its initial\nresponse; Slow Thinking, where it refines the initial response with more\ndeliberation; and Summarization, where it distills the refinement from the\nprevious stage into precise steps. Our proposed task improves average accuracy\nfrom 24.9% to 27.9% for Qwen2.5-1.5B, and from 45.9% to 49.8% for\nDeepSeek-R1-Qwen-1.5B. Notably, for Qwen2.5-1.5B, the Fast Thinking mode alone\nachieves 26.8% accuracy using fewer than 1000 tokens, demonstrating substantial\ninference efficiency gains. These findings suggest that intuition and\ndeliberative reasoning are distinct, complementary systems benefiting from\ntargeted training.",
+  "hf_url": "https://huggingface.co/papers/2505.21097",
+  "arxiv_url": "https://arxiv.org/abs/2505.21097",
+  "published_at": "2025-05-27T12:22:46.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement Learning (RL)",
+    "Question-Answering (QA)",
+    "DeepSeek R1",
+    "Dual Process Theory",
+    "Fast Thinking",
+    "Verification",
+    "Slow Thinking",
+    "Summarization"
+  ],
+  "authors": [
+    "Stephen Chung",
+    "Wenyu Du",
+    "Jie Fu"
+  ]
+}

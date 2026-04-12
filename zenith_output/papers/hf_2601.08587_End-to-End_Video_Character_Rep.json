@@ -1,0 +1,32 @@
+{
+  "id": "2601.08587",
+  "title": "End-to-End Video Character Replacement without Structural Guidance",
+  "abstract": "Controllable video character replacement with a user-provided identity remains a challenging problem due to the lack of paired video data. Prior works have predominantly relied on a reconstruction-based paradigm that requires per-frame segmentation masks and explicit structural guidance (e.g., skeleton, depth). This reliance, however, severely limits their generalizability in complex scenarios involving occlusions, character-object interactions, unusual poses, or challenging illumination, often leading to visual artifacts and temporal inconsistencies. In this paper, we propose MoCha, a pioneering framework that bypasses these limitations by requiring only a single arbitrary frame mask. To effectively adapt the multi-modal input condition and enhance facial identity, we introduce a condition-aware RoPE and employ an RL-based post-training stage. Furthermore, to overcome the scarcity of qualified paired-training data, we propose a comprehensive data construction pipeline. Specifically, we design three specialized datasets: a high-fidelity rendered dataset built with Unreal Engine 5 (UE5), an expression-driven dataset synthesized by current portrait animation techniques, and an augmented dataset derived from existing video-mask pairs. Extensive experiments demonstrate that our method substantially outperforms existing state-of-the-art approaches. We will release the code to facilitate further research. Please refer to our project page for more details: orange-3dv-team.github.io/MoCha",
+  "hf_url": "https://huggingface.co/papers/2601.08587",
+  "arxiv_url": "https://arxiv.org/abs/2601.08587",
+  "published_at": "2026-01-13T14:10:34.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/Orange-3DV-Team/MoCha",
+  "org": "Orange-Team",
+  "tags": [
+    "controllable video character replacement",
+    "reconstruction-based paradigm",
+    "per-frame segmentation masks",
+    "structural guidance",
+    "facial identity",
+    "condition-aware RoPE",
+    "RL-based post-training",
+    "data construction pipeline",
+    "high-fidelity rendered dataset",
+    "expression-driven dataset",
+    "augmented dataset"
+  ],
+  "authors": [
+    "Zhengbo Xu",
+    "Jie Ma",
+    "Ziheng Wang",
+    "Zhan Peng",
+    "Jun Liang",
+    "Jing Li"
+  ]
+}

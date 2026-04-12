@@ -1,0 +1,31 @@
+{
+  "id": "2509.04185",
+  "title": "Set Block Decoding is a Language Model Inference Accelerator",
+  "abstract": "Autoregressive next token prediction language models offer powerful\ncapabilities but face significant challenges in practical deployment due to the\nhigh computational and memory costs of inference, particularly during the\ndecoding stage. We introduce Set Block Decoding (SBD), a simple and flexible\nparadigm that accelerates generation by integrating standard next token\nprediction (NTP) and masked token prediction (MATP) within a single\narchitecture. SBD allows the model to sample multiple, not necessarily\nconsecutive, future tokens in parallel, a key distinction from previous\nacceleration methods. This flexibility allows the use of advanced solvers from\nthe discrete diffusion literature, offering significant speedups without\nsacrificing accuracy. SBD requires no architectural changes or extra training\nhyperparameters, maintains compatibility with exact KV-caching, and can be\nimplemented by fine-tuning existing next token prediction models. By\nfine-tuning Llama-3.1 8B and Qwen-3 8B, we demonstrate that SBD enables a 3-5x\nreduction in the number of forward passes required for generation while\nachieving same performance as equivalent NTP training.",
+  "hf_url": "https://huggingface.co/papers/2509.04185",
+  "arxiv_url": "https://arxiv.org/abs/2509.04185",
+  "published_at": "2025-09-04T13:02:39.000Z",
+  "upvotes": 54,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "autoregressive next token prediction",
+    "masked token prediction",
+    "Set Block Decoding",
+    "discrete diffusion",
+    "forward passes",
+    "Llama-3.1 8B",
+    "Qwen-3 8B"
+  ],
+  "authors": [
+    "Itai Gat",
+    "Heli Ben-Hamu",
+    "Marton Havasi",
+    "Daniel Haziza",
+    "Jeremy Reizenstein",
+    "Gabriel Synnaeve",
+    "David Lopez-Paz",
+    "Brian Karrer",
+    "Yaron Lipman"
+  ]
+}

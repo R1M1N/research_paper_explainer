@@ -1,0 +1,25 @@
+{
+  "id": "2509.10706",
+  "title": "Sound Matching an Analogue Levelling Amplifier Using the Newton-Raphson\n  Method",
+  "abstract": "Automatic differentiation through digital signal processing algorithms for\nvirtual analogue modelling has recently gained popularity. These algorithms are\ntypically more computationally efficient than black-box neural networks that\nrely on dense matrix multiplications. Due to their differentiable nature, they\ncan be integrated with neural networks and jointly trained using gradient\ndescent algorithms, resulting in more efficient systems. Furthermore, signal\nprocessing algorithms have significantly fewer parameters than neural networks,\nallowing the application of the Newton-Raphson method. This method offers\nfaster and more robust convergence than gradient descent at the cost of\nquadratic storage. This paper presents a method to emulate analogue levelling\namplifiers using a feed-forward digital compressor with parameters optimised\nvia the Newton-Raphson method. We demonstrate that a digital compressor can\nsuccessfully approximate the behaviour of our target unit, the Teletronix\nLA-2A. Different strategies for computing the Hessian matrix are benchmarked.\nWe leverage parallel algorithms for recursive filters to achieve efficient\ntraining on modern GPUs. The resulting model is made into a VST plugin and is\nopen-sourced at https://github.com/aim-qmul/4a2a.",
+  "hf_url": "https://huggingface.co/papers/2509.10706",
+  "arxiv_url": "https://arxiv.org/abs/2509.10706",
+  "published_at": "2025-09-12T21:48:30.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/aim-qmul/4a2a",
+  "org": null,
+  "tags": [
+    "automatic differentiation",
+    "digital signal processing",
+    "virtual analogue modelling",
+    "feed-forward digital compressor",
+    "Newton-Raphson method",
+    "Hessian matrix",
+    "recursive filters",
+    "VST plugin"
+  ],
+  "authors": [
+    "Chin-Yun Yu",
+    "Gy\u00f6rgy Fazekas"
+  ]
+}

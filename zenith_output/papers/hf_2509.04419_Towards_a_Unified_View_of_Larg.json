@@ -1,0 +1,37 @@
+{
+  "id": "2509.04419",
+  "title": "Towards a Unified View of Large Language Model Post-Training",
+  "abstract": "Two major sources of training data exist for post-training modern language\nmodels: online (model-generated rollouts) data, and offline (human or\nother-model demonstrations) data. These two types of data are typically used by\napproaches like Reinforcement Learning (RL) and Supervised Fine-Tuning (SFT),\nrespectively. In this paper, we show that these approaches are not in\ncontradiction, but are instances of a single optimization process. We derive a\nUnified Policy Gradient Estimator, and present the calculations of a wide\nspectrum of post-training approaches as the gradient of a common objective\nunder different data distribution assumptions and various bias-variance\ntradeoffs. The gradient estimator is constructed with four interchangeable\nparts: stabilization mask, reference policy denominator, advantage estimate,\nand likelihood gradient. Motivated by our theoretical findings, we propose\nHybrid Post-Training (HPT), an algorithm that dynamically selects different\ntraining signals. HPT is designed to yield both effective exploitation of\ndemonstration and stable exploration without sacrificing learned reasoning\npatterns. We provide extensive experiments and ablation studies to verify the\neffectiveness of our unified theoretical framework and HPT. Across six\nmathematical reasoning benchmarks and two out-of-distribution suites, HPT\nconsistently surpasses strong baselines across models of varying scales and\nfamilies.",
+  "hf_url": "https://huggingface.co/papers/2509.04419",
+  "arxiv_url": "https://arxiv.org/abs/2509.04419",
+  "published_at": "2025-09-04T17:40:33.000Z",
+  "upvotes": 76,
+  "github_url": "https://github.com/TsinghuaC3I/Unify-Post-Training",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning",
+    "Supervised Fine-Tuning",
+    "Unified Policy Gradient Estimator",
+    "stabilization mask",
+    "reference policy denominator",
+    "advantage estimate",
+    "likelihood gradient",
+    "Hybrid Post-Training",
+    "mathematical reasoning benchmarks",
+    "out-of-distribution suites"
+  ],
+  "authors": [
+    "Xingtai Lv",
+    "Yuxin Zuo",
+    "Youbang Sun",
+    "Hongyi Liu",
+    "Yuntian Wei",
+    "Zhekai Chen",
+    "Lixuan He",
+    "Xuekai Zhu",
+    "Kaiyan Zhang",
+    "Bingning Wang",
+    "Ning Ding",
+    "Bowen Zhou"
+  ]
+}

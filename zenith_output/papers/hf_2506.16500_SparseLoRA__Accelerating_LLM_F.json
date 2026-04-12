@@ -1,0 +1,36 @@
+{
+  "id": "2506.16500",
+  "title": "SparseLoRA: Accelerating LLM Fine-Tuning with Contextual Sparsity",
+  "abstract": "Fine-tuning LLMs is both computationally and memory-intensive. While\nparameter-efficient fine-tuning methods, such as QLoRA and DoRA, reduce the\nnumber of trainable parameters and lower memory usage, they do not decrease\ncomputational cost. In some cases, they may even slow down fine-tuning. In this\npaper, we introduce SparseLoRA, a method that accelerates LLM fine-tuning\nthrough contextual sparsity. We propose a lightweight, training-free SVD\nsparsity estimator that dynamically selects a sparse subset of weights for loss\nand gradient computation. Also, we systematically analyze and address\nsensitivity across layers, tokens, and training steps. Our experimental results\nshow that SparseLoRA reduces computational cost by up to 2.2 times and a\nmeasured speedup of up to 1.6 times while maintaining accuracy across various\ndownstream tasks, including commonsense and arithmetic reasoning, code\ngeneration, and instruction following.",
+  "hf_url": "https://huggingface.co/papers/2506.16500",
+  "arxiv_url": "https://arxiv.org/abs/2506.16500",
+  "published_at": "2025-06-19T17:53:34.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/z-lab/sparselora",
+  "org": null,
+  "tags": [
+    "QLoRA",
+    "DoRA",
+    "parameter-efficient fine-tuning",
+    "SparseLoRA",
+    "contextual sparsity",
+    "SVD sparsity estimator",
+    "computational cost",
+    "commonsense reasoning",
+    "arithmetic reasoning",
+    "code generation",
+    "instruction following"
+  ],
+  "authors": [
+    "Samir Khaki",
+    "Xiuyu Li",
+    "Junxian Guo",
+    "Ligeng Zhu",
+    "Chenfeng Xu",
+    "Konstantinos N. Plataniotis",
+    "Amir Yazdanbakhsh",
+    "Kurt Keutzer",
+    "Song Han",
+    "Zhijian Liu"
+  ]
+}

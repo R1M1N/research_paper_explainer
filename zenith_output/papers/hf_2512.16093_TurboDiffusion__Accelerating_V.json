@@ -1,0 +1,30 @@
+{
+  "id": "2512.16093",
+  "title": "TurboDiffusion: Accelerating Video Diffusion Models by 100-200 Times",
+  "abstract": "We introduce TurboDiffusion, a video generation acceleration framework that can speed up end-to-end diffusion generation by 100-200x while maintaining video quality. TurboDiffusion mainly relies on several components for acceleration: (1) Attention acceleration: TurboDiffusion uses low-bit SageAttention and trainable Sparse-Linear Attention (SLA) to speed up attention computation. (2) Step distillation: TurboDiffusion adopts rCM for efficient step distillation. (3) W8A8 quantization: TurboDiffusion quantizes model parameters and activations to 8 bits to accelerate linear layers and compress the model. In addition, TurboDiffusion incorporates several other engineering optimizations.\n  We conduct experiments on the Wan2.2-I2V-14B-720P, Wan2.1-T2V-1.3B-480P, Wan2.1-T2V-14B-720P, and Wan2.1-T2V-14B-480P models. Experimental results show that TurboDiffusion achieves 100-200x speedup for video generation even on a single RTX 5090 GPU, while maintaining comparable video quality. The GitHub repository, which includes model checkpoints and easy-to-use code, is available at https://github.com/thu-ml/TurboDiffusion.",
+  "hf_url": "https://huggingface.co/papers/2512.16093",
+  "arxiv_url": "https://arxiv.org/abs/2512.16093",
+  "published_at": "2025-12-18T02:21:30.000Z",
+  "upvotes": 95,
+  "github_url": "https://github.com/thu-ml/TurboDiffusion",
+  "org": "UCBerkeley",
+  "tags": [
+    "SageAttention",
+    "Sparse-Linear Attention",
+    "rCM",
+    "W8A8 quantization",
+    "diffusion generation",
+    "video generation",
+    "RTX 5090 GPU"
+  ],
+  "authors": [
+    "Jintao Zhang",
+    "Kaiwen Zheng",
+    "Kai Jiang",
+    "Haoxu Wang",
+    "Ion Stoica",
+    "Joseph E. Gonzalez",
+    "Jianfei Chen",
+    "Jun Zhu"
+  ]
+}

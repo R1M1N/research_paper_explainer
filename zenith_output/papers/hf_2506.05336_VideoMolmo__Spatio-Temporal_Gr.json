@@ -1,0 +1,34 @@
+{
+  "id": "2506.05336",
+  "title": "VideoMolmo: Spatio-Temporal Grounding Meets Pointing",
+  "abstract": "Spatio-temporal localization is vital for precise interactions across diverse\ndomains, from biological research to autonomous navigation and interactive\ninterfaces. Current video-based approaches, while proficient in tracking, lack\nthe sophisticated reasoning capabilities of large language models, limiting\ntheir contextual understanding and generalization. We introduce VideoMolmo, a\nlarge multimodal model tailored for fine-grained spatio-temporal pointing\nconditioned on textual descriptions. Building upon the Molmo architecture,\nVideoMolmo incorporates a temporal module utilizing an attention mechanism to\ncondition each frame on preceding frames, ensuring temporal consistency.\nAdditionally, our novel temporal mask fusion pipeline employs SAM2 for\nbidirectional point propagation, significantly enhancing coherence across video\nsequences. This two-step decomposition, i.e., first using the LLM to generate\nprecise pointing coordinates, then relying on a sequential mask-fusion module\nto produce coherent segmentation, not only simplifies the task for the language\nmodel but also enhances interpretability. Due to the lack of suitable datasets,\nwe curate a comprehensive dataset comprising 72k video-caption pairs annotated\nwith 100k object points. To evaluate the generalization of VideoMolmo, we\nintroduce VPoS-Bench, a challenging out-of-distribution benchmark spanning five\nreal-world scenarios: Cell Tracking, Egocentric Vision, Autonomous Driving,\nVideo-GUI Interaction, and Robotics. We also evaluate our model on Referring\nVideo Object Segmentation (Refer-VOS) and Reasoning VOS tasks. In comparison to\nexisting models, VideoMolmo substantially improves spatio-temporal pointing\naccuracy and reasoning capability. Our code and models are publicly available\nat https://github.com/mbzuai-oryx/VideoMolmo.",
+  "hf_url": "https://huggingface.co/papers/2506.05336",
+  "arxiv_url": "https://arxiv.org/abs/2506.05336",
+  "published_at": "2025-06-05T17:59:29.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/mbzuai-oryx/VideoMolmo",
+  "org": "MBZUAI",
+  "tags": [
+    "Molmo",
+    "attention mechanism",
+    "temporal mask fusion",
+    "SAM2",
+    "bidirectional point propagation",
+    "VideoMolmo",
+    "LLM",
+    "sequential mask-fusion module",
+    "VPoS-Bench",
+    "Referring Video Object Segmentation",
+    "Reasoning VOS"
+  ],
+  "authors": [
+    "Ghazi Shazan Ahmad",
+    "Ahmed Heakl",
+    "Hanan Gani",
+    "Abdelrahman Shaker",
+    "Zhiqiang Shen",
+    "Ranjay Krishna",
+    "Fahad Shahbaz Khan",
+    "Salman Khan"
+  ]
+}

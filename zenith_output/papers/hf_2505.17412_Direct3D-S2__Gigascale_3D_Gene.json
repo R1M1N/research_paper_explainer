@@ -1,0 +1,32 @@
+{
+  "id": "2505.17412",
+  "title": "Direct3D-S2: Gigascale 3D Generation Made Easy with Spatial Sparse\n  Attention",
+  "abstract": "Generating high resolution 3D shapes using volumetric representations such as\nSigned Distance Functions presents substantial computational and memory\nchallenges. We introduce Direct3D S2, a scalable 3D generation framework based\non sparse volumes that achieves superior output quality with dramatically\nreduced training costs. Our key innovation is the Spatial Sparse Attention\nmechanism, which greatly enhances the efficiency of Diffusion Transformer\ncomputations on sparse volumetric data. SSA allows the model to effectively\nprocess large token sets within sparse volumes, significantly reducing\ncomputational overhead and achieving a 3.9x speedup in the forward pass and a\n9.6x speedup in the backward pass. Our framework also includes a variational\nautoencoder that maintains a consistent sparse volumetric format across input,\nlatent, and output stages. Compared to previous methods with heterogeneous\nrepresentations in 3D VAE, this unified design significantly improves training\nefficiency and stability. Our model is trained on public available datasets,\nand experiments demonstrate that Direct3D S2 not only surpasses\nstate-of-the-art methods in generation quality and efficiency, but also enables\ntraining at 1024 resolution using only 8 GPUs, a task typically requiring at\nleast 32 GPUs for volumetric representations at 256 resolution, thus making\ngigascale 3D generation both practical and accessible. Project page:\nhttps://nju3dv.github.io/projects/Direct3D-S2/.",
+  "hf_url": "https://huggingface.co/papers/2505.17412",
+  "arxiv_url": "https://arxiv.org/abs/2505.17412",
+  "published_at": "2025-05-23T02:58:01.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/DreamTechAI/Direct3D-S2",
+  "org": null,
+  "tags": [
+    "Signed Distance Functions",
+    "sparse volumes",
+    "Spatial Sparse Attention",
+    "Diffusion Transformer",
+    "variational autoencoder",
+    "gigascale 3D generation"
+  ],
+  "authors": [
+    "Shuang Wu",
+    "Youtian Lin",
+    "Feihu Zhang",
+    "Yifei Zeng",
+    "Yikang Yang",
+    "Yajie Bao",
+    "Jiachen Qian",
+    "Siyu Zhu",
+    "Philip Torr",
+    "Xun Cao",
+    "Yao Yao"
+  ]
+}

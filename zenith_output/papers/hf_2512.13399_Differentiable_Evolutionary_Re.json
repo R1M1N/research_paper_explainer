@@ -1,0 +1,39 @@
+{
+  "id": "2512.13399",
+  "title": "Differentiable Evolutionary Reinforcement Learning",
+  "abstract": "The design of effective reward functions presents a central and often arduous challenge in reinforcement learning (RL), particularly when developing autonomous agents for complex reasoning tasks. While automated reward optimization approaches exist, they typically rely on derivative-free evolutionary heuristics that treat the reward function as a black box, failing to capture the causal relationship between reward structure and task performance. To bridge this gap, we propose Differentiable Evolutionary Reinforcement Learning (DERL), a bilevel framework that enables the autonomous discovery of optimal reward signals. In DERL, a Meta-Optimizer evolves a reward function (i.e., Meta-Reward) by composing structured atomic primitives, guiding the training of an inner-loop policy. Crucially, unlike previous evolution, DERL is differentiable in its metaoptimization: it treats the inner-loop validation performance as a signal to update the Meta-Optimizer via reinforcement learning. This allows DERL to approximate the \"meta-gradient\" of task success, progressively learning to generate denser and more actionable feedback. We validate DERL across three distinct domains: robotic agent (ALFWorld), scientific simulation (ScienceWorld), and mathematical reasoning (GSM8k, MATH). Experimental results show that DERL achieves state-of-the-art performance on ALFWorld and ScienceWorld, significantly outperforming methods relying on heuristic rewards, especially in out-of-distribution scenarios. Analysis of the evolutionary trajectory demonstrates that DERL successfully captures the intrinsic structure of tasks, enabling selfimproving agent alignment without human intervention.",
+  "hf_url": "https://huggingface.co/papers/2512.13399",
+  "arxiv_url": "https://arxiv.org/abs/2512.13399",
+  "published_at": "2025-12-15T14:50:08.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/sitaocheng/DERL",
+  "org": "DifferentiableEvolutionaryRL",
+  "tags": [
+    "reinforcement learning",
+    "reward functions",
+    "automated reward optimization",
+    "evolutionary heuristics",
+    "Differentiable Evolutionary Reinforcement Learning",
+    "bilevel framework",
+    "Meta-Optimizer",
+    "Meta-Reward",
+    "structured atomic primitives",
+    "inner-loop policy",
+    "metaoptimization",
+    "meta-gradient",
+    "task success",
+    "ALFWorld",
+    "ScienceWorld",
+    "GSM8k",
+    "MATH",
+    "out-of-distribution scenarios",
+    "self-improving agent alignment"
+  ],
+  "authors": [
+    "Sitao Cheng",
+    "Tianle Li",
+    "Xuhan Huang",
+    "Xunjian Yin",
+    "Difan Zou"
+  ]
+}

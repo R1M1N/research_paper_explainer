@@ -1,0 +1,27 @@
+{
+  "id": "2509.22582",
+  "title": "Fine-Grained Detection of Context-Grounded Hallucinations Using LLMs",
+  "abstract": "Context-grounded hallucinations are cases where model outputs contain\ninformation not verifiable against the source text. We study the applicability\nof LLMs for localizing such hallucinations, as a more practical alternative to\nexisting complex evaluation pipelines. In the absence of established benchmarks\nfor meta-evaluation of hallucinations localization, we construct one tailored\nto LLMs, involving a challenging human annotation of over 1,000 examples. We\ncomplement the benchmark with an LLM-based evaluation protocol, verifying its\nquality in a human evaluation. Since existing representations of hallucinations\nlimit the types of errors that can be expressed, we propose a new\nrepresentation based on free-form textual descriptions, capturing the full\nrange of possible errors. We conduct a comprehensive study, evaluating four\nlarge-scale LLMs, which highlights the benchmark's difficulty, as the best\nmodel achieves an F1 score of only 0.67. Through careful analysis, we offer\ninsights into optimal prompting strategies for the task and identify the main\nfactors that make it challenging for LLMs: (1) a tendency to incorrectly flag\nmissing details as inconsistent, despite being instructed to check only facts\nin the output; and (2) difficulty with outputs containing factually correct\ninformation absent from the source - and thus not verifiable - due to alignment\nwith the model's parametric knowledge.",
+  "hf_url": "https://huggingface.co/papers/2509.22582",
+  "arxiv_url": "https://arxiv.org/abs/2509.22582",
+  "published_at": "2025-09-26T17:03:24.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/yonip97/The_final_benchmark",
+  "org": "Technion",
+  "tags": [
+    "LLMs",
+    "context-grounded hallucinations",
+    "meta-evaluation",
+    "human annotation",
+    "F1 score",
+    "prompting strategies",
+    "parametric knowledge"
+  ],
+  "authors": [
+    "Yehonatan Peisakhovsky",
+    "Zorik Gekhman",
+    "Yosi Mass",
+    "Liat Ein-Dor",
+    "Roi Reichart"
+  ]
+}

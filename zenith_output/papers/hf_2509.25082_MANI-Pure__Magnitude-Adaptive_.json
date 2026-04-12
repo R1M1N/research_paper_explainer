@@ -1,0 +1,29 @@
+{
+  "id": "2509.25082",
+  "title": "MANI-Pure: Magnitude-Adaptive Noise Injection for Adversarial\n  Purification",
+  "abstract": "Adversarial purification with diffusion models has emerged as a promising\ndefense strategy, but existing methods typically rely on uniform noise\ninjection, which indiscriminately perturbs all frequencies, corrupting semantic\nstructures and undermining robustness. Our empirical study reveals that\nadversarial perturbations are not uniformly distributed: they are predominantly\nconcentrated in high-frequency regions, with heterogeneous magnitude intensity\npatterns that vary across frequencies and attack types. Motivated by this\nobservation, we introduce MANI-Pure, a magnitude-adaptive purification\nframework that leverages the magnitude spectrum of inputs to guide the\npurification process. Instead of injecting homogeneous noise, MANI-Pure\nadaptively applies heterogeneous, frequency-targeted noise, effectively\nsuppressing adversarial perturbations in fragile high-frequency, low-magnitude\nbands while preserving semantically critical low-frequency content. Extensive\nexperiments on CIFAR-10 and ImageNet-1K validate the effectiveness of\nMANI-Pure. It narrows the clean accuracy gap to within 0.59 of the original\nclassifier, while boosting robust accuracy by 2.15, and achieves the top-1\nrobust accuracy on the RobustBench leaderboard, surpassing the previous\nstate-of-the-art method.",
+  "hf_url": "https://huggingface.co/papers/2509.25082",
+  "arxiv_url": "https://arxiv.org/abs/2509.25082",
+  "published_at": "2025-09-29T17:22:40.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/phoshowy/MANI-Pure",
+  "org": null,
+  "tags": [
+    "adversarial purification",
+    "diffusion models",
+    "uniform noise",
+    "high-frequency regions",
+    "magnitude spectrum",
+    "frequency-targeted noise",
+    "CIFAR-10",
+    "ImageNet-1K",
+    "RobustBench"
+  ],
+  "authors": [
+    "Xiaoyi Huang",
+    "Junwei Wu",
+    "Kejia Zhang",
+    "Carl Yang",
+    "Zhiming Luo"
+  ]
+}

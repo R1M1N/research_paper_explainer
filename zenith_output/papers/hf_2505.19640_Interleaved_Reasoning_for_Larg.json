@@ -1,0 +1,40 @@
+{
+  "id": "2505.19640",
+  "title": "Interleaved Reasoning for Large Language Models via Reinforcement\n  Learning",
+  "abstract": "Long chain-of-thought (CoT) significantly enhances large language models'\n(LLM) reasoning capabilities. However, the extensive reasoning traces lead to\ninefficiencies and an increased time-to-first-token (TTFT). We propose a novel\ntraining paradigm that uses reinforcement learning (RL) to guide reasoning LLMs\nto interleave thinking and answering for multi-hop questions. We observe that\nmodels inherently possess the ability to perform interleaved reasoning, which\ncan be further enhanced through RL. We introduce a simple yet effective\nrule-based reward to incentivize correct intermediate steps, which guides the\npolicy model toward correct reasoning paths by leveraging intermediate signals\ngenerated during interleaved reasoning. Extensive experiments conducted across\nfive diverse datasets and three RL algorithms (PPO, GRPO, and REINFORCE++)\ndemonstrate consistent improvements over traditional think-answer reasoning,\nwithout requiring external tools. Specifically, our approach reduces TTFT by\nover 80% on average and improves up to 19.3% in Pass@1 accuracy. Furthermore,\nour method, trained solely on question answering and logical reasoning\ndatasets, exhibits strong generalization ability to complex reasoning datasets\nsuch as MATH, GPQA, and MMLU. Additionally, we conduct in-depth analysis to\nreveal several valuable insights into conditional reward modeling.",
+  "hf_url": "https://huggingface.co/papers/2505.19640",
+  "arxiv_url": "https://arxiv.org/abs/2505.19640",
+  "published_at": "2025-05-26T07:58:17.000Z",
+  "upvotes": 15,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "chain-of-thought",
+    "large language models",
+    "reasoning capabilities",
+    "time-to-first-token",
+    "reinforcement learning",
+    "interleaved reasoning",
+    "rule-based reward",
+    "reward modeling",
+    "multi-hop questions",
+    "think-answer reasoning",
+    "Pass@1 accuracy",
+    "MATH",
+    "GPQA",
+    "MMLU",
+    "PPO",
+    "GRPO",
+    "REINFORCE++"
+  ],
+  "authors": [
+    "Roy Xie",
+    "David Qiu",
+    "Deepak Gopinath",
+    "Dong Lin",
+    "Yanchao Sun",
+    "Chong Wang",
+    "Saloni Potdar",
+    "Bhuwan Dhingra"
+  ]
+}

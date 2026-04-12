@@ -1,0 +1,37 @@
+{
+  "id": "2510.25132",
+  "title": "EnzyControl: Adding Functional and Substrate-Specific Control for Enzyme\n  Backbone Generation",
+  "abstract": "Designing enzyme backbones with substrate-specific functionality is a\ncritical challenge in computational protein engineering. Current generative\nmodels excel in protein design but face limitations in binding data,\nsubstrate-specific control, and flexibility for de novo enzyme backbone\ngeneration. To address this, we introduce EnzyBind, a dataset with 11,100\nexperimentally validated enzyme-substrate pairs specifically curated from\nPDBbind. Building on this, we propose EnzyControl, a method that enables\nfunctional and substrate-specific control in enzyme backbone generation. Our\napproach generates enzyme backbones conditioned on MSA-annotated catalytic\nsites and their corresponding substrates, which are automatically extracted\nfrom curated enzyme-substrate data. At the core of EnzyControl is EnzyAdapter,\na lightweight, modular component integrated into a pretrained motif-scaffolding\nmodel, allowing it to become substrate-aware. A two-stage training paradigm\nfurther refines the model's ability to generate accurate and functional enzyme\nstructures. Experiments show that our EnzyControl achieves the best performance\nacross structural and functional metrics on EnzyBind and EnzyBench benchmarks,\nwith particularly notable improvements of 13\\% in designability and 13\\% in\ncatalytic efficiency compared to the baseline models. The code is released at\nhttps://github.com/Vecteur-libre/EnzyControl.",
+  "hf_url": "https://huggingface.co/papers/2510.25132",
+  "arxiv_url": "https://arxiv.org/abs/2510.25132",
+  "published_at": "2025-10-29T03:22:32.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/Vecteur-libre/EnzyControl",
+  "org": "NationalUniversityofSingapore",
+  "tags": [
+    "enzyme backbones",
+    "substrate-specific functionality",
+    "computational protein engineering",
+    "generative models",
+    "EnzyBind",
+    "EnzyControl",
+    "MSA-annotated catalytic sites",
+    "motif-scaffolding model",
+    "EnzyAdapter",
+    "two-stage training paradigm",
+    "EnzyBench benchmarks",
+    "designability",
+    "catalytic efficiency"
+  ],
+  "authors": [
+    "Chao Song",
+    "Zhiyuan Liu",
+    "Han Huang",
+    "Liang Wang",
+    "Qiong Wang",
+    "Jianyu Shi",
+    "Hui Yu",
+    "Yihang Zhou",
+    "Yang Zhang"
+  ]
+}

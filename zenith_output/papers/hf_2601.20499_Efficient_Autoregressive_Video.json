@@ -1,0 +1,32 @@
+{
+  "id": "2601.20499",
+  "title": "Efficient Autoregressive Video Diffusion with Dummy Head",
+  "abstract": "The autoregressive video diffusion model has recently gained considerable research interest due to its causal modeling and iterative denoising. In this work, we identify that the multi-head self-attention in these models under-utilizes historical frames: approximately 25% heads attend almost exclusively to the current frame, and discarding their KV caches incurs only minor performance degradation. Building upon this, we propose Dummy Forcing, a simple yet effective method to control context accessibility across different heads. Specifically, the proposed heterogeneous memory allocation reduces head-wise context redundancy, accompanied by dynamic head programming to adaptively classify head types. Moreover, we develop a context packing technique to achieve more aggressive cache compression. Without additional training, our Dummy Forcing delivers up to 2.0x speedup over the baseline, supporting video generation at 24.3 FPS with less than 0.5% quality drop. Project page is available at https://csguoh.github.io/project/DummyForcing/.",
+  "hf_url": "https://huggingface.co/papers/2601.20499",
+  "arxiv_url": "https://arxiv.org/abs/2601.20499",
+  "published_at": "2026-01-28T11:20:43.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/csguoh/DummyForcing",
+  "org": "MicrosoftResearch",
+  "tags": [
+    "autoregressive video diffusion model",
+    "multi-head self-attention",
+    "causal modeling",
+    "iterative denoising",
+    "KV caches",
+    "heterogeneous memory allocation",
+    "dynamic head programming",
+    "context packing",
+    "cache compression"
+  ],
+  "authors": [
+    "Hang Guo",
+    "Zhaoyang Jia",
+    "Jiahao Li",
+    "Bin Li",
+    "Yuanhao Cai",
+    "Jiangshan Wang",
+    "Yawei Li",
+    "Yan Lu"
+  ]
+}

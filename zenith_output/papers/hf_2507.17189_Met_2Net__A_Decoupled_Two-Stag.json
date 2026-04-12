@@ -1,0 +1,32 @@
+{
+  "id": "2507.17189",
+  "title": "Met^2Net: A Decoupled Two-Stage Spatio-Temporal Forecasting Model for\n  Complex Meteorological Systems",
+  "abstract": "The increasing frequency of extreme weather events due to global climate\nchange urges accurate weather prediction. Recently, great advances have been\nmade by the end-to-end methods, thanks to deep learning techniques,\nbut they face limitations of representation inconsistency in\nmultivariable integration and struggle to effectively capture the dependency\nbetween variables, which is required in complex weather systems. Treating\ndifferent variables as distinct modalities and applying a two-stage\ntraining approach from multimodal models can partially alleviate this issue,\nbut due to the inconformity in training tasks between the two stages, the\nresults are often suboptimal. To address these challenges, we propose an\nimplicit two-stage training method, configuring separate encoders and decoders\nfor each variable. In detailed, in the first stage, the Translator is frozen\nwhile the Encoders and Decoders learn a shared latent space, in the second\nstage, the Encoders and Decoders are frozen, and the Translator captures\ninter-variable interactions for prediction. Besides, by introducing a\nself-attention mechanism for multivariable fusion in the latent space, the\nperformance achieves further improvements. Empirically, extensive experiments\nshow the state-of-the-art performance of our method. Specifically, it reduces\nthe MSE for near-surface air temperature and relative humidity predictions by\n28.82\\% and 23.39\\%, respectively. The source code is available at\nhttps://github.com/ShremG/Met2Net.",
+  "hf_url": "https://huggingface.co/papers/2507.17189",
+  "arxiv_url": "https://arxiv.org/abs/2507.17189",
+  "published_at": "2025-07-23T04:26:56.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/ShremG/Met2Net",
+  "org": null,
+  "tags": [
+    "end-to-end methods",
+    "deep learning",
+    "representation inconsistency",
+    "two-stage training approach",
+    "multimodal models",
+    "implicit two-stage training",
+    "encoders",
+    "decoders",
+    "Translator",
+    "self-attention mechanism",
+    "multivariable fusion",
+    "latent space",
+    "MSE"
+  ],
+  "authors": [
+    "Shaohan Li",
+    "Hao Yang",
+    "Min Chen",
+    "Xiaolin Qin"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2506.04228",
+  "title": "LayerFlow: A Unified Model for Layer-aware Video Generation",
+  "abstract": "We present LayerFlow, a unified solution for layer-aware video generation.\nGiven per-layer prompts, LayerFlow generates videos for the transparent\nforeground, clean background, and blended scene. It also supports versatile\nvariants like decomposing a blended video or generating the background for the\ngiven foreground and vice versa. Starting from a text-to-video diffusion\ntransformer, we organize the videos for different layers as sub-clips, and\nleverage layer embeddings to distinguish each clip and the corresponding\nlayer-wise prompts. In this way, we seamlessly support the aforementioned\nvariants in one unified framework. For the lack of high-quality layer-wise\ntraining videos, we design a multi-stage training strategy to accommodate\nstatic images with high-quality layer annotations. Specifically, we first train\nthe model with low-quality video data. Then, we tune a motion LoRA to make the\nmodel compatible with static frames. Afterward, we train the content LoRA on\nthe mixture of image data with high-quality layered images along with\ncopy-pasted video data. During inference, we remove the motion LoRA thus\ngenerating smooth videos with desired layers.",
+  "hf_url": "https://huggingface.co/papers/2506.04228",
+  "arxiv_url": "https://arxiv.org/abs/2506.04228",
+  "published_at": "2025-06-04T17:59:58.000Z",
+  "upvotes": 13,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LayerFlow",
+    "text-to-video diffusion transformer",
+    "layer embeddings",
+    "sub-clips",
+    "multi-stage training strategy",
+    "motion LoRA",
+    "content LoRA",
+    "layered images",
+    "copy-pasted video data",
+    "smooth videos"
+  ],
+  "authors": [
+    "Sihui Ji",
+    "Hao Luo",
+    "Xi Chen",
+    "Yuanpeng Tu",
+    "Yiyang Wang",
+    "Hengshuang Zhao"
+  ]
+}

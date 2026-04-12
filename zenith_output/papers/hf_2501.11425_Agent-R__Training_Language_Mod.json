@@ -1,0 +1,32 @@
+{
+  "id": "2501.11425",
+  "title": "Agent-R: Training Language Model Agents to Reflect via Iterative\n  Self-Training",
+  "abstract": "Large Language Models (LLMs) agents are increasingly pivotal for addressing\ncomplex tasks in interactive environments. Existing work mainly focuses on\nenhancing performance through behavior cloning from stronger experts, yet such\napproaches often falter in real-world applications, mainly due to the inability\nto recover from errors. However, step-level critique data is difficult and\nexpensive to collect. Automating and dynamically constructing self-critique\ndatasets is thus crucial to empowering models with intelligent agent\ncapabilities. In this work, we propose an iterative self-training framework,\nAgent-R, that enables language Agent to Reflect on the fly. Unlike traditional\nmethods that reward or penalize actions based on correctness, Agent-R leverages\nMCTS to construct training data that recover correct trajectories from\nerroneous ones. A key challenge of agent reflection lies in the necessity for\ntimely revision rather than waiting until the end of a rollout. To address\nthis, we introduce a model-guided critique construction mechanism: the actor\nmodel identifies the first error step (within its current capability) in a\nfailed trajectory. Starting from it, we splice it with the adjacent correct\npath, which shares the same parent node in the tree. This strategy enables the\nmodel to learn reflection based on its current policy, therefore yielding\nbetter learning efficiency. To further explore the scalability of this\nself-improvement paradigm, we investigate iterative refinement of both error\ncorrection capabilities and dataset construction. Our findings demonstrate that\nAgent-R continuously improves the model's ability to recover from errors and\nenables timely error correction. Experiments on three interactive environments\nshow that Agent-R effectively equips agents to correct erroneous actions while\navoiding loops, achieving superior performance compared to baseline methods\n(+5.59%).",
+  "hf_url": "https://huggingface.co/papers/2501.11425",
+  "arxiv_url": "https://arxiv.org/abs/2501.11425",
+  "published_at": "2025-01-20T11:46:04.000Z",
+  "upvotes": 109,
+  "github_url": "https://github.com/bytedance/agent-r",
+  "org": null,
+  "tags": [
+    "Agent-R",
+    "Monte Carlo Tree Search",
+    "iterative self-training",
+    "self-critique datasets",
+    "behavior cloning",
+    "agent reflection",
+    "actor model",
+    "failed trajectory",
+    "error correction",
+    "scalable self-improvement",
+    "interactive environments"
+  ],
+  "authors": [
+    "Siyu Yuan",
+    "Zehui Chen",
+    "Zhiheng Xi",
+    "Junjie Ye",
+    "Zhengyin Du",
+    "Jiecao Chen"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2601.08118",
+  "title": "MirrorBench: An Extensible Framework to Evaluate User-Proxy Agents for Human-Likeness",
+  "abstract": "Large language models (LLMs) are increasingly used as human simulators, both for evaluating conversational systems and for generating fine-tuning data. However, naive \"act-as-a-user\" prompting often yields verbose, unrealistic utterances, underscoring the need for principled evaluation of so-called user proxy agents. We present MIRRORBENCH, a reproducible, extensible benchmarking framework that evaluates user proxies solely on their ability to produce human-like user utterances across diverse conversational tasks, explicitly decoupled from downstream task success. MIRRORBENCH features a modular execution engine with typed interfaces, metadata-driven registries, multi-backend support, caching, and robust observability. The system supports pluggable user proxies, datasets, tasks, and metrics, enabling researchers to evaluate arbitrary simulators under a uniform, variance-aware harness. We include three lexical-diversity metrics (MATTR, YULE'S K, and HD-D) and three LLM-judge-based metrics (GTEval, Pairwise Indistinguishability, and Rubric-and-Reason). Across four open datasets, MIRRORBENCH yields variance-aware results and reveals systematic gaps between user proxies and real human users. The framework is open source and includes a simple command-line interface for running experiments, managing configurations and caching, and generating reports. The framework can be accessed at https://github.com/SAP/mirrorbench.",
+  "hf_url": "https://huggingface.co/papers/2601.08118",
+  "arxiv_url": "https://arxiv.org/abs/2601.08118",
+  "published_at": "2026-01-13T01:16:13.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/SAP/mirrorbench",
+  "org": "SAP",
+  "tags": [
+    "user proxy agents",
+    "conversational systems",
+    "large language models",
+    "MIRRORBENCH",
+    "lexical-diversity metrics",
+    "LLM-judge-based metrics",
+    "MATTR",
+    "YULE'S K",
+    "HD-D",
+    "GTEval",
+    "Pairwise Indistinguishability",
+    "Rubric-and-Reason"
+  ],
+  "authors": [
+    "Ashutosh Hathidara",
+    "Julien Yu",
+    "Vaishali Senthil",
+    "Sebastian Schreiber",
+    "Anil Babu Ankisettipalli"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2502.12859",
+  "title": "PAFT: Prompt-Agnostic Fine-Tuning",
+  "abstract": "While Large Language Models (LLMs) adapt well to downstream tasks after\nfine-tuning, this adaptability often compromises prompt robustness, as even\nminor prompt variations can significantly degrade performance. To address this,\nwe propose Prompt-Agnostic Fine-Tuning(PAFT), a simple yet effective approach\nthat dynamically adjusts prompts during fine-tuning. This encourages the model\nto learn underlying task principles rather than overfitting to specific prompt\nformulations. PAFT operates in two stages: First, a diverse set of meaningful,\nsynthetic candidate prompts is constructed. Second, during fine-tuning, prompts\nare randomly sampled from this set to create dynamic training inputs. Extensive\nexperiments across diverse datasets and LLMs demonstrate that models trained\nwith PAFT exhibit strong robustness and generalization across a wide range of\nprompts, including unseen ones. This enhanced robustness improves both model\nperformance and inference speed while maintaining training efficiency. Ablation\nstudies further confirm the effectiveness of PAFT.",
+  "hf_url": "https://huggingface.co/papers/2502.12859",
+  "arxiv_url": "https://arxiv.org/abs/2502.12859",
+  "published_at": "2025-02-18T13:46:47.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/kithib/PAFT",
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "fine-tuning",
+    "prompt robustness",
+    "Prompt-Agnostic Fine-Tuning (PAFT)",
+    "synthetic prompt",
+    "dynamic training inputs"
+  ],
+  "authors": [
+    "Chenxing Wei",
+    "Yao Shu",
+    "Mingwen Ou",
+    "Ying Tiffany He",
+    "Fei Richard Yu"
+  ]
+}

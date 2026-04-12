@@ -1,0 +1,28 @@
+{
+  "id": "2508.11203",
+  "title": "StyleMM: Stylized 3D Morphable Face Model via Text-Driven Aligned Image\n  Translation",
+  "abstract": "We introduce StyleMM, a novel framework that can construct a stylized 3D\nMorphable Model (3DMM) based on user-defined text descriptions specifying a\ntarget style. Building upon a pre-trained mesh deformation network and a\ntexture generator for original 3DMM-based realistic human faces, our approach\nfine-tunes these models using stylized facial images generated via text-guided\nimage-to-image (i2i) translation with a diffusion model, which serve as\nstylization targets for the rendered mesh. To prevent undesired changes in\nidentity, facial alignment, or expressions during i2i translation, we introduce\na stylization method that explicitly preserves the facial attributes of the\nsource image. By maintaining these critical attributes during image\nstylization, the proposed approach ensures consistent 3D style transfer across\nthe 3DMM parameter space through image-based training. Once trained, StyleMM\nenables feed-forward generation of stylized face meshes with explicit control\nover shape, expression, and texture parameters, producing meshes with\nconsistent vertex connectivity and animatability. Quantitative and qualitative\nevaluations demonstrate that our approach outperforms state-of-the-art methods\nin terms of identity-level facial diversity and stylization capability. The\ncode and videos are available at\n[kwanyun.github.io/stylemm_page](kwanyun.github.io/stylemm_page).",
+  "hf_url": "https://huggingface.co/papers/2508.11203",
+  "arxiv_url": "https://arxiv.org/abs/2508.11203",
+  "published_at": "2025-08-15T04:29:46.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/kwanyun/EAS",
+  "org": null,
+  "tags": [
+    "3D Morphable Model",
+    "3DMM",
+    "mesh deformation network",
+    "texture generator",
+    "text-guided image-to-image translation",
+    "diffusion model",
+    "stylization method",
+    "facial attributes",
+    "identity-level facial diversity",
+    "stylization capability"
+  ],
+  "authors": [
+    "Seungmi Lee",
+    "Kwan Yun",
+    "Junyong Noh"
+  ]
+}

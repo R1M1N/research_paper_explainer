@@ -1,0 +1,24 @@
+{
+  "id": "2503.13327",
+  "title": "Edit Transfer: Learning Image Editing via Vision In-Context Relations",
+  "abstract": "We introduce a new setting, Edit Transfer, where a model learns a\ntransformation from just a single source-target example and applies it to a new\nquery image. While text-based methods excel at semantic manipulations through\ntextual prompts, they often struggle with precise geometric details (e.g.,\nposes and viewpoint changes). Reference-based editing, on the other hand,\ntypically focuses on style or appearance and fails at non-rigid\ntransformations. By explicitly learning the editing transformation from a\nsource-target pair, Edit Transfer mitigates the limitations of both text-only\nand appearance-centric references. Drawing inspiration from in-context learning\nin large language models, we propose a visual relation in-context learning\nparadigm, building upon a DiT-based text-to-image model. We arrange the edited\nexample and the query image into a unified four-panel composite, then apply\nlightweight LoRA fine-tuning to capture complex spatial transformations from\nminimal examples. Despite using only 42 training samples, Edit Transfer\nsubstantially outperforms state-of-the-art TIE and RIE methods on diverse\nnon-rigid scenarios, demonstrating the effectiveness of few-shot visual\nrelation learning.",
+  "hf_url": "https://huggingface.co/papers/2503.13327",
+  "arxiv_url": "https://arxiv.org/abs/2503.13327",
+  "published_at": "2025-03-17T16:04:44.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/CUC-MIPG/Edit-Transfer",
+  "org": "CUC-MIPG",
+  "tags": [
+    "Edit Transfer",
+    "DiT-based text-to-image model",
+    "LoRA fine-tuning",
+    "visual relation in-context learning",
+    "few-shot visual relation learning"
+  ],
+  "authors": [
+    "Lan Chen",
+    "Qi Mao",
+    "Yuchao Gu",
+    "Mike Zheng Shou"
+  ]
+}

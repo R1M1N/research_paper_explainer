@@ -1,0 +1,35 @@
+{
+  "id": "2504.06719",
+  "title": "Masked Scene Modeling: Narrowing the Gap Between Supervised and\n  Self-Supervised Learning in 3D Scene Understanding",
+  "abstract": "Self-supervised learning has transformed 2D computer vision by enabling\nmodels trained on large, unannotated datasets to provide versatile\noff-the-shelf features that perform similarly to models trained with labels.\nHowever, in 3D scene understanding, self-supervised methods are typically only\nused as a weight initialization step for task-specific fine-tuning, limiting\ntheir utility for general-purpose feature extraction. This paper addresses this\nshortcoming by proposing a robust evaluation protocol specifically designed to\nassess the quality of self-supervised features for 3D scene understanding. Our\nprotocol uses multi-resolution feature sampling of hierarchical models to\ncreate rich point-level representations that capture the semantic capabilities\nof the model and, hence, are suitable for evaluation with linear probing and\nnearest-neighbor methods. Furthermore, we introduce the first self-supervised\nmodel that performs similarly to supervised models when only off-the-shelf\nfeatures are used in a linear probing setup. In particular, our model is\ntrained natively in 3D with a novel self-supervised approach based on a Masked\nScene Modeling objective, which reconstructs deep features of masked patches in\na bottom-up manner and is specifically tailored to hierarchical 3D models. Our\nexperiments not only demonstrate that our method achieves competitive\nperformance to supervised models, but also surpasses existing self-supervised\napproaches by a large margin. The model and training code can be found at our\nGithub repository (https://github.com/phermosilla/msm).",
+  "hf_url": "https://huggingface.co/papers/2504.06719",
+  "arxiv_url": "https://arxiv.org/abs/2504.06719",
+  "published_at": "2025-04-09T09:19:49.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/phermosilla/msm",
+  "org": null,
+  "tags": [
+    "self-supervised learning",
+    "3D scene understanding",
+    "weight initialization",
+    "task-specific fine-tuning",
+    "feature extraction",
+    "evaluation protocol",
+    "multi-resolution feature sampling",
+    "hierarchical models",
+    "point-level representations",
+    "semantic capabilities",
+    "linear probing",
+    "nearest-neighbor methods",
+    "Masked Scene Modeling",
+    "hierarchical 3D models",
+    "bottom-up manner",
+    "deep features",
+    "masked patches"
+  ],
+  "authors": [
+    "Pedro Hermosilla",
+    "Christian Stippel",
+    "Leon Sick"
+  ]
+}

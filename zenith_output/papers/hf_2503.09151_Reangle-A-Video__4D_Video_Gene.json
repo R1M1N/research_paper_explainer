@@ -1,0 +1,30 @@
+{
+  "id": "2503.09151",
+  "title": "Reangle-A-Video: 4D Video Generation as Video-to-Video Translation",
+  "abstract": "We introduce Reangle-A-Video, a unified framework for generating synchronized\nmulti-view videos from a single input video. Unlike mainstream approaches that\ntrain multi-view video diffusion models on large-scale 4D datasets, our method\nreframes the multi-view video generation task as video-to-videos translation,\nleveraging publicly available image and video diffusion priors. In essence,\nReangle-A-Video operates in two stages. (1) Multi-View Motion Learning: An\nimage-to-video diffusion transformer is synchronously fine-tuned in a\nself-supervised manner to distill view-invariant motion from a set of warped\nvideos. (2) Multi-View Consistent Image-to-Images Translation: The first frame\nof the input video is warped and inpainted into various camera perspectives\nunder an inference-time cross-view consistency guidance using DUSt3R,\ngenerating multi-view consistent starting images. Extensive experiments on\nstatic view transport and dynamic camera control show that Reangle-A-Video\nsurpasses existing methods, establishing a new solution for multi-view video\ngeneration. We will publicly release our code and data. Project page:\nhttps://hyeonho99.github.io/reangle-a-video/",
+  "hf_url": "https://huggingface.co/papers/2503.09151",
+  "arxiv_url": "https://arxiv.org/abs/2503.09151",
+  "published_at": "2025-03-12T08:26:15.000Z",
+  "upvotes": 32,
+  "github_url": "https://github.com/HyeonHo99/Reangle-Video",
+  "org": null,
+  "tags": [
+    "video diffusion models",
+    "4D datasets",
+    "video-to-videos translation",
+    "image diffusion priors",
+    "image-to-video diffusion transformer",
+    "self-supervised learning",
+    "view-invariant motion",
+    "DUSt3R",
+    "cross-view consistency",
+    "static view transport",
+    "dynamic camera control",
+    "multi-view video generation"
+  ],
+  "authors": [
+    "Hyeonho Jeong",
+    "Suhyeon Lee",
+    "Jong Chul Ye"
+  ]
+}

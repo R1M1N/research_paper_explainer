@@ -1,0 +1,25 @@
+{
+  "id": "2505.16990",
+  "title": "Dimple: Discrete Diffusion Multimodal Large Language Model with Parallel\n  Decoding",
+  "abstract": "In this work, we propose Dimple, the first Discrete Diffusion Multimodal\nLarge Language Model (DMLLM). We observe that training with a purely discrete\ndiffusion approach leads to significant training instability, suboptimal\nperformance, and severe length bias issues. To address these challenges, we\ndesign a novel training paradigm that combines an initial autoregressive phase\nwith a subsequent diffusion phase. This approach yields the Dimple-7B model,\ntrained on the same dataset and using a similar training pipeline as\nLLaVA-NEXT. Dimple-7B ultimately surpasses LLaVA-NEXT in performance by 3.9%,\ndemonstrating that DMLLM can achieve performance comparable to that of\nautoregressive models. To improve inference efficiency, we propose a decoding\nstrategy termed confident decoding, which dynamically adjusts the number of\ntokens generated at each step, significantly reducing the number of generation\niterations. In autoregressive models, the number of forward iterations during\ngeneration equals the response length. With confident decoding, however, the\nnumber of iterations needed by Dimple is even only text{response\nlength}{3}. We also re-implement the prefilling technique in autoregressive\nmodels and demonstrate that it does not significantly impact performance on\nmost benchmark evaluations, while offering a speedup of 1.5x to 7x.\nAdditionally, we explore Dimple's capability to precisely control its response\nusing structure priors. These priors enable structured responses in a manner\ndistinct from instruction-based or chain-of-thought prompting, and allow\nfine-grained control over response format and length, which is difficult to\nachieve in autoregressive models. Overall, this work validates the feasibility\nand advantages of DMLLM and enhances its inference efficiency and\ncontrollability. Code and models are available at\nhttps://github.com/yu-rp/Dimple.",
+  "hf_url": "https://huggingface.co/papers/2505.16990",
+  "arxiv_url": "https://arxiv.org/abs/2505.16990",
+  "published_at": "2025-05-22T17:55:04.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/yu-rp/Dimple",
+  "org": null,
+  "tags": [
+    "Discrete Diffusion Multimodal Large Language Model",
+    "DMLLM",
+    "autoregressive phase",
+    "diffusion phase",
+    "confident decoding",
+    "prefilling technique",
+    "structure priors"
+  ],
+  "authors": [
+    "Runpeng Yu",
+    "Xinyin Ma",
+    "Xinchao Wang"
+  ]
+}

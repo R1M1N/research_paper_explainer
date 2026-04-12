@@ -1,0 +1,36 @@
+{
+  "id": "2507.13546",
+  "title": "nablaNABLA: Neighborhood Adaptive Block-Level Attention",
+  "abstract": "Recent progress in transformer-based architectures has demonstrated\nremarkable success in video generation tasks. However, the quadratic complexity\nof full attention mechanisms remains a critical bottleneck, particularly for\nhigh-resolution and long-duration video sequences. In this paper, we propose\nNABLA, a novel Neighborhood Adaptive Block-Level Attention mechanism that\ndynamically adapts to sparsity patterns in video diffusion transformers (DiTs).\nBy leveraging block-wise attention with adaptive sparsity-driven threshold,\nNABLA reduces computational overhead while preserving generative quality. Our\nmethod does not require custom low-level operator design and can be seamlessly\nintegrated with PyTorch's Flex Attention operator. Experiments demonstrate that\nNABLA achieves up to 2.7x faster training and inference compared to baseline\nalmost without compromising quantitative metrics (CLIP score, VBench score,\nhuman evaluation score) and visual quality drop. The code and model weights are\navailable here: https://github.com/gen-ai-team/Wan2.1-NABLA",
+  "hf_url": "https://huggingface.co/papers/2507.13546",
+  "arxiv_url": "https://arxiv.org/abs/2507.13546",
+  "published_at": "2025-07-17T21:36:36.000Z",
+  "upvotes": 125,
+  "github_url": "https://github.com/gen-ai-team/Wan2.1-NABLA",
+  "org": null,
+  "tags": [
+    "transformer-based architectures",
+    "video generation",
+    "full attention mechanisms",
+    "quadratic complexity",
+    "Neighborhood Adaptive Block-Level Attention",
+    "video diffusion transformers",
+    "block-wise attention",
+    "adaptive sparsity-driven threshold",
+    "Flex Attention operator",
+    "CLIP score",
+    "VBench score",
+    "human evaluation score"
+  ],
+  "authors": [
+    "Dmitrii Mikhailov",
+    "Aleksey Letunovskiy",
+    "Maria Kovaleva",
+    "Vladimir Arkhipkin",
+    "Vladimir Korviakov",
+    "Vladimir Polovnikov",
+    "Viacheslav Vasilev",
+    "Evelina Sidorova",
+    "Denis Dimitrov"
+  ]
+}

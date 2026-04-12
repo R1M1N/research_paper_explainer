@@ -1,0 +1,31 @@
+{
+  "id": "2506.07932",
+  "title": "Squeeze3D: Your 3D Generation Model is Secretly an Extreme Neural\n  Compressor",
+  "abstract": "We propose Squeeze3D, a novel framework that leverages implicit prior\nknowledge learnt by existing pre-trained 3D generative models to compress 3D\ndata at extremely high compression ratios. Our approach bridges the latent\nspaces between a pre-trained encoder and a pre-trained generation model through\ntrainable mapping networks. Any 3D model represented as a mesh, point cloud, or\na radiance field is first encoded by the pre-trained encoder and then\ntransformed (i.e. compressed) into a highly compact latent code. This latent\ncode can effectively be used as an extremely compressed representation of the\nmesh or point cloud. A mapping network transforms the compressed latent code\ninto the latent space of a powerful generative model, which is then conditioned\nto recreate the original 3D model (i.e. decompression). Squeeze3D is trained\nentirely on generated synthetic data and does not require any 3D datasets. The\nSqueeze3D architecture can be flexibly used with existing pre-trained 3D\nencoders and existing generative models. It can flexibly support different\nformats, including meshes, point clouds, and radiance fields. Our experiments\ndemonstrate that Squeeze3D achieves compression ratios of up to 2187x for\ntextured meshes, 55x for point clouds, and 619x for radiance fields while\nmaintaining visual quality comparable to many existing methods. Squeeze3D only\nincurs a small compression and decompression latency since it does not involve\ntraining object-specific networks to compress an object.",
+  "hf_url": "https://huggingface.co/papers/2506.07932",
+  "arxiv_url": "https://arxiv.org/abs/2506.07932",
+  "published_at": "2025-06-09T16:52:10.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/Rishit-dagli/squeeze3d",
+  "org": null,
+  "tags": [
+    "pre-trained 3D generative models",
+    "latent spaces",
+    "encode",
+    "latent code",
+    "mapping networks",
+    "radiance fields",
+    "synthetic data",
+    "compression ratios",
+    "visual quality",
+    "compression latency",
+    "decompression latency"
+  ],
+  "authors": [
+    "Rishit Dagli",
+    "Yushi Guan",
+    "Sankeerth Durvasula",
+    "Mohammadreza Mofayezi",
+    "Nandita Vijaykumar"
+  ]
+}

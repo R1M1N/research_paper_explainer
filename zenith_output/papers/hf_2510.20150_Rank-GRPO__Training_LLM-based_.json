@@ -1,0 +1,32 @@
+{
+  "id": "2510.20150",
+  "title": "Rank-GRPO: Training LLM-based Conversational Recommender Systems with\n  Reinforcement Learning",
+  "abstract": "Large language models (LLMs) are reshaping the recommender system paradigm by\nenabling users to express preferences and receive recommendations through\nconversations. Yet, aligning LLMs to the recommendation task remains\nchallenging: pretrained LLMs often generate out-of-catalog items, violate\nrequired output formats, and their ranking quality degrades sharply toward the\nend of the generated list. To this end, we propose ConvRec-R1, a two-stage\nframework for end-to-end training of LLM-based conversational recommender\nsystems. In Stage 1, we construct a behavioral-cloning dataset with a\nRemap-Reflect-Adjust pipeline, which produces high-quality, catalog-grounded\ndemonstrations from powerful blackbox LLMs to warm-start the RL training. In\nStage 2, we propose Rank-GRPO, a principled extension of group relative policy\noptimization (GRPO) tailored to tasks with rank-style outputs. Rank-GRPO treats\neach rank in the recommendation list as the unit instead of token (too\nfine-grained) or sequence (too coarse), redefining rewards to remove non-causal\ncredit assignment and introducing a rank-level importance ratio based on the\ngeometric mean of rank-wise token probabilities to stabilize policy updates.\nExperiments on the public Reddit-v2 dataset show that ConvRec-R1 converges\nfaster and achieves higher Recall and NDCG than GRPO-style baselines. Code and\ndatasets are released at https://github.com/yaochenzhu/Rank-GRPO.",
+  "hf_url": "https://huggingface.co/papers/2510.20150",
+  "arxiv_url": "https://arxiv.org/abs/2510.20150",
+  "published_at": "2025-10-23T02:56:00.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/yaochenzhu/Rank-GRPO",
+  "org": "netflix",
+  "tags": [
+    "LLMs",
+    "recommender system",
+    "behavioral-cloning",
+    "Remap-Reflect-Adjust",
+    "Rank-GRPO",
+    "group relative policy optimization",
+    "GRPO",
+    "rank-level importance ratio",
+    "Reddit-v2 dataset",
+    "Recall",
+    "NDCG"
+  ],
+  "authors": [
+    "Yaochen Zhu",
+    "Harald Steck",
+    "Dawen Liang",
+    "Yinhan He",
+    "Jundong Li",
+    "Nathan Kallus"
+  ]
+}

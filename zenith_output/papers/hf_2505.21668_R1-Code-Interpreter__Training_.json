@@ -1,0 +1,34 @@
+{
+  "id": "2505.21668",
+  "title": "R1-Code-Interpreter: Training LLMs to Reason with Code via Supervised\n  and Reinforcement Learning",
+  "abstract": "Despite advances in reasoning and planning of R1-like models, Large Language\nModels (LLMs) still struggle with tasks requiring precise computation, symbolic\nmanipulation, optimization, and algorithmic reasoning, in which textual\nreasoning lacks the rigor of code execution. A key challenge is enabling LLMs\nto decide when to use textual reasoning versus code generation. While OpenAI\ntrains models to invoke a Code Interpreter as needed, public research lacks\nguidance on aligning pre-trained LLMs to effectively leverage code and\ngeneralize across diverse tasks. We present R1-Code-Interpreter, an extension\nof a text-only LLM trained via multi-turn supervised fine-tuning (SFT) and\nreinforcement learning (RL) to autonomously generate multiple code queries\nduring step-by-step reasoning. We curate 144 reasoning and planning tasks (107\nfor training, 37 for testing), each with over 200 diverse questions. We\nfine-tune Qwen-2.5 models (3B/7B/14B) using various SFT and RL strategies,\ninvestigating different answer formats, reasoning vs. non-reasoning models,\ncold vs. warm starts, GRPO vs. PPO, and masked vs. unmasked code outputs.\nUnlike prior RL work on narrow domains, we find that Code Interpreter training\nis significantly harder due to high task diversity and expensive code\nexecution, highlighting the critical role of the SFT stage. Our final model,\nR1-CI-14B, improves average accuracy on the 37 test tasks from 44.0\\% to\n64.1\\%, outperforming GPT-4o (text-only: 58.6\\%) and approaching GPT-4o with\nCode Interpreter (70.9\\%), with the emergent self-checking behavior via code\ngeneration. Datasets, Codes, and Models are available at\nhttps://github.com/yongchao98/R1-Code-Interpreter and\nhttps://huggingface.co/yongchao98.",
+  "hf_url": "https://huggingface.co/papers/2505.21668",
+  "arxiv_url": "https://arxiv.org/abs/2505.21668",
+  "published_at": "2025-05-27T18:47:33.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/yongchao98/R1-Code-Interpreter",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "textual reasoning",
+    "code execution",
+    "multi-turn supervised fine-tuning",
+    "reinforcement learning",
+    "R1-Code-Interpreter",
+    "Qwen-2.5",
+    "GRPO",
+    "PPO",
+    "masked vs. unmasked code outputs",
+    "self-checking behavior"
+  ],
+  "authors": [
+    "Yongchao Chen",
+    "Yueying Liu",
+    "Junwei Zhou",
+    "Yilun Hao",
+    "Jingquan Wang",
+    "Yang Zhang",
+    "Chuchu Fan"
+  ]
+}

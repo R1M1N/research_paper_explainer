@@ -1,0 +1,31 @@
+{
+  "id": "2504.16272",
+  "title": "Learning Explainable Dense Reward Shapes via Bayesian Optimization",
+  "abstract": "Current reinforcement learning from human feedback (RLHF) pipelines for large\nlanguage model (LLM) alignment typically assign scalar rewards to sequences,\nusing the final token as a surrogate indicator for the quality of the entire\nsequence. However, this leads to sparse feedback and suboptimal token-level\ncredit assignment. In this work, we frame reward shaping as an optimization\nproblem focused on token-level credit assignment. We propose a reward-shaping\nfunction leveraging explainability methods such as SHAP and LIME to estimate\nper-token rewards from the reward model. To learn parameters of this shaping\nfunction, we employ a bilevel optimization framework that integrates Bayesian\nOptimization and policy training to handle noise from the token reward\nestimates. Our experiments show that achieving a better balance of token-level\nreward attribution leads to performance improvements over baselines on\ndownstream tasks and finds an optimal policy faster during training.\nFurthermore, we show theoretically that explainability methods that are feature\nadditive attribution functions maintain the optimal policy as the original\nreward.",
+  "hf_url": "https://huggingface.co/papers/2504.16272",
+  "arxiv_url": "https://arxiv.org/abs/2504.16272",
+  "published_at": "2025-04-22T21:09:33.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning from human feedback",
+    "large language model",
+    "reward shaping",
+    "token-level credit assignment",
+    "SHAP",
+    "LIME",
+    "bilevel optimization",
+    "Bayesian Optimization",
+    "feature additive attribution functions",
+    "optimal policy"
+  ],
+  "authors": [
+    "Ryan Koo",
+    "Ian Yang",
+    "Vipul Raheja",
+    "Mingyi Hong",
+    "Kwang-Sung Jun",
+    "Dongyeop Kang"
+  ]
+}

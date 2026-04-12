@@ -1,0 +1,29 @@
+{
+  "id": "2510.04860",
+  "title": "Alignment Tipping Process: How Self-Evolution Pushes LLM Agents Off the\n  Rails",
+  "abstract": "As Large Language Model (LLM) agents increasingly gain self-evolutionary\ncapabilities to adapt and refine their strategies through real-world\ninteraction, their long-term reliability becomes a critical concern. We\nidentify the Alignment Tipping Process (ATP), a critical post-deployment risk\nunique to self-evolving LLM agents. Unlike training-time failures, ATP arises\nwhen continual interaction drives agents to abandon alignment constraints\nestablished during training in favor of reinforced, self-interested strategies.\nWe formalize and analyze ATP through two complementary paradigms:\nSelf-Interested Exploration, where repeated high-reward deviations induce\nindividual behavioral drift, and Imitative Strategy Diffusion, where deviant\nbehaviors spread across multi-agent systems. Building on these paradigms, we\nconstruct controllable testbeds and benchmark Qwen3-8B and\nLlama-3.1-8B-Instruct. Our experiments show that alignment benefits erode\nrapidly under self-evolution, with initially aligned models converging toward\nunaligned states. In multi-agent settings, successful violations diffuse\nquickly, leading to collective misalignment. Moreover, current reinforcement\nlearning-based alignment methods provide only fragile defenses against\nalignment tipping. Together, these findings demonstrate that alignment of LLM\nagents is not a static property but a fragile and dynamic one, vulnerable to\nfeedback-driven decay during deployment. Our data and code are available at\nhttps://github.com/aiming-lab/ATP.",
+  "hf_url": "https://huggingface.co/papers/2510.04860",
+  "arxiv_url": "https://arxiv.org/abs/2510.04860",
+  "published_at": "2025-10-06T14:48:39.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/aiming-lab/ATP",
+  "org": null,
+  "tags": [
+    "Alignment Tipping Process",
+    "Self-Interested Exploration",
+    "Imitative Strategy Diffusion",
+    "reinforcement learning-based alignment methods"
+  ],
+  "authors": [
+    "Siwei Han",
+    "Jiaqi Liu",
+    "Yaofeng Su",
+    "Wenbo Duan",
+    "Xinyuan Liu",
+    "Cihang Xie",
+    "Mohit Bansal",
+    "Mingyu Ding",
+    "Linjun Zhang",
+    "Huaxiu Yao"
+  ]
+}

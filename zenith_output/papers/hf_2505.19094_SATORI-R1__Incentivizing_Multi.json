@@ -1,0 +1,29 @@
+{
+  "id": "2505.19094",
+  "title": "SATORI-R1: Incentivizing Multimodal Reasoning with Spatial Grounding and\n  Verifiable Rewards",
+  "abstract": "DeepSeek-R1 has demonstrated powerful reasoning capabilities in the text\ndomain through stable reinforcement learning (RL). Recently, in the multimodal\ndomain, works have begun to directly apply RL to generate R1-like free-form\nreasoning for Visual Question Answering (VQA) tasks. However, multimodal tasks\nshare an intrinsically different nature from textual tasks, which heavily rely\non the understanding of the input image to solve the problem. Therefore, such\nfree-form reasoning faces two critical limitations in the VQA task: (1)\nExtended reasoning chains diffuse visual focus away from task-critical regions,\ndegrading answer accuracy. (2) Unverifiable intermediate steps amplify\npolicy-gradient variance and computational costs overhead. To address these\nissues, in this paper, we introduce SATORI (Spatially\nAnchored Task Optimization with\nReInforcement Learning), which decomposes VQA into three\nverifiable stages, including global image captioning, region localization, and\nanswer prediction, each supplying explicit reward signals. Furthermore, we also\nintroduce VQA-Verify, a 12k dataset annotated with answer-aligned captions and\nbounding-boxes to facilitate training. Experiments demonstrate consistent\nperformance improvements across seven VQA benchmarks, achieving up to 15.7%\nimprovement in accuracy in accuracy compared to the R1-like baseline. Our\nanalysis of the attention map confirms enhanced focus on critical regions,\nwhich brings improvements in accuracy. Our code is available at\nhttps://github.com/justairr/SATORI-R1.",
+  "hf_url": "https://huggingface.co/papers/2505.19094",
+  "arxiv_url": "https://arxiv.org/abs/2505.19094",
+  "published_at": "2025-05-25T11:11:06.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/justairr/satori-r1",
+  "org": null,
+  "tags": [
+    "stable reinforcement learning",
+    "multimodal domain",
+    "Visual Question Answering (VQA)",
+    "extended reasoning chains",
+    "policy-gradient variance",
+    "global image captioning",
+    "region localization",
+    "answer prediction",
+    "attention map",
+    "VQA-Verify"
+  ],
+  "authors": [
+    "Chuming Shen",
+    "Wei Wei",
+    "Xiaoye Qu",
+    "Yu Cheng"
+  ]
+}

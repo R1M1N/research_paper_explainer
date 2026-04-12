@@ -1,0 +1,42 @@
+{
+  "id": "2603.00141",
+  "title": "From Scale to Speed: Adaptive Test-Time Scaling for Image Editing",
+  "abstract": "Image Chain-of-Thought (Image-CoT) is a test-time scaling paradigm that improves image generation by extending inference time. Most Image-CoT methods focus on text-to-image (T2I) generation. Unlike T2I generation, image editing is goal-directed: the solution space is constrained by the source image and instruction. This mismatch causes three challenges when applying Image-CoT to editing: inefficient resource allocation with fixed sampling budgets, unreliable early-stage verification using general MLLM scores, and redundant edited results from large-scale sampling. To address this, we propose ADaptive Edit-CoT (ADE-CoT), an on-demand test-time scaling framework to enhance editing efficiency and performance. It incorporates three key strategies: (1) a difficulty-aware resource allocation that assigns dynamic budgets based on estimated edit difficulty; (2) edit-specific verification in early pruning that uses region localization and caption consistency to select promising candidates; and (3) depth-first opportunistic stopping, guided by an instance-specific verifier, that terminates when intent-aligned results are found. Extensive experiments on three SOTA editing models (Step1X-Edit, BAGEL, FLUX.1 Kontext) across three benchmarks show that ADE-CoT achieves superior performance-efficiency trade-offs. With comparable sampling budgets, ADE-CoT obtains better performance with more than 2x speedup over Best-of-N.",
+  "hf_url": "https://huggingface.co/papers/2603.00141",
+  "arxiv_url": "https://arxiv.org/abs/2603.00141",
+  "published_at": "2026-02-24T09:13:16.000Z",
+  "upvotes": 118,
+  "github_url": null,
+  "org": "alibaba-inc",
+  "tags": [
+    "image generation",
+    "text-to-image generation",
+    "image editing",
+    "test-time scaling",
+    "diffusion models",
+    "sampling budgets",
+    "early-stage verification",
+    "MLLM scores",
+    "large-scale sampling",
+    "dynamic budgets",
+    "region localization",
+    "caption consistency",
+    "depth-first search",
+    "instance-specific verifier",
+    "Best-of-N"
+  ],
+  "authors": [
+    "Xiangyan Qu",
+    "Zhenlong Yuan",
+    "Jing Tang",
+    "Rui Chen",
+    "Datao Tang",
+    "Meng Yu",
+    "Lei Sun",
+    "Yancheng Bai",
+    "Xiangxiang Chu",
+    "Gaopeng Gou",
+    "Gang Xiong",
+    "Yujun Cai"
+  ]
+}

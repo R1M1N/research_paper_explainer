@@ -1,0 +1,32 @@
+{
+  "id": "2506.10540",
+  "title": "AniMaker: Automated Multi-Agent Animated Storytelling with MCTS-Driven\n  Clip Generation",
+  "abstract": "Despite rapid advancements in video generation models, generating coherent\nstorytelling videos that span multiple scenes and characters remains\nchallenging. Current methods often rigidly convert pre-generated keyframes into\nfixed-length clips, resulting in disjointed narratives and pacing issues.\nFurthermore, the inherent instability of video generation models means that\neven a single low-quality clip can significantly degrade the entire output\nanimation's logical coherence and visual continuity. To overcome these\nobstacles, we introduce AniMaker, a multi-agent framework enabling efficient\nmulti-candidate clip generation and storytelling-aware clip selection, thus\ncreating globally consistent and story-coherent animation solely from text\ninput. The framework is structured around specialized agents, including the\nDirector Agent for storyboard generation, the Photography Agent for video clip\ngeneration, the Reviewer Agent for evaluation, and the Post-Production Agent\nfor editing and voiceover. Central to AniMaker's approach are two key technical\ncomponents: MCTS-Gen in Photography Agent, an efficient Monte Carlo Tree Search\n(MCTS)-inspired strategy that intelligently navigates the candidate space to\ngenerate high-potential clips while optimizing resource usage; and AniEval in\nReviewer Agent, the first framework specifically designed for multi-shot\nanimation evaluation, which assesses critical aspects such as story-level\nconsistency, action completion, and animation-specific features by considering\neach clip in the context of its preceding and succeeding clips. Experiments\ndemonstrate that AniMaker achieves superior quality as measured by popular\nmetrics including VBench and our proposed AniEval framework, while\nsignificantly improving the efficiency of multi-candidate generation, pushing\nAI-generated storytelling animation closer to production standards.",
+  "hf_url": "https://huggingface.co/papers/2506.10540",
+  "arxiv_url": "https://arxiv.org/abs/2506.10540",
+  "published_at": "2025-06-12T10:06:21.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/HITsz-TMG/Anim-Director",
+  "org": null,
+  "tags": [
+    "multi-agent framework",
+    "Director Agent",
+    "Photography Agent",
+    "Reviewer Agent",
+    "Post-Production Agent",
+    "Monte Carlo Tree Search (MCTS)",
+    "AniEval",
+    "VBench",
+    "action completion",
+    "story-level consistency",
+    "animation-specific features"
+  ],
+  "authors": [
+    "Haoyuan Shi",
+    "Yunxin Li",
+    "Xinyu Chen",
+    "Longyue Wang",
+    "Baotian Hu",
+    "Min Zhang"
+  ]
+}

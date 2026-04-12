@@ -1,0 +1,34 @@
+{
+  "id": "2509.17786",
+  "title": "Accurate and Efficient Low-Rank Model Merging in Core Space",
+  "abstract": "In this paper, we address the challenges associated with merging low-rank\nadaptations of large neural networks. With the rise of parameter-efficient\nadaptation techniques, such as Low-Rank Adaptation (LoRA), model fine-tuning\nhas become more accessible. While fine-tuning models with LoRA is highly\nefficient, existing merging methods often sacrifice this efficiency by merging\nfully-sized weight matrices. We propose the Core Space merging framework, which\nenables the merging of LoRA-adapted models within a common alignment basis,\nthereby preserving the efficiency of low-rank adaptation while substantially\nimproving accuracy across tasks. We further provide a formal proof that\nprojection into Core Space ensures no loss of information and provide a\ncomplexity analysis showing the efficiency gains. Extensive empirical results\ndemonstrate that Core Space significantly improves existing merging techniques\nand achieves state-of-the-art results on both vision and language tasks while\nutilizing a fraction of the computational resources. Codebase is available at\nhttps://github.com/apanariello4/core-space-merging.",
+  "hf_url": "https://huggingface.co/papers/2509.17786",
+  "arxiv_url": "https://arxiv.org/abs/2509.17786",
+  "published_at": "2025-09-22T13:48:15.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/apanariello4/core-space-merging",
+  "org": null,
+  "tags": [
+    "Low-Rank Adaptation",
+    "LoRA",
+    "Core Space",
+    "parameter-efficient adaptation",
+    "merging methods",
+    "weight matrices",
+    "formal proof",
+    "complexity analysis",
+    "state-of-the-art results",
+    "vision tasks",
+    "language tasks"
+  ],
+  "authors": [
+    "Aniello Panariello",
+    "Daniel Marczak",
+    "Simone Magistri",
+    "Angelo Porrello",
+    "Bart\u0142omiej Twardowski",
+    "Andrew D. Bagdanov",
+    "Simone Calderara",
+    "Joost van de Weijer"
+  ]
+}

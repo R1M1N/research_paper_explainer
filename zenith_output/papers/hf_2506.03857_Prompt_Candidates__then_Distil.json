@@ -1,0 +1,27 @@
+{
+  "id": "2506.03857",
+  "title": "Prompt Candidates, then Distill: A Teacher-Student Framework for\n  LLM-driven Data Annotation",
+  "abstract": "Recently, Large Language Models (LLMs) have demonstrated significant\npotential for data annotation, markedly reducing the labor costs associated\nwith downstream applications. However, existing methods mostly adopt an\naggressive strategy by prompting LLM to determine a single gold label for each\nunlabeled sample. Due to the inherent uncertainty within LLMs, they often\nproduce incorrect labels for difficult samples, severely compromising the data\nquality for downstream applications. Motivated by ambiguity aversion in human\nbehaviors, we propose a novel candidate annotation paradigm wherein large\nlanguage models are encouraged to output all possible labels when incurring\nuncertainty. To ensure unique labels are provided for downstream tasks, we\ndevelop a teacher-student framework CanDist that distills candidate annotations\nwith a Small Language Model (SLM). We further provide a rigorous justification\ndemonstrating that distilling candidate annotations from the teacher LLM offers\nsuperior theoretical guarantees compared to directly using single annotations.\nExtensive experiments across six text classification tasks validate the\neffectiveness of our proposed method. The source code is available at\nhttps://github.com/MingxuanXia/CanDist.",
+  "hf_url": "https://huggingface.co/papers/2506.03857",
+  "arxiv_url": "https://arxiv.org/abs/2506.03857",
+  "published_at": "2025-06-04T11:42:37.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/MingxuanXia/CanDist",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "candidate annotation paradigm",
+    "teacher-student framework",
+    "small language model",
+    "text classification"
+  ],
+  "authors": [
+    "Mingxuan Xia",
+    "Haobo Wang",
+    "Yixuan Li",
+    "Zewei Yu",
+    "Jindong Wang",
+    "Junbo Zhao",
+    "Runze Wu"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2503.18929",
+  "title": "Trajectory Balance with Asynchrony: Decoupling Exploration and Learning\n  for Fast, Scalable LLM Post-Training",
+  "abstract": "Reinforcement learning (RL) is a critical component of large language model\n(LLM) post-training. However, existing on-policy algorithms used for\npost-training are inherently incompatible with the use of experience replay\nbuffers, which can be populated scalably by distributed off-policy actors to\nenhance exploration as compute increases. We propose efficiently obtaining this\nbenefit of replay buffers via Trajectory Balance with Asynchrony (TBA), a\nmassively scalable LLM RL system. In contrast to existing approaches, TBA uses\na larger fraction of compute on search, constantly generating off-policy data\nfor a central replay buffer. A training node simultaneously samples data from\nthis buffer based on reward or recency to update the policy using Trajectory\nBalance (TB), a diversity-seeking RL objective introduced for GFlowNets. TBA\noffers three key advantages: (1) decoupled training and search, speeding up\ntraining wall-clock time by 4x or more; (2) improved diversity through\nlarge-scale off-policy sampling; and (3) scalable search for sparse reward\nsettings. On mathematical reasoning, preference-tuning, and automated\nred-teaming (diverse and representative post-training tasks), TBA produces\nspeed and performance improvements over strong baselines.",
+  "hf_url": "https://huggingface.co/papers/2503.18929",
+  "arxiv_url": "https://arxiv.org/abs/2503.18929",
+  "published_at": "2025-03-24T17:51:39.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/bbartoldson/TBA",
+  "org": null,
+  "tags": [
+    "reinforcement learning (RL)",
+    "large language model (LLM)",
+    "experience replay buffers",
+    "Trajectory Balance with Asynchrony (TBA)",
+    "off-policy sampling",
+    "Trajectory Balance (TB)",
+    "decoupled training",
+    "sparse reward settings",
+    "mathematical reasoning",
+    "preference-tuning",
+    "automated red-teaming"
+  ],
+  "authors": [
+    "Brian R. Bartoldson",
+    "Siddarth Venkatraman",
+    "James Diffenderfer",
+    "Moksh Jain",
+    "Tal Ben-Nun",
+    "Seanie Lee",
+    "Minsu Kim",
+    "Johan Obando-Ceron",
+    "Yoshua Bengio",
+    "Bhavya Kailkhura"
+  ]
+}

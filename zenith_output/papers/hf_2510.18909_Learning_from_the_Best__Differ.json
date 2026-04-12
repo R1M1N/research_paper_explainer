@@ -1,0 +1,34 @@
+{
+  "id": "2510.18909",
+  "title": "Learning from the Best, Differently: A Diversity-Driven Rethinking on\n  Data Selection",
+  "abstract": "High-quality pre-training data is crutial for large language models, where\nquality captures factual reliability and semantic value, and diversity ensures\nbroad coverage and distributional heterogeneity. Existing approaches typically\nrely on single or multiple-dimensional score-based selection. However, directly\nselecting top-scored data often degrades performance, and sampling from a\nbroader range is required to recover results. The above non-monotonicity\nbetween dataset scores and downstream benchmark results reveals a fundamental\nbias: score-based methods collapse correlated dimensions, causing top-scored\ndata to appear high-quality while systematically overlooking diversity. We\nargue that ensuring diversity requires decomposing correlated metrics into\northogonal feature dimensions, from which the top-scored data can be directly\nselected. Therefore, we proposed the Orthogonal Diversity-Aware Selection\n(ODiS) algorithm, which preserves both quality and diversity during data\nselection. First, ODiS evaluates data from multiple dimensions, covering\nlanguage quality, knowledge quality, and comprehension difficulty. The\nmulti-dimensional scores are then decorrelated via Principal Component Analysis\n(PCA), yielding orthogonal evaluation dimensions. For each dimension, a\nRoberta-based scorer is trained to regress the data onto PCA-projected scores,\nenabling scalable inference on large corpora. Finally, ODiS constructs the\ntraining dataset by selecting top-scored data within each orthogonal dimension,\nthereby ensuring both quality and diversity. Empirical results show that\nODiS-selected data exhibit less than 2\\% inter-dimension overlap, confirming\northogonality between dimensions. More importantly, models trained with\nODiS-selected data significantly outperform other baselines on downstream\nbenchmarks, highlighting the necessity of orthogonal, diversity-aware data\nselection for LLMs.",
+  "hf_url": "https://huggingface.co/papers/2510.18909",
+  "arxiv_url": "https://arxiv.org/abs/2510.18909",
+  "published_at": "2025-10-21T03:37:31.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Orthogonal Diversity-Aware Selection",
+    "ODiS",
+    "Principal Component Analysis",
+    "PCA",
+    "Roberta-based scorer",
+    "language quality",
+    "knowledge quality",
+    "comprehension difficulty",
+    "large language models",
+    "LLMs"
+  ],
+  "authors": [
+    "Hongyi He",
+    "Xiao Liu",
+    "Zhenghao Lin",
+    "Mingni Tang",
+    "Yi Cheng",
+    "Jintao Wang",
+    "Wenjie Li",
+    "Peng Cheng",
+    "Yeyun Gong"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2510.21986",
+  "title": "Sprint: Sparse-Dense Residual Fusion for Efficient Diffusion\n  Transformers",
+  "abstract": "Diffusion Transformers (DiTs) deliver state-of-the-art generative performance\nbut their quadratic training cost with sequence length makes large-scale\npretraining prohibitively expensive. Token dropping can reduce training cost,\nyet na\\\"ive strategies degrade representations, and existing methods are either\nparameter-heavy or fail at high drop ratios. We present SPRINT, Sparse--Dense\nResidual Fusion for Efficient Diffusion Transformers, a simple method that\nenables aggressive token dropping (up to 75%) while preserving quality. SPRINT\nleverages the complementary roles of shallow and deep layers: early layers\nprocess all tokens to capture local detail, deeper layers operate on a sparse\nsubset to cut computation, and their outputs are fused through residual\nconnections. Training follows a two-stage schedule: long masked pre-training\nfor efficiency followed by short full-token fine-tuning to close the\ntrain--inference gap. On ImageNet-1K 256x256, SPRINT achieves 9.8x training\nsavings with comparable FID/FDD, and at inference, its Path-Drop Guidance (PDG)\nnearly halves FLOPs while improving quality. These results establish SPRINT as\na simple, effective, and general solution for efficient DiT training.",
+  "hf_url": "https://huggingface.co/papers/2510.21986",
+  "arxiv_url": "https://arxiv.org/abs/2510.21986",
+  "published_at": "2025-10-24T19:29:55.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/snap-research/Sprint",
+  "org": "snap-research",
+  "tags": [
+    "Diffusion Transformers",
+    "DiTs",
+    "token dropping",
+    "sparse-dense residual fusion",
+    "local detail",
+    "residual connections",
+    "masked pre-training",
+    "full-token fine-tuning",
+    "ImageNet-1K",
+    "FID/FDD",
+    "Path-Drop Guidance",
+    "FLOPs"
+  ],
+  "authors": [
+    "Dogyun Park",
+    "Moayed Haji-Ali",
+    "Yanyu Li",
+    "Willi Menapace",
+    "Sergey Tulyakov",
+    "Hyunwoo J. Kim",
+    "Aliaksandr Siarohin",
+    "Anil Kag"
+  ]
+}

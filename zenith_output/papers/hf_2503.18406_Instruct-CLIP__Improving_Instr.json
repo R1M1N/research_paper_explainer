@@ -1,0 +1,25 @@
+{
+  "id": "2503.18406",
+  "title": "Instruct-CLIP: Improving Instruction-Guided Image Editing with Automated\n  Data Refinement Using Contrastive Learning",
+  "abstract": "Although natural language instructions offer an intuitive way to guide\nautomated image editing, deep-learning models often struggle to achieve\nhigh-quality results, largely due to challenges in creating large, high-quality\ntraining datasets. Previous work has typically relied on text-toimage (T2I)\ngenerative models to produce pairs of original and edited images that simulate\nthe input/output of an instruction-guided image-editing model. However, these\nimage pairs often fail to align with the specified edit instructions due to the\nlimitations of T2I models, which negatively impacts models trained on such\ndatasets. To address this, we present Instruct-CLIP, a self-supervised method\nthat learns the semantic changes between original and edited images to refine\nand better align the instructions in existing datasets. Furthermore, we adapt\nInstruct-CLIP to handle noisy latent images and diffusion timesteps so that it\ncan be used to train latent diffusion models (LDMs) [19] and efficiently\nenforce alignment between the edit instruction and the image changes in latent\nspace at any step of the diffusion pipeline. We use Instruct-CLIP to correct\nthe InstructPix2Pix dataset and get over 120K refined samples we then use to\nfine-tune their model, guided by our novel Instruct-CLIP-based loss function.\nThe resulting model can produce edits that are more aligned with the given\ninstructions. Our code and dataset are available at\nhttps://github.com/SherryXTChen/Instruct-CLIP.git.",
+  "hf_url": "https://huggingface.co/papers/2503.18406",
+  "arxiv_url": "https://arxiv.org/abs/2503.18406",
+  "published_at": "2025-03-24T07:25:44.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/SherryXTChen/Instruct-CLIP",
+  "org": null,
+  "tags": [
+    "self-supervised method",
+    "semantic changes",
+    "Instruct-CLIP",
+    "latent diffusion models",
+    "latent space",
+    "diffusion pipeline",
+    "Instruct-CLIP-based loss function"
+  ],
+  "authors": [
+    "Sherry X. Chen",
+    "Misha Sra",
+    "Pradeep Sen"
+  ]
+}

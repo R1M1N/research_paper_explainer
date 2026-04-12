@@ -1,0 +1,28 @@
+{
+  "id": "2503.18225",
+  "title": "Decoupling Angles and Strength in Low-rank Adaptation",
+  "abstract": "Parameter-Efficient FineTuning (PEFT) methods have recently gained\nsignificant popularity thanks to the widespread availability of large-scale\npretrained models. These methods allow for quick adaptation to downstream tasks\nwith minimal computational cost. However, popular finetuning methods such as\nLoRA exhibit limited robustness when it comes to hyperparameter choices or\nextended training regimes, preventing optimal out-of-the-box performance. In\ncontrast, bounded approaches, such as ETHER, provide greater robustness but are\nlimited to extremely low-rank adaptations and fixed-strength transformations,\nreducing their adaptation expressive power. In this work, we propose Decoupled\nLow-rank Adaptation (DeLoRA), a novel finetuning method that normalizes and\nscales learnable low-rank matrices. By bounding the distance of the\ntransformation, DeLoRA effectively decouples the angular learning from the\nadaptation strength, enhancing robustness without compromising performance.\nThrough evaluations on subject-driven image generation, natural language\nunderstanding, and instruction tuning, we show that DeLoRA matches or surpasses\nperformance of competing PEFT methods, while exhibiting stronger robustness.\nCode is available at https://github.com/ExplainableML/DeLoRA.",
+  "hf_url": "https://huggingface.co/papers/2503.18225",
+  "arxiv_url": "https://arxiv.org/abs/2503.18225",
+  "published_at": "2025-03-23T22:00:56.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/ExplainableML/DeLoRA",
+  "org": null,
+  "tags": [
+    "Parameter-Efficient FineTuning (PEFT)",
+    "LoRA",
+    "bounded approaches",
+    "ETHER",
+    "Decoupled Low-rank Adaptation (DeLoRA)",
+    "low-rank matrices",
+    "robustness",
+    "subject-driven image generation",
+    "natural language understanding",
+    "instruction tuning"
+  ],
+  "authors": [
+    "Massimo Bini",
+    "Leander Girrbach",
+    "Zeynep Akata"
+  ]
+}

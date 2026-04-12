@@ -1,0 +1,33 @@
+{
+  "id": "2412.21140",
+  "title": "Facilitating large language model Russian adaptation with Learned\n  Embedding Propagation",
+  "abstract": "Rapid advancements of large language model (LLM) technologies led to the\nintroduction of powerful open-source instruction-tuned LLMs that have the same\ntext generation quality as the state-of-the-art counterparts such as GPT-4.\nWhile the emergence of such models accelerates the adoption of LLM technologies\nin sensitive-information environments the authors of such models don not\ndisclose the training data necessary for replication of the results thus making\nthe achievements model-exclusive. Since those open-source models are also\nmultilingual this in turn reduces the benefits of training a language specific\nLLMs as improved inference computation efficiency becomes the only guaranteed\nadvantage of such costly procedure. More cost-efficient options such as\nvocabulary extension and subsequent continued pre-training are also inhibited\nby the lack of access to high-quality instruction-tuning data since it is the\nmajor factor behind the resulting LLM task-solving capabilities. To address the\nlimitations and cut the costs of the language adaptation pipeline we propose\nLearned Embedding Propagation (LEP). Unlike existing approaches our method has\nlower training data size requirements due to minimal impact on existing LLM\nknowledge which we reinforce using novel ad-hoc embedding propagation procedure\nthat allows to skip the instruction-tuning step and instead implant the new\nlanguage knowledge directly into any existing instruct-tuned variant. We\nevaluated four Russian vocabulary adaptations for LLaMa-3-8B and Mistral-7B,\nshowing that LEP is competitive with traditional instruction-tuning methods,\nachieving performance comparable to OpenChat 3.5 and LLaMa-3-8B-Instruct, with\nfurther improvements via self-calibration and continued tuning enhancing\ntask-solving capabilities.",
+  "hf_url": "https://huggingface.co/papers/2412.21140",
+  "arxiv_url": "https://arxiv.org/abs/2412.21140",
+  "published_at": "2024-12-30T18:15:45.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/RefalMachine/llmtf_open",
+  "org": null,
+  "tags": [
+    "large language model",
+    "LLM",
+    "instruction-tuned LLMs",
+    "text generation",
+    "GPT-4",
+    "multilingual LLMs",
+    "inference computation efficiency",
+    "vocabulary extension",
+    "learned embedding propagation",
+    "embedding propagation",
+    "language adaptation",
+    "LLaMa-3-8B",
+    "Mistral-7B",
+    "OpenChat 3.5",
+    "LLaMa-3-8B-Instruct",
+    "self-calibration"
+  ],
+  "authors": [
+    "Mikhail Tikhomirov",
+    "Daniil Chernyshev"
+  ]
+}

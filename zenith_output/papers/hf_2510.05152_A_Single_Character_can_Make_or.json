@@ -1,0 +1,26 @@
+{
+  "id": "2510.05152",
+  "title": "A Single Character can Make or Break Your LLM Evals",
+  "abstract": "Common Large Language model (LLM) evaluations rely on demonstration examples\nto steer models' responses to the desired style. While the number of examples\nused has been studied and standardized, the choice of how to format examples is\nless investigated. In evaluation protocols and real world usage, users face the\nchoice how to separate in-context examples: use a comma? new line? semi-colon?\nhashtag? etc.? Surprisingly, we find this seemingly minor choice can\ndramatically alter model response quality. Across leading model families\n(Llama, Qwen, Gemma), performance on MMLU for example can vary by pm 23%\ndepending on the choice of delimiter. In fact, one can manipulate model\nrankings to put any model in the lead by only modifying the single character\nseparating examples. We find LLMs' brittleness pervades topics, model families,\nand doesn't improve with scale. By probing attention head scores, we find that\ngood-performing delimiters steer attention towards key tokens in the input.\nFinally, we explore methods to improve LLMs' robustness to the choice of\ndelimiter. We find specifying the selected delimiter in the prompt boosts\nrobustness and offer practical recommendations for the best-performing\ndelimiters to select.",
+  "hf_url": "https://huggingface.co/papers/2510.05152",
+  "arxiv_url": "https://arxiv.org/abs/2510.05152",
+  "published_at": "2025-10-02T13:27:28.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Model (LLM)",
+    "MMLU",
+    "attention head scores",
+    "delimiter",
+    "robustness",
+    "prompt"
+  ],
+  "authors": [
+    "Jingtong Su",
+    "Jianyu Zhang",
+    "Karen Ullrich",
+    "L\u00e9on Bottou",
+    "Mark Ibrahim"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2503.18809",
+  "title": "Classical Planning with LLM-Generated Heuristics: Challenging the State\n  of the Art with Python Code",
+  "abstract": "In recent years, large language models (LLMs) have shown remarkable\ncapabilities in various artificial intelligence problems. However, they fail to\nplan reliably, even when prompted with a detailed definition of the planning\ntask. Attempts to improve their planning capabilities, such as chain-of-thought\nprompting, fine-tuning, and explicit \"reasoning\" still yield incorrect plans\nand usually fail to generalize to larger tasks. In this paper, we show how to\nuse LLMs to generate correct plans, even for out-of-distribution tasks of\nincreasing size. For a given planning domain, we ask an LLM to generate several\ndomain-dependent heuristic functions in the form of Python code, evaluate them\non a set of training tasks within a greedy best-first search, and choose the\nstrongest one. The resulting LLM-generated heuristics solve many more unseen\ntest tasks than state-of-the-art domain-independent heuristics for classical\nplanning. They are even competitive with the strongest learning algorithm for\ndomain-dependent planning. These findings are especially remarkable given that\nour proof-of-concept implementation is based on an unoptimized Python planner\nand the baselines all build upon highly optimized C++ code. In some domains,\nthe LLM-generated heuristics expand fewer states than the baselines, revealing\nthat they are not only efficiently computable, but sometimes even more\ninformative than the state-of-the-art heuristics. Overall, our results show\nthat sampling a set of planning heuristic function programs can significantly\nimprove the planning capabilities of LLMs.",
+  "hf_url": "https://huggingface.co/papers/2503.18809",
+  "arxiv_url": "https://arxiv.org/abs/2503.18809",
+  "published_at": "2025-03-24T15:50:20.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "chain-of-thought prompting",
+    "fine-tuning",
+    "heuristic functions",
+    "greedy best-first search",
+    "unseen test tasks",
+    "domain-independent heuristics",
+    "efficient computable",
+    "domain-dependent planning"
+  ],
+  "authors": [
+    "Augusto B. Corr\u00eaa",
+    "Andr\u00e9 G. Pereira",
+    "Jendrik Seipp"
+  ]
+}

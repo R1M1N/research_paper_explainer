@@ -1,0 +1,27 @@
+{
+  "id": "2511.01047",
+  "title": "HAFixAgent: History-Aware Automated Program Repair Agent",
+  "abstract": "Automated program repair (APR) has recently shifted toward large language\nmodels and agent-based systems, yet most systems rely on local snapshot\ncontext, overlooking repository history. Prior work shows that repository\nhistory helps repair single-line bugs, since the last commit touching the buggy\nline is often the bug-introducing one. In this paper, we investigate whether\nrepository history can also improve agentic APR systems at scale, especially\nfor complex multi-hunk bugs. We present HAFixAgent, a History-Aware Bug-Fixing\nAgent that injects blame-derived repository heuristics into its repair loop. A\npreliminary study of all 854 real-world bugs from Defects4J motivates our\ndesign, showing that bug-relevant history is both widely available and highly\nconcentrated. Empirical comparison of HAFixAgent with two state-of-the-art\nbaselines shows: (1) Effectiveness: HAFixAgent significantly improves over the\nagent-based baseline (by 212.3%) and the multi-hunk baseline (by 29.9%). (2)\nEfficiency: history does not significantly increase agent steps and keeps token\ncosts comparable, with notably lower median costs for complex\nmulti-file-multi-hunk bugs. (3) Practicality: combining different historical\nheuristics repairs more bugs, offering a clear cost-benefit trade-off.\nHAFixAgent offers a practical recipe for history-aware agentic APR: ground the\nagent in version control history, prioritize diff-based historical context, and\nintegrate complementary heuristics when needed.",
+  "hf_url": "https://huggingface.co/papers/2511.01047",
+  "arxiv_url": "https://arxiv.org/abs/2511.01047",
+  "published_at": "2025-11-02T18:45:34.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "automated program repair",
+    "large language models",
+    "agent-based systems",
+    "repository history",
+    "blame-derived repository heuristics",
+    "Defects4J",
+    "multi-hunk bugs",
+    "diff-based historical context"
+  ],
+  "authors": [
+    "Yu Shi",
+    "Hao Li",
+    "Bram Adams",
+    "Ahmed E. Hassan"
+  ]
+}

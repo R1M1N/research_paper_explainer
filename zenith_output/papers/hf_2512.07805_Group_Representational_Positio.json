@@ -1,0 +1,40 @@
+{
+  "id": "2512.07805",
+  "title": "Group Representational Position Encoding",
+  "abstract": "We present GRAPE (Group RepresentAtional Position Encoding), a unified framework for positional encoding based on group actions. GRAPE brings together two families of mechanisms: (i) multiplicative rotations (Multiplicative GRAPE) in SO(d) and (ii) additive logit biases (Additive GRAPE) arising from unipotent actions in the general linear group GL. In Multiplicative GRAPE, a position n in Z (or t in R) acts as G(n)=exp(n,\u03c9,L) with a rank-2 skew generator L in R^{d times d}, yielding a relative, compositional, norm-preserving map with a closed-form matrix exponential. RoPE is recovered exactly when the d/2 planes are the canonical coordinate pairs with log-uniform spectrum. Learned commuting subspaces and compact non-commuting mixtures strictly extend this geometry to capture cross-subspace feature coupling at O(d) and O(r d) cost per head, respectively. In Additive GRAPE, additive logits arise as rank-1 (or low-rank) unipotent actions, recovering ALiBi and the Forgetting Transformer (FoX) as exact special cases while preserving an exact relative law and streaming cacheability. Altogether, GRAPE supplies a principled design space for positional geometry in long-context models, subsuming RoPE and ALiBi as special cases. Project Page: https://github.com/model-architectures/GRAPE.",
+  "hf_url": "https://huggingface.co/papers/2512.07805",
+  "arxiv_url": "https://arxiv.org/abs/2512.07805",
+  "published_at": "2025-12-08T18:39:13.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/model-architectures/GRAPE",
+  "org": "math-ai",
+  "tags": [
+    "multiplicative rotations",
+    "additive logit biases",
+    "group actions",
+    "SO(d)",
+    "GL",
+    "rank-2 skew generator",
+    "matrix exponential",
+    "unipotent actions",
+    "learned commuting subspaces",
+    "compact non-commuting mixtures",
+    "relative law",
+    "streaming cacheability",
+    "GRAPE",
+    "RoPE",
+    "ALiBi",
+    "Forgetting Transformer (FoX)"
+  ],
+  "authors": [
+    "Yifan Zhang",
+    "Zixiang Chen",
+    "Yifeng Liu",
+    "Zhen Qin",
+    "Huizhuo Yuan",
+    "Kangping Xu",
+    "Yang Yuan",
+    "Quanquan Gu",
+    "Andrew Chi-Chih Yao"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2506.04141",
+  "title": "MMR-V: What's Left Unsaid? A Benchmark for Multimodal Deep Reasoning in\n  Videos",
+  "abstract": "The sequential structure of videos poses a challenge to the ability of\nmultimodal large language models (MLLMs) to locate multi-frame evidence and\nconduct multimodal reasoning. However, existing video benchmarks mainly focus\non understanding tasks, which only require models to match frames mentioned in\nthe question (hereafter referred to as \"question frame\") and perceive a few\nadjacent frames. To address this gap, we propose MMR-V: A Benchmark for\nMultimodal Deep Reasoning in Videos. The benchmark is characterized by the\nfollowing features. (1) Long-range, multi-frame reasoning: Models are required\nto infer and analyze evidence frames that may be far from the question frame.\n(2) Beyond perception: Questions cannot be answered through direct perception\nalone but require reasoning over hidden information. (3) Reliability: All tasks\nare manually annotated, referencing extensive real-world user understanding to\nalign with common perceptions. (4) Confusability: Carefully designed distractor\nannotation strategies to reduce model shortcuts. MMR-V consists of 317 videos\nand 1,257 tasks. Our experiments reveal that current models still struggle with\nmulti-modal reasoning; even the best-performing model, o4-mini, achieves only\n52.5% accuracy. Additionally, current reasoning enhancement strategies\n(Chain-of-Thought and scaling test-time compute) bring limited gains. Further\nanalysis indicates that the CoT demanded for multi-modal reasoning differs from\nit in textual reasoning, which partly explains the limited performance gains.\nWe hope that MMR-V can inspire further research into enhancing multi-modal\nreasoning capabilities.",
+  "hf_url": "https://huggingface.co/papers/2506.04141",
+  "arxiv_url": "https://arxiv.org/abs/2506.04141",
+  "published_at": "2025-06-04T16:33:41.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/GaryStack/MMR-V",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "MMR-V",
+    "long-range",
+    "multi-frame reasoning",
+    "multimodal reasoning",
+    "manual annotation",
+    "distractor annotation strategy",
+    "Chain-of-Thought"
+  ],
+  "authors": [
+    "Kejian Zhu",
+    "Zhuoran Jin",
+    "Hongbang Yuan",
+    "Jiachun Li",
+    "Shangqing Tu",
+    "Pengfei Cao",
+    "Yubo Chen",
+    "Kang Liu",
+    "Jun Zhao"
+  ]
+}

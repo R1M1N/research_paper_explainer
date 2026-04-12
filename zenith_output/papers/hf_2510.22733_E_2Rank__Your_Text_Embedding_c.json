@@ -1,0 +1,34 @@
+{
+  "id": "2510.22733",
+  "title": "E^2Rank: Your Text Embedding can Also be an Effective\n  and Efficient Listwise Reranker",
+  "abstract": "Text embedding models serve as a fundamental component in real-world search\napplications. By mapping queries and documents into a shared embedding space,\nthey deliver competitive retrieval performance with high efficiency. However,\ntheir ranking fidelity remains limited compared to dedicated rerankers,\nespecially recent LLM-based listwise rerankers, which capture fine-grained\nquery-document and document-document interactions. In this paper, we propose a\nsimple yet effective unified framework E^2Rank, means Efficient\nEmbedding-based Ranking (also means Embedding-to-Rank), which extends a single\ntext embedding model to perform both high-quality retrieval and listwise\nreranking through continued training under a listwise ranking objective,\nthereby achieving strong effectiveness with remarkable efficiency. By applying\ncosine similarity between the query and document embeddings as a unified\nranking function, the listwise ranking prompt, which is constructed from the\noriginal query and its candidate documents, serves as an enhanced query\nenriched with signals from the top-K documents, akin to pseudo-relevance\nfeedback (PRF) in traditional retrieval models. This design preserves the\nefficiency and representational quality of the base embedding model while\nsignificantly improving its reranking performance. Empirically,\nE^2Rank achieves state-of-the-art results on the BEIR\nreranking benchmark and demonstrates competitive performance on the\nreasoning-intensive BRIGHT benchmark, with very low reranking latency. We also\nshow that the ranking training process improves embedding performance on the\nMTEB benchmark. Our findings indicate that a single embedding model can\neffectively unify retrieval and reranking, offering both computational\nefficiency and competitive ranking accuracy.",
+  "hf_url": "https://huggingface.co/papers/2510.22733",
+  "arxiv_url": "https://arxiv.org/abs/2510.22733",
+  "published_at": "2025-10-26T16:04:48.000Z",
+  "upvotes": 32,
+  "github_url": "https://github.com/Alibaba-NLP/E2Rank",
+  "org": "Alibaba-NLP",
+  "tags": [
+    "text embedding models",
+    "shared embedding space",
+    "ranking fidelity",
+    "LLM-based listwise rerankers",
+    "listwise ranking objective",
+    "cosine similarity",
+    "unified ranking function",
+    "listwise ranking prompt",
+    "pseudo-relevance feedback",
+    "BEIR reranking benchmark",
+    "BRIGHT benchmark",
+    "MTEB benchmark",
+    "embedding performance"
+  ],
+  "authors": [
+    "Qi Liu",
+    "Yanzhao Zhang",
+    "Mingxin Li",
+    "Dingkun Long",
+    "Pengjun Xie",
+    "Jiaxin Mao"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2505.21541",
+  "title": "DiffDecompose: Layer-Wise Decomposition of Alpha-Composited Images via\n  Diffusion Transformers",
+  "abstract": "Diffusion models have recently motivated great success in many generation\ntasks like object removal. Nevertheless, existing image decomposition methods\nstruggle to disentangle semi-transparent or transparent layer occlusions due to\nmask prior dependencies, static object assumptions, and the lack of datasets.\nIn this paper, we delve into a novel task: Layer-Wise Decomposition of\nAlpha-Composited Images, aiming to recover constituent layers from single\noverlapped images under the condition of semi-transparent/transparent alpha\nlayer non-linear occlusion. To address challenges in layer ambiguity,\ngeneralization, and data scarcity, we first introduce AlphaBlend, the first\nlarge-scale and high-quality dataset for transparent and semi-transparent layer\ndecomposition, supporting six real-world subtasks (e.g., translucent flare\nremoval, semi-transparent cell decomposition, glassware decomposition).\nBuilding on this dataset, we present DiffDecompose, a diffusion\nTransformer-based framework that learns the posterior over possible layer\ndecompositions conditioned on the input image, semantic prompts, and blending\ntype. Rather than regressing alpha mattes directly, DiffDecompose performs\nIn-Context Decomposition, enabling the model to predict one or multiple layers\nwithout per-layer supervision, and introduces Layer Position Encoding Cloning\nto maintain pixel-level correspondence across layers. Extensive experiments on\nthe proposed AlphaBlend dataset and public LOGO dataset verify the\neffectiveness of DiffDecompose. The code and dataset will be available upon\npaper acceptance. Our code will be available at:\nhttps://github.com/Wangzt1121/DiffDecompose.",
+  "hf_url": "https://huggingface.co/papers/2505.21541",
+  "arxiv_url": "https://arxiv.org/abs/2505.21541",
+  "published_at": "2025-05-24T16:08:04.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/Wangzt1121/DiffDecompose",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "diffusion Transformer",
+    "posterior",
+    "semantic prompts",
+    "blending type",
+    "In-Context Decomposition",
+    "Layer Position Encoding Cloning",
+    "AlphaBlend dataset",
+    "translucent flare removal",
+    "semi-transparent cell decomposition",
+    "glassware decomposition",
+    "LOGO dataset"
+  ],
+  "authors": [
+    "Zitong Wang",
+    "Hang Zhao",
+    "Qianyu Zhou",
+    "Xuequan Lu",
+    "Xiangtai Li",
+    "Yiren Song"
+  ]
+}

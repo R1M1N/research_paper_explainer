@@ -1,0 +1,27 @@
+{
+  "id": "2504.01005",
+  "title": "When To Solve, When To Verify: Compute-Optimal Problem Solving and\n  Generative Verification for LLM Reasoning",
+  "abstract": "Scaling test-time compute has emerged as a key strategy for enhancing the\nreasoning capabilities of large language models (LLMs), particularly in tasks\nlike mathematical problem-solving. A traditional approach, Self-Consistency\n(SC), generates multiple solutions to a problem and selects the most common\nanswer via majority voting. Another common method involves scoring each\nsolution with a reward model (verifier) and choosing the best one. Recent\nadvancements in Generative Reward Models (GenRM) reframe verification as a\nnext-token prediction task, enabling inference-time scaling along a new axis.\nSpecifically, GenRM generates multiple verification chains-of-thought to score\neach solution. Under a limited inference budget, this introduces a fundamental\ntrade-off: should you spend the budget on scaling solutions via SC or generate\nfewer solutions and allocate compute to verification via GenRM? To address\nthis, we evaluate GenRM against SC under a fixed inference budget.\nInterestingly, we find that SC is more compute-efficient than GenRM for most\npractical inference budgets across diverse models and datasets. For instance,\nGenRM first matches SC after consuming up to 8x the inference compute and\nrequires significantly more compute to outperform it. Furthermore, we derive\ninference scaling laws for the GenRM paradigm, revealing that compute-optimal\ninference favors scaling solution generation more aggressively than scaling the\nnumber of verifications. Our work provides practical guidance on optimizing\ntest-time scaling by balancing solution generation and verification. The code\nis available at https://github.com/nishadsinghi/sc-genrm-scaling.",
+  "hf_url": "https://huggingface.co/papers/2504.01005",
+  "arxiv_url": "https://arxiv.org/abs/2504.01005",
+  "published_at": "2025-04-01T17:41:57.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/nishadsinghi/sc-genrm-scaling",
+  "org": null,
+  "tags": [
+    "Self-Consistency",
+    "Generative Reward Models",
+    "next-token prediction",
+    "chains-of-thought",
+    "inference scaling laws"
+  ],
+  "authors": [
+    "Nishad Singhi",
+    "Hritik Bansal",
+    "Arian Hosseini",
+    "Aditya Grover",
+    "Kai-Wei Chang",
+    "Marcus Rohrbach",
+    "Anna Rohrbach"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2510.19363",
+  "title": "LoongRL:Reinforcement Learning for Advanced Reasoning over Long Contexts",
+  "abstract": "Reasoning over long contexts is essential for large language models. While\nreinforcement learning (RL) enhances short-context reasoning by inducing \"Aha\"\nmoments in chain-of-thought, the advanced thinking patterns required for\nlong-context reasoning remain largely unexplored, and high-difficulty RL data\nare scarce. In this paper, we introduce LoongRL, a data-driven RL method for\nadvanced long-context reasoning. Central to LoongRL is KeyChain, a synthesis\napproach that transforms short multi-hop QA into high-difficulty long-context\ntasks by inserting UUID chains that hide the true question among large\ncollections of distracting documents. Solving these tasks requires the model to\ntrace the correct chain step-by-step, identify the true question, retrieve\nrelevant facts and reason over them to answer correctly. RL training on\nKeyChain data induces an emergent plan-retrieve-reason-recheck reasoning\npattern that generalizes far beyond training length. Models trained at 16K\neffectively solve 128K tasks without prohibitive full-length RL rollout costs.\nOn Qwen2.5-7B and 14B, LoongRL substantially improves long-context multi-hop QA\naccuracy by +23.5% and +21.1% absolute gains. The resulting LoongRL-14B reaches\na score of 74.2, rivaling much larger frontier models such as o3-mini (74.5)\nand DeepSeek-R1 (74.9). It also improves long-context retrieval, passes all\n128K needle-in-a-haystack stress tests, and preserves short-context reasoning\ncapabilities.",
+  "hf_url": "https://huggingface.co/papers/2510.19363",
+  "arxiv_url": "https://arxiv.org/abs/2510.19363",
+  "published_at": "2025-10-22T08:35:28.000Z",
+  "upvotes": 62,
+  "github_url": null,
+  "org": "MicrosoftResearch",
+  "tags": [
+    "reinforcement learning",
+    "LoongRL",
+    "KeyChain",
+    "multi-hop QA",
+    "long-context reasoning",
+    "plan-retrieve-reason-recheck",
+    "RL rollout",
+    "Qwen2.5-7B",
+    "Qwen2.5-14B",
+    "o3-mini",
+    "DeepSeek-R1",
+    "needle-in-a-haystack stress tests"
+  ],
+  "authors": [
+    "Siyuan Wang",
+    "Gaokai Zhang",
+    "Li Lyna Zhang",
+    "Ning Shang",
+    "Fan Yang",
+    "Dongyao Chen",
+    "Mao Yang"
+  ]
+}

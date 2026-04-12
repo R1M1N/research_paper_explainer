@@ -1,0 +1,39 @@
+{
+  "id": "2508.15746",
+  "title": "End-to-End Agentic RAG System Training for Traceable Diagnostic\n  Reasoning",
+  "abstract": "Accurate diagnosis with medical large language models is hindered by\nknowledge gaps and hallucinations. Retrieval and tool-augmented methods help,\nbut their impact is limited by weak use of external knowledge and poor\nfeedback-reasoning traceability. To address these challenges, We introduce\nDeep-DxSearch, an agentic RAG system trained end-to-end with reinforcement\nlearning (RL) that enables steer tracebale retrieval-augmented reasoning for\nmedical diagnosis. In Deep-DxSearch, we first construct a large-scale medical\nretrieval corpus comprising patient records and reliable medical knowledge\nsources to support retrieval-aware reasoning across diagnostic scenarios. More\ncrutially, we frame the LLM as the core agent and the retrieval corpus as its\nenvironment, using tailored rewards on format, retrieval, reasoning structure,\nand diagnostic accuracy, thereby evolving the agentic RAG policy from\nlarge-scale data through RL.\n  Experiments demonstrate that our end-to-end agentic RL training framework\nconsistently outperforms prompt-engineering and training-free RAG approaches\nacross multiple data centers. After training, Deep-DxSearch achieves\nsubstantial gains in diagnostic accuracy, surpassing strong diagnostic\nbaselines such as GPT-4o, DeepSeek-R1, and other medical-specific frameworks\nfor both common and rare disease diagnosis under in-distribution and\nout-of-distribution settings. Moreover, ablation studies on reward design and\nretrieval corpus components confirm their critical roles, underscoring the\nuniqueness and effectiveness of our approach compared with traditional\nimplementations. Finally, case studies and interpretability analyses highlight\nimprovements in Deep-DxSearch's diagnostic policy, providing deeper insight\ninto its performance gains and supporting clinicians in delivering more\nreliable and precise preliminary diagnoses. See\nhttps://github.com/MAGIC-AI4Med/Deep-DxSearch.",
+  "hf_url": "https://huggingface.co/papers/2508.15746",
+  "arxiv_url": "https://arxiv.org/abs/2508.15746",
+  "published_at": "2025-08-21T17:42:47.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/MAGIC-AI4Med/Deep-DxSearch",
+  "org": null,
+  "tags": [
+    "Deep-DxSearch",
+    "RAG system",
+    "reinforcement learning",
+    "retrieval corpus",
+    "retrieval-aware reasoning",
+    "diagnostic accuracy",
+    "prompt-engineering",
+    "training-free RAG",
+    "GPT-4o",
+    "DeepSeek-R1",
+    "in-distribution",
+    "out-of-distribution",
+    "reward design",
+    "interpretability analyses"
+  ],
+  "authors": [
+    "Qiaoyu Zheng",
+    "Yuze Sun",
+    "Chaoyi Wu",
+    "Weike Zhao",
+    "Pengcheng Qiu",
+    "Yongguo Yu",
+    "Kun Sun",
+    "Yanfeng Wang",
+    "Ya Zhang",
+    "Weidi Xie"
+  ]
+}

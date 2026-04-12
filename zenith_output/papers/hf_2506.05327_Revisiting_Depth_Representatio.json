@@ -1,0 +1,31 @@
+{
+  "id": "2506.05327",
+  "title": "Revisiting Depth Representations for Feed-Forward 3D Gaussian Splatting",
+  "abstract": "Depth maps are widely used in feed-forward 3D Gaussian Splatting (3DGS)\npipelines by unprojecting them into 3D point clouds for novel view synthesis.\nThis approach offers advantages such as efficient training, the use of known\ncamera poses, and accurate geometry estimation. However, depth discontinuities\nat object boundaries often lead to fragmented or sparse point clouds, degrading\nrendering quality -- a well-known limitation of depth-based representations. To\ntackle this issue, we introduce PM-Loss, a novel regularization loss based on a\npointmap predicted by a pre-trained transformer. Although the pointmap itself\nmay be less accurate than the depth map, it effectively enforces geometric\nsmoothness, especially around object boundaries. With the improved depth map,\nour method significantly improves the feed-forward 3DGS across various\narchitectures and scenes, delivering consistently better rendering results. Our\nproject page: https://aim-uofa.github.io/PMLoss",
+  "hf_url": "https://huggingface.co/papers/2506.05327",
+  "arxiv_url": "https://arxiv.org/abs/2506.05327",
+  "published_at": "2025-06-05T17:58:23.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/aim-uofa/PM-Loss",
+  "org": null,
+  "tags": [
+    "3D Gaussian Splatting",
+    "3DGS",
+    "depth maps",
+    "point clouds",
+    "novel view synthesis",
+    "PM-Loss",
+    "pre-trained transformer",
+    "pointmap",
+    "geometric smoothness"
+  ],
+  "authors": [
+    "Duochao Shi",
+    "Weijie Wang",
+    "Donny Y. Chen",
+    "Zeyu Zhang",
+    "Jia-Wang Bian",
+    "Bohan Zhuang",
+    "Chunhua Shen"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2505.13308",
+  "title": "Seek in the Dark: Reasoning via Test-Time Instance-Level Policy Gradient\n  in Latent Space",
+  "abstract": "Reasoning ability, a core component of human intelligence, continues to pose\na significant challenge for Large Language Models (LLMs) in the pursuit of AGI.\nAlthough model performance has improved under the training scaling law,\nsignificant challenges remain, particularly with respect to training\nalgorithms, such as catastrophic forgetting, and the limited availability of\nnovel training data. As an alternative, test-time scaling enhances reasoning\nperformance by increasing test-time computation without parameter updating.\nUnlike prior methods in this paradigm focused on token space, we propose\nleveraging latent space for more effective reasoning and better adherence to\nthe test-time scaling law. We introduce LatentSeek, a novel framework that\nenhances LLM reasoning through Test-Time Instance-level Adaptation (TTIA)\nwithin the model's latent space. Specifically, LatentSeek leverages policy\ngradient to iteratively update latent representations, guided by self-generated\nreward signals. LatentSeek is evaluated on a range of reasoning benchmarks,\nincluding GSM8K, MATH-500, and AIME2024, across multiple LLM architectures.\nResults show that LatentSeek consistently outperforms strong baselines, such as\nChain-of-Thought prompting and fine-tuning-based methods. Furthermore, our\nanalysis demonstrates that LatentSeek is highly efficient, typically converging\nwithin a few iterations for problems of average complexity, while also\nbenefiting from additional iterations, thereby highlighting the potential of\ntest-time scaling in the latent space. These findings position LatentSeek as a\nlightweight, scalable, and effective solution for enhancing the reasoning\ncapabilities of LLMs.",
+  "hf_url": "https://huggingface.co/papers/2505.13308",
+  "arxiv_url": "https://arxiv.org/abs/2505.13308",
+  "published_at": "2025-05-19T16:26:02.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/bigai-nlco/LatentSeek",
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "AGI",
+    "catastrophic forgetting",
+    "token space",
+    "latent space",
+    "LatentSeek",
+    "Test-Time Instance-level Adaptation (TTIA)",
+    "policy gradient",
+    "self-generated reward signals",
+    "GSM8K",
+    "MATH-500",
+    "AIME2024",
+    "Chain-of-Thought prompting"
+  ],
+  "authors": [
+    "Hengli Li",
+    "Chenxi Li",
+    "Tong Wu",
+    "Xuekai Zhu",
+    "Yuxuan Wang",
+    "Zhaoxin Yu",
+    "Eric Hanchen Jiang",
+    "Song-Chun Zhu",
+    "Zixia Jia",
+    "Ying Nian Wu",
+    "Zilong Zheng"
+  ]
+}

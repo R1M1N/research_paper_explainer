@@ -1,0 +1,27 @@
+{
+  "id": "2506.08672",
+  "title": "RuleReasoner: Reinforced Rule-based Reasoning via Domain-aware Dynamic\n  Sampling",
+  "abstract": "Rule-based reasoning has been acknowledged as one of the fundamental problems\nin reasoning, while deviations in rule formats, types, and complexity in\nreal-world applications pose severe challenges. Recent studies have shown that\nlarge reasoning models (LRMs) have remarkable reasoning capabilities, and their\nperformance is substantially enhanced by reinforcement learning (RL). However,\nit remains an open question whether small reasoning models (SRMs) can learn\nrule-based reasoning effectively with robust generalization across diverse\ntasks and domains. To address this, we introduce Reinforced Rule-based\nReasoning, a.k.a. RuleReasoner, a simple yet effective method to conduct\nrule-based reasoning via a wide collection of curated tasks and a novel\ndomain-aware dynamic sampling approach. Specifically, RuleReasoner resamples\neach training batch by updating the sampling weights of different domains based\non historical rewards. This facilitates domain augmentation and flexible online\nlearning schedules for RL, obviating the need for pre-hoc human-engineered\nmix-training recipes used in existing methods. Empirical evaluations on\nin-distribution (ID) and out-of-distribution (OOD) benchmarks reveal that\nRuleReasoner outperforms frontier LRMs by a significant margin (Delta4.1%\naverage points on eight ID tasks and Delta10.4% average points on three OOD\ntasks over OpenAI-o1). Notably, our approach also exhibits higher computational\nefficiency compared to prior dynamic sampling methods for RL.",
+  "hf_url": "https://huggingface.co/papers/2506.08672",
+  "arxiv_url": "https://arxiv.org/abs/2506.08672",
+  "published_at": "2025-06-10T10:31:21.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/bigai-nlco/RuleReasoner",
+  "org": "bigai",
+  "tags": [
+    "reinforcement learning",
+    "rule-based reasoning",
+    "large reasoning models",
+    "small reasoning models",
+    "domain-aware dynamic sampling",
+    "historical rewards",
+    "in-distribution",
+    "out-of-distribution",
+    "computational efficiency"
+  ],
+  "authors": [
+    "Yang Liu",
+    "Jiaqi Li",
+    "Zilong Zheng"
+  ]
+}

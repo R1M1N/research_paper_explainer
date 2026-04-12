@@ -1,0 +1,28 @@
+{
+  "id": "2512.12602",
+  "title": "Error-Free Linear Attention is a Free Lunch: Exact Solution from Continuous-Time Dynamics",
+  "abstract": "Linear-time attention and State Space Models (SSMs) promise to solve the quadratic cost bottleneck in long-context language models employing softmax attention. We introduce Error-Free Linear Attention (EFLA), a numerically stable, fully parallelism and generalized formulation of the delta rule. Specifically, we formulate the online learning update as a continuous-time dynamical system and prove that its exact solution is not only attainable but also computable in linear time with full parallelism. By leveraging the rank-1 structure of the dynamics matrix, we directly derive the exact closed-form solution effectively corresponding to the infinite-order Runge-Kutta method. This attention mechanism is theoretically free from error accumulation, perfectly capturing the continuous dynamics while preserving the linear-time complexity. Through an extensive suite of experiments, we show that EFLA enables robust performance in noisy environments, achieving lower language modeling perplexity and superior downstream benchmark performance than DeltaNet without introducing additional parameters. Our work provides a new theoretical foundation for building high-fidelity, scalable linear-time attention models.",
+  "hf_url": "https://huggingface.co/papers/2512.12602",
+  "arxiv_url": "https://arxiv.org/abs/2512.12602",
+  "published_at": "2025-12-14T08:51:02.000Z",
+  "upvotes": 44,
+  "github_url": "https://github.com/declare-lab/EFLA",
+  "org": "declare-lab",
+  "tags": [
+    "linear-time attention",
+    "state space models",
+    "softmax attention",
+    "error-free linear attention",
+    "delta rule",
+    "continuous-time dynamical system",
+    "rank-1 structure",
+    "infinite-order Runge-Kutta method",
+    "language modeling perplexity",
+    "DeltaNet"
+  ],
+  "authors": [
+    "Jingdi Lei",
+    "Di Zhang",
+    "Soujanya Poria"
+  ]
+}

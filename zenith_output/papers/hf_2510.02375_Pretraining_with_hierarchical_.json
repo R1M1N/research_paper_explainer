@@ -1,0 +1,25 @@
+{
+  "id": "2510.02375",
+  "title": "Pretraining with hierarchical memories: separating long-tail and common\n  knowledge",
+  "abstract": "The impressive performance gains of modern language models currently rely on\nscaling parameters: larger models store more world knowledge and reason better.\nYet compressing all world knowledge into parameters is unnecessary, as only a\nfraction is used per prompt, and impractical for edge devices with limited\ninference-time memory and compute. We address this shortcoming by a\nmemory-augmented architecture and a pretraining strategy aligned with existing\nhardware paradigms. We introduce small language models that access large\nhierarchical parametric memory banks encoding world knowledge. During\npretraining and inference, we fetch a small, context-dependent memory block and\nadd it to the model. Our pretraining learns to store long-tail world knowledge\nin the memory parameters, while the small language model acts as an anchor\ncapturing common knowledge and general reasoning abilities. Through\ntrillion-token-scale experiments, we show significant gains: a 160M-parameters\nmodel augmented with an 18M-parameters memory fetched from a 4.6B memory bank\nobtains comparable performance to a regular model with more than 2x the\nparameters. Through extensive experiments, we study the optimal type and size\nof parametric memories in transformers, scaling them to over 21B parameters. We\nfind that our proposed hierarchical feed-forward memories work robustly across\ntransformer architectures, whether added during pretraining or post-hoc.",
+  "hf_url": "https://huggingface.co/papers/2510.02375",
+  "arxiv_url": "https://arxiv.org/abs/2510.02375",
+  "published_at": "2025-09-29T17:59:50.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "apple",
+  "tags": [
+    "memory-augmented architecture",
+    "parametric memory banks",
+    "pretraining strategy",
+    "hierarchical feed-forward memories",
+    "transformers"
+  ],
+  "authors": [
+    "Hadi Pouransari",
+    "David Grangier",
+    "C Thomas",
+    "Michael Kirchhof",
+    "Oncel Tuzel"
+  ]
+}

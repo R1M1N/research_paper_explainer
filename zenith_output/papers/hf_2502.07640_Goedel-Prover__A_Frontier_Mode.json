@@ -1,0 +1,36 @@
+{
+  "id": "2502.07640",
+  "title": "Goedel-Prover: A Frontier Model for Open-Source Automated Theorem\n  Proving",
+  "abstract": "We introduce Goedel-Prover, an open-source large language model (LLM) that\nachieves the state-of-the-art (SOTA) performance in automated formal proof\ngeneration for mathematical problems. The key challenge in this field is the\nscarcity of formalized math statements and proofs, which we tackle in the\nfollowing ways. We train statement formalizers to translate the natural\nlanguage math problems from Numina into formal language (Lean 4), creating a\ndataset of 1.64 million formal statements. LLMs are used to check that the\nformal statements accurately preserve the content of the original natural\nlanguage problems. We then iteratively build a large dataset of formal proofs\nby training a series of provers. Each prover succeeds in proving many\nstatements that the previous ones could not, and these new proofs are added to\nthe training set for the next prover. The final prover outperforms all existing\nopen-source models in whole-proof generation. On the miniF2F benchmark, it\nachieves a 57.6% success rate (Pass@32), exceeding the previous best\nopen-source model by 7.6%. On PutnamBench, Goedel-Prover successfully solves 7\nproblems (Pass@512), ranking first on the leaderboard. Furthermore, it\ngenerates 29.7K formal proofs for Lean Workbook problems, nearly doubling the\n15.7K produced by earlier works.",
+  "hf_url": "https://huggingface.co/papers/2502.07640",
+  "arxiv_url": "https://arxiv.org/abs/2502.07640",
+  "published_at": "2025-02-11T15:27:35.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/Goedel-LM/Goedel-Prover",
+  "org": null,
+  "tags": [
+    "large language model",
+    "LLM",
+    "formal proof generation",
+    "statement formalizers",
+    "formal language",
+    "Lean 4",
+    "formal proofs",
+    "miniF2F benchmark",
+    "PutnamBench",
+    "Lean Workbook problems"
+  ],
+  "authors": [
+    "Yong Lin",
+    "Shange Tang",
+    "Bohan Lyu",
+    "Jiayun Wu",
+    "Hongzhou Lin",
+    "Kaiyu Yang",
+    "Jia Li",
+    "Mengzhou Xia",
+    "Danqi Chen",
+    "Sanjeev Arora",
+    "Chi Jin"
+  ]
+}

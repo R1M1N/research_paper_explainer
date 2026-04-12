@@ -1,0 +1,36 @@
+{
+  "id": "2510.06219",
+  "title": "Human3R: Everyone Everywhere All at Once",
+  "abstract": "We present Human3R, a unified, feed-forward framework for online 4D\nhuman-scene reconstruction, in the world frame, from casually captured\nmonocular videos. Unlike previous approaches that rely on multi-stage\npipelines, iterative contact-aware refinement between humans and scenes, and\nheavy dependencies, e.g., human detection, depth estimation, and SLAM\npre-processing, Human3R jointly recovers global multi-person SMPL-X bodies\n(\"everyone\"), dense 3D scene (\"everywhere\"), and camera trajectories in a\nsingle forward pass (\"all-at-once\"). Our method builds upon the 4D online\nreconstruction model CUT3R, and uses parameter-efficient visual prompt tuning,\nto strive to preserve CUT3R's rich spatiotemporal priors, while enabling direct\nreadout of multiple SMPL-X bodies. Human3R is a unified model that eliminates\nheavy dependencies and iterative refinement. After being trained on the\nrelatively small-scale synthetic dataset BEDLAM for just one day on one GPU, it\nachieves superior performance with remarkable efficiency: it reconstructs\nmultiple humans in a one-shot manner, along with 3D scenes, in one stage, at\nreal-time speed (15 FPS) with a low memory footprint (8 GB). Extensive\nexperiments demonstrate that Human3R delivers state-of-the-art or competitive\nperformance across tasks, including global human motion estimation, local human\nmesh recovery, video depth estimation, and camera pose estimation, with a\nsingle unified model. We hope that Human3R will serve as a simple yet strong\nbaseline, be easily extended for downstream applications.Code available in\nhttps://fanegg.github.io/Human3R",
+  "hf_url": "https://huggingface.co/papers/2510.06219",
+  "arxiv_url": "https://arxiv.org/abs/2510.06219",
+  "published_at": "2025-10-07T17:59:52.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/fanegg/Human3R",
+  "org": null,
+  "tags": [
+    "feed-forward framework",
+    "4D reconstruction",
+    "monocular videos",
+    "SMPL-X bodies",
+    "dense 3D scene",
+    "camera trajectories",
+    "CUT3R",
+    "parameter-efficient visual prompt tuning",
+    "spatiotemporal priors",
+    "real-time speed",
+    "memory footprint",
+    "global human motion estimation",
+    "local human mesh recovery",
+    "video depth estimation",
+    "camera pose estimation"
+  ],
+  "authors": [
+    "Yue Chen",
+    "Xingyu Chen",
+    "Yuxuan Xue",
+    "Anpei Chen",
+    "Yuliang Xiu",
+    "Gerard Pons-Moll"
+  ]
+}

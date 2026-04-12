@@ -1,0 +1,34 @@
+{
+  "id": "2508.04700",
+  "title": "SEAgent: Self-Evolving Computer Use Agent with Autonomous Learning from\n  Experience",
+  "abstract": "Repurposing large vision-language models (LVLMs) as computer use agents\n(CUAs) has led to substantial breakthroughs, primarily driven by human-labeled\ndata. However, these models often struggle with novel and specialized software,\nparticularly in scenarios lacking human annotations. To address this challenge,\nwe propose SEAgent, an agentic self-evolving framework enabling CUAs to\nautonomously evolve through interactions with unfamiliar software.\nSpecifically, SEAgent empowers computer-use agents to autonomously master novel\nsoftware environments via experiential learning, where agents explore new\nsoftware, learn through iterative trial-and-error, and progressively tackle\nauto-generated tasks organized from simple to complex. To achieve this goal, we\ndesign a World State Model for step-wise trajectory assessment, along with a\nCurriculum Generator that generates increasingly diverse and challenging tasks.\nThe agent's policy is updated through experiential learning, comprised of\nadversarial imitation of failure actions and Group Relative Policy Optimization\n(GRPO) on successful ones. Furthermore, we introduce a specialist-to-generalist\ntraining strategy that integrates individual experiential insights from\nspecialist agents, facilitating the development of a stronger generalist CUA\ncapable of continuous autonomous evolution. This unified agent ultimately\nachieves performance surpassing ensembles of individual specialist agents on\ntheir specialized software. We validate the effectiveness of SEAgent across\nfive novel software environments within OS-World. Our approach achieves a\nsignificant improvement of 23.2% in success rate, from 11.3% to 34.5%, over a\ncompetitive open-source CUA, i.e., UI-TARS.",
+  "hf_url": "https://huggingface.co/papers/2508.04700",
+  "arxiv_url": "https://arxiv.org/abs/2508.04700",
+  "published_at": "2025-08-06T17:58:46.000Z",
+  "upvotes": 52,
+  "github_url": "https://github.com/SunzeY/SEAgent",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "computer use agents",
+    "SEAgent",
+    "experiential learning",
+    "World State Model",
+    "Curriculum Generator",
+    "adversarial imitation",
+    "Group Relative Policy Optimization",
+    "specialist-to-generalist training",
+    "OS-World",
+    "UI-TARS"
+  ],
+  "authors": [
+    "Zeyi Sun",
+    "Ziyu Liu",
+    "Yuhang Zang",
+    "Yuhang Cao",
+    "Xiaoyi Dong",
+    "Tong Wu",
+    "Dahua Lin",
+    "Jiaqi Wang"
+  ]
+}

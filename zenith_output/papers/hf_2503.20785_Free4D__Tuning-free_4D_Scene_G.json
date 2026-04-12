@@ -1,0 +1,34 @@
+{
+  "id": "2503.20785",
+  "title": "Free4D: Tuning-free 4D Scene Generation with Spatial-Temporal\n  Consistency",
+  "abstract": "We present Free4D, a novel tuning-free framework for 4D scene generation from\na single image. Existing methods either focus on object-level generation,\nmaking scene-level generation infeasible, or rely on large-scale multi-view\nvideo datasets for expensive training, with limited generalization ability due\nto the scarcity of 4D scene data. In contrast, our key insight is to distill\npre-trained foundation models for consistent 4D scene representation, which\noffers promising advantages such as efficiency and generalizability. 1) To\nachieve this, we first animate the input image using image-to-video diffusion\nmodels followed by 4D geometric structure initialization. 2) To turn this\ncoarse structure into spatial-temporal consistent multiview videos, we design\nan adaptive guidance mechanism with a point-guided denoising strategy for\nspatial consistency and a novel latent replacement strategy for temporal\ncoherence. 3) To lift these generated observations into consistent 4D\nrepresentation, we propose a modulation-based refinement to mitigate\ninconsistencies while fully leveraging the generated information. The resulting\n4D representation enables real-time, controllable rendering, marking a\nsignificant advancement in single-image-based 4D scene generation.",
+  "hf_url": "https://huggingface.co/papers/2503.20785",
+  "arxiv_url": "https://arxiv.org/abs/2503.20785",
+  "published_at": "2025-03-26T17:59:44.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/tqtqliu/free4d",
+  "org": null,
+  "tags": [
+    "Free4D",
+    "image-to-video diffusion models",
+    "adaptive guidance",
+    "point-guided denoising",
+    "latent replacement",
+    "modulation-based refinement",
+    "4D scene generation",
+    "spatial consistency",
+    "temporal coherence"
+  ],
+  "authors": [
+    "Tianqi Liu",
+    "Zihao Huang",
+    "Zhaoxi Chen",
+    "Guangcong Wang",
+    "Shoukang Hu",
+    "Liao Shen",
+    "Huiqiang Sun",
+    "Zhiguo Cao",
+    "Wei Li",
+    "Ziwei Liu"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2509.17428",
+  "title": "QWHA: Quantization-Aware Walsh-Hadamard Adaptation for\n  Parameter-Efficient Fine-Tuning on Large Language Models",
+  "abstract": "The demand for efficient deployment of large language models (LLMs) has\ndriven interest in quantization, which reduces inference cost, and\nparameter-efficient fine-tuning (PEFT), which lowers training overhead. This\nmotivated the development of quantization-aware PEFT to produce accurate yet\nefficient quantized models. In this setting, reducing quantization error prior\nto fine-tuning is crucial for achieving high model accuracy. However, existing\nmethods that rely on low-rank adaptation suffer from limited representational\ncapacity. Recent Fourier-related transform (FT)-based adapters offer greater\nrepresentational power than low-rank adapters, but their direct integration\ninto quantized models often results in ineffective error reduction and\nincreased computational overhead. To overcome these limitations, we propose\nQWHA, a method that integrates FT-based adapters into quantized models by\nemploying the Walsh-Hadamard Transform (WHT) as the transform kernel, together\nwith a novel adapter initialization scheme incorporating adaptive parameter\nselection and value refinement. We demonstrate that QWHA effectively mitigates\nquantization errors while facilitating fine-tuning, and that its design\nsubstantially reduces computational cost. Experimental results show that QWHA\nconsistently outperforms baselines in low-bit quantization accuracy and\nachieves significant training speedups over existing FT-based adapters. The\ncode is available at https://github.com/vantaa89/qwha.",
+  "hf_url": "https://huggingface.co/papers/2509.17428",
+  "arxiv_url": "https://arxiv.org/abs/2509.17428",
+  "published_at": "2025-09-22T07:21:41.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/vantaa89/qwha",
+  "org": "snu",
+  "tags": [
+    "quantization",
+    "parameter-efficient fine-tuning",
+    "quantization-aware PEFT",
+    "quantization error",
+    "low-rank adaptation",
+    "Fourier-related transform",
+    "FT-based adapters",
+    "Walsh-Hadamard Transform",
+    "WHT",
+    "adaptive parameter selection",
+    "value refinement",
+    "low-bit quantization accuracy",
+    "training speedups"
+  ],
+  "authors": [
+    "Hyesung Jeon",
+    "Seojune Lee",
+    "Beomseok Kang",
+    "Yulhwa Kim",
+    "Jae-Joon Kim"
+  ]
+}

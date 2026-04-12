@@ -1,0 +1,36 @@
+{
+  "id": "2507.03253",
+  "title": "RefineX: Learning to Refine Pre-training Data at Scale from\n  Expert-Guided Programs",
+  "abstract": "The foundational capabilities of large language models (LLMs) are deeply\ninfluenced by the quality of their pre-training corpora. However, enhancing\ndata quality at scale remains a significant challenge, primarily due to the\ntrade-off between refinement effectiveness and processing efficiency. While\nrule-based filtering remains the dominant paradigm, it typically operates at\nthe document level and lacks the granularity needed to refine specific content\nwithin documents. Inspired by emerging work such as ProX, we propose\nRefineX, a novel framework for large-scale, surgical refinement of\npre-training data through programmatic editing tasks. RefineX enables efficient\nand fine-grained data refinement while reliably preserving the diversity and\nnaturalness of raw text. The core strength of RefineX lies in distilling\nhigh-quality, expert-guided end-to-end refinement results into minimal\nedit-based deletion programs. This high-precision distillation pipeline is used\nto train an efficient and reliable refine model that can systematically improve\nevery instance in the corpus at scale. We evaluate RefineX across from-scratch\npre-training at multiple model scales and find that it consistently outperforms\nmodels trained on raw, filtered, or alternatively refined data across diverse\ndownstream tasks. On the 750M model, RefineX yields 2.6%-7.2% average gains on\nlighteval tasks, and achieves comparable performance using significantly fewer\ntraining tokens. Further analysis shows that RefineX reliably enhances text\nquality with both high efficiency and precision, outperforming prior approaches\nsuch as end-to-end generation and Prox-C. These results position RefineX as a\nscalable, effective, and reliable solution for optimizing pre-training data in\nmodern LLM pipelines.",
+  "hf_url": "https://huggingface.co/papers/2507.03253",
+  "arxiv_url": "https://arxiv.org/abs/2507.03253",
+  "published_at": "2025-07-04T02:19:58.000Z",
+  "upvotes": 19,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "pre-training corpora",
+    "data quality",
+    "programmatic editing tasks",
+    "refine model",
+    "end-to-end refinement",
+    "text quality",
+    "lighteval tasks",
+    "training tokens",
+    "ProX",
+    "Prox-C"
+  ],
+  "authors": [
+    "Baolong Bi",
+    "Shenghua Liu",
+    "Xingzhang Ren",
+    "Dayiheng Liu",
+    "Junyang Lin",
+    "Yiwei Wang",
+    "Lingrui Mei",
+    "Junfeng Fang",
+    "Jiafeng Guo",
+    "Xueqi Cheng"
+  ]
+}

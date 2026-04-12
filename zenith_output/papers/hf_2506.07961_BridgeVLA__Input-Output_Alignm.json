@@ -1,0 +1,31 @@
+{
+  "id": "2506.07961",
+  "title": "BridgeVLA: Input-Output Alignment for Efficient 3D Manipulation Learning\n  with Vision-Language Models",
+  "abstract": "Recently, leveraging pre-trained vision-language models (VLMs) for building\nvision-language-action (VLA) models has emerged as a promising approach to\neffective robot manipulation learning. However, only few methods incorporate 3D\nsignals into VLMs for action prediction, and they do not fully leverage the\nspatial structure inherent in 3D data, leading to low sample efficiency. In\nthis paper, we introduce BridgeVLA, a novel 3D VLA model that (1) projects 3D\ninputs to multiple 2D images, ensuring input alignment with the VLM backbone,\nand (2) utilizes 2D heatmaps for action prediction, unifying the input and\noutput spaces within a consistent 2D image space. In addition, we propose a\nscalable pre-training method that equips the VLM backbone with the capability\nto predict 2D heatmaps before downstream policy learning. Extensive experiments\nshow the proposed method is able to learn 3D manipulation efficiently and\neffectively. BridgeVLA outperforms state-of-the-art baseline methods across\nthree simulation benchmarks. In RLBench, it improves the average success rate\nfrom 81.4% to 88.2%. In COLOSSEUM, it demonstrates significantly better\nperformance in challenging generalization settings, boosting the average\nsuccess rate from 56.7% to 64.0%. In GemBench, it surpasses all the comparing\nbaseline methods in terms of average success rate. In real-robot experiments,\nBridgeVLA outperforms a state-of-the-art baseline method by 32% on average. It\ngeneralizes robustly in multiple out-of-distribution settings, including visual\ndisturbances and unseen instructions. Remarkably, it is able to achieve a\nsuccess rate of 96.8% on 10+ tasks with only 3 trajectories per task,\nhighlighting its extraordinary sample efficiency. Project\nWebsite:https://bridgevla.github.io/",
+  "hf_url": "https://huggingface.co/papers/2506.07961",
+  "arxiv_url": "https://arxiv.org/abs/2506.07961",
+  "published_at": "2025-06-09T17:36:34.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/BridgeVLA/BridgeVLA",
+  "org": null,
+  "tags": [
+    "pre-trained vision-language models",
+    "3D VLA model",
+    "3D signals",
+    "2D images",
+    "VLM backbone",
+    "2D heatmaps",
+    "scalable pre-training method"
+  ],
+  "authors": [
+    "Peiyan Li",
+    "Yixiang Chen",
+    "Hongtao Wu",
+    "Xiao Ma",
+    "Xiangnan Wu",
+    "Yan Huang",
+    "Liang Wang",
+    "Tao Kong",
+    "Tieniu Tan"
+  ]
+}

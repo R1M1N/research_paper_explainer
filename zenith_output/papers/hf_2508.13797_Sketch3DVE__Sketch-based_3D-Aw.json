@@ -1,0 +1,27 @@
+{
+  "id": "2508.13797",
+  "title": "Sketch3DVE: Sketch-based 3D-Aware Scene Video Editing",
+  "abstract": "Recent video editing methods achieve attractive results in style transfer or\nappearance modification. However, editing the structural content of 3D scenes\nin videos remains challenging, particularly when dealing with significant\nviewpoint changes, such as large camera rotations or zooms. Key challenges\ninclude generating novel view content that remains consistent with the original\nvideo, preserving unedited regions, and translating sparse 2D inputs into\nrealistic 3D video outputs. To address these issues, we propose Sketch3DVE, a\nsketch-based 3D-aware video editing method to enable detailed local\nmanipulation of videos with significant viewpoint changes. To solve the\nchallenge posed by sparse inputs, we employ image editing methods to generate\nedited results for the first frame, which are then propagated to the remaining\nframes of the video. We utilize sketching as an interaction tool for precise\ngeometry control, while other mask-based image editing methods are also\nsupported. To handle viewpoint changes, we perform a detailed analysis and\nmanipulation of the 3D information in the video. Specifically, we utilize a\ndense stereo method to estimate a point cloud and the camera parameters of the\ninput video. We then propose a point cloud editing approach that uses depth\nmaps to represent the 3D geometry of newly edited components, aligning them\neffectively with the original 3D scene. To seamlessly merge the newly edited\ncontent with the original video while preserving the features of unedited\nregions, we introduce a 3D-aware mask propagation strategy and employ a video\ndiffusion model to produce realistic edited videos. Extensive experiments\ndemonstrate the superiority of Sketch3DVE in video editing. Homepage and code:\nhttp://http://geometrylearning.com/Sketch3DVE/",
+  "hf_url": "https://huggingface.co/papers/2508.13797",
+  "arxiv_url": "https://arxiv.org/abs/2508.13797",
+  "published_at": "2025-08-19T12:57:31.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/IGLICT/Sketch3DVE",
+  "org": null,
+  "tags": [
+    "dense stereo method",
+    "point cloud",
+    "camera parameters",
+    "point cloud editing",
+    "depth maps",
+    "3D-aware mask propagation",
+    "video diffusion model"
+  ],
+  "authors": [
+    "Feng-Lin Liu",
+    "Shi-Yang Li",
+    "Yan-Pei Cao",
+    "Hongbo Fu",
+    "Lin Gao"
+  ]
+}

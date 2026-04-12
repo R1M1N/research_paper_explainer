@@ -1,0 +1,40 @@
+{
+  "id": "2501.04686",
+  "title": "URSA: Understanding and Verifying Chain-of-thought Reasoning in\n  Multimodal Mathematics",
+  "abstract": "Chain-of-thought (CoT) reasoning has been widely applied in the mathematical\nreasoning of Large Language Models (LLMs). Recently, the introduction of\nderivative process supervision on CoT trajectories has sparked discussions on\nenhancing scaling capabilities during test time, thereby boosting the potential\nof these models. However, in multimodal mathematical reasoning, the scarcity of\nhigh-quality CoT training data has hindered existing models from achieving\nhigh-precision CoT reasoning and has limited the realization of reasoning\npotential during test time. In this work, we propose a three-module synthesis\nstrategy that integrates CoT distillation, trajectory-format rewriting, and\nformat unification. It results in a high-quality CoT reasoning instruction\nfine-tuning dataset in multimodal mathematics, MMathCoT-1M. We comprehensively\nvalidate the state-of-the-art (SOTA) performance of the trained URSA-7B model\non multiple multimodal mathematical benchmarks. For test-time scaling, we\nintroduce a data synthesis strategy that automatically generates process\nannotation datasets, known as DualMath-1.1M, focusing on both interpretation\nand logic. By further training URSA-7B on DualMath-1.1M, we transition from CoT\nreasoning capabilities to robust supervision abilities. The trained URSA-RM-7B\nacts as a verifier, effectively enhancing the performance of URSA-7B at test\ntime. URSA-RM-7B also demonstrates excellent out-of-distribution (OOD)\nverifying capabilities, showcasing its generalization. Model weights, training\ndata and code will be open-sourced.",
+  "hf_url": "https://huggingface.co/papers/2501.04686",
+  "arxiv_url": "https://arxiv.org/abs/2501.04686",
+  "published_at": "2025-01-08T18:49:41.000Z",
+  "upvotes": 53,
+  "github_url": "https://github.com/URSA-MATH/URSA-MATH",
+  "org": null,
+  "tags": [
+    "Chain-of-Thought",
+    "reasoning",
+    "Large Language Models",
+    "derivative process supervision",
+    "multimodal mathematical reasoning",
+    "CoT distillation",
+    "trajectory-format rewriting",
+    "format unification",
+    "multimodal mathematics",
+    "fine-tuning dataset",
+    "state-of-the-art",
+    "benchmarks",
+    "process annotation datasets",
+    "robust supervision",
+    "verification capabilities",
+    "out-of-distribution",
+    "generalization"
+  ],
+  "authors": [
+    "Ruilin Luo",
+    "Zhuofan Zheng",
+    "Yifan Wang",
+    "Yiyao Yu",
+    "Xinzhe Ni",
+    "Zicheng Lin",
+    "Jin Zeng",
+    "Yujiu Yang"
+  ]
+}

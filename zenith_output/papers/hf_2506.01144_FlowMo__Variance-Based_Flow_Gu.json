@@ -1,0 +1,33 @@
+{
+  "id": "2506.01144",
+  "title": "FlowMo: Variance-Based Flow Guidance for Coherent Motion in Video\n  Generation",
+  "abstract": "Text-to-video diffusion models are notoriously limited in their ability to\nmodel temporal aspects such as motion, physics, and dynamic interactions.\nExisting approaches address this limitation by retraining the model or\nintroducing external conditioning signals to enforce temporal consistency. In\nthis work, we explore whether a meaningful temporal representation can be\nextracted directly from the predictions of a pre-trained model without any\nadditional training or auxiliary inputs. We introduce FlowMo, a novel\ntraining-free guidance method that enhances motion coherence using only the\nmodel's own predictions in each diffusion step. FlowMo first derives an\nappearance-debiased temporal representation by measuring the distance between\nlatents corresponding to consecutive frames. This highlights the implicit\ntemporal structure predicted by the model. It then estimates motion coherence\nby measuring the patch-wise variance across the temporal dimension and guides\nthe model to reduce this variance dynamically during sampling. Extensive\nexperiments across multiple text-to-video models demonstrate that FlowMo\nsignificantly improves motion coherence without sacrificing visual quality or\nprompt alignment, offering an effective plug-and-play solution for enhancing\nthe temporal fidelity of pre-trained video diffusion models.",
+  "hf_url": "https://huggingface.co/papers/2506.01144",
+  "arxiv_url": "https://arxiv.org/abs/2506.01144",
+  "published_at": "2025-06-01T19:55:33.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/arielshaulov/FlowMo",
+  "org": null,
+  "tags": [
+    "text-to-video diffusion models",
+    "temporal aspects",
+    "motion",
+    "physics",
+    "dynamic interactions",
+    "pre-trained model",
+    "FlowMo",
+    "guidance method",
+    "appearance-debiased",
+    "temporal representation",
+    "latents",
+    "patch-wise variance",
+    "sampling",
+    "temporal fidelity"
+  ],
+  "authors": [
+    "Ariel Shaulov",
+    "Itay Hazan",
+    "Lior Wolf",
+    "Hila Chefer"
+  ]
+}

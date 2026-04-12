@@ -1,0 +1,32 @@
+{
+  "id": "2508.02063",
+  "title": "TRACEALIGN -- Tracing the Drift: Attributing Alignment Failures to\n  Training-Time Belief Sources in LLMs",
+  "abstract": "Large Language Models (LLMs) fine-tuned to align with human values often\nexhibit alignment drift, producing unsafe or policy-violating completions when\nexposed to adversarial prompts, decoding perturbations, or paraphrased\njailbreaks. While prior work has behaviorally characterized alignment failure,\nlittle is known about the training-time belief sources underlying these\nfailures. We introduce TraceAlign, a unified framework for tracing unsafe\ncompletions back to their root causes in the model's training corpus. Central\nto our approach is the Belief Conflict Index (BCI), which quantifies semantic\ninconsistency between generated spans and aligned policies, based on retrieved\ntraining documents using suffix-array matching. We propose three complementary\ninterventions: (i) TraceShield, an inference-time safety filter that refuses\ncompletions with high-BCI spans, (ii) Contrastive Belief Deconfliction Loss, a\ncontrastive fine-tuning objective penalizing high-BCI continuations during DPO,\nand (iii) Prov-Decode, a provenance-aware decoding strategy that vetoes beam\nexpansions predicted to yield high-BCI spans. Together, these defenses reduce\nalignment drift by up to 85% on our curated Alignment Drift Benchmark (ADB)\nwhile preserving utility on standard tasks, with delta less than 0.2 and\nimproved refusal quality. We further derive a theoretical upper bound on drift\nlikelihood via suffix-array span statistics, linking memorization frequency and\nlength to adversarial reactivation risk. TraceAlign thus provides the first\nscalable, traceable, and grounded toolkit for understanding and mitigating\nalignment failures at source. To encourage further exploration and development,\nwe open-source our implementation at:\nhttps://anonymous.4open.science/r/tracealign-2DA7",
+  "hf_url": "https://huggingface.co/papers/2508.02063",
+  "arxiv_url": "https://arxiv.org/abs/2508.02063",
+  "published_at": "2025-08-04T05:03:35.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "alignment drift",
+    "adversarial prompts",
+    "decoding perturbations",
+    "paraphrased jailbreaks",
+    "TraceAlign",
+    "Belief Conflict Index",
+    "suffix-array matching",
+    "TraceShield",
+    "Contrastive Belief Deconfliction Loss",
+    "Prov-Decode",
+    "Alignment Drift Benchmark",
+    "memorization frequency",
+    "adversarial reactivation risk"
+  ],
+  "authors": [
+    "Amitava Das",
+    "Vinija Jain",
+    "Aman Chadha"
+  ]
+}

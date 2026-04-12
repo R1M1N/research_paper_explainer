@@ -1,0 +1,39 @@
+{
+  "id": "2505.16839",
+  "title": "LaViDa: A Large Diffusion Language Model for Multimodal Understanding",
+  "abstract": "Modern Vision-Language Models (VLMs) can solve a wide range of tasks\nrequiring visual reasoning. In real-world scenarios, desirable properties for\nVLMs include fast inference and controllable generation (e.g., constraining\noutputs to adhere to a desired format). However, existing autoregressive (AR)\nVLMs like LLaVA struggle in these aspects. Discrete diffusion models (DMs)\noffer a promising alternative, enabling parallel decoding for faster inference\nand bidirectional context for controllable generation through text-infilling.\nWhile effective in language-only settings, DMs' potential for multimodal tasks\nis underexplored. We introduce LaViDa, a family of VLMs built on DMs. We build\nLaViDa by equipping DMs with a vision encoder and jointly fine-tune the\ncombined parts for multimodal instruction following. To address challenges\nencountered, LaViDa incorporates novel techniques such as complementary masking\nfor effective training, prefix KV cache for efficient inference, and timestep\nshifting for high-quality sampling. Experiments show that LaViDa achieves\ncompetitive or superior performance to AR VLMs on multi-modal benchmarks such\nas MMMU, while offering unique advantages of DMs, including flexible\nspeed-quality tradeoff, controllability, and bidirectional reasoning. On COCO\ncaptioning, LaViDa surpasses Open-LLaVa-Next-8B by +4.1 CIDEr with 1.92x\nspeedup. On bidirectional tasks, it achieves +59% improvement on Constrained\nPoem Completion. These results demonstrate LaViDa as a strong alternative to AR\nVLMs. Code and models will be released in the camera-ready version.",
+  "hf_url": "https://huggingface.co/papers/2505.16839",
+  "arxiv_url": "https://arxiv.org/abs/2505.16839",
+  "published_at": "2025-05-22T16:07:12.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/jacklishufan/LaViDa",
+  "org": null,
+  "tags": [
+    "autoregressive (AR) VLMs",
+    "discrete diffusion models (DMs)",
+    "parallel decoding",
+    "bidirectional context",
+    "text-infilling",
+    "multimodal instruction following",
+    "complementary masking",
+    "prefix KV cache",
+    "timestep shifting",
+    "MMMU",
+    "COCO captioning",
+    "Constrained Poem Completion",
+    "Open-LLaVa-Next-8B",
+    "CIDEr"
+  ],
+  "authors": [
+    "Shufan Li",
+    "Konstantinos Kallidromitis",
+    "Hritik Bansal",
+    "Akash Gokul",
+    "Yusuke Kato",
+    "Kazuki Kozuka",
+    "Jason Kuen",
+    "Zhe Lin",
+    "Kai-Wei Chang",
+    "Aditya Grover"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2510.01623",
+  "title": "VLA-R1: Enhancing Reasoning in Vision-Language-Action Models",
+  "abstract": "Vision-Language-Action (VLA) models aim to unify perception, language\nunderstanding, and action generation, offering strong cross-task and\ncross-scene generalization with broad impact on embodied AI. However, current\nVLA models often lack explicit step-by-step reasoning, instead emitting final\nactions without considering affordance constraints or geometric relations.\nTheir post-training pipelines also rarely reinforce reasoning quality, relying\nprimarily on supervised fine-tuning with weak reward design. To address these\nchallenges, we present VLA-R1, a reasoning-enhanced VLA that integrates\nReinforcement Learning from Verifiable Rewards (RLVR) with Group Relative\nPolicy Optimization (GRPO) to systematically optimize both reasoning and\nexecution. Specifically, we design an RLVR-based post-training strategy with\nverifiable rewards for region alignment, trajectory consistency, and output\nformatting, thereby strengthening reasoning robustness and execution accuracy.\nMoreover, we develop VLA-CoT-13K, a high-quality dataset that provides\nchain-of-thought supervision explicitly aligned with affordance and trajectory\nannotations. Furthermore, extensive evaluations on in-domain, out-of-domain,\nsimulation, and real-robot platforms demonstrate that VLA-R1 achieves superior\ngeneralization and real-world performance compared to prior VLA methods. We\nplan to release the model, code, and dataset following the publication of this\nwork. Code: https://github.com/GigaAI-research/VLA-R1. Website:\nhttps://gigaai-research.github.io/VLA-R1.",
+  "hf_url": "https://huggingface.co/papers/2510.01623",
+  "arxiv_url": "https://arxiv.org/abs/2510.01623",
+  "published_at": "2025-10-02T02:54:03.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/GigaAI-research/VLA-R1",
+  "org": "GigaAI-Research",
+  "tags": [
+    "VLA models",
+    "Reinforcement Learning from Verifiable Rewards (RLVR)",
+    "Group Relative Policy Optimization (GRPO)",
+    "region alignment",
+    "trajectory consistency",
+    "output formatting",
+    "chain-of-thought supervision",
+    "affordance",
+    "trajectory annotations"
+  ],
+  "authors": [
+    "Angen Ye",
+    "Zeyu Zhang",
+    "Boyuan Wang",
+    "Xiaofeng Wang",
+    "Dapeng Zhang",
+    "Zheng Zhu"
+  ]
+}

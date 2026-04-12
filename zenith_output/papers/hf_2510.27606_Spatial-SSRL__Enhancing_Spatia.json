@@ -1,0 +1,34 @@
+{
+  "id": "2510.27606",
+  "title": "Spatial-SSRL: Enhancing Spatial Understanding via Self-Supervised\n  Reinforcement Learning",
+  "abstract": "Spatial understanding remains a weakness of Large Vision-Language Models\n(LVLMs). Existing supervised fine-tuning (SFT) and recent reinforcement\nlearning with verifiable rewards (RLVR) pipelines depend on costly supervision,\nspecialized tools, or constrained environments that limit scale. We introduce\nSpatial-SSRL, a self-supervised RL paradigm that derives verifiable signals\ndirectly from ordinary RGB or RGB-D images. Spatial-SSRL automatically\nformulates five pretext tasks that capture 2D and 3D spatial structure:\nshuffled patch reordering, flipped patch recognition, cropped patch inpainting,\nregional depth ordering, and relative 3D position prediction. These tasks\nprovide ground-truth answers that are easy to verify and require no human or\nLVLM annotation. Training on our tasks substantially improves spatial reasoning\nwhile preserving general visual capabilities. On seven spatial understanding\nbenchmarks in both image and video settings, Spatial-SSRL delivers average\naccuracy gains of 4.63% (3B) and 3.89% (7B) over the Qwen2.5-VL baselines. Our\nresults show that simple, intrinsic supervision enables RLVR at scale and\nprovides a practical route to stronger spatial intelligence in LVLMs.",
+  "hf_url": "https://huggingface.co/papers/2510.27606",
+  "arxiv_url": "https://arxiv.org/abs/2510.27606",
+  "published_at": "2025-10-31T16:30:08.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/InternLM/Spatial-SSRL",
+  "org": "internlm",
+  "tags": [
+    "Large Vision-Language Models",
+    "self-supervised RL",
+    "pretext tasks",
+    "shuffled patch reordering",
+    "flipped patch recognition",
+    "cropped patch inpainting",
+    "regional depth ordering",
+    "relative 3D position prediction",
+    "spatial reasoning",
+    "spatial understanding benchmarks"
+  ],
+  "authors": [
+    "Yuhong Liu",
+    "Beichen Zhang",
+    "Yuhang Zang",
+    "Yuhang Cao",
+    "Long Xing",
+    "Xiaoyi Dong",
+    "Haodong Duan",
+    "Dahua Lin",
+    "Jiaqi Wang"
+  ]
+}

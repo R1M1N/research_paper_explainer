@@ -1,0 +1,41 @@
+{
+  "id": "2512.07802",
+  "title": "OneStory: Coherent Multi-Shot Video Generation with Adaptive Memory",
+  "abstract": "Storytelling in real-world videos often unfolds through multiple shots -- discontinuous yet semantically connected clips that together convey a coherent narrative. However, existing multi-shot video generation (MSV) methods struggle to effectively model long-range cross-shot context, as they rely on limited temporal windows or single keyframe conditioning, leading to degraded performance under complex narratives. In this work, we propose OneStory, enabling global yet compact cross-shot context modeling for consistent and scalable narrative generation. OneStory reformulates MSV as a next-shot generation task, enabling autoregressive shot synthesis while leveraging pretrained image-to-video (I2V) models for strong visual conditioning. We introduce two key modules: a Frame Selection module that constructs a semantically-relevant global memory based on informative frames from prior shots, and an Adaptive Conditioner that performs importance-guided patchification to generate compact context for direct conditioning. We further curate a high-quality multi-shot dataset with referential captions to mirror real-world storytelling patterns, and design effective training strategies under the next-shot paradigm. Finetuned from a pretrained I2V model on our curated 60K dataset, OneStory achieves state-of-the-art narrative coherence across diverse and complex scenes in both text- and image-conditioned settings, enabling controllable and immersive long-form video storytelling.",
+  "hf_url": "https://huggingface.co/papers/2512.07802",
+  "arxiv_url": "https://arxiv.org/abs/2512.07802",
+  "published_at": "2025-12-08T18:32:24.000Z",
+  "upvotes": 46,
+  "github_url": null,
+  "org": "facebook",
+  "tags": [
+    "multi-shot video generation",
+    "next-shot generation",
+    "autoregressive shot synthesis",
+    "pretrained image-to-video models",
+    "Frame Selection module",
+    "Adaptive Conditioner",
+    "semantically-relevant global memory",
+    "importance-guided patchification",
+    "referential captions",
+    "text-conditioned",
+    "image-conditioned"
+  ],
+  "authors": [
+    "Zhaochong An",
+    "Menglin Jia",
+    "Haonan Qiu",
+    "Zijian Zhou",
+    "Xiaoke Huang",
+    "Zhiheng Liu",
+    "Weiming Ren",
+    "Kumara Kahatapitiya",
+    "Ding Liu",
+    "Sen He",
+    "Chenyang Zhang",
+    "Tao Xiang",
+    "Fanny Yang",
+    "Serge Belongie",
+    "Tian Xie"
+  ]
+}

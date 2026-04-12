@@ -1,0 +1,33 @@
+{
+  "id": "2502.02909",
+  "title": "SPARC: Subspace-Aware Prompt Adaptation for Robust Continual Learning in\n  LLMs",
+  "abstract": "We propose SPARC, a lightweight continual learning framework for large\nlanguage models (LLMs) that enables efficient task adaptation through prompt\ntuning in a lower-dimensional space. By leveraging principal component analysis\n(PCA), we identify a compact subspace of the training data. Optimizing prompts\nin this lower-dimensional space enhances training efficiency, as it focuses\nupdates on the most relevant features while reducing computational overhead.\nFurthermore, since the model's internal structure remains unaltered, the\nextensive knowledge gained from pretraining is fully preserved, ensuring that\npreviously learned information is not compromised during adaptation. Our method\nachieves high knowledge retention in both task-incremental and\ndomain-incremental continual learning setups while fine-tuning only 0.04% of\nthe model's parameters. Additionally, by integrating LoRA, we enhance\nadaptability to computational constraints, allowing for a tradeoff between\naccuracy and training cost. Experiments on the SuperGLUE benchmark demonstrate\nthat our PCA-based prompt tuning combined with LoRA maintains full knowledge\nretention while improving accuracy, utilizing only 1% of the model's\nparameters. These results establish our approach as a scalable and\nresource-efficient solution for continual learning in LLMs.",
+  "hf_url": "https://huggingface.co/papers/2502.02909",
+  "arxiv_url": "https://arxiv.org/abs/2502.02909",
+  "published_at": "2025-02-05T06:11:55.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "SPARC",
+    "continual learning",
+    "large language models",
+    "LLMs",
+    "prompt tuning",
+    "principal component analysis",
+    "PCA",
+    "task-incremental",
+    "domain-incremental",
+    "fine-tuning",
+    "LoRA",
+    "knowledge retention",
+    "SuperGLUE"
+  ],
+  "authors": [
+    "Dinithi Jayasuriya",
+    "Sina Tayebati",
+    "Davide Ettori",
+    "Ranganath Krishnan",
+    "Amit Ranjan Trivedi"
+  ]
+}

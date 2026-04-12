@@ -1,0 +1,29 @@
+{
+  "id": "2506.19830",
+  "title": "Scaling Speculative Decoding with Lookahead Reasoning",
+  "abstract": "Reasoning models excel by generating long chain-of-thoughts, but decoding the\nresulting thousands of tokens is slow. Token-level speculative decoding (SD)\nhelps, but its benefit is capped, because the chance that an entire\ngamma-token guess is correct falls exponentially as gamma grows. This\nmeans allocating more compute for longer token drafts faces an algorithmic\nceiling -- making the speedup modest and hardware-agnostic. We raise this\nceiling with Lookahead Reasoning, which exploits a second, step-level layer of\nparallelism. Our key insight is that reasoning models generate step-by-step,\nand each step needs only to be semantically correct, not exact token matching.\nIn Lookahead Reasoning, a lightweight draft model proposes several future\nsteps; the target model expands each proposal in one batched pass, and a\nverifier keeps semantically correct steps while letting the target regenerate\nany that fail. Token-level SD still operates within each reasoning step, so the\ntwo layers of parallelism multiply. We show Lookahead Reasoning lifts the peak\nspeedup of SD both theoretically and empirically. Across GSM8K, AIME, and other\nbenchmarks, Lookahead Reasoning improves the speedup of SD from 1.4x to 2.1x\nwhile preserving answer quality, and its speedup scales better with additional\nGPU throughput. Our code is available at\nhttps://github.com/hao-ai-lab/LookaheadReasoning",
+  "hf_url": "https://huggingface.co/papers/2506.19830",
+  "arxiv_url": "https://arxiv.org/abs/2506.19830",
+  "published_at": "2025-06-24T17:48:10.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/hao-ai-lab/LookaheadReasoning",
+  "org": null,
+  "tags": [
+    "Lookahead Reasoning",
+    "speculative decoding",
+    "step-level parallelism",
+    "token-level speculative decoding",
+    "draft model",
+    "target model",
+    "verifier",
+    "GSM8K",
+    "AIME"
+  ],
+  "authors": [
+    "Yichao Fu",
+    "Rui Ge",
+    "Zelei Shao",
+    "Zhijie Deng",
+    "Hao Zhang"
+  ]
+}

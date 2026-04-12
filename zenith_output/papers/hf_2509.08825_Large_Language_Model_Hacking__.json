@@ -1,0 +1,40 @@
+{
+  "id": "2509.08825",
+  "title": "Large Language Model Hacking: Quantifying the Hidden Risks of Using LLMs\n  for Text Annotation",
+  "abstract": "Large language models (LLMs) are rapidly transforming social science research\nby enabling the automation of labor-intensive tasks like data annotation and\ntext analysis. However, LLM outputs vary significantly depending on the\nimplementation choices made by researchers (e.g., model selection, prompting\nstrategy, or temperature settings). Such variation can introduce systematic\nbiases and random errors, which propagate to downstream analyses and cause Type\nI, Type II, Type S, or Type M errors. We call this LLM hacking.\n  We quantify the risk of LLM hacking by replicating 37 data annotation tasks\nfrom 21 published social science research studies with 18 different models.\nAnalyzing 13 million LLM labels, we test 2,361 realistic hypotheses to measure\nhow plausible researcher choices affect statistical conclusions. We find\nincorrect conclusions based on LLM-annotated data in approximately one in three\nhypotheses for state-of-the-art models, and in half the hypotheses for small\nlanguage models. While our findings show that higher task performance and\nbetter general model capabilities reduce LLM hacking risk, even highly accurate\nmodels do not completely eliminate it. The risk of LLM hacking decreases as\neffect sizes increase, indicating the need for more rigorous verification of\nfindings near significance thresholds. Our extensive analysis of LLM hacking\nmitigation techniques emphasizes the importance of human annotations in\nreducing false positive findings and improving model selection. Surprisingly,\ncommon regression estimator correction techniques are largely ineffective in\nreducing LLM hacking risk, as they heavily trade off Type I vs. Type II errors.\n  Beyond accidental errors, we find that intentional LLM hacking is\nunacceptably simple. With few LLMs and just a handful of prompt paraphrases,\nanything can be presented as statistically significant.",
+  "hf_url": "https://huggingface.co/papers/2509.08825",
+  "arxiv_url": "https://arxiv.org/abs/2509.08825",
+  "published_at": "2025-09-10T17:58:53.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "data annotation",
+    "text analysis",
+    "model selection",
+    "prompting strategy",
+    "temperature settings",
+    "systematic biases",
+    "random errors",
+    "Type I errors",
+    "Type II errors",
+    "Type S errors",
+    "Type M errors",
+    "LLM hacking",
+    "statistical conclusions",
+    "effect sizes",
+    "human annotations",
+    "regression estimator correction"
+  ],
+  "authors": [
+    "Joachim Baumann",
+    "Paul R\u00f6ttger",
+    "Aleksandra Urman",
+    "Albert Wendsj\u00f6",
+    "Flor Miriam Plaza-del-Arco",
+    "Johannes B. Gruber",
+    "Dirk Hovy"
+  ]
+}

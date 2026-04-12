@@ -1,0 +1,37 @@
+{
+  "id": "2506.03930",
+  "title": "VisCoder: Fine-Tuning LLMs for Executable Python Visualization Code\n  Generation",
+  "abstract": "Large language models (LLMs) often struggle with visualization tasks like\nplotting diagrams, charts, where success depends on both code correctness and\nvisual semantics. Existing instruction-tuning datasets lack execution-grounded\nsupervision and offer limited support for iterative code correction, resulting\nin fragile and unreliable plot generation. We present VisCode-200K, a\nlarge-scale instruction tuning dataset for Python-based visualization and\nself-correction. It contains over 200K examples from two sources: (1) validated\nplotting code from open-source repositories, paired with natural language\ninstructions and rendered plots; and (2) 45K multi-turn correction dialogues\nfrom Code-Feedback, enabling models to revise faulty code using runtime\nfeedback. We fine-tune Qwen2.5-Coder-Instruct on VisCode-200K to create\nVisCoder, and evaluate it on PandasPlotBench. VisCoder significantly\noutperforms strong open-source baselines and approaches the performance of\nproprietary models like GPT-4o-mini. We further adopt a self-debug evaluation\nprotocol to assess iterative repair, demonstrating the benefits of\nfeedback-driven learning for executable, visually accurate code generation.",
+  "hf_url": "https://huggingface.co/papers/2506.03930",
+  "arxiv_url": "https://arxiv.org/abs/2506.03930",
+  "published_at": "2025-06-04T13:24:44.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/TIGER-AI-Lab/VisCoder",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "visualization tasks",
+    "plot generation",
+    "execution-grounded supervision",
+    "iterative code correction",
+    "VisCode-200K",
+    "Python-based visualization",
+    "validated plotting code",
+    "natural language instructions",
+    "rendered plots",
+    "correction dialogues",
+    "Qwen2.5-Coder-Instruct",
+    "VisCoder",
+    "PandasPlotBench",
+    "self-debug evaluation",
+    "feedback-driven learning"
+  ],
+  "authors": [
+    "Yuansheng Ni",
+    "Ping Nie",
+    "Kai Zou",
+    "Xiang Yue",
+    "Wenhu Chen"
+  ]
+}

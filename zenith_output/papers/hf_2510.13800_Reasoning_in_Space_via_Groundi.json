@@ -1,0 +1,35 @@
+{
+  "id": "2510.13800",
+  "title": "Reasoning in Space via Grounding in the World",
+  "abstract": "In this paper, we claim that 3D visual grounding is the cornerstone of\nspatial reasoning and introduce the Grounded-Spatial Reasoner (GS-Reasoner) to\nexplore the effective spatial representations that bridge the gap between them.\nExisting 3D LLMs suffer from the absence of a unified 3D representation capable\nof jointly capturing semantic and geometric information. This deficiency is\nmanifested either in poor performance on grounding or in an excessive reliance\non external modules, ultimately hindering the seamless integration of grounding\nand spatial reasoning. To address this, we propose a simple yet effective\ndual-path pooling mechanism that tightly aligns geometric features with both\nsemantic and positional cues, constructing a unified image patch-based 3D\nrepresentation that encapsulates all essential information without increasing\nthe number of input tokens. Leveraging this holistic representation,\nGS-Reasoner is the first 3D LLM that achieves autoregressive grounding entirely\nwithout external modules while delivering performance comparable to\nstate-of-the-art models, establishing a unified and self-contained framework\nfor 3D spatial reasoning. To further bridge grounding and spatial reasoning, we\nintroduce the Grounded Chain-of-Thought (GCoT) dataset. This dataset is\nmeticulously curated to include both 3D bounding box annotations for objects\nreferenced in reasoning questions and step-by-step reasoning paths that\nintegrate grounding as a core component of the problem-solving process.\nExtensive experiments demonstrate that GS-Reasoner achieves impressive results\non 3D visual grounding, which in turn significantly enhances its spatial\nreasoning capabilities, leading to state-of-the-art performance.",
+  "hf_url": "https://huggingface.co/papers/2510.13800",
+  "arxiv_url": "https://arxiv.org/abs/2510.13800",
+  "published_at": "2025-10-15T17:58:08.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/WU-CVGL/GS-Reasoner",
+  "org": null,
+  "tags": [
+    "3D visual grounding",
+    "spatial reasoning",
+    "Grounded-Spatial Reasoner (GS-Reasoner)",
+    "3D LLMs",
+    "unified 3D representation",
+    "dual-path pooling mechanism",
+    "geometric features",
+    "semantic cues",
+    "positional cues",
+    "image patch-based representation",
+    "autoregressive grounding",
+    "Grounded Chain-of-Thought (GCoT) dataset",
+    "3D bounding box annotations",
+    "step-by-step reasoning paths"
+  ],
+  "authors": [
+    "Yiming Chen",
+    "Zekun Qi",
+    "Wenyao Zhang",
+    "Xin Jin",
+    "Li Zhang",
+    "Peidong Liu"
+  ]
+}

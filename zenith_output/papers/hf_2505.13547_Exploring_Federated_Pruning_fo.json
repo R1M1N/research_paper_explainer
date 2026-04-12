@@ -1,0 +1,30 @@
+{
+  "id": "2505.13547",
+  "title": "Exploring Federated Pruning for Large Language Models",
+  "abstract": "LLM pruning has emerged as a promising technology for compressing LLMs,\nenabling their deployment on resource-limited devices. However, current\nmethodologies typically require access to public calibration samples, which can\nbe challenging to obtain in privacy-sensitive domains. To address this issue,\nwe introduce FedPrLLM, a comprehensive federated pruning framework designed for\nthe privacy-preserving compression of LLMs. In FedPrLLM, each client only needs\nto calculate a pruning mask matrix based on its local calibration data and\nshare it with the server to prune the global model. This approach allows for\ncollaborative pruning of the global model with the knowledge of each client\nwhile maintaining local data privacy. Additionally, we conduct extensive\nexperiments to explore various possibilities within the FedPrLLM framework,\nincluding different comparison groups, pruning strategies, and the decision to\nscale weights. Our extensive evaluation reveals that one-shot pruning with\nlayer comparison and no weight scaling is the optimal choice within the\nFedPrLLM framework. We hope our work will help guide future efforts in pruning\nLLMs in privacy-sensitive fields. Our code is available at\nhttps://github.com/Pengxin-Guo/FedPrLLM.",
+  "hf_url": "https://huggingface.co/papers/2505.13547",
+  "arxiv_url": "https://arxiv.org/abs/2505.13547",
+  "published_at": "2025-05-19T03:41:54.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/Pengxin-Guo/FedPrLLM",
+  "org": null,
+  "tags": [
+    "FedPrLLM",
+    "federated pruning",
+    "privacy-preserving compression",
+    "LLMs",
+    "calibration data",
+    "pruning mask matrix",
+    "layer comparison",
+    "weight scaling"
+  ],
+  "authors": [
+    "Pengxin Guo",
+    "Yinong Wang",
+    "Wei Li",
+    "Mengting Liu",
+    "Ming Li",
+    "Jinkai Zheng",
+    "Liangqiong Qu"
+  ]
+}

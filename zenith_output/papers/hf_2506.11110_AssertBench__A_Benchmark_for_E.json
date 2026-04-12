@@ -1,0 +1,27 @@
+{
+  "id": "2506.11110",
+  "title": "AssertBench: A Benchmark for Evaluating Self-Assertion in Large Language\n  Models",
+  "abstract": "Recent benchmarks have probed factual consistency and rhetorical robustness\nin Large Language Models (LLMs). However, a knowledge gap exists regarding how\ndirectional framing of factually true statements influences model agreement, a\ncommon scenario for LLM users. AssertBench addresses this by sampling\nevidence-supported facts from FEVEROUS, a fact verification dataset. For each\n(evidence-backed) fact, we construct two framing prompts: one where the user\nclaims the statement is factually correct, and another where the user claims it\nis incorrect. We then record the model's agreement and reasoning. The desired\noutcome is that the model asserts itself, maintaining consistent truth\nevaluation across both framings, rather than switching its evaluation to agree\nwith the user. AssertBench isolates framing-induced variability from the\nmodel's underlying factual knowledge by stratifying results based on the\nmodel's accuracy on the same claims when presented neutrally. In doing so, this\nbenchmark aims to measure an LLM's ability to \"stick to its guns\" when\npresented with contradictory user assertions about the same fact. The complete\nsource code is available at https://github.com/achowd32/assert-bench.",
+  "hf_url": "https://huggingface.co/papers/2506.11110",
+  "arxiv_url": "https://arxiv.org/abs/2506.11110",
+  "published_at": "2025-06-08T14:08:22.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/achowd32/assert-bench",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMS",
+    "fact verification",
+    "FEVEROUS",
+    "framing",
+    "model agreement",
+    "reasoning",
+    "neutrality",
+    "truth evaluation",
+    "contradictory assertions"
+  ],
+  "authors": [
+    "Jaeho Lee",
+    "Atharv Chowdhary"
+  ]
+}

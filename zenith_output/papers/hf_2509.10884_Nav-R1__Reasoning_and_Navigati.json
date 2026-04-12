@@ -1,0 +1,28 @@
+{
+  "id": "2509.10884",
+  "title": "Nav-R1: Reasoning and Navigation in Embodied Scenes",
+  "abstract": "Embodied navigation requires agents to integrate perception, reasoning, and\naction for robust interaction in complex 3D environments. Existing approaches\noften suffer from incoherent and unstable reasoning traces that hinder\ngeneralization across diverse environments, and difficulty balancing\nlong-horizon semantic reasoning with low-latency control for real-time\nnavigation. To address these challenges, we propose Nav-R1, an embodied\nfoundation model that unifies reasoning in embodied environments. We first\nconstruct Nav-CoT-110K, a large-scale dataset of step-by-step Chains-of-Thought\n(CoT) for embodied tasks, which enables cold-start initialization with\nstructured reasoning. Building on this foundation, we design a GRPO-based\nreinforcement learning framework with three complementary rewards: format,\nunderstanding, and navigation, to improve structural adherence, semantic\ngrounding, and path fidelity. Furthermore, we introduce a Fast-in-Slow\nreasoning paradigm, decoupling deliberate semantic reasoning from low-latency\nreactive control for efficient yet coherent navigation. Extensive evaluations\non embodied AI benchmarks demonstrate that Nav-R1 consistently outperforms\nstrong baselines, with over 8% average improvement in reasoning and navigation\nperformance. Real-world deployment on a mobile robot further validates its\nrobustness under limited onboard resources. Code:\nhttps://github.com/AIGeeksGroup/Nav-R1. Website:\nhttps://aigeeksgroup.github.io/Nav-R1.",
+  "hf_url": "https://huggingface.co/papers/2509.10884",
+  "arxiv_url": "https://arxiv.org/abs/2509.10884",
+  "published_at": "2025-09-13T16:31:03.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/AIGeeksGroup/Nav-R1",
+  "org": "PekingUniversity",
+  "tags": [
+    "Embodied navigation",
+    "Chains-of-Thought (CoT)",
+    "GRPO-based reinforcement learning",
+    "Fast-in-Slow reasoning",
+    "structural adherence",
+    "semantic grounding",
+    "path fidelity",
+    "embodied AI benchmarks",
+    "mobile robot deployment"
+  ],
+  "authors": [
+    "Qingxiang Liu",
+    "Ting Huang",
+    "Zeyu Zhang",
+    "Hao Tang"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2504.00294",
+  "title": "Inference-Time Scaling for Complex Tasks: Where We Stand and What Lies\n  Ahead",
+  "abstract": "Inference-time scaling can enhance the reasoning capabilities of large\nlanguage models (LLMs) on complex problems that benefit from step-by-step\nproblem solving. Although lengthening generated scratchpads has proven\neffective for mathematical tasks, the broader impact of this approach on other\ntasks remains less clear. In this work, we investigate the benefits and\nlimitations of scaling methods across nine state-of-the-art models and eight\nchallenging tasks, including math and STEM reasoning, calendar planning,\nNP-hard problems, navigation, and spatial reasoning. We compare conventional\nmodels (e.g., GPT-4o) with models fine-tuned for inference-time scaling (e.g.,\no1) through evaluation protocols that involve repeated model calls, either\nindependently or sequentially with feedback. These evaluations approximate\nlower and upper performance bounds and potential for future performance\nimprovements for each model, whether through enhanced training or multi-model\ninference systems. Our extensive empirical analysis reveals that the advantages\nof inference-time scaling vary across tasks and diminish as problem complexity\nincreases. In addition, simply using more tokens does not necessarily translate\nto higher accuracy in these challenging regimes. Results from multiple\nindependent runs with conventional models using perfect verifiers show that,\nfor some tasks, these models can achieve performance close to the average\nperformance of today's most advanced reasoning models. However, for other\ntasks, a significant performance gap remains, even in very high scaling\nregimes. Encouragingly, all models demonstrate significant gains when inference\nis further scaled with perfect verifiers or strong feedback, suggesting ample\npotential for future improvements.",
+  "hf_url": "https://huggingface.co/papers/2504.00294",
+  "arxiv_url": "https://arxiv.org/abs/2504.00294",
+  "published_at": "2025-03-31T23:40:28.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/microsoft/eureka-ml-insights",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "inference-time scaling",
+    "scratchpads",
+    "mathematical tasks",
+    "STEM reasoning",
+    "calendar planning",
+    "NP-hard problems",
+    "navigation",
+    "spatial reasoning",
+    "GPT-4o",
+    "perfect verifiers",
+    "feedback",
+    "multi-model inference systems"
+  ],
+  "authors": [
+    "Vidhisha Balachandran",
+    "Jingya Chen",
+    "Lingjiao Chen",
+    "Shivam Garg",
+    "Neel Joshi",
+    "Yash Lara",
+    "John Langford",
+    "Besmira Nushi",
+    "Vibhav Vineet",
+    "Yue Wu",
+    "Safoora Yousefi"
+  ]
+}

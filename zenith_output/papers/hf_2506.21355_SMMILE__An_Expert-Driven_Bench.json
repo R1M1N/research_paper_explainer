@@ -1,0 +1,37 @@
+{
+  "id": "2506.21355",
+  "title": "SMMILE: An Expert-Driven Benchmark for Multimodal Medical In-Context\n  Learning",
+  "abstract": "Multimodal in-context learning (ICL) remains underexplored despite\nsignificant potential for domains such as medicine. Clinicians routinely\nencounter diverse, specialized tasks requiring adaptation from limited\nexamples, such as drawing insights from a few relevant prior cases or\nconsidering a constrained set of differential diagnoses. While multimodal large\nlanguage models (MLLMs) have shown advances in medical visual question\nanswering (VQA), their ability to learn multimodal tasks from context is\nlargely unknown. We introduce SMMILE, the first expert-driven multimodal ICL\nbenchmark for medical tasks. Eleven medical experts curated problems, each\nincluding a multimodal query and multimodal in-context examples as task\ndemonstrations. SMMILE encompasses 111 problems (517 question-image-answer\ntriplets) covering 6 medical specialties and 13 imaging modalities. We further\nintroduce SMMILE++, an augmented variant with 1038 permuted problems. A\ncomprehensive evaluation of 15 MLLMs demonstrates that most models exhibit\nmoderate to poor multimodal ICL ability in medical tasks. In open-ended\nevaluations, ICL contributes only 8% average improvement over zero-shot on\nSMMILE and 9.4% on SMMILE++. We observe a susceptibility for irrelevant\nin-context examples: even a single noisy or irrelevant example can degrade\nperformance by up to 9.5%. Moreover, example ordering exhibits a recency bias,\ni.e., placing the most relevant example last can lead to substantial\nperformance improvements by up to 71%. Our findings highlight critical\nlimitations and biases in current MLLMs when learning multimodal medical tasks\nfrom context.",
+  "hf_url": "https://huggingface.co/papers/2506.21355",
+  "arxiv_url": "https://arxiv.org/abs/2506.21355",
+  "published_at": "2025-06-26T15:08:18.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/eth-medical-ai-lab/smmile",
+  "org": null,
+  "tags": [
+    "multimodal in-context learning",
+    "MLLMs",
+    "medical visual question answering",
+    "in-context examples",
+    "multimodal benchmark",
+    "medical specialties",
+    "imaging modalities",
+    "expert-driven",
+    "recency bias",
+    "zero-shot learning"
+  ],
+  "authors": [
+    "Melanie Rieff",
+    "Maya Varma",
+    "Ossian Rabow",
+    "Subathra Adithan",
+    "Julie Kim",
+    "Ken Chang",
+    "Hannah Lee",
+    "Nidhi Rohatgi",
+    "Christian Bluethgen",
+    "Mohamed S. Muneer",
+    "Jean-Benoit Delbrouck",
+    "Michael Moor"
+  ]
+}

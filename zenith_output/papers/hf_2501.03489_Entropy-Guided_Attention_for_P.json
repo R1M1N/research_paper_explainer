@@ -1,0 +1,29 @@
+{
+  "id": "2501.03489",
+  "title": "Entropy-Guided Attention for Private LLMs",
+  "abstract": "The pervasiveness of proprietary language models has raised critical privacy\nconcerns, necessitating advancements in private inference (PI), where\ncomputations are performed directly on encrypted data without revealing users'\nsensitive information. While PI offers a promising solution, its practical\ndeployment is hindered by substantial communication and latency overheads,\nprimarily stemming from nonlinear operations. To address this, we introduce an\ninformation-theoretic framework to characterize the role of nonlinearities in\ndecoder-only language models, laying a principled foundation for optimizing\ntransformer-architectures tailored to the demands of PI.\n  By leveraging Shannon's entropy as a quantitative measure, we uncover the\npreviously unexplored dual significance of nonlinearities: beyond ensuring\ntraining stability, they are crucial for maintaining attention head diversity.\nSpecifically, we find that their removal triggers two critical failure modes:\n{\\em entropy collapse} in deeper layers that destabilizes training, and {\\em\nentropic overload} in earlier layers that leads to under-utilization of\nMulti-Head Attention's (MHA) representational capacity.\n  We propose an entropy-guided attention mechanism paired with a novel entropy\nregularization technique to mitigate entropic overload. Additionally, we\nexplore PI-friendly alternatives to layer normalization for preventing entropy\ncollapse and stabilizing the training of LLMs with reduced-nonlinearities. Our\nstudy bridges the gap between information theory and architectural design,\nestablishing entropy dynamics as a principled guide for developing efficient PI\narchitectures. The code and implementation are available at\nhttps://github.com/Nandan91/entropy-guided-attention-llm{entropy-guided-llm}.",
+  "hf_url": "https://huggingface.co/papers/2501.03489",
+  "arxiv_url": "https://arxiv.org/abs/2501.03489",
+  "published_at": "2025-01-07T03:17:47.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/nandan91/entropy-guided-attention-llm",
+  "org": null,
+  "tags": [
+    "private inference",
+    "nonlinear operations",
+    "information-theoretic framework",
+    "Shannon's entropy",
+    "entropy collapse",
+    "entropic overload",
+    "entropy-guided attention mechanism",
+    "entropy regularization",
+    "Multi-Head Attention",
+    "layer normalization",
+    "LLMs",
+    "private architectures"
+  ],
+  "authors": [
+    "Nandan Kumar Jha",
+    "Brandon Reagen"
+  ]
+}

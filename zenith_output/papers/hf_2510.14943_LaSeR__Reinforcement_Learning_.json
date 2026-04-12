@@ -1,0 +1,33 @@
+{
+  "id": "2510.14943",
+  "title": "LaSeR: Reinforcement Learning with Last-Token Self-Rewarding",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) has recently emerged as\na core paradigm for enhancing the reasoning capabilities of Large Language\nModels (LLMs). To address the lack of verification signals at test time, prior\nstudies incorporate the training of model's self-verification capability into\nthe standard RLVR process, thereby unifying reasoning and verification\ncapabilities within a single LLM. However, previous practice requires the LLM\nto sequentially generate solutions and self-verifications using two separate\nprompt templates, which significantly reduces efficiency. In this work, we\ntheoretically reveal that the closed-form solution to the RL objective of\nself-verification can be reduced to a remarkably simple form: the true\nreasoning reward of a solution is equal to its last-token self-rewarding score,\nwhich is computed as the difference between the policy model's next-token\nlog-probability assigned to any pre-specified token at the solution's last\ntoken and a pre-calculated constant, scaled by the KL coefficient. Based on\nthis insight, we propose LaSeR (Reinforcement Learning with Last-Token\nSelf-Rewarding), an algorithm that simply augments the original RLVR loss with\na MSE loss that aligns the last-token self-rewarding scores with verifier-based\nreasoning rewards, jointly optimizing the reasoning and self-rewarding\ncapabilities of LLMs. The optimized self-rewarding scores can be utilized in\nboth training and testing to enhance model performance. Notably, our algorithm\nderives these scores from the predicted next-token probability distribution of\nthe last token immediately after generation, incurring only the minimal extra\ncost of one additional token inference. Experiments show that our method not\nonly improves the model's reasoning performance but also equips it with\nremarkable self-rewarding capability, thereby boosting its inference-time\nscaling performance.",
+  "hf_url": "https://huggingface.co/papers/2510.14943",
+  "arxiv_url": "https://arxiv.org/abs/2510.14943",
+  "published_at": "2025-10-16T17:55:11.000Z",
+  "upvotes": 40,
+  "github_url": "https://github.com/RUCBM/LaSeR",
+  "org": "Tencent-Hunyuan",
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "Large Language Models",
+    "self-verification",
+    "RLVR",
+    "last-token self-rewarding",
+    "policy model",
+    "next-token log-probability",
+    "KL coefficient",
+    "MSE loss",
+    "reasoning performance",
+    "inference-time scaling"
+  ],
+  "authors": [
+    "Wenkai Yang",
+    "Weijie Liu",
+    "Ruobing Xie",
+    "Yiju Guo",
+    "Lulu Wu",
+    "Saiyong Yang",
+    "Yankai Lin"
+  ]
+}

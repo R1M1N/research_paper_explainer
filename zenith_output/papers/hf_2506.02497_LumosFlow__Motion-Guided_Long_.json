@@ -1,0 +1,35 @@
+{
+  "id": "2506.02497",
+  "title": "LumosFlow: Motion-Guided Long Video Generation",
+  "abstract": "Long video generation has gained increasing attention due to its widespread\napplications in fields such as entertainment and simulation. Despite advances,\nsynthesizing temporally coherent and visually compelling long sequences remains\na formidable challenge. Conventional approaches often synthesize long videos by\nsequentially generating and concatenating short clips, or generating key frames\nand then interpolate the intermediate frames in a hierarchical manner. However,\nboth of them still remain significant challenges, leading to issues such as\ntemporal repetition or unnatural transitions. In this paper, we revisit the\nhierarchical long video generation pipeline and introduce LumosFlow, a\nframework introduce motion guidance explicitly. Specifically, we first employ\nthe Large Motion Text-to-Video Diffusion Model (LMTV-DM) to generate key frames\nwith larger motion intervals, thereby ensuring content diversity in the\ngenerated long videos. Given the complexity of interpolating contextual\ntransitions between key frames, we further decompose the intermediate frame\ninterpolation into motion generation and post-hoc refinement. For each pair of\nkey frames, the Latent Optical Flow Diffusion Model (LOF-DM) synthesizes\ncomplex and large-motion optical flows, while MotionControlNet subsequently\nrefines the warped results to enhance quality and guide intermediate frame\ngeneration. Compared with traditional video frame interpolation, we achieve 15x\ninterpolation, ensuring reasonable and continuous motion between adjacent\nframes. Experiments show that our method can generate long videos with\nconsistent motion and appearance. Code and models will be made publicly\navailable upon acceptance. Our project page:\nhttps://jiahaochen1.github.io/LumosFlow/",
+  "hf_url": "https://huggingface.co/papers/2506.02497",
+  "arxiv_url": "https://arxiv.org/abs/2506.02497",
+  "published_at": "2025-06-03T06:25:00.000Z",
+  "upvotes": 17,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Motion Text-to-Video Diffusion Model",
+    "LMTV-DM",
+    "Latent Optical Flow Diffusion Model",
+    "LOF-DM",
+    "MotionControlNet",
+    "optical flows",
+    "frame interpolation",
+    "key frames",
+    "long video generation",
+    "motion guidance",
+    "synthetic long videos"
+  ],
+  "authors": [
+    "Jiahao Chen",
+    "Hangjie Yuan",
+    "Yichen Qian",
+    "Jingyun Liang",
+    "Jiazheng Xing",
+    "Pengwei Liu",
+    "Weihua Chen",
+    "Fan Wang",
+    "Bing Su"
+  ]
+}

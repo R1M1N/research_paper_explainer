@@ -1,0 +1,30 @@
+{
+  "id": "2601.11004",
+  "title": "NAACL: Noise-AwAre Verbal Confidence Calibration for LLMs in RAG Systems",
+  "abstract": "Accurately assessing model confidence is essential for deploying large language models (LLMs) in mission-critical factual domains. While retrieval-augmented generation (RAG) is widely adopted to improve grounding, confidence calibration in RAG settings remains poorly understood. We conduct a systematic study across four benchmarks, revealing that LLMs exhibit poor calibration performance due to noisy retrieved contexts. Specifically, contradictory or irrelevant evidence tends to inflate the model's false certainty, leading to severe overconfidence. To address this, we propose NAACL Rules (Noise-AwAre Confidence CaLibration Rules) to provide a principled foundation for resolving overconfidence under noise. We further design NAACL, a noise-aware calibration framework that synthesizes supervision from about 2K HotpotQA examples guided by these rules. By performing supervised fine-tuning (SFT) with this data, NAACL equips models with intrinsic noise awareness without relying on stronger teacher models. Empirical results show that NAACL yields substantial gains, improving ECE scores by 10.9% in-domain and 8.0% out-of-domain. By bridging the gap between retrieval noise and verbal calibration, NAACL paves the way for both accurate and epistemically reliable LLMs.",
+  "hf_url": "https://huggingface.co/papers/2601.11004",
+  "arxiv_url": "https://arxiv.org/abs/2601.11004",
+  "published_at": "2026-01-16T05:38:25.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/HKUST-KnowComp/NAACL",
+  "org": null,
+  "tags": [
+    "retrieval-augmented generation",
+    "confidence calibration",
+    "noise-aware calibration",
+    "supervised fine-tuning",
+    "ECE scores"
+  ],
+  "authors": [
+    "Jiayu Liu",
+    "Rui Wang",
+    "Qing Zong",
+    "Qingcheng Zeng",
+    "Tianshi Zheng",
+    "Haochen Shi",
+    "Dadi Guo",
+    "Baixuan Xu",
+    "Chunyang Li",
+    "Yangqiu Song"
+  ]
+}

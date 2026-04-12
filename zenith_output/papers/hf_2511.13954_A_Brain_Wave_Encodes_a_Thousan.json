@@ -1,0 +1,32 @@
+{
+  "id": "2511.13954",
+  "title": "A Brain Wave Encodes a Thousand Tokens: Modeling Inter-Cortical Neural Interactions for Effective EEG-based Emotion Recognition",
+  "abstract": "Human emotions are difficult to convey through words and are often abstracted in the process; however, electroencephalogram (EEG) signals can offer a more direct lens into emotional brain activity. Recent studies show that deep learning models can process these signals to perform emotion recognition with high accuracy. However, many existing approaches overlook the dynamic interplay between distinct brain regions, which can be crucial to understanding how emotions unfold and evolve over time, potentially aiding in more accurate emotion recognition. To address this, we propose RBTransformer, a Transformer-based neural network architecture that models inter-cortical neural dynamics of the brain in latent space to better capture structured neural interactions for effective EEG-based emotion recognition. First, the EEG signals are converted into Band Differential Entropy (BDE) tokens, which are then passed through Electrode Identity embeddings to retain spatial provenance. These tokens are processed through successive inter-cortical multi-head attention blocks that construct an electrode x electrode attention matrix, allowing the model to learn the inter-cortical neural dependencies. The resulting features are then passed through a classification head to obtain the final prediction. We conducted extensive experiments, specifically under subject-dependent settings, on the SEED, DEAP, and DREAMER datasets, over all three dimensions, Valence, Arousal, and Dominance (for DEAP and DREAMER), under both binary and multi-class classification settings. The results demonstrate that the proposed RBTransformer outperforms all previous state-of-the-art methods across all three datasets, over all three dimensions under both classification settings. The source code is available at: https://github.com/nnilayy/RBTransformer.",
+  "hf_url": "https://huggingface.co/papers/2511.13954",
+  "arxiv_url": "https://arxiv.org/abs/2511.13954",
+  "published_at": "2025-11-17T22:27:12.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/nnilayy/rbtransformer",
+  "org": null,
+  "tags": [
+    "RBTransformer",
+    "Transformer-based neural network",
+    "inter-cortical neural dynamics",
+    "latent space",
+    "Band Differential Entropy (BDE) tokens",
+    "Electrode Identity embeddings",
+    "inter-cortical multi-head attention blocks",
+    "classification head",
+    "SEED dataset",
+    "DEAP dataset",
+    "DREAMER dataset",
+    "Valence",
+    "Arousal",
+    "Dominance"
+  ],
+  "authors": [
+    "Nilay Kumar",
+    "Priyansh Bhandari",
+    "G. Maragatham"
+  ]
+}

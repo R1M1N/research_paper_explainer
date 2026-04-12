@@ -1,0 +1,30 @@
+{
+  "id": "2512.05439",
+  "title": "BEAVER: An Efficient Deterministic LLM Verifier",
+  "abstract": "As large language models (LLMs) transition from research prototypes to production systems, practitioners often need reliable methods to verify that model outputs satisfy required constraints. While sampling-based estimates provide an intuition of model behavior, they offer no sound guarantees. We present BEAVER, the first practical framework for computing deterministic, sound probability bounds on LLM constraint satisfaction. Given any prefix-closed semantic constraint, BEAVER systematically explores the generation space using novel token trie and frontier data structures, maintaining provably sound bounds at every iteration. We formalize the verification problem, prove soundness of our approach, and evaluate BEAVER on correctness verification, privacy verification and secure code generation tasks across multiple state of the art LLMs. BEAVER achieves 6 to 8 times tighter probability bounds and identifies 3 to 4 times more high risk instances compared to baseline methods under identical computational budgets, enabling precise characterization and risk assessment that loose bounds or empirical evaluation cannot provide.",
+  "hf_url": "https://huggingface.co/papers/2512.05439",
+  "arxiv_url": "https://arxiv.org/abs/2512.05439",
+  "published_at": "2025-12-05T05:34:06.000Z",
+  "upvotes": 36,
+  "github_url": null,
+  "org": "UIUC-CS",
+  "tags": [
+    "large language models",
+    "LLMs",
+    "BEAVER",
+    "prefix-closed semantic constraint",
+    "token trie",
+    "frontier data structures",
+    "sound probability bounds",
+    "correctness verification",
+    "privacy verification",
+    "secure code generation",
+    "high-risk instances"
+  ],
+  "authors": [
+    "Tarun Suresh",
+    "Nalin Wadhwa",
+    "Debangshu Banerjee",
+    "Gagandeep Singh"
+  ]
+}

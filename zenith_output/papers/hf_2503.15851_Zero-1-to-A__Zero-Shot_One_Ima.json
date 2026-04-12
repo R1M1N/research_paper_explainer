@@ -1,0 +1,26 @@
+{
+  "id": "2503.15851",
+  "title": "Zero-1-to-A: Zero-Shot One Image to Animatable Head Avatars Using Video\n  Diffusion",
+  "abstract": "Animatable head avatar generation typically requires extensive data for\ntraining. To reduce the data requirements, a natural solution is to leverage\nexisting data-free static avatar generation methods, such as pre-trained\ndiffusion models with score distillation sampling (SDS), which align avatars\nwith pseudo ground-truth outputs from the diffusion model. However, directly\ndistilling 4D avatars from video diffusion often leads to over-smooth results\ndue to spatial and temporal inconsistencies in the generated video. To address\nthis issue, we propose Zero-1-to-A, a robust method that synthesizes a spatial\nand temporal consistency dataset for 4D avatar reconstruction using the video\ndiffusion model. Specifically, Zero-1-to-A iteratively constructs video\ndatasets and optimizes animatable avatars in a progressive manner, ensuring\nthat avatar quality increases smoothly and consistently throughout the learning\nprocess. This progressive learning involves two stages: (1) Spatial Consistency\nLearning fixes expressions and learns from front-to-side views, and (2)\nTemporal Consistency Learning fixes views and learns from relaxed to\nexaggerated expressions, generating 4D avatars in a simple-to-complex manner.\nExtensive experiments demonstrate that Zero-1-to-A improves fidelity, animation\nquality, and rendering speed compared to existing diffusion-based methods,\nproviding a solution for lifelike avatar creation. Code is publicly available\nat: https://github.com/ZhenglinZhou/Zero-1-to-A.",
+  "hf_url": "https://huggingface.co/papers/2503.15851",
+  "arxiv_url": "https://arxiv.org/abs/2503.15851",
+  "published_at": "2025-03-20T05:07:46.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/ZhenglinZhou/Zero-1-to-A",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "score distillation sampling",
+    "video diffusion",
+    "spatial consistency",
+    "temporal consistency",
+    "animatable avatars",
+    "progressive learning"
+  ],
+  "authors": [
+    "Zhou Zhenglin",
+    "Ma Fan",
+    "Fan Hehe",
+    "Chua Tat-Seng"
+  ]
+}

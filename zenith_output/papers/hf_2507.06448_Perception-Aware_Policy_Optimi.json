@@ -1,0 +1,35 @@
+{
+  "id": "2507.06448",
+  "title": "Perception-Aware Policy Optimization for Multimodal Reasoning",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) has proven to be a\nhighly effective strategy for endowing Large Language Models (LLMs) with robust\nmulti-step reasoning abilities. However, its design and optimizations remain\ntailored to purely textual domains, resulting in suboptimal performance when\napplied to multimodal reasoning tasks. In particular, we observe that a major\nsource of error in current multimodal reasoning lies in the perception of\nvisual inputs. To address this bottleneck, we propose Perception-Aware Policy\nOptimization (PAPO), a simple yet effective extension of GRPO that encourages\nthe model to learn to perceive while learning to reason, entirely from internal\nsupervision signals. Notably, PAPO does not rely on additional data curation,\nexternal reward models, or proprietary models. Specifically, we introduce the\nImplicit Perception Loss in the form of a KL divergence term to the GRPO\nobjective, which, despite its simplicity, yields significant overall\nimprovements (4.4%) on diverse multimodal benchmarks. The improvements are more\npronounced, approaching 8.0%, on tasks with high vision dependency. We also\nobserve a substantial reduction (30.5%) in perception errors, indicating\nimproved perceptual capabilities with PAPO. We conduct comprehensive analysis\nof PAPO and identify a unique loss hacking issue, which we rigorously analyze\nand mitigate through a Double Entropy Loss. Overall, our work introduces a\ndeeper integration of perception-aware supervision into RLVR learning\nobjectives and lays the groundwork for a new RL framework that encourages\nvisually grounded reasoning. Project page: https://mikewangwzhl.github.io/PAPO.",
+  "hf_url": "https://huggingface.co/papers/2507.06448",
+  "arxiv_url": "https://arxiv.org/abs/2507.06448",
+  "published_at": "2025-07-08T23:22:34.000Z",
+  "upvotes": 48,
+  "github_url": "https://github.com/MikeWangWZHL/PAPO",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "Large Language Models",
+    "multimodal reasoning",
+    "Perception-Aware Policy Optimization",
+    "GRPO",
+    "Implicit Perception Loss",
+    "KL divergence",
+    "Double Entropy Loss",
+    "visually grounded reasoning"
+  ],
+  "authors": [
+    "Zhenhailong Wang",
+    "Xuehang Guo",
+    "Sofia Stoica",
+    "Haiyang Xu",
+    "Hongru Wang",
+    "Hyeonjeong Ha",
+    "Xiusi Chen",
+    "Yangyi Chen",
+    "Ming Yan",
+    "Fei Huang",
+    "Heng Ji"
+  ]
+}

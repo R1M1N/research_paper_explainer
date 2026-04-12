@@ -1,0 +1,30 @@
+{
+  "id": "2503.07572",
+  "title": "Optimizing Test-Time Compute via Meta Reinforcement Fine-Tuning",
+  "abstract": "Training models to effectively use test-time compute is crucial for improving\nthe reasoning performance of LLMs. Current methods mostly do so via fine-tuning\non search traces or running RL with 0/1 outcome reward, but do these approaches\nefficiently utilize test-time compute? Would these approaches continue to scale\nas the budget improves? In this paper, we try to answer these questions. We\nformalize the problem of optimizing test-time compute as a meta-reinforcement\nlearning (RL) problem, which provides a principled perspective on spending\ntest-time compute. This perspective enables us to view the long output stream\nfrom the LLM as consisting of several episodes run at test time and leads us to\nuse a notion of cumulative regret over output tokens as a way to measure the\nefficacy of test-time compute. Akin to how RL algorithms can best tradeoff\nexploration and exploitation over training, minimizing cumulative regret would\nalso provide the best balance between exploration and exploitation in the token\nstream. While we show that state-of-the-art models do not minimize regret, one\ncan do so by maximizing a dense reward bonus in conjunction with the outcome\n0/1 reward RL. This bonus is the ''progress'' made by each subsequent block in\nthe output stream, quantified by the change in the likelihood of eventual\nsuccess. Using these insights, we develop Meta Reinforcement Fine-Tuning, or\nMRT, a new class of fine-tuning methods for optimizing test-time compute. MRT\nleads to a 2-3x relative gain in performance and roughly a 1.5x gain in token\nefficiency for math reasoning compared to outcome-reward RL.",
+  "hf_url": "https://huggingface.co/papers/2503.07572",
+  "arxiv_url": "https://arxiv.org/abs/2503.07572",
+  "published_at": "2025-03-10T17:40:43.000Z",
+  "upvotes": 48,
+  "github_url": "https://github.com/CMU-AIRe/MRT",
+  "org": null,
+  "tags": [
+    "meta-reinforcement learning",
+    "RL",
+    "test-time compute",
+    "cumulative regret",
+    "dense reward bonus",
+    "likelihood of eventual success",
+    "Meta Reinforcement Fine-Tuning",
+    "MRT"
+  ],
+  "authors": [
+    "Yuxiao Qu",
+    "Matthew Y. R. Yang",
+    "Amrith Setlur",
+    "Lewis Tunstall",
+    "Edward Emanuel Beeching",
+    "Ruslan Salakhutdinov",
+    "Aviral Kumar"
+  ]
+}

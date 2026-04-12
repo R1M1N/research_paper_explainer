@@ -1,0 +1,27 @@
+{
+  "id": "2503.08685",
+  "title": "\"Principal Components\" Enable A New Language of Images",
+  "abstract": "We introduce a novel visual tokenization framework that embeds a provable\nPCA-like structure into the latent token space. While existing visual\ntokenizers primarily optimize for reconstruction fidelity, they often neglect\nthe structural properties of the latent space -- a critical factor for both\ninterpretability and downstream tasks. Our method generates a 1D causal token\nsequence for images, where each successive token contributes non-overlapping\ninformation with mathematically guaranteed decreasing explained variance,\nanalogous to principal component analysis. This structural constraint ensures\nthe tokenizer extracts the most salient visual features first, with each\nsubsequent token adding diminishing yet complementary information.\nAdditionally, we identified and resolved a semantic-spectrum coupling effect\nthat causes the unwanted entanglement of high-level semantic content and\nlow-level spectral details in the tokens by leveraging a diffusion decoder.\nExperiments demonstrate that our approach achieves state-of-the-art\nreconstruction performance and enables better interpretability to align with\nthe human vision system. Moreover, auto-regressive models trained on our token\nsequences achieve performance comparable to current state-of-the-art methods\nwhile requiring fewer tokens for training and inference.",
+  "hf_url": "https://huggingface.co/papers/2503.08685",
+  "arxiv_url": "https://arxiv.org/abs/2503.08685",
+  "published_at": "2025-03-11T17:59:41.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/visual-gen/semanticist",
+  "org": null,
+  "tags": [
+    "visual tokenization",
+    "PCA-like structure",
+    "latent token space",
+    "token sequence",
+    "principal component analysis",
+    "diffusion decoder",
+    "auto-regressive models"
+  ],
+  "authors": [
+    "Xin Wen",
+    "Bingchen Zhao",
+    "Ismail Elezi",
+    "Jiankang Deng",
+    "Xiaojuan Qi"
+  ]
+}

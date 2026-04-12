@@ -1,0 +1,32 @@
+{
+  "id": "2601.19280",
+  "title": "Group Distributionally Robust Optimization-Driven Reinforcement Learning for LLM Reasoning",
+  "abstract": "Recent progress in Large Language Model (LLM) reasoning is increasingly driven by the refinement of post-training loss functions and alignment strategies. However, standard Reinforcement Learning (RL) paradigms like Group Relative Policy Optimization (GRPO) remain constrained by static uniformity: uniform prompt sampling and a fixed number of rollouts per prompt. For heterogeneous, heavy-tailed reasoning data, this creates structural inefficiencies that waste compute on already-solved patterns while under-training the long tail of hard problems. To address this, we propose Multi-Adversary Group Distributionally Robust Optimization (GDRO), an optimization-first framework that moves beyond uniform reasoning models by dynamically adapting the training distribution.\n  We introduce an Online Difficulty Classifier that partitions prompts into dynamic pass@k difficulty groups. We then propose two independent GDRO games for post-training: (1) Prompt-GDRO, which employs an EMA-debiased multiplicative-weights bandit sampler to target the intensive difficulty margin and upweight persistently hard groups without frequency bias; and (2) Rollout-GDRO, which uses a shadow-price controller to reallocate rollouts across groups, maximizing gradient variance reduction on hard tasks under a fixed mean budget (compute-neutral). We provide no-regret guarantees for both controllers and additionally a variance-proxy analysis motivating a square-root optimal rollout allocation for Rollout-GDRO. We validate our framework on the DAPO 14.1k dataset using Qwen3-Base models. Prompt-GDRO and Rollout-GDRO achieve average relative gains of +10.6% and +10.1%, respectively, in pass@8 accuracy across 1.7B, 4B, and 8B scales compared to the GRPO baseline. Qualitative analysis shows an emergent curriculum: the adversaries shift resources to the evolving reasoning frontier, enhancing the reasoning model's performance.",
+  "hf_url": "https://huggingface.co/papers/2601.19280",
+  "arxiv_url": "https://arxiv.org/abs/2601.19280",
+  "published_at": "2026-01-27T07:10:41.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": "tencent",
+  "tags": [
+    "Large Language Model",
+    "post-training",
+    "Reinforcement Learning",
+    "GRPO",
+    "Group Distributionally Robust Optimization",
+    "Online Difficulty Classifier",
+    "EMA-debiased multiplicative-weights bandit sampler",
+    "shadow-price controller",
+    "pass@k",
+    "variance reduction",
+    "no-regret guarantees",
+    "emergent curriculum"
+  ],
+  "authors": [
+    "Kishan Panaganti",
+    "Zhenwen Liang",
+    "Wenhao Yu",
+    "Haitao Mi",
+    "Dong Yu"
+  ]
+}

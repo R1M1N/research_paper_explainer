@@ -1,0 +1,34 @@
+{
+  "id": "2503.04094",
+  "title": "Pok\u00e9Champ: an Expert-level Minimax Language Agent",
+  "abstract": "We introduce Pok\\'eChamp, a minimax agent powered by Large Language Models\n(LLMs) for Pok\\'emon battles. Built on a general framework for two-player\ncompetitive games, Pok\\'eChamp leverages the generalist capabilities of LLMs to\nenhance minimax tree search. Specifically, LLMs replace three key modules: (1)\nplayer action sampling, (2) opponent modeling, and (3) value function\nestimation, enabling the agent to effectively utilize gameplay history and\nhuman knowledge to reduce the search space and address partial observability.\nNotably, our framework requires no additional LLM training. We evaluate\nPok\\'eChamp in the popular Gen 9 OU format. When powered by GPT-4o, it achieves\na win rate of 76% against the best existing LLM-based bot and 84% against the\nstrongest rule-based bot, demonstrating its superior performance. Even with an\nopen-source 8-billion-parameter Llama 3.1 model, Pok\\'eChamp consistently\noutperforms the previous best LLM-based bot, Pok\\'ellmon powered by GPT-4o,\nwith a 64% win rate. Pok\\'eChamp attains a projected Elo of 1300-1500 on the\nPok\\'emon Showdown online ladder, placing it among the top 30%-10% of human\nplayers. In addition, this work compiles the largest real-player Pok\\'emon\nbattle dataset, featuring over 3 million games, including more than 500k\nhigh-Elo matches. Based on this dataset, we establish a series of battle\nbenchmarks and puzzles to evaluate specific battling skills. We further provide\nkey updates to the local game engine. We hope this work fosters further\nresearch that leverage Pok\\'emon battle as benchmark to integrate LLM\ntechnologies with game-theoretic algorithms addressing general multiagent\nproblems. Videos, code, and dataset available at\nhttps://sites.google.com/view/pokechamp-llm.",
+  "hf_url": "https://huggingface.co/papers/2503.04094",
+  "arxiv_url": "https://arxiv.org/abs/2503.04094",
+  "published_at": "2025-03-06T05:06:27.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/sethkarten/pokechamp",
+  "org": null,
+  "tags": [
+    "minimax agent",
+    "Large Language Models (LLMs)",
+    "player action sampling",
+    "opponent modeling",
+    "value function estimation",
+    "gameplay history",
+    "partial observability",
+    "GPT-4o",
+    "Llama 3.1",
+    "Elo",
+    "Pok\u00e9mon Showdown",
+    "battle dataset",
+    "battle benchmarks",
+    "puzzle evaluation",
+    "game-theoretic algorithms",
+    "multiagent problems"
+  ],
+  "authors": [
+    "Seth Karten",
+    "Andy Luu Nguyen",
+    "Chi Jin"
+  ]
+}

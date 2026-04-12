@@ -1,0 +1,42 @@
+{
+  "id": "2509.09675",
+  "title": "CDE: Curiosity-Driven Exploration for Efficient Reinforcement Learning\n  in Large Language Models",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) is a powerful paradigm\nfor enhancing the reasoning ability of Large Language Models (LLMs). Yet\ncurrent RLVR methods often explore poorly, leading to premature convergence and\nentropy collapse. To address this challenge, we introduce Curiosity-Driven\nExploration (CDE), a framework that leverages the model's own intrinsic sense\nof curiosity to guide exploration. We formalize curiosity with signals from\nboth the actor and the critic: for the actor, we use perplexity over its\ngenerated response, and for the critic, we use the variance of value estimates\nfrom a multi-head architecture. Both signals serve as an exploration bonus\nwithin the RLVR framework to guide the model. Our theoretical analysis shows\nthat the actor-wise bonus inherently penalizes overconfident errors and\npromotes diversity among correct responses; moreover, we connect the\ncritic-wise bonus to the well-established count-based exploration bonus in RL.\nEmpirically, our method achieves an approximate +3 point improvement over\nstandard RLVR using GRPO/PPO on AIME benchmarks. Further analysis identifies a\ncalibration collapse mechanism within RLVR, shedding light on common LLM\nfailure modes.",
+  "hf_url": "https://huggingface.co/papers/2509.09675",
+  "arxiv_url": "https://arxiv.org/abs/2509.09675",
+  "published_at": "2025-09-11T17:59:17.000Z",
+  "upvotes": 28,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "RLVR",
+    "Large Language Models",
+    "LLMs",
+    "Curiosity-Driven Exploration",
+    "CDE",
+    "actor",
+    "critic",
+    "perplexity",
+    "value estimates",
+    "multi-head architecture",
+    "exploration bonus",
+    "overconfident errors",
+    "diversity",
+    "count-based exploration bonus",
+    "calibration collapse"
+  ],
+  "authors": [
+    "Runpeng Dai",
+    "Linfeng Song",
+    "Haolin Liu",
+    "Zhenwen Liang",
+    "Dian Yu",
+    "Haitao Mi",
+    "Zhaopeng Tu",
+    "Rui Liu",
+    "Tong Zheng",
+    "Hongtu Zhu",
+    "Dong Yu"
+  ]
+}

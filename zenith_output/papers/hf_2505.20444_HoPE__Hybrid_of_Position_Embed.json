@@ -1,0 +1,32 @@
+{
+  "id": "2505.20444",
+  "title": "HoPE: Hybrid of Position Embedding for Length Generalization in\n  Vision-Language Models",
+  "abstract": "Vision-Language Models (VLMs) have made significant progress in multimodal\ntasks. However, their performance often deteriorates in long-context scenarios,\nparticularly long videos. While Rotary Position Embedding (RoPE) has been\nwidely adopted for length generalization in Large Language Models (LLMs),\nextending vanilla RoPE to capture the intricate spatial-temporal dependencies\nin videos remains an unsolved challenge. Existing methods typically allocate\ndifferent frequencies within RoPE to encode 3D positional information. However,\nthese allocation strategies mainly rely on heuristics, lacking in-depth\ntheoretical analysis. In this paper, we first study how different allocation\nstrategies impact the long-context capabilities of VLMs. Our analysis reveals\nthat current multimodal RoPEs fail to reliably capture semantic similarities\nover extended contexts. To address this issue, we propose HoPE, a Hybrid of\nPosition Embedding designed to improve the long-context capabilities of VLMs.\nHoPE introduces a hybrid frequency allocation strategy for reliable semantic\nmodeling over arbitrarily long context, and a dynamic temporal scaling\nmechanism to facilitate robust learning and flexible inference across diverse\ncontext lengths. Extensive experiments across four video benchmarks on long\nvideo understanding and retrieval tasks demonstrate that HoPE consistently\noutperforms existing methods, confirming its effectiveness. Code is available\nat https://github.com/hrlics/HoPE.",
+  "hf_url": "https://huggingface.co/papers/2505.20444",
+  "arxiv_url": "https://arxiv.org/abs/2505.20444",
+  "published_at": "2025-05-26T18:37:40.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/hrlics/HoPE",
+  "org": null,
+  "tags": [
+    "Rotary Position Embedding",
+    "RoPE",
+    "Large Language Models",
+    "LLMs",
+    "multimodal RoPEs",
+    "HoPE",
+    "Hybrid of Position Embedding",
+    "frequency allocation",
+    "dynamic temporal scaling",
+    "video benchmarks",
+    "long video understanding",
+    "retrieval tasks"
+  ],
+  "authors": [
+    "Haoran Li",
+    "Yingjie Qin",
+    "Baoyuan Ou",
+    "Lai Xu",
+    "Ruiwen Xu"
+  ]
+}

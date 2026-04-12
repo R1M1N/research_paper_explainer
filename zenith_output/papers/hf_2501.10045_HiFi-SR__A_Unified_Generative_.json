@@ -1,0 +1,34 @@
+{
+  "id": "2501.10045",
+  "title": "HiFi-SR: A Unified Generative Transformer-Convolutional Adversarial\n  Network for High-Fidelity Speech Super-Resolution",
+  "abstract": "The application of generative adversarial networks (GANs) has recently\nadvanced speech super-resolution (SR) based on intermediate representations\nlike mel-spectrograms. However, existing SR methods that typically rely on\nindependently trained and concatenated networks may lead to inconsistent\nrepresentations and poor speech quality, especially in out-of-domain scenarios.\nIn this work, we propose HiFi-SR, a unified network that leverages end-to-end\nadversarial training to achieve high-fidelity speech super-resolution. Our\nmodel features a unified transformer-convolutional generator designed to\nseamlessly handle both the prediction of latent representations and their\nconversion into time-domain waveforms. The transformer network serves as a\npowerful encoder, converting low-resolution mel-spectrograms into latent space\nrepresentations, while the convolutional network upscales these representations\ninto high-resolution waveforms. To enhance high-frequency fidelity, we\nincorporate a multi-band, multi-scale time-frequency discriminator, along with\na multi-scale mel-reconstruction loss in the adversarial training process.\nHiFi-SR is versatile, capable of upscaling any input speech signal between 4\nkHz and 32 kHz to a 48 kHz sampling rate. Experimental results demonstrate that\nHiFi-SR significantly outperforms existing speech SR methods across both\nobjective metrics and ABX preference tests, for both in-domain and\nout-of-domain scenarios (https://github.com/modelscope/ClearerVoice-Studio).",
+  "hf_url": "https://huggingface.co/papers/2501.10045",
+  "arxiv_url": "https://arxiv.org/abs/2501.10045",
+  "published_at": "2025-01-17T09:04:38.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "generative adversarial networks",
+    "GANs",
+    "speech super-resolution",
+    "SR",
+    "mel-spectrograms",
+    "unified network",
+    "end-to-end adversarial training",
+    "transformer-convolutional generator",
+    "latent space representations",
+    "time-domain waveforms",
+    "multi-band",
+    "multi-scale time-frequency discriminator",
+    "multi-scale mel-reconstruction loss"
+  ],
+  "authors": [
+    "Shengkui Zhao",
+    "Kun Zhou",
+    "Zexu Pan",
+    "Yukun Ma",
+    "Chong Zhang",
+    "Bin Ma"
+  ]
+}

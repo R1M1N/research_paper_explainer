@@ -1,0 +1,37 @@
+{
+  "id": "2509.21113",
+  "title": "MOSS-ChatV: Reinforcement Learning with Process Reasoning Reward for\n  Video Temporal Reasoning",
+  "abstract": "Video reasoning has emerged as a critical capability for multimodal large\nlanguage models (MLLMs), requiring models to move beyond static perception\ntoward coherent understanding of temporal dynamics in complex scenes. Yet\nexisting MLLMs often exhibit process inconsistency, where intermediate\nreasoning drifts from video dynamics even when the final answer is correct,\nundermining interpretability and robustness. To address this issue, we\nintroduce MOSS-ChatV, a reinforcement learning framework with a Dynamic Time\nWarping (DTW)-based process reward. This rule-based reward aligns reasoning\ntraces with temporally grounded references, enabling efficient process\nsupervision without auxiliary reward models. We further identify dynamic state\nprediction as a key measure of video reasoning and construct MOSS-Video, a\nbenchmark with annotated reasoning traces, where the training split is used to\nfine-tune MOSS-ChatV and the held-out split is reserved for evaluation.\nMOSS-ChatV achieves 87.2\\% on MOSS-Video (test) and improves performance on\ngeneral video benchmarks such as MVBench and MMVU. The framework consistently\nyields gains across different architectures, including Qwen2.5-VL and Phi-2,\nconfirming its broad applicability. Evaluations with GPT-4o-as-judge further\nshow that MOSS-ChatV produces more consistent and stable reasoning traces.",
+  "hf_url": "https://huggingface.co/papers/2509.21113",
+  "arxiv_url": "https://arxiv.org/abs/2509.21113",
+  "published_at": "2025-09-25T12:59:13.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "Dynamic Time Warping (DTW)",
+    "process reward",
+    "reasoning traces",
+    "dynamic state prediction",
+    "MOSS-Video",
+    "MVBench",
+    "MMVU",
+    "Qwen2.5-VL",
+    "Phi-2",
+    "GPT-4o-as-judge"
+  ],
+  "authors": [
+    "Sicheng Tao",
+    "Jungang Li",
+    "Yibo Yan",
+    "Junyan Zhang",
+    "Yubo Gao",
+    "Hanqian Li",
+    "ShuHang Xun",
+    "Yuxuan Fan",
+    "Hong Chen",
+    "Jianxiang He",
+    "Xuming Hu"
+  ]
+}

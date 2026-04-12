@@ -1,0 +1,31 @@
+{
+  "id": "2601.16296",
+  "title": "Memory-V2V: Augmenting Video-to-Video Diffusion Models with Memory",
+  "abstract": "Recent foundational video-to-video diffusion models have achieved impressive results in editing user provided videos by modifying appearance, motion, or camera movement. However, real-world video editing is often an iterative process, where users refine results across multiple rounds of interaction. In this multi-turn setting, current video editors struggle to maintain cross-consistency across sequential edits. In this work, we tackle, for the first time, the problem of cross-consistency in multi-turn video editing and introduce Memory-V2V, a simple, yet effective framework that augments existing video-to-video models with explicit memory. Given an external cache of previously edited videos, Memory-V2V employs accurate retrieval and dynamic tokenization strategies to condition the current editing step on prior results. To further mitigate redundancy and computational overhead, we propose a learnable token compressor within the DiT backbone that compresses redundant conditioning tokens while preserving essential visual cues, achieving an overall speedup of 30%. We validate Memory-V2V on challenging tasks including video novel view synthesis and text-conditioned long video editing. Extensive experiments show that Memory-V2V produces videos that are significantly more cross-consistent with minimal computational overhead, while maintaining or even improving task-specific performance over state-of-the-art baselines. Project page: https://dohunlee1.github.io/MemoryV2V",
+  "hf_url": "https://huggingface.co/papers/2601.16296",
+  "arxiv_url": "https://arxiv.org/abs/2601.16296",
+  "published_at": "2026-01-22T19:59:17.000Z",
+  "upvotes": 28,
+  "github_url": null,
+  "org": "adobe",
+  "tags": [
+    "video-to-video diffusion models",
+    "cross-consistency",
+    "multi-turn video editing",
+    "memory augmentation",
+    "retrieval",
+    "dynamic tokenization",
+    "token compressor",
+    "DiT backbone",
+    "video novel view synthesis",
+    "text-conditioned long video editing"
+  ],
+  "authors": [
+    "Dohun Lee",
+    "Chun-Hao Paul Huang",
+    "Xuelin Chen",
+    "Jong Chul Ye",
+    "Duygu Ceylan",
+    "Hyeonho Jeong"
+  ]
+}

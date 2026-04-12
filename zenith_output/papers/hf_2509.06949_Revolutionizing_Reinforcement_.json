@@ -1,0 +1,31 @@
+{
+  "id": "2509.06949",
+  "title": "Revolutionizing Reinforcement Learning Framework for Diffusion Large\n  Language Models",
+  "abstract": "We propose TraceRL, a trajectory-aware reinforcement learning framework for\ndiffusion language models (DLMs) that incorporates preferred inference\ntrajectory into post-training, and is applicable across different\narchitectures. Equipped with a diffusion-based value model that enhances\ntraining stability, we demonstrate improved reasoning performance on complex\nmath and coding tasks. Besides, it can also be applied to adapt block-specific\nmodels to larger blocks, which improves sampling flexibility. Employing\nTraceRL, we derive a series of state-of-the-art diffusion language models,\nnamely TraDo. Although smaller than 7B-scale AR models, TraDo-4B-Instruct still\nconsistently outperforms them across complex math reasoning tasks.\nTraDo-8B-Instruct achieves relative accuracy improvements of 6.1% over\nQwen2.5-7B-Instruct and 51.3% over Llama3.1-8B-Instruct on mathematical\nreasoning benchmarks. Through curriculum learning, we also derive the first\nlong-CoT DLM, outperforming Qwen2.5-7B-Instruct on MATH500 with an 18.1%\nrelative accuracy gain. To facilitate reproducible research and practical\napplications, we release a comprehensive open-source framework for building,\ntraining, and deploying diffusion LLMs across diverse architectures. The\nframework integrates accelerated KV-cache techniques and inference engines for\nboth inference and reinforcement learning, and includes implementations of\nvarious supervised fine-tuning and RL methods for mathematics, coding, and\ngeneral tasks. Code and Models: https://github.com/Gen-Verse/dLLM-RL",
+  "hf_url": "https://huggingface.co/papers/2509.06949",
+  "arxiv_url": "https://arxiv.org/abs/2509.06949",
+  "published_at": "2025-09-08T17:58:06.000Z",
+  "upvotes": 56,
+  "github_url": "https://github.com/Gen-Verse/dLLM-RL",
+  "org": null,
+  "tags": [
+    "trajectory-aware reinforcement learning",
+    "diffusion language models",
+    "diffusion-based value model",
+    "sampling flexibility",
+    "curriculum learning",
+    "long-CoT DLM",
+    "KV-cache techniques",
+    "inference engines",
+    "supervised fine-tuning",
+    "RL methods"
+  ],
+  "authors": [
+    "Yinjie Wang",
+    "Ling Yang",
+    "Bowen Li",
+    "Ye Tian",
+    "Ke Shen",
+    "Mengdi Wang"
+  ]
+}

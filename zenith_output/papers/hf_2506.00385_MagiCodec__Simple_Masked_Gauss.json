@@ -1,0 +1,33 @@
+{
+  "id": "2506.00385",
+  "title": "MagiCodec: Simple Masked Gaussian-Injected Codec for High-Fidelity\n  Reconstruction and Generation",
+  "abstract": "Neural audio codecs have made significant strides in efficiently mapping raw\naudio waveforms into discrete token representations, which are foundational for\ncontemporary audio generative models. However, most existing codecs are\noptimized primarily for reconstruction quality, often at the expense of the\ndownstream modelability of the encoded tokens. Motivated by the need to\novercome this bottleneck, we introduce MagiCodec, a novel\nsingle-layer, streaming Transformer-based audio codec. MagiCodec is designed\nwith a multistage training pipeline that incorporates Gaussian noise injection\nand latent regularization, explicitly targeting the enhancement of semantic\nexpressiveness in the generated codes while preserving high reconstruction\nfidelity. We analytically derive the effect of noise injection in the frequency\ndomain, demonstrating its efficacy in attenuating high-frequency components and\nfostering robust tokenization. Extensive experimental evaluations show that\nMagiCodec surpasses state-of-the-art codecs in both reconstruction quality and\ndownstream tasks. Notably, the tokens produced by MagiCodec exhibit Zipf-like\ndistributions, as observed in natural languages, thereby improving\ncompatibility with language-model-based generative architectures. The code and\npre-trained models are available at https://github.com/Ereboas/MagiCodec.",
+  "hf_url": "https://huggingface.co/papers/2506.00385",
+  "arxiv_url": "https://arxiv.org/abs/2506.00385",
+  "published_at": "2025-05-31T04:31:02.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/ereboas/magicodec",
+  "org": null,
+  "tags": [
+    "Transformer",
+    "Gaussian noise injection",
+    "latent regularization",
+    "frequency domain",
+    "Zipf-like distributions",
+    "generative models"
+  ],
+  "authors": [
+    "Yakun Song",
+    "Jiawei Chen",
+    "Xiaobin Zhuang",
+    "Chenpeng Du",
+    "Ziyang Ma",
+    "Jian Wu",
+    "Jian Cong",
+    "Dongya Jia",
+    "Zhuo Chen",
+    "Yuping Wang",
+    "Yuxuan Wang",
+    "Xie Chen"
+  ]
+}

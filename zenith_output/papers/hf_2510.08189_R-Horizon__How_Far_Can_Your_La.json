@@ -1,0 +1,34 @@
+{
+  "id": "2510.08189",
+  "title": "R-Horizon: How Far Can Your Large Reasoning Model Really Go in Breadth\n  and Depth?",
+  "abstract": "Recent trends in test-time scaling for reasoning models (e.g., OpenAI o1,\nDeepSeek-R1) have led to remarkable improvements through long Chain-of-Thought\n(CoT). However, existing benchmarks mainly focus on immediate, single-horizon\ntasks, failing to adequately evaluate models' ability to understand and respond\nto complex, long-horizon scenarios. To address this incomplete evaluation of\nLarge Reasoning Models (LRMs), we propose R-HORIZON, a method designed to\nstimulate long-horizon reasoning behaviors in LRMs through query composition.\nBased on R-HORIZON, we construct a long-horizon reasoning benchmark, comprising\ncomplex multi-step reasoning tasks with interdependent problems that span long\nreasoning horizons. Through comprehensive evaluation of LRMs using the\nR-HORIZON benchmark, we find that even the most advanced LRMs suffer\nsignificant performance degradation. Our analysis reveals that LRMs exhibit\nlimited effective reasoning length and struggle to allocate thinking budget\nacross multiple problems appropriately. Recognizing these limitations, we use\nR-HORIZON to construct long-horizon reasoning data for reinforcement learning\nwith verified rewards (RLVR). Compared to training with single-horizon data,\nRLVR with R-HORIZON not only substantially improves performance on the\nmulti-horizon reasoning tasks, but also promotes accuracy on standard reasoning\ntasks, with an increase of 7.5 on AIME2024. These results position R-HORIZON as\na scalable, controllable, and low-cost paradigm for enhancing and evaluating\nthe long-horizon reasoning capabilities of LRMs.",
+  "hf_url": "https://huggingface.co/papers/2510.08189",
+  "arxiv_url": "https://arxiv.org/abs/2510.08189",
+  "published_at": "2025-10-09T13:16:22.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/LuLuLuyi/R-HORIZON",
+  "org": "meituan-longcat",
+  "tags": [
+    "Chain-of-Thought",
+    "CoT",
+    "Large Reasoning Models",
+    "LRMs",
+    "long-horizon reasoning",
+    "query composition",
+    "reinforcement learning with verified rewards",
+    "RLVR",
+    "AIME2024"
+  ],
+  "authors": [
+    "Yi Lu",
+    "Jianing Wang",
+    "Linsen Guo",
+    "Wei He",
+    "Hongyin Tang",
+    "Tao Gui",
+    "Xuanjing Huang",
+    "Xuezhi Cao",
+    "Wei Wang",
+    "Xunliang Cai"
+  ]
+}

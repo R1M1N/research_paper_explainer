@@ -1,0 +1,29 @@
+{
+  "id": "2510.08872",
+  "title": "GTAlign: Game-Theoretic Alignment of LLM Assistants for Mutual Welfare",
+  "abstract": "Large Language Models (LLMs) have achieved remarkable progress in reasoning,\nyet sometimes produce responses that are suboptimal for users in tasks such as\nwriting, information seeking, or providing practical guidance. Conventional\nalignment practices typically assume that maximizing model reward also\nmaximizes user welfare, but this assumption frequently fails in practice:\nmodels may over-clarify or generate overly verbose reasoning when users prefer\nconcise answers. Such behaviors resemble the prisoner's dilemma, where\nindividually rational choices lead to socially suboptimal outcomes. The\nfundamental challenge is the lack of a principled decision making mechanism\nthat mutually benefits both the LLM and the user. We propose Game-Theoretic\nAlignment (GTAlign), an alignment framework that integrates game-theoretic\ndecision making into both reasoning and training. During reasoning, the model\nexplicitly treats user-LLM interaction as a strategic game: it constructs\npayoff matrices within its reasoning chain to estimate welfare for both itself\nand the user, and then selects actions that are mutually beneficial. During\ntraining, we introduce a mutual welfare reward that reinforces cooperative\nresponses, aligning model behavior with socially efficient outcomes. In\naddition, we introduce an inference technique that leverages game-theoretic\nreasoning to dynamically adapt LLM's response when pricing policies of LLM\nservice change. Extensive experiments demonstrate that GTAlign substantially\nimproves reasoning efficiency, answer quality, and mutual welfare compared to\nbaselines across diverse tasks. The code is available at\nhttps://github.com/ulab-uiuc/GTAlign .",
+  "hf_url": "https://huggingface.co/papers/2510.08872",
+  "arxiv_url": "https://arxiv.org/abs/2510.08872",
+  "published_at": "2025-10-10T00:05:14.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/ulab-uiuc/GTAlign",
+  "org": "UIUC-CS",
+  "tags": [
+    "Large Language Models",
+    "Game-Theoretic Alignment",
+    "GTAlign",
+    "strategic game",
+    "payoff matrices",
+    "mutual welfare reward",
+    "inference technique",
+    "reasoning efficiency",
+    "answer quality",
+    "mutual welfare"
+  ],
+  "authors": [
+    "Siqi Zhu",
+    "David Zhang",
+    "Pedro Cisneros-Velarde",
+    "Jiaxuan You"
+  ]
+}

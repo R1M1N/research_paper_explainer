@@ -1,0 +1,39 @@
+{
+  "id": "2506.01844",
+  "title": "SmolVLA: A Vision-Language-Action Model for Affordable and Efficient\n  Robotics",
+  "abstract": "Vision-language models (VLMs) pretrained on large-scale multimodal datasets\nencode rich visual and linguistic knowledge, making them a strong foundation\nfor robotics. Rather than training robotic policies from scratch, recent\napproaches adapt VLMs into vision-language-action (VLA) models that enable\nnatural language-driven perception and control. However, existing VLAs are\ntypically massive--often with billions of parameters--leading to high training\ncosts and limited real-world deployability. Moreover, they rely on academic and\nindustrial datasets, overlooking the growing availability of\ncommunity-collected data from affordable robotic platforms. In this work, we\npresent SmolVLA, a small, efficient, and community-driven VLA that drastically\nreduces both training and inference costs, while retaining competitive\nperformance. SmolVLA is designed to be trained on a single GPU and deployed on\nconsumer-grade GPUs or even CPUs. To further improve responsiveness, we\nintroduce an asynchronous inference stack decoupling perception and action\nprediction from action execution, allowing higher control rates with chunked\naction generation. Despite its compact size, SmolVLA achieves performance\ncomparable to VLAs that are 10x larger. We evaluate SmolVLA on a range of both\nsimulated as well as real-world robotic benchmarks and release all code,\npretrained models, and training data.",
+  "hf_url": "https://huggingface.co/papers/2506.01844",
+  "arxiv_url": "https://arxiv.org/abs/2506.01844",
+  "published_at": "2025-06-02T16:30:19.000Z",
+  "upvotes": 149,
+  "github_url": "https://github.com/huggingface/lerobot",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "multimodal datasets",
+    "robotic policies",
+    "vision-language-action models",
+    "natural language-driven perception",
+    "asynchronous inference",
+    "action prediction",
+    "action execution",
+    "chunked action generation",
+    "performance benchmarks"
+  ],
+  "authors": [
+    "Mustafa Shukor",
+    "Dana Aubakirova",
+    "Francesco Capuano",
+    "Pepijn Kooijmans",
+    "Steven Palma",
+    "Adil Zouitine",
+    "Michel Aractingi",
+    "Caroline Pascal",
+    "Martino Russi",
+    "Andres Marafioti",
+    "Simon Alibert",
+    "Matthieu Cord",
+    "Thomas Wolf",
+    "Remi Cadene"
+  ]
+}

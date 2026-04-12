@@ -1,0 +1,43 @@
+{
+  "id": "2505.08617",
+  "title": "OpenThinkIMG: Learning to Think with Images via Visual Tool\n  Reinforcement Learning",
+  "abstract": "While humans can flexibly leverage interactive visual cognition for complex\nproblem-solving, enabling Large Vision-Language Models (LVLMs) to learn\nsimilarly adaptive behaviors with visual tools remains challenging. A\nsignificant hurdle is the current lack of standardized infrastructure, which\nhinders integrating diverse tools, generating rich interaction data, and\ntraining robust agents effectively. To address these gaps, we introduce\nOpenThinkIMG, the first open-source, comprehensive end-to-end framework for\ntool-augmented LVLMs. It features standardized vision tool interfaces, scalable\ntrajectory generation for policy initialization, and a flexible training\nenvironment. Furthermore, considering supervised fine-tuning (SFT) on static\ndemonstrations offers limited policy generalization for dynamic tool\ninvocation, we propose a novel reinforcement learning (RL) framework V-ToolRL\nto train LVLMs to learn adaptive policies for invoking external vision tools.\nV-ToolRL enables LVLMs to autonomously discover optimal tool-usage strategies\nby directly optimizing for task success using feedback from tool interactions.\nWe empirically validate V-ToolRL on challenging chart reasoning tasks. Our\nRL-trained agent, built upon a Qwen2-VL-2B, significantly outperforms its\nSFT-initialized counterpart (+28.83 points) and surpasses established\nsupervised tool-learning baselines like Taco and CogCom by an average of +12.7\npoints. Notably, it also surpasses prominent closed-source models like GPT-4.1\nby +8.68 accuracy points. We hope OpenThinkIMG can serve as a foundational\nframework for advancing dynamic, tool-augmented visual reasoning, helping the\ncommunity develop AI agents that can genuinely \"think with images\".",
+  "hf_url": "https://huggingface.co/papers/2505.08617",
+  "arxiv_url": "https://arxiv.org/abs/2505.08617",
+  "published_at": "2025-05-13T14:35:51.000Z",
+  "upvotes": 42,
+  "github_url": "https://github.com/zhaochen0110/OpenThinkIMG",
+  "org": null,
+  "tags": [
+    "Large Vision-Language Models",
+    "LVLMs",
+    "OpenThinkIMG",
+    "vision tool interfaces",
+    "scalable trajectory generation",
+    "reinforcement learning",
+    "RL",
+    "V-ToolRL",
+    "adaptive policies",
+    "task success",
+    "Qwen2-VL-2B",
+    "supervised fine-tuning",
+    "SFT",
+    "chart reasoning tasks",
+    "Taco",
+    "CogCom",
+    "GPT-4.1"
+  ],
+  "authors": [
+    "Zhaochen Su",
+    "Linjie Li",
+    "Mingyang Song",
+    "Yunzhuo Hao",
+    "Zhengyuan Yang",
+    "Jun Zhang",
+    "Guanjie Chen",
+    "Jiawei Gu",
+    "Juntao Li",
+    "Xiaoye Qu",
+    "Yu Cheng"
+  ]
+}

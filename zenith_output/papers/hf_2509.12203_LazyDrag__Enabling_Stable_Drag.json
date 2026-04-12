@@ -1,0 +1,32 @@
+{
+  "id": "2509.12203",
+  "title": "LazyDrag: Enabling Stable Drag-Based Editing on Multi-Modal Diffusion\n  Transformers via Explicit Correspondence",
+  "abstract": "The reliance on implicit point matching via attention has become a core\nbottleneck in drag-based editing, resulting in a fundamental compromise on\nweakened inversion strength and costly test-time optimization (TTO). This\ncompromise severely limits the generative capabilities of diffusion models,\nsuppressing high-fidelity inpainting and text-guided creation. In this paper,\nwe introduce LazyDrag, the first drag-based image editing method for\nMulti-Modal Diffusion Transformers, which directly eliminates the reliance on\nimplicit point matching. In concrete terms, our method generates an explicit\ncorrespondence map from user drag inputs as a reliable reference to boost the\nattention control. This reliable reference opens the potential for a stable\nfull-strength inversion process, which is the first in the drag-based editing\ntask. It obviates the necessity for TTO and unlocks the generative capability\nof models. Therefore, LazyDrag naturally unifies precise geometric control with\ntext guidance, enabling complex edits that were previously out of reach:\nopening the mouth of a dog and inpainting its interior, generating new objects\nlike a ``tennis ball'', or for ambiguous drags, making context-aware changes\nlike moving a hand into a pocket. Additionally, LazyDrag supports multi-round\nworkflows with simultaneous move and scale operations. Evaluated on the\nDragBench, our method outperforms baselines in drag accuracy and perceptual\nquality, as validated by VIEScore and human evaluation. LazyDrag not only\nestablishes new state-of-the-art performance, but also paves a new way to\nediting paradigms.",
+  "hf_url": "https://huggingface.co/papers/2509.12203",
+  "arxiv_url": "https://arxiv.org/abs/2509.12203",
+  "published_at": "2025-09-15T17:59:47.000Z",
+  "upvotes": 20,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "attention",
+    "drag-based editing",
+    "Multi-Modal Diffusion Transformers",
+    "explicit correspondence map",
+    "full-strength inversion",
+    "test-time optimization",
+    "high-fidelity inpainting",
+    "text-guided creation",
+    "DragBench",
+    "VIEScore"
+  ],
+  "authors": [
+    "Zixin Yin",
+    "Xili Dai",
+    "Duomin Wang",
+    "Xianfang Zeng",
+    "Lionel M. Ni",
+    "Gang Yu",
+    "Heung-Yeung Shum"
+  ]
+}

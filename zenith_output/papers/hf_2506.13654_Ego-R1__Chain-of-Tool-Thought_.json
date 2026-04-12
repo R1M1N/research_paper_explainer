@@ -1,0 +1,38 @@
+{
+  "id": "2506.13654",
+  "title": "Ego-R1: Chain-of-Tool-Thought for Ultra-Long Egocentric Video Reasoning",
+  "abstract": "We introduce Ego-R1, a novel framework for reasoning over ultra-long (i.e.,\nin days and weeks) egocentric videos, which leverages a structured\nChain-of-Tool-Thought (CoTT) process, orchestrated by an Ego-R1 Agent trained\nvia reinforcement learning (RL). Inspired by human problem-solving strategies,\nCoTT decomposes complex reasoning into modular steps, with the RL agent\ninvoking specific tools, one per step, to iteratively and collaboratively\nanswer sub-questions tackling such tasks as temporal retrieval and multi-modal\nunderstanding. We design a two-stage training paradigm involving supervised\nfinetuning (SFT) of a pretrained language model using CoTT data and RL to\nenable our agent to dynamically propose step-by-step tools for long-range\nreasoning. To facilitate training, we construct a dataset called Ego-R1 Data,\nwhich consists of Ego-CoTT-25K for SFT and Ego-QA-4.4K for RL. Furthermore, our\nEgo-R1 agent is evaluated on a newly curated week-long video QA benchmark,\nEgo-R1 Bench, which contains human-verified QA pairs from hybrid sources.\nExtensive results demonstrate that the dynamic, tool-augmented chain-of-thought\nreasoning by our Ego-R1 Agent can effectively tackle the unique challenges of\nunderstanding ultra-long egocentric videos, significantly extending the time\ncoverage from few hours to a week.",
+  "hf_url": "https://huggingface.co/papers/2506.13654",
+  "arxiv_url": "https://arxiv.org/abs/2506.13654",
+  "published_at": "2025-06-16T16:17:08.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/egolife-ai/Ego-R1",
+  "org": null,
+  "tags": [
+    "Chain-of-Tool-Thought",
+    "CoTT",
+    "reinforcement learning",
+    "RL",
+    "pretrained language model",
+    "supervised finetuning",
+    "SFT",
+    "Ego-CoTT-25K",
+    "Ego-QA-4.4K",
+    "Ego-R1 Bench",
+    "video QA",
+    "temporal retrieval",
+    "multi-modal understanding"
+  ],
+  "authors": [
+    "Shulin Tian",
+    "Ruiqi Wang",
+    "Hongming Guo",
+    "Penghao Wu",
+    "Yuhao Dong",
+    "Xiuying Wang",
+    "Jingkang Yang",
+    "Hao Zhang",
+    "Hongyuan Zhu",
+    "Ziwei Liu"
+  ]
+}

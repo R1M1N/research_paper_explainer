@@ -1,0 +1,29 @@
+{
+  "id": "2505.21437",
+  "title": "CoDA: Coordinated Diffusion Noise Optimization for Whole-Body\n  Manipulation of Articulated Objects",
+  "abstract": "Synthesizing whole-body manipulation of articulated objects, including body\nmotion, hand motion, and object motion, is a critical yet challenging task with\nbroad applications in virtual humans and robotics. The core challenges are\ntwofold. First, achieving realistic whole-body motion requires tight\ncoordination between the hands and the rest of the body, as their movements are\ninterdependent during manipulation. Second, articulated object manipulation\ntypically involves high degrees of freedom and demands higher precision, often\nrequiring the fingers to be placed at specific regions to actuate movable\nparts. To address these challenges, we propose a novel coordinated diffusion\nnoise optimization framework. Specifically, we perform noise-space optimization\nover three specialized diffusion models for the body, left hand, and right\nhand, each trained on its own motion dataset to improve generalization.\nCoordination naturally emerges through gradient flow along the human kinematic\nchain, allowing the global body posture to adapt in response to hand motion\nobjectives with high fidelity. To further enhance precision in hand-object\ninteraction, we adopt a unified representation based on basis point sets (BPS),\nwhere end-effector positions are encoded as distances to the same BPS used for\nobject geometry. This unified representation captures fine-grained spatial\nrelationships between the hand and articulated object parts, and the resulting\ntrajectories serve as targets to guide the optimization of diffusion noise,\nproducing highly accurate interaction motion. We conduct extensive experiments\ndemonstrating that our method outperforms existing approaches in motion quality\nand physical plausibility, and enables various capabilities such as object pose\ncontrol, simultaneous walking and manipulation, and whole-body generation from\nhand-only data.",
+  "hf_url": "https://huggingface.co/papers/2505.21437",
+  "arxiv_url": "https://arxiv.org/abs/2505.21437",
+  "published_at": "2025-05-27T17:11:50.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/phj128/CoDA",
+  "org": null,
+  "tags": [
+    "diffusion noise optimization",
+    "diffusion models",
+    "noise-space optimization",
+    "human kinematic chain",
+    "basis point sets",
+    "motion quality",
+    "physical plausibility",
+    "object pose control",
+    "simultaneous walking and manipulation",
+    "whole-body generation"
+  ],
+  "authors": [
+    "Huaijin Pi",
+    "Zhi Cen",
+    "Zhiyang Dou",
+    "Taku Komura"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2510.08377",
+  "title": "UniVideo: Unified Understanding, Generation, and Editing for Videos",
+  "abstract": "Unified multimodal models have shown promising results in multimodal content\ngeneration and editing but remain largely limited to the image domain. In this\nwork, we present UniVideo, a versatile framework that extends unified modeling\nto the video domain. UniVideo adopts a dual-stream design, combining a\nMultimodal Large Language Model (MLLM) for instruction understanding with a\nMultimodal DiT (MMDiT) for video generation. This design enables accurate\ninterpretation of complex multimodal instructions while preserving visual\nconsistency. Built on this architecture, UniVideo unifies diverse video\ngeneration and editing tasks under a single multimodal instruction paradigm and\nis jointly trained across them. Extensive experiments demonstrate that UniVideo\nmatches or surpasses state-of-the-art task-specific baselines in\ntext/image-to-video generation, in-context video generation and in-context\nvideo editing. Notably, the unified design of UniVideo enables two forms of\ngeneralization. First, UniVideo supports task composition, such as combining\nediting with style transfer, by integrating multiple capabilities within a\nsingle instruction. Second, even without explicit training on free-form video\nediting, UniVideo transfers its editing capability from large-scale image\nediting data to this setting, handling unseen instructions such as\ngreen-screening characters or changing materials within a video. Beyond these\ncore capabilities, UniVideo also supports visual-prompt-based video generation,\nwhere the MLLM interprets visual prompts and guides the MMDiT during synthesis.\nTo foster future research, we will release our model and code.",
+  "hf_url": "https://huggingface.co/papers/2510.08377",
+  "arxiv_url": "https://arxiv.org/abs/2510.08377",
+  "published_at": "2025-10-09T16:01:30.000Z",
+  "upvotes": 81,
+  "github_url": "https://github.com/KlingTeam/UniVideo",
+  "org": "KlingTeam",
+  "tags": [
+    "Multimodal Large Language Model",
+    "Multimodal DiT",
+    "dual-stream design",
+    "text/image-to-video generation",
+    "in-context video generation",
+    "in-context video editing",
+    "task composition",
+    "style transfer",
+    "visual-prompt-based video generation"
+  ],
+  "authors": [
+    "Cong Wei",
+    "Quande Liu",
+    "Zixuan Ye",
+    "Qiulin Wang",
+    "Xintao Wang",
+    "Pengfei Wan",
+    "Kun Gai",
+    "Wenhu Chen"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2508.12535",
+  "title": "CorrSteer: Steering Improves Task Performance and Safety in LLMs through\n  Correlation-based Sparse Autoencoder Feature Selection",
+  "abstract": "Sparse Autoencoders (SAEs) can extract interpretable features from large\nlanguage models (LLMs) without supervision. However, their effectiveness in\ndownstream steering tasks is limited by the requirement for contrastive\ndatasets or large activation storage. To address these limitations, we propose\nCorrSteer, which selects features by correlating sample correctness with SAE\nactivations from generated tokens at inference time. This approach uses only\ninference-time activations to extract more relevant features, thereby avoiding\nspurious correlations. It also obtains steering coefficients from average\nactivations, automating the entire pipeline. Our method shows improved task\nperformance on QA, bias mitigation, jailbreaking prevention, and reasoning\nbenchmarks on Gemma 2 2B and LLaMA 3.1 8B, notably achieving a +4.1%\nimprovement in MMLU performance and a +22.9% improvement in HarmBench with only\n4000 samples. Selected features demonstrate semantically meaningful patterns\naligned with each task's requirements, revealing the underlying capabilities\nthat drive performance. Our work establishes correlationbased selection as an\neffective and scalable approach for automated SAE steering across language\nmodel applications.",
+  "hf_url": "https://huggingface.co/papers/2508.12535",
+  "arxiv_url": "https://arxiv.org/abs/2508.12535",
+  "published_at": "2025-08-18T00:01:42.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Sparse Autoencoders",
+    "SAEs",
+    "large language models",
+    "LLMs",
+    "contrastive datasets",
+    "activation storage",
+    "sample correctness",
+    "inference-time activations",
+    "steering coefficients",
+    "MMLU",
+    "HarmBench",
+    "semantically meaningful patterns"
+  ],
+  "authors": [
+    "Seonglae Cho",
+    "Zekun Wu",
+    "Adriano Koshiyama"
+  ]
+}

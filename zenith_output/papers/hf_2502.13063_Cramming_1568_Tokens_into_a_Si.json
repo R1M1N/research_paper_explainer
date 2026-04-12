@@ -1,0 +1,25 @@
+{
+  "id": "2502.13063",
+  "title": "Cramming 1568 Tokens into a Single Vector and Back Again: Exploring the\n  Limits of Embedding Space Capacity",
+  "abstract": "A range of recent works addresses the problem of compression of sequence of\ntokens into a shorter sequence of real-valued vectors to be used as inputs\ninstead of token embeddings or key-value cache. These approaches allow to\nreduce the amount of compute in existing language models. Despite relying on\npowerful models as encoders, the maximum attainable lossless compression ratio\nis typically not higher than x10. This fact is highly intriguing because, in\ntheory, the maximum information capacity of large real-valued vectors is far\nbeyond the presented rates even for 16-bit precision and a modest vector size.\nIn this work, we explore the limits of compression by replacing the encoder\nwith a per-sample optimization procedure. We show that vectors with compression\nratios up to x1500 exist, which highlights two orders of magnitude gap between\nexisting and practically attainable solutions. Furthermore, we empirically show\nthat the compression limits are determined not by the length of the input but\nby the amount of uncertainty to be reduced, namely, the cross-entropy loss on\nthis sequence without any conditioning. The obtained limits highlight the\nsubstantial gap between the theoretical capacity of input embeddings and their\npractical utilization, suggesting significant room for optimization in model\ndesign.",
+  "hf_url": "https://huggingface.co/papers/2502.13063",
+  "arxiv_url": "https://arxiv.org/abs/2502.13063",
+  "published_at": "2025-02-18T17:08:45.000Z",
+  "upvotes": 74,
+  "github_url": "https://github.com/yurakuratov/hidden_capacity",
+  "org": null,
+  "tags": [
+    "sequence compression",
+    "token embeddings",
+    "per-sample optimization",
+    "compression ratio",
+    "cross-entropy loss",
+    "model design"
+  ],
+  "authors": [
+    "Yuri Kuratov",
+    "Mikhail Arkhipov",
+    "Aydar Bulatov",
+    "Mikhail Burtsev"
+  ]
+}

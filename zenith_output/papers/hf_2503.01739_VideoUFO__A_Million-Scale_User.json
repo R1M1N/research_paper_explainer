@@ -1,0 +1,29 @@
+{
+  "id": "2503.01739",
+  "title": "VideoUFO: A Million-Scale User-Focused Dataset for Text-to-Video\n  Generation",
+  "abstract": "Text-to-video generative models convert textual prompts into dynamic visual\ncontent, offering wide-ranging applications in film production, gaming, and\neducation. However, their real-world performance often falls short of user\nexpectations. One key reason is that these models have not been trained on\nvideos related to some topics users want to create. In this paper, we propose\nVideoUFO, the first Video dataset specifically curated to align with Users'\nFOcus in real-world scenarios. Beyond this, our VideoUFO also features: (1)\nminimal (0.29%) overlap with existing video datasets, and (2) videos\nsearched exclusively via YouTube's official API under the Creative Commons\nlicense. These two attributes provide future researchers with greater freedom\nto broaden their training sources. The VideoUFO comprises over 1.09 million\nvideo clips, each paired with both a brief and a detailed caption\n(description). Specifically, through clustering, we first identify 1,291\nuser-focused topics from the million-scale real text-to-video prompt dataset,\nVidProM. Then, we use these topics to retrieve videos from YouTube, split the\nretrieved videos into clips, and generate both brief and detailed captions for\neach clip. After verifying the clips with specified topics, we are left with\nabout 1.09 million video clips. Our experiments reveal that (1) current 16\ntext-to-video models do not achieve consistent performance across all\nuser-focused topics; and (2) a simple model trained on VideoUFO outperforms\nothers on worst-performing topics. The dataset is publicly available at\nhttps://huggingface.co/datasets/WenhaoWang/VideoUFO under the CC BY 4.0\nLicense.",
+  "hf_url": "https://huggingface.co/papers/2503.01739",
+  "arxiv_url": "https://arxiv.org/abs/2503.01739",
+  "published_at": "2025-03-03T17:00:36.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/wangwenhao0716/benchufo",
+  "org": null,
+  "tags": [
+    "text-to-video generative models",
+    "VideoUFO",
+    "user-focused topics",
+    "video datasets",
+    "clustering",
+    "YouTube's official API",
+    "Creative Commons license",
+    "text-to-video prompt dataset",
+    "VidProM",
+    "video clips",
+    "captions",
+    "model performance"
+  ],
+  "authors": [
+    "Wenhao Wang",
+    "Yi Yang"
+  ]
+}

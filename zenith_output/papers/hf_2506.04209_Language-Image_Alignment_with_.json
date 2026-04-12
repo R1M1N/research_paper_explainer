@@ -1,0 +1,28 @@
+{
+  "id": "2506.04209",
+  "title": "Language-Image Alignment with Fixed Text Encoders",
+  "abstract": "Currently, the most dominant approach to establishing language-image\nalignment is to pre-train text and image encoders jointly through contrastive\nlearning, such as CLIP and its variants. In this work, we question whether such\na costly joint training is necessary. In particular, we investigate if a\npre-trained fixed large language model (LLM) offers a good enough text encoder\nto guide visual representation learning. That is, we propose to learn\nLanguage-Image alignment with a Fixed Text encoder (LIFT) from an LLM by\ntraining only the image encoder. Somewhat surprisingly, through comprehensive\nbenchmarking and ablation studies, we find that this much simplified framework\nLIFT is highly effective and it outperforms CLIP in most scenarios that involve\ncompositional understanding and long captions, while achieving considerable\ngains in computational efficiency. Our work takes a first step towards\nsystematically exploring how text embeddings from LLMs can guide visual\nlearning and suggests an alternative design choice for learning\nlanguage-aligned visual representations.",
+  "hf_url": "https://huggingface.co/papers/2506.04209",
+  "arxiv_url": "https://arxiv.org/abs/2506.04209",
+  "published_at": "2025-06-04T17:51:56.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/Jingfeng0705/LIFT",
+  "org": null,
+  "tags": [
+    "contrastive learning",
+    "CLIP",
+    "pre-trained fixed large language model",
+    "LLM",
+    "Language-Image alignment",
+    "LIFT",
+    "image encoder",
+    "compositional understanding",
+    "long captions"
+  ],
+  "authors": [
+    "Jingfeng Yang",
+    "Ziyang Wu",
+    "Yue Zhao",
+    "Yi Ma"
+  ]
+}

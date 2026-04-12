@@ -1,0 +1,39 @@
+{
+  "id": "2507.17520",
+  "title": "InstructVLA: Vision-Language-Action Instruction Tuning from\n  Understanding to Manipulation",
+  "abstract": "To operate effectively in the real world, robots must integrate multimodal\nreasoning with precise action generation. However, existing\nvision-language-action (VLA) models often sacrifice one for the other, narrow\ntheir abilities to task-specific manipulation data, and suffer catastrophic\nforgetting of pre-trained vision-language capabilities. To bridge this gap, we\nintroduce InstructVLA, an end-to-end VLA model that preserves the flexible\nreasoning of large vision-language models (VLMs) while delivering leading\nmanipulation performance. InstructVLA introduces a novel training paradigm,\nVision-Language-Action Instruction Tuning (VLA-IT), which employs multimodal\ntraining with mixture-of-experts adaptation to jointly optimize textual\nreasoning and action generation on both standard VLM corpora and a curated\n650K-sample VLA-IT dataset. On in-domain SimplerEnv tasks, InstructVLA achieves\n30.5% improvement over SpatialVLA. To evaluate generalization, we introduce\nSimplerEnv-Instruct, an 80-task benchmark requiring closed-loop control and\nhigh-level instruction understanding, where it outperforms a fine-tuned OpenVLA\nby 92% and an action expert aided by GPT-4o by 29%. Additionally, InstructVLA\nsurpasses baseline VLMs on multimodal tasks and exhibits inference-time scaling\nby leveraging textual reasoning to boost manipulation performance in both\nsimulated and real-world settings. These results demonstrate InstructVLA's\npotential for bridging intuitive and steerable human-robot interaction with\nefficient policy learning.",
+  "hf_url": "https://huggingface.co/papers/2507.17520",
+  "arxiv_url": "https://arxiv.org/abs/2507.17520",
+  "published_at": "2025-07-23T13:57:06.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/InternRobotics/InstructVLA",
+  "org": null,
+  "tags": [
+    "vision-language-action (VLA) models",
+    "multimodal reasoning",
+    "precise action generation",
+    "catastrophic forgetting",
+    "large vision-language models (VLMs)",
+    "Vision-Language-Action Instruction Tuning (VLA-IT)",
+    "mixture-of-experts adaptation",
+    "SimplerEnv tasks",
+    "SimplerEnv-Instruct",
+    "OpenVLA",
+    "GPT-4o",
+    "multimodal tasks",
+    "inference-time scaling",
+    "policy learning"
+  ],
+  "authors": [
+    "Shuai Yang",
+    "Hao Li",
+    "Yilun Chen",
+    "Bin Wang",
+    "Yang Tian",
+    "Tai Wang",
+    "Hanqing Wang",
+    "Feng Zhao",
+    "Yiyi Liao",
+    "Jiangmiao Pang"
+  ]
+}

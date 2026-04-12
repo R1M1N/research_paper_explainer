@@ -1,0 +1,34 @@
+{
+  "id": "2503.19757",
+  "title": "Dita: Scaling Diffusion Transformer for Generalist\n  Vision-Language-Action Policy",
+  "abstract": "While recent vision-language-action models trained on diverse robot datasets\nexhibit promising generalization capabilities with limited in-domain data,\ntheir reliance on compact action heads to predict discretized or continuous\nactions constrains adaptability to heterogeneous action spaces. We present\nDita, a scalable framework that leverages Transformer architectures to directly\ndenoise continuous action sequences through a unified multimodal diffusion\nprocess. Departing from prior methods that condition denoising on fused\nembeddings via shallow networks, Dita employs in-context conditioning --\nenabling fine-grained alignment between denoised actions and raw visual tokens\nfrom historical observations. This design explicitly models action deltas and\nenvironmental nuances. By scaling the diffusion action denoiser alongside the\nTransformer's scalability, Dita effectively integrates cross-embodiment\ndatasets across diverse camera perspectives, observation scenes, tasks, and\naction spaces. Such synergy enhances robustness against various variances and\nfacilitates the successful execution of long-horizon tasks. Evaluations across\nextensive benchmarks demonstrate state-of-the-art or comparative performance in\nsimulation. Notably, Dita achieves robust real-world adaptation to\nenvironmental variances and complex long-horizon tasks through 10-shot\nfinetuning, using only third-person camera inputs. The architecture establishes\na versatile, lightweight and open-source baseline for generalist robot policy\nlearning. Project Page: https://robodita.github.io.",
+  "hf_url": "https://huggingface.co/papers/2503.19757",
+  "arxiv_url": "https://arxiv.org/abs/2503.19757",
+  "published_at": "2025-03-25T15:19:56.000Z",
+  "upvotes": 51,
+  "github_url": "https://github.com/RoboDita/Dita",
+  "org": null,
+  "tags": [
+    "Transformer architectures",
+    "multimodal diffusion",
+    "denoising",
+    "in-context conditioning",
+    "action deltas",
+    "cross-embodiment datasets",
+    "long-horizon tasks",
+    "10-shot finetuning"
+  ],
+  "authors": [
+    "Zhi Hou",
+    "Tianyi Zhang",
+    "Yuwen Xiong",
+    "Haonan Duan",
+    "Hengjun Pu",
+    "Ronglei Tong",
+    "Chengyang Zhao",
+    "Xizhou Zhu",
+    "Yu Qiao",
+    "Jifeng Dai",
+    "Yuntao Chen"
+  ]
+}

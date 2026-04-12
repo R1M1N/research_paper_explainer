@@ -1,0 +1,33 @@
+{
+  "id": "2601.00501",
+  "title": "CPPO: Contrastive Perception for Vision Language Policy Optimization",
+  "abstract": "We introduce CPPO, a Contrastive Perception Policy Optimization method for finetuning vision-language models (VLMs). While reinforcement learning (RL) has advanced reasoning in language models, extending it to multimodal reasoning requires improving both the perception and reasoning aspects. Prior works tackle this challenge mainly with explicit perception rewards, but disentangling perception tokens from reasoning tokens is difficult, requiring extra LLMs, ground-truth data, forced separation of perception from reasoning by policy model, or applying rewards indiscriminately to all output tokens. CPPO addresses this problem by detecting perception tokens via entropy shifts in the model outputs under perturbed input images. CPPO then extends the RL objective function with a Contrastive Perception Loss (CPL) that enforces consistency under information-preserving perturbations and sensitivity under information-removing ones. Experiments show that CPPO surpasses previous perception-rewarding methods, while avoiding extra models, making training more efficient and scalable.",
+  "hf_url": "https://huggingface.co/papers/2601.00501",
+  "arxiv_url": "https://arxiv.org/abs/2601.00501",
+  "published_at": "2026-01-01T22:48:26.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/vbdi/cppo",
+  "org": "vbdai",
+  "tags": [
+    "Contrastive Perception Policy Optimization",
+    "vision-language models",
+    "reinforcement learning",
+    "perception tokens",
+    "reasoning tokens",
+    "entropy shifts",
+    "Contrastive Perception Loss",
+    "information-preserving perturbations",
+    "information-removing perturbations"
+  ],
+  "authors": [
+    "Ahmad Rezaei",
+    "Mohsen Gholami",
+    "Saeed Ranjbar Alvar",
+    "Kevin Cannons",
+    "Mohammad Asiful Hossain",
+    "Zhou Weimin",
+    "Shunbo Zhou",
+    "Yong Zhang",
+    "Mohammad Akbari"
+  ]
+}

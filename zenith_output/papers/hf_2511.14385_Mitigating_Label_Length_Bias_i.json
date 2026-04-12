@@ -1,0 +1,30 @@
+{
+  "id": "2511.14385",
+  "title": "Mitigating Label Length Bias in Large Language Models",
+  "abstract": "Large language models (LLMs) are powerful zero- and few-shot learners. However, when predicting over a set of candidate options, LLMs suffer from label biases, and existing calibration methods overlook biases arising from multi-token class labels. We tackle an issue we call label length bias, where labels of different lengths are treated inconsistently, even after standard length normalization. To mitigate it, we propose normalized contextual calibration (NCC), an effective method that normalizes and calibrates predictions at the full-label level. NCC achieves statistically significant improvements over prior approaches across multiple datasets and models, with gains of up to 10% F1. Moreover, NCC extends bias mitigation to broader tasks such as multiple-choice question answering. Our analysis shows that, when combined with in-context learning, NCC is less sensitive to few-shot example selection, requires fewer examples for competitive performance, and produces more reliable confidence estimates. These findings highlight the importance of mitigating full-label biases to improve the performance and robustness of LLM-based methods, particularly in real-world applications where class labels naturally consist of multiple tokens.",
+  "hf_url": "https://huggingface.co/papers/2511.14385",
+  "arxiv_url": "https://arxiv.org/abs/2511.14385",
+  "published_at": "2025-11-18T11:45:24.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "zero-shot learners",
+    "few-shot learners",
+    "label biases",
+    "calibration methods",
+    "multi-token class labels",
+    "label length bias",
+    "normalized contextual calibration",
+    "F1",
+    "multiple-choice question answering",
+    "in-context learning",
+    "competitive performance",
+    "confidence estimates"
+  ],
+  "authors": [
+    "Mario Sanz-Guerrero",
+    "Katharina von der Wense"
+  ]
+}

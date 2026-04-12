@@ -1,0 +1,37 @@
+{
+  "id": "2509.25810",
+  "title": "Learning to Reason as Action Abstractions with Scalable Mid-Training RL",
+  "abstract": "Large language models excel with reinforcement learning (RL), but fully\nunlocking this potential requires a mid-training stage. An effective\nmid-training phase should identify a compact set of useful actions and enable\nfast selection among them through online RL. We formalize this intuition by\npresenting the first theoretical result on how mid-training shapes\npost-training: it characterizes an action subspace that minimizes both the\nvalue approximation error from pruning and the RL error during subsequent\nplanning. Our analysis reveals two key determinants of mid-training\neffectiveness: pruning efficiency, which shapes the prior of the initial RL\npolicy, and its impact on RL convergence, which governs the extent to which\nthat policy can be improved via online interactions. These results suggest that\nmid-training is most effective when the decision space is compact and the\neffective horizon is short, highlighting the importance of operating in the\nspace of action abstractions rather than primitive actions. Building on these\ninsights, we propose Reasoning as Action Abstractions (RA3), a scalable\nmid-training algorithm. Specifically, we derive a sequential variational lower\nbound and optimize it by iteratively discovering temporally-consistent latent\nstructures via RL, followed by fine-tuning on the bootstrapped data.\nExperiments on code generation tasks demonstrate the effectiveness of our\napproach. Across multiple base models, RA3 improves the average performance on\nHumanEval and MBPP by 8 and 4 points over the base model and the next-token\nprediction baseline. Furthermore, RA3 achieves faster convergence and higher\nasymptotic performance in RLVR on HumanEval+, MBPP+, LiveCodeBench, and\nCodeforces.",
+  "hf_url": "https://huggingface.co/papers/2509.25810",
+  "arxiv_url": "https://arxiv.org/abs/2509.25810",
+  "published_at": "2025-09-30T05:34:20.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "apple",
+  "tags": [
+    "reinforcement learning",
+    "mid-training",
+    "action subspace",
+    "value approximation error",
+    "pruning efficiency",
+    "RL convergence",
+    "action abstractions",
+    "sequential variational lower bound",
+    "latent structures",
+    "fine-tuning",
+    "HumanEval",
+    "MBPP",
+    "RLVR",
+    "LiveCodeBench",
+    "Codeforces"
+  ],
+  "authors": [
+    "Shenao Zhang",
+    "Donghan Yu",
+    "Yihao Feng",
+    "Bowen Jin",
+    "Zhaoran Wang",
+    "John Peebles",
+    "Zirui Wang"
+  ]
+}

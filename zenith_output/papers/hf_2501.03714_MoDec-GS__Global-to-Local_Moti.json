@@ -1,0 +1,37 @@
+{
+  "id": "2501.03714",
+  "title": "MoDec-GS: Global-to-Local Motion Decomposition and Temporal Interval\n  Adjustment for Compact Dynamic 3D Gaussian Splatting",
+  "abstract": "3D Gaussian Splatting (3DGS) has made significant strides in scene\nrepresentation and neural rendering, with intense efforts focused on adapting\nit for dynamic scenes. Despite delivering remarkable rendering quality and\nspeed, existing methods struggle with storage demands and representing complex\nreal-world motions. To tackle these issues, we propose MoDecGS, a\nmemory-efficient Gaussian splatting framework designed for reconstructing novel\nviews in challenging scenarios with complex motions. We introduce GlobaltoLocal\nMotion Decomposition (GLMD) to effectively capture dynamic motions in a\ncoarsetofine manner. This approach leverages Global Canonical Scaffolds (Global\nCS) and Local Canonical Scaffolds (Local CS), extending static Scaffold\nrepresentation to dynamic video reconstruction. For Global CS, we propose\nGlobal Anchor Deformation (GAD) to efficiently represent global dynamics along\ncomplex motions, by directly deforming the implicit Scaffold attributes which\nare anchor position, offset, and local context features. Next, we finely adjust\nlocal motions via the Local Gaussian Deformation (LGD) of Local CS explicitly.\nAdditionally, we introduce Temporal Interval Adjustment (TIA) to automatically\ncontrol the temporal coverage of each Local CS during training, allowing\nMoDecGS to find optimal interval assignments based on the specified number of\ntemporal segments. Extensive evaluations demonstrate that MoDecGS achieves an\naverage 70% reduction in model size over stateoftheart methods for dynamic 3D\nGaussians from realworld dynamic videos while maintaining or even improving\nrendering quality.",
+  "hf_url": "https://huggingface.co/papers/2501.03714",
+  "arxiv_url": "https://arxiv.org/abs/2501.03714",
+  "published_at": "2025-01-07T11:43:13.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Gaussian splatting",
+    "dynamic scenes",
+    "rendering quality",
+    "storage demands",
+    "Global-to-Local Motion Decomposition",
+    "GLMD",
+    "Global Canonical Scaffolds",
+    "Global CS",
+    "Local Canonical Scaffolds",
+    "Local CS",
+    "Global Anchor Deformation",
+    "GAD",
+    "Local Gaussian Deformation",
+    "LGD",
+    "Temporal Interval Adjustment",
+    "TIA"
+  ],
+  "authors": [
+    "Sangwoon Kwak",
+    "Joonsoo Kim",
+    "Jun Young Jeong",
+    "Won-Sik Cheong",
+    "Jihyong Oh",
+    "Munchurl Kim"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2504.02012",
+  "title": "Instruction-Guided Autoregressive Neural Network Parameter Generation",
+  "abstract": "Learning to generate neural network parameters conditioned on task\ndescriptions and architecture specifications is pivotal for advancing model\nadaptability and transfer learning. Existing methods especially those based on\ndiffusion models suffer from limited scalability to large architectures,\nrigidity in handling varying network depths, and disjointed parameter\ngeneration that undermines inter-layer coherence. In this work, we propose IGPG\n(Instruction Guided Parameter Generation), an autoregressive framework that\nunifies parameter synthesis across diverse tasks and architectures. IGPG\nleverages a VQ-VAE and an autoregressive model to generate neural network\nparameters, conditioned on task instructions, dataset, and architecture\ndetails. By autoregressively generating neural network weights' tokens, IGPG\nensures inter-layer coherence and enables efficient adaptation across models\nand datasets. Operating at the token level, IGPG effectively captures complex\nparameter distributions aggregated from a broad spectrum of pretrained models.\nExtensive experiments on multiple vision datasets demonstrate that IGPG\nconsolidates diverse pretrained models into a single, flexible generative\nframework. The synthesized parameters achieve competitive or superior\nperformance relative to state-of-the-art methods, especially in terms of\nscalability and efficiency when applied to large architectures. These results\nunderscore ICPG potential as a powerful tool for pretrained weight retrieval,\nmodel selection, and rapid task-specific fine-tuning.",
+  "hf_url": "https://huggingface.co/papers/2504.02012",
+  "arxiv_url": "https://arxiv.org/abs/2504.02012",
+  "published_at": "2025-04-02T05:50:19.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "VQ-VAE",
+    "autoregressive framework",
+    "parameter synthesis",
+    "neural network weights' tokens",
+    "inter-layer coherence",
+    "pretrained models",
+    "vision datasets",
+    "parameter generation",
+    "task-specific fine-tuning"
+  ],
+  "authors": [
+    "Soro Bedionita",
+    "Bruno Andreis",
+    "Song Chong",
+    "Sung Ju Hwang"
+  ]
+}

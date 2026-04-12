@@ -1,0 +1,34 @@
+{
+  "id": "2509.01360",
+  "title": "M3Ret: Unleashing Zero-shot Multimodal Medical Image Retrieval via\n  Self-Supervision",
+  "abstract": "Medical image retrieval is essential for clinical decision-making and\ntranslational research, relying on discriminative visual representations. Yet,\ncurrent methods remain fragmented, relying on separate architectures and\ntraining strategies for 2D, 3D, and video-based medical data. This\nmodality-specific design hampers scalability and inhibits the development of\nunified representations. To enable unified learning, we curate a large-scale\nhybrid-modality dataset comprising 867,653 medical imaging samples, including\n2D X-rays and ultrasounds, RGB endoscopy videos, and 3D CT scans. Leveraging\nthis dataset, we train M3Ret, a unified visual encoder without any\nmodality-specific customization. It successfully learns transferable\nrepresentations using both generative (MAE) and contrastive (SimDINO)\nself-supervised learning (SSL) paradigms. Our approach sets a new\nstate-of-the-art in zero-shot image-to-image retrieval across all individual\nmodalities, surpassing strong baselines such as DINOv3 and the text-supervised\nBMC-CLIP. More remarkably, strong cross-modal alignment emerges without paired\ndata, and the model generalizes to unseen MRI tasks, despite never observing\nMRI during pretraining, demonstrating the generalizability of purely visual\nself-supervision to unseen modalities. Comprehensive analyses further validate\nthe scalability of our framework across model and data sizes. These findings\ndeliver a promising signal to the medical imaging community, positioning M3Ret\nas a step toward foundation models for visual SSL in multimodal medical image\nunderstanding.",
+  "hf_url": "https://huggingface.co/papers/2509.01360",
+  "arxiv_url": "https://arxiv.org/abs/2509.01360",
+  "published_at": "2025-09-01T10:59:39.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "visual encoder",
+    "self-supervised learning",
+    "SSL",
+    "generative",
+    "contrastive",
+    "MAE",
+    "SimDINO",
+    "zero-shot image-to-image retrieval",
+    "cross-modal alignment",
+    "foundation models",
+    "multimodal medical image understanding"
+  ],
+  "authors": [
+    "Che Liu",
+    "Zheng Jiang",
+    "Chengyu Fang",
+    "Heng Guo",
+    "Yan-Jie Zhou",
+    "Jiaqi Qu",
+    "Le Lu",
+    "Minfeng Xu"
+  ]
+}

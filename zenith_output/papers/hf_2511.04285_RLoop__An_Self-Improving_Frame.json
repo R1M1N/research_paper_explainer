@@ -1,0 +1,35 @@
+{
+  "id": "2511.04285",
+  "title": "RLoop: An Self-Improving Framework for Reinforcement Learning with\n  Iterative Policy Initialization",
+  "abstract": "While Reinforcement Learning for Verifiable Rewards (RLVR) is powerful for\ntraining large reasoning models, its training dynamics harbor a critical\nchallenge: RL overfitting, where models gain training rewards but lose\ngeneralization. Our analysis reveals this is driven by policy\nover-specialization and catastrophic forgetting of diverse solutions generated\nduring training. Standard optimization discards this valuable inter-step policy\ndiversity. To address this, we introduce RLoop, a self-improving framework\nbuilt on iterative policy initialization. RLoop transforms the standard\ntraining process into a virtuous cycle: it first uses RL to explore the\nsolution space from a given policy, then filters the successful trajectories to\ncreate an expert dataset. This dataset is used via Rejection-sampling\nFine-Tuning (RFT) to refine the initial policy, creating a superior starting\npoint for the next iteration. This loop of exploration and exploitation via\niterative re-initialization effectively converts transient policy variations\ninto robust performance gains. Our experiments show RLoop mitigates forgetting\nand substantially improves generalization, boosting average accuracy by 9% and\npass@32 by over 15% compared to vanilla RL.",
+  "hf_url": "https://huggingface.co/papers/2511.04285",
+  "arxiv_url": "https://arxiv.org/abs/2511.04285",
+  "published_at": "2025-11-06T11:27:16.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement Learning for Verifiable Rewards",
+    "RLVR",
+    "RL overfitting",
+    "policy over-specialization",
+    "catastrophic forgetting",
+    "iterative policy initialization",
+    "RLoop",
+    "Rejection-sampling Fine-Tuning",
+    "RFT",
+    "exploration",
+    "exploitation",
+    "transient policy variations",
+    "robust performance gains",
+    "pass@32"
+  ],
+  "authors": [
+    "Zeng Zhiyuan",
+    "Jiashuo Liu",
+    "Zhangyue Yin",
+    "Ge Zhang",
+    "Wenhao Huang",
+    "Xipeng Qiu"
+  ]
+}

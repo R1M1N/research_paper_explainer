@@ -1,0 +1,29 @@
+{
+  "id": "2505.22918",
+  "title": "Re-ttention: Ultra Sparse Visual Generation via Attention Statistical\n  Reshape",
+  "abstract": "Diffusion Transformers (DiT) have become the de-facto model for generating\nhigh-quality visual content like videos and images. A huge bottleneck is the\nattention mechanism where complexity scales quadratically with resolution and\nvideo length. One logical way to lessen this burden is sparse attention, where\nonly a subset of tokens or patches are included in the calculation. However,\nexisting techniques fail to preserve visual quality at extremely high sparsity\nlevels and might even incur non-negligible compute overheads. % To address this\nconcern, we propose Re-ttention, which implements very high sparse attention\nfor visual generation models by leveraging the temporal redundancy of Diffusion\nModels to overcome the probabilistic normalization shift within the attention\nmechanism. Specifically, Re-ttention reshapes attention scores based on the\nprior softmax distribution history in order to preserve the visual quality of\nthe full quadratic attention at very high sparsity levels. % Experimental\nresults on T2V/T2I models such as CogVideoX and the PixArt DiTs demonstrate\nthat Re-ttention requires as few as 3.1\\% of the tokens during inference,\noutperforming contemporary methods like FastDiTAttn, Sparse VideoGen and\nMInference. Further, we measure latency to show that our method can attain over\n45\\% end-to-end % and over 92\\% self-attention latency reduction on an H100 GPU\nat negligible overhead cost.\n  Code available online here:\nhttps://github.com/cccrrrccc/Re-ttention{https://github.com/cccrrrccc/Re-ttention}",
+  "hf_url": "https://huggingface.co/papers/2505.22918",
+  "arxiv_url": "https://arxiv.org/abs/2505.22918",
+  "published_at": "2025-05-28T22:39:12.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/cccrrrccc/re-ttention",
+  "org": null,
+  "tags": [
+    "Diffusion Transformers",
+    "sparse attention",
+    "visual generation models",
+    "probabilistic normalization shift",
+    "Re-ttention",
+    "attention scores",
+    "softmax distribution",
+    "latency reduction",
+    "H100 GPU"
+  ],
+  "authors": [
+    "Ruichen Chen",
+    "Keith G. Mills",
+    "Liyao Jiang",
+    "Chao Gao",
+    "Di Niu"
+  ]
+}

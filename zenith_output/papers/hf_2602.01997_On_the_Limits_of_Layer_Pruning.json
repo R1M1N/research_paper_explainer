@@ -1,0 +1,30 @@
+{
+  "id": "2602.01997",
+  "title": "On the Limits of Layer Pruning for Generative Reasoning in LLMs",
+  "abstract": "Recent works have shown that layer pruning can compress large language models (LLMs) while retaining strong performance on classification benchmarks with little or no finetuning. However, existing pruning techniques often suffer severe degradation on generative reasoning tasks. Through a systematic study across multiple model families, we find that tasks requiring multi-step reasoning are particularly sensitive to depth reduction. Beyond surface-level text degeneration, we observe degradation of critical algorithmic capabilities, including arithmetic computation for mathematical reasoning and balanced parenthesis generation for code synthesis. Under realistic post-training constraints, without access to pretraining-scale data or compute, we evaluate a simple mitigation strategy based on supervised finetuning with Self-Generated Responses. This approach achieves strong recovery on classification tasks, retaining up to 90\\% of baseline performance, and yields substantial gains of up to 20--30 percentage points on generative benchmarks compared to prior post-pruning techniques. Crucially, despite these gains, recovery for generative reasoning remains fundamentally limited relative to classification tasks and is viable primarily at lower pruning ratios. Overall, we characterize the practical limits of layer pruning for generative reasoning and provide guidance on when depth reduction can be applied effectively under constrained post-training regimes.",
+  "hf_url": "https://huggingface.co/papers/2602.01997",
+  "arxiv_url": "https://arxiv.org/abs/2602.01997",
+  "published_at": "2026-02-02T11:57:22.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/safal312/on-the-limits-of-layer-pruning",
+  "org": "newyorkuniversity",
+  "tags": [
+    "layer pruning",
+    "large language models",
+    "classification benchmarks",
+    "generative reasoning tasks",
+    "multi-step reasoning",
+    "arithmetic computation",
+    "balanced parenthesis generation",
+    "post-training",
+    "supervised finetuning",
+    "Self-Generated Responses"
+  ],
+  "authors": [
+    "Safal Shrestha",
+    "Anubhav Shrestha",
+    "Aadim Nepal",
+    "Minwu Kim",
+    "Keith Ross"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2503.08893",
+  "title": "EvalTree: Profiling Language Model Weaknesses via Hierarchical\n  Capability Trees",
+  "abstract": "An ideal model evaluation should achieve two goals: identifying where the\nmodel fails and providing actionable improvement guidance. Toward these goals\nfor Language Model (LM) evaluations, we formulate the problem of generating a\nweakness profile, a set of weaknesses expressed in natural language, given an\nLM's performance on every individual instance in a benchmark. We introduce a\nsuite of quantitative assessments to compare different weakness profiling\nmethods. We also propose a weakness profiling method EvalTree. It constructs a\ncapability tree where each node represents a capability described in natural\nlanguage and is linked to a subset of benchmark instances that specifically\nevaluate this capability; it then extracts nodes where the LM performs poorly\nto generate a weakness profile. On the MATH and WildChat benchmarks, we show\nthat EvalTree outperforms baseline weakness profiling methods by identifying\nweaknesses more precisely and comprehensively. Weakness profiling further\nenables weakness-guided data collection, and training data collection guided by\nEvalTree-identified weaknesses improves LM performance more than other data\ncollection strategies. We also show how EvalTree exposes flaws in Chatbot\nArena's human-voter-based evaluation practice. To facilitate future work, we\nrelease our code and an interface that allows practitioners to interactively\nexplore the capability trees built by EvalTree.",
+  "hf_url": "https://huggingface.co/papers/2503.08893",
+  "arxiv_url": "https://arxiv.org/abs/2503.08893",
+  "published_at": "2025-03-11T21:12:48.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/Zhiyuan-Zeng/EvalTree",
+  "org": null,
+  "tags": [
+    "Language Model",
+    "weakness profile",
+    "capability tree",
+    "MATH benchmark",
+    "WildChat benchmark",
+    "Chatbot Arena",
+    "human-voter-based evaluation"
+  ],
+  "authors": [
+    "Zhiyuan Zeng",
+    "Yizhong Wang",
+    "Hannaneh Hajishirzi",
+    "Pang Wei Koh"
+  ]
+}

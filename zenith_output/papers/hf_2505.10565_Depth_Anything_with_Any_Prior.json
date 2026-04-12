@@ -1,0 +1,34 @@
+{
+  "id": "2505.10565",
+  "title": "Depth Anything with Any Prior",
+  "abstract": "This work presents Prior Depth Anything, a framework that combines incomplete\nbut precise metric information in depth measurement with relative but complete\ngeometric structures in depth prediction, generating accurate, dense, and\ndetailed metric depth maps for any scene. To this end, we design a\ncoarse-to-fine pipeline to progressively integrate the two complementary depth\nsources. First, we introduce pixel-level metric alignment and distance-aware\nweighting to pre-fill diverse metric priors by explicitly using depth\nprediction. It effectively narrows the domain gap between prior patterns,\nenhancing generalization across varying scenarios. Second, we develop a\nconditioned monocular depth estimation (MDE) model to refine the inherent noise\nof depth priors. By conditioning on the normalized pre-filled prior and\nprediction, the model further implicitly merges the two complementary depth\nsources. Our model showcases impressive zero-shot generalization across depth\ncompletion, super-resolution, and inpainting over 7 real-world datasets,\nmatching or even surpassing previous task-specific methods. More importantly,\nit performs well on challenging, unseen mixed priors and enables test-time\nimprovements by switching prediction models, providing a flexible\naccuracy-efficiency trade-off while evolving with advancements in MDE models.",
+  "hf_url": "https://huggingface.co/papers/2505.10565",
+  "arxiv_url": "https://arxiv.org/abs/2505.10565",
+  "published_at": "2025-05-15T17:59:50.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/SpatialVision/Prior-Depth-Anything",
+  "org": null,
+  "tags": [
+    "metric alignment",
+    "distance-aware weighting",
+    "conditioned monocular depth estimation",
+    "MDE",
+    "depth prior refinement",
+    "domain gap",
+    "zero-shot generalization",
+    "depth completion",
+    "super-resolution",
+    "depth inpainting",
+    "mixed priors",
+    "test-time improvements"
+  ],
+  "authors": [
+    "Zehan Wang",
+    "Siyu Chen",
+    "Lihe Yang",
+    "Jialei Wang",
+    "Ziang Zhang",
+    "Hengshuang Zhao",
+    "Zhou Zhao"
+  ]
+}

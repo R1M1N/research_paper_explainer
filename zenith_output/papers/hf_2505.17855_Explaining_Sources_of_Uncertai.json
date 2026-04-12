@@ -1,0 +1,29 @@
+{
+  "id": "2505.17855",
+  "title": "Explaining Sources of Uncertainty in Automated Fact-Checking",
+  "abstract": "Understanding sources of a model's uncertainty regarding its predictions is\ncrucial for effective human-AI collaboration. Prior work proposes using\nnumerical uncertainty or hedges (\"I'm not sure, but ...\"), which do not explain\nuncertainty that arises from conflicting evidence, leaving users unable to\nresolve disagreements or rely on the output. We introduce CLUE\n(Conflict-and-Agreement-aware Language-model Uncertainty Explanations), the\nfirst framework to generate natural language explanations of model uncertainty\nby (i) identifying relationships between spans of text that expose\nclaim-evidence or inter-evidence conflicts and agreements that drive the\nmodel's predictive uncertainty in an unsupervised way, and (ii) generating\nexplanations via prompting and attention steering that verbalize these critical\ninteractions. Across three language models and two fact-checking datasets, we\nshow that CLUE produces explanations that are more faithful to the model's\nuncertainty and more consistent with fact-checking decisions than prompting for\nuncertainty explanations without span-interaction guidance. Human evaluators\njudge our explanations to be more helpful, more informative, less redundant,\nand more logically consistent with the input than this baseline. CLUE requires\nno fine-tuning or architectural changes, making it plug-and-play for any\nwhite-box language model. By explicitly linking uncertainty to evidence\nconflicts, it offers practical support for fact-checking and generalises\nreadily to other tasks that require reasoning over complex information.",
+  "hf_url": "https://huggingface.co/papers/2505.17855",
+  "arxiv_url": "https://arxiv.org/abs/2505.17855",
+  "published_at": "2025-05-23T13:06:43.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "knowledge graphs",
+    "span-interaction guidance",
+    "claim-evidence",
+    "inter-evidence conflicts",
+    "agreements",
+    "predictive uncertainty",
+    "prompting",
+    "attention steering",
+    "fact-checking datasets",
+    "white-box language models"
+  ],
+  "authors": [
+    "Jingyi Sun",
+    "Greta Warren",
+    "Irina Shklovski",
+    "Isabelle Augenstein"
+  ]
+}

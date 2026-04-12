@@ -1,0 +1,24 @@
+{
+  "id": "2510.13697",
+  "title": "On Pretraining for Project-Level Code Completion",
+  "abstract": "Repository-level pretraining is commonly used to enable large language models\nfor code to leverage codebase-wide context. This enhances their ability to\ngenerate accurate and context-aware code completions. In this work, we\ninvestigate how different repository-processing strategies affect in-context\nlearning in OpenCoder, a 1.5B-parameter model. We extend its context window\nfrom 4,096 to 16,384 tokens by training on additional 1B tokens of curated\nrepository-level data. Despite relying on a smaller dataset than competing\nmodels (which often use hundreds of billions of tokens), our model achieves\ncomparable performance on the Long Code Arena benchmark. We find that various\nrepository-processing techniques yield similarly strong results, with the\nprimary gain coming from adapting to a new rotary positional embedding (RoPE)\nscaling parameter. Finally, we show that a simpler file-level training approach\nat the original sequence length remains highly effective, opening up\nrepository-level code completion research to settings with more constrained\ndata and compute resources.",
+  "hf_url": "https://huggingface.co/papers/2510.13697",
+  "arxiv_url": "https://arxiv.org/abs/2510.13697",
+  "published_at": "2025-10-15T15:55:19.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": "JetBrains-Research",
+  "tags": [
+    "repository-level pretraining",
+    "code completions",
+    "OpenCoder",
+    "context window",
+    "rotary positional embedding (RoPE)",
+    "Long Code Arena benchmark",
+    "file-level training"
+  ],
+  "authors": [
+    "Maksim Sapronov",
+    "Evgeniy Glukhov"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2508.18370",
+  "title": "Training Language Model Agents to Find Vulnerabilities with CTF-Dojo",
+  "abstract": "Large language models (LLMs) have demonstrated exceptional capabilities when\ntrained within executable runtime environments, notably excelling at software\nengineering tasks through verified feedback loops. Yet, scalable and\ngeneralizable execution-grounded environments remain scarce, limiting progress\nin training more capable ML agents. We introduce CTF-Dojo, the first\nlarge-scale executable runtime tailored for training LLMs with verifiable\nfeedback, featuring 658 fully functional Capture-The-Flag (CTF)-style\nchallenges containerized in Docker with guaranteed reproducibility. To enable\nrapid scaling without manual intervention, we develop CTF-Forge, an automated\npipeline that transforms publicly available artifacts into ready-to-use\nexecution environments in minutes, eliminating weeks of expert configuration\ntraditionally required. We trained LLM-based agents on just 486 high-quality,\nexecution-verified trajectories from CTF-Dojo, achieving up to 11.6% absolute\ngains over strong baselines across three competitive benchmarks: InterCode-CTF,\nNYU CTF Bench, and Cybench. Our best-performing 32B model reaches 31.9% Pass@1,\nestablishing a new open-weight state-of-the-art that rivals frontier models\nlike DeepSeek-V3-0324 and Gemini-2.5-Flash. By framing CTF-style tasks as a\nbenchmark for executable-agent learning, CTF-Dojo demonstrates that\nexecution-grounded training signals are not only effective but pivotal in\nadvancing high-performance ML agents without dependence on costly proprietary\nsystems.",
+  "hf_url": "https://huggingface.co/papers/2508.18370",
+  "arxiv_url": "https://arxiv.org/abs/2508.18370",
+  "published_at": "2025-08-25T18:02:23.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/amazon-science/CTF-Dojo",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "software engineering tasks",
+    "verified feedback loops",
+    "CTF-Dojo",
+    "Capture-The-Flag",
+    "Docker",
+    "CTF-Forge",
+    "automated pipeline",
+    "execution-verified trajectories",
+    "InterCode-CTF",
+    "NYU CTF Bench",
+    "Cybench",
+    "Pass@1",
+    "DeepSeek-V3-0324",
+    "Gemini-2.5-Flash",
+    "executable-agent learning"
+  ],
+  "authors": [
+    "Terry Yue Zhuo",
+    "Dingmin Wang",
+    "Hantian Ding",
+    "Varun Kumar",
+    "Zijian Wang"
+  ]
+}

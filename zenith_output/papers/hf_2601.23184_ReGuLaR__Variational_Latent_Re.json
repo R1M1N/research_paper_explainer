@@ -1,0 +1,27 @@
+{
+  "id": "2601.23184",
+  "title": "ReGuLaR: Variational Latent Reasoning Guided by Rendered Chain-of-Thought",
+  "abstract": "While Chain-of-Thought (CoT) significantly enhances the performance of Large Language Models (LLMs), explicit reasoning chains introduce substantial computational redundancy. Recent latent reasoning methods attempt to mitigate this by compressing reasoning processes into latent space, but often suffer from severe performance degradation due to the lack of appropriate compression guidance. In this study, we propose Rendered CoT-Guided variational Latent Reasoning (ReGuLaR), a simple yet novel latent learning paradigm resolving this issue. Fundamentally, we formulate latent reasoning within the Variational Auto-Encoding (VAE) framework, sampling the current latent reasoning state from the posterior distribution conditioned on previous ones. Specifically, when learning this variational latent reasoning model, we render explicit reasoning chains as images, from which we extract dense visual-semantic representations to regularize the posterior distribution, thereby achieving efficient compression with minimal information loss. Extensive experiments demonstrate that ReGuLaR significantly outperforms existing latent reasoning methods across both computational efficiency and reasoning effectiveness, and even surpasses CoT through multi-modal reasoning, providing a new and insightful solution to latent reasoning. Code: https://github.com/FanmengWang/ReGuLaR.",
+  "hf_url": "https://huggingface.co/papers/2601.23184",
+  "arxiv_url": "https://arxiv.org/abs/2601.23184",
+  "published_at": "2026-01-30T17:08:06.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/FanmengWang/ReGuLaR",
+  "org": null,
+  "tags": [
+    "Chain-of-Thought",
+    "Large Language Models",
+    "latent reasoning",
+    "Variational Auto-Encoding",
+    "posterior distribution",
+    "visual-semantic representations",
+    "multi-modal reasoning"
+  ],
+  "authors": [
+    "Fanmeng Wang",
+    "Haotian Liu",
+    "Guojiang Zhao",
+    "Hongteng Xu",
+    "Zhifeng Gao"
+  ]
+}

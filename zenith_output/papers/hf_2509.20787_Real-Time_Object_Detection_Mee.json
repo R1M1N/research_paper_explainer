@@ -1,0 +1,32 @@
+{
+  "id": "2509.20787",
+  "title": "Real-Time Object Detection Meets DINOv3",
+  "abstract": "Benefiting from the simplicity and effectiveness of Dense O2O and MAL, DEIM\nhas become the mainstream training framework for real-time DETRs, significantly\noutperforming the YOLO series. In this work, we extend it with DINOv3 features,\nresulting in DEIMv2. DEIMv2 spans eight model sizes from X to Atto, covering\nGPU, edge, and mobile deployment. For the X, L, M, and S variants, we adopt\nDINOv3-pretrained or distilled backbones and introduce a Spatial Tuning Adapter\n(STA), which efficiently converts DINOv3's single-scale output into multi-scale\nfeatures and complements strong semantics with fine-grained details to enhance\ndetection. For ultra-lightweight models (Nano, Pico, Femto, and Atto), we\nemploy HGNetv2 with depth and width pruning to meet strict resource budgets.\nTogether with a simplified decoder and an upgraded Dense O2O, this unified\ndesign enables DEIMv2 to achieve a superior performance-cost trade-off across\ndiverse scenarios, establishing new state-of-the-art results. Notably, our\nlargest model, DEIMv2-X, achieves 57.8 AP with only 50.3 million parameters,\nsurpassing prior X-scale models that require over 60 million parameters for\njust 56.5 AP. On the compact side, DEIMv2-S is the first sub-10 million model\n(9.71 million) to exceed the 50 AP milestone on COCO, reaching 50.9 AP. Even\nthe ultra-lightweight DEIMv2-Pico, with just 1.5 million parameters, delivers\n38.5 AP, matching YOLOv10-Nano (2.3 million) with around 50 percent fewer\nparameters. Our code and pre-trained models are available at\nhttps://github.com/Intellindust-AI-Lab/DEIMv2",
+  "hf_url": "https://huggingface.co/papers/2509.20787",
+  "arxiv_url": "https://arxiv.org/abs/2509.20787",
+  "published_at": "2025-09-25T06:14:00.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/Intellindust-AI-Lab/DEIMv2",
+  "org": null,
+  "tags": [
+    "Dense O2O",
+    "MAL",
+    "DETRs",
+    "YOLO",
+    "DINOv3",
+    "Spatial Tuning Adapter",
+    "STA",
+    "HGNetv2",
+    "depth and width pruning",
+    "Dense O2O",
+    "AP",
+    "COCO"
+  ],
+  "authors": [
+    "Shihua Huang",
+    "Yongjie Hou",
+    "Longfei Liu",
+    "Xuanlong Yu",
+    "Xi Shen"
+  ]
+}

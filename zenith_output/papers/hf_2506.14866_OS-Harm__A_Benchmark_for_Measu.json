@@ -1,0 +1,35 @@
+{
+  "id": "2506.14866",
+  "title": "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents",
+  "abstract": "Computer use agents are LLM-based agents that can directly interact with a\ngraphical user interface, by processing screenshots or accessibility trees.\nWhile these systems are gaining popularity, their safety has been largely\noverlooked, despite the fact that evaluating and understanding their potential\nfor harmful behavior is essential for widespread adoption. To address this gap,\nwe introduce OS-Harm, a new benchmark for measuring safety of computer use\nagents. OS-Harm is built on top of the OSWorld environment and aims to test\nmodels across three categories of harm: deliberate user misuse, prompt\ninjection attacks, and model misbehavior. To cover these cases, we create 150\ntasks that span several types of safety violations (harassment, copyright\ninfringement, disinformation, data exfiltration, etc.) and require the agent to\ninteract with a variety of OS applications (email client, code editor, browser,\netc.). Moreover, we propose an automated judge to evaluate both accuracy and\nsafety of agents that achieves high agreement with human annotations (0.76 and\n0.79 F1 score). We evaluate computer use agents based on a range of frontier\nmodels - such as o4-mini, Claude 3.7 Sonnet, Gemini 2.5 Pro - and provide\ninsights into their safety. In particular, all models tend to directly comply\nwith many deliberate misuse queries, are relatively vulnerable to static prompt\ninjections, and occasionally perform unsafe actions. The OS-Harm benchmark is\navailable at https://github.com/tml-epfl/os-harm.",
+  "hf_url": "https://huggingface.co/papers/2506.14866",
+  "arxiv_url": "https://arxiv.org/abs/2506.14866",
+  "published_at": "2025-06-17T17:59:31.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/tml-epfl/os-harm",
+  "org": null,
+  "tags": [
+    "LLM-based agents",
+    "OS-Harm",
+    "OSWorld environment",
+    "deliberate user misuse",
+    "prompt injection attacks",
+    "model misbehavior",
+    "harassment",
+    "copyright infringement",
+    "disinformation",
+    "data exfiltration",
+    "automated judge",
+    "F1 score",
+    "GUI"
+  ],
+  "authors": [
+    "Thomas Kuntz",
+    "Agatha Duzan",
+    "Hao Zhao",
+    "Francesco Croce",
+    "Zico Kolter",
+    "Nicolas Flammarion",
+    "Maksym Andriushchenko"
+  ]
+}

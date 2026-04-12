@@ -1,0 +1,27 @@
+{
+  "id": "2602.10229",
+  "title": "Latent Thoughts Tuning: Bridging Context and Reasoning with Fused Information in Latent Tokens",
+  "abstract": "While explicit Chain-of-Thought (CoT) equips Large Language Models (LLMs) with strong reasoning capabilities, it requires models to verbalize every intermediate step in text tokens, constraining the model thoughts to the discrete vocabulary space. Recently, reasoning in continuous latent space has emerged as a promising alternative, enabling more robust inference and flexible computation beyond discrete token constraints. However, current latent paradigms often suffer from feature collapse and instability, stemming from distribution mismatches when recurrently using hidden states as the input embeddings, or alignment issues when relying on assistant models. To address this, we propose Latent Thoughts Tuning (LT-Tuning), a framework that redefines how latent thoughts are constructed and deployed. Instead of relying solely on raw hidden states, our method introduces a Context-Prediction-Fusion mechanism that jointly leveraging contextual hidden states and predictive semantic guidance from the vocabulary embedding space. Combined with a progressive three-stage curriculum learning pipeline, LT-Tuning also enables dynamically switching between latent and explicit thinking modes. Experiments demonstrate that our method outperforms existing latent reasoning baselines, effectively mitigating feature collapse and achieving robust reasoning accuracy.",
+  "hf_url": "https://huggingface.co/papers/2602.10229",
+  "arxiv_url": "https://arxiv.org/abs/2602.10229",
+  "published_at": "2026-02-10T19:19:10.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/NeosKnight233/Latent-Thoughts-Tuning",
+  "org": "UIC-R2-lab",
+  "tags": [
+    "Chain-of-Thought",
+    "Large Language Models",
+    "latent space",
+    "hidden states",
+    "vocabulary embedding space",
+    "Context-Prediction-Fusion",
+    "curriculum learning",
+    "feature collapse",
+    "reasoning accuracy"
+  ],
+  "authors": [
+    "Weihao Liu",
+    "Dehai Min",
+    "Lu Cheng"
+  ]
+}

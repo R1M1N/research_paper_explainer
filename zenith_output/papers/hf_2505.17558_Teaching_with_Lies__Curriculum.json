@@ -1,0 +1,29 @@
+{
+  "id": "2505.17558",
+  "title": "Teaching with Lies: Curriculum DPO on Synthetic Negatives for\n  Hallucination Detection",
+  "abstract": "Aligning large language models (LLMs) to accurately detect hallucinations\nremains a significant challenge due to the sophisticated nature of hallucinated\ntext. Recognizing that hallucinated samples typically exhibit higher deceptive\nquality than traditional negative samples, we use these carefully engineered\nhallucinations as negative examples in the DPO alignment procedure. Our method\nincorporates a curriculum learning strategy, gradually transitioning the\ntraining from easier samples, identified based on the greatest reduction in\nprobability scores from independent fact checking models, to progressively\nharder ones. This structured difficulty scaling ensures stable and incremental\nlearning. Experimental evaluation demonstrates that our HaluCheck models,\ntrained with curriculum DPO approach and high quality negative samples,\nsignificantly improves model performance across various metrics, achieving\nimprovements of upto 24% on difficult benchmarks like MedHallu and HaluEval.\nAdditionally, HaluCheck models demonstrate robustness in zero-shot settings,\nsignificantly outperforming larger state-of-the-art models across various\nbenchmarks.",
+  "hf_url": "https://huggingface.co/papers/2505.17558",
+  "arxiv_url": "https://arxiv.org/abs/2505.17558",
+  "published_at": "2025-05-23T07:05:09.000Z",
+  "upvotes": 15,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLMs",
+    "hallucinations",
+    "DPO alignment procedure",
+    "curriculum learning",
+    "probability scores",
+    "fact checking models",
+    "HaluCheck models",
+    "MedHallu",
+    "HaluEval",
+    "zero-shot settings"
+  ],
+  "authors": [
+    "Shrey Pandit",
+    "Ashwin Vinod",
+    "Liu Leqi",
+    "Ying Ding"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2506.23151",
+  "title": "MEMFOF: High-Resolution Training for Memory-Efficient Multi-Frame\n  Optical Flow Estimation",
+  "abstract": "Recent advances in optical flow estimation have prioritized accuracy at the\ncost of growing GPU memory consumption, particularly for high-resolution\n(FullHD) inputs. We introduce MEMFOF, a memory-efficient multi-frame optical\nflow method that identifies a favorable trade-off between multi-frame\nestimation and GPU memory usage. Notably, MEMFOF requires only 2.09 GB of GPU\nmemory at runtime for 1080p inputs, and 28.5 GB during training, which uniquely\npositions our method to be trained at native 1080p without the need for\ncropping or downsampling. We systematically revisit design choices from\nRAFT-like architectures, integrating reduced correlation volumes and\nhigh-resolution training protocols alongside multi-frame estimation, to achieve\nstate-of-the-art performance across multiple benchmarks while substantially\nreducing memory overhead. Our method outperforms more resource-intensive\nalternatives in both accuracy and runtime efficiency, validating its robustness\nfor flow estimation at high resolutions. At the time of submission, our method\nranks first on the Spring benchmark with a 1-pixel (1px) outlier rate of 3.289,\nleads Sintel (clean) with an endpoint error (EPE) of 0.963, and achieves the\nbest Fl-all error on KITTI-2015 at 2.94%. The code is available at\nhttps://github.com/msu-video-group/memfof.",
+  "hf_url": "https://huggingface.co/papers/2506.23151",
+  "arxiv_url": "https://arxiv.org/abs/2506.23151",
+  "published_at": "2025-06-29T09:01:42.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/msu-video-group/memfof",
+  "org": null,
+  "tags": [
+    "optical flow estimation",
+    "MEMFOF",
+    "GPU memory",
+    "multi-frame estimation",
+    "correlation volumes",
+    "high-resolution training",
+    "RAFT-like architectures",
+    "Spring benchmark",
+    "Sintel benchmark",
+    "KITTI-2015 benchmark",
+    "endpoint error",
+    "Fl-all error"
+  ],
+  "authors": [
+    "Vladislav Bargatin",
+    "Egor Chistov",
+    "Alexander Yakovenko",
+    "Dmitriy Vatolin"
+  ]
+}

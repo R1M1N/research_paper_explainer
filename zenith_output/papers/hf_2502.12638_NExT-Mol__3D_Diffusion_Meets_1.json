@@ -1,0 +1,33 @@
+{
+  "id": "2502.12638",
+  "title": "NExT-Mol: 3D Diffusion Meets 1D Language Modeling for 3D Molecule\n  Generation",
+  "abstract": "3D molecule generation is crucial for drug discovery and material design.\nWhile prior efforts focus on 3D diffusion models for their benefits in modeling\ncontinuous 3D conformers, they overlook the advantages of 1D SELFIES-based\nLanguage Models (LMs), which can generate 100% valid molecules and leverage the\nbillion-scale 1D molecule datasets. To combine these advantages for 3D molecule\ngeneration, we propose a foundation model -- NExT-Mol: 3D Diffusion Meets 1D\nLanguage Modeling for 3D Molecule Generation. NExT-Mol uses an extensively\npretrained molecule LM for 1D molecule generation, and subsequently predicts\nthe generated molecule's 3D conformers with a 3D diffusion model. We enhance\nNExT-Mol's performance by scaling up the LM's model size, refining the\ndiffusion neural architecture, and applying 1D to 3D transfer learning.\nNotably, our 1D molecule LM significantly outperforms baselines in\ndistributional similarity while ensuring validity, and our 3D diffusion model\nachieves leading performances in conformer prediction. Given these improvements\nin 1D and 3D modeling, NExT-Mol achieves a 26% relative improvement in 3D FCD\nfor de novo 3D generation on GEOM-DRUGS, and a 13% average relative gain for\nconditional 3D generation on QM9-2014. Our codes and pretrained checkpoints are\navailable at https://github.com/acharkq/NExT-Mol.",
+  "hf_url": "https://huggingface.co/papers/2502.12638",
+  "arxiv_url": "https://arxiv.org/abs/2502.12638",
+  "published_at": "2025-02-18T08:40:13.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/acharkq/next-mol",
+  "org": null,
+  "tags": [
+    "SELFIES-based Language Models",
+    "3D diffusion models",
+    "NExT-Mol",
+    "3D conformers",
+    "distributional similarity",
+    "3D FCD",
+    "GEOM-DRUGS",
+    "QM9-2014"
+  ],
+  "authors": [
+    "Zhiyuan Liu",
+    "Yanchen Luo",
+    "Han Huang",
+    "Enzhi Zhang",
+    "Sihang Li",
+    "Junfeng Fang",
+    "Yaorui Shi",
+    "Xiang Wang",
+    "Kenji Kawaguchi",
+    "Tat-Seng Chua"
+  ]
+}

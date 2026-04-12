@@ -1,0 +1,40 @@
+{
+  "id": "2509.21574",
+  "title": "X-Streamer: Unified Human World Modeling with Audiovisual Interaction",
+  "abstract": "We introduce X-Streamer, an end-to-end multimodal human world modeling\nframework for building digital human agents capable of infinite interactions\nacross text, speech, and video within a single unified architecture. Starting\nfrom a single portrait, X-Streamer enables real-time, open-ended video calls\ndriven by streaming multimodal inputs. At its core is a Thinker-Actor\ndual-transformer architecture that unifies multimodal understanding and\ngeneration, turning a static portrait into persistent and intelligent\naudiovisual interactions. The Thinker module perceives and reasons over\nstreaming user inputs, while its hidden states are translated by the Actor into\nsynchronized multimodal streams in real time. Concretely, the Thinker leverages\na pretrained large language-speech model, while the Actor employs a chunk-wise\nautoregressive diffusion model that cross-attends to the Thinker's hidden\nstates to produce time-aligned multimodal responses with interleaved discrete\ntext and audio tokens and continuous video latents. To ensure long-horizon\nstability, we design inter- and intra-chunk attentions with time-aligned\nmultimodal positional embeddings for fine-grained cross-modality alignment and\ncontext retention, further reinforced by chunk-wise diffusion forcing and\nglobal identity referencing. X-Streamer runs in real time on two A100 GPUs,\nsustaining hours-long consistent video chat experiences from arbitrary\nportraits and paving the way toward unified world modeling of interactive\ndigital humans.",
+  "hf_url": "https://huggingface.co/papers/2509.21574",
+  "arxiv_url": "https://arxiv.org/abs/2509.21574",
+  "published_at": "2025-09-25T20:53:27.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "multimodal human world modeling",
+    "Thinker-Actor dual-transformer architecture",
+    "Thinker module",
+    "Actor module",
+    "pretrained large language-speech model",
+    "chunk-wise autoregressive diffusion model",
+    "cross-attention",
+    "time-aligned multimodal responses",
+    "discrete text and audio tokens",
+    "continuous video latents",
+    "inter-chunk attentions",
+    "intra-chunk attentions",
+    "time-aligned multimodal positional embeddings",
+    "chunk-wise diffusion forcing",
+    "global identity referencing"
+  ],
+  "authors": [
+    "You Xie",
+    "Tianpei Gu",
+    "Zenan Li",
+    "Chenxu Zhang",
+    "Guoxian Song",
+    "Xiaochen Zhao",
+    "Chao Liang",
+    "Jianwen Jiang",
+    "Hongyi Xu",
+    "Linjie Luo"
+  ]
+}

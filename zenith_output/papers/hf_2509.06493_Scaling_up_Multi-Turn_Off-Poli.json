@@ -1,0 +1,35 @@
+{
+  "id": "2509.06493",
+  "title": "Scaling up Multi-Turn Off-Policy RL and Multi-Agent Tree Search for LLM\n  Step-Provers",
+  "abstract": "The integration of Large Language Models (LLMs) into automated theorem\nproving has shown immense promise, yet is fundamentally constrained by\nchallenges in scaling up both training-time reinforcement learning (RL) and\ninference-time compute. This paper introduces BFS-Prover-V2, a system\ndesigned to address this dual scaling problem. We present two primary\ninnovations. The first is a novel multi-turn off-policy RL framework for\ncontinually improving the performance of LLM step-prover at training time. This\nframework, inspired by the principles of AlphaZero, utilizes a multi-stage\nexpert iteration pipeline featuring adaptive tactic-level data filtering and\nperiodic retraining to surmount the performance plateaus that typically curtail\nlong-term RL in LLM-based agents. The second innovation is a planner-enhanced\nmulti-agent search architecture that scales reasoning capabilities at inference\ntime. This architecture employs a general reasoning model as a high-level\nplanner to iteratively decompose complex theorems into a sequence of simpler\nsubgoals. This hierarchical approach substantially reduces the search space,\nenabling a team of parallel prover agents to collaborate efficiently by\nleveraging a shared proof cache. We demonstrate that this dual approach to\nscaling yields state-of-the-art results on established formal mathematics\nbenchmarks. BFS-Prover-V2 achieves 95.08\\% and 41.4\\% on the MiniF2F\nand ProofNet test sets respectively. While demonstrated in the domain of formal\nmathematics, the RL and inference techniques presented in this work are of\nbroader interest and may be applied to other domains requiring long-horizon\nmulti-turn reasoning and complex search.",
+  "hf_url": "https://huggingface.co/papers/2509.06493",
+  "arxiv_url": "https://arxiv.org/abs/2509.06493",
+  "published_at": "2025-09-08T09:54:18.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "automated theorem proving",
+    "reinforcement learning",
+    "off-policy RL",
+    "AlphaZero",
+    "multi-stage expert iteration",
+    "adaptive tactic-level data filtering",
+    "periodic retraining",
+    "planner-enhanced multi-agent search",
+    "general reasoning model",
+    "high-level planner",
+    "subgoals",
+    "shared proof cache",
+    "MiniF2F",
+    "ProofNet"
+  ],
+  "authors": [
+    "Ran Xin",
+    "Zeyu Zheng",
+    "Yanchen Nie",
+    "Kun Yuan",
+    "Xia Xiao"
+  ]
+}

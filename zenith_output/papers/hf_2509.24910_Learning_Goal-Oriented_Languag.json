@@ -1,0 +1,33 @@
+{
+  "id": "2509.24910",
+  "title": "Learning Goal-Oriented Language-Guided Navigation with Self-Improving\n  Demonstrations at Scale",
+  "abstract": "Goal-oriented language-guided navigation requires robust exploration\ncapabilities for agents to navigate to specified goals in unknown environments\nwithout step-by-step instructions. Existing methods tend to exclusively utilize\nshortest-path trajectories, lacking effective exploration priors for training\nnavigation agents. To address the above challenges, we present SID, a\ngoal-oriented language-guided navigation learning approach with Self-Improving\nDemonstrations. Specifically, SID learns an initial agent on the shortest-path\ndata sampled from environments and then leverages this agent to generate novel\nexploration trajectories. The novel rollouts provide demonstrations with\nstronger exploration strategies to train a better agent, which in turn produces\nhigher-quality agent demonstrations for the next round of training. We show\nthat this iterative self-improving pipeline readily scales to new environments,\nand the resulting demonstrations can be transferred across a variety of\nlanguage-guided navigation tasks, elevating the performance ceiling in diverse\ngoal-oriented navigation tasks. Extensive experiments demonstrate that SID\nsignificantly boosts the exploration capabilities and generalization of\nnavigation agents. The resulting agent achieves new state-of-the-art\nperformance on goal-oriented language-guided navigation tasks, including\nREVERIE, SOON, notably achieving a 50.9% success rate on the unseen validation\nsplits of SOON, surpassing the prior leading approaches by a margin of 13.9%.",
+  "hf_url": "https://huggingface.co/papers/2509.24910",
+  "arxiv_url": "https://arxiv.org/abs/2509.24910",
+  "published_at": "2025-09-29T15:15:54.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/OpenGVLab/SID-VLN",
+  "org": "OpenGVLab",
+  "tags": [
+    "goal-oriented language-guided navigation",
+    "Self-Improving Demonstrations",
+    "shortest-path trajectories",
+    "exploration strategies",
+    "iterative self-improving pipeline",
+    "generalization",
+    "REVERIE",
+    "SOON"
+  ],
+  "authors": [
+    "Songze Li",
+    "Zun Wang",
+    "Gengze Zhou",
+    "Jialu Li",
+    "Xiangyu Zeng",
+    "Limin Wang",
+    "Yu Qiao",
+    "Qi Wu",
+    "Mohit Bansal",
+    "Yi Wang"
+  ]
+}

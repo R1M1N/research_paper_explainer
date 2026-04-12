@@ -1,0 +1,28 @@
+{
+  "id": "2512.04434",
+  "title": "Predicting Time-Dependent Flow Over Complex Geometries Using Operator Networks",
+  "abstract": "Fast, geometry-generalizing surrogates for unsteady flow remain challenging. We present a time-dependent, geometry-aware Deep Operator Network that predicts velocity fields for moderate-Re flows around parametric and non-parametric shapes. The model encodes geometry via a signed distance field (SDF) trunk and flow history via a CNN branch, trained on 841 high-fidelity simulations. On held-out shapes, it attains sim 5% relative L2 single-step error and up to 1000X speedups over CFD. We provide physics-centric rollout diagnostics, including phase error at probes and divergence norms, to quantify long-horizon fidelity. These reveal accurate near-term transients but error accumulation in fine-scale wakes, most pronounced for sharp-cornered geometries. We analyze failure modes and outline practical mitigations. Code, splits, and scripts are openly released at: https://github.com/baskargroup/TimeDependent-DeepONet to support reproducibility and benchmarking.",
+  "hf_url": "https://huggingface.co/papers/2512.04434",
+  "arxiv_url": "https://arxiv.org/abs/2512.04434",
+  "published_at": "2025-12-04T04:00:22.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/baskargroup/TimeDependent-DeepONet",
+  "org": "iowastate",
+  "tags": [
+    "Deep Operator Network",
+    "signed distance field",
+    "CNN",
+    "high-fidelity simulations",
+    "relative L2 error",
+    "phase error",
+    "divergence norms",
+    "failure modes",
+    "mitigations"
+  ],
+  "authors": [
+    "Ali Rabeh",
+    "Suresh Murugaiyan",
+    "Adarsh Krishnamurthy",
+    "Baskar Ganapathysubramanian"
+  ]
+}

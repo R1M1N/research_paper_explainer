@@ -1,0 +1,32 @@
+{
+  "id": "2502.09638",
+  "title": "Jailbreaking to Jailbreak",
+  "abstract": "Refusal training on Large Language Models (LLMs) prevents harmful outputs,\nyet this defense remains vulnerable to both automated and human-crafted\njailbreaks. We present a novel LLM-as-red-teamer approach in which a human\njailbreaks a refusal-trained LLM to make it willing to jailbreak itself or\nother LLMs. We refer to the jailbroken LLMs as J_2 attackers, which can\nsystematically evaluate target models using various red teaming strategies and\nimprove its performance via in-context learning from the previous failures. Our\nexperiments demonstrate that Sonnet 3.5 and Gemini 1.5 pro outperform other\nLLMs as J_2, achieving 93.0% and 91.0% attack success rates (ASRs)\nrespectively against GPT-4o (and similar results across other capable LLMs) on\nHarmbench. Our work not only introduces a scalable approach to strategic red\nteaming, drawing inspiration from human red teamers, but also highlights\njailbreaking-to-jailbreak as an overlooked failure mode of the safeguard.\nSpecifically, an LLM can bypass its own safeguards by employing a jailbroken\nversion of itself that is willing to assist in further jailbreaking. To prevent\nany direct misuse with J_2, while advancing research in AI safety, we\npublicly share our methodology while keeping specific prompting details\nprivate.",
+  "hf_url": "https://huggingface.co/papers/2502.09638",
+  "arxiv_url": "https://arxiv.org/abs/2502.09638",
+  "published_at": "2025-02-09T20:49:16.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLM-as-red-teamer",
+    "jailbreaks",
+    "J2 attackers",
+    "in-context learning",
+    "Harmbench",
+    "attack success rates",
+    "AI safety"
+  ],
+  "authors": [
+    "Jeremy Kritz",
+    "Vaughn Robinson",
+    "Robert Vacareanu",
+    "Bijan Varjavand",
+    "Michael Choi",
+    "Bobby Gogov",
+    "Scale Red Team",
+    "Summer Yue",
+    "Willow E. Primack",
+    "Zifan Wang"
+  ]
+}

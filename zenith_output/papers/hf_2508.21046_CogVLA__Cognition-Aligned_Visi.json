@@ -1,0 +1,30 @@
+{
+  "id": "2508.21046",
+  "title": "CogVLA: Cognition-Aligned Vision-Language-Action Model via\n  Instruction-Driven Routing & Sparsification",
+  "abstract": "Recent Vision-Language-Action (VLA) models built on pre-trained\nVision-Language Models (VLMs) require extensive post-training, resulting in\nhigh computational overhead that limits scalability and deployment.We propose\nCogVLA, a Cognition-Aligned Vision-Language-Action framework that leverages\ninstruction-driven routing and sparsification to improve both efficiency and\nperformance. CogVLA draws inspiration from human multimodal coordination and\nintroduces a 3-stage progressive architecture. 1) Encoder-FiLM based\nAggregation Routing (EFA-Routing) injects instruction information into the\nvision encoder to selectively aggregate and compress dual-stream visual tokens,\nforming a instruction-aware latent representation. 2) Building upon this\ncompact visual encoding, LLM-FiLM based Pruning Routing (LFP-Routing)\nintroduces action intent into the language model by pruning\ninstruction-irrelevant visually grounded tokens, thereby achieving token-level\nsparsity. 3) To ensure that compressed perception inputs can still support\naccurate and coherent action generation, we introduce V-L-A Coupled Attention\n(CAtten), which combines causal vision-language attention with bidirectional\naction parallel decoding. Extensive experiments on the LIBERO benchmark and\nreal-world robotic tasks demonstrate that CogVLA achieves state-of-the-art\nperformance with success rates of 97.4% and 70.0%, respectively, while reducing\ntraining costs by 2.5-fold and decreasing inference latency by 2.8-fold\ncompared to OpenVLA. CogVLA is open-sourced and publicly available at\nhttps://github.com/JiuTian-VL/CogVLA.",
+  "hf_url": "https://huggingface.co/papers/2508.21046",
+  "arxiv_url": "https://arxiv.org/abs/2508.21046",
+  "published_at": "2025-08-28T17:50:58.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/JiuTian-VL/CogVLA",
+  "org": null,
+  "tags": [
+    "Encoder-FiLM",
+    "Aggregation Routing",
+    "EFA-Routing",
+    "LLM-FiLM",
+    "Pruning Routing",
+    "LFP-Routing",
+    "V-L-A Coupled Attention",
+    "CAtten",
+    "causal vision-language attention",
+    "bidirectional action parallel decoding"
+  ],
+  "authors": [
+    "Wei Li",
+    "Renshan Zhang",
+    "Rui Shao",
+    "Jie He",
+    "Liqiang Nie"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2507.13332",
+  "title": "The Imitation Game: Turing Machine Imitator is Length Generalizable\n  Reasoner",
+  "abstract": "Length generalization, the ability to solve problems of longer sequences than\nthose observed during training, poses a core challenge of Transformer-based\nlarge language models (LLM). Although existing studies have predominantly\nfocused on data-driven approaches for arithmetic operations and symbolic\nmanipulation tasks, these approaches tend to be task-specific with limited\noverall performance. To pursue a more general solution, this paper focuses on a\nbroader case of reasoning problems that are computable, i.e., problems that\nalgorithms can solve, thus can be solved by the Turing Machine. From this\nperspective, this paper proposes Turing MAchine Imitation Learning (TAIL) to\nimprove the length generalization ability of LLMs. TAIL synthesizes\nchain-of-thoughts (CoT) data that imitate the execution process of a Turing\nMachine by computer programs, which linearly expands the reasoning steps into\natomic states to alleviate shortcut learning and explicit memory fetch\nmechanism to reduce the difficulties of dynamic and long-range data access in\nelementary operations. To validate the reliability and universality of TAIL, we\nconstruct a challenging synthetic dataset covering 8 classes of algorithms and\n18 tasks. Without bells and whistles, TAIL significantly improves the length\ngeneralization ability as well as the performance of Qwen2.5-7B on various\ntasks using only synthetic data, surpassing previous methods and DeepSeek-R1.\nThe experimental results reveal that the key concepts in the Turing Machine,\ninstead of the thinking styles, are indispensable for TAIL for length\ngeneralization, through which the model exhibits read-and-write behaviors\nconsistent with the properties of the Turing Machine in their attention layers.\nThis work provides a promising direction for future research in the learning of\nLLM reasoning from synthetic data.",
+  "hf_url": "https://huggingface.co/papers/2507.13332",
+  "arxiv_url": "https://arxiv.org/abs/2507.13332",
+  "published_at": "2025-07-17T17:50:07.000Z",
+  "upvotes": 49,
+  "github_url": null,
+  "org": "internlm",
+  "tags": [
+    "Transformer-based large language models",
+    "length generalization",
+    "Turing MAchine Imitation Learning (TAIL)",
+    "chain-of-thoughts (CoT)",
+    "Turing Machine",
+    "synthetic dataset",
+    "Qwen2.5-7B",
+    "read-and-write behaviors",
+    "attention layers"
+  ],
+  "authors": [
+    "Zhouqi Hua",
+    "Wenwei Zhang",
+    "Chengqi Lyu",
+    "Yuzhe Gu",
+    "Songyang Gao",
+    "Kuikun Liu",
+    "Kai Chen"
+  ]
+}

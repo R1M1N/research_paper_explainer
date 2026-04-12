@@ -1,0 +1,27 @@
+{
+  "id": "2505.22651",
+  "title": "Sherlock: Self-Correcting Reasoning in Vision-Language Models",
+  "abstract": "Reasoning Vision-Language Models (VLMs) have shown promising performance on\ncomplex multimodal tasks. However, they still face significant challenges: they\nare highly sensitive to reasoning errors, require large volumes of annotated\ndata or accurate verifiers, and struggle to generalize beyond specific domains.\nTo address these limitations, we explore self-correction as a strategy to\nenhance reasoning VLMs. We first conduct an in-depth analysis of reasoning\nVLMs' self-correction abilities and identify key gaps. Based on our findings,\nwe introduce Sherlock, a self-correction and self-improvement training\nframework. Sherlock introduces a trajectory-level self-correction objective, a\npreference data construction method based on visual perturbation, and a dynamic\nbeta for preference tuning. Once the model acquires self-correction\ncapabilities using only 20k randomly sampled annotated data, it continues to\nself-improve without external supervision. Built on the Llama3.2-Vision-11B\nmodel, Sherlock achieves remarkable results across eight benchmarks, reaching\nan average accuracy of 64.1 with direct generation and 65.4 after\nself-correction. It outperforms LLaVA-CoT (63.2), Mulberry (63.9), and\nLlamaV-o1 (63.4) while using less than 20% of the annotated data.",
+  "hf_url": "https://huggingface.co/papers/2505.22651",
+  "arxiv_url": "https://arxiv.org/abs/2505.22651",
+  "published_at": "2025-05-28T17:58:03.000Z",
+  "upvotes": 48,
+  "github_url": "https://github.com/DripNowhy/Sherlock",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "self-correction",
+    "trajectory-level self-correction",
+    "preference data",
+    "visual perturbation",
+    "dynamic beta",
+    "Llama3.2-Vision-11B",
+    "LLaVA-CoT",
+    "Mulberry",
+    "LlamaV-o1"
+  ],
+  "authors": [
+    "Yi Ding",
+    "Ruqi Zhang"
+  ]
+}

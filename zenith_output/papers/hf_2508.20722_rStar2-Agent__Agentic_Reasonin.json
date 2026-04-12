@@ -1,0 +1,43 @@
+{
+  "id": "2508.20722",
+  "title": "rStar2-Agent: Agentic Reasoning Technical Report",
+  "abstract": "We introduce rStar2-Agent, a 14B math reasoning model trained with agentic\nreinforcement learning to achieve frontier-level performance. Beyond current\nlong CoT, the model demonstrates advanced cognitive behaviors, such as thinking\ncarefully before using Python coding tools and reflecting on code execution\nfeedback to autonomously explore, verify, and refine intermediate steps in\ncomplex problem-solving. This capability is enabled through three key\ninnovations that makes agentic RL effective at scale: (i) an efficient RL\ninfrastructure with a reliable Python code environment that supports\nhigh-throughput execution and mitigates the high rollout costs, enabling\ntraining on limited GPU resources (64 MI300X GPUs); (ii) GRPO-RoC, an agentic\nRL algorithm with a Resample-on-Correct rollout strategy that addresses the\ninherent environment noises from coding tools, allowing the model to reason\nmore effectively in a code environment; (iii) An efficient agent training\nrecipe that starts with non-reasoning SFT and progresses through multi-RL\nstages, yielding advanced cognitive abilities with minimal compute cost. To\nthis end, rStar2-Agent boosts a pre-trained 14B model to state of the art in\nonly 510 RL steps within one week, achieving average pass@1 scores of 80.6% on\nAIME24 and 69.8% on AIME25, surpassing DeepSeek-R1 (671B) with significantly\nshorter responses. Beyond mathematics, rStar2-Agent-14B also demonstrates\nstrong generalization to alignment, scientific reasoning, and agentic tool-use\ntasks. Code and training recipes are available at\nhttps://github.com/microsoft/rStar.",
+  "hf_url": "https://huggingface.co/papers/2508.20722",
+  "arxiv_url": "https://arxiv.org/abs/2508.20722",
+  "published_at": "2025-08-28T12:45:25.000Z",
+  "upvotes": 117,
+  "github_url": "https://github.com/microsoft/rStar",
+  "org": null,
+  "tags": [
+    "agentic reinforcement learning",
+    "CoT",
+    "Python coding tools",
+    "GRPO-RoC",
+    "Resample-on-Correct",
+    "SFT",
+    "multi-RL",
+    "AIME24",
+    "AIME25",
+    "DeepSeek-R1",
+    "alignment",
+    "scientific reasoning",
+    "agentic tool-use"
+  ],
+  "authors": [
+    "Ning Shang",
+    "Yifei Liu",
+    "Yi Zhu",
+    "Li Lyna Zhang",
+    "Weijiang Xu",
+    "Xinyu Guan",
+    "Buze Zhang",
+    "Bingcheng Dong",
+    "Xudong Zhou",
+    "Bowen Zhang",
+    "Ying Xin",
+    "Ziming Miao",
+    "Scarlett Li",
+    "Fan Yang",
+    "Mao Yang"
+  ]
+}

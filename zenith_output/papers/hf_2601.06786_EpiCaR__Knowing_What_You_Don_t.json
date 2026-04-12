@@ -1,0 +1,34 @@
+{
+  "id": "2601.06786",
+  "title": "EpiCaR: Knowing What You Don't Know Matters for Better Reasoning in LLMs",
+  "abstract": "Improving the reasoning abilities of large language models (LLMs) has largely relied on iterative self-training with model-generated data. While effective at boosting accuracy, existing approaches primarily reinforce successful reasoning paths, incurring a substantial calibration cost: models become overconfident and lose the ability to represent uncertainty. This failure has been characterized as a form of model collapse in alignment, where predictive distributions degenerate toward low-variance point estimates. We address this issue by reframing reasoning training as an epistemic learning problem, in which models must learn not only how to reason, but also when their reasoning should be trusted. We propose epistemically-calibrated reasoning (EpiCaR) as a training objective that jointly optimizes reasoning performance and calibration, and instantiate it within an iterative supervised fine-tuning framework using explicit self-evaluation signals. Experiments on Llama-3 and Qwen-3 families demonstrate that our approach achieves Pareto-superiority over standard baselines in both accuracy and calibration, particularly in models with sufficient reasoning capacity (e.g., 3B+). This framework generalizes effectively to OOD mathematical reasoning (GSM8K) and code generation (MBPP). Ultimately, our approach enables a 3X reduction in inference compute, matching the K=30 performance of STaR with only K=10 samples in capable models.",
+  "hf_url": "https://huggingface.co/papers/2601.06786",
+  "arxiv_url": "https://arxiv.org/abs/2601.06786",
+  "published_at": "2026-01-11T06:21:13.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "SeoulNatlUniv",
+  "tags": [
+    "large language models",
+    "self-training",
+    "model-generated data",
+    "reasoning abilities",
+    "calibration",
+    "model collapse",
+    "epistemic learning",
+    "epistemically-calibrated reasoning",
+    "supervised fine-tuning",
+    "self-evaluation signals",
+    "Pareto-superiority",
+    "mathematical reasoning",
+    "code generation",
+    "inference compute"
+  ],
+  "authors": [
+    "Jewon Yeom",
+    "Jaewon Sok",
+    "Seonghyeon Park",
+    "Jeongjae Park",
+    "Taesup Kim"
+  ]
+}

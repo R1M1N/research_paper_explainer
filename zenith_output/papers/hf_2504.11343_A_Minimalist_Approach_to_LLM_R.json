@@ -1,0 +1,37 @@
+{
+  "id": "2504.11343",
+  "title": "A Minimalist Approach to LLM Reasoning: from Rejection Sampling to\n  Reinforce",
+  "abstract": "Reinforcement learning (RL) has become a prevailing approach for fine-tuning\nlarge language models (LLMs) on complex reasoning tasks. Among recent methods,\nGRPO stands out for its empirical success in training models such as\nDeepSeek-R1, yet the sources of its effectiveness remain poorly understood. In\nthis work, we revisit GRPO from a reinforce-like algorithm perspective and\nanalyze its core components. Surprisingly, we find that a simple rejection\nsampling baseline, RAFT, which trains only on positively rewarded samples,\nyields competitive performance than GRPO and PPO. Our ablation studies reveal\nthat GRPO's main advantage arises from discarding prompts with entirely\nincorrect responses, rather than from its reward normalization. Motivated by\nthis insight, we propose Reinforce-Rej, a minimal extension of policy gradient\nthat filters both entirely incorrect and entirely correct samples.\nReinforce-Rej improves KL efficiency and stability, serving as a lightweight\nyet effective alternative to more complex RL algorithms. We advocate RAFT as a\nrobust and interpretable baseline, and suggest that future advances should\nfocus on more principled designs for incorporating negative samples, rather\nthan relying on them indiscriminately. Our findings provide guidance for future\nwork in reward-based LLM post-training.",
+  "hf_url": "https://huggingface.co/papers/2504.11343",
+  "arxiv_url": "https://arxiv.org/abs/2504.11343",
+  "published_at": "2025-04-15T16:15:02.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/rlhflow/minimal-rl",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "GRPO",
+    "DeepSeek-R1",
+    "RAFT",
+    "reject sampling",
+    "policy gradient",
+    "Reinforce-Rej",
+    "KL efficiency",
+    "stability",
+    "reward-based post-training"
+  ],
+  "authors": [
+    "Wei Xiong",
+    "Jiarui Yao",
+    "Yuhui Xu",
+    "Bo Pang",
+    "Lei Wang",
+    "Doyen Sahoo",
+    "Junnan Li",
+    "Nan Jiang",
+    "Tong Zhang",
+    "Caiming Xiong",
+    "Hanze Dong"
+  ]
+}

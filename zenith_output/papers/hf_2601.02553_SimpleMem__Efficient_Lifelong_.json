@@ -1,0 +1,22 @@
+{
+  "id": "2601.02553",
+  "title": "SimpleMem: Efficient Lifelong Memory for LLM Agents",
+  "abstract": "To support reliable long-term interaction in complex environments, LLM agents require memory systems that efficiently manage historical experiences. Existing approaches either retain full interaction histories via passive context extension, leading to substantial redundancy, or rely on iterative reasoning to filter noise, incurring high token costs. To address this challenge, we introduce SimpleMem, an efficient memory framework based on semantic lossless compression. We propose a three-stage pipeline designed to maximize information density and token utilization: (1) Semantic Structured Compression, which applies entropy-aware filtering to distill unstructured interactions into compact, multi-view indexed memory units; (2) Recursive Memory Consolidation, an asynchronous process that integrates related units into higher-level abstract representations to reduce redundancy; and (3) Adaptive Query-Aware Retrieval, which dynamically adjusts retrieval scope based on query complexity to construct precise context efficiently. Experiments on benchmark datasets show that our method consistently outperforms baseline approaches in accuracy, retrieval efficiency, and inference cost, achieving an average F1 improvement of 26.4% while reducing inference-time token consumption by up to 30-fold, demonstrating a superior balance between performance and efficiency. Code is available at https://github.com/aiming-lab/SimpleMem.",
+  "hf_url": "https://huggingface.co/papers/2601.02553",
+  "arxiv_url": "https://arxiv.org/abs/2601.02553",
+  "published_at": "2026-01-05T21:02:49.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/aiming-lab/SimpleMem",
+  "org": null,
+  "tags": [],
+  "authors": [
+    "Jiaqi Liu",
+    "Yaofeng Su",
+    "Peng Xia",
+    "Siwei Han",
+    "Zeyu Zheng",
+    "Cihang Xie",
+    "Mingyu Ding",
+    "Huaxiu Yao"
+  ]
+}

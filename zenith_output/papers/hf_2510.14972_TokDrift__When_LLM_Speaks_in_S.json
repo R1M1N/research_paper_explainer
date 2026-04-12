@@ -1,0 +1,30 @@
+{
+  "id": "2510.14972",
+  "title": "TokDrift: When LLM Speaks in Subwords but Code Speaks in Grammar",
+  "abstract": "Large language models (LLMs) for code rely on subword tokenizers, such as\nbyte-pair encoding (BPE), learned from mixed natural language text and\nprogramming language code but driven by statistics rather than grammar. As a\nresult, semantically identical code snippets can be tokenized differently\ndepending on superficial factors such as whitespace or identifier naming. To\nmeasure the impact of this misalignment, we introduce TokDrift, a framework\nthat applies semantic-preserving rewrite rules to create code variants\ndiffering only in tokenization. Across nine code LLMs, including large ones\nwith over 30B parameters, even minor formatting changes can cause substantial\nshifts in model behavior. Layer-wise analysis shows that the issue originates\nin early embeddings, where subword segmentation fails to capture grammar token\nboundaries. Our findings identify misaligned tokenization as a hidden obstacle\nto reliable code understanding and generation, highlighting the need for\ngrammar-aware tokenization for future code LLMs.",
+  "hf_url": "https://huggingface.co/papers/2510.14972",
+  "arxiv_url": "https://arxiv.org/abs/2510.14972",
+  "published_at": "2025-10-16T17:59:45.000Z",
+  "upvotes": 35,
+  "github_url": "https://github.com/uw-swag/tokdrift",
+  "org": "UWaterloo",
+  "tags": [
+    "large language models",
+    "code LLMs",
+    "subword tokenizers",
+    "byte-pair encoding",
+    "BPE",
+    "semantic-preserving rewrite rules",
+    "TokDrift",
+    "tokenization",
+    "early embeddings",
+    "grammar token boundaries",
+    "code understanding",
+    "code generation"
+  ],
+  "authors": [
+    "Yinxi Li",
+    "Yuntian Deng",
+    "Pengyu Nie"
+  ]
+}

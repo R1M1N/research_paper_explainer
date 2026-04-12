@@ -1,0 +1,34 @@
+{
+  "id": "2510.22200",
+  "title": "LongCat-Video Technical Report",
+  "abstract": "Video generation is a critical pathway toward world models, with efficient\nlong video inference as a key capability. Toward this end, we introduce\nLongCat-Video, a foundational video generation model with 13.6B parameters,\ndelivering strong performance across multiple video generation tasks. It\nparticularly excels in efficient and high-quality long video generation,\nrepresenting our first step toward world models. Key features include: Unified\narchitecture for multiple tasks: Built on the Diffusion Transformer (DiT)\nframework, LongCat-Video supports Text-to-Video, Image-to-Video, and\nVideo-Continuation tasks with a single model; Long video generation:\nPretraining on Video-Continuation tasks enables LongCat-Video to maintain high\nquality and temporal coherence in the generation of minutes-long videos;\nEfficient inference: LongCat-Video generates 720p, 30fps videos within minutes\nby employing a coarse-to-fine generation strategy along both the temporal and\nspatial axes. Block Sparse Attention further enhances efficiency, particularly\nat high resolutions; Strong performance with multi-reward RLHF: Multi-reward\nRLHF training enables LongCat-Video to achieve performance on par with the\nlatest closed-source and leading open-source models. Code and model weights are\npublicly available to accelerate progress in the field.",
+  "hf_url": "https://huggingface.co/papers/2510.22200",
+  "arxiv_url": "https://arxiv.org/abs/2510.22200",
+  "published_at": "2025-10-25T07:41:02.000Z",
+  "upvotes": 33,
+  "github_url": "https://github.com/meituan-longcat/LongCat-Video",
+  "org": "meituan-longcat",
+  "tags": [
+    "Diffusion Transformer",
+    "Text-to-Video",
+    "Image-to-Video",
+    "Video-Continuation",
+    "temporal coherence",
+    "coarse-to-fine generation",
+    "block sparse attention",
+    "multi-reward RLHF"
+  ],
+  "authors": [
+    "Meituan LongCat Team",
+    "Xunliang Cai",
+    "Qilong Huang",
+    "Zhuoliang Kang",
+    "Hongyu Li",
+    "Shijun Liang",
+    "Liya Ma",
+    "Siyu Ren",
+    "Xiaoming Wei",
+    "Rixu Xie",
+    "Tong Zhang"
+  ]
+}

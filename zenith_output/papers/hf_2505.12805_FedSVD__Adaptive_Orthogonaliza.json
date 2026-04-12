@@ -1,0 +1,35 @@
+{
+  "id": "2505.12805",
+  "title": "FedSVD: Adaptive Orthogonalization for Private Federated Learning with\n  LoRA",
+  "abstract": "Low-Rank Adaptation (LoRA), which introduces a product of two trainable\nlow-rank matrices into frozen pre-trained weights, is widely used for efficient\nfine-tuning of language models in federated learning (FL). However, when\ncombined with differentially private stochastic gradient descent (DP-SGD), LoRA\nfaces substantial noise amplification: DP-SGD perturbs per-sample gradients,\nand the matrix multiplication of the LoRA update (BA) intensifies this\neffect. Freezing one matrix (e.g., A) reduces the noise but restricts model\nexpressiveness, often resulting in suboptimal adaptation. To address this, we\npropose FedSVD, a simple yet effective method that introduces a global\nreparameterization based on singular value decomposition (SVD). In our\napproach, each client optimizes only the B matrix and transmits it to the\nserver. The server aggregates the B matrices, computes the product BA using\nthe previous A, and refactorizes the result via SVD. This yields a new\nadaptive A composed of the orthonormal right singular vectors of BA, and an\nupdated B containing the remaining SVD components. This reparameterization\navoids quadratic noise amplification, while allowing A to better capture the\nprincipal directions of the aggregate updates. Moreover, the orthonormal\nstructure of A bounds the gradient norms of B and preserves more signal\nunder DP-SGD, as confirmed by our theoretical analysis. As a result, FedSVD\nconsistently improves stability and performance across a variety of privacy\nsettings and benchmarks, outperforming relevant baselines under both private\nand non-private regimes.",
+  "hf_url": "https://huggingface.co/papers/2505.12805",
+  "arxiv_url": "https://arxiv.org/abs/2505.12805",
+  "published_at": "2025-05-19T07:32:56.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/seanie12/fed-svd",
+  "org": null,
+  "tags": [
+    "Low-Rank Adaptation",
+    "LoRA",
+    "federated learning",
+    "FL",
+    "differentially private stochastic gradient descent",
+    "DP-SGD",
+    "singular value decomposition",
+    "SVD",
+    "matrix multiplication",
+    "global reparameterization",
+    "orthonormal right singular vectors",
+    "gradient norms"
+  ],
+  "authors": [
+    "Seanie Lee",
+    "Sangwoo Park",
+    "Dong Bok Lee",
+    "Dominik Wagner",
+    "Haebin Seong",
+    "Tobias Bocklet",
+    "Juho Lee",
+    "Sung Ju Hwang"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2505.11821",
+  "title": "Reinforcing Multi-Turn Reasoning in LLM Agents via Turn-Level Credit\n  Assignment",
+  "abstract": "This paper investigates approaches to enhance the reasoning capabilities of\nLarge Language Model (LLM) agents using Reinforcement Learning (RL).\nSpecifically, we focus on multi-turn tool-use scenarios, which can be naturally\nmodeled as Markov Decision Processes (MDPs). While existing approaches often\ntrain multi-turn LLM agents with trajectory-level advantage estimation in\nbandit settings, they struggle with turn-level credit assignment across\nmultiple decision steps, limiting their performance on multi-turn reasoning\ntasks. To address this, we introduce a fine-grained turn-level advantage\nestimation strategy to enable more precise credit assignment in multi-turn\nagent interactions. The strategy is general and can be incorporated into\nvarious RL algorithms such as Group Relative Preference Optimization (GRPO).\nOur experimental evaluation on multi-turn reasoning and search-based tool-use\ntasks with GRPO implementations highlights the effectiveness of the MDP\nframework and the turn-level credit assignment in advancing the multi-turn\nreasoning capabilities of LLM agents in complex decision-making settings. Our\nmethod achieves 100% success in tool execution and 50% accuracy in exact answer\nmatching, significantly outperforming baselines, which fail to invoke tools and\nachieve only 20-30% exact match accuracy.",
+  "hf_url": "https://huggingface.co/papers/2505.11821",
+  "arxiv_url": "https://arxiv.org/abs/2505.11821",
+  "published_at": "2025-05-17T04:09:46.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/SiliangZeng/Multi-Turn-RL-Agent",
+  "org": null,
+  "tags": [
+    "Large Language Model",
+    "Reinforcement Learning",
+    "multi-turn tool-use",
+    "Markov Decision Processes",
+    "trajectory-level advantage estimation",
+    "turn-level credit assignment",
+    "Group Relative Preference Optimization",
+    "multi-turn reasoning",
+    "search-based tool-use",
+    "tool execution",
+    "exact answer matching"
+  ],
+  "authors": [
+    "Siliang Zeng",
+    "Quan Wei",
+    "William Brown",
+    "Oana Frunza",
+    "Yuriy Nevmyvaka",
+    "Mingyi Hong"
+  ]
+}

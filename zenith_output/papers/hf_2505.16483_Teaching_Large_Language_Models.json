@@ -1,0 +1,40 @@
+{
+  "id": "2505.16483",
+  "title": "Teaching Large Language Models to Maintain Contextual Faithfulness via\n  Synthetic Tasks and Reinforcement Learning",
+  "abstract": "Teaching large language models (LLMs) to be faithful in the provided context\nis crucial for building reliable information-seeking systems. Therefore, we\npropose a systematic framework, CANOE, to improve the faithfulness of LLMs in\nboth short-form and long-form generation tasks without human annotations.\nSpecifically, we first synthesize short-form question-answering (QA) data with\nfour diverse tasks to construct high-quality and easily verifiable training\ndata without human annotation. Also, we propose Dual-GRPO, a rule-based\nreinforcement learning method that includes three tailored rule-based rewards\nderived from synthesized short-form QA data, while simultaneously optimizing\nboth short-form and long-form response generation. Notably, Dual-GRPO\neliminates the need to manually label preference data to train reward models\nand avoids over-optimizing short-form generation when relying only on the\nsynthesized short-form QA data. Experimental results show that CANOE greatly\nimproves the faithfulness of LLMs across 11 different downstream tasks, even\noutperforming the most advanced LLMs, e.g., GPT-4o and OpenAI o1.",
+  "hf_url": "https://huggingface.co/papers/2505.16483",
+  "arxiv_url": "https://arxiv.org/abs/2505.16483",
+  "published_at": "2025-05-22T10:10:07.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/S1s-Z/CANOE",
+  "org": null,
+  "tags": [
+    "teaching large language models",
+    "faithfulness",
+    "context",
+    "CANOE",
+    "short-form generation",
+    "long-form generation",
+    "question-answering",
+    "Dual-GRPO",
+    "rule-based reinforcement learning",
+    "preference data",
+    "reward models"
+  ],
+  "authors": [
+    "Shuzheng Si",
+    "Haozhe Zhao",
+    "Cheng Gao",
+    "Yuzhuo Bai",
+    "Zhitong Wang",
+    "Bofei Gao",
+    "Kangyang Luo",
+    "Wenhao Li",
+    "Yufei Huang",
+    "Gang Chen",
+    "Fanchao Qi",
+    "Minjia Zhang",
+    "Baobao Chang",
+    "Maosong Sun"
+  ]
+}

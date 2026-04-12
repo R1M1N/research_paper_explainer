@@ -1,0 +1,24 @@
+{
+  "id": "2504.12782",
+  "title": "Set You Straight: Auto-Steering Denoising Trajectories to Sidestep\n  Unwanted Concepts",
+  "abstract": "Ensuring the ethical deployment of text-to-image models requires effective\ntechniques to prevent the generation of harmful or inappropriate content. While\nconcept erasure methods offer a promising solution, existing finetuning-based\napproaches suffer from notable limitations. Anchor-free methods risk disrupting\nsampling trajectories, leading to visual artifacts, while anchor-based methods\nrely on the heuristic selection of anchor concepts. To overcome these\nshortcomings, we introduce a finetuning framework, dubbed ANT, which\nAutomatically guides deNoising Trajectories to avoid unwanted concepts. ANT is\nbuilt on a key insight: reversing the condition direction of classifier-free\nguidance during mid-to-late denoising stages enables precise content\nmodification without sacrificing early-stage structural integrity. This\ninspires a trajectory-aware objective that preserves the integrity of the\nearly-stage score function field, which steers samples toward the natural image\nmanifold, without relying on heuristic anchor concept selection. For\nsingle-concept erasure, we propose an augmentation-enhanced weight saliency map\nto precisely identify the critical parameters that most significantly\ncontribute to the unwanted concept, enabling more thorough and efficient\nerasure. For multi-concept erasure, our objective function offers a versatile\nplug-and-play solution that significantly boosts performance. Extensive\nexperiments demonstrate that ANT achieves state-of-the-art results in both\nsingle and multi-concept erasure, delivering high-quality, safe outputs without\ncompromising the generative fidelity. Code is available at\nhttps://github.com/lileyang1210/ANT",
+  "hf_url": "https://huggingface.co/papers/2504.12782",
+  "arxiv_url": "https://arxiv.org/abs/2504.12782",
+  "published_at": "2025-04-17T09:29:30.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/lileyang1210/ant",
+  "org": null,
+  "tags": [
+    "concept erasure",
+    "classifier-free guidance",
+    "denoising trajectories",
+    "weight saliency map",
+    "generative fidelity"
+  ],
+  "authors": [
+    "Leyang Li",
+    "Shilin Lu",
+    "Yan Ren",
+    "Adams Wai-Kin Kong"
+  ]
+}

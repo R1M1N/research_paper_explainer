@@ -1,0 +1,29 @@
+{
+  "id": "2505.11881",
+  "title": "Revisiting Residual Connections: Orthogonal Updates for Stable and\n  Efficient Deep Networks",
+  "abstract": "Residual connections are pivotal for deep neural networks, enabling greater\ndepth by mitigating vanishing gradients. However, in standard residual updates,\nthe module's output is directly added to the input stream. This can lead to\nupdates that predominantly reinforce or modulate the existing stream direction,\npotentially underutilizing the module's capacity for learning entirely novel\nfeatures. In this work, we introduce Orthogonal Residual Update: we decompose\nthe module's output relative to the input stream and add only the component\northogonal to this stream. This design aims to guide modules to contribute\nprimarily new representational directions, fostering richer feature learning\nwhile promoting more efficient training. We demonstrate that our orthogonal\nupdate strategy improves generalization accuracy and training stability across\ndiverse architectures (ResNetV2, Vision Transformers) and datasets (CIFARs,\nTinyImageNet, ImageNet-1k), achieving, for instance, a +4.3\\%p top-1 accuracy\ngain for ViT-B on ImageNet-1k.",
+  "hf_url": "https://huggingface.co/papers/2505.11881",
+  "arxiv_url": "https://arxiv.org/abs/2505.11881",
+  "published_at": "2025-05-17T07:16:11.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/BootsofLagrangian/ortho-residual",
+  "org": null,
+  "tags": [
+    "residual connections",
+    "vanishing gradients",
+    "orthogonal update",
+    "ResNetV2",
+    "Vision Transformers",
+    "CIFARs",
+    "TinyImageNet",
+    "ImageNet-1k",
+    "top-1 accuracy"
+  ],
+  "authors": [
+    "Giyeong Oh",
+    "Woohyun Cho",
+    "Siyeol Kim",
+    "Suhwan Choi",
+    "Younjae Yu"
+  ]
+}

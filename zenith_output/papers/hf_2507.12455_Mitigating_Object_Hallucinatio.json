@@ -1,0 +1,27 @@
+{
+  "id": "2507.12455",
+  "title": "Mitigating Object Hallucinations via Sentence-Level Early Intervention",
+  "abstract": "Multimodal large language models (MLLMs) have revolutionized cross-modal\nunderstanding but continue to struggle with hallucinations - fabricated content\ncontradicting visual inputs. Existing hallucination mitigation methods either\nincur prohibitive computational costs or introduce distribution mismatches\nbetween training data and model outputs. We identify a critical insight:\nhallucinations predominantly emerge at the early stages of text generation and\npropagate through subsequent outputs. To address this, we propose **SENTINEL**\n(**S**entence-level **E**arly i**N**tervention **T**hrough **IN**-domain\npr**E**ference **L**earning), a framework that eliminates dependency on human\nannotations. Specifically, we first bootstrap high-quality in-domain preference\npairs by iteratively sampling model outputs, validating object existence\nthrough cross-checking with two open-vocabulary detectors, and classifying\nsentences into hallucinated/non-hallucinated categories. Subsequently, we use\ncontext-coherent positive samples and hallucinated negative samples to build\ncontext-aware preference data iteratively. Finally, we train models using a\ncontext-aware preference loss (C-DPO) that emphasizes discriminative learning\nat the sentence level where hallucinations initially manifest. Experimental\nresults show that SENTINEL can reduce hallucinations by over 90\\% compared to\nthe original model and outperforms the previous state-of-the-art method on both\nhallucination benchmarks and general capabilities benchmarks, demonstrating its\nsuperiority and generalization ability. The models, datasets, and code are\navailable at https://github.com/pspdada/SENTINEL.",
+  "hf_url": "https://huggingface.co/papers/2507.12455",
+  "arxiv_url": "https://arxiv.org/abs/2507.12455",
+  "published_at": "2025-07-16T17:55:43.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/pspdada/SENTINEL",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "hallucinations",
+    "SENTINEL",
+    "in-domain preference learning",
+    "open-vocabulary detectors",
+    "context-aware preference data",
+    "context-aware preference loss",
+    "discriminative learning"
+  ],
+  "authors": [
+    "Shangpin Peng",
+    "Senqiao Yang",
+    "Li Jiang",
+    "Zhuotao Tian"
+  ]
+}

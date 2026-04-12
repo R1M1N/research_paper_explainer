@@ -1,0 +1,34 @@
+{
+  "id": "2601.08665",
+  "title": "VLingNav: Embodied Navigation with Adaptive Reasoning and Visual-Assisted Linguistic Memory",
+  "abstract": "VLA models have shown promising potential in embodied navigation by unifying perception and planning while inheriting the strong generalization abilities of large VLMs. However, most existing VLA models rely on reactive mappings directly from observations to actions, lacking the explicit reasoning capabilities and persistent memory required for complex, long-horizon navigation tasks. To address these challenges, we propose VLingNav, a VLA model for embodied navigation grounded in linguistic-driven cognition. First, inspired by the dual-process theory of human cognition, we introduce an adaptive chain-of-thought mechanism, which dynamically triggers explicit reasoning only when necessary, enabling the agent to fluidly switch between fast, intuitive execution and slow, deliberate planning. Second, to handle long-horizon spatial dependencies, we develop a visual-assisted linguistic memory module that constructs a persistent, cross-modal semantic memory, enabling the agent to recall past observations to prevent repetitive exploration and infer movement trends for dynamic environments. For the training recipe, we construct Nav-AdaCoT-2.9M, the largest embodied navigation dataset with reasoning annotations to date, enriched with adaptive CoT annotations that induce a reasoning paradigm capable of adjusting both when to think and what to think about. Moreover, we incorporate an online expert-guided reinforcement learning stage, enabling the model to surpass pure imitation learning and to acquire more robust, self-explored navigation behaviors. Extensive experiments demonstrate that VLingNav achieves state-of-the-art performance across a wide range of embodied navigation benchmarks. Notably, VLingNav transfers to real-world robotic platforms in a zero-shot manner, executing various navigation tasks and demonstrating strong cross-domain and cross-task generalization.",
+  "hf_url": "https://huggingface.co/papers/2601.08665",
+  "arxiv_url": "https://arxiv.org/abs/2601.08665",
+  "published_at": "2026-01-13T15:43:43.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": "ByteDance-Seed",
+  "tags": [
+    "VLA models",
+    "embodied navigation",
+    "large VLMs",
+    "dual-process theory",
+    "chain-of-thought mechanism",
+    "visual-assisted linguistic memory",
+    "cross-modal semantic memory",
+    "Nav-AdaCoT-2.9M",
+    "online expert-guided reinforcement learning",
+    "zero-shot transfer"
+  ],
+  "authors": [
+    "Shaoan Wang",
+    "Yuanfei Luo",
+    "Xingyu Chen",
+    "Aocheng Luo",
+    "Dongyue Li",
+    "Chang Liu",
+    "Sheng Chen",
+    "Yangang Zhang",
+    "Junzhi Yu"
+  ]
+}

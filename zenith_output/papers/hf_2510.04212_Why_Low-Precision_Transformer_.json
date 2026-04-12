@@ -1,0 +1,26 @@
+{
+  "id": "2510.04212",
+  "title": "Why Low-Precision Transformer Training Fails: An Analysis on Flash\n  Attention",
+  "abstract": "The pursuit of computational efficiency has driven the adoption of\nlow-precision formats for training transformer models. However, this progress\nis often hindered by notorious training instabilities. This paper provides the\nfirst mechanistic explanation for a long-standing and unresolved failure case\nwhere training with flash attention in low-precision settings leads to\ncatastrophic loss explosions. Our in-depth analysis reveals that the failure is\nnot a random artifact but caused by two intertwined phenomena: the emergence of\nsimilar low-rank representations within the attention mechanism and the\ncompounding effect of biased rounding errors inherent in low-precision\narithmetic. We demonstrate how these factors create a vicious cycle of error\naccumulation that corrupts weight updates, ultimately derailing the training\ndynamics. To validate our findings, we introduce a minimal modification to the\nflash attention that mitigates the bias in rounding errors. This simple change\nstabilizes the training process, confirming our analysis and offering a\npractical solution to this persistent problem.",
+  "hf_url": "https://huggingface.co/papers/2510.04212",
+  "arxiv_url": "https://arxiv.org/abs/2510.04212",
+  "published_at": "2025-10-05T14:01:24.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/ucker/why-low-precision-training-fails",
+  "org": "THU1911",
+  "tags": [
+    "low-precision formats",
+    "transformer models",
+    "flash attention",
+    "training instabilities",
+    "low-rank representations",
+    "biased rounding errors",
+    "error accumulation",
+    "weight updates",
+    "training dynamics"
+  ],
+  "authors": [
+    "Haiquan Qiu",
+    "Quanming Yao"
+  ]
+}

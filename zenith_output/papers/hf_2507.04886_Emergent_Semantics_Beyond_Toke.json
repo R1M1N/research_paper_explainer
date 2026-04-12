@@ -1,0 +1,26 @@
+{
+  "id": "2507.04886",
+  "title": "Emergent Semantics Beyond Token Embeddings: Transformer LMs with Frozen\n  Visual Unicode Representations",
+  "abstract": "Understanding the locus of semantic representation in large language models\n(LLMs) is crucial for interpretability and architectural innovation. The\ndominant paradigm posits that trainable input embeddings serve as foundational\n\"meaning vectors.\" This paper challenges that view. We construct Transformer\nmodels where the embedding layer is entirely frozen, with vectors derived not\nfrom data, but from the visual structure of Unicode glyphs. These non-semantic,\nprecomputed visual embeddings are fixed throughout training. Our method is\ncompatible with any tokenizer, including a novel Unicode-centric tokenizer we\nintroduce to ensure universal text coverage. Despite the absence of trainable,\nsemantically initialized embeddings, our models converge, generate coherent\ntext, and, critically, outperform architecturally identical models with\ntrainable embeddings on the MMLU reasoning benchmark. We attribute this to\n\"representational interference\" in conventional models, where the embedding\nlayer is burdened with learning both structural and semantic features. Our\nresults indicate that high-level semantics are not inherent to input embeddings\nbut are an emergent property of the Transformer's compositional architecture\nand data scale. This reframes the role of embeddings from meaning containers to\nstructural primitives. We release all code and models to foster further\nresearch.",
+  "hf_url": "https://huggingface.co/papers/2507.04886",
+  "arxiv_url": "https://arxiv.org/abs/2507.04886",
+  "published_at": "2025-07-07T11:17:32.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/AVBochkov/Embeddings",
+  "org": null,
+  "tags": [
+    "Transformer models",
+    "input embeddings",
+    "meaning vectors",
+    "visual embeddings",
+    "Unicode glyphs",
+    "tokenizer",
+    "MMLU reasoning benchmark",
+    "representational interference",
+    "compositional architecture",
+    "data scale"
+  ],
+  "authors": [
+    "A. Bochkov"
+  ]
+}

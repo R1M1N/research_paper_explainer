@@ -1,0 +1,32 @@
+{
+  "id": "2506.15645",
+  "title": "Demystifying the Visual Quality Paradox in Multimodal Large Language\n  Models",
+  "abstract": "Recent Multimodal Large Language Models (MLLMs) excel on benchmark\nvision-language tasks, yet little is known about how input visual quality\nshapes their responses. Does higher perceptual quality of images already\ntranslate to better MLLM understanding? We conduct the first systematic study\nspanning leading MLLMs and a suite of vision-language benchmarks, applying\ncontrolled degradations and stylistic shifts to each image. Surprisingly, we\nuncover a visual-quality paradox: model, task, and even individual-instance\nperformance can improve when images deviate from human-perceived fidelity.\nOff-the-shelf restoration pipelines fail to reconcile these idiosyncratic\npreferences. To close the gap, we introduce Visual-Quality Test-Time Tuning\n(VQ-TTT)-a lightweight adaptation module that: (1) inserts a learnable,\nlow-rank kernel before the frozen vision encoder to modulate frequency content;\nand (2) fine-tunes only shallow vision-encoder layers via LoRA. VQ-TTT\ndynamically adjusts each input image in a single forward pass, aligning it with\ntask-specific model preferences. Across the evaluated MLLMs and all datasets,\nVQ-TTT lifts significant average accuracy, with no external models, cached\nfeatures, or extra training data. These findings redefine ``better'' visual\ninputs for MLLMs and highlight the need for adaptive, rather than universally\n``clean'', imagery, in the new era of AI being the main data customer.",
+  "hf_url": "https://huggingface.co/papers/2506.15645",
+  "arxiv_url": "https://arxiv.org/abs/2506.15645",
+  "published_at": "2025-06-18T17:14:07.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models (MLLMs)",
+    "vision-language tasks",
+    "visual-quality paradox",
+    "Visual-Quality Test-Time Tuning (VQ-TTT)",
+    "learnable",
+    "low-rank kernel",
+    "vision encoder",
+    "LoRA",
+    "task-specific model preferences"
+  ],
+  "authors": [
+    "Shuo Xing",
+    "Lanqing Guo",
+    "Hongyuan Hua",
+    "Seoyoung Lee",
+    "Peiran Li",
+    "Yufei Wang",
+    "Zhangyang Wang",
+    "Zhengzhong Tu"
+  ]
+}

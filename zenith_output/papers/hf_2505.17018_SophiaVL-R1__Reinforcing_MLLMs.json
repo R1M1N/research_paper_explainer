@@ -1,0 +1,30 @@
+{
+  "id": "2505.17018",
+  "title": "SophiaVL-R1: Reinforcing MLLMs Reasoning with Thinking Reward",
+  "abstract": "Recent advances have shown success in eliciting strong reasoning abilities in\nmultimodal large language models (MLLMs) through rule-based reinforcement\nlearning (RL) with outcome rewards. However, this paradigm typically lacks\nsupervision over the thinking process leading to the final outcome.As a result,\nthe model may learn sub-optimal reasoning strategies, which can hinder its\ngeneralization ability. In light of this, we propose SophiaVL-R1, as an attempt\nto add reward signals for the thinking process in this paradigm. To achieve\nthis, we first train a thinking reward model that evaluates the quality of the\nentire thinking process. Given that the thinking reward may be unreliable for\ncertain samples due to reward hacking, we propose the Trust-GRPO method, which\nassigns a trustworthiness weight to the thinking reward during training. This\nweight is computed based on the thinking reward comparison of responses leading\nto correct answers versus incorrect answers, helping to mitigate the impact of\npotentially unreliable thinking rewards. Moreover, we design an annealing\ntraining strategy that gradually reduces the thinking reward over time,\nallowing the model to rely more on the accurate rule-based outcome reward in\nlater training stages. Experiments show that our SophiaVL-R1 surpasses a series\nof reasoning MLLMs on various benchmarks (e.g., MathVisita, MMMU),\ndemonstrating strong reasoning and generalization capabilities. Notably, our\nSophiaVL-R1-7B even outperforms LLaVA-OneVision-72B on most benchmarks, despite\nthe latter having 10 times more parameters. All code, models, and datasets are\nmade publicly available at https://github.com/kxfan2002/SophiaVL-R1.",
+  "hf_url": "https://huggingface.co/papers/2505.17018",
+  "arxiv_url": "https://arxiv.org/abs/2505.17018",
+  "published_at": "2025-05-22T17:59:53.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/kxfan2002/SophiaVL-R1",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "rule-based reinforcement learning",
+    "reward signals",
+    "thinking reward model",
+    "Trust-GRPO method",
+    "thinking reward comparison",
+    "annealing training strategy",
+    "reasoning MLLMs",
+    "MathVisita",
+    "MMMU"
+  ],
+  "authors": [
+    "Kaixuan Fan",
+    "Kaituo Feng",
+    "Haoming Lyu",
+    "Dongzhan Zhou",
+    "Xiangyu Yue"
+  ]
+}

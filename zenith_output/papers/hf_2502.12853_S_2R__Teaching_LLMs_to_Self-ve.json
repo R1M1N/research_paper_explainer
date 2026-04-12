@@ -1,0 +1,33 @@
+{
+  "id": "2502.12853",
+  "title": "S^2R: Teaching LLMs to Self-verify and Self-correct via Reinforcement\n  Learning",
+  "abstract": "Recent studies have demonstrated the effectiveness of LLM test-time scaling.\nHowever, existing approaches to incentivize LLMs' deep thinking abilities\ngenerally require large-scale data or significant training efforts. Meanwhile,\nit remains unclear how to improve the thinking abilities of less powerful base\nmodels. In this work, we introduce S^2R, an efficient framework that enhances\nLLM reasoning by teaching models to self-verify and self-correct during\ninference. Specifically, we first initialize LLMs with iterative\nself-verification and self-correction behaviors through supervised fine-tuning\non carefully curated data. The self-verification and self-correction skills are\nthen further strengthened by both outcome-level and process-level reinforcement\nlearning, with minimized resource requirements, enabling the model to\nadaptively refine its reasoning process during inference. Our results\ndemonstrate that, with only 3.1k self-verifying and self-correcting behavior\ninitialization samples, Qwen2.5-math-7B achieves an accuracy improvement from\n51.0\\% to 81.6\\%, outperforming models trained on an equivalent amount of\nlong-CoT distilled data. Extensive experiments and analysis based on three base\nmodels across both in-domain and out-of-domain benchmarks validate the\neffectiveness of S^2R. Our code and data are available at\nhttps://github.com/NineAbyss/S2R.",
+  "hf_url": "https://huggingface.co/papers/2502.12853",
+  "arxiv_url": "https://arxiv.org/abs/2502.12853",
+  "published_at": "2025-02-18T13:40:22.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/nineabyss/s2r",
+  "org": null,
+  "tags": [
+    "LLM",
+    "self-verification",
+    "self-correction",
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "Qwen2.5-math-7B",
+    "long-CoT",
+    "in-domain",
+    "out-of-domain benchmarks"
+  ],
+  "authors": [
+    "Ruotian Ma",
+    "Peisong Wang",
+    "Cheng Liu",
+    "Xingyan Liu",
+    "Jiaqi Chen",
+    "Bang Zhang",
+    "Xin Zhou",
+    "Nan Du",
+    "Jia Li"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2506.01344",
+  "title": "Follow the Flow: Fine-grained Flowchart Attribution with Neurosymbolic\n  Agents",
+  "abstract": "Flowcharts are a critical tool for visualizing decision-making processes.\nHowever, their non-linear structure and complex visual-textual relationships\nmake it challenging to interpret them using LLMs, as vision-language models\nfrequently hallucinate nonexistent connections and decision paths when\nanalyzing these diagrams. This leads to compromised reliability for automated\nflowchart processing in critical domains such as logistics, health, and\nengineering. We introduce the task of Fine-grained Flowchart Attribution, which\ntraces specific components grounding a flowchart referring LLM response.\nFlowchart Attribution ensures the verifiability of LLM predictions and improves\nexplainability by linking generated responses to the flowchart's structure. We\npropose FlowPathAgent, a neurosymbolic agent that performs fine-grained post\nhoc attribution through graph-based reasoning. It first segments the flowchart,\nthen converts it into a structured symbolic graph, and then employs an agentic\napproach to dynamically interact with the graph, to generate attribution paths.\nAdditionally, we present FlowExplainBench, a novel benchmark for evaluating\nflowchart attributions across diverse styles, domains, and question types.\nExperimental results show that FlowPathAgent mitigates visual hallucinations in\nLLM answers over flowchart QA, outperforming strong baselines by 10-14% on our\nproposed FlowExplainBench dataset.",
+  "hf_url": "https://huggingface.co/papers/2506.01344",
+  "arxiv_url": "https://arxiv.org/abs/2506.01344",
+  "published_at": "2025-06-02T06:02:41.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Flowcharts",
+    "Fine-grained Flowchart Attribution",
+    "FlowPathAgent",
+    "graph-based reasoning",
+    "symbolic graph",
+    "neurosymbolic agent",
+    "flowExplainBench",
+    "flowchart QA"
+  ],
+  "authors": [
+    "Manan Suri",
+    "Puneet Mathur",
+    "Nedim Lipka",
+    "Franck Dernoncourt",
+    "Ryan A. Rossi",
+    "Vivek Gupta",
+    "Dinesh Manocha"
+  ]
+}

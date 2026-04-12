@@ -1,0 +1,32 @@
+{
+  "id": "2507.15758",
+  "title": "LAPO: Internalizing Reasoning Efficiency via Length-Adaptive Policy\n  Optimization",
+  "abstract": "Large reasoning models have achieved remarkable performance through extended\nchain-of-thought sequences, yet this computational freedom leads to excessive\ntoken generation even for simple problems. We present Length-Adaptive Policy\nOptimization (LAPO), a novel framework that transforms reasoning length control\nfrom an external constraint into an intrinsic model capability. Unlike existing\napproaches that impose rigid limits or rely on post-hoc interventions, LAPO\nenables models to internalize an understanding of appropriate reasoning depth\nthrough a two-stage reinforcement learning process. In the first stage, models\nlearn natural reasoning patterns by discovering the statistical distribution of\nsuccessful solution lengths. The second stage leverages these patterns as\nmeta-cognitive guidance, embedding them directly within the model's reasoning\ncontext to ensure inference-time flexibility. Experiments on mathematical\nreasoning benchmarks demonstrate that LAPO reduces token usage by up to 40.9\\%\nwhile improving accuracy by 2.3\\%. Our analysis reveals that models trained\nwith LAPO develop emergent abilities to allocate computational resources based\non problem complexity, achieving efficient reasoning without sacrificing\nquality.",
+  "hf_url": "https://huggingface.co/papers/2507.15758",
+  "arxiv_url": "https://arxiv.org/abs/2507.15758",
+  "published_at": "2025-07-21T16:14:41.000Z",
+  "upvotes": 35,
+  "github_url": "https://github.com/ZJU-REAL/LAPO",
+  "org": null,
+  "tags": [
+    "Length-Adaptive Policy Optimization",
+    "LAPO",
+    "reinforcement learning",
+    "reasoning length control",
+    "computational resources",
+    "problem complexity",
+    "efficient reasoning"
+  ],
+  "authors": [
+    "Xingyu Wu",
+    "Yuchen Yan",
+    "Shangke Lyu",
+    "Linjuan Wu",
+    "Yiwen Qiu",
+    "Yongliang Shen",
+    "Weiming Lu",
+    "Jian Shao",
+    "Jun Xiao",
+    "Yueting Zhuang"
+  ]
+}

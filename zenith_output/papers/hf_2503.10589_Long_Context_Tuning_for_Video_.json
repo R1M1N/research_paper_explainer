@@ -1,0 +1,34 @@
+{
+  "id": "2503.10589",
+  "title": "Long Context Tuning for Video Generation",
+  "abstract": "Recent advances in video generation can produce realistic, minute-long\nsingle-shot videos with scalable diffusion transformers. However, real-world\nnarrative videos require multi-shot scenes with visual and dynamic consistency\nacross shots. In this work, we introduce Long Context Tuning (LCT), a training\nparadigm that expands the context window of pre-trained single-shot video\ndiffusion models to learn scene-level consistency directly from data. Our\nmethod expands full attention mechanisms from individual shots to encompass all\nshots within a scene, incorporating interleaved 3D position embedding and an\nasynchronous noise strategy, enabling both joint and auto-regressive shot\ngeneration without additional parameters. Models with bidirectional attention\nafter LCT can further be fine-tuned with context-causal attention, facilitating\nauto-regressive generation with efficient KV-cache. Experiments demonstrate\nsingle-shot models after LCT can produce coherent multi-shot scenes and exhibit\nemerging capabilities, including compositional generation and interactive shot\nextension, paving the way for more practical visual content creation. See\nhttps://guoyww.github.io/projects/long-context-video/ for more details.",
+  "hf_url": "https://huggingface.co/papers/2503.10589",
+  "arxiv_url": "https://arxiv.org/abs/2503.10589",
+  "published_at": "2025-03-13T17:40:07.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "video diffusion models",
+    "Long Context Tuning",
+    "context window",
+    "full attention mechanisms",
+    "3D position embedding",
+    "asynchronous noise strategy",
+    "bidirectional attention",
+    "context-causal attention",
+    "KV-cache",
+    "compositional generation",
+    "interactive shot extension"
+  ],
+  "authors": [
+    "Yuwei Guo",
+    "Ceyuan Yang",
+    "Ziyan Yang",
+    "Zhibei Ma",
+    "Zhijie Lin",
+    "Zhenheng Yang",
+    "Dahua Lin",
+    "Lu Jiang"
+  ]
+}

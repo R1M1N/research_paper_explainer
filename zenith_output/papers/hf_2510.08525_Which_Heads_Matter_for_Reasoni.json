@@ -1,0 +1,31 @@
+{
+  "id": "2510.08525",
+  "title": "Which Heads Matter for Reasoning? RL-Guided KV Cache Compression",
+  "abstract": "Reasoning large language models exhibit complex reasoning behaviors through\nthe extended chain-of-thought generation, creating unprecedented Key-Value (KV)\ncache overhead during the decoding phase. Existing KV cache compression methods\nunderperform on reasoning models: token-dropping methods break reasoning\nintegrity by discarding critical information, while head-reallocating methods\nmistakenly compress reasoning-critical heads since they are designed for\nretrieval tasks, resulting in significant performance degradation as\ncompression rates increase. We hypothesize that KV heads exhibit functional\nheterogeneity in reasoning models-some heads are critical for chain-of-thought\nconsistency while others are compressible. To validate and exploit this\ninsight, we propose RLKV, a novel reasoning-critical head identification\nframework, which uses reinforcement learning to directly optimize the\nrelationship between each head's cache usage and reasoning quality. As RLKV\nproduces rewards from actual generated samples during training, it naturally\nidentifies heads relevant to reasoning behaviors. We then allocate full KV\ncache to these heads while applying compressed constant KV cache to others for\nefficient inference. Our experiments reveal that only a small fraction of\nattention heads is essential for reasoning, enabling our KV compression\napproach to outperform baseline methods while achieving 20-50% cache reduction\nwith near lossless performance compared to uncompressed results.",
+  "hf_url": "https://huggingface.co/papers/2510.08525",
+  "arxiv_url": "https://arxiv.org/abs/2510.08525",
+  "published_at": "2025-10-09T17:50:00.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/kurt232/RLKV",
+  "org": null,
+  "tags": [
+    "chain-of-thought generation",
+    "KV cache",
+    "token-dropping",
+    "head-reallocating",
+    "attention heads",
+    "functional heterogeneity",
+    "RLKV",
+    "reinforcement learning",
+    "cache usage",
+    "reasoning quality",
+    "KV compression"
+  ],
+  "authors": [
+    "Wenjie Du",
+    "Li Jiang",
+    "Keda Tao",
+    "Xue Liu",
+    "Huan Wang"
+  ]
+}

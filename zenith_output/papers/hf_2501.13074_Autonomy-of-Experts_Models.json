@@ -1,0 +1,36 @@
+{
+  "id": "2501.13074",
+  "title": "Autonomy-of-Experts Models",
+  "abstract": "Mixture-of-Experts (MoE) models mostly use a router to assign tokens to\nspecific expert modules, activating only partial parameters and often\noutperforming dense models. We argue that the separation between the router's\ndecision-making and the experts' execution is a critical yet overlooked issue,\nleading to suboptimal expert selection and ineffective learning. To address\nthis, we propose Autonomy-of-Experts (AoE), a novel MoE paradigm in which\nexperts autonomously select themselves to process inputs. AoE is based on the\ninsight that an expert is aware of its own capacity to effectively process a\ntoken, an awareness reflected in the scale of its internal activations. In AoE,\nrouters are removed; instead, experts pre-compute internal activations for\ninputs and are ranked based on their activation norms. Only the top-ranking\nexperts proceed with the forward pass, while the others abort. The overhead of\npre-computing activations is reduced through a low-rank weight factorization.\nThis self-evaluating-then-partner-comparing approach ensures improved expert\nselection and effective learning. We pre-train language models having 700M up\nto 4B parameters, demonstrating that AoE outperforms traditional MoE models\nwith comparable efficiency.",
+  "hf_url": "https://huggingface.co/papers/2501.13074",
+  "arxiv_url": "https://arxiv.org/abs/2501.13074",
+  "published_at": "2025-01-22T18:37:08.000Z",
+  "upvotes": 44,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts",
+    "MoE",
+    "Autonomy-of-Experts",
+    "AoE",
+    "router",
+    "expert modules",
+    "parameter-efficient",
+    "dense models",
+    "internal activations",
+    "activation norms",
+    "low-rank weight factorization",
+    "language models",
+    "pre-training"
+  ],
+  "authors": [
+    "Ang Lv",
+    "Ruobing Xie",
+    "Yining Qian",
+    "Songhao Wu",
+    "Xingwu Sun",
+    "Zhanhui Kang",
+    "Di Wang",
+    "Rui Yan"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2508.09667",
+  "title": "GSFixer: Improving 3D Gaussian Splatting with Reference-Guided Video\n  Diffusion Priors",
+  "abstract": "Reconstructing 3D scenes using 3D Gaussian Splatting (3DGS) from sparse views\nis an ill-posed problem due to insufficient information, often resulting in\nnoticeable artifacts. While recent approaches have sought to leverage\ngenerative priors to complete information for under-constrained regions, they\nstruggle to generate content that remains consistent with input observations.\nTo address this challenge, we propose GSFixer, a novel framework designed to\nimprove the quality of 3DGS representations reconstructed from sparse inputs.\nThe core of our approach is the reference-guided video restoration model, built\nupon a DiT-based video diffusion model trained on paired artifact 3DGS renders\nand clean frames with additional reference-based conditions. Considering the\ninput sparse views as references, our model integrates both 2D semantic\nfeatures and 3D geometric features of reference views extracted from the visual\ngeometry foundation model, enhancing the semantic coherence and 3D consistency\nwhen fixing artifact novel views. Furthermore, considering the lack of suitable\nbenchmarks for 3DGS artifact restoration evaluation, we present DL3DV-Res which\ncontains artifact frames rendered using low-quality 3DGS. Extensive experiments\ndemonstrate our GSFixer outperforms current state-of-the-art methods in 3DGS\nartifact restoration and sparse-view 3D reconstruction. Project page:\nhttps://github.com/GVCLab/GSFixer.",
+  "hf_url": "https://huggingface.co/papers/2508.09667",
+  "arxiv_url": "https://arxiv.org/abs/2508.09667",
+  "published_at": "2025-08-13T09:56:28.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/GVCLab/GSFixer",
+  "org": null,
+  "tags": [
+    "3D Gaussian Splatting",
+    "DiT-based video diffusion model",
+    "reference-guided video restoration",
+    "2D semantic features",
+    "3D geometric features",
+    "visual geometry foundation model",
+    "DL3DV-Res",
+    "artifact restoration",
+    "sparse-view 3D reconstruction"
+  ],
+  "authors": [
+    "Xingyilang Yin",
+    "Qi Zhang",
+    "Jiahao Chang",
+    "Ying Feng",
+    "Qingnan Fan",
+    "Xi Yang",
+    "Chi-Man Pun",
+    "Huaqi Zhang",
+    "Xiaodong Cun"
+  ]
+}

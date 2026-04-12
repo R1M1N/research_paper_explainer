@@ -1,0 +1,31 @@
+{
+  "id": "2506.08010",
+  "title": "Vision Transformers Don't Need Trained Registers",
+  "abstract": "We investigate the mechanism underlying a previously identified phenomenon in\nVision Transformers -- the emergence of high-norm tokens that lead to noisy\nattention maps. We observe that in multiple models (e.g., CLIP, DINOv2), a\nsparse set of neurons is responsible for concentrating high-norm activations on\noutlier tokens, leading to irregular attention patterns and degrading\ndownstream visual processing. While the existing solution for removing these\noutliers involves retraining models from scratch with additional learned\nregister tokens, we use our findings to create a training-free approach to\nmitigate these artifacts. By shifting the high-norm activations from our\ndiscovered register neurons into an additional untrained token, we can mimic\nthe effect of register tokens on a model already trained without registers. We\ndemonstrate that our method produces cleaner attention and feature maps,\nenhances performance over base models across multiple downstream visual tasks,\nand achieves results comparable to models explicitly trained with register\ntokens. We then extend test-time registers to off-the-shelf vision-language\nmodels to improve their interpretability. Our results suggest that test-time\nregisters effectively take on the role of register tokens at test-time,\noffering a training-free solution for any pre-trained model released without\nthem.",
+  "hf_url": "https://huggingface.co/papers/2506.08010",
+  "arxiv_url": "https://arxiv.org/abs/2506.08010",
+  "published_at": "2025-06-09T17:59:57.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/nickjiang2378/test-time-registers",
+  "org": null,
+  "tags": [
+    "Vision Transformers",
+    "high-norm tokens",
+    "noisy attention maps",
+    "activations",
+    "neurons",
+    "irregular attention patterns",
+    "downstream visual processing",
+    "register tokens",
+    "feature maps",
+    "vision-language models",
+    "interpretability",
+    "test-time registers"
+  ],
+  "authors": [
+    "Nick Jiang",
+    "Amil Dravid",
+    "Alexei Efros",
+    "Yossi Gandelsman"
+  ]
+}

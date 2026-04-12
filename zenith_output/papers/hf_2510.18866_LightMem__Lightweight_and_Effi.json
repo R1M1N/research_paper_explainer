@@ -1,0 +1,42 @@
+{
+  "id": "2510.18866",
+  "title": "LightMem: Lightweight and Efficient Memory-Augmented Generation",
+  "abstract": "Despite their remarkable capabilities, Large Language Models (LLMs) struggle\nto effectively leverage historical interaction information in dynamic and\ncomplex environments. Memory systems enable LLMs to move beyond stateless\ninteractions by introducing persistent information storage, retrieval, and\nutilization mechanisms. However, existing memory systems often introduce\nsubstantial time and computational overhead. To this end, we introduce a new\nmemory system called LightMem, which strikes a balance between the performance\nand efficiency of memory systems. Inspired by the Atkinson-Shiffrin model of\nhuman memory, LightMem organizes memory into three complementary stages. First,\ncognition-inspired sensory memory rapidly filters irrelevant information\nthrough lightweight compression and groups information according to their\ntopics. Next, topic-aware short-term memory consolidates these topic-based\ngroups, organizing and summarizing content for more structured access. Finally,\nlong-term memory with sleep-time update employs an offline procedure that\ndecouples consolidation from online inference. Experiments on LongMemEval with\nGPT and Qwen backbones show that LightMem outperforms strong baselines in\naccuracy (up to 10.9% gains) while reducing token usage by up to 117x, API\ncalls by up to 159x, and runtime by over 12x. The code is available at\nhttps://github.com/zjunlp/LightMem.",
+  "hf_url": "https://huggingface.co/papers/2510.18866",
+  "arxiv_url": "https://arxiv.org/abs/2510.18866",
+  "published_at": "2025-10-21T17:58:17.000Z",
+  "upvotes": 114,
+  "github_url": "https://github.com/zjunlp/LightMem",
+  "org": "ZhejiangUniversity",
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "memory systems",
+    "LightMem",
+    "Atkinson-Shiffrin model",
+    "sensory memory",
+    "topic-aware short-term memory",
+    "long-term memory",
+    "sleep-time update",
+    "LongMemEval",
+    "GPT",
+    "Qwen",
+    "token usage",
+    "API calls",
+    "runtime"
+  ],
+  "authors": [
+    "Jizhan Fang",
+    "Xinle Deng",
+    "Haoming Xu",
+    "Ziyan Jiang",
+    "Yuqi Tang",
+    "Ziwen Xu",
+    "Shumin Deng",
+    "Yunzhi Yao",
+    "Mengru Wang",
+    "Shuofei Qiao",
+    "Huajun Chen",
+    "Ningyu Zhang"
+  ]
+}

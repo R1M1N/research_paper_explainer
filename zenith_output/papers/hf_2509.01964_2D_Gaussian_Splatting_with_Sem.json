@@ -1,0 +1,27 @@
+{
+  "id": "2509.01964",
+  "title": "2D Gaussian Splatting with Semantic Alignment for Image Inpainting",
+  "abstract": "Gaussian Splatting (GS), a recent technique for converting discrete points\ninto continuous spatial representations, has shown promising results in 3D\nscene modeling and 2D image super-resolution. In this paper, we explore its\nuntapped potential for image inpainting, which demands both locally coherent\npixel synthesis and globally consistent semantic restoration. We propose the\nfirst image inpainting framework based on 2D Gaussian Splatting, which encodes\nincomplete images into a continuous field of 2D Gaussian splat coefficients and\nreconstructs the final image via a differentiable rasterization process. The\ncontinuous rendering paradigm of GS inherently promotes pixel-level coherence\nin the inpainted results. To improve efficiency and scalability, we introduce a\npatch-wise rasterization strategy that reduces memory overhead and accelerates\ninference. For global semantic consistency, we incorporate features from a\npretrained DINO model. We observe that DINO's global features are naturally\nrobust to small missing regions and can be effectively adapted to guide\nsemantic alignment in large-mask scenarios, ensuring that the inpainted content\nremains contextually consistent with the surrounding scene. Extensive\nexperiments on standard benchmarks demonstrate that our method achieves\ncompetitive performance in both quantitative metrics and perceptual quality,\nestablishing a new direction for applying Gaussian Splatting to 2D image\nprocessing.",
+  "hf_url": "https://huggingface.co/papers/2509.01964",
+  "arxiv_url": "https://arxiv.org/abs/2509.01964",
+  "published_at": "2025-09-02T05:12:52.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Gaussian Splatting",
+    "2D Gaussian splat coefficients",
+    "differentiable rasterization",
+    "patch-wise rasterization",
+    "DINO model",
+    "global semantic consistency",
+    "image inpainting",
+    "perceptual quality"
+  ],
+  "authors": [
+    "Hongyu Li",
+    "Chaofeng Chen",
+    "Xiaoming Li",
+    "Guangming Lu"
+  ]
+}

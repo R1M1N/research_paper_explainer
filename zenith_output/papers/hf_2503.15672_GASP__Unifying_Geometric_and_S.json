@@ -1,0 +1,39 @@
+{
+  "id": "2503.15672",
+  "title": "GASP: Unifying Geometric and Semantic Self-Supervised Pre-training for\n  Autonomous Driving",
+  "abstract": "Self-supervised pre-training based on next-token prediction has enabled large\nlanguage models to capture the underlying structure of text, and has led to\nunprecedented performance on a large array of tasks when applied at scale.\nSimilarly, autonomous driving generates vast amounts of spatiotemporal data,\nalluding to the possibility of harnessing scale to learn the underlying\ngeometric and semantic structure of the environment and its evolution over\ntime. In this direction, we propose a geometric and semantic self-supervised\npre-training method, GASP, that learns a unified representation by predicting,\nat any queried future point in spacetime, (1) general occupancy, capturing the\nevolving structure of the 3D scene; (2) ego occupancy, modeling the ego vehicle\npath through the environment; and (3) distilled high-level features from a\nvision foundation model. By modeling geometric and semantic 4D occupancy fields\ninstead of raw sensor measurements, the model learns a structured,\ngeneralizable representation of the environment and its evolution through time.\nWe validate GASP on multiple autonomous driving benchmarks, demonstrating\nsignificant improvements in semantic occupancy forecasting, online mapping, and\nego trajectory prediction. Our results demonstrate that continuous 4D geometric\nand semantic occupancy prediction provides a scalable and effective\npre-training paradigm for autonomous driving. For code and additional\nvisualizations, see \\href{https://research.zenseact.com/publications/gasp/.",
+  "hf_url": "https://huggingface.co/papers/2503.15672",
+  "arxiv_url": "https://arxiv.org/abs/2503.15672",
+  "published_at": "2025-03-19T20:00:27.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/LiljaAdam/gasp",
+  "org": null,
+  "tags": [
+    "self-supervised pre-training",
+    "next-token prediction",
+    "large language models",
+    "autonomous driving",
+    "geometric and semantic structure",
+    "unified representation",
+    "general occupancy",
+    "ego occupancy",
+    "vision foundation model",
+    "4D occupancy fields",
+    "structured representation",
+    "semantic occupancy forecasting",
+    "online mapping",
+    "ego trajectory prediction",
+    "pre-training paradigm"
+  ],
+  "authors": [
+    "William Ljungbergh",
+    "Adam Lilja",
+    "Adam Tonderski. Arvid Laveno Ling",
+    "Carl Lindstr\u00f6m",
+    "Willem Verbeke",
+    "Junsheng Fu",
+    "Christoffer Petersson",
+    "Lars Hammarstrand",
+    "Michael Felsberg"
+  ]
+}

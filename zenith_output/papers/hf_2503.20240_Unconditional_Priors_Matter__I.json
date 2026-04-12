@@ -1,0 +1,33 @@
+{
+  "id": "2503.20240",
+  "title": "Unconditional Priors Matter! Improving Conditional Generation of\n  Fine-Tuned Diffusion Models",
+  "abstract": "Classifier-Free Guidance (CFG) is a fundamental technique in training\nconditional diffusion models. The common practice for CFG-based training is to\nuse a single network to learn both conditional and unconditional noise\nprediction, with a small dropout rate for conditioning. However, we observe\nthat the joint learning of unconditional noise with limited bandwidth in\ntraining results in poor priors for the unconditional case. More importantly,\nthese poor unconditional noise predictions become a serious reason for\ndegrading the quality of conditional generation. Inspired by the fact that most\nCFG-based conditional models are trained by fine-tuning a base model with\nbetter unconditional generation, we first show that simply replacing the\nunconditional noise in CFG with that predicted by the base model can\nsignificantly improve conditional generation. Furthermore, we show that a\ndiffusion model other than the one the fine-tuned model was trained on can be\nused for unconditional noise replacement. We experimentally verify our claim\nwith a range of CFG-based conditional models for both image and video\ngeneration, including Zero-1-to-3, Versatile Diffusion, DiT, DynamiCrafter, and\nInstructPix2Pix.",
+  "hf_url": "https://huggingface.co/papers/2503.20240",
+  "arxiv_url": "https://arxiv.org/abs/2503.20240",
+  "published_at": "2025-03-26T05:11:38.000Z",
+  "upvotes": 22,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Classifier-Free Guidance",
+    "conditional diffusion models",
+    "noise prediction",
+    "dropout rate",
+    "priors",
+    "fine-tuning",
+    "base model",
+    "image generation",
+    "video generation",
+    "Zero-1-to-3",
+    "Versatile Diffusion",
+    "DiT",
+    "DynamiCrafter",
+    "InstructPix2Pix"
+  ],
+  "authors": [
+    "Prin Phunyaphibarn",
+    "Phillip Y. Lee",
+    "Jaihoon Kim",
+    "Minhyuk Sung"
+  ]
+}

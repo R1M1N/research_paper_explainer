@@ -1,0 +1,40 @@
+{
+  "id": "2509.25182",
+  "title": "DC-VideoGen: Efficient Video Generation with Deep Compression Video\n  Autoencoder",
+  "abstract": "We introduce DC-VideoGen, a post-training acceleration framework for\nefficient video generation. DC-VideoGen can be applied to any pre-trained video\ndiffusion model, improving efficiency by adapting it to a deep compression\nlatent space with lightweight fine-tuning. The framework builds on two key\ninnovations: (i) a Deep Compression Video Autoencoder with a novel chunk-causal\ntemporal design that achieves 32x/64x spatial and 4x temporal compression while\npreserving reconstruction quality and generalization to longer videos; and (ii)\nAE-Adapt-V, a robust adaptation strategy that enables rapid and stable transfer\nof pre-trained models into the new latent space. Adapting the pre-trained\nWan-2.1-14B model with DC-VideoGen requires only 10 GPU days on the NVIDIA H100\nGPU. The accelerated models achieve up to 14.8x lower inference latency than\ntheir base counterparts without compromising quality, and further enable\n2160x3840 video generation on a single GPU. Code:\nhttps://github.com/dc-ai-projects/DC-VideoGen.",
+  "hf_url": "https://huggingface.co/papers/2509.25182",
+  "arxiv_url": "https://arxiv.org/abs/2509.25182",
+  "published_at": "2025-09-29T17:59:31.000Z",
+  "upvotes": 39,
+  "github_url": "https://github.com/dc-ai-projects/DC-VideoGen",
+  "org": "nvidia",
+  "tags": [
+    "DC-VideoGen",
+    "video diffusion model",
+    "deep compression latent space",
+    "lightweight fine-tuning",
+    "Deep Compression Video Autoencoder",
+    "chunk-causal temporal design",
+    "AE-Adapt-V",
+    "Wan-2.1-14B model",
+    "inference latency",
+    "high-resolution video generation"
+  ],
+  "authors": [
+    "Junyu Chen",
+    "Wenkun He",
+    "Yuchao Gu",
+    "Yuyang Zhao",
+    "Jincheng Yu",
+    "Junsong Chen",
+    "Dongyun Zou",
+    "Yujun Lin",
+    "Zhekai Zhang",
+    "Muyang Li",
+    "Haocheng Xi",
+    "Ligeng Zhu",
+    "Enze Xie",
+    "Song Han",
+    "Han Cai"
+  ]
+}

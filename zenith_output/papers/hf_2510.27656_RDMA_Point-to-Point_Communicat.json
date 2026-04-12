@@ -1,0 +1,33 @@
+{
+  "id": "2510.27656",
+  "title": "RDMA Point-to-Point Communication for LLM Systems",
+  "abstract": "Emerging Large Language Model (LLM) system patterns, such as disaggregated\ninference, Mixture-of-Experts (MoE) routing, and asynchronous reinforcement\nfine-tuning, require flexible point-to-point communication beyond simple\ncollectives. Existing implementations are locked to specific Network Interface\nControllers (NICs), hindering integration into inference engines and\nportability across hardware providers. We present TransferEngine, which bridges\nthe functionality of common NICs to expose a uniform interface. TransferEngine\nexposes one-sided WriteImm operations with a ImmCounter primitive for\ncompletion notification, without ordering assumptions of network transport,\ntransparently managing multiple NICs per GPU. We demonstrate peak throughput of\n400 Gbps on both NVIDIA ConnectX-7 and AWS Elastic Fabric Adapter (EFA). We\nshowcase TransferEngine through three production systems: (1) KvCache transfer\nfor disaggregated inference with dynamic scaling, (2) RL weight updates\nachieving 1.3 seconds for trillion-parameter models, and (3) MoE\ndispatch/combine implementation exceeding DeepEP decode latency on ConnectX-7,\nwith the first viable latencies on EFA. We demonstrate that our portable\npoint-to-point communication complements collectives while avoiding lock-in.",
+  "hf_url": "https://huggingface.co/papers/2510.27656",
+  "arxiv_url": "https://arxiv.org/abs/2510.27656",
+  "published_at": "2025-10-31T17:28:22.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/perplexityai/pplx-garden",
+  "org": "perplexity-ai",
+  "tags": [
+    "disaggregated inference",
+    "Mixture-of-Experts (MoE)",
+    "asynchronous reinforcement fine-tuning",
+    "Network Interface Controllers (NICs)",
+    "TransferEngine",
+    "WriteImm operations",
+    "ImmCounter",
+    "peak throughput",
+    "NVIDIA ConnectX-7",
+    "AWS Elastic Fabric Adapter (EFA)",
+    "KvCache transfer",
+    "RL weight updates",
+    "MoE dispatch/combine",
+    "DeepEP decode latency"
+  ],
+  "authors": [
+    "Nandor Licker",
+    "Kevin Hu",
+    "Vladimir Zaytsev",
+    "Lequn Chen"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2503.12355",
+  "title": "Atlas: Multi-Scale Attention Improves Long Context Image Modeling",
+  "abstract": "Efficiently modeling massive images is a long-standing challenge in machine\nlearning. To this end, we introduce Multi-Scale Attention (MSA). MSA relies on\ntwo key ideas, (i) multi-scale representations (ii) bi-directional cross-scale\ncommunication. MSA creates O(log N) scales to represent the image across\nprogressively coarser features and leverages cross-attention to propagate\ninformation across scales. We then introduce Atlas, a novel neural network\narchitecture based on MSA. We demonstrate that Atlas significantly improves the\ncompute-performance tradeoff of long-context image modeling in a\nhigh-resolution variant of ImageNet 100. At 1024px resolution, Atlas-B achieves\n91.04% accuracy, comparable to ConvNext-B (91.92%) while being 4.3x faster.\nAtlas is 2.95x faster and 7.38% better than FasterViT, 2.25x faster and 4.96%\nbetter than LongViT. In comparisons against MambaVision-S, we find Atlas-S\nachieves 5%, 16% and 32% higher accuracy at 1024px, 2048px and 4096px\nrespectively, while obtaining similar runtimes. Code for reproducing our\nexperiments and pretrained models is available at\nhttps://github.com/yalalab/atlas.",
+  "hf_url": "https://huggingface.co/papers/2503.12355",
+  "arxiv_url": "https://arxiv.org/abs/2503.12355",
+  "published_at": "2025-03-16T04:52:13.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/YalaLab/atlas",
+  "org": null,
+  "tags": [
+    "Multi-Scale Attention",
+    "MSA",
+    "multi-scale representations",
+    "bi-directional cross-scale communication",
+    "cross-attention",
+    "Atlas neural network",
+    "ImageNet 100",
+    "ConvNext-B",
+    "FasterViT",
+    "LongViT",
+    "MambaVision-S"
+  ],
+  "authors": [
+    "Kumar Krishna Agrawal",
+    "Long Lian",
+    "Longchao Liu",
+    "Natalia Harguindeguy",
+    "Boyi Li",
+    "Alexander Bick",
+    "Maggie Chung",
+    "Trevor Darrell",
+    "Adam Yala"
+  ]
+}

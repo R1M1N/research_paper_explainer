@@ -1,0 +1,25 @@
+{
+  "id": "2504.09643",
+  "title": "Iterative Self-Training for Code Generation via Reinforced Re-Ranking",
+  "abstract": "Generating high-quality code that solves complex programming tasks is\nchallenging, especially with current decoder-based models that produce highly\nstochastic outputs. In code generation, even minor errors can easily break the\nentire solution. Leveraging multiple sampled solutions can significantly\nimprove the overall output quality.\n  One effective way to enhance code generation is by pairing a code generation\nmodel with a reranker model, which selects the best solution from the generated\nsamples. We propose a novel iterative self-training approach for self-training\nreranker models using Proximal Policy Optimization (PPO), aimed at improving\nboth reranking accuracy and the overall code generation process. Unlike\ntraditional PPO approaches, where the focus is on optimizing a generative model\nwith a reward model, our approach emphasizes the development of a robust\nreward/reranking model. This model improves the quality of generated code\nthrough reranking and addresses problems and errors that the reward model might\noverlook during PPO alignment with the reranker. Our method iteratively refines\nthe training dataset by re-evaluating outputs, identifying high-scoring\nnegative examples, and incorporating them into the training loop, that boosting\nmodel performance.\n  Our evaluation on the MultiPL-E dataset demonstrates that our 13.4B parameter\nmodel outperforms a 33B model in code generation quality while being three\ntimes faster. Moreover, it achieves performance comparable to GPT-4 and\nsurpasses it in one programming language.",
+  "hf_url": "https://huggingface.co/papers/2504.09643",
+  "arxiv_url": "https://arxiv.org/abs/2504.09643",
+  "published_at": "2025-04-13T16:34:17.000Z",
+  "upvotes": 34,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "decoder-based models",
+    "code generation",
+    "reranker model",
+    "Proximal Policy Optimization",
+    "reranking accuracy",
+    "MultiPL-E dataset",
+    "GPT-4"
+  ],
+  "authors": [
+    "Nikita Sorokin",
+    "Ivan Sedykh",
+    "Valentin Malykh"
+  ]
+}

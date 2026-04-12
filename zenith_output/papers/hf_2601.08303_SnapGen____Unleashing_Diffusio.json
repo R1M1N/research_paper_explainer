@@ -1,0 +1,40 @@
+{
+  "id": "2601.08303",
+  "title": "SnapGen++: Unleashing Diffusion Transformers for Efficient High-Fidelity Image Generation on Edge Devices",
+  "abstract": "Recent advances in diffusion transformers (DiTs) have set new standards in image generation, yet remain impractical for on-device deployment due to their high computational and memory costs. In this work, we present an efficient DiT framework tailored for mobile and edge devices that achieves transformer-level generation quality under strict resource constraints. Our design combines three key components. First, we propose a compact DiT architecture with an adaptive global-local sparse attention mechanism that balances global context modeling and local detail preservation. Second, we propose an elastic training framework that jointly optimizes sub-DiTs of varying capacities within a unified supernetwork, allowing a single model to dynamically adjust for efficient inference across different hardware. Finally, we develop Knowledge-Guided Distribution Matching Distillation, a step-distillation pipeline that integrates the DMD objective with knowledge transfer from few-step teacher models, producing high-fidelity and low-latency generation (e.g., 4-step) suitable for real-time on-device use. Together, these contributions enable scalable, efficient, and high-quality diffusion models for deployment on diverse hardware.",
+  "hf_url": "https://huggingface.co/papers/2601.08303",
+  "arxiv_url": "https://arxiv.org/abs/2601.08303",
+  "published_at": "2026-01-13T07:46:46.000Z",
+  "upvotes": 18,
+  "github_url": null,
+  "org": "Snapchat",
+  "tags": [
+    "diffusion transformers",
+    "DiTs",
+    "sparse attention mechanism",
+    "elastic training",
+    "supernetwork",
+    "knowledge-guided distribution matching distillation",
+    "step-distillation pipeline",
+    "teacher models",
+    "high-fidelity generation",
+    "low-latency generation"
+  ],
+  "authors": [
+    "Dongting Hu",
+    "Aarush Gupta",
+    "Magzhan Gabidolla",
+    "Arpit Sahni",
+    "Huseyin Coskun",
+    "Yanyu Li",
+    "Yerlan Idelbayev",
+    "Ahsan Mahmood",
+    "Aleksei Lebedev",
+    "Dishani Lahiri",
+    "Anujraaj Goyal",
+    "Ju Hu",
+    "Mingming Gong",
+    "Sergey Tulyakov",
+    "Anil Kag"
+  ]
+}

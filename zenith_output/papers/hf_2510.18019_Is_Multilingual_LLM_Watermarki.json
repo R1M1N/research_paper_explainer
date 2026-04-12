@@ -1,0 +1,28 @@
+{
+  "id": "2510.18019",
+  "title": "Is Multilingual LLM Watermarking Truly Multilingual? A Simple\n  Back-Translation Solution",
+  "abstract": "Multilingual watermarking aims to make large language model (LLM) outputs\ntraceable across languages, yet current methods still fall short. Despite\nclaims of cross-lingual robustness, they are evaluated only on high-resource\nlanguages. We show that existing multilingual watermarking methods are not\ntruly multilingual: they fail to remain robust under translation attacks in\nmedium- and low-resource languages. We trace this failure to semantic\nclustering, which fails when the tokenizer vocabulary contains too few\nfull-word tokens for a given language. To address this, we introduce STEAM, a\nback-translation-based detection method that restores watermark strength lost\nthrough translation. STEAM is compatible with any watermarking method, robust\nacross different tokenizers and languages, non-invasive, and easily extendable\nto new languages. With average gains of +0.19 AUC and +40%p TPR@1% on 17\nlanguages, STEAM provides a simple and robust path toward fairer watermarking\nacross diverse languages.",
+  "hf_url": "https://huggingface.co/papers/2510.18019",
+  "arxiv_url": "https://arxiv.org/abs/2510.18019",
+  "published_at": "2025-10-20T18:51:20.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/asimzz/steam",
+  "org": "parameterlab",
+  "tags": [
+    "multilingual watermarking",
+    "large language model",
+    "translation attacks",
+    "medium-resource languages",
+    "low-resource languages",
+    "semantic clustering",
+    "tokenizer vocabulary",
+    "full-word tokens",
+    "back-translation",
+    "AUC",
+    "TPR@1%"
+  ],
+  "authors": [
+    "Asim Mohamed",
+    "Martin Gubri"
+  ]
+}

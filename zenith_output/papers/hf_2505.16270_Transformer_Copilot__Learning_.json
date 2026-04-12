@@ -1,0 +1,38 @@
+{
+  "id": "2505.16270",
+  "title": "Transformer Copilot: Learning from The Mistake Log in LLM Fine-tuning",
+  "abstract": "Large language models are typically adapted to downstream tasks through\nsupervised fine-tuning on domain-specific data. While standard fine-tuning\nfocuses on minimizing generation loss to optimize model parameters, we take a\ndeeper step by retaining and leveraging the model's own learning signals,\nanalogous to how human learners reflect on past mistakes to improve future\nperformance. We first introduce the concept of Mistake Log to systematically\ntrack the model's learning behavior and recurring errors throughout\nfine-tuning. Treating the original transformer-based model as the Pilot, we\ncorrespondingly design a Copilot model to refine the Pilot's inference\nperformance via logits rectification. We name the overall Pilot-Copilot\nframework the Transformer Copilot, which introduces (i) a novel Copilot model\ndesign, (ii) a joint training paradigm where the Copilot continuously learns\nfrom the evolving Mistake Log alongside the Pilot, and (iii) a fused inference\nparadigm where the Copilot rectifies the Pilot's logits for enhanced\ngeneration. We provide both theoretical and empirical analyses on our new\nlearning framework. Experiments on 12 benchmarks spanning commonsense,\narithmetic, and recommendation tasks demonstrate that Transformer Copilot\nconsistently improves performance by up to 34.5%, while introducing marginal\ncomputational overhead to Pilot models and exhibiting strong scalability and\ntransferability.",
+  "hf_url": "https://huggingface.co/papers/2505.16270",
+  "arxiv_url": "https://arxiv.org/abs/2505.16270",
+  "published_at": "2025-05-22T06:00:45.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/jiaruzouu/TransformerCopilot",
+  "org": null,
+  "tags": [
+    "large language models",
+    "supervised fine-tuning",
+    "domain-specific data",
+    "generation loss",
+    "model parameters",
+    "learning signals",
+    "Mistake Log",
+    "transformer-based model",
+    "Copilot model",
+    "logits rectification",
+    "joint training paradigm",
+    "fused inference paradigm",
+    "performance improvements",
+    "computational overhead",
+    "scalability",
+    "transferability"
+  ],
+  "authors": [
+    "Jiaru Zou",
+    "Yikun Ban",
+    "Zihao Li",
+    "Yunzhe Qi",
+    "Ruizhong Qiu",
+    "Ling Yang",
+    "Jingrui He"
+  ]
+}

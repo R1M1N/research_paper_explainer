@@ -1,0 +1,26 @@
+{
+  "id": "2506.13387",
+  "title": "TR2M: Transferring Monocular Relative Depth to Metric Depth with\n  Language Descriptions and Scale-Oriented Contrast",
+  "abstract": "This work presents a generalizable framework to transfer relative depth to\nmetric depth. Current monocular depth estimation methods are mainly divided\ninto metric depth estimation (MMDE) and relative depth estimation (MRDE). MMDEs\nestimate depth in metric scale but are often limited to a specific domain.\nMRDEs generalize well across different domains, but with uncertain scales which\nhinders downstream applications. To this end, we aim to build up a framework to\nsolve scale uncertainty and transfer relative depth to metric depth. Previous\nmethods used language as input and estimated two factors for conducting\nrescaling. Our approach, TR2M, utilizes both text description and image as\ninputs and estimates two rescale maps to transfer relative depth to metric\ndepth at pixel level. Features from two modalities are fused with a\ncross-modality attention module to better capture scale information. A strategy\nis designed to construct and filter confident pseudo metric depth for more\ncomprehensive supervision. We also develop scale-oriented contrastive learning\nto utilize depth distribution as guidance to enforce the model learning about\nintrinsic knowledge aligning with the scale distribution. TR2M only exploits a\nsmall number of trainable parameters to train on datasets in various domains\nand experiments not only demonstrate TR2M's great performance in seen datasets\nbut also reveal superior zero-shot capabilities on five unseen datasets. We\nshow the huge potential in pixel-wise transferring relative depth to metric\ndepth with language assistance. (Code is available at:\nhttps://github.com/BeileiCui/TR2M)",
+  "hf_url": "https://huggingface.co/papers/2506.13387",
+  "arxiv_url": "https://arxiv.org/abs/2506.13387",
+  "published_at": "2025-06-16T11:50:00.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/beileicui/tr2m",
+  "org": null,
+  "tags": [
+    "relative depth estimation",
+    "metric depth estimation",
+    "cross-modality attention",
+    "contrastive learning",
+    "rescale maps",
+    "pseudo metric depth",
+    "intrinsically aligned scale distribution"
+  ],
+  "authors": [
+    "Beilei Cui",
+    "Yiming Huang",
+    "Long Bai",
+    "Hongliang Ren"
+  ]
+}

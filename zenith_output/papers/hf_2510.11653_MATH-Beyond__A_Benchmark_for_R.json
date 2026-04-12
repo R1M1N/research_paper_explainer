@@ -1,0 +1,30 @@
+{
+  "id": "2510.11653",
+  "title": "MATH-Beyond: A Benchmark for RL to Expand Beyond the Base Model",
+  "abstract": "With the advent of DeepSeek-R1, a new wave of reinforcement learning (RL)\nmethods has emerged that seem to unlock stronger mathematical reasoning.\nHowever, a closer look at the open-source ecosystem reveals a critical\nlimitation: with sufficiently many draws (e.g., pass@1024), many\nexisting base models already solve nearly all questions on widely used math\nbenchmarks such as MATH-500 and AIME 2024. This suggests that the RL\nfine-tuning methods prevalent in the LLM reasoning literature largely sharpen\nexisting solution modes rather than discovering entirely new ones. Such\nsharpening stands in contrast to the broader promise of RL: to foster\nexploration and to acquire new skills. To move beyond this plateau, we\nintroduce MATH-Beyond (MATH-B), a benchmark deliberately constructed to defeat\ncommon open-source models of up to 8B parameters even under large sampling\nbudgets. Improving performance on our benchmark via RL requires methods that\nlearn to reason in ways that go beyond base model capabilities in repeated\nsampling. Since the problems are drawn from subsets of DAPO-Math-17K and\nDeepScaleR datasets, they remain topically equivalent to standard high-school\nmath. Validating our premise, RL fine-tuned models such as\nNemotron-Research-Reasoning-Qwen-1.5B and DeepScaleR-1.5B-Preview perform\npoorly on MATH-B at pass@1024, showing how existing approaches fall\nshort on tackling harder instances. We hope MATH-B will catalyze\nexploration-driven RL approaches that elicit deeper reasoning capabilities. We\nrelease MATH-B at https://huggingface.co/datasets/brendel-group/MATH-Beyond.",
+  "hf_url": "https://huggingface.co/papers/2510.11653",
+  "arxiv_url": "https://arxiv.org/abs/2510.11653",
+  "published_at": "2025-10-13T17:30:54.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "RL",
+    "fine-tuning",
+    "MATH-500",
+    "AIME 2024",
+    "MATH-Beyond",
+    "MATH-B",
+    "DAPO-Math-17K",
+    "DeepScaleR",
+    "Nemotron-Research-Reasoning-Qwen-1.5B",
+    "DeepScaleR-1.5B-Preview"
+  ],
+  "authors": [
+    "Prasanna Mayilvahanan",
+    "Ricardo Dominguez-Olmedo",
+    "Thadd\u00e4us Wiedemer",
+    "Wieland Brendel"
+  ]
+}

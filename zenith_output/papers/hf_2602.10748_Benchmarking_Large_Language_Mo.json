@@ -1,0 +1,25 @@
+{
+  "id": "2602.10748",
+  "title": "Benchmarking Large Language Models for Knowledge Graph Validation",
+  "abstract": "Knowledge Graphs (KGs) store structured factual knowledge by linking entities through relationships, crucial for many applications. These applications depend on the KG's factual accuracy, so verifying facts is essential, yet challenging. Expert manual verification is ideal but impractical on a large scale. Automated methods show promise but are not ready for real-world KGs. Large Language Models (LLMs) offer potential with their semantic understanding and knowledge access, yet their suitability and effectiveness for KG fact validation remain largely unexplored.\n  In this paper, we introduce FactCheck, a benchmark designed to evaluate LLMs for KG fact validation across three key dimensions: (1) LLMs internal knowledge; (2) external evidence via Retrieval-Augmented Generation (RAG); and (3) aggregated knowledge employing a multi-model consensus strategy. We evaluated open-source and commercial LLMs on three diverse real-world KGs. FactCheck also includes a RAG dataset with 2+ million documents tailored for KG fact validation. Additionally, we offer an interactive exploration platform for analyzing verification decisions.\n  The experimental analyses demonstrate that while LLMs yield promising results, they are still not sufficiently stable and reliable to be used in real-world KG validation scenarios. Integrating external evidence through RAG methods yields fluctuating performance, providing inconsistent improvements over more streamlined approaches -- at higher computational costs. Similarly, strategies based on multi-model consensus do not consistently outperform individual models, underscoring the lack of a one-fits-all solution. These findings further emphasize the need for a benchmark like FactCheck to systematically evaluate and drive progress on this difficult yet crucial task.",
+  "hf_url": "https://huggingface.co/papers/2602.10748",
+  "arxiv_url": "https://arxiv.org/abs/2602.10748",
+  "published_at": "2026-02-11T11:24:46.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/FactCheck-AI/FactCheck",
+  "org": "FactCheck-AI",
+  "tags": [
+    "Knowledge Graphs",
+    "Large Language Models",
+    "fact validation",
+    "Retrieval-Augmented Generation",
+    "multi-model consensus",
+    "benchmark",
+    "external evidence"
+  ],
+  "authors": [
+    "Farzad Shami",
+    "Stefano Marchesin",
+    "Gianmaria Silvello"
+  ]
+}

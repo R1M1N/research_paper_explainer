@@ -1,0 +1,34 @@
+{
+  "id": "2505.13437",
+  "title": "FinePhys: Fine-grained Human Action Generation by Explicitly\n  Incorporating Physical Laws for Effective Skeletal Guidance",
+  "abstract": "Despite significant advances in video generation, synthesizing physically\nplausible human actions remains a persistent challenge, particularly in\nmodeling fine-grained semantics and complex temporal dynamics. For instance,\ngenerating gymnastics routines such as \"switch leap with 0.5 turn\" poses\nsubstantial difficulties for current methods, often yielding unsatisfactory\nresults. To bridge this gap, we propose FinePhys, a Fine-grained human action\ngeneration framework that incorporates Physics to obtain effective skeletal\nguidance. Specifically, FinePhys first estimates 2D poses in an online manner\nand then performs 2D-to-3D dimension lifting via in-context learning. To\nmitigate the instability and limited interpretability of purely data-driven 3D\nposes, we further introduce a physics-based motion re-estimation module\ngoverned by Euler-Lagrange equations, calculating joint accelerations via\nbidirectional temporal updating. The physically predicted 3D poses are then\nfused with data-driven ones, offering multi-scale 2D heatmap guidance for the\ndiffusion process. Evaluated on three fine-grained action subsets from FineGym\n(FX-JUMP, FX-TURN, and FX-SALTO), FinePhys significantly outperforms\ncompetitive baselines. Comprehensive qualitative results further demonstrate\nFinePhys's ability to generate more natural and plausible fine-grained human\nactions.",
+  "hf_url": "https://huggingface.co/papers/2505.13437",
+  "arxiv_url": "https://arxiv.org/abs/2505.13437",
+  "published_at": "2025-05-19T17:58:11.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/SmartDianLab/FinePhys",
+  "org": null,
+  "tags": [
+    "FinePhys",
+    "2D poses",
+    "2D-to-3D dimension lifting",
+    "in-context learning",
+    "physics-based motion re-estimation",
+    "Euler-Lagrange equations",
+    "bidirectional temporal updating",
+    "diffusion process",
+    "multi-scale 2D heatmap guidance",
+    "FineGym",
+    "FX-JUMP",
+    "FX-TURN",
+    "FX-SALTO"
+  ],
+  "authors": [
+    "Dian Shao",
+    "Mingfei Shi",
+    "Shengda Xu",
+    "Haodong Chen",
+    "Yongle Huang",
+    "Binglu Wang"
+  ]
+}

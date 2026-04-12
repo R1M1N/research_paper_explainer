@@ -1,0 +1,27 @@
+{
+  "id": "2505.11754",
+  "title": "Masking in Multi-hop QA: An Analysis of How Language Models Perform with\n  Context Permutation",
+  "abstract": "Multi-hop Question Answering (MHQA) adds layers of complexity to question\nanswering, making it more challenging. When Language Models (LMs) are prompted\nwith multiple search results, they are tasked not only with retrieving relevant\ninformation but also employing multi-hop reasoning across the information\nsources. Although LMs perform well on traditional question-answering tasks, the\ncausal mask can hinder their capacity to reason across complex contexts. In\nthis paper, we explore how LMs respond to multi-hop questions by permuting\nsearch results (retrieved documents) under various configurations. Our study\nreveals interesting findings as follows: 1) Encoder-decoder models, such as the\nones in the Flan-T5 family, generally outperform causal decoder-only LMs in\nMHQA tasks, despite being significantly smaller in size; 2) altering the order\nof gold documents reveals distinct trends in both Flan T5 models and fine-tuned\ndecoder-only models, with optimal performance observed when the document order\naligns with the reasoning chain order; 3) enhancing causal decoder-only models\nwith bi-directional attention by modifying the causal mask can effectively\nboost their end performance. In addition to the above, we conduct a thorough\ninvestigation of the distribution of LM attention weights in the context of\nMHQA. Our experiments reveal that attention weights tend to peak at higher\nvalues when the resulting answer is correct. We leverage this finding to\nheuristically improve LMs' performance on this task. Our code is publicly\navailable at https://github.com/hwy9855/MultiHopQA-Reasoning.",
+  "hf_url": "https://huggingface.co/papers/2505.11754",
+  "arxiv_url": "https://arxiv.org/abs/2505.11754",
+  "published_at": "2025-05-16T23:29:47.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/hwy9855/multiHopQA-Reasoning",
+  "org": null,
+  "tags": [
+    "multi-hop question answering",
+    "encoder-decoder models",
+    "causal decoder-only models",
+    "Flan-T5",
+    "multi-hop reasoning",
+    "causal mask",
+    "bi-directional attention",
+    "attention weights"
+  ],
+  "authors": [
+    "Wenyu Huang",
+    "Pavlos Vougiouklis",
+    "Mirella Lapata",
+    "Jeff Z. Pan"
+  ]
+}

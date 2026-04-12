@@ -1,0 +1,39 @@
+{
+  "id": "2511.17405",
+  "title": "Beyond Multiple Choice: Verifiable OpenQA for Robust Vision-Language RFT",
+  "abstract": "Multiple-choice question answering (MCQA) has been a popular format for evaluating and reinforcement fine-tuning (RFT) of modern multimodal language models. Its constrained output format allows for simplified, deterministic automatic verification. However, we find that the options may leak exploitable signals, which makes the accuracy metrics unreliable for indicating real capabilities and encourages explicit or implicit answer guessing behaviors during RFT. We propose ReVeL (Rewrite and Verify by LLM), a framework that rewrites multiple-choice questions into open-form questions while keeping answers verifiable whenever possible. The framework categorizes questions according to different answer types, apply different rewriting and verification schemes, respectively. When applied for RFT, we converted 20k MCQA examples and use GRPO to finetune Qwen2.5-VL models. Models trained on ReVeL-OpenQA match MCQA accuracy on multiple-choice benchmarks and improve OpenQA accuracy by about six percentage points, indicating better data efficiency and more robust reward signals than MCQA-based training. When used for evaluation, ReVeL also reveals up to 20 percentage points of score inflation in MCQA benchmarks (relative to OpenQA), improves judging accuracy, and reduces both cost and latency. We will release code and data publicly.",
+  "hf_url": "https://huggingface.co/papers/2511.17405",
+  "arxiv_url": "https://arxiv.org/abs/2511.17405",
+  "published_at": "2025-11-21T17:06:37.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/flageval-baai/ReVeL-Code",
+  "org": null,
+  "tags": [
+    "reinforcement fine-tuning",
+    "multimodal language models",
+    "multiple-choice question answering",
+    "ReVeL",
+    "automatic verification",
+    "open-form questions",
+    "answer verification",
+    "GRPO",
+    "Qwen2.5-VL",
+    "OpenQA",
+    "score inflation",
+    "judging accuracy"
+  ],
+  "authors": [
+    "Yesheng Liu",
+    "Hao Li",
+    "Haiyu Xu",
+    "Baoqi Pei",
+    "Jiahao Wang",
+    "Mingxuan Zhao",
+    "Jingshu Zheng",
+    "Zheqi He",
+    "JG Yao",
+    "Bowen Qin",
+    "Xi Yang",
+    "Jiajun Zhang"
+  ]
+}

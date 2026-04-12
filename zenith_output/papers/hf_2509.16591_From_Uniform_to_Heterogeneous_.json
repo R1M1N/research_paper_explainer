@@ -1,0 +1,30 @@
+{
+  "id": "2509.16591",
+  "title": "From Uniform to Heterogeneous: Tailoring Policy Optimization to Every\n  Token's Nature",
+  "abstract": "Reinforcement Learning has emerged as the fundamental technique for enhancing\nreasoning in LLMs. However, existing algorithms apply uniform optimization to\nall tokens, ignoring their different roles in reasoning process. To address\nthis limitation, we introduce Heterogeneous Adaptive Policy Optimization\n(HAPO), a comprehensive token-aware algorithm that dynamically adapts\noptimization based on token entropy. For rollout sampling, we propose Adaptive\nTemperature Sampling, which adjusts sampling temperature in real time,\npromoting exploration at high-entropy tokens while preserving coherence at\nlow-entropy ones. For advantage calculation, we introduce Token Level Group\nAverage that normalizes advantages at token level, jointly accounting for\nsequence-length as in token-mean loss while preserving non-biased treatment. We\nthen develop Differential Advantage Redistribution that leverages entropy and\nimportance ratios to modulate rewards-adjusting updates for tokens with clear\nsignals. For clipping loss, we design Asymmetric Adaptive Clipping, allowing\naggressive probability reduction for noisy low-entropy tokens while enabling\nexploration for high-entropy tokens. Through systematic investigation between\nentropy and training dynamics, we embedded token-level treatment into every\nstages to achieve fine-grained control. Extensive experiments demonstrate that\nHAPO consistently outperforms DAPO across multiple model scales. Our code can\nbe found in https://github.com/starriver030515/HAPO.",
+  "hf_url": "https://huggingface.co/papers/2509.16591",
+  "arxiv_url": "https://arxiv.org/abs/2509.16591",
+  "published_at": "2025-09-20T09:30:25.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/starriver030515/HAPO",
+  "org": null,
+  "tags": [
+    "Heterogeneous Adaptive Policy Optimization",
+    "HAPO",
+    "token-aware algorithm",
+    "token entropy",
+    "Adaptive Temperature Sampling",
+    "Token Level Group Average",
+    "Differential Advantage Redistribution",
+    "Asymmetric Adaptive Clipping"
+  ],
+  "authors": [
+    "Zheng Liu",
+    "Mengjie Liu",
+    "Siwei Wen",
+    "Mengzhang Cai",
+    "Bin Cui",
+    "Conghui He",
+    "Wentao Zhang"
+  ]
+}

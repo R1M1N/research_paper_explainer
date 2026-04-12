@@ -1,0 +1,31 @@
+{
+  "id": "2503.09419",
+  "title": "Alias-Free Latent Diffusion Models:Improving Fractional Shift\n  Equivariance of Diffusion Latent Space",
+  "abstract": "Latent Diffusion Models (LDMs) are known to have an unstable generation\nprocess, where even small perturbations or shifts in the input noise can lead\nto significantly different outputs. This hinders their applicability in\napplications requiring consistent results. In this work, we redesign LDMs to\nenhance consistency by making them shift-equivariant. While introducing\nanti-aliasing operations can partially improve shift-equivariance, significant\naliasing and inconsistency persist due to the unique challenges in LDMs,\nincluding 1) aliasing amplification during VAE training and multiple U-Net\ninferences, and 2) self-attention modules that inherently lack\nshift-equivariance. To address these issues, we redesign the attention modules\nto be shift-equivariant and propose an equivariance loss that effectively\nsuppresses the frequency bandwidth of the features in the continuous domain.\nThe resulting alias-free LDM (AF-LDM) achieves strong shift-equivariance and is\nalso robust to irregular warping. Extensive experiments demonstrate that AF-LDM\nproduces significantly more consistent results than vanilla LDM across various\napplications, including video editing and image-to-image translation. Code is\navailable at: https://github.com/SingleZombie/AFLDM",
+  "hf_url": "https://huggingface.co/papers/2503.09419",
+  "arxiv_url": "https://arxiv.org/abs/2503.09419",
+  "published_at": "2025-03-12T14:16:30.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/SingleZombie/AFLDM",
+  "org": null,
+  "tags": [
+    "Latent Diffusion Models",
+    "LDMs",
+    "shift-equivariant",
+    "anti-aliasing",
+    "VAE",
+    "U-Net",
+    "self-attention",
+    "equivariance loss",
+    "AF-LDM",
+    "alias-free",
+    "video editing",
+    "image-to-image translation"
+  ],
+  "authors": [
+    "Yifan Zhou",
+    "Zeqi Xiao",
+    "Shuai Yang",
+    "Xingang Pan"
+  ]
+}

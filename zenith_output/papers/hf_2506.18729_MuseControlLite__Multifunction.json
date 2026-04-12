@@ -1,0 +1,31 @@
+{
+  "id": "2506.18729",
+  "title": "MuseControlLite: Multifunctional Music Generation with Lightweight\n  Conditioners",
+  "abstract": "We propose MuseControlLite, a lightweight mechanism designed to fine-tune\ntext-to-music generation models for precise conditioning using various\ntime-varying musical attributes and reference audio signals. The key finding is\nthat positional embeddings, which have been seldom used by text-to-music\ngeneration models in the conditioner for text conditions, are critical when the\ncondition of interest is a function of time. Using melody control as an\nexample, our experiments show that simply adding rotary positional embeddings\nto the decoupled cross-attention layers increases control accuracy from 56.6%\nto 61.1%, while requiring 6.75 times fewer trainable parameters than\nstate-of-the-art fine-tuning mechanisms, using the same pre-trained diffusion\nTransformer model of Stable Audio Open. We evaluate various forms of musical\nattribute control, audio inpainting, and audio outpainting, demonstrating\nimproved controllability over MusicGen-Large and Stable Audio Open ControlNet\nat a significantly lower fine-tuning cost, with only 85M trainble parameters.\nSource code, model checkpoints, and demo examples are available at:\nhttps://musecontrollite.github.io/web/.",
+  "hf_url": "https://huggingface.co/papers/2506.18729",
+  "arxiv_url": "https://arxiv.org/abs/2506.18729",
+  "published_at": "2025-06-23T15:08:03.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/fundwotsai2001/MuseControlLite",
+  "org": null,
+  "tags": [
+    "positional embeddings",
+    "rotary positional embeddings",
+    "cross-attention layers",
+    "decoupled cross-attention layers",
+    "diffusion Transformer",
+    "MusicGen-Large",
+    "Stable Audio Open ControlNet",
+    "audio inpainting",
+    "audio outpainting"
+  ],
+  "authors": [
+    "Fang-Duo Tsai",
+    "Shih-Lun Wu",
+    "Weijaw Lee",
+    "Sheng-Ping Yang",
+    "Bo-Rui Chen",
+    "Hao-Chung Cheng",
+    "Yi-Hsuan Yang"
+  ]
+}

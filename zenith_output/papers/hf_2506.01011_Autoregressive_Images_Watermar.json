@@ -1,0 +1,34 @@
+{
+  "id": "2506.01011",
+  "title": "Autoregressive Images Watermarking through Lexical Biasing: An Approach\n  Resistant to Regeneration Attack",
+  "abstract": "Autoregressive (AR) image generation models have gained increasing attention\nfor their breakthroughs in synthesis quality, highlighting the need for robust\nwatermarking to prevent misuse. However, existing in-generation watermarking\ntechniques are primarily designed for diffusion models, where watermarks are\nembedded within diffusion latent states. This design poses significant\nchallenges for direct adaptation to AR models, which generate images\nsequentially through token prediction. Moreover, diffusion-based regeneration\nattacks can effectively erase such watermarks by perturbing diffusion latent\nstates. To address these challenges, we propose Lexical Bias Watermarking\n(LBW), a novel framework designed for AR models that resists regeneration\nattacks. LBW embeds watermarks directly into token maps by biasing token\nselection toward a predefined green list during generation. This approach\nensures seamless integration with existing AR models and extends naturally to\npost-hoc watermarking. To increase the security against white-box attacks,\ninstead of using a single green list, the green list for each image is randomly\nsampled from a pool of green lists. Watermark detection is performed via\nquantization and statistical analysis of the token distribution. Extensive\nexperiments demonstrate that LBW achieves superior watermark robustness,\nparticularly in resisting regeneration attacks.",
+  "hf_url": "https://huggingface.co/papers/2506.01011",
+  "arxiv_url": "https://arxiv.org/abs/2506.01011",
+  "published_at": "2025-06-01T13:44:20.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "autoregressive models",
+    "in-generation watermarking",
+    "diffusion models",
+    "diffusion latent states",
+    "token prediction",
+    "regeneration attacks",
+    "Lexical Bias Watermarking",
+    "token maps",
+    "green list",
+    "watermark detection",
+    "quantization",
+    "statistical analysis",
+    "token distribution"
+  ],
+  "authors": [
+    "Siqi Hui",
+    "Yiren Song",
+    "Sanping Zhou",
+    "Ye Deng",
+    "Wenli Huang",
+    "Jinjun Wang"
+  ]
+}

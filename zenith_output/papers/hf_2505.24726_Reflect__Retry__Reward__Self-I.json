@@ -1,0 +1,30 @@
+{
+  "id": "2505.24726",
+  "title": "Reflect, Retry, Reward: Self-Improving LLMs via Reinforcement Learning",
+  "abstract": "We explore a method for improving the performance of large language models\nthrough self-reflection and reinforcement learning. By incentivizing the model\nto generate better self-reflections when it answers incorrectly, we demonstrate\nthat a model's ability to solve complex, verifiable tasks can be enhanced even\nwhen generating synthetic data is infeasible and only binary feedback is\navailable. Our framework operates in two stages: first, upon failing a given\ntask, the model generates a self-reflective commentary analyzing its previous\nattempt; second, the model is given another attempt at the task with the\nself-reflection in context. If the subsequent attempt succeeds, the tokens\ngenerated during the self-reflection phase are rewarded. Our experimental\nresults show substantial performance gains across a variety of model\narchitectures, as high as 34.7% improvement at math equation writing and 18.1%\nimprovement at function calling. Notably, smaller fine-tuned models (1.5\nbillion to 7 billion parameters) outperform models in the same family that are\n10 times larger. Our novel paradigm is thus an exciting pathway to more useful\nand reliable language models that can self-improve on challenging tasks with\nlimited external feedback.",
+  "hf_url": "https://huggingface.co/papers/2505.24726",
+  "arxiv_url": "https://arxiv.org/abs/2505.24726",
+  "published_at": "2025-05-30T15:49:42.000Z",
+  "upvotes": 277,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "self-reflection",
+    "reinforcement learning",
+    "self-reflective commentary",
+    "performance gains",
+    "math equation writing",
+    "function calling",
+    "parameter-efficient fine-tuning"
+  ],
+  "authors": [
+    "Shelly Bensal",
+    "Umar Jamil",
+    "Christopher Bryant",
+    "Melisa Russak",
+    "Kiran Kamble",
+    "Dmytro Mozolevskyi",
+    "Muayad Ali",
+    "Waseem AlShikh"
+  ]
+}

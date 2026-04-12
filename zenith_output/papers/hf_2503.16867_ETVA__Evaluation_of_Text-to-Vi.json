@@ -1,0 +1,39 @@
+{
+  "id": "2503.16867",
+  "title": "ETVA: Evaluation of Text-to-Video Alignment via Fine-grained Question\n  Generation and Answering",
+  "abstract": "Precisely evaluating semantic alignment between text prompts and generated\nvideos remains a challenge in Text-to-Video (T2V) Generation. Existing\ntext-to-video alignment metrics like CLIPScore only generate coarse-grained\nscores without fine-grained alignment details, failing to align with human\npreference. To address this limitation, we propose ETVA, a novel Evaluation\nmethod of Text-to-Video Alignment via fine-grained question generation and\nanswering. First, a multi-agent system parses prompts into semantic scene\ngraphs to generate atomic questions. Then we design a knowledge-augmented\nmulti-stage reasoning framework for question answering, where an auxiliary LLM\nfirst retrieves relevant common-sense knowledge (e.g., physical laws), and then\nvideo LLM answers the generated questions through a multi-stage reasoning\nmechanism. Extensive experiments demonstrate that ETVA achieves a Spearman's\ncorrelation coefficient of 58.47, showing a much higher correlation with human\njudgment than existing metrics which attain only 31.0. We also construct a\ncomprehensive benchmark specifically designed for text-to-video alignment\nevaluation, featuring 2k diverse prompts and 12k atomic questions spanning 10\ncategories. Through a systematic evaluation of 15 existing text-to-video\nmodels, we identify their key capabilities and limitations, paving the way for\nnext-generation T2V generation.",
+  "hf_url": "https://huggingface.co/papers/2503.16867",
+  "arxiv_url": "https://arxiv.org/abs/2503.16867",
+  "published_at": "2025-03-21T05:52:50.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "ETVA",
+    "Evaluation method",
+    "Text-to-Video Alignment",
+    "fine-grained question generation",
+    "question answering",
+    "multi-agent system",
+    "semantic scene graphs",
+    "knowledge-augmented multi-stage reasoning",
+    "auxiliary LLM",
+    "video LLM",
+    "multi-stage reasoning",
+    "Spearman's correlation coefficient",
+    "text-to-video alignment benchmark",
+    "diverse prompts",
+    "atomic questions",
+    "text-to-video models"
+  ],
+  "authors": [
+    "Kaisi Guan",
+    "Zhengfeng Lai",
+    "Yuchong Sun",
+    "Peng Zhang",
+    "Wei Liu",
+    "Kieran Liu",
+    "Meng Cao",
+    "Ruihua Song"
+  ]
+}

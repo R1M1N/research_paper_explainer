@@ -1,0 +1,33 @@
+{
+  "id": "2510.11690",
+  "title": "Diffusion Transformers with Representation Autoencoders",
+  "abstract": "Latent generative modeling, where a pretrained autoencoder maps pixels into a\nlatent space for the diffusion process, has become the standard strategy for\nDiffusion Transformers (DiT); however, the autoencoder component has barely\nevolved. Most DiTs continue to rely on the original VAE encoder, which\nintroduces several limitations: outdated backbones that compromise\narchitectural simplicity, low-dimensional latent spaces that restrict\ninformation capacity, and weak representations that result from purely\nreconstruction-based training and ultimately limit generative quality. In this\nwork, we explore replacing the VAE with pretrained representation encoders\n(e.g., DINO, SigLIP, MAE) paired with trained decoders, forming what we term\nRepresentation Autoencoders (RAEs). These models provide both high-quality\nreconstructions and semantically rich latent spaces, while allowing for a\nscalable transformer-based architecture. Since these latent spaces are\ntypically high-dimensional, a key challenge is enabling diffusion transformers\nto operate effectively within them. We analyze the sources of this difficulty,\npropose theoretically motivated solutions, and validate them empirically. Our\napproach achieves faster convergence without auxiliary representation alignment\nlosses. Using a DiT variant equipped with a lightweight, wide DDT head, we\nachieve strong image generation results on ImageNet: 1.51 FID at 256x256 (no\nguidance) and 1.13 at both 256x256 and 512x512 (with guidance). RAE offers\nclear advantages and should be the new default for diffusion transformer\ntraining.",
+  "hf_url": "https://huggingface.co/papers/2510.11690",
+  "arxiv_url": "https://arxiv.org/abs/2510.11690",
+  "published_at": "2025-10-13T17:51:39.000Z",
+  "upvotes": 166,
+  "github_url": "https://github.com/bytetriper/RAE",
+  "org": "nyu-visionx",
+  "tags": [
+    "Latent generative modeling",
+    "Diffusion Transformers (DiT)",
+    "VAE encoder",
+    "Representation Autoencoders (RAEs)",
+    "pretrained representation encoders",
+    "DINO",
+    "SigLIP",
+    "MAE",
+    "high-dimensional latent spaces",
+    "transformer-based architecture",
+    "diffusion transformers",
+    "image generation",
+    "ImageNet",
+    "FID"
+  ],
+  "authors": [
+    "Boyang Zheng",
+    "Nanye Ma",
+    "Shengbang Tong",
+    "Saining Xie"
+  ]
+}

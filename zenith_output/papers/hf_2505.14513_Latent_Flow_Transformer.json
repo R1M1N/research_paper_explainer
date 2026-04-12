@@ -1,0 +1,29 @@
+{
+  "id": "2505.14513",
+  "title": "Latent Flow Transformer",
+  "abstract": "Transformers, the standard implementation for large language models (LLMs),\ntypically consist of tens to hundreds of discrete layers. While more layers can\nlead to better performance, this approach has been challenged as far from\nefficient, especially given the superiority of continuous layers demonstrated\nby diffusion and flow-based models for image generation. We propose the Latent\nFlow Transformer (LFT), which replaces a block of layers with a single learned\ntransport operator trained via flow matching, offering significant compression\nwhile maintaining compatibility with the original architecture. Additionally,\nwe address the limitations of existing flow-based methods in preserving\ncoupling by introducing the Flow Walking (FW) algorithm. On the Pythia-410M\nmodel, LFT trained with flow matching compresses 6 of 24 layers and outperforms\ndirectly skipping 2 layers (KL Divergence of LM logits at 0.407 vs. 0.529),\ndemonstrating the feasibility of this design. When trained with FW, LFT further\ndistills 12 layers into one while reducing the KL to 0.736 surpassing that from\nskipping 3 layers (0.932), significantly narrowing the gap between\nautoregressive and flow-based generation paradigms.",
+  "hf_url": "https://huggingface.co/papers/2505.14513",
+  "arxiv_url": "https://arxiv.org/abs/2505.14513",
+  "published_at": "2025-05-20T15:41:05.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/mtkresearch/latent-flow-transformer",
+  "org": null,
+  "tags": [
+    "Latent Flow Transformer",
+    "LFT",
+    "flow matching",
+    "Flow Walking",
+    "KL Divergence",
+    "LM logits",
+    "autoregressive",
+    "flow-based generation paradigms"
+  ],
+  "authors": [
+    "Yen-Chen Wu",
+    "Feng-Ting Liao",
+    "Meng-Hsi Chen",
+    "Pei-Chen Ho",
+    "Farhang Nabiei",
+    "Da-shan Shiu"
+  ]
+}

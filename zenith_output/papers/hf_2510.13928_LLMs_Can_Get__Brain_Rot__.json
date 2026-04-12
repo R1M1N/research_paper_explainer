@@ -1,0 +1,41 @@
+{
+  "id": "2510.13928",
+  "title": "LLMs Can Get \"Brain Rot\"!",
+  "abstract": "We propose and test the LLM Brain Rot Hypothesis: continual exposure to junk\nweb text induces lasting cognitive decline in large language models (LLMs). To\ncausally isolate data quality, we run controlled experiments on real Twitter/X\ncorpora, constructing junk and reversely controlled datasets via two orthogonal\noperationalizations: M1 (engagement degree) and M2 (semantic quality), with\nmatched token scale and training operations across conditions. Contrary to the\ncontrol group, continual pre-training of 4 LLMs on the junk dataset causes\nnon-trivial declines (Hedges' g>0.3) on reasoning, long-context\nunderstanding, safety, and inflating \"dark traits\" (e.g., psychopathy,\nnarcissism). The gradual mixtures of junk and control datasets also yield\ndose-response cognition decay: for example, under M1, ARC-Challenge with Chain\nOf Thoughts drops 74.9 rightarrow 57.2 and RULER-CWE 84.4 rightarrow 52.3\nas junk ratio rises from 0% to 100%.\n  Error forensics reveal several key insights. First, we identify\nthought-skipping as the primary lesion: models increasingly truncate or skip\nreasoning chains, explaining most of the error growth. Second, partial but\nincomplete healing is observed: scaling instruction tuning and clean data\npre-training improve the declined cognition yet cannot restore baseline\ncapability, suggesting persistent representational drift rather than format\nmismatch. Finally, we discover that the popularity, a non-semantic metric, of a\ntweet is a better indicator of the Brain Rot effect than the length in M1.\nTogether, the results provide significant, multi-perspective evidence that data\nquality is a causal driver of LLM capability decay, reframing curation for\ncontinual pretraining as a training-time safety problem and motivating\nroutine \"cognitive health checks\" for deployed LLMs.",
+  "hf_url": "https://huggingface.co/papers/2510.13928",
+  "arxiv_url": "https://arxiv.org/abs/2510.13928",
+  "published_at": "2025-10-15T13:28:49.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/llm-brain-rot/llm-brain-rot",
+  "org": "vita-group",
+  "tags": [
+    "LLM Brain Rot Hypothesis",
+    "junk web text",
+    "cognitive decline",
+    "large language models",
+    "Twitter/X corpora",
+    "engagement degree",
+    "semantic quality",
+    "reasoning",
+    "long-context understanding",
+    "safety",
+    "dark traits",
+    "ARC-Challenge",
+    "Chain Of Thoughts",
+    "RULER-CWE",
+    "thought-skipping",
+    "representational drift",
+    "training-time safety",
+    "cognitive health checks"
+  ],
+  "authors": [
+    "Shuo Xing",
+    "Junyuan Hong",
+    "Yifan Wang",
+    "Runjin Chen",
+    "Zhenyu Zhang",
+    "Ananth Grama",
+    "Zhengzhong Tu",
+    "Zhangyang Wang"
+  ]
+}

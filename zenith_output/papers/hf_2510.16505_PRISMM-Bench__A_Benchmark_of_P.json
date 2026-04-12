@@ -1,0 +1,33 @@
+{
+  "id": "2510.16505",
+  "title": "PRISMM-Bench: A Benchmark of Peer-Review Grounded Multimodal\n  Inconsistencies",
+  "abstract": "Large Multimodal Models (LMMs) are increasingly applied to scientific\nresearch, yet it remains unclear whether they can reliably understand and\nreason over the multimodal complexity of papers. A central challenge lies in\ndetecting and resolving inconsistencies across text, figures, tables, and\nequations, issues that are often subtle, domain-specific, and ultimately\nundermine clarity, reproducibility, and trust. Existing benchmarks overlook\nthis issue, either isolating single modalities or relying on synthetic errors\nthat fail to capture real-world complexity. We introduce PRISMM-Bench\n(Peer-Review-sourced Inconsistency Set for Multimodal Models), the first\nbenchmark grounded in real reviewer-flagged inconsistencies in scientific\npapers. Through a multi-stage pipeline of review mining, LLM-assisted filtering\nand human verification, we curate 262 inconsistencies from 242 papers. Based on\nthis set, we design three tasks, namely inconsistency identification, remedy\nand pair matching, which assess a model's capacity to detect, correct, and\nreason over inconsistencies across different modalities. Furthermore, to\naddress the notorious problem of choice-only shortcuts in multiple-choice\nevaluation, where models exploit answer patterns without truly understanding\nthe question, we further introduce structured JSON-based answer representations\nthat minimize linguistic biases by reducing reliance on superficial stylistic\ncues. We benchmark 21 leading LMMs, including large open-weight models\n(GLM-4.5V 106B, InternVL3 78B) and proprietary models (Gemini 2.5 Pro, GPT-5\nwith high reasoning). Results reveal strikingly low performance (26.1-54.2%),\nunderscoring the challenge of multimodal scientific reasoning and motivating\nprogress towards trustworthy scientific assistants.",
+  "hf_url": "https://huggingface.co/papers/2510.16505",
+  "arxiv_url": "https://arxiv.org/abs/2510.16505",
+  "published_at": "2025-10-18T13:46:26.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/da-luggas/prismm-bench",
+  "org": null,
+  "tags": [
+    "Large Multimodal Models",
+    "PRISMM-Bench",
+    "inconsistency identification",
+    "remedy",
+    "pair matching",
+    "review mining",
+    "LLM-assisted filtering",
+    "human verification",
+    "structured JSON-based answer representations",
+    "multimodal scientific reasoning",
+    "trustworthy scientific assistants"
+  ],
+  "authors": [
+    "Lukas Selch",
+    "Yufang Hou",
+    "M. Jehanzeb Mirza",
+    "Sivan Doveh",
+    "James Glass",
+    "Rogerio Feris",
+    "Wei Lin"
+  ]
+}

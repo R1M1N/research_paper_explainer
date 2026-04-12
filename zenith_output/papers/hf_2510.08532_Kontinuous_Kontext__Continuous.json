@@ -1,0 +1,32 @@
+{
+  "id": "2510.08532",
+  "title": "Kontinuous Kontext: Continuous Strength Control for Instruction-based\n  Image Editing",
+  "abstract": "Instruction-based image editing offers a powerful and intuitive way to\nmanipulate images through natural language. Yet, relying solely on text\ninstructions limits fine-grained control over the extent of edits. We introduce\nKontinuous Kontext, an instruction-driven editing model that provides a new\ndimension of control over edit strength, enabling users to adjust edits\ngradually from no change to a fully realized result in a smooth and continuous\nmanner. Kontinuous Kontext extends a state-of-the-art image editing model to\naccept an additional input, a scalar edit strength which is then paired with\nthe edit instruction, enabling explicit control over the extent of the edit. To\ninject this scalar information, we train a lightweight projector network that\nmaps the input scalar and the edit instruction to coefficients in the model's\nmodulation space. For training our model, we synthesize a diverse dataset of\nimage-edit-instruction-strength quadruplets using existing generative models,\nfollowed by a filtering stage to ensure quality and consistency. Kontinuous\nKontext provides a unified approach for fine-grained control over edit strength\nfor instruction driven editing from subtle to strong across diverse operations\nsuch as stylization, attribute, material, background, and shape changes,\nwithout requiring attribute-specific training.",
+  "hf_url": "https://huggingface.co/papers/2510.08532",
+  "arxiv_url": "https://arxiv.org/abs/2510.08532",
+  "published_at": "2025-10-09T17:51:03.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "instruction-driven editing",
+    "edit strength",
+    "scalar input",
+    "lightweight projector network",
+    "modulation space",
+    "generative models",
+    "stylization",
+    "attribute changes",
+    "material changes",
+    "background changes",
+    "shape changes"
+  ],
+  "authors": [
+    "Rishubh Parihar",
+    "Or Patashnik",
+    "Daniil Ostashev",
+    "R. Venkatesh Babu",
+    "Daniel Cohen-Or",
+    "Kuan-Chieh Wang"
+  ]
+}

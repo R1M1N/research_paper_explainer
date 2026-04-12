@@ -1,0 +1,34 @@
+{
+  "id": "2503.06674",
+  "title": "Learning Few-Step Diffusion Models by Trajectory Distribution Matching",
+  "abstract": "Accelerating diffusion model sampling is crucial for efficient AIGC\ndeployment. While diffusion distillation methods -- based on distribution\nmatching and trajectory matching -- reduce sampling to as few as one step, they\nfall short on complex tasks like text-to-image generation. Few-step generation\noffers a better balance between speed and quality, but existing approaches face\na persistent trade-off: distribution matching lacks flexibility for multi-step\nsampling, while trajectory matching often yields suboptimal image quality. To\nbridge this gap, we propose learning few-step diffusion models by Trajectory\nDistribution Matching (TDM), a unified distillation paradigm that combines the\nstrengths of distribution and trajectory matching. Our method introduces a\ndata-free score distillation objective, aligning the student's trajectory with\nthe teacher's at the distribution level. Further, we develop a\nsampling-steps-aware objective that decouples learning targets across different\nsteps, enabling more adjustable sampling. This approach supports both\ndeterministic sampling for superior image quality and flexible multi-step\nadaptation, achieving state-of-the-art performance with remarkable efficiency.\nOur model, TDM, outperforms existing methods on various backbones, such as SDXL\nand PixArt-alpha, delivering superior quality and significantly reduced\ntraining costs. In particular, our method distills PixArt-alpha into a\n4-step generator that outperforms its teacher on real user preference at 1024\nresolution. This is accomplished with 500 iterations and 2 A800 hours -- a mere\n0.01% of the teacher's training cost. In addition, our proposed TDM can be\nextended to accelerate text-to-video diffusion. Notably, TDM can outperform its\nteacher model (CogVideoX-2B) by using only 4 NFE on VBench, improving the total\nscore from 80.91 to 81.65. Project page: https://tdm-t2x.github.io/",
+  "hf_url": "https://huggingface.co/papers/2503.06674",
+  "arxiv_url": "https://arxiv.org/abs/2503.06674",
+  "published_at": "2025-03-09T15:53:49.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/Luo-Yihong/TDM",
+  "org": null,
+  "tags": [
+    "diffusion model sampling",
+    "diffusion distillation",
+    "distribution matching",
+    "trajectory matching",
+    "few-step generation",
+    "data-free score distillation",
+    "sampling-steps-aware objective",
+    "deterministic sampling",
+    "SDXL",
+    "PixArt-$\\alpha$",
+    "text-to-video diffusion",
+    "CogVideoX-2B",
+    "VBench",
+    "TDM"
+  ],
+  "authors": [
+    "Yihong Luo",
+    "Tianyang Hu",
+    "Jiacheng Sun",
+    "Yujun Cai",
+    "Jing Tang"
+  ]
+}

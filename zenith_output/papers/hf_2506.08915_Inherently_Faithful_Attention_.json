@@ -1,0 +1,31 @@
+{
+  "id": "2506.08915",
+  "title": "Inherently Faithful Attention Maps for Vision Transformers",
+  "abstract": "We introduce an attention-based method that uses learned binary attention\nmasks to ensure that only attended image regions influence the prediction.\nContext can strongly affect object perception, sometimes leading to biased\nrepresentations, particularly when objects appear in out-of-distribution\nbackgrounds. At the same time, many image-level object-centric tasks require\nidentifying relevant regions, often requiring context. To address this\nconundrum, we propose a two-stage framework: stage 1 processes the full image\nto discover object parts and identify task-relevant regions, while stage 2\nleverages input attention masking to restrict its receptive field to these\nregions, enabling a focused analysis while filtering out potentially spurious\ninformation. Both stages are trained jointly, allowing stage 2 to refine stage\n1. Extensive experiments across diverse benchmarks demonstrate that our\napproach significantly improves robustness against spurious correlations and\nout-of-distribution backgrounds.",
+  "hf_url": "https://huggingface.co/papers/2506.08915",
+  "arxiv_url": "https://arxiv.org/abs/2506.08915",
+  "published_at": "2025-06-10T15:41:22.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/ananthu-aniraj/ifam",
+  "org": null,
+  "tags": [
+    "attention-based method",
+    "learned binary attention masks",
+    "object perception",
+    "context",
+    "out-of-distribution backgrounds",
+    "image-level object-centric tasks",
+    "task-relevant regions",
+    "two-stage framework",
+    "receptive field",
+    "joint training",
+    "robustness",
+    "spurious correlations"
+  ],
+  "authors": [
+    "Ananthu Aniraj",
+    "Cassio F. Dantas",
+    "Dino Ienco",
+    "Diego Marcos"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2502.13145",
+  "title": "Multimodal Mamba: Decoder-only Multimodal State Space Model via\n  Quadratic to Linear Distillation",
+  "abstract": "Recent Multimodal Large Language Models (MLLMs) have achieved remarkable\nperformance but face deployment challenges due to their quadratic computational\ncomplexity, growing Key-Value cache requirements, and reliance on separate\nvision encoders. We propose mmMamba, a framework for developing\nlinear-complexity native multimodal state space models through progressive\ndistillation from existing MLLMs using moderate academic computational\nresources. Our approach enables the direct conversion of trained decoder-only\nMLLMs to linear-complexity architectures without requiring pre-trained\nRNN-based LLM or vision encoders. We propose an seeding strategy to carve Mamba\nfrom trained Transformer and a three-stage distillation recipe, which can\neffectively transfer the knowledge from Transformer to Mamba while preserving\nmultimodal capabilities. Our method also supports flexible hybrid architectures\nthat combine Transformer and Mamba layers for customizable\nefficiency-performance trade-offs. Distilled from the Transformer-based\ndecoder-only HoVLE, mmMamba-linear achieves competitive performance against\nexisting linear and quadratic-complexity VLMs, while mmMamba-hybrid further\nimproves performance significantly, approaching HoVLE's capabilities. At 103K\ntokens, mmMamba-linear demonstrates 20.6times speedup and 75.8% GPU memory\nreduction compared to HoVLE, while mmMamba-hybrid achieves 13.5times speedup\nand 60.2% memory savings. Code and models are released at\nhttps://github.com/hustvl/mmMamba",
+  "hf_url": "https://huggingface.co/papers/2502.13145",
+  "arxiv_url": "https://arxiv.org/abs/2502.13145",
+  "published_at": "2025-02-18T18:59:57.000Z",
+  "upvotes": 38,
+  "github_url": "https://github.com/hustvl/mmmamba",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "MLMLs",
+    "mmMamba",
+    "linear-complexity",
+    "multimodal state space models",
+    "progressive distillation",
+    "decoder-only MLLMs",
+    "Transformer",
+    "seeding strategy",
+    "distillation recipe",
+    "multimodal capabilities",
+    "hybrid architectures",
+    "HoVLE",
+    "VLMs",
+    "speedup",
+    "GPU memory reduction"
+  ],
+  "authors": [
+    "Bencheng Liao",
+    "Hongyuan Tao",
+    "Qian Zhang",
+    "Tianheng Cheng",
+    "Yingyue Li",
+    "Haoran Yin",
+    "Wenyu Liu",
+    "Xinggang Wang"
+  ]
+}

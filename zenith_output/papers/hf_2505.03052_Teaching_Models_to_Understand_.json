@@ -1,0 +1,28 @@
+{
+  "id": "2505.03052",
+  "title": "Teaching Models to Understand (but not Generate) High-risk Data",
+  "abstract": "Language model developers typically filter out high-risk content -- such as\ntoxic or copyrighted text -- from their pre-training data to prevent models\nfrom generating similar outputs. However, removing such data altogether limits\nmodels' ability to recognize and appropriately respond to harmful or sensitive\ncontent. In this paper, we introduce Selective Loss to Understand but Not\nGenerate (SLUNG), a pre-training paradigm through which models learn to\nunderstand high-risk data without learning to generate it. Instead of uniformly\napplying the next-token prediction loss, SLUNG selectively avoids incentivizing\nthe generation of high-risk tokens while ensuring they remain within the\nmodel's context window. As the model learns to predict low-risk tokens that\nfollow high-risk ones, it is forced to understand the high-risk content.\nThrough our experiments, we show that SLUNG consistently improves models'\nunderstanding of high-risk data (e.g., ability to recognize toxic content)\nwithout increasing its generation (e.g., toxicity of model responses). Overall,\nour SLUNG paradigm enables models to benefit from high-risk text that would\notherwise be filtered out.",
+  "hf_url": "https://huggingface.co/papers/2505.03052",
+  "arxiv_url": "https://arxiv.org/abs/2505.03052",
+  "published_at": "2025-05-05T22:24:06.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/ryanyxw/llm-decouple",
+  "org": null,
+  "tags": [
+    "Selective Loss",
+    "SLUNG",
+    "pre-training paradigm",
+    "next-token prediction loss",
+    "high-risk tokens",
+    "context window",
+    "toxicity",
+    "model responses"
+  ],
+  "authors": [
+    "Ryan Wang",
+    "Matthew Finlayson",
+    "Luca Soldaini",
+    "Swabha Swayamdipta",
+    "Robin Jia"
+  ]
+}

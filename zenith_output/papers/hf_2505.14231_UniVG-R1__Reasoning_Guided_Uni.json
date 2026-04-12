@@ -1,0 +1,32 @@
+{
+  "id": "2505.14231",
+  "title": "UniVG-R1: Reasoning Guided Universal Visual Grounding with Reinforcement\n  Learning",
+  "abstract": "Traditional visual grounding methods primarily focus on single-image\nscenarios with simple textual references. However, extending these methods to\nreal-world scenarios that involve implicit and complex instructions,\nparticularly in conjunction with multiple images, poses significant challenges,\nwhich is mainly due to the lack of advanced reasoning ability across diverse\nmulti-modal contexts. In this work, we aim to address the more practical\nuniversal grounding task, and propose UniVG-R1, a reasoning guided multimodal\nlarge language model (MLLM) for universal visual grounding, which enhances\nreasoning capabilities through reinforcement learning (RL) combined with\ncold-start data. Specifically, we first construct a high-quality\nChain-of-Thought (CoT) grounding dataset, annotated with detailed reasoning\nchains, to guide the model towards correct reasoning paths via supervised\nfine-tuning. Subsequently, we perform rule-based reinforcement learning to\nencourage the model to identify correct reasoning chains, thereby incentivizing\nits reasoning capabilities. In addition, we identify a difficulty bias arising\nfrom the prevalence of easy samples as RL training progresses, and we propose a\ndifficulty-aware weight adjustment strategy to further strengthen the\nperformance. Experimental results demonstrate the effectiveness of UniVG-R1,\nwhich achieves state-of-the-art performance on MIG-Bench with a 9.1%\nimprovement over the previous method. Furthermore, our model exhibits strong\ngeneralizability, achieving an average improvement of 23.4% in zero-shot\nperformance across four image and video reasoning grounding benchmarks. The\nproject page can be accessed at https://amap-ml.github.io/UniVG-R1-page/.",
+  "hf_url": "https://huggingface.co/papers/2505.14231",
+  "arxiv_url": "https://arxiv.org/abs/2505.14231",
+  "published_at": "2025-05-20T11:40:43.000Z",
+  "upvotes": 53,
+  "github_url": "https://github.com/AMAP-ML/UniVG-R1",
+  "org": null,
+  "tags": [
+    "multimodal large language model",
+    "reasoning guided",
+    "reinforcement learning",
+    "cold-start data",
+    "Chain-of-Thought dataset",
+    "supervised fine-tuning",
+    "rule-based reinforcement learning",
+    "difficulty bias",
+    "difficulty-aware weight adjustment"
+  ],
+  "authors": [
+    "Sule Bai",
+    "Mingxing Li",
+    "Yong Liu",
+    "Jing Tang",
+    "Haoji Zhang",
+    "Lei Sun",
+    "Xiangxiang Chu",
+    "Yansong Tang"
+  ]
+}

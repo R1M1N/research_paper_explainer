@@ -1,0 +1,27 @@
+{
+  "id": "2507.06204",
+  "title": "Differential Mamba",
+  "abstract": "Sequence models like Transformers and RNNs often overallocate attention to\nirrelevant context, leading to noisy intermediate representations. This\ndegrades LLM capabilities by promoting hallucinations, weakening long-range and\nretrieval abilities, and reducing robustness. Recent work has shown that\ndifferential design can mitigate this issue in Transformers, improving their\neffectiveness across various applications. In this paper, we explore whether\nthese techniques, originally developed for Transformers, can be applied to\nMamba, a recent architecture based on selective state-space layers that\nachieves Transformer-level performance with greater efficiency. We show that a\nnaive adaptation of differential design to Mamba is insufficient and requires\ncareful architectural modifications. To address this, we introduce a novel\ndifferential mechanism for Mamba, empirically validated on language modeling\nbenchmarks, demonstrating improved retrieval capabilities and superior\nperformance over vanilla Mamba. Finally, we conduct extensive ablation studies\nand empirical analyses to justify our design choices and provide evidence that\nour approach effectively mitigates the overallocation problem in Mamba-based\nmodels. Our code is publicly available.",
+  "hf_url": "https://huggingface.co/papers/2507.06204",
+  "arxiv_url": "https://arxiv.org/abs/2507.06204",
+  "published_at": "2025-07-08T17:30:14.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/NadavSc/Diff-Mamba",
+  "org": null,
+  "tags": [
+    "Transformers",
+    "RNNs",
+    "differential design",
+    "Mamba",
+    "selective state-space layers",
+    "language modeling",
+    "retrieval capabilities",
+    "ablation studies",
+    "empirical analyses"
+  ],
+  "authors": [
+    "Nadav Schneider",
+    "Itamar Zimerman",
+    "Eliya Nachmani"
+  ]
+}

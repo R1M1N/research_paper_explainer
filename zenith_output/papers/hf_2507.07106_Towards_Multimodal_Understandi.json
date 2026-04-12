@@ -1,0 +1,38 @@
+{
+  "id": "2507.07106",
+  "title": "Towards Multimodal Understanding via Stable Diffusion as a Task-Aware\n  Feature Extractor",
+  "abstract": "Recent advances in multimodal large language models (MLLMs) have enabled\nimage-based question-answering capabilities. However, a key limitation is the\nuse of CLIP as the visual encoder; while it can capture coarse global\ninformation, it often can miss fine-grained details that are relevant to the\ninput query. To address these shortcomings, this work studies whether\npre-trained text-to-image diffusion models can serve as instruction-aware\nvisual encoders. Through an analysis of their internal representations, we find\ndiffusion features are both rich in semantics and can encode strong image-text\nalignment. Moreover, we find that we can leverage text conditioning to focus\nthe model on regions relevant to the input question. We then investigate how to\nalign these features with large language models and uncover a leakage\nphenomenon, where the LLM can inadvertently recover information from the\noriginal diffusion prompt. We analyze the causes of this leakage and propose a\nmitigation strategy. Based on these insights, we explore a simple fusion\nstrategy that utilizes both CLIP and conditional diffusion features. We\nevaluate our approach on both general VQA and specialized MLLM benchmarks,\ndemonstrating the promise of diffusion models for visual understanding,\nparticularly in vision-centric tasks that require spatial and compositional\nreasoning. Our project page can be found\nhttps://vatsalag99.github.io/mustafar/.",
+  "hf_url": "https://huggingface.co/papers/2507.07106",
+  "arxiv_url": "https://arxiv.org/abs/2507.07106",
+  "published_at": "2025-07-09T17:59:47.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "MLLMs",
+    "image-based question-answering",
+    "CLIP",
+    "visual encoder",
+    "diffusion models",
+    "instruction-aware",
+    "internal representations",
+    "semantics",
+    "image-text alignment",
+    "text conditioning",
+    "leakage phenomenon",
+    "fusion strategy",
+    "VQA",
+    "vision-centric tasks",
+    "spatial reasoning",
+    "compositional reasoning"
+  ],
+  "authors": [
+    "Vatsal Agarwal",
+    "Matthew Gwilliam",
+    "Gefen Kohavi",
+    "Eshan Verma",
+    "Daniel Ulbricht",
+    "Abhinav Shrivastava"
+  ]
+}

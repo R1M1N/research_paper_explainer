@@ -1,0 +1,40 @@
+{
+  "id": "2510.14300",
+  "title": "Expertise need not monopolize: Action-Specialized Mixture of Experts for\n  Vision-Language-Action Learning",
+  "abstract": "Vision-Language-Action (VLA) models are experiencing rapid development and\ndemonstrating promising capabilities in robotic manipulation tasks. However,\nscaling up VLA models presents several critical challenges: (1) Training new\nVLA models from scratch demands substantial computational resources and\nextensive datasets. Given the current scarcity of robot data, it becomes\nparticularly valuable to fully leverage well-pretrained VLA model weights\nduring the scaling process. (2) Real-time control requires carefully balancing\nmodel capacity with computational efficiency. To address these challenges, We\npropose AdaMoE, a Mixture-of-Experts (MoE) architecture that inherits\npretrained weights from dense VLA models, and scales up the action expert by\nsubstituting the feedforward layers into sparsely activated MoE layers. AdaMoE\nemploys a decoupling technique that decouples expert selection from expert\nweighting through an independent scale adapter working alongside the\ntraditional router. This enables experts to be selected based on task relevance\nwhile contributing with independently controlled weights, allowing\ncollaborative expert utilization rather than winner-takes-all dynamics. Our\napproach demonstrates that expertise need not monopolize. Instead, through\ncollaborative expert utilization, we can achieve superior performance while\nmaintaining computational efficiency. AdaMoE consistently outperforms the\nbaseline model across key benchmarks, delivering performance gains of 1.8% on\nLIBERO and 9.3% on RoboTwin. Most importantly, a substantial 21.5% improvement\nin real-world experiments validates its practical effectiveness for robotic\nmanipulation tasks.",
+  "hf_url": "https://huggingface.co/papers/2510.14300",
+  "arxiv_url": "https://arxiv.org/abs/2510.14300",
+  "published_at": "2025-10-16T04:52:57.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/swjTheDad/AdaMoE-VLA",
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts",
+    "MoE",
+    "feedforward layers",
+    "sparsely activated MoE layers",
+    "decoupling technique",
+    "scale adapter",
+    "router",
+    "expert selection",
+    "expert weighting",
+    "collaborative expert utilization",
+    "LIBERO",
+    "RoboTwin"
+  ],
+  "authors": [
+    "Weijie Shen",
+    "Yitian Liu",
+    "Yuhao Wu",
+    "Zhixuan Liang",
+    "Sijia Gu",
+    "Dehui Wang",
+    "Tian Nian",
+    "Lei Xu",
+    "Yusen Qin",
+    "Jiangmiao Pang",
+    "Xinping Guan",
+    "Xiaokang Yang",
+    "Yao Mu"
+  ]
+}

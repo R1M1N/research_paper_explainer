@@ -1,0 +1,40 @@
+{
+  "id": "2507.01955",
+  "title": "How Well Does GPT-4o Understand Vision? Evaluating Multimodal Foundation\n  Models on Standard Computer Vision Tasks",
+  "abstract": "Multimodal foundation models, such as GPT-4o, have recently made remarkable\nprogress, but it is not clear where exactly these models stand in terms of\nunderstanding vision. In this paper, we benchmark the performance of popular\nmultimodal foundation models (GPT-4o, o4-mini, Gemini 1.5 Pro and Gemini 2.0\nFlash, Claude 3.5 Sonnet, Qwen2-VL, Llama 3.2) on standard computer vision\ntasks (semantic segmentation, object detection, image classification, depth and\nsurface normal prediction) using established datasets (e.g., COCO, ImageNet and\nits variants, etc).\n  The main challenges to performing this are: 1) most models are trained to\noutput text and cannot natively express versatile domains, such as segments or\n3D geometry, and 2) many leading models are proprietary and accessible only at\nan API level, i.e., there is no weight access to adapt them. We address these\nchallenges by translating standard vision tasks into equivalent text-promptable\nand API-compatible tasks via prompt chaining to create a standardized\nbenchmarking framework.\n  We observe that 1) the models are not close to the state-of-the-art\nspecialist models at any task. However, 2) they are respectable generalists;\nthis is remarkable as they are presumably trained on primarily image-text-based\ntasks. 3) They perform semantic tasks notably better than geometric ones. 4)\nWhile the prompt-chaining techniques affect performance, better models exhibit\nless sensitivity to prompt variations. 5) GPT-4o performs the best among\nnon-reasoning models, securing the top position in 4 out of 6 tasks, 6)\nreasoning models, e.g. o3, show improvements in geometric tasks, and 7) a\npreliminary analysis of models with native image generation, like the latest\nGPT-4o, shows they exhibit quirks like hallucinations and spatial\nmisalignments.",
+  "hf_url": "https://huggingface.co/papers/2507.01955",
+  "arxiv_url": "https://arxiv.org/abs/2507.01955",
+  "published_at": "2025-07-02T17:59:07.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/EPFL-VILAB/fm-vision-evals",
+  "org": null,
+  "tags": [
+    "multimodal foundation models",
+    "GPT-4o",
+    "o4-mini",
+    "Gemini 1.5 Pro",
+    "Gemini 2.0 Flash",
+    "Claude 3.5 Sonnet",
+    "Qwen2-VL",
+    "Llama 3.2",
+    "semantic segmentation",
+    "object detection",
+    "image classification",
+    "depth prediction",
+    "surface normal prediction",
+    "COCO",
+    "ImageNet",
+    "prompt chaining",
+    "reasoning models",
+    "hallucinations",
+    "spatial misalignments"
+  ],
+  "authors": [
+    "Rahul Ramachandran",
+    "Ali Garjani",
+    "Roman Bachmann",
+    "Andrei Atanov",
+    "O\u011fuzhan Fatih Kar",
+    "Amir Zamir"
+  ]
+}

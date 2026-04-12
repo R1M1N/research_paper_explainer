@@ -1,0 +1,33 @@
+{
+  "id": "2510.18775",
+  "title": "UltraGen: High-Resolution Video Generation with Hierarchical Attention",
+  "abstract": "Recent advances in video generation have made it possible to produce visually\ncompelling videos, with wide-ranging applications in content creation,\nentertainment, and virtual reality. However, most existing diffusion\ntransformer based video generation models are limited to low-resolution outputs\n(<=720P) due to the quadratic computational complexity of the attention\nmechanism with respect to the output width and height. This computational\nbottleneck makes native high-resolution video generation (1080P/2K/4K)\nimpractical for both training and inference. To address this challenge, we\npresent UltraGen, a novel video generation framework that enables i) efficient\nand ii) end-to-end native high-resolution video synthesis. Specifically,\nUltraGen features a hierarchical dual-branch attention architecture based on\nglobal-local attention decomposition, which decouples full attention into a\nlocal attention branch for high-fidelity regional content and a global\nattention branch for overall semantic consistency. We further propose a\nspatially compressed global modeling strategy to efficiently learn global\ndependencies, and a hierarchical cross-window local attention mechanism to\nreduce computational costs while enhancing information flow across different\nlocal windows. Extensive experiments demonstrate that UltraGen can effectively\nscale pre-trained low-resolution video models to 1080P and even 4K resolution\nfor the first time, outperforming existing state-of-the-art methods and\nsuper-resolution based two-stage pipelines in both qualitative and quantitative\nevaluations.",
+  "hf_url": "https://huggingface.co/papers/2510.18775",
+  "arxiv_url": "https://arxiv.org/abs/2510.18775",
+  "published_at": "2025-10-21T16:23:21.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/sjtuplayer/UltraGen",
+  "org": null,
+  "tags": [
+    "diffusion transformer",
+    "video generation",
+    "low-resolution",
+    "high-resolution",
+    "attention mechanism",
+    "computational complexity",
+    "global-local attention decomposition",
+    "local attention",
+    "global attention",
+    "spatially compressed global modeling",
+    "hierarchical cross-window local attention",
+    "pre-trained models",
+    "super-resolution",
+    "two-stage pipelines"
+  ],
+  "authors": [
+    "Teng Hu",
+    "Jiangning Zhang",
+    "Zihan Su",
+    "Ran Yi"
+  ]
+}

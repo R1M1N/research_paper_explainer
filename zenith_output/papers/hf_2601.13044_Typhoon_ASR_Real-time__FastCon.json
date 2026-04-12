@@ -1,0 +1,31 @@
+{
+  "id": "2601.13044",
+  "title": "Typhoon ASR Real-time: FastConformer-Transducer for Thai Automatic Speech Recognition",
+  "abstract": "Large encoder-decoder models like Whisper achieve strong offline transcription but remain impractical for streaming applications due to high latency. However, due to the accessibility of pre-trained checkpoints, the open Thai ASR landscape remains dominated by these offline architectures, leaving a critical gap in efficient streaming solutions. We present Typhoon ASR Real-time, a 115M-parameter FastConformer-Transducer model for low-latency Thai speech recognition. We demonstrate that rigorous text normalization can match the impact of model scaling: our compact model achieves a 45x reduction in computational cost compared to Whisper Large-v3 while delivering comparable accuracy. Our normalization pipeline resolves systemic ambiguities in Thai transcription --including context-dependent number verbalization and repetition markers (mai yamok) --creating consistent training targets. We further introduce a two-stage curriculum learning approach for Isan (north-eastern) dialect adaptation that preserves Central Thai performance. To address reproducibility challenges in Thai ASR, we release the Typhoon ASR Benchmark, a gold-standard human-labeled datasets with transcriptions following established Thai linguistic conventions, providing standardized evaluation protocols for the research community.",
+  "hf_url": "https://huggingface.co/papers/2601.13044",
+  "arxiv_url": "https://arxiv.org/abs/2601.13044",
+  "published_at": "2026-01-19T13:28:17.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/scb-10x/typhoon-asr",
+  "org": "typhoon-ai",
+  "tags": [
+    "FastConformer-Transducer",
+    "streaming applications",
+    "text normalization",
+    "curriculum learning",
+    "Thai ASR",
+    "speech recognition",
+    "computational cost",
+    "model scaling",
+    "linguistic conventions",
+    "benchmark dataset"
+  ],
+  "authors": [
+    "Warit Sirichotedumrong",
+    "Adisai Na-Thalang",
+    "Potsawee Manakul",
+    "Pittawat Taveekitworachai",
+    "Sittipong Sripaisarnmongkol",
+    "Kunat Pipatanakul"
+  ]
+}

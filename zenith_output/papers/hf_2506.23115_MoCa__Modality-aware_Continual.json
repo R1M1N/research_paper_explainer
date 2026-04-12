@@ -1,0 +1,33 @@
+{
+  "id": "2506.23115",
+  "title": "MoCa: Modality-aware Continual Pre-training Makes Better Bidirectional\n  Multimodal Embeddings",
+  "abstract": "Multimodal embedding models, built upon causal Vision Language Models (VLMs),\nhave shown promise in various tasks. However, current approaches face three key\nlimitations: the use of causal attention in VLM backbones is suboptimal for\nembedding tasks; scalability issues due to reliance on high-quality labeled\npaired data for contrastive learning; and limited diversity in training\nobjectives and data. To address these issues, we propose MoCa, a two-stage\nframework for transforming pre-trained VLMs into effective bidirectional\nmultimodal embedding models. The first stage, Modality-aware Continual\nPre-training, introduces a joint reconstruction objective that simultaneously\ndenoises interleaved text and image inputs, enhancing bidirectional\ncontext-aware reasoning. The second stage, Heterogeneous Contrastive\nFine-tuning, leverages diverse, semantically rich multimodal data beyond simple\nimage-caption pairs to enhance generalization and alignment. Our method\naddresses the stated limitations by introducing bidirectional attention through\ncontinual pre-training, scaling effectively with massive unlabeled datasets via\njoint reconstruction objectives, and utilizing diverse multimodal data for\nenhanced representation robustness. Experiments demonstrate that MoCa\nconsistently improves performance across MMEB and ViDoRe-v2 benchmarks,\nachieving new state-of-the-art results, and exhibits strong scalability with\nboth model size and training data on MMEB.",
+  "hf_url": "https://huggingface.co/papers/2506.23115",
+  "arxiv_url": "https://arxiv.org/abs/2506.23115",
+  "published_at": "2025-06-29T06:41:00.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/haon-chen/MoCa",
+  "org": null,
+  "tags": [
+    "causal Vision Language Models",
+    "bidirectional multimodal embedding models",
+    "causal attention",
+    "contrastive learning",
+    "joint reconstruction objective",
+    "bidirectional attention",
+    "continual pre-training",
+    "heterogeneous contrastive fine-tuning",
+    "multimodal data",
+    "MMEB",
+    "ViDoRe-v2"
+  ],
+  "authors": [
+    "Haonan Chen",
+    "Hong Liu",
+    "Yuping Luo",
+    "Liang Wang",
+    "Nan Yang",
+    "Furu Wei",
+    "Zhicheng Dou"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2509.19296",
+  "title": "Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model\n  Self-Distillation",
+  "abstract": "The ability to generate virtual environments is crucial for applications\nranging from gaming to physical AI domains such as robotics, autonomous\ndriving, and industrial AI. Current learning-based 3D reconstruction methods\nrely on the availability of captured real-world multi-view data, which is not\nalways readily available. Recent advancements in video diffusion models have\nshown remarkable imagination capabilities, yet their 2D nature limits the\napplications to simulation where a robot needs to navigate and interact with\nthe environment. In this paper, we propose a self-distillation framework that\naims to distill the implicit 3D knowledge in the video diffusion models into an\nexplicit 3D Gaussian Splatting (3DGS) representation, eliminating the need for\nmulti-view training data. Specifically, we augment the typical RGB decoder with\na 3DGS decoder, which is supervised by the output of the RGB decoder. In this\napproach, the 3DGS decoder can be purely trained with synthetic data generated\nby video diffusion models. At inference time, our model can synthesize 3D\nscenes from either a text prompt or a single image for real-time rendering. Our\nframework further extends to dynamic 3D scene generation from a monocular input\nvideo. Experimental results show that our framework achieves state-of-the-art\nperformance in static and dynamic 3D scene generation.",
+  "hf_url": "https://huggingface.co/papers/2509.19296",
+  "arxiv_url": "https://arxiv.org/abs/2509.19296",
+  "published_at": "2025-09-23T17:58:01.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/nv-tlabs/lyra",
+  "org": null,
+  "tags": [
+    "video diffusion models",
+    "3D Gaussian Splatting",
+    "3DGS",
+    "RGB decoder",
+    "3D scene generation",
+    "text prompt",
+    "monocular input video",
+    "dynamic 3D scene generation"
+  ],
+  "authors": [
+    "Sherwin Bahmani",
+    "Tianchang Shen",
+    "Jiawei Ren",
+    "Jiahui Huang",
+    "Yifeng Jiang",
+    "Haithem Turki",
+    "Andrea Tagliasacchi",
+    "David B. Lindell",
+    "Zan Gojcic",
+    "Sanja Fidler",
+    "Huan Ling",
+    "Jun Gao",
+    "Xuanchi Ren"
+  ]
+}

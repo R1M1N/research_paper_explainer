@@ -1,0 +1,34 @@
+{
+  "id": "2602.23361",
+  "title": "VGG-T^3: Offline Feed-Forward 3D Reconstruction at Scale",
+  "abstract": "We present a scalable 3D reconstruction model that addresses a critical limitation in offline feed-forward methods: their computational and memory requirements grow quadratically w.r.t. the number of input images. Our approach is built on the key insight that this bottleneck stems from the varying-length Key-Value (KV) space representation of scene geometry, which we distill into a fixed-size Multi-Layer Perceptron (MLP) via test-time training. VGG-T^3 (Visual Geometry Grounded Test Time Training) scales linearly w.r.t. the number of input views, similar to online models, and reconstructs a 1k image collection in just 54 seconds, achieving a 11.6times speed-up over baselines that rely on softmax attention. Since our method retains global scene aggregation capability, our point map reconstruction error outperforming other linear-time methods by large margins. Finally, we demonstrate visual localization capabilities of our model by querying the scene representation with unseen images.",
+  "hf_url": "https://huggingface.co/papers/2602.23361",
+  "arxiv_url": "https://arxiv.org/abs/2602.23361",
+  "published_at": "2026-02-26T18:59:33.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": "nvidia",
+  "tags": [
+    "3D reconstruction",
+    "feed-forward methods",
+    "computational requirements",
+    "memory requirements",
+    "Key-Value space representation",
+    "scene geometry",
+    "Multi-Layer Perceptron",
+    "test-time training",
+    "Visual Geometry Grounded Test Time Training",
+    "softmax attention",
+    "point map reconstruction",
+    "visual localization"
+  ],
+  "authors": [
+    "Sven Elflein",
+    "Ruilong Li",
+    "S\u00e9rgio Agostinho",
+    "Zan Gojcic",
+    "Laura Leal-Taix\u00e9",
+    "Qunjie Zhou",
+    "Aljosa Osep"
+  ]
+}

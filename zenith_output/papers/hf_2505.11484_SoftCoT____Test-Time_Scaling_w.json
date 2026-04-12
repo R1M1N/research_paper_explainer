@@ -1,0 +1,29 @@
+{
+  "id": "2505.11484",
+  "title": "SoftCoT++: Test-Time Scaling with Soft Chain-of-Thought Reasoning",
+  "abstract": "Test-Time Scaling (TTS) refers to approaches that improve reasoning\nperformance by allocating extra computation during inference, without altering\nthe model's parameters. While existing TTS methods operate in a discrete token\nspace by generating more intermediate steps, recent studies in Coconut and\nSoftCoT have demonstrated that thinking in the continuous latent space can\nfurther enhance the reasoning performance. Such latent thoughts encode\ninformative thinking without the information loss associated with\nautoregressive token generation, sparking increased interest in\ncontinuous-space reasoning. Unlike discrete decoding, where repeated sampling\nenables exploring diverse reasoning paths, latent representations in continuous\nspace are fixed for a given input, which limits diverse exploration, as all\ndecoded paths originate from the same latent thought. To overcome this\nlimitation, we introduce SoftCoT++ to extend SoftCoT to the Test-Time Scaling\nparadigm by enabling diverse exploration of thinking paths. Specifically, we\nperturb latent thoughts via multiple specialized initial tokens and apply\ncontrastive learning to promote diversity among soft thought representations.\nExperiments across five reasoning benchmarks and two distinct LLM architectures\ndemonstrate that SoftCoT++ significantly boosts SoftCoT and also outperforms\nSoftCoT with self-consistency scaling. Moreover, it shows strong compatibility\nwith conventional scaling techniques such as self-consistency. Source code is\navailable at https://github.com/xuyige/SoftCoT.",
+  "hf_url": "https://huggingface.co/papers/2505.11484",
+  "arxiv_url": "https://arxiv.org/abs/2505.11484",
+  "published_at": "2025-05-16T17:47:50.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/xuyige/SoftCoT",
+  "org": null,
+  "tags": [
+    "Test-Time Scaling",
+    "discrete token space",
+    "continuous latent space",
+    "SoftCoT",
+    "latent thoughts",
+    "autoregressive token generation",
+    "continuous-space reasoning",
+    "self-consistency scaling",
+    "contrastive learning",
+    "LLM architectures"
+  ],
+  "authors": [
+    "Yige Xu",
+    "Xu Guo",
+    "Zhiwei Zeng",
+    "Chunyan Miao"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2508.05305",
+  "title": "SONAR-LLM: Autoregressive Transformer that Thinks in Sentence Embeddings\n  and Speaks in Tokens",
+  "abstract": "The recently proposed Large Concept Model (LCM) generates text by predicting\na sequence of sentence-level embeddings and training with either mean-squared\nerror or diffusion objectives. We present SONAR-LLM, a decoder-only transformer\nthat \"thinks\" in the same continuous SONAR embedding space, yet is supervised\nthrough token-level cross-entropy propagated via the frozen SONAR decoder. This\nhybrid objective retains the semantic abstraction of LCM while eliminating its\ndiffusion sampler and restoring a likelihood-based training signal. Across\nmodel sizes from 39M to 1.3B parameters, SONAR-LLM attains competitive\ngeneration quality. We report scaling trends, ablations, benchmark results, and\nrelease the complete training code and all pretrained checkpoints to foster\nreproducibility and future research.",
+  "hf_url": "https://huggingface.co/papers/2508.05305",
+  "arxiv_url": "https://arxiv.org/abs/2508.05305",
+  "published_at": "2025-08-07T12:03:44.000Z",
+  "upvotes": 47,
+  "github_url": "https://github.com/FusionBrainLab/SONAR-LLM",
+  "org": null,
+  "tags": [
+    "Large Concept Model",
+    "LCM",
+    "SONAR-LLM",
+    "decoder-only transformer",
+    "SONAR embedding space",
+    "token-level cross-entropy",
+    "diffusion objectives",
+    "likelihood-based training signal"
+  ],
+  "authors": [
+    "Nikita Dragunov",
+    "Temurbek Rahmatullaev",
+    "Elizaveta Goncharova",
+    "Andrey Kuznetsov",
+    "Anton Razzhigaev"
+  ]
+}

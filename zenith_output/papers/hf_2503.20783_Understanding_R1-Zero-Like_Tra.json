@@ -1,0 +1,33 @@
+{
+  "id": "2503.20783",
+  "title": "Understanding R1-Zero-Like Training: A Critical Perspective",
+  "abstract": "DeepSeek-R1-Zero has shown that reinforcement learning (RL) at scale can\ndirectly enhance the reasoning capabilities of LLMs without supervised\nfine-tuning. In this work, we critically examine R1-Zero-like training by\nanalyzing its two core components: base models and RL. We investigate a wide\nrange of base models, including DeepSeek-V3-Base, to understand how pretraining\ncharacteristics influence RL performance. Our analysis reveals that\nDeepSeek-V3-Base already exhibit ''Aha moment'', while Qwen2.5 base models\ndemonstrate strong reasoning capabilities even without prompt templates,\nsuggesting potential pretraining biases. Additionally, we identify an\noptimization bias in Group Relative Policy Optimization (GRPO), which\nartificially increases response length (especially for incorrect outputs)\nduring training. To address this, we introduce Dr. GRPO, an unbiased\noptimization method that improves token efficiency while maintaining reasoning\nperformance. Leveraging these insights, we present a minimalist R1-Zero recipe\nthat achieves 43.3% accuracy on AIME 2024 with a 7B base model, establishing a\nnew state-of-the-art. Our code is available at\nhttps://github.com/sail-sg/understand-r1-zero.",
+  "hf_url": "https://huggingface.co/papers/2503.20783",
+  "arxiv_url": "https://arxiv.org/abs/2503.20783",
+  "published_at": "2025-03-26T17:59:14.000Z",
+  "upvotes": 59,
+  "github_url": "https://github.com/sail-sg/understand-r1-zero",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "RL",
+    "LLMs",
+    "DeepSeek-V3-Base",
+    "Qwen2.5",
+    "Group Relative Policy Optimization",
+    "GRPO",
+    "Dr. GRPO",
+    "token efficiency",
+    "AIME 2024"
+  ],
+  "authors": [
+    "Zichen Liu",
+    "Changyu Chen",
+    "Wenjun Li",
+    "Penghui Qi",
+    "Tianyu Pang",
+    "Chao Du",
+    "Wee Sun Lee",
+    "Min Lin"
+  ]
+}

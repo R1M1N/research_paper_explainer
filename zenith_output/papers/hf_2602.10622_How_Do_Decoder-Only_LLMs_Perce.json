@@ -1,0 +1,37 @@
+{
+  "id": "2602.10622",
+  "title": "How Do Decoder-Only LLMs Perceive Users? Rethinking Attention Masking for User Representation Learning",
+  "abstract": "Decoder-only large language models are increasingly used as behavioral encoders for user representation learning, yet the impact of attention masking on the quality of user embeddings remains underexplored. In this work, we conduct a systematic study of causal, hybrid, and bidirectional attention masks within a unified contrastive learning framework trained on large-scale real-world Alipay data that integrates long-horizon heterogeneous user behaviors. To improve training dynamics when transitioning from causal to bidirectional attention, we propose Gradient-Guided Soft Masking, a gradient-based pre-warmup applied before a linear scheduler that gradually opens future attention during optimization. Evaluated on 9 industrial user cognition benchmarks covering prediction, preference, and marketing sensitivity tasks, our approach consistently yields more stable training and higher-quality bidirectional representations compared with causal, hybrid, and scheduler-only baselines, while remaining compatible with decoder pretraining. Overall, our findings highlight the importance of masking design and training transition in adapting decoder-only LLMs for effective user representation learning. Our code is available at https://github.com/JhCircle/Deepfind-GGSM.",
+  "hf_url": "https://huggingface.co/papers/2602.10622",
+  "arxiv_url": "https://arxiv.org/abs/2602.10622",
+  "published_at": "2026-02-11T08:12:43.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/JhCircle/Deepfind-GGSM",
+  "org": "antgroup",
+  "tags": [
+    "decoder-only large language models",
+    "attention masking",
+    "causal attention",
+    "hybrid attention",
+    "bidirectional attention",
+    "contrastive learning",
+    "gradient-guided soft masking",
+    "pre-warmup",
+    "linear scheduler",
+    "user representation learning",
+    "user cognition benchmarks"
+  ],
+  "authors": [
+    "Jiahao Yuan",
+    "Yike Xu",
+    "Jinyong Wen",
+    "Baokun Wang",
+    "Yang Chen",
+    "Xiaotong Lin",
+    "Wuliang Huang",
+    "Ziyi Gao",
+    "Xing Fu",
+    "Yu Cheng",
+    "Weiqiang Wang"
+  ]
+}

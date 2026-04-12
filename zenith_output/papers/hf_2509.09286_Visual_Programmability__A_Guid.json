@@ -1,0 +1,31 @@
+{
+  "id": "2509.09286",
+  "title": "Visual Programmability: A Guide for Code-as-Thought in Chart\n  Understanding",
+  "abstract": "Chart understanding presents a critical test to the reasoning capabilities of\nVision-Language Models (VLMs). Prior approaches face critical limitations: some\nrely on external tools, making them brittle and constrained by a predefined\ntoolkit, while others fine-tune specialist models that often adopt a single\nreasoning strategy, such as text-based chain-of-thought (CoT). The intermediate\nsteps of text-based reasoning are difficult to verify, which complicates the\nuse of reinforcement-learning signals that reward factual accuracy. To address\nthis, we propose a Code-as-Thought (CaT) approach to represent the visual\ninformation of a chart in a verifiable, symbolic format. Our key insight is\nthat this strategy must be adaptive: a fixed, code-only implementation\nconsistently fails on complex charts where symbolic representation is\nunsuitable. This finding leads us to introduce Visual Programmability: a\nlearnable property that determines if a chart-question pair is better solved\nwith code or direct visual analysis. We implement this concept in an adaptive\nframework where a VLM learns to choose between the CaT pathway and a direct\nvisual reasoning pathway. The selection policy of the model is trained with\nreinforcement learning using a novel dual-reward system. This system combines a\ndata-accuracy reward to ground the model in facts and prevent numerical\nhallucination, with a decision reward that teaches the model when to use each\nstrategy, preventing it from defaulting to a single reasoning mode. Experiments\ndemonstrate strong and robust performance across diverse chart-understanding\nbenchmarks. Our work shows that VLMs can be taught not only to reason but also\nhow to reason, dynamically selecting the optimal reasoning pathway for each\ntask.",
+  "hf_url": "https://huggingface.co/papers/2509.09286",
+  "arxiv_url": "https://arxiv.org/abs/2509.09286",
+  "published_at": "2025-09-11T09:22:16.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/Aphelios-Tang/Code-as-Thought",
+  "org": null,
+  "tags": [
+    "Code-as-Thought",
+    "Visual Programmability",
+    "direct visual reasoning",
+    "reinforcement learning",
+    "dual-reward system",
+    "numerical hallucination",
+    "chart-understanding benchmarks"
+  ],
+  "authors": [
+    "Bohao Tang",
+    "Yan Ma",
+    "Fei Zhang",
+    "Jiadi Su",
+    "Ethan Chern",
+    "Zhulin Hu",
+    "Zhixin Wang",
+    "Pengfei Liu",
+    "Ya Zhang"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2503.16422",
+  "title": "1000+ FPS 4D Gaussian Splatting for Dynamic Scene Rendering",
+  "abstract": "4D Gaussian Splatting (4DGS) has recently gained considerable attention as a\nmethod for reconstructing dynamic scenes. Despite achieving superior quality,\n4DGS typically requires substantial storage and suffers from slow rendering\nspeed. In this work, we delve into these issues and identify two key sources of\ntemporal redundancy. (Q1) Short-Lifespan Gaussians: 4DGS uses a large\nportion of Gaussians with short temporal span to represent scene dynamics,\nleading to an excessive number of Gaussians. (Q2) Inactive Gaussians:\nWhen rendering, only a small subset of Gaussians contributes to each frame.\nDespite this, all Gaussians are processed during rasterization, resulting in\nredundant computation overhead. To address these redundancies, we present\n4DGS-1K, which runs at over 1000 FPS on modern GPUs. For Q1, we\nintroduce the Spatial-Temporal Variation Score, a new pruning criterion that\neffectively removes short-lifespan Gaussians while encouraging 4DGS to capture\nscene dynamics using Gaussians with longer temporal spans. For Q2, we store a\nmask for active Gaussians across consecutive frames, significantly reducing\nredundant computations in rendering. Compared to vanilla 4DGS, our method\nachieves a 41times reduction in storage and 9times faster rasterization\nspeed on complex dynamic scenes, while maintaining comparable visual quality.\nPlease see our project page at https://4DGS-1K.github.io.",
+  "hf_url": "https://huggingface.co/papers/2503.16422",
+  "arxiv_url": "https://arxiv.org/abs/2503.16422",
+  "published_at": "2025-03-20T17:59:44.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "4D Gaussian Splatting",
+    "4DGS",
+    "Spatial-Temporal Variation Score",
+    "Gaussian pruning",
+    "rasterization",
+    "dynamic scenes",
+    "visual quality"
+  ],
+  "authors": [
+    "Yuheng Yuan",
+    "Qiuhong Shen",
+    "Xingyi Yang",
+    "Xinchao Wang"
+  ]
+}

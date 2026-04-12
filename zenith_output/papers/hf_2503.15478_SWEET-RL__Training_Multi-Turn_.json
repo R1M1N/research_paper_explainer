@@ -1,0 +1,35 @@
+{
+  "id": "2503.15478",
+  "title": "SWEET-RL: Training Multi-Turn LLM Agents on Collaborative Reasoning\n  Tasks",
+  "abstract": "Large language model (LLM) agents need to perform multi-turn interactions in\nreal-world tasks. However, existing multi-turn RL algorithms for optimizing LLM\nagents fail to perform effective credit assignment over multiple turns while\nleveraging the generalization capabilities of LLMs and it remains unclear how\nto develop such algorithms. To study this, we first introduce a new benchmark,\nColBench, where an LLM agent interacts with a human collaborator over multiple\nturns to solve realistic tasks in backend programming and frontend design.\nBuilding on this benchmark, we propose a novel RL algorithm, SWEET-RL (RL with\nStep-WisE Evaluation from Training-time information), that uses a carefully\ndesigned optimization objective to train a critic model with access to\nadditional training-time information. The critic provides step-level rewards\nfor improving the policy model. Our experiments demonstrate that SWEET-RL\nachieves a 6% absolute improvement in success and win rates on ColBench\ncompared to other state-of-the-art multi-turn RL algorithms, enabling\nLlama-3.1-8B to match or exceed the performance of GPT4-o in realistic\ncollaborative content creation.",
+  "hf_url": "https://huggingface.co/papers/2503.15478",
+  "arxiv_url": "https://arxiv.org/abs/2503.15478",
+  "published_at": "2025-03-19T17:55:08.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/facebookresearch/sweet_rl",
+  "org": null,
+  "tags": [
+    "LLM",
+    "multi-turn RL",
+    "credit assignment",
+    "ColBench",
+    "backend programming",
+    "frontend design",
+    "critic model",
+    "training-time information",
+    "step-level rewards",
+    "policy model",
+    "success rates",
+    "win rates",
+    "GPT4-o"
+  ],
+  "authors": [
+    "Yifei Zhou",
+    "Song Jiang",
+    "Yuandong Tian",
+    "Jason Weston",
+    "Sergey Levine",
+    "Sainbayar Sukhbaatar",
+    "Xian Li"
+  ]
+}

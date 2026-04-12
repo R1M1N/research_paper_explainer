@@ -1,0 +1,35 @@
+{
+  "id": "2504.00883",
+  "title": "Improved Visual-Spatial Reasoning via R1-Zero-Like Training",
+  "abstract": "Increasing attention has been placed on improving the reasoning capacities of\nmulti-modal large language models (MLLMs). As the cornerstone for AI agents\nthat function in the physical realm, video-based visual-spatial intelligence\n(VSI) emerges as one of the most pivotal reasoning capabilities of MLLMs. This\nwork conducts a first, in-depth study on improving the visual-spatial reasoning\nof MLLMs via R1-Zero-like training. Technically, we first identify that the\nvisual-spatial reasoning capacities of small- to medium-sized Qwen2-VL models\ncannot be activated via Chain of Thought (CoT) prompts. We then incorporate\nGRPO training for improved visual-spatial reasoning, using the carefully\ncurated VSI-100k dataset, following DeepSeek-R1-Zero. During the investigation,\nwe identify the necessity to keep the KL penalty (even with a small value) in\nGRPO. With just 120 GPU hours, our vsGRPO-2B model, fine-tuned from\nQwen2-VL-2B, can outperform the base model by 12.1% and surpass GPT-4o.\nMoreover, our vsGRPO-7B model, fine-tuned from Qwen2-VL-7B, achieves\nperformance comparable to that of the best open-source model\nLLaVA-NeXT-Video-72B. Additionally, we compare vsGRPO to supervised fine-tuning\nand direct preference optimization baselines and observe strong performance\nsuperiority. The code and dataset will be available soon.",
+  "hf_url": "https://huggingface.co/papers/2504.00883",
+  "arxiv_url": "https://arxiv.org/abs/2504.00883",
+  "published_at": "2025-04-01T15:11:11.000Z",
+  "upvotes": 67,
+  "github_url": "https://github.com/zhijie-group/R1-Zero-VSI",
+  "org": null,
+  "tags": [
+    "multi-modal large language models",
+    "visual-spatial intelligence",
+    "R1-Zero-like training",
+    "Chain of Thought",
+    "GRPO",
+    "KL penalty",
+    "VSI-100k",
+    "vsGRPO",
+    "Qwen2-VL",
+    "GPT-4",
+    "LLaVA-NeXT-Video",
+    "supervised fine-tuning",
+    "direct preference optimization"
+  ],
+  "authors": [
+    "Zhenyi Liao",
+    "Qingsong Xie",
+    "Yanhao Zhang",
+    "Zijian Kong",
+    "Haonan Lu",
+    "Zhenyu Yang",
+    "Zhijie Deng"
+  ]
+}

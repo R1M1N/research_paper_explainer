@@ -1,0 +1,34 @@
+{
+  "id": "2503.02951",
+  "title": "KodCode: A Diverse, Challenging, and Verifiable Synthetic Dataset for\n  Coding",
+  "abstract": "We introduce KodCode, a synthetic dataset that addresses the persistent\nchallenge of acquiring high-quality, verifiable training data across diverse\ndifficulties and domains for training Large Language Models for coding.\nExisting code-focused resources typically fail to ensure either the breadth of\ncoverage (e.g., spanning simple coding tasks to advanced algorithmic problems)\nor verifiable correctness (e.g., unit tests). In contrast, KodCode comprises\nquestion-solution-test triplets that are systematically validated via a\nself-verification procedure. Our pipeline begins by synthesizing a broad range\nof coding questions, then generates solutions and test cases with additional\nattempts allocated to challenging problems. Finally, post-training data\nsynthesis is done by rewriting questions into diverse formats and generating\nresponses under a test-based reject sampling procedure from a reasoning model\n(DeepSeek R1). This pipeline yields a large-scale, robust and diverse coding\ndataset. KodCode is suitable for supervised fine-tuning and the paired unit\ntests also provide great potential for RL tuning. Fine-tuning experiments on\ncoding benchmarks (HumanEval(+), MBPP(+), BigCodeBench, and LiveCodeBench)\ndemonstrate that KodCode-tuned models achieve state-of-the-art performance,\nsurpassing models like Qwen2.5-Coder-32B-Instruct and\nDeepSeek-R1-Distill-Llama-70B.",
+  "hf_url": "https://huggingface.co/papers/2503.02951",
+  "arxiv_url": "https://arxiv.org/abs/2503.02951",
+  "published_at": "2025-03-04T19:17:36.000Z",
+  "upvotes": 33,
+  "github_url": "https://github.com/KodCode-AI/kodcode",
+  "org": null,
+  "tags": [
+    "Larger Language Models",
+    "coding",
+    "question-solution-test triplets",
+    "self-verification procedure",
+    "reasoning model",
+    "DeepSeek R1",
+    "supervised fine-tuning",
+    "RL tuning",
+    "HumanEval",
+    "MBPP",
+    "BigCodeBench",
+    "LiveCodeBench",
+    "Qwen2.5-Coder-32B-Instruct",
+    "DeepSeek-R1-Distill-Llama-70B"
+  ],
+  "authors": [
+    "Zhangchen Xu",
+    "Yang Liu",
+    "Yueqin Yin",
+    "Mingyuan Zhou",
+    "Radha Poovendran"
+  ]
+}

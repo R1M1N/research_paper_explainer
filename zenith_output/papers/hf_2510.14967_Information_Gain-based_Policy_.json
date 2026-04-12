@@ -1,0 +1,36 @@
+{
+  "id": "2510.14967",
+  "title": "Information Gain-based Policy Optimization: A Simple and Effective\n  Approach for Multi-Turn LLM Agents",
+  "abstract": "Large language model (LLM)-based agents are increasingly trained with\nreinforcement learning (RL) to enhance their ability to interact with external\nenvironments through tool use, particularly in search-based settings that\nrequire multi-turn reasoning and knowledge acquisition. However, existing\napproaches typically rely on outcome-based rewards that are only provided at\nthe final answer. This reward sparsity becomes particularly problematic in\nmulti-turn settings, where long trajectories exacerbate two critical issues:\n(i) advantage collapse, where all rollouts receive identical rewards and\nprovide no useful learning signals, and (ii) lack of fine-grained credit\nassignment, where dependencies between turns are obscured, especially in\nlong-horizon tasks. In this paper, we propose Information Gain-based Policy\nOptimization (IGPO), a simple yet effective RL framework that provides dense\nand intrinsic supervision for multi-turn agent training. IGPO models each\ninteraction turn as an incremental process of acquiring information about the\nground truth, and defines turn-level rewards as the marginal increase in the\npolicy's probability of producing the correct answer. Unlike prior\nprocess-level reward approaches that depend on external reward models or costly\nMonte Carlo estimation, IGPO derives intrinsic rewards directly from the\nmodel's own belief updates. These intrinsic turn-level rewards are combined\nwith outcome-level supervision to form dense reward trajectories. Extensive\nexperiments on both in-domain and out-of-domain benchmarks demonstrate that\nIGPO consistently outperforms strong baselines in multi-turn scenarios,\nachieving higher accuracy and improved sample efficiency.",
+  "hf_url": "https://huggingface.co/papers/2510.14967",
+  "arxiv_url": "https://arxiv.org/abs/2510.14967",
+  "published_at": "2025-10-16T17:59:32.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/GuoqingWang1/IGPO",
+  "org": "antgroup",
+  "tags": [
+    "reinforcement learning",
+    "large language model",
+    "tool use",
+    "multi-turn reasoning",
+    "knowledge acquisition",
+    "reward sparsity",
+    "advantage collapse",
+    "fine-grained credit assignment",
+    "Information Gain-based Policy Optimization",
+    "intrinsic rewards",
+    "belief updates",
+    "dense reward trajectories",
+    "sample efficiency"
+  ],
+  "authors": [
+    "Guoqing Wang",
+    "Sunhao Dai",
+    "Guangze Ye",
+    "Zeyu Gan",
+    "Wei Yao",
+    "Yong Deng",
+    "Xiaofeng Wu",
+    "Zhenzhe Ying"
+  ]
+}

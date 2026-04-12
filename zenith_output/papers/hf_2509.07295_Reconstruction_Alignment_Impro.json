@@ -1,0 +1,30 @@
+{
+  "id": "2509.07295",
+  "title": "Reconstruction Alignment Improves Unified Multimodal Models",
+  "abstract": "Unified multimodal models (UMMs) unify visual understanding and generation\nwithin a single architecture. However, conventional training relies on\nimage-text pairs (or sequences) whose captions are typically sparse and miss\nfine-grained visual details--even when they use hundreds of words to describe a\nsimple image. We introduce Reconstruction Alignment (RecA), a\nresource-efficient post-training method that leverages visual understanding\nencoder embeddings as dense \"text prompts,\" providing rich supervision without\ncaptions. Concretely, RecA conditions a UMM on its own visual understanding\nembeddings and optimizes it to reconstruct the input image with a\nself-supervised reconstruction loss, thereby realigning understanding and\ngeneration. Despite its simplicity, RecA is broadly applicable: across\nautoregressive, masked-autoregressive, and diffusion-based UMMs, it\nconsistently improves generation and editing fidelity. With only 27 GPU-hours,\npost-training with RecA substantially improves image generation performance on\nGenEval (0.73rightarrow0.90) and DPGBench (80.93rightarrow88.15), while\nalso boosting editing benchmarks (ImgEdit 3.38rightarrow3.75, GEdit\n6.94rightarrow7.25). Notably, RecA surpasses much larger open-source models\nand applies broadly across diverse UMM architectures, establishing it as an\nefficient and general post-training alignment strategy for UMMs",
+  "hf_url": "https://huggingface.co/papers/2509.07295",
+  "arxiv_url": "https://arxiv.org/abs/2509.07295",
+  "published_at": "2025-09-08T23:59:32.000Z",
+  "upvotes": 40,
+  "github_url": "https://github.com/HorizonWind2004/reconstruction-alignment",
+  "org": null,
+  "tags": [
+    "Unified multimodal models",
+    "Reconstruction Alignment",
+    "visual understanding encoder embeddings",
+    "self-supervised reconstruction loss",
+    "autoregressive",
+    "masked-autoregressive",
+    "diffusion-based",
+    "GenEval",
+    "DPGBench",
+    "ImgEdit",
+    "GEdit"
+  ],
+  "authors": [
+    "Ji Xie",
+    "Trevor Darrell",
+    "Luke Zettlemoyer",
+    "XuDong Wang"
+  ]
+}

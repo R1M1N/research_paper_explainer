@@ -1,0 +1,33 @@
+{
+  "id": "2506.15882",
+  "title": "Fractional Reasoning via Latent Steering Vectors Improves Inference Time\n  Compute",
+  "abstract": "Test-time compute has emerged as a powerful paradigm for improving the\nperformance of large language models (LLMs), where generating multiple outputs\nor refining individual chains can significantly boost answer accuracy. However,\nexisting methods like Best-of-N, majority voting, and self-reflection typically\napply reasoning in a uniform way across inputs, overlooking the fact that\ndifferent problems may require different levels of reasoning depth. In this\nwork, we propose Fractional Reasoning, a training-free and model-agnostic\nframework that enables continuous control over reasoning intensity at inference\ntime, going beyond the limitations of fixed instructional prompts. Our method\noperates by extracting the latent steering vector associated with deeper\nreasoning and reapplying it with a tunable scaling factor, allowing the model\nto tailor its reasoning process to the complexity of each input. This supports\ntwo key modes of test-time scaling: (1) improving output quality in\nbreadth-based strategies (e.g., Best-of-N, majority voting), and (2) enhancing\nthe correctness of individual reasoning chains in depth-based strategies (e.g.,\nself-reflection). Experiments on GSM8K, MATH500, and GPQA demonstrate that\nFractional Reasoning consistently improves performance across diverse reasoning\ntasks and models.",
+  "hf_url": "https://huggingface.co/papers/2506.15882",
+  "arxiv_url": "https://arxiv.org/abs/2506.15882",
+  "published_at": "2025-06-18T21:15:59.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/shengliu66/FractionalReason",
+  "org": null,
+  "tags": [
+    "large language models",
+    "test-time compute",
+    "Best-of-N",
+    "majority voting",
+    "self-reflection",
+    "Fractional Reasoning",
+    "latent steering vector",
+    "reasoning intensity",
+    "GSM8K",
+    "MATH500",
+    "GPQA"
+  ],
+  "authors": [
+    "Sheng Liu",
+    "Tianlang Chen",
+    "Pan Lu",
+    "Haotian Ye",
+    "Yizheng Chen",
+    "Lei Xing",
+    "James Zou"
+  ]
+}

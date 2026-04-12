@@ -1,0 +1,30 @@
+{
+  "id": "2501.07301",
+  "title": "The Lessons of Developing Process Reward Models in Mathematical\n  Reasoning",
+  "abstract": "Process Reward Models (PRMs) emerge as a promising approach for process\nsupervision in mathematical reasoning of Large Language Models (LLMs), which\naim to identify and mitigate intermediate errors in the reasoning processes.\nHowever, the development of effective PRMs faces significant challenges,\nparticularly in data annotation and evaluation methodologies. In this paper,\nthrough extensive experiments, we demonstrate that commonly used Monte Carlo\n(MC) estimation-based data synthesis for PRMs typically yields inferior\nperformance and generalization compared to LLM-as-a-judge and human annotation\nmethods. MC estimation relies on completion models to evaluate current-step\ncorrectness, leading to inaccurate step verification. Furthermore, we identify\npotential biases in conventional Best-of-N (BoN) evaluation strategies for\nPRMs: (1) The unreliable policy models generate responses with correct answers\nbut flawed processes, leading to a misalignment between the evaluation criteria\nof BoN and the PRM objectives of process verification. (2) The tolerance of\nPRMs of such responses leads to inflated BoN scores. (3) Existing PRMs have a\nsignificant proportion of minimum scores concentrated on the final answer\nsteps, revealing the shift from process to outcome-based assessment in BoN\nOptimized PRMs. To address these challenges, we develop a consensus filtering\nmechanism that effectively integrates MC estimation with LLM-as-a-judge and\nadvocates a more comprehensive evaluation framework that combines\nresponse-level and step-level metrics. Based on the mechanisms, we\nsignificantly improve both model performance and data efficiency in the BoN\nevaluation and the step-wise error identification task. Finally, we release a\nnew state-of-the-art PRM that outperforms existing open-source alternatives and\nprovides practical guidelines for future research in building process\nsupervision models.",
+  "hf_url": "https://huggingface.co/papers/2501.07301",
+  "arxiv_url": "https://arxiv.org/abs/2501.07301",
+  "published_at": "2025-01-13T13:10:16.000Z",
+  "upvotes": 100,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Process Reward Models",
+    "Monte Carlo estimation",
+    "LLM-as-a-judge",
+    "Best-of-N evaluation",
+    "process verification",
+    "step-wise error identification"
+  ],
+  "authors": [
+    "Zhenru Zhang",
+    "Chujie Zheng",
+    "Yangzhen Wu",
+    "Beichen Zhang",
+    "Runji Lin",
+    "Bowen Yu",
+    "Dayiheng Liu",
+    "Jingren Zhou",
+    "Junyang Lin"
+  ]
+}

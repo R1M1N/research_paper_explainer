@@ -1,0 +1,31 @@
+{
+  "id": "2509.18010",
+  "title": "Cross-Attention is Half Explanation in Speech-to-Text Models",
+  "abstract": "Cross-attention is a core mechanism in encoder-decoder architectures,\nwidespread in many fields, including speech-to-text (S2T) processing. Its\nscores have been repurposed for various downstream applications--such as\ntimestamp estimation and audio-text alignment--under the assumption that they\nreflect the dependencies between input speech representation and the generated\ntext. While the explanatory nature of attention mechanisms has been widely\ndebated in the broader NLP literature, this assumption remains largely\nunexplored within the speech domain. To address this gap, we assess the\nexplanatory power of cross-attention in S2T models by comparing its scores to\ninput saliency maps derived from feature attribution. Our analysis spans\nmonolingual and multilingual, single-task and multi-task models at multiple\nscales, and shows that attention scores moderately to strongly align with\nsaliency-based explanations, particularly when aggregated across heads and\nlayers. However, it also shows that cross-attention captures only about 50% of\nthe input relevance and, in the best case, only partially reflects how the\ndecoder attends to the encoder's representations--accounting for just 52-75% of\nthe saliency. These findings uncover fundamental limitations in interpreting\ncross-attention as an explanatory proxy, suggesting that it offers an\ninformative yet incomplete view of the factors driving predictions in S2T\nmodels.",
+  "hf_url": "https://huggingface.co/papers/2509.18010",
+  "arxiv_url": "https://arxiv.org/abs/2509.18010",
+  "published_at": "2025-09-22T16:49:26.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "cross-attention",
+    "encoder-decoder architectures",
+    "speech-to-text",
+    "timestamp estimation",
+    "audio-text alignment",
+    "feature attribution",
+    "saliency maps",
+    "monolingual",
+    "multilingual",
+    "single-task",
+    "multi-task models"
+  ],
+  "authors": [
+    "Sara Papi",
+    "Dennis Fucci",
+    "Marco Gaido",
+    "Matteo Negri",
+    "Luisa Bentivogli"
+  ]
+}

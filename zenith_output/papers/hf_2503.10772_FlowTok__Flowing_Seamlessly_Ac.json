@@ -1,0 +1,31 @@
+{
+  "id": "2503.10772",
+  "title": "FlowTok: Flowing Seamlessly Across Text and Image Tokens",
+  "abstract": "Bridging different modalities lies at the heart of cross-modality generation.\nWhile conventional approaches treat the text modality as a conditioning signal\nthat gradually guides the denoising process from Gaussian noise to the target\nimage modality, we explore a much simpler paradigm-directly evolving between\ntext and image modalities through flow matching. This requires projecting both\nmodalities into a shared latent space, which poses a significant challenge due\nto their inherently different representations: text is highly semantic and\nencoded as 1D tokens, whereas images are spatially redundant and represented as\n2D latent embeddings. To address this, we introduce FlowTok, a minimal\nframework that seamlessly flows across text and images by encoding images into\na compact 1D token representation. Compared to prior methods, this design\nreduces the latent space size by 3.3x at an image resolution of 256,\neliminating the need for complex conditioning mechanisms or noise scheduling.\nMoreover, FlowTok naturally extends to image-to-text generation under the same\nformulation. With its streamlined architecture centered around compact 1D\ntokens, FlowTok is highly memory-efficient, requires significantly fewer\ntraining resources, and achieves much faster sampling speeds-all while\ndelivering performance comparable to state-of-the-art models. Code will be\navailable at https://github.com/bytedance/1d-tokenizer.",
+  "hf_url": "https://huggingface.co/papers/2503.10772",
+  "arxiv_url": "https://arxiv.org/abs/2503.10772",
+  "published_at": "2025-03-13T18:06:13.000Z",
+  "upvotes": 19,
+  "github_url": null,
+  "org": "ByteDance-Seed",
+  "tags": [
+    "cross-modality generation",
+    "flow matching",
+    "latent space",
+    "text modality",
+    "image modality",
+    "denoising process",
+    "Gaussian noise",
+    "1D tokens",
+    "2D latent embeddings",
+    "FlowTok",
+    "memory-efficient",
+    "sampling speeds"
+  ],
+  "authors": [
+    "Ju He",
+    "Qihang Yu",
+    "Qihao Liu",
+    "Liang-Chieh Chen"
+  ]
+}

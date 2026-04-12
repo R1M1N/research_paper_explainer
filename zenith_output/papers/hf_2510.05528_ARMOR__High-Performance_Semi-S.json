@@ -1,0 +1,32 @@
+{
+  "id": "2510.05528",
+  "title": "ARMOR: High-Performance Semi-Structured Pruning via Adaptive Matrix\n  Factorization",
+  "abstract": "Large language models (LLMs) present significant deployment challenges due to\ntheir immense computational and memory requirements. While semi-structured\npruning, particularly 2:4 sparsity, offers a path to practical hardware\nacceleration, existing methods often incur substantial performance degradation.\nTo bridge this gap, we introduce ARMOR: (Adaptive Representation with\nMatrix-factORization), a novel one-shot post-training pruning algorithm.\nInstead of directly pruning weights, ARMOR factorizes each weight matrix into a\n2:4 sparse core wrapped by two low-overhead, block diagonal matrices. These\nwrappers act as efficient pre and post-transformation error correctors,\noffering greater flexibility to preserve model quality compared to conventional\n2:4 pruning techniques. The sparse core and block diagonal wrappers are chosen\nthrough a block coordinate descent algorithm that minimizes a layer-wise proxy\nloss. We theoretically prove this optimization is guaranteed to converge to a\nsolution with a proxy loss less than or equal to state-of-the-art pruning\nalgorithms. Experiments on Llama (Touvron et al., 2023; Dubey et al., 2024) and\nQwen (Yang et al., 2025) model families demonstrate that ARMOR consistently and\nsignificantly outperforms state-of-the-art 2:4 pruning methods across a wide\nrange of downstream tasks and perplexity evaluations. ARMOR achieves this\nsuperior performance while retaining the inference speedups and substantial\nmemory usage reductions of 2:4 pruning, establishing a more effective trade-off\nbetween model compression and task accuracy",
+  "hf_url": "https://huggingface.co/papers/2510.05528",
+  "arxiv_url": "https://arxiv.org/abs/2510.05528",
+  "published_at": "2025-10-07T02:39:20.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": "UCLA",
+  "tags": [
+    "LLMs",
+    "semi-structured pruning",
+    "2:4 sparsity",
+    "ARMOR",
+    "matrix-factORization",
+    "block diagonal matrices",
+    "block coordinate descent",
+    "proxy loss",
+    "Llama",
+    "Qwen",
+    "model compression",
+    "task accuracy"
+  ],
+  "authors": [
+    "Lawrence Liu",
+    "Alexander Liu",
+    "Mengdi Wang",
+    "Tuo Zhao",
+    "Lin F. Yang"
+  ]
+}

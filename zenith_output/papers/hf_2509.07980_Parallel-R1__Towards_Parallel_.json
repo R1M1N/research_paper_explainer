@@ -1,0 +1,35 @@
+{
+  "id": "2509.07980",
+  "title": "Parallel-R1: Towards Parallel Thinking via Reinforcement Learning",
+  "abstract": "Parallel thinking has emerged as a novel approach for enhancing the reasoning\ncapabilities of large language models (LLMs) by exploring multiple reasoning\npaths concurrently. However, activating such capabilities through training\nremains challenging, as existing methods predominantly rely on supervised\nfine-tuning (SFT) over synthetic data, which encourages teacher-forced\nimitation rather than exploration and generalization. Different from them, we\npropose Parallel-R1, the first reinforcement learning (RL) framework\nthat enables parallel thinking behaviors for complex real-world reasoning\ntasks. Our framework employs a progressive curriculum that explicitly addresses\nthe cold-start problem in training parallel thinking with RL. We first use SFT\non prompt-generated trajectories from easier tasks to instill the parallel\nthinking ability, then transition to RL to explore and generalize this skill on\nharder problems. Experiments on various math benchmarks, including MATH, AMC23,\nand AIME, show that Parallel-R1 successfully instills parallel thinking,\nleading to 8.4% accuracy improvements over the sequential thinking model\ntrained directly on challenging tasks with RL. Further analysis reveals a clear\nshift in the model's thinking behavior: at an early stage, it uses parallel\nthinking as an exploration strategy, while in a later stage, it uses the same\ncapability for multi-perspective verification. Most significantly, we validate\nparallel thinking as a mid-training exploration scaffold, where this\ntemporary exploratory phase unlocks a higher performance ceiling after RL,\nyielding a 42.9% improvement over the baseline on AIME25. Our model, data, and\ncode will be open-source at https://github.com/zhengkid/Parallel-R1.",
+  "hf_url": "https://huggingface.co/papers/2509.07980",
+  "arxiv_url": "https://arxiv.org/abs/2509.07980",
+  "published_at": "2025-09-09T17:59:35.000Z",
+  "upvotes": 104,
+  "github_url": "https://github.com/zhengkid/Parallel-R1",
+  "org": "tencent",
+  "tags": [
+    "parallel thinking",
+    "reinforcement learning",
+    "progressive curriculum",
+    "cold-start problem",
+    "supervised fine-tuning",
+    "prompt-generated trajectories",
+    "sequential thinking",
+    "multi-perspective verification",
+    "mid-training exploration scaffold"
+  ],
+  "authors": [
+    "Tong Zheng",
+    "Hongming Zhang",
+    "Wenhao Yu",
+    "Xiaoyang Wang",
+    "Xinyu Yang",
+    "Runpeng Dai",
+    "Rui Liu",
+    "Huiwen Bao",
+    "Chengsong Huang",
+    "Heng Huang",
+    "Dong Yu"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2508.19982",
+  "title": "Diffusion Language Models Know the Answer Before Decoding",
+  "abstract": "Diffusion language models (DLMs) have recently emerged as an alternative to\nautoregressive approaches, offering parallel sequence generation and flexible\ntoken orders. However, their inference remains slower than that of\nautoregressive models, primarily due to the cost of bidirectional attention and\nthe large number of refinement steps required for high quality outputs. In this\nwork, we highlight and leverage an overlooked property of DLMs early answer\nconvergence: in many cases, the correct answer can be internally identified by\nhalf steps before the final decoding step, both under semi-autoregressive and\nrandom remasking schedules. For example, on GSM8K and MMLU, up to 97% and 99%\nof instances, respectively, can be decoded correctly using only half of the\nrefinement steps. Building on this observation, we introduce Prophet, a\ntraining-free fast decoding paradigm that enables early commit decoding.\nSpecifically, Prophet dynamically decides whether to continue refinement or to\ngo \"all-in\" (i.e., decode all remaining tokens in one step), using the\nconfidence gap between the top-2 prediction candidates as the criterion. It\nintegrates seamlessly into existing DLM implementations, incurs negligible\noverhead, and requires no additional training. Empirical evaluations of\nLLaDA-8B and Dream-7B across multiple tasks show that Prophet reduces the\nnumber of decoding steps by up to 3.4x while preserving high generation\nquality. These results recast DLM decoding as a problem of when to stop\nsampling, and demonstrate that early decode convergence provides a simple yet\npowerful mechanism for accelerating DLM inference, complementary to existing\nspeedup techniques. Our code is publicly available at\nhttps://github.com/pixeli99/Prophet.",
+  "hf_url": "https://huggingface.co/papers/2508.19982",
+  "arxiv_url": "https://arxiv.org/abs/2508.19982",
+  "published_at": "2025-08-27T15:40:25.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/pixeli99/Prophet",
+  "org": null,
+  "tags": [
+    "diffusion language models",
+    "DLMs",
+    "autoregressive approaches",
+    "parallel sequence generation",
+    "bidirectional attention",
+    "refinement steps",
+    "early answer convergence",
+    "semi-autoregressive",
+    "random remasking schedules",
+    "Prophet",
+    "confidence gap",
+    "top-2 prediction candidates",
+    "early commit decoding",
+    "LLaDA-8B",
+    "Dream-7B",
+    "decoding steps",
+    "generation quality"
+  ],
+  "authors": [
+    "Pengxiang Li",
+    "Yefan Zhou",
+    "Dilxat Muhtar",
+    "Lu Yin",
+    "Shilin Yan",
+    "Li Shen",
+    "Yi Liang",
+    "Soroush Vosoughi",
+    "Shiwei Liu"
+  ]
+}

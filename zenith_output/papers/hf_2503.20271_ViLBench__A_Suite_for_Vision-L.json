@@ -1,0 +1,28 @@
+{
+  "id": "2503.20271",
+  "title": "ViLBench: A Suite for Vision-Language Process Reward Modeling",
+  "abstract": "Process-supervised reward models serve as a fine-grained function that\nprovides detailed step-wise feedback to model responses, facilitating effective\nselection of reasoning trajectories for complex tasks. Despite its advantages,\nevaluation on PRMs remains less explored, especially in the multimodal domain.\nTo address this gap, this paper first benchmarks current vision large language\nmodels (VLLMs) as two types of reward models: output reward models (ORMs) and\nprocess reward models (PRMs) on multiple vision-language benchmarks, which\nreveal that neither ORM nor PRM consistently outperforms across all tasks, and\nsuperior VLLMs do not necessarily yield better rewarding performance. To\nfurther advance evaluation, we introduce ViLBench, a vision-language benchmark\ndesigned to require intensive process reward signals. Notably, OpenAI's GPT-4o\nwith Chain-of-Thought (CoT) achieves only 27.3% accuracy, indicating the\nbenchmark's challenge for current VLLMs. Lastly, we preliminarily showcase a\npromising pathway towards bridging the gap between general VLLMs and reward\nmodels -- by collecting 73.6K vision-language process reward data using an\nenhanced tree-search algorithm, our 3B model is able to achieve an average\nimprovement of 3.3% over standard CoT and up to 2.5% compared to its untrained\ncounterpart on ViLBench by selecting OpenAI o1's generations. We release the\nimplementations at https://ucsc-vlaa.github.io/ViLBench with our code, model,\nand data.",
+  "hf_url": "https://huggingface.co/papers/2503.20271",
+  "arxiv_url": "https://arxiv.org/abs/2503.20271",
+  "published_at": "2025-03-26T06:38:31.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "process-supervised reward models",
+    "VLLMs",
+    "output reward models",
+    "process reward models",
+    "vision-language benchmarks",
+    "Chain-of-Thought",
+    "ViLBench"
+  ],
+  "authors": [
+    "Haoqin Tu",
+    "Weitao Feng",
+    "Hardy Chen",
+    "Hui Liu",
+    "Xianfeng Tang",
+    "Cihang Xie"
+  ]
+}

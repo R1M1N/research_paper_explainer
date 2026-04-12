@@ -1,0 +1,37 @@
+{
+  "id": "2507.15846",
+  "title": "GUI-G^2: Gaussian Reward Modeling for GUI Grounding",
+  "abstract": "Graphical User Interface (GUI) grounding maps natural language instructions\nto precise interface locations for autonomous interaction. Current\nreinforcement learning approaches use binary rewards that treat elements as\nhit-or-miss targets, creating sparse signals that ignore the continuous nature\nof spatial interactions. Motivated by human clicking behavior that naturally\nforms Gaussian distributions centered on target elements, we introduce GUI\nGaussian Grounding Rewards (GUI-G^2), a principled reward framework that\nmodels GUI elements as continuous Gaussian distributions across the interface\nplane. GUI-G^2 incorporates two synergistic mechanisms: Gaussian point\nrewards model precise localization through exponentially decaying distributions\ncentered on element centroids, while coverage rewards assess spatial alignment\nby measuring the overlap between predicted Gaussian distributions and target\nregions. To handle diverse element scales, we develop an adaptive variance\nmechanism that calibrates reward distributions based on element dimensions.\nThis framework transforms GUI grounding from sparse binary classification to\ndense continuous optimization, where Gaussian distributions generate rich\ngradient signals that guide models toward optimal interaction positions.\nExtensive experiments across ScreenSpot, ScreenSpot-v2, and ScreenSpot-Pro\nbenchmarks demonstrate that GUI-G^2, substantially outperforms\nstate-of-the-art method UI-TARS-72B, with the most significant improvement of\n24.7% on ScreenSpot-Pro. Our analysis reveals that continuous modeling provides\nsuperior robustness to interface variations and enhanced generalization to\nunseen layouts, establishing a new paradigm for spatial reasoning in GUI\ninteraction tasks.",
+  "hf_url": "https://huggingface.co/papers/2507.15846",
+  "arxiv_url": "https://arxiv.org/abs/2507.15846",
+  "published_at": "2025-07-21T17:53:42.000Z",
+  "upvotes": 133,
+  "github_url": "https://github.com/ZJU-REAL/GUI-G2",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "binary rewards",
+    "Gaussian distributions",
+    "GUI Gaussian Grounding Rewards",
+    "Gaussian point rewards",
+    "coverage rewards",
+    "adaptive variance mechanism",
+    "continuous optimization",
+    "spatial reasoning",
+    "GUI interaction tasks"
+  ],
+  "authors": [
+    "Fei Tang",
+    "Zhangxuan Gu",
+    "Zhengxi Lu",
+    "Xuyang Liu",
+    "Shuheng Shen",
+    "Changhua Meng",
+    "Wen Wang",
+    "Wenqi Zhang",
+    "Yongliang Shen",
+    "Weiming Lu",
+    "Jun Xiao",
+    "Yueting Zhuang"
+  ]
+}

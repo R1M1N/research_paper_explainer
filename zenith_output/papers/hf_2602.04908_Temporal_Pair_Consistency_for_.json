@@ -1,0 +1,28 @@
+{
+  "id": "2602.04908",
+  "title": "Temporal Pair Consistency for Variance-Reduced Flow Matching",
+  "abstract": "Continuous-time generative models, such as diffusion models, flow matching, and rectified flow, learn time-dependent vector fields but are typically trained with objectives that treat timesteps independently, leading to high estimator variance and inefficient sampling. Prior approaches mitigate this via explicit smoothness penalties, trajectory regularization, or modified probability paths and solvers. We introduce Temporal Pair Consistency (TPC), a lightweight variance-reduction principle that couples velocity predictions at paired timesteps along the same probability path, operating entirely at the estimator level without modifying the model architecture, probability path, or solver. We provide a theoretical analysis showing that TPC induces a quadratic, trajectory-coupled regularization that provably reduces gradient variance while preserving the underlying flow-matching objective. Instantiated within flow matching, TPC improves sample quality and efficiency across CIFAR-10 and ImageNet at multiple resolutions, achieving lower FID at identical or lower computational cost than prior methods, and extends seamlessly to modern SOTA-style pipelines with noise-augmented training, score-based denoising, and rectified flow.",
+  "hf_url": "https://huggingface.co/papers/2602.04908",
+  "arxiv_url": "https://arxiv.org/abs/2602.04908",
+  "published_at": "2026-02-04T00:05:21.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "continuous-time generative models",
+    "diffusion models",
+    "flow matching",
+    "rectified flow",
+    "velocity predictions",
+    "temporal pair consistency",
+    "variance reduction",
+    "gradient variance",
+    "probability paths",
+    "trajectory coupling",
+    "flow-matching objective"
+  ],
+  "authors": [
+    "Chika Maduabuchi",
+    "Jindong Wang"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2510.14958",
+  "title": "MathCanvas: Intrinsic Visual Chain-of-Thought for Multimodal\n  Mathematical Reasoning",
+  "abstract": "While Large Language Models (LLMs) have excelled in textual reasoning, they\nstruggle with mathematical domains like geometry that intrinsically rely on\nvisual aids. Existing approaches to Visual Chain-of-Thought (VCoT) are often\nlimited by rigid external tools or fail to generate the high-fidelity,\nstrategically-timed diagrams necessary for complex problem-solving. To bridge\nthis gap, we introduce MathCanvas, a comprehensive framework designed to endow\nunified Large Multimodal Models (LMMs) with intrinsic VCoT capabilities for\nmathematics. Our approach consists of two phases. First, a Visual Manipulation\nstage pre-trains the model on a novel 15.2M-pair corpus, comprising 10M\ncaption-to-diagram pairs (MathCanvas-Imagen) and 5.2M step-by-step editing\ntrajectories (MathCanvas-Edit), to master diagram generation and editing.\nSecond, a Strategic Visual-Aided Reasoning stage fine-tunes the model on\nMathCanvas-Instruct, a new 219K-example dataset of interleaved visual-textual\nreasoning paths, teaching it when and how to leverage visual aids. To\nfacilitate rigorous evaluation, we introduce MathCanvas-Bench, a challenging\nbenchmark with 3K problems that require models to produce interleaved\nvisual-textual solutions. Our model, BAGEL-Canvas, trained under this\nframework, achieves an 86% relative improvement over strong LMM baselines on\nMathCanvas-Bench, demonstrating excellent generalization to other public math\nbenchmarks. Our work provides a complete toolkit-framework, datasets, and\nbenchmark-to unlock complex, human-like visual-aided reasoning in LMMs. Project\nPage: https://mathcanvas.github.io/",
+  "hf_url": "https://huggingface.co/papers/2510.14958",
+  "arxiv_url": "https://arxiv.org/abs/2510.14958",
+  "published_at": "2025-10-16T17:58:58.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/shiwk24/MathCanvas",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "Visual Chain-of-Thought",
+    "Large Multimodal Models",
+    "Visual Manipulation",
+    "Strategic Visual-Aided Reasoning",
+    "MathCanvas-Imagen",
+    "MathCanvas-Edit",
+    "MathCanvas-Instruct",
+    "MathCanvas-Bench",
+    "BAGEL-Canvas"
+  ],
+  "authors": [
+    "Weikang Shi",
+    "Aldrich Yu",
+    "Rongyao Fang",
+    "Houxing Ren",
+    "Ke Wang",
+    "Aojun Zhou",
+    "Changyao Tian",
+    "Xinyu Fu",
+    "Yuxuan Hu",
+    "Zimu Lu",
+    "Linjiang Huang",
+    "Si Liu",
+    "Rui Liu",
+    "Hongsheng Li"
+  ]
+}

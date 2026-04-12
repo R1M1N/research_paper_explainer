@@ -1,0 +1,36 @@
+{
+  "id": "2601.06431",
+  "title": "LSRIF: Logic-Structured Reinforcement Learning for Instruction Following",
+  "abstract": "Instruction-following is critical for large language models, but real-world instructions often contain logical structures such as sequential dependencies and conditional branching. Existing methods typically construct datasets with parallel constraints and optimize average rewards, ignoring logical dependencies and yielding noisy signals. We propose a logic-structured training framework LSRIF that explicitly models instruction logic. We first construct a dataset LSRInstruct with constraint structures such as parallel, sequential, and conditional types, and then design structure-aware rewarding method LSRIF including average aggregation for parallel structures, failure-penalty propagation for sequential structures, and selective rewards for conditional branches. Experiments show LSRIF brings significant improvements in instruction-following (in-domain and out-of-domain) and general reasoning. Analysis reveals that learning with explicit logic structures brings parameter updates in attention layers and sharpens token-level attention to constraints and logical operators.",
+  "hf_url": "https://huggingface.co/papers/2601.06431",
+  "arxiv_url": "https://arxiv.org/abs/2601.06431",
+  "published_at": "2026-01-10T05:11:38.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": "antgroup",
+  "tags": [
+    "instruction-following",
+    "logical structures",
+    "sequential dependencies",
+    "conditional branching",
+    "LSRInstruct",
+    "LSRIF",
+    "structure-aware rewarding",
+    "parallel structures",
+    "sequential structures",
+    "conditional branches",
+    "attention layers",
+    "token-level attention"
+  ],
+  "authors": [
+    "Qingyu Ren",
+    "Qianyu He",
+    "Jingwen Chang",
+    "Jie Zeng",
+    "Jiaqing Liang",
+    "Yanghua Xiao",
+    "Han Xia",
+    "Zeye Sun",
+    "Fei Yu"
+  ]
+}

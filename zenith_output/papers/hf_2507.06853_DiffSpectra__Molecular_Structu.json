@@ -1,0 +1,33 @@
+{
+  "id": "2507.06853",
+  "title": "DiffSpectra: Molecular Structure Elucidation from Spectra using\n  Diffusion Models",
+  "abstract": "Molecular structure elucidation from spectra is a foundational problem in\nchemistry, with profound implications for compound identification, synthesis,\nand drug development. Traditional methods rely heavily on expert interpretation\nand lack scalability. Pioneering machine learning methods have introduced\nretrieval-based strategies, but their reliance on finite libraries limits\ngeneralization to novel molecules. Generative models offer a promising\nalternative, yet most adopt autoregressive SMILES-based architectures that\noverlook 3D geometry and struggle to integrate diverse spectral modalities. In\nthis work, we present DiffSpectra, a generative framework that directly infers\nboth 2D and 3D molecular structures from multi-modal spectral data using\ndiffusion models. DiffSpectra formulates structure elucidation as a conditional\ngeneration process. Its denoising network is parameterized by Diffusion\nMolecule Transformer, an SE(3)-equivariant architecture that integrates\ntopological and geometric information. Conditioning is provided by SpecFormer,\na transformer-based spectral encoder that captures intra- and inter-spectral\ndependencies from multi-modal spectra. Extensive experiments demonstrate that\nDiffSpectra achieves high accuracy in structure elucidation, recovering exact\nstructures with 16.01% top-1 accuracy and 96.86% top-20 accuracy through\nsampling. The model benefits significantly from 3D geometric modeling,\nSpecFormer pre-training, and multi-modal conditioning. These results highlight\nthe effectiveness of spectrum-conditioned diffusion modeling in addressing the\nchallenge of molecular structure elucidation. To our knowledge, DiffSpectra is\nthe first framework to unify multi-modal spectral reasoning and joint 2D/3D\ngenerative modeling for de novo molecular structure elucidation.",
+  "hf_url": "https://huggingface.co/papers/2507.06853",
+  "arxiv_url": "https://arxiv.org/abs/2507.06853",
+  "published_at": "2025-07-09T13:57:20.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "Diffusion Molecule Transformer",
+    "SE(3)-equivariant architecture",
+    "SpecFormer",
+    "transformer-based spectral encoder",
+    "multi-modal spectral reasoning",
+    "joint 2D/3D generative modeling",
+    "de novo molecular structure elucidation"
+  ],
+  "authors": [
+    "Liang Wang",
+    "Yu Rong",
+    "Tingyang Xu",
+    "Zhenyi Zhong",
+    "Zhiyuan Liu",
+    "Pengju Wang",
+    "Deli Zhao",
+    "Qiang Liu",
+    "Shu Wu",
+    "Liang Wang"
+  ]
+}

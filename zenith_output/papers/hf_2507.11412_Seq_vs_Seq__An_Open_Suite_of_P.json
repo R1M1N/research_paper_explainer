@@ -1,0 +1,35 @@
+{
+  "id": "2507.11412",
+  "title": "Seq vs Seq: An Open Suite of Paired Encoders and Decoders",
+  "abstract": "The large language model (LLM) community focuses almost exclusively on\ndecoder-only language models, since they are easier to use for text generation.\nHowever, a large subset of the community still uses encoder-only models for\ntasks such as classification or retrieval. Previous work has attempted to\ncompare these architectures, but is forced to make comparisons with models that\nhave different numbers of parameters, training techniques, and datasets. We\nintroduce the SOTA open-data Ettin suite of models: paired encoder-only and\ndecoder-only models ranging from 17 million parameters to 1 billion, trained on\nup to 2 trillion tokens. Using the same recipe for both encoder-only and\ndecoder-only models produces SOTA recipes in both categories for their\nrespective sizes, beating ModernBERT as an encoder and Llama 3.2 and SmolLM2 as\ndecoders. Like previous work, we find that encoder-only models excel at\nclassification and retrieval tasks while decoders excel at generative tasks.\nHowever, we show that adapting a decoder model to encoder tasks (and vice\nversa) through continued training is subpar compared to using only the reverse\nobjective (i.e. a 400M encoder outperforms a 1B decoder on MNLI, and vice versa\nfor generative tasks). We open-source all artifacts of this study including\ntraining data, training order segmented by checkpoint, and 200+ checkpoints to\nallow future work to analyze or extend all aspects of training.",
+  "hf_url": "https://huggingface.co/papers/2507.11412",
+  "arxiv_url": "https://arxiv.org/abs/2507.11412",
+  "published_at": "2025-07-15T15:31:51.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/jhu-clsp/ettin-encoder-vs-decoder",
+  "org": null,
+  "tags": [
+    "large language model",
+    "decoder-only language models",
+    "encoder-only models",
+    "classification",
+    "retrieval",
+    "SOTA",
+    "Ettin suite",
+    "parameters",
+    "tokens",
+    "ModernBERT",
+    "Llama 3.2",
+    "SmolLM2",
+    "MNLI",
+    "generative tasks"
+  ],
+  "authors": [
+    "Orion Weller",
+    "Kathryn Ricci",
+    "Marc Marone",
+    "Antoine Chaffin",
+    "Dawn Lawrie",
+    "Benjamin Van Durme"
+  ]
+}

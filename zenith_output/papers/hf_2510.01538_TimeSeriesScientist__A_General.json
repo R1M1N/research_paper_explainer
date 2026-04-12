@@ -1,0 +1,33 @@
+{
+  "id": "2510.01538",
+  "title": "TimeSeriesScientist: A General-Purpose AI Agent for Time Series Analysis",
+  "abstract": "Time series forecasting is central to decision-making in domains as diverse\nas energy, finance, climate, and public health. In practice, forecasters face\nthousands of short, noisy series that vary in frequency, quality, and horizon,\nwhere the dominant cost lies not in model fitting, but in the labor-intensive\npreprocessing, validation, and ensembling required to obtain reliable\npredictions. Prevailing statistical and deep learning models are tailored to\nspecific datasets or domains and generalize poorly. A general, domain-agnostic\nframework that minimizes human intervention is urgently in demand. In this\npaper, we introduce TimeSeriesScientist (TSci), the first LLM-driven agentic\nframework for general time series forecasting. The framework comprises four\nspecialized agents: Curator performs LLM-guided diagnostics augmented by\nexternal tools that reason over data statistics to choose targeted\npreprocessing; Planner narrows the hypothesis space of model choice by\nleveraging multi-modal diagnostics and self-planning over the input; Forecaster\nperforms model fitting and validation and, based on the results, adaptively\nselects the best model configuration as well as ensemble strategy to make final\npredictions; and Reporter synthesizes the whole process into a comprehensive,\ntransparent report. With transparent natural-language rationales and\ncomprehensive reports, TSci transforms the forecasting workflow into a\nwhite-box system that is both interpretable and extensible across tasks.\nEmpirical results on eight established benchmarks demonstrate that TSci\nconsistently outperforms both statistical and LLM-based baselines, reducing\nforecast error by an average of 10.4% and 38.2%, respectively. Moreover, TSci\nproduces a clear and rigorous report that makes the forecasting workflow more\ntransparent and interpretable.",
+  "hf_url": "https://huggingface.co/papers/2510.01538",
+  "arxiv_url": "https://arxiv.org/abs/2510.01538",
+  "published_at": "2025-10-02T00:18:59.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/Y-Research-SBU/TimeSeriesScientist",
+  "org": null,
+  "tags": [
+    "LLM-driven",
+    "agentic framework",
+    "LLM-guided diagnostics",
+    "multi-modal diagnostics",
+    "self-planning",
+    "model fitting",
+    "validation",
+    "ensemble strategy",
+    "white-box system",
+    "interpretable",
+    "extensible"
+  ],
+  "authors": [
+    "Haokun Zhao",
+    "Xiang Zhang",
+    "Jiaqi Wei",
+    "Yiwei Xu",
+    "Yuting He",
+    "Siqi Sun",
+    "Chenyu You"
+  ]
+}

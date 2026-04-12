@@ -1,0 +1,32 @@
+{
+  "id": "2506.20544",
+  "title": "When Life Gives You Samples: The Benefits of Scaling up Inference\n  Compute for Multilingual LLMs",
+  "abstract": "Recent advancements in large language models (LLMs) have shifted focus toward\nscaling inference-time compute, improving performance without retraining the\nmodel. A common approach is to sample multiple outputs in parallel, and select\none of these as the final output. However, work to date has focused on English\nand a handful of domains such as math and code. In contrast, we are most\ninterested in techniques that generalize across open-ended tasks, formally\nverifiable tasks, and across languages. In this work, we study how to robustly\nscale inference-time compute for open-ended generative tasks in a multilingual,\nmulti-task setting.\n  Our findings show that both sampling strategy based on temperature variation\nand selection strategy must be adapted to account for diverse domains and\nvaried language settings. We evaluate existing selection methods, revealing\nthat strategies effective in English often fail to generalize across languages.\nWe propose novel sampling and selection strategies specifically adapted for\nmultilingual and multi-task inference scenarios, and show they yield notable\ngains across languages and tasks. In particular, our combined sampling and\nselection methods lead to an average +6.8 jump in win-rates for our 8B models\non m-ArenaHard-v2.0 prompts, against proprietary models such as Gemini. At\nlarger scale, Command-A (111B model) equipped with our methods, shows +9.0\nimprovement in win-rates on the same benchmark with just five samples against\nsingle-sample decoding, a substantial increase at minimal cost. Our results\nunderscore the need for language- and task-aware approaches to inference-time\ncompute, aiming to democratize performance improvements in underrepresented\nlanguages.",
+  "hf_url": "https://huggingface.co/papers/2506.20544",
+  "arxiv_url": "https://arxiv.org/abs/2506.20544",
+  "published_at": "2025-06-25T15:37:53.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "sampling strategy",
+    "selection strategy",
+    "temperature variation",
+    "open-ended generative tasks",
+    "multilingual",
+    "multi-task",
+    "m-ArenaHard-v2.0",
+    "win-rates",
+    "Command-A",
+    "single-sample decoding",
+    "language-aware",
+    "task-aware"
+  ],
+  "authors": [
+    "Ammar Khairi",
+    "Daniel D'souza",
+    "Ye Shen",
+    "Julia Kreutzer",
+    "Sara Hooker"
+  ]
+}

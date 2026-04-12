@@ -1,0 +1,34 @@
+{
+  "id": "2510.07896",
+  "title": "ACE: Attribution-Controlled Knowledge Editing for Multi-hop Factual\n  Recall",
+  "abstract": "Large Language Models (LLMs) require efficient knowledge editing (KE) to\nupdate factual information, yet existing methods exhibit significant\nperformance decay in multi-hop factual recall. This failure is particularly\nacute when edits involve intermediate implicit subjects within reasoning\nchains. Through causal analysis, we reveal that this limitation stems from an\noversight of how chained knowledge is dynamically represented and utilized at\nthe neuron level. We discover that during multi hop reasoning, implicit\nsubjects function as query neurons, which sequentially activate corresponding\nvalue neurons across transformer layers to accumulate information toward the\nfinal answer, a dynamic prior KE work has overlooked. Guided by this insight,\nwe propose ACE: Attribution-Controlled Knowledge Editing for Multi-hop Factual\nRecall, a framework that leverages neuron-level attribution to identify and\nedit these critical query-value (Q-V) pathways. ACE provides a mechanistically\ngrounded solution for multi-hop KE, empirically outperforming state-of-the-art\nmethods by 9.44% on GPT-J and 37.46% on Qwen3-8B. Our analysis further reveals\nmore fine-grained activation patterns in Qwen3 and demonstrates that the\nsemantic interpretability of value neurons is orchestrated by query-driven\naccumulation. These findings establish a new pathway for advancing KE\ncapabilities based on the principled understanding of internal reasoning\nmechanisms.",
+  "hf_url": "https://huggingface.co/papers/2510.07896",
+  "arxiv_url": "https://arxiv.org/abs/2510.07896",
+  "published_at": "2025-10-09T07:46:08.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "knowledge editing",
+    "multi-hop factual recall",
+    "causal analysis",
+    "query neurons",
+    "value neurons",
+    "transformer layers",
+    "Attribution-Controlled Knowledge Editing",
+    "GPT-J",
+    "Qwen3-8B",
+    "semantic interpretability"
+  ],
+  "authors": [
+    "Jiayu Yang",
+    "Yuxuan Fan",
+    "Songning Lai",
+    "Shengen Wu",
+    "Jiaqi Tang",
+    "Chun Kang",
+    "Zhijiang Guo",
+    "Yutao Yue"
+  ]
+}

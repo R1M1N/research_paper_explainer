@@ -1,0 +1,38 @@
+{
+  "id": "2508.02558",
+  "title": "Sparse-dLLM: Accelerating Diffusion LLMs with Dynamic Cache Eviction",
+  "abstract": "Diffusion Large Language Models (dLLMs) enable breakthroughs in reasoning and\nparallel decoding but suffer from prohibitive quadratic computational\ncomplexity and memory overhead during inference. Current caching techniques\naccelerate decoding by storing full-layer states, yet impose substantial memory\nusage that limit long-context applications. Our analysis of attention patterns\nin dLLMs reveals persistent cross-layer sparsity, with pivotal tokens remaining\nsalient across decoding steps and low-relevance tokens staying unimportant,\nmotivating selective cache eviction. We propose Sparse-dLLM, the first\ntraining-free framework integrating dynamic cache eviction with sparse\nattention via delayed bidirectional sparse caching. By leveraging the stability\nof token saliency over steps, it retains critical tokens and dynamically evicts\nunimportant prefix/suffix entries using an attention-guided strategy. Extensive\nexperiments on LLaDA and Dream series demonstrate Sparse-dLLM achieves up to\n10times higher throughput than vanilla dLLMs, with comparable performance\nand similar peak memory costs, outperforming previous methods in efficiency and\neffectiveness.",
+  "hf_url": "https://huggingface.co/papers/2508.02558",
+  "arxiv_url": "https://arxiv.org/abs/2508.02558",
+  "published_at": "2025-08-04T16:14:03.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/OpenMOSS/Sparse-dLLM",
+  "org": null,
+  "tags": [
+    "diffusion large language models",
+    "dLLMs",
+    "computational complexity",
+    "memory overhead",
+    "caching techniques",
+    "attention patterns",
+    "cross-layer sparsity",
+    "pivotal tokens",
+    "low-relevance tokens",
+    "selective cache eviction",
+    "sparse attention",
+    "delayed bidirectional sparse caching",
+    "token saliency",
+    "throughput",
+    "peak memory costs"
+  ],
+  "authors": [
+    "Yuerong Song",
+    "Xiaoran Liu",
+    "Ruixiao Li",
+    "Zhigeng Liu",
+    "Zengfeng Huang",
+    "Qipeng Guo",
+    "Ziwei He",
+    "Xipeng Qiu"
+  ]
+}

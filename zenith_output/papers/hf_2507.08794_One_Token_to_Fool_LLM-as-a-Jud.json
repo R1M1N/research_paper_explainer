@@ -1,0 +1,30 @@
+{
+  "id": "2507.08794",
+  "title": "One Token to Fool LLM-as-a-Judge",
+  "abstract": "Generative reward models (also known as LLMs-as-judges), which use large\nlanguage models (LLMs) to evaluate answer quality, are increasingly adopted in\nreinforcement learning with verifiable rewards (RLVR). They are often preferred\nover rigid rule-based metrics, especially for complex reasoning tasks involving\nfree-form outputs. In this paradigm, an LLM is typically prompted to compare a\ncandidate answer against a ground-truth reference and assign a binary reward\nindicating correctness. Despite the seeming simplicity of this comparison task,\nwe find that generative reward models exhibit surprising vulnerabilities to\nsuperficial manipulations: non-word symbols (e.g., \":\" or \".\") or reasoning\nopeners like \"Thought process:\" and \"Let's solve this problem step by step.\"\ncan often lead to false positive rewards. We demonstrate that this weakness is\nwidespread across LLMs, datasets, and prompt formats, posing a serious threat\nfor core algorithmic paradigms that rely on generative reward models, such as\nrejection sampling, preference optimization, and RLVR. To mitigate this issue,\nwe introduce a simple yet effective data augmentation strategy and train a new\ngenerative reward model with substantially improved robustness. Our findings\nhighlight the urgent need for more reliable LLM-based evaluation methods. We\nrelease our robust, general-domain reward model and its synthetic training data\nat https://huggingface.co/sarosavo/Master-RM and\nhttps://huggingface.co/datasets/sarosavo/Master-RM.",
+  "hf_url": "https://huggingface.co/papers/2507.08794",
+  "arxiv_url": "https://arxiv.org/abs/2507.08794",
+  "published_at": "2025-07-11T17:55:22.000Z",
+  "upvotes": 32,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "generative reward models",
+    "LLMs-as-judges",
+    "large language models",
+    "reinforcement learning with verifiable rewards",
+    "RLVR",
+    "binary reward",
+    "rejection sampling",
+    "preference optimization",
+    "data augmentation"
+  ],
+  "authors": [
+    "Yulai Zhao",
+    "Haolin Liu",
+    "Dian Yu",
+    "S. Y. Kung",
+    "Haitao Mi",
+    "Dong Yu"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2510.24803",
+  "title": "MASPRM: Multi-Agent System Process Reward Model",
+  "abstract": "Practical deployment of Multi-Agent Systems (MAS) demands strong test-time\nperformance, motivating methods that guide inference-time search and\nselectively spend compute to improve quality. We present the Multi-Agent System\nProcess Reward Model (MASPRM). It assigns per-action, per-agent values to\npartial inter-agent transcripts and acts as an inference-time controller.\nMASPRM is trained from multi-agent Monte Carlo Tree Search (MCTS) rollouts\nwithout requiring step-level human annotations, by propagating returns to local\ntargets. At inference, MASPRM guides step-level beam search and MCTS, focusing\ncomputation on promising branches and pruning early. On GSM8K and MATH,\nMASPRM-guided decoding with an outcome reward model (ORM) applied to the final\nanswer, improves exact match (EM) over a single straight-through MAS pass by\n+30.7 and +22.9 points, respectively. A MASPRM trained on GSM8K transfers\nzero-shot to MATH without retraining, adding 8.4 EM points at the same\nbudget. MASPRM is a plug-in value model that estimates per-agent progress and\ncomplements verifier-style decoders, enabling more reliable, compute-aware\nmulti-agent reasoning. Code: https://github.com/milad1378yz/MASPRM",
+  "hf_url": "https://huggingface.co/papers/2510.24803",
+  "arxiv_url": "https://arxiv.org/abs/2510.24803",
+  "published_at": "2025-10-28T00:48:20.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/milad1378yz/MASPRM",
+  "org": null,
+  "tags": [
+    "Multi-Agent Systems (MAS)",
+    "inference-time controller",
+    "Multi-Agent System Process Reward Model (MASPRM)",
+    "multi-agent Monte Carlo Tree Search (MCTS)",
+    "beam search",
+    "MCTS",
+    "outcome reward model (ORM)",
+    "exact match (EM)"
+  ],
+  "authors": [
+    "Milad Yazdani",
+    "Mahdi Mostajabdaveh",
+    "Zirui Zhou",
+    "Ying Xiong"
+  ]
+}

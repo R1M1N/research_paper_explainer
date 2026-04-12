@@ -1,0 +1,32 @@
+{
+  "id": "2510.07546",
+  "title": "PickStyle: Video-to-Video Style Transfer with Context-Style Adapters",
+  "abstract": "We address the task of video style transfer with diffusion models, where the\ngoal is to preserve the context of an input video while rendering it in a\ntarget style specified by a text prompt. A major challenge is the lack of\npaired video data for supervision. We propose PickStyle, a video-to-video style\ntransfer framework that augments pretrained video diffusion backbones with\nstyle adapters and benefits from paired still image data with source-style\ncorrespondences for training. PickStyle inserts low-rank adapters into the\nself-attention layers of conditioning modules, enabling efficient\nspecialization for motion-style transfer while maintaining strong alignment\nbetween video content and style. To bridge the gap between static image\nsupervision and dynamic video, we construct synthetic training clips from\npaired images by applying shared augmentations that simulate camera motion,\nensuring temporal priors are preserved. In addition, we introduce Context-Style\nClassifier-Free Guidance (CS-CFG), a novel factorization of classifier-free\nguidance into independent text (style) and video (context) directions. CS-CFG\nensures that context is preserved in generated video while the style is\neffectively transferred. Experiments across benchmarks show that our approach\nachieves temporally coherent, style-faithful, and content-preserving video\ntranslations, outperforming existing baselines both qualitatively and\nquantitatively.",
+  "hf_url": "https://huggingface.co/papers/2510.07546",
+  "arxiv_url": "https://arxiv.org/abs/2510.07546",
+  "published_at": "2025-10-08T21:02:55.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/PickfordAI/pickstyle",
+  "org": "Pickford",
+  "tags": [
+    "diffusion models",
+    "video style transfer",
+    "style adapters",
+    "self-attention layers",
+    "conditioning modules",
+    "synthetic training clips",
+    "camera motion",
+    "Context-Style Classifier-Free Guidance",
+    "CS-CFG",
+    "temporally coherent",
+    "style-faithful",
+    "content-preserving"
+  ],
+  "authors": [
+    "Soroush Mehraban",
+    "Vida Adeli",
+    "Jacob Rommann",
+    "Babak Taati",
+    "Kyryl Truskovskyi"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2509.25176",
+  "title": "SIRI: Scaling Iterative Reinforcement Learning with Interleaved\n  Compression",
+  "abstract": "We introduce SIRI, Scaling Iterative Reinforcement Learning with Interleaved\nCompression, a simple yet effective RL approach for Large Reasoning Models\n(LRMs) that enables more efficient and accurate reasoning. Existing studies\nhave observed repetitive thinking patterns in LRMs, and attempts to reduce them\noften come at the cost of performance. In this paper, we show that this\ntrade-off can be overcome through a training regime that iteratively alternates\nbetween compressing and expanding the reasoning budget, by dynamically\nadjusting the maximum rollout length during training. The compression phase\ncuts the rollout length, forcing the model to make precise and valuable\ndecisions within a limited context, which effectively reduces redundant tokens\nand increases reasoning density. The expansion phase then relaxes the length\nlimit, providing space for the model to explore and plan in long-horizon\nsettings. Remarkably, we find that after each compression-expansion cycle, the\nmodel's performance improves even as its output length decreases, steadily\npushing it closer to the Pareto frontier in the performance-efficiency\ntrade-off. Training on DeepSeek-R1-Distill-Qwen-1.5B, SIRI-low improves\nperformance on AIME24 by 43.2% while reducing token usage by 46.9% after three\niterations, and SIRI-high achieves the highest accuracy compared to all other\nmethods (Figure 1). Our findings shed light on the potential of periodically\noscillating the LRM's output truncation length during training to dynamically\nbalance exploration and efficiency in reasoning, converging towards an optimal\n\"sweet spot\" between the two. Our models are publicly available.",
+  "hf_url": "https://huggingface.co/papers/2509.25176",
+  "arxiv_url": "https://arxiv.org/abs/2509.25176",
+  "published_at": "2025-09-29T17:59:08.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": "THU-KEG",
+  "tags": [
+    "Scaling Iterative Reinforcement Learning",
+    "Interleaved Compression",
+    "Large Reasoning Models",
+    "RL",
+    "rollout length",
+    "reasoning density",
+    "DeepSeek-R1-Distill-Qwen-1.5B",
+    "AIME24",
+    "Pareto frontier",
+    "performance-efficiency trade-off"
+  ],
+  "authors": [
+    "Haoming Wen",
+    "Yushi Bai",
+    "Juanzi Li",
+    "Jie Tang"
+  ]
+}

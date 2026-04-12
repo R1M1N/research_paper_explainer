@@ -1,0 +1,30 @@
+{
+  "id": "2505.15524",
+  "title": "Evaluate Bias without Manual Test Sets: A Concept Representation\n  Perspective for LLMs",
+  "abstract": "Bias in Large Language Models (LLMs) significantly undermines their\nreliability and fairness. We focus on a common form of bias: when two reference\nconcepts in the model's concept space, such as sentiment polarities (e.g.,\n\"positive\" and \"negative\"), are asymmetrically correlated with a third, target\nconcept, such as a reviewing aspect, the model exhibits unintended bias. For\ninstance, the understanding of \"food\" should not skew toward any particular\nsentiment. Existing bias evaluation methods assess behavioral differences of\nLLMs by constructing labeled data for different social groups and measuring\nmodel responses across them, a process that requires substantial human effort\nand captures only a limited set of social concepts. To overcome these\nlimitations, we propose BiasLens, a test-set-free bias analysis framework based\non the structure of the model's vector space. BiasLens combines Concept\nActivation Vectors (CAVs) with Sparse Autoencoders (SAEs) to extract\ninterpretable concept representations, and quantifies bias by measuring the\nvariation in representational similarity between the target concept and each of\nthe reference concepts. Even without labeled data, BiasLens shows strong\nagreement with traditional bias evaluation metrics (Spearman correlation r >\n0.85). Moreover, BiasLens reveals forms of bias that are difficult to detect\nusing existing methods. For example, in simulated clinical scenarios, a\npatient's insurance status can cause the LLM to produce biased diagnostic\nassessments. Overall, BiasLens offers a scalable, interpretable, and efficient\nparadigm for bias discovery, paving the way for improving fairness and\ntransparency in LLMs.",
+  "hf_url": "https://huggingface.co/papers/2505.15524",
+  "arxiv_url": "https://arxiv.org/abs/2505.15524",
+  "published_at": "2025-05-21T13:50:23.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Concept Activation Vectors",
+    "Sparse Autoencoders",
+    "bias evaluation metrics",
+    "bias analysis framework",
+    "representational similarity",
+    "social concepts"
+  ],
+  "authors": [
+    "Lang Gao",
+    "Kaiyang Wan",
+    "Wei Liu",
+    "Chenxi Wang",
+    "Zirui Song",
+    "Zixiang Xu",
+    "Yanbo Wang",
+    "Veselin Stoyanov",
+    "Xiuying Chen"
+  ]
+}

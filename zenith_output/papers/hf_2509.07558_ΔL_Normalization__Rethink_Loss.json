@@ -1,0 +1,33 @@
+{
+  "id": "2509.07558",
+  "title": "\u0394L Normalization: Rethink Loss Aggregation in RLVR",
+  "abstract": "We propose Delta L Normalization, a simple yet effective loss aggregation\nmethod tailored to the characteristic of dynamic generation lengths in\nReinforcement Learning with Verifiable Rewards (RLVR). Recently, RLVR has\ndemonstrated strong potential in improving the reasoning capabilities of large\nlanguage models (LLMs), but a major challenge lies in the large variability of\nresponse lengths during training, which leads to high gradient variance and\nunstable optimization. Although previous methods such as GRPO, DAPO, and Dr.\nGRPO introduce different loss normalization terms to address this issue, they\neither produce biased estimates or still suffer from high gradient variance. By\nanalyzing the effect of varying lengths on policy loss both theoretically and\nempirically, we reformulate the problem as finding a minimum-variance unbiased\nestimator. Our proposed Delta L Normalization not only provides an unbiased\nestimate of the true policy loss but also minimizes gradient variance in\ntheory. Extensive experiments show that it consistently achieves superior\nresults across different model sizes, maximum lengths, and tasks. Our code will\nbe made public at https://github.com/zerolllin/Delta-L-Normalization.",
+  "hf_url": "https://huggingface.co/papers/2509.07558",
+  "arxiv_url": "https://arxiv.org/abs/2509.07558",
+  "published_at": "2025-09-09T09:52:34.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/zerolllin/Delta-L-Normalization",
+  "org": null,
+  "tags": [
+    "\u0394L Normalization",
+    "loss aggregation",
+    "dynamic generation lengths",
+    "Reinforcement Learning with Verifiable Rewards",
+    "RLVR",
+    "large language models",
+    "LLMs",
+    "gradient variance",
+    "policy loss",
+    "unbiased estimate",
+    "GRPO",
+    "DAPO",
+    "Dr. GRPO"
+  ],
+  "authors": [
+    "Zhiyuan He",
+    "Xufang Luo",
+    "Yike Zhang",
+    "Yuqing Yang",
+    "Lili Qiu"
+  ]
+}

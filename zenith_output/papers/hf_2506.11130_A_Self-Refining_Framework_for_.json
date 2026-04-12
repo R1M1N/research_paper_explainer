@@ -1,0 +1,33 @@
+{
+  "id": "2506.11130",
+  "title": "A Self-Refining Framework for Enhancing ASR Using TTS-Synthesized Data",
+  "abstract": "We propose a self-refining framework that enhances ASR performance with only\nunlabeled datasets. The process starts with an existing ASR model generating\npseudo-labels on unannotated speech, which are then used to train a\nhigh-fidelity text-to-speech (TTS) system. Then, synthesized speech text pairs\nare bootstrapped into the original ASR system, completing the closed-loop\nself-improvement cycle. We demonstrated the effectiveness of the framework on\nTaiwanese Mandarin speech. Leveraging 6,000 hours of unlabeled speech, a\nmoderate amount of text data, and synthetic content from the AI models, we\nadapt Whisper-large-v2 into a specialized model, Twister. Twister reduces error\nrates by up to 20% on Mandarin and 50% on Mandarin-English code-switching\nbenchmarks compared to Whisper. Results highlight the framework as a compelling\nalternative to pseudo-labeling self-distillation approaches and provides a\npractical pathway for improving ASR performance in low-resource or\ndomain-specific settings.",
+  "hf_url": "https://huggingface.co/papers/2506.11130",
+  "arxiv_url": "https://arxiv.org/abs/2506.11130",
+  "published_at": "2025-06-10T17:30:32.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "self-refining framework",
+    "ASR",
+    "pseudo-labels",
+    "TTS",
+    "synthesized speech",
+    "Whisper-large-v2",
+    "Twister",
+    "error rates",
+    "Mandarin",
+    "Mandarin-English code-switching"
+  ],
+  "authors": [
+    "Cheng Kang Chou",
+    "Chan-Jan Hsu",
+    "Ho-Lam Chung",
+    "Liang-Hsuan Tseng",
+    "Hsi-Chun Cheng",
+    "Yu-Kuan Fu",
+    "Kuan Po Huang",
+    "Hung-Yi Lee"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2503.06749",
+  "title": "Vision-R1: Incentivizing Reasoning Capability in Multimodal Large\n  Language Models",
+  "abstract": "DeepSeek-R1-Zero has successfully demonstrated the emergence of reasoning\ncapabilities in LLMs purely through Reinforcement Learning (RL). Inspired by\nthis breakthrough, we explore how RL can be utilized to enhance the reasoning\ncapability of MLLMs. However, direct training with RL struggles to activate\ncomplex reasoning capabilities such as questioning and reflection in MLLMs, due\nto the absence of substantial high-quality multimodal reasoning data. To\naddress this issue, we propose the reasoning MLLM, Vision-R1, to improve\nmultimodal reasoning capability. Specifically, we first construct a\nhigh-quality multimodal CoT dataset without human annotations by leveraging an\nexisting MLLM and DeepSeek-R1 through modality bridging and data filtering to\nobtain a 200K multimodal CoT dataset, Vision-R1-cold dataset. It serves as\ncold-start initialization data for Vision-R1. To mitigate the optimization\nchallenges caused by overthinking after cold start, we propose Progressive\nThinking Suppression Training (PTST) strategy and employ Group Relative Policy\nOptimization (GRPO) with the hard formatting result reward function to\ngradually refine the model's ability to learn correct and complex reasoning\nprocesses on a 10K multimodal math dataset. Comprehensive experiments show our\nmodel achieves an average improvement of sim6% across various multimodal\nmath reasoning benchmarks. Vision-R1-7B achieves a 73.5% accuracy on the widely\nused MathVista benchmark, which is only 0.4% lower than the leading reasoning\nmodel, OpenAI O1. The datasets and code will be released in:\nhttps://github.com/Osilly/Vision-R1 .",
+  "hf_url": "https://huggingface.co/papers/2503.06749",
+  "arxiv_url": "https://arxiv.org/abs/2503.06749",
+  "published_at": "2025-03-09T20:06:45.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/Osilly/Vision-R1",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "RL",
+    "MLLMs",
+    "multimodal reasoning",
+    "Vision-R1",
+    "CoT dataset",
+    "modality bridging",
+    "data filtering",
+    "Vision-R1-cold dataset",
+    "Progressive Thinking Suppression Training (PTST)",
+    "Group Relative Policy Optimization (GRPO)",
+    "hard formatting result reward function",
+    "MathVista benchmark"
+  ],
+  "authors": [
+    "Wenxuan Huang",
+    "Bohan Jia",
+    "Zijie Zhai",
+    "Shaosheng Cao",
+    "Zheyu Ye",
+    "Fei Zhao",
+    "Yao Hu",
+    "Shaohui Lin"
+  ]
+}

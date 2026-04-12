@@ -1,0 +1,29 @@
+{
+  "id": "2502.02095",
+  "title": "LongDPO: Unlock Better Long-form Generation Abilities for LLMs via\n  Critique-augmented Stepwise Information",
+  "abstract": "Long-form generation is crucial for academic writing papers and repo-level\ncode generation. Despite this, current models, including GPT-4o, still exhibit\nunsatisfactory performance. Existing methods that utilize preference learning\nwith outcome supervision often fail to provide detailed feedback for extended\ncontexts. This shortcoming can lead to content that does not fully satisfy\nquery requirements, resulting in issues like length deviations, and diminished\nquality. In this paper, we propose enhancing long-form generation by\nincorporating process supervision. We employ Monte Carlo Tree Search to gather\nstepwise preference pairs, utilizing a global memory pool to maintain\nconsistency. To address the issue of suboptimal candidate selection, we\nintegrate external critiques to refine and improve the quality of the\npreference pairs. Finally, we apply step-level DPO using the collected stepwise\npreference pairs. Experimental results show that our method improves length and\nquality on long-form generation benchmarks, with almost lossless performance on\ngeneral benchmarks across various model backbones.",
+  "hf_url": "https://huggingface.co/papers/2502.02095",
+  "arxiv_url": "https://arxiv.org/abs/2502.02095",
+  "published_at": "2025-02-04T08:25:17.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/pingbowen23/longdpo",
+  "org": null,
+  "tags": [
+    "Monte Carlo Tree Search",
+    "global memory pool",
+    "stepwise preference pairs",
+    "external critiques",
+    "step-level DPO",
+    "long-form generation",
+    "length deviation",
+    "quality improvement"
+  ],
+  "authors": [
+    "Bowen Ping",
+    "Jiali Zeng",
+    "Fandong Meng",
+    "Shuo Wang",
+    "Jie Zhou",
+    "Shanghang Zhang"
+  ]
+}

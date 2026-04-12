@@ -1,0 +1,30 @@
+{
+  "id": "2510.07723",
+  "title": "SyncHuman: Synchronizing 2D and 3D Generative Models for Single-view\n  Human Reconstruction",
+  "abstract": "Photorealistic 3D full-body human reconstruction from a single image is a\ncritical yet challenging task for applications in films and video games due to\ninherent ambiguities and severe self-occlusions. While recent approaches\nleverage SMPL estimation and SMPL-conditioned image generative models to\nhallucinate novel views, they suffer from inaccurate 3D priors estimated from\nSMPL meshes and have difficulty in handling difficult human poses and\nreconstructing fine details. In this paper, we propose SyncHuman, a novel\nframework that combines 2D multiview generative model and 3D native generative\nmodel for the first time, enabling high-quality clothed human mesh\nreconstruction from single-view images even under challenging human poses.\nMultiview generative model excels at capturing fine 2D details but struggles\nwith structural consistency, whereas 3D native generative model generates\ncoarse yet structurally consistent 3D shapes. By integrating the complementary\nstrengths of these two approaches, we develop a more effective generation\nframework. Specifically, we first jointly fine-tune the multiview generative\nmodel and the 3D native generative model with proposed pixel-aligned 2D-3D\nsynchronization attention to produce geometrically aligned 3D shapes and 2D\nmultiview images. To further improve details, we introduce a feature injection\nmechanism that lifts fine details from 2D multiview images onto the aligned 3D\nshapes, enabling accurate and high-fidelity reconstruction. Extensive\nexperiments demonstrate that SyncHuman achieves robust and photo-realistic 3D\nhuman reconstruction, even for images with challenging poses. Our method\noutperforms baseline methods in geometric accuracy and visual fidelity,\ndemonstrating a promising direction for future 3D generation models.",
+  "hf_url": "https://huggingface.co/papers/2510.07723",
+  "arxiv_url": "https://arxiv.org/abs/2510.07723",
+  "published_at": "2025-10-09T03:01:10.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/IGL-HKUST/SyncHuman",
+  "org": null,
+  "tags": [
+    "SMPL estimation",
+    "SMPL-conditioned image generative models",
+    "2D multiview generative model",
+    "3D native generative model",
+    "pixel-aligned 2D-3D synchronization attention",
+    "feature injection mechanism"
+  ],
+  "authors": [
+    "Wenyue Chen",
+    "Peng Li",
+    "Wangguandong Zheng",
+    "Chengfeng Zhao",
+    "Mengfei Li",
+    "Yaolong Zhu",
+    "Zhiyang Dou",
+    "Ronggang Wang",
+    "Yuan Liu"
+  ]
+}

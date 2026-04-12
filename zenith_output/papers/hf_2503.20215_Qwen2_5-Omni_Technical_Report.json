@@ -1,0 +1,38 @@
+{
+  "id": "2503.20215",
+  "title": "Qwen2.5-Omni Technical Report",
+  "abstract": "In this report, we present Qwen2.5-Omni, an end-to-end multimodal model\ndesigned to perceive diverse modalities, including text, images, audio, and\nvideo, while simultaneously generating text and natural speech responses in a\nstreaming manner. To enable the streaming of multimodal information inputs,\nboth audio and visual encoders utilize a block-wise processing approach. To\nsynchronize the timestamps of video inputs with audio, we organize the audio\nand video sequentially in an interleaved manner and propose a novel position\nembedding approach, named TMRoPE(Time-aligned Multimodal RoPE). To concurrently\ngenerate text and speech while avoiding interference between the two\nmodalities, we propose Thinker-Talker architecture. In this framework,\nThinker functions as a large language model tasked with text generation, while\nTalker is a dual-track autoregressive model that directly utilizes the hidden\nrepresentations from the Thinker to produce audio tokens as output. Both the\nThinker and Talker models are designed to be trained and inferred in an\nend-to-end manner. For decoding audio tokens in a streaming manner, we\nintroduce a sliding-window DiT that restricts the receptive field, aiming to\nreduce the initial package delay. Qwen2.5-Omni is comparable with the similarly\nsized Qwen2.5-VL and outperforms Qwen2-Audio. Furthermore, Qwen2.5-Omni\nachieves state-of-the-art performance on multimodal benchmarks like Omni-Bench.\nNotably, Qwen2.5-Omni's performance in end-to-end speech instruction following\nis comparable to its capabilities with text inputs, as evidenced by benchmarks\nsuch as MMLU and GSM8K. As for speech generation, Qwen2.5-Omni's streaming\nTalker outperforms most existing streaming and non-streaming alternatives in\nrobustness and naturalness.",
+  "hf_url": "https://huggingface.co/papers/2503.20215",
+  "arxiv_url": "https://arxiv.org/abs/2503.20215",
+  "published_at": "2025-03-26T04:17:55.000Z",
+  "upvotes": 170,
+  "github_url": "https://github.com/QwenLM/Qwen2.5-Omni",
+  "org": null,
+  "tags": [
+    "block-wise processing",
+    "TMRoPE (Time-aligned Multimodal RoPE)",
+    "Thinker-Talker architecture",
+    "dual-track autoregressive model",
+    "sliding-window DiT",
+    "Omni-Bench",
+    "MMLU",
+    "GSM8K",
+    "speech instruction following"
+  ],
+  "authors": [
+    "Jin Xu",
+    "Zhifang Guo",
+    "Jinzheng He",
+    "Hangrui Hu",
+    "Ting He",
+    "Shuai Bai",
+    "Keqin Chen",
+    "Jialin Wang",
+    "Yang Fan",
+    "Kai Dang",
+    "Bin Zhang",
+    "Xiong Wang",
+    "Yunfei Chu",
+    "Junyang Lin"
+  ]
+}

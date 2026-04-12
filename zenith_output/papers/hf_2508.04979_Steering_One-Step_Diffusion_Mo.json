@@ -1,0 +1,31 @@
+{
+  "id": "2508.04979",
+  "title": "Steering One-Step Diffusion Model with Fidelity-Rich Decoder for Fast\n  Image Compression",
+  "abstract": "Diffusion-based image compression has demonstrated impressive perceptual\nperformance. However, it suffers from two critical drawbacks: (1) excessive\ndecoding latency due to multi-step sampling, and (2) poor fidelity resulting\nfrom over-reliance on generative priors. To address these issues, we propose\nSODEC, a novel single-step diffusion image compression model. We argue that in\nimage compression, a sufficiently informative latent renders multi-step\nrefinement unnecessary. Based on this insight, we leverage a pre-trained\nVAE-based model to produce latents with rich information, and replace the\niterative denoising process with a single-step decoding. Meanwhile, to improve\nfidelity, we introduce the fidelity guidance module, encouraging output that is\nfaithful to the original image. Furthermore, we design the rate annealing\ntraining strategy to enable effective training under extremely low bitrates.\nExtensive experiments show that SODEC significantly outperforms existing\nmethods, achieving superior rate-distortion-perception performance. Moreover,\ncompared to previous diffusion-based compression models, SODEC improves\ndecoding speed by more than 20times. Code is released at:\nhttps://github.com/zhengchen1999/SODEC.",
+  "hf_url": "https://huggingface.co/papers/2508.04979",
+  "arxiv_url": "https://arxiv.org/abs/2508.04979",
+  "published_at": "2025-08-07T02:24:03.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/zhengchen1999/SODEC",
+  "org": null,
+  "tags": [
+    "diffusion-based image compression",
+    "decoding latency",
+    "generative priors",
+    "single-step diffusion",
+    "VAE-based model",
+    "iterative denoising",
+    "single-step decoding",
+    "fidelity guidance module",
+    "rate annealing",
+    "rate-distortion-perception performance"
+  ],
+  "authors": [
+    "Zheng Chen",
+    "Mingde Zhou",
+    "Jinpei Guo",
+    "Jiale Yuan",
+    "Yifei Ji",
+    "Yulun Zhang"
+  ]
+}

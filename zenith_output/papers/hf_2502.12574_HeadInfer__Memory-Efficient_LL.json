@@ -1,0 +1,36 @@
+{
+  "id": "2502.12574",
+  "title": "HeadInfer: Memory-Efficient LLM Inference by Head-wise Offloading",
+  "abstract": "Transformer-based large language models (LLMs) demonstrate impressive\nperformance in long context generation. Extending the context length has\ndisproportionately shifted the memory footprint of LLMs during inference to the\nkey-value cache (KV cache). In this paper, we propose HEADINFER, which offloads\nthe KV cache to CPU RAM while avoiding the need to fully store the KV cache for\nany transformer layer on the GPU. HEADINFER employs a fine-grained, head-wise\noffloading strategy, maintaining only selective attention heads KV cache on the\nGPU while computing attention output dynamically. Through roofline analysis, we\ndemonstrate that HEADINFER maintains computational efficiency while\nsignificantly reducing memory footprint. We evaluate HEADINFER on the\nLlama-3-8B model with a 1-million-token sequence, reducing the GPU memory\nfootprint of the KV cache from 128 GB to 1 GB and the total GPU memory usage\nfrom 207 GB to 17 GB, achieving a 92% reduction compared to BF16 baseline\ninference. Notably, HEADINFER enables 4-million-token inference with an 8B\nmodel on a single consumer GPU with 24GB memory (e.g., NVIDIA RTX 4090) without\napproximation methods.",
+  "hf_url": "https://huggingface.co/papers/2502.12574",
+  "arxiv_url": "https://arxiv.org/abs/2502.12574",
+  "published_at": "2025-02-18T06:26:05.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/wdlctc/headinfer",
+  "org": null,
+  "tags": [
+    "Transformer-based large language models",
+    "long context generation",
+    "key-value cache",
+    "KV cache",
+    "HEADINFER",
+    "fine-grained",
+    "head-wise offloading strategy",
+    "roofline analysis",
+    "computational efficiency",
+    "Llama-3-8B model",
+    "NVIDIA RTX 4090"
+  ],
+  "authors": [
+    "Cheng Luo",
+    "Zefan Cai",
+    "Hanshi Sun",
+    "Jinqi Xiao",
+    "Bo Yuan",
+    "Wen Xiao",
+    "Junjie Hu",
+    "Jiawei Zhao",
+    "Beidi Chen",
+    "Anima Anandkumar"
+  ]
+}

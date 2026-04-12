@@ -1,0 +1,28 @@
+{
+  "id": "2601.21590",
+  "title": "Scalable Power Sampling: Unlocking Efficient, Training-Free Reasoning for LLMs via Distribution Sharpening",
+  "abstract": "Reinforcement learning (RL) post-training is a dominant approach for improving the reasoning performance of large language models (LLMs), yet growing evidence suggests that its gains arise primarily from distribution sharpening rather than the acquisition of new capabilities. Recent work has shown that sampling from the power distribution of LLMs using Markov chain Monte Carlo (MCMC) can recover performance comparable to RL post-training without relying on external rewards; however, the high computational cost of MCMC makes such approaches impractical for widespread adoption. In this work, we propose a theoretically grounded alternative that eliminates the need for iterative MCMC. We derive a novel formulation showing that the global power distribution can be approximated by a token-level scaled low-temperature one, where the scaling factor captures future trajectory quality. Leveraging this insight, we introduce a training-free and verifier-free algorithm that sharpens the base model's generative distribution autoregressively. Empirically, we evaluate our method on math, QA, and code tasks across four LLMs, and show that our method matches or surpasses one-shot GRPO without relying on any external rewards, while reducing inference latency by over 10x compared to MCMC-based sampling.",
+  "hf_url": "https://huggingface.co/papers/2601.21590",
+  "arxiv_url": "https://arxiv.org/abs/2601.21590",
+  "published_at": "2026-01-29T12:01:53.000Z",
+  "upvotes": 13,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "distribution sharpening",
+    "Markov chain Monte Carlo",
+    "power distribution",
+    "low-temperature sampling",
+    "autoregressive generation",
+    "GRPO",
+    "inference latency"
+  ],
+  "authors": [
+    "Xiaotong Ji",
+    "Rasul Tutunov",
+    "Matthieu Zimmer",
+    "Haitham Bou Ammar"
+  ]
+}

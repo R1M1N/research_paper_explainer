@@ -1,0 +1,30 @@
+{
+  "id": "2505.02370",
+  "title": "SuperEdit: Rectifying and Facilitating Supervision for Instruction-Based\n  Image Editing",
+  "abstract": "Due to the challenges of manually collecting accurate editing data, existing\ndatasets are typically constructed using various automated methods, leading to\nnoisy supervision signals caused by the mismatch between editing instructions\nand original-edited image pairs. Recent efforts attempt to improve editing\nmodels through generating higher-quality edited images, pre-training on\nrecognition tasks, or introducing vision-language models (VLMs) but fail to\nresolve this fundamental issue. In this paper, we offer a novel solution by\nconstructing more effective editing instructions for given image pairs. This\nincludes rectifying the editing instructions to better align with the\noriginal-edited image pairs and using contrastive editing instructions to\nfurther enhance their effectiveness. Specifically, we find that editing models\nexhibit specific generation attributes at different inference steps,\nindependent of the text. Based on these prior attributes, we define a unified\nguide for VLMs to rectify editing instructions. However, there are some\nchallenging editing scenarios that cannot be resolved solely with rectified\ninstructions. To this end, we further construct contrastive supervision signals\nwith positive and negative instructions and introduce them into the model\ntraining using triplet loss, thereby further facilitating supervision\neffectiveness. Our method does not require the VLM modules or pre-training\ntasks used in previous work, offering a more direct and efficient way to\nprovide better supervision signals, and providing a novel, simple, and\neffective solution for instruction-based image editing. Results on multiple\nbenchmarks demonstrate that our method significantly outperforms existing\napproaches. Compared with previous SOTA SmartEdit, we achieve 9.19%\nimprovements on the Real-Edit benchmark with 30x less training data and 13x\nsmaller model size.",
+  "hf_url": "https://huggingface.co/papers/2505.02370",
+  "arxiv_url": "https://arxiv.org/abs/2505.02370",
+  "published_at": "2025-05-05T05:19:40.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/bytedance/SuperEdit",
+  "org": null,
+  "tags": [
+    "contrastive supervision signals",
+    "triplet loss",
+    "unified guide",
+    "vision-language models (VLMs)",
+    "instruction-based image editing",
+    "editing instructions",
+    "rectification",
+    "inference steps"
+  ],
+  "authors": [
+    "Ming Li",
+    "Xin Gu",
+    "Fan Chen",
+    "Xiaoying Xing",
+    "Longyin Wen",
+    "Chen Chen",
+    "Sijie Zhu"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2505.18078",
+  "title": "DanceTogether! Identity-Preserving Multi-Person Interactive Video\n  Generation",
+  "abstract": "Controllable video generation (CVG) has advanced rapidly, yet current systems\nfalter when more than one actor must move, interact, and exchange positions\nunder noisy control signals. We address this gap with DanceTogether, the first\nend-to-end diffusion framework that turns a single reference image plus\nindependent pose-mask streams into long, photorealistic videos while strictly\npreserving every identity. A novel MaskPoseAdapter binds \"who\" and \"how\" at\nevery denoising step by fusing robust tracking masks with semantically rich-but\nnoisy-pose heat-maps, eliminating the identity drift and appearance bleeding\nthat plague frame-wise pipelines. To train and evaluate at scale, we introduce\n(i) PairFS-4K, 26 hours of dual-skater footage with 7,000+ distinct IDs, (ii)\nHumanRob-300, a one-hour humanoid-robot interaction set for rapid cross-domain\ntransfer, and (iii) TogetherVideoBench, a three-track benchmark centered on the\nDanceTogEval-100 test suite covering dance, boxing, wrestling, yoga, and figure\nskating. On TogetherVideoBench, DanceTogether outperforms the prior arts by a\nsignificant margin. Moreover, we show that a one-hour fine-tune yields\nconvincing human-robot videos, underscoring broad generalization to embodied-AI\nand HRI tasks. Extensive ablations confirm that persistent identity-action\nbinding is critical to these gains. Together, our model, datasets, and\nbenchmark lift CVG from single-subject choreography to compositionally\ncontrollable, multi-actor interaction, opening new avenues for digital\nproduction, simulation, and embodied intelligence. Our video demos and code are\navailable at https://DanceTog.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2505.18078",
+  "arxiv_url": "https://arxiv.org/abs/2505.18078",
+  "published_at": "2025-05-23T16:37:14.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/yisuanwang/DanceTog",
+  "org": null,
+  "tags": [
+    "diffusion framework",
+    "MaskPoseAdapter",
+    "denoising",
+    "identity drift",
+    "appearance bleeding",
+    "PairFS-4K",
+    "HumanRob-300",
+    "TogetherVideoBench",
+    "DanceTogEval-100",
+    "embodied-AI",
+    "HRI tasks",
+    "persistent identity-action binding"
+  ],
+  "authors": [
+    "Junhao Chen",
+    "Mingjin Chen",
+    "Jianjin Xu",
+    "Xiang Li",
+    "Junting Dong",
+    "Mingze Sun",
+    "Puhua Jiang",
+    "Hongxiang Li",
+    "Yuhang Yang",
+    "Hao Zhao",
+    "Xiaoxiao Long",
+    "Ruqi Huang"
+  ]
+}

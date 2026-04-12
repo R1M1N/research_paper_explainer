@@ -1,0 +1,28 @@
+{
+  "id": "2507.07867",
+  "title": "Re-Bottleneck: Latent Re-Structuring for Neural Audio Autoencoders",
+  "abstract": "Neural audio codecs and autoencoders have emerged as versatile models for\naudio compression, transmission, feature-extraction, and latent-space\ngeneration. However, a key limitation is that most are trained to maximize\nreconstruction fidelity, often neglecting the specific latent structure\nnecessary for optimal performance in diverse downstream applications. We\npropose a simple, post-hoc framework to address this by modifying the\nbottleneck of a pre-trained autoencoder. Our method introduces a\n\"Re-Bottleneck\", an inner bottleneck trained exclusively through latent space\nlosses to instill user-defined structure. We demonstrate the framework's\neffectiveness in three experiments. First, we enforce an ordering on latent\nchannels without sacrificing reconstruction quality. Second, we align latents\nwith semantic embeddings, analyzing the impact on downstream diffusion\nmodeling. Third, we introduce equivariance, ensuring that a filtering operation\non the input waveform directly corresponds to a specific transformation in the\nlatent space. Ultimately, our Re-Bottleneck framework offers a flexible and\nefficient way to tailor representations of neural audio models, enabling them\nto seamlessly meet the varied demands of different applications with minimal\nadditional training.",
+  "hf_url": "https://huggingface.co/papers/2507.07867",
+  "arxiv_url": "https://arxiv.org/abs/2507.07867",
+  "published_at": "2025-07-10T15:47:43.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/dbralios/rebottleneck",
+  "org": null,
+  "tags": [
+    "neural audio codecs",
+    "autoencoders",
+    "latent space",
+    "Re-Bottleneck",
+    "latent space losses",
+    "latent channels",
+    "semantic embeddings",
+    "diffusion modeling",
+    "equivariance",
+    "latent space transformation"
+  ],
+  "authors": [
+    "Dimitrios Bralios",
+    "Jonah Casebeer",
+    "Paris Smaragdis"
+  ]
+}

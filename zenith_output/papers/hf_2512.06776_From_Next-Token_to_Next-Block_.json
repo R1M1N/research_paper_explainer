@@ -1,0 +1,40 @@
+{
+  "id": "2512.06776",
+  "title": "From Next-Token to Next-Block: A Principled Adaptation Path for Diffusion LLMs",
+  "abstract": "Large language models (LLMs) excel at generation but dominant autoregressive (AR) decoding is inherently sequential, creating a throughput bottleneck. Diffusion Language Models (DLMs)--especially block-wise variants--enable parallel generation and intra-block bidirectional reasoning, yet training large DLMs from scratch is costly and wastes the knowledge in mature AR checkpoints. Prior \"adaptation\" attempts either modify logits or randomly grow attention masks to full-sequence diffusion, or simply transplant AR weights into a block-diffusion recipe, leaving a fundamental mismatch between AR causality and block-wise bidirectionality unaddressed. We reframe adaptation as a intra-paradigm path from AR to Block-Diffusion by viewing AR as Block-Diffusion with blocksize=1. Concretely, we design the pathway of adaptation as follows: we use a context-causal attention mask (causal in context, bidirectional only within the active block), an efficient parallel adaptation procedure, an auxiliary AR loss to maximize data utilization and retain pretrained knowledge, and gradual increment of the generation block size. The recipe integrates cleanly with masked block-diffusion and maintains train-inference consistency. Built on these components, NBDiff-7B (Base and Instruct) could inherit the long-context modeling and reasoning capabilities, and achieve state-of-the-art performance among the 7B-class DLMs, delivering strong gains on general-knowledge, math, and code benchmarks over strong baselines. These results demonstrate that principled AR-to-block-diffusion adaptation is an effective and compute-efficient alternative to training DLMs from scratch. Codes: https://github.com/YuchuanTian/NBDiff.",
+  "hf_url": "https://huggingface.co/papers/2512.06776",
+  "arxiv_url": "https://arxiv.org/abs/2512.06776",
+  "published_at": "2025-12-07T10:28:21.000Z",
+  "upvotes": 26,
+  "github_url": null,
+  "org": "PekingUniversity",
+  "tags": [
+    "Large language models",
+    "autoregressive decoding",
+    "diffusion language models",
+    "block-wise variants",
+    "parallel generation",
+    "intra-block bidirectional reasoning",
+    "context-causal attention mask",
+    "parallel adaptation procedure",
+    "auxiliary AR loss",
+    "masked block-diffusion",
+    "train-inference consistency",
+    "NBDiff-7B"
+  ],
+  "authors": [
+    "Yuchuan Tian",
+    "Yuchen Liang",
+    "Jiacheng Sun",
+    "Shuo Zhang",
+    "Guangwen Yang",
+    "Yingte Shu",
+    "Sibo Fang",
+    "Tianyu Guo",
+    "Kai Han",
+    "Chao Xu",
+    "Hanting Chen",
+    "Xinghao Chen",
+    "Yunhe Wang"
+  ]
+}

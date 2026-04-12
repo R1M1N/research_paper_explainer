@@ -1,0 +1,33 @@
+{
+  "id": "2506.09033",
+  "title": "Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via\n  Reinforcement Learning",
+  "abstract": "The rapid emergence of diverse large language models (LLMs) has spurred the\ndevelopment of LLM routers that assign user queries to the most suitable model.\nHowever, existing LLM routers typically perform a single-round, one-to-one\nmapping (i.e., assigning each query to a single model in isolation),\nwhich limits their capability to tackle complex tasks that demand the\ncomplementary strengths of multiple LLMs. In this paper, we present\nRouter-R1, a reinforcement learning (RL)-based framework that\nformulates multi-LLM routing and aggregation as a sequential decision process.\nRouter-R1 instantiates the router itself as a capable LLM, leveraging its\nreasoning ability to interleave \"think\" actions (internal deliberation) with\n\"route\" actions (dynamic model invocation), and integrates each response into\nits evolving context. To guide learning, we employ a lightweight rule-based\nreward comprising format rewards, final outcome rewards, and a novel cost\nreward for performance and cost trade-off optimization, opening a pathway\ntoward optimizing performance-cost tradeoffs via RL. Router-R1 also conditions\nonly on simple model descriptors such as pricing, latency, and example\nperformance, enabling strong generalization to unseen model selection.\nExperiments on seven general and multi-hop QA benchmarks show that Router-R1\noutperforms over several strong baselines, achieving superior performance while\nmaintaining robust generalization and cost management.Code is available at\nhttps://github.com/ulab-uiuc/Router-R1.",
+  "hf_url": "https://huggingface.co/papers/2506.09033",
+  "arxiv_url": "https://arxiv.org/abs/2506.09033",
+  "published_at": "2025-06-10T17:56:45.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/ulab-uiuc/Router-R1",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "reinforcement learning",
+    "multi-LLM routing",
+    "aggregation",
+    "sequential decision process",
+    "think actions",
+    "route actions",
+    "context integration",
+    "reward shaping",
+    "format rewards",
+    "final outcome rewards",
+    "cost reward",
+    "performance optimization",
+    "cost management",
+    "generalization"
+  ],
+  "authors": [
+    "Haozhen Zhang",
+    "Tao Feng",
+    "Jiaxuan You"
+  ]
+}

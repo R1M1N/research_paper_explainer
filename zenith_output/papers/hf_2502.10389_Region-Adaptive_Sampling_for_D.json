@@ -1,0 +1,35 @@
+{
+  "id": "2502.10389",
+  "title": "Region-Adaptive Sampling for Diffusion Transformers",
+  "abstract": "Diffusion models (DMs) have become the leading choice for generative tasks\nacross diverse domains. However, their reliance on multiple sequential forward\npasses significantly limits real-time performance. Previous acceleration\nmethods have primarily focused on reducing the number of sampling steps or\nreusing intermediate results, failing to leverage variations across spatial\nregions within the image due to the constraints of convolutional U-Net\nstructures. By harnessing the flexibility of Diffusion Transformers (DiTs) in\nhandling variable number of tokens, we introduce RAS, a novel, training-free\nsampling strategy that dynamically assigns different sampling ratios to regions\nwithin an image based on the focus of the DiT model. Our key observation is\nthat during each sampling step, the model concentrates on semantically\nmeaningful regions, and these areas of focus exhibit strong continuity across\nconsecutive steps. Leveraging this insight, RAS updates only the regions\ncurrently in focus, while other regions are updated using cached noise from the\nprevious step. The model's focus is determined based on the output from the\npreceding step, capitalizing on the temporal consistency we observed. We\nevaluate RAS on Stable Diffusion 3 and Lumina-Next-T2I, achieving speedups up\nto 2.36x and 2.51x, respectively, with minimal degradation in generation\nquality. Additionally, a user study reveals that RAS delivers comparable\nqualities under human evaluation while achieving a 1.6x speedup. Our approach\nmakes a significant step towards more efficient diffusion transformers,\nenhancing their potential for real-time applications.",
+  "hf_url": "https://huggingface.co/papers/2502.10389",
+  "arxiv_url": "https://arxiv.org/abs/2502.10389",
+  "published_at": "2025-02-14T18:59:36.000Z",
+  "upvotes": 53,
+  "github_url": "https://github.com/microsoft/RAS",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "sampling strategy",
+    "Diffusion Transformers (DiTs)",
+    "tokens",
+    "sampling ratios",
+    "spatial regions",
+    "U-Net structures",
+    "consecutive steps",
+    "temporal consistency",
+    "Stable Diffusion 3",
+    "Lumina-Next-T2I",
+    "generation quality",
+    "user study"
+  ],
+  "authors": [
+    "Ziming Liu",
+    "Yifan Yang",
+    "Chengruidong Zhang",
+    "Yiqi Zhang",
+    "Lili Qiu",
+    "Yang You",
+    "Yuqing Yang"
+  ]
+}

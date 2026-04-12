@@ -1,0 +1,33 @@
+{
+  "id": "2501.16937",
+  "title": "TAID: Temporally Adaptive Interpolated Distillation for Efficient\n  Knowledge Transfer in Language Models",
+  "abstract": "Causal language models have demonstrated remarkable capabilities, but their\nsize poses significant challenges for deployment in resource-constrained\nenvironments. Knowledge distillation, a widely-used technique for transferring\nknowledge from a large teacher model to a small student model, presents a\npromising approach for model compression. A significant remaining issue lies in\nthe major differences between teacher and student models, namely the\nsubstantial capacity gap, mode averaging, and mode collapse, which pose\nbarriers during distillation. To address these issues, we introduce\nTemporally Adaptive Interpolated Distillation (TAID), a novel\nknowledge distillation approach that dynamically interpolates student and\nteacher distributions through an adaptive intermediate distribution, gradually\nshifting from the student's initial distribution towards the teacher's\ndistribution. We provide a theoretical analysis demonstrating TAID's ability to\nprevent mode collapse and empirically show its effectiveness in addressing the\ncapacity gap while balancing mode averaging and mode collapse. Our\ncomprehensive experiments demonstrate TAID's superior performance across\nvarious model sizes and architectures in both instruction tuning and\npre-training scenarios. Furthermore, we showcase TAID's practical impact by\ndeveloping two state-of-the-art compact foundation models:\nTAID-LLM-1.5B for language tasks and TAID-VLM-2B for\nvision-language tasks. These results demonstrate TAID's effectiveness in\ncreating high-performing and efficient models, advancing the development of\nmore accessible AI technologies.",
+  "hf_url": "https://huggingface.co/papers/2501.16937",
+  "arxiv_url": "https://arxiv.org/abs/2501.16937",
+  "published_at": "2025-01-28T13:31:18.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/SakanaAI/TAID",
+  "org": null,
+  "tags": [
+    "causal language models",
+    "knowledge distillation",
+    "teacher model",
+    "student model",
+    "capacity gap",
+    "mode averaging",
+    "mode collapse",
+    "Temporally Adaptive Interpolated Distillation (TAID)",
+    "adaptive intermediate distribution",
+    "instruction tuning",
+    "pre-training",
+    "TAID-LLM-1.5B",
+    "TAID-VLM-2B"
+  ],
+  "authors": [
+    "Makoto Shing",
+    "Kou Misaki",
+    "Han Bao",
+    "Sho Yokoi",
+    "Takuya Akiba"
+  ]
+}

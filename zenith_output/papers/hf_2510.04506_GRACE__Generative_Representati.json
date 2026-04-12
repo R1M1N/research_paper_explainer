@@ -1,0 +1,37 @@
+{
+  "id": "2510.04506",
+  "title": "GRACE: Generative Representation Learning via Contrastive Policy\n  Optimization",
+  "abstract": "Prevailing methods for training Large Language Models (LLMs) as text encoders\nrely on contrastive losses that treat the model as a black box function,\ndiscarding its generative and reasoning capabilities in favor of static\nembeddings. We introduce GRACE (Generative Representation Learning via\nContrastive Policy Optimization), a novel framework that reimagines contrastive\nsignals not as losses to be minimized, but as rewards that guide a generative\npolicy. In GRACE, the LLM acts as a policy that produces explicit,\nhuman-interpretable rationales--structured natural language explanations of its\nsemantic understanding. These rationales are then encoded into high-quality\nembeddings via mean pooling. Using policy gradient optimization, we train the\nmodel with a multi-component reward function that maximizes similarity between\nquery positive pairs and minimizes similarity with negatives. This transforms\nthe LLM from an opaque encoder into an interpretable agent whose reasoning\nprocess is transparent and inspectable. On MTEB benchmark, GRACE yields broad\ncross category gains: averaged over four backbones, the supervised setting\nimproves overall score by 11.5% over base models, and the unsupervised variant\nadds 6.9%, while preserving general capabilities. This work treats contrastive\nobjectives as rewards over rationales, unifying representation learning with\ngeneration to produce stronger embeddings and transparent rationales. The\nmodel, data and code are available at https://github.com/GasolSun36/GRACE.",
+  "hf_url": "https://huggingface.co/papers/2510.04506",
+  "arxiv_url": "https://arxiv.org/abs/2510.04506",
+  "published_at": "2025-10-06T05:46:56.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/GasolSun36/GRACE",
+  "org": "UIUC-CS",
+  "tags": [
+    "contrastive losses",
+    "generative representation learning",
+    "contrastive policy optimization",
+    "generative policy",
+    "human-interpretable rationales",
+    "mean pooling",
+    "policy gradient optimization",
+    "multi-component reward function",
+    "MTEB benchmark",
+    "supervised setting",
+    "unsupervised variant",
+    "representation learning",
+    "generation"
+  ],
+  "authors": [
+    "Jiashuo Sun",
+    "Shixuan Liu",
+    "Zhaochen Su",
+    "Xianrui Zhong",
+    "Pengcheng Jiang",
+    "Bowen Jin",
+    "Peiran Li",
+    "Weijia Shi",
+    "Jiawei Han"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2506.05433",
+  "title": "Prefix Grouper: Efficient GRPO Training through Shared-Prefix Forward",
+  "abstract": "Group Relative Policy Optimization (GRPO) enhances policy learning by\ncomputing gradients from relative comparisons among candidate outputs that\nshare a common input prefix. Despite its effectiveness, GRPO introduces\nsubstantial computational overhead when processing long shared prefixes, which\nmust be redundantly encoded for each group member. This inefficiency becomes a\nmajor scalability bottleneck in long-context learning scenarios. We propose\nPrefix Grouper, an efficient GRPO training algorithm that eliminates redundant\nprefix computation via a Shared-Prefix Forward strategy. In particular, by\nrestructuring self-attention into two parts, our method enables the shared\nprefix to be encoded only once, while preserving full differentiability and\ncompatibility with end-to-end training. We provide both theoretical and\nempirical evidence that Prefix Grouper is training-equivalent to standard GRPO:\nit yields identical forward outputs and backward gradients, ensuring that the\noptimization dynamics and final policy performance remain unchanged.\nEmpirically, our experiments confirm that Prefix Grouper achieves consistent\nresults while significantly reducing the computational cost of training,\nparticularly in long-prefix scenarios. The proposed method is fully\nplug-and-play: it is compatible with existing GRPO-based architectures and can\nbe seamlessly integrated into current training pipelines as a drop-in\nreplacement, requiring no structural modifications and only minimal changes to\ninput construction and attention computation. Prefix Grouper enables the use of\nlarger group sizes under the same computational budget, thereby improving the\nscalability of GRPO to more complex tasks and larger models. Code is now\navailable at https://github.com/johncaged/PrefixGrouper",
+  "hf_url": "https://huggingface.co/papers/2506.05433",
+  "arxiv_url": "https://arxiv.org/abs/2506.05433",
+  "published_at": "2025-06-05T09:13:37.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/johncaged/PrefixGrouper",
+  "org": null,
+  "tags": [
+    "Group Relative Policy Optimization (GRPO)",
+    "self-attention",
+    "Shared-Prefix Forward strategy",
+    "computational overhead",
+    "long-context learning scenarios",
+    "differentiability",
+    "end-to-end training",
+    "training-equivalent"
+  ],
+  "authors": [
+    "Zikang Liu",
+    "Tongtian Yue",
+    "Yepeng Tang",
+    "Longteng Guo",
+    "Junxian Cai",
+    "Qingbin Liu",
+    "Xi Chen",
+    "Jing Liu"
+  ]
+}

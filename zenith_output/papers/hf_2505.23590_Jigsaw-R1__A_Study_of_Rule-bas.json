@@ -1,0 +1,32 @@
+{
+  "id": "2505.23590",
+  "title": "Jigsaw-R1: A Study of Rule-based Visual Reinforcement Learning with\n  Jigsaw Puzzles",
+  "abstract": "The application of rule-based reinforcement learning (RL) to multimodal large\nlanguage models (MLLMs) introduces unique challenges and potential deviations\nfrom findings in text-only domains, particularly for perception-heavy tasks.\nThis paper provides a comprehensive study of rule-based visual RL, using jigsaw\npuzzles as a structured experimental framework. Jigsaw puzzles offer inherent\nground truth, adjustable difficulty, and demand complex decision-making, making\nthem ideal for this study. Our research reveals several key findings:\nFirstly, we find that MLLMs, initially performing near to random\nguessing on the simplest jigsaw puzzles, achieve near-perfect accuracy and\ngeneralize to complex, unseen configurations through fine-tuning.\nSecondly, training on jigsaw puzzles can induce generalization to\nother visual tasks, with effectiveness tied to specific task configurations.\nThirdly, MLLMs can learn and generalize with or without explicit\nreasoning, though open-source models often favor direct answering.\nConsequently, even when trained for step-by-step reasoning, they can ignore the\nthinking process in deriving the final answer. Fourthly, we observe\nthat complex reasoning patterns appear to be pre-existing rather than emergent,\nwith their frequency increasing alongside training and task difficulty.\nFinally, our results demonstrate that RL exhibits more effective\ngeneralization than Supervised Fine-Tuning (SFT), and an initial SFT cold start\nphase can hinder subsequent RL optimization. Although these observations are\nbased on jigsaw puzzles and may vary across other visual tasks, this research\ncontributes a valuable piece of jigsaw to the larger puzzle of collective\nunderstanding rule-based visual RL and its potential in multimodal learning.\nThe code is available at: https://github.com/zifuwanggg/Jigsaw-R1.",
+  "hf_url": "https://huggingface.co/papers/2505.23590",
+  "arxiv_url": "https://arxiv.org/abs/2505.23590",
+  "published_at": "2025-05-29T16:01:22.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/zifuwanggg/Jigsaw-R1",
+  "org": null,
+  "tags": [
+    "rule-based reinforcement learning",
+    "multimodal large language models",
+    "visual RL",
+    "jigsaw puzzles",
+    "fine-tuning",
+    "supervised fine-tuning",
+    "complex decision-making",
+    "visual tasks",
+    "step-by-step reasoning",
+    "generalization"
+  ],
+  "authors": [
+    "Zifu Wang",
+    "Junyi Zhu",
+    "Bo Tang",
+    "Zhiyu Li",
+    "Feiyu Xiong",
+    "Jiaqian Yu",
+    "Matthew B. Blaschko"
+  ]
+}

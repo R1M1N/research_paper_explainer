@@ -1,0 +1,27 @@
+{
+  "id": "2509.11481",
+  "title": "RAPTOR: A Foundation Policy for Quadrotor Control",
+  "abstract": "Humans are remarkably data-efficient when adapting to new unseen conditions,\nlike driving a new car. In contrast, modern robotic control systems, like\nneural network policies trained using Reinforcement Learning (RL), are highly\nspecialized for single environments. Because of this overfitting, they are\nknown to break down even under small differences like the Simulation-to-Reality\n(Sim2Real) gap and require system identification and retraining for even\nminimal changes to the system. In this work, we present RAPTOR, a method for\ntraining a highly adaptive foundation policy for quadrotor control. Our method\nenables training a single, end-to-end neural-network policy to control a wide\nvariety of quadrotors. We test 10 different real quadrotors from 32 g to 2.4 kg\nthat also differ in motor type (brushed vs. brushless), frame type (soft vs.\nrigid), propeller type (2/3/4-blade), and flight controller\n(PX4/Betaflight/Crazyflie/M5StampFly). We find that a tiny, three-layer policy\nwith only 2084 parameters is sufficient for zero-shot adaptation to a wide\nvariety of platforms. The adaptation through In-Context Learning is made\npossible by using a recurrence in the hidden layer. The policy is trained\nthrough a novel Meta-Imitation Learning algorithm, where we sample 1000\nquadrotors and train a teacher policy for each of them using Reinforcement\nLearning. Subsequently, the 1000 teachers are distilled into a single, adaptive\nstudent policy. We find that within milliseconds, the resulting foundation\npolicy adapts zero-shot to unseen quadrotors. We extensively test the\ncapabilities of the foundation policy under numerous conditions (trajectory\ntracking, indoor/outdoor, wind disturbance, poking, different propellers).",
+  "hf_url": "https://huggingface.co/papers/2509.11481",
+  "arxiv_url": "https://arxiv.org/abs/2509.11481",
+  "published_at": "2025-09-15T00:05:40.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/rl-tools/raptor",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning",
+    "RL",
+    "Simulation-to-Reality",
+    "Sim2Real",
+    "RAPTOR",
+    "In-Context Learning",
+    "Meta-Imitation Learning",
+    "trajectory tracking",
+    "wind disturbance"
+  ],
+  "authors": [
+    "Jonas Eschmann",
+    "Dario Albani",
+    "Giuseppe Loianno"
+  ]
+}

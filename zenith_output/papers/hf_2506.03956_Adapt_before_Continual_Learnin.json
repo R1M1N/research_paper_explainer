@@ -1,0 +1,31 @@
+{
+  "id": "2506.03956",
+  "title": "Adapt before Continual Learning",
+  "abstract": "Continual Learning (CL) seeks to enable neural networks to incrementally\nacquire new knowledge (plasticity) while retaining existing knowledge\n(stability). While pre-trained models (PTMs) have become pivotal in CL,\nprevailing approaches freeze the PTM backbone to preserve stability, limiting\ntheir plasticity, particularly when encountering significant domain gaps in\nincremental tasks. Conversely, sequentially finetuning the entire PTM risks\ncatastrophic forgetting of generalizable knowledge, exposing a critical\nstability-plasticity trade-off. To address this challenge, we propose Adapting\nPTMs before the core CL process (ACL), a novel framework that refines the PTM\nbackbone through a plug-and-play adaptation phase before learning each new task\nwith existing CL approaches (e.g., prompt tuning). ACL enhances plasticity by\naligning embeddings with their original class prototypes while distancing them\nfrom others, theoretically and empirically shown to balance stability and\nplasticity. Extensive experiments demonstrate that ACL significantly improves\nCL performance across benchmarks and integrated methods, offering a versatile\nsolution for PTM-based CL.",
+  "hf_url": "https://huggingface.co/papers/2506.03956",
+  "arxiv_url": "https://arxiv.org/abs/2506.03956",
+  "published_at": "2025-06-04T13:46:33.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/byyx666/ACL_code",
+  "org": null,
+  "tags": [
+    "Continual Learning",
+    "CL",
+    "Pre-trained models",
+    "PTMs",
+    "plasticity",
+    "stability",
+    "domain gaps",
+    "catastrophic forgetting",
+    "prompt tuning",
+    "embeddings",
+    "class prototypes"
+  ],
+  "authors": [
+    "Aojun Lu",
+    "Tao Feng",
+    "Hangjie Yuan",
+    "Chunhui Ding",
+    "Yanan Sun"
+  ]
+}

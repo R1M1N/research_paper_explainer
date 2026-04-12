@@ -1,0 +1,31 @@
+{
+  "id": "2507.08333",
+  "title": "Token-based Audio Inpainting via Discrete Diffusion",
+  "abstract": "Audio inpainting refers to the task of reconstructing missing segments in\ncorrupted audio recordings. While prior approaches-including waveform and\nspectrogram-based diffusion models-have shown promising results for short gaps,\nthey often degrade in quality when gaps exceed 100 milliseconds (ms). In this\nwork, we introduce a novel inpainting method based on discrete diffusion\nmodeling, which operates over tokenized audio representations produced by a\npre-trained audio tokenizer. Our approach models the generative process\ndirectly in the discrete latent space, enabling stable and semantically\ncoherent reconstruction of missing audio. We evaluate the method on the\nMusicNet dataset using both objective and perceptual metrics across gap\ndurations up to 300 ms. We further evaluated our approach on the MTG dataset,\nextending the gap duration to 500 ms. Experimental results demonstrate that our\nmethod achieves competitive or superior performance compared to existing\nbaselines, particularly for longer gaps, offering a robust solution for\nrestoring degraded musical recordings. Audio examples of our proposed method\ncan be found at https://iftach21.github.io/",
+  "hf_url": "https://huggingface.co/papers/2507.08333",
+  "arxiv_url": "https://arxiv.org/abs/2507.08333",
+  "published_at": "2025-07-11T06:25:49.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "discrete diffusion modeling",
+    "tokenized audio representations",
+    "pre-trained audio tokenizer",
+    "latent space",
+    "MusicNet dataset",
+    "MTG dataset",
+    "audio inpainting",
+    "generative process",
+    "semantically coherent reconstruction"
+  ],
+  "authors": [
+    "Tali Dror",
+    "Iftach Shoham",
+    "Moshe Buchris",
+    "Oren Gal",
+    "Haim Permuter",
+    "Gilad Katz",
+    "Eliya Nachmani"
+  ]
+}

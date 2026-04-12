@@ -1,0 +1,38 @@
+{
+  "id": "2507.15597",
+  "title": "Being-H0: Vision-Language-Action Pretraining from Large-Scale Human\n  Videos",
+  "abstract": "We introduce Being-H0, a dexterous Vision-Language-Action model (VLA) trained\non large-scale human videos. Existing VLAs struggle with complex manipulation\ntasks requiring high dexterity and generalize poorly to novel scenarios and\ntasks, primarily due to their reliance on synthetic data with significant\nsim-to-real gaps or teleoperated demonstrations lacking scale and diversity. To\naddress this data bottleneck, we propose leveraging human hands as a foundation\nmanipulator, capitalizing on the rich dexterity and scalability present in web\ndata. Our approach centers on physical instruction tuning, a novel training\nparadigm that combines large-scale VLA pretraining from human videos, physical\nspace alignment for 3D reasoning, and post-training adaptation for robotic\ntasks. Additionally, we introduce a part-level motion tokenization method which\nachieves millimeter-level reconstruction accuracy to model precise hand\ntrajectories for action learning. To support our proposed paradigm, we further\ndevelop a comprehensive data curation pipeline that integrates heterogeneous\nsources -- including motion capture, VR, and RGB-only videos -- into a\nlarge-scale dataset with millions of motion-based instructional instances. We\nempirically show the excellence of Being-H0 in hand motion generation and\ninstruction following, and it also scales well with model and data sizes.\nImportantly, we observe the expected gains of Being-H0 in real-world robotic\nmanipulation as physical instruction tuning is applied. More details are\navailable at https://beingbeyond.github.io/Being-H0.",
+  "hf_url": "https://huggingface.co/papers/2507.15597",
+  "arxiv_url": "https://arxiv.org/abs/2507.15597",
+  "published_at": "2025-07-21T13:19:09.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/BeingBeyond/Being-H0",
+  "org": null,
+  "tags": [
+    "Vision-Language-Action model",
+    "dexterous manipulation",
+    "synthetic data",
+    "teleoperated demonstrations",
+    "physical instruction tuning",
+    "3D reasoning",
+    "part-level motion tokenization",
+    "motion capture",
+    "VR",
+    "RGB-only videos",
+    "hand motion generation",
+    "instruction following",
+    "real-world robotic manipulation"
+  ],
+  "authors": [
+    "Hao Luo",
+    "Yicheng Feng",
+    "Wanpeng Zhang",
+    "Sipeng Zheng",
+    "Ye Wang",
+    "Haoqi Yuan",
+    "Jiazheng Liu",
+    "Chaoyi Xu",
+    "Qin Jin",
+    "Zongqing Lu"
+  ]
+}

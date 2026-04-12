@@ -1,0 +1,29 @@
+{
+  "id": "2510.13282",
+  "title": "Universal Image Restoration Pre-training via Masked Degradation\n  Classification",
+  "abstract": "This study introduces a Masked Degradation Classification Pre-Training method\n(MaskDCPT), designed to facilitate the classification of degradation types in\ninput images, leading to comprehensive image restoration pre-training. Unlike\nconventional pre-training methods, MaskDCPT uses the degradation type of the\nimage as an extremely weak supervision, while simultaneously leveraging the\nimage reconstruction to enhance performance and robustness. MaskDCPT includes\nan encoder and two decoders: the encoder extracts features from the masked\nlow-quality input image. The classification decoder uses these features to\nidentify the degradation type, whereas the reconstruction decoder aims to\nreconstruct a corresponding high-quality image. This design allows the\npre-training to benefit from both masked image modeling and contrastive\nlearning, resulting in a generalized representation suited for restoration\ntasks. Benefit from the straightforward yet potent MaskDCPT, the pre-trained\nencoder can be used to address universal image restoration and achieve\noutstanding performance. Implementing MaskDCPT significantly improves\nperformance for both convolution neural networks (CNNs) and Transformers, with\na minimum increase in PSNR of 3.77 dB in the 5D all-in-one restoration task and\na 34.8% reduction in PIQE compared to baseline in real-world degradation\nscenarios. It also emergences strong generalization to previously unseen\ndegradation types and levels. In addition, we curate and release the UIR-2.5M\ndataset, which includes 2.5 million paired restoration samples across 19\ndegradation types and over 200 degradation levels, incorporating both synthetic\nand real-world data. The dataset, source code, and models are available at\nhttps://github.com/MILab-PKU/MaskDCPT.",
+  "hf_url": "https://huggingface.co/papers/2510.13282",
+  "arxiv_url": "https://arxiv.org/abs/2510.13282",
+  "published_at": "2025-10-15T08:30:15.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/MILab-PKU/MaskDCPT",
+  "org": "PekingUniversity",
+  "tags": [
+    "Masked Degradation Classification Pre-Training",
+    "MaskDCPT",
+    "encoder",
+    "decoders",
+    "masked image modeling",
+    "contrastive learning",
+    "PSNR",
+    "PIQE",
+    "UIR-2.5M dataset"
+  ],
+  "authors": [
+    "JiaKui Hu",
+    "Zhengjian Yao",
+    "Lujia Jin",
+    "Yinghao Chen",
+    "Yanye Lu"
+  ]
+}

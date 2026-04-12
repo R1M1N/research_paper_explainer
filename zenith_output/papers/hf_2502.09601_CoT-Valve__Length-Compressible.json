@@ -1,0 +1,29 @@
+{
+  "id": "2502.09601",
+  "title": "CoT-Valve: Length-Compressible Chain-of-Thought Tuning",
+  "abstract": "Chain-of-Thought significantly enhances a model's reasoning capability, but\nit also comes with a considerable increase in inference costs due to long\nchains. With the observation that the reasoning path can be easily compressed\nunder easy tasks but struggle on hard tasks, we explore the feasibility of\nelastically controlling the length of reasoning paths with only one model,\nthereby reducing the inference overhead of reasoning models dynamically based\non task difficulty. We introduce a new tuning and inference strategy named\nCoT-Valve, designed to allow models to generate reasoning chains of varying\nlengths. To achieve this, we propose to identify a direction in the parameter\nspace that, when manipulated, can effectively control the length of generated\nCoT. Moreover, we show that this property is valuable for compressing the\nreasoning chain. We construct datasets with chains from long to short for the\nsame questions and explore two enhanced strategies for CoT-Valve: (1) a precise\nlength-compressible CoT tuning method, and (2) a progressive chain length\ncompression approach. Our experiments show that CoT-Valve successfully enables\ncontrollability and compressibility of the chain and shows better performance\nthan the prompt-based control. We applied this method to QwQ-32B-Preview,\nreducing reasoning chains on GSM8K from 741 to 225 tokens with a minor\nperformance drop (95.07% to 94.92%) and on AIME from 6827 to 4629 tokens, with\nonly one additional incorrect answer.",
+  "hf_url": "https://huggingface.co/papers/2502.09601",
+  "arxiv_url": "https://arxiv.org/abs/2502.09601",
+  "published_at": "2025-02-13T18:52:36.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/horseee/cot-valve",
+  "org": null,
+  "tags": [
+    "Chain-of-Thought",
+    "inference costs",
+    "reasoning paths",
+    "CoT-Valve",
+    "parameter space",
+    "length-compressible CoT tuning",
+    "progressive chain length compression",
+    "GSM8K",
+    "AIME"
+  ],
+  "authors": [
+    "Xinyin Ma",
+    "Guangnian Wan",
+    "Runpeng Yu",
+    "Gongfan Fang",
+    "Xinchao Wang"
+  ]
+}

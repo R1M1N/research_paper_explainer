@@ -1,0 +1,32 @@
+{
+  "id": "2510.21581",
+  "title": "Foley Control: Aligning a Frozen Latent Text-to-Audio Model to Video",
+  "abstract": "Foley Control is a lightweight approach to video-guided Foley that keeps\npretrained single-modality models frozen and learns only a small\ncross-attention bridge between them. We connect V-JEPA2 video embeddings to a\nfrozen Stable Audio Open DiT text-to-audio (T2A) model by inserting compact\nvideo cross-attention after the model's existing text cross-attention, so\nprompts set global semantics while video refines timing and local dynamics. The\nfrozen backbones retain strong marginals (video; audio given text) and the\nbridge learns the audio-video dependency needed for synchronization -- without\nretraining the audio prior. To cut memory and stabilize training, we pool video\ntokens before conditioning. On curated video-audio benchmarks, Foley Control\ndelivers competitive temporal and semantic alignment with far fewer trainable\nparameters than recent multi-modal systems, while preserving prompt-driven\ncontrollability and production-friendly modularity (swap/upgrade encoders or\nthe T2A backbone without end-to-end retraining). Although we focus on\nVideo-to-Foley, the same bridge design can potentially extend to other audio\nmodalities (e.g., speech).",
+  "hf_url": "https://huggingface.co/papers/2510.21581",
+  "arxiv_url": "https://arxiv.org/abs/2510.21581",
+  "published_at": "2025-10-24T15:49:54.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "stabilityai",
+  "tags": [
+    "cross-attention",
+    "V-JEPA2",
+    "Stable Audio Open DiT",
+    "text-to-audio",
+    "video embeddings",
+    "audio-video dependency",
+    "video tokens",
+    "temporal alignment",
+    "semantic alignment",
+    "prompt-driven controllability",
+    "production-friendly modularity"
+  ],
+  "authors": [
+    "Ciara Rowles",
+    "Varun Jampani",
+    "Simon Donn\u00e9",
+    "Shimon Vainer",
+    "Julian Parker",
+    "Zach Evans"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2503.21774",
+  "title": "Optimal Stepsize for Diffusion Sampling",
+  "abstract": "Diffusion models achieve remarkable generation quality but suffer from\ncomputational intensive sampling due to suboptimal step discretization. While\nexisting works focus on optimizing denoising directions, we address the\nprincipled design of stepsize schedules. This paper proposes Optimal Stepsize\nDistillation, a dynamic programming framework that extracts theoretically\noptimal schedules by distilling knowledge from reference trajectories. By\nreformulating stepsize optimization as recursive error minimization, our method\nguarantees global discretization bounds through optimal substructure\nexploitation. Crucially, the distilled schedules demonstrate strong robustness\nacross architectures, ODE solvers, and noise schedules. Experiments show 10x\naccelerated text-to-image generation while preserving 99.4% performance on\nGenEval. Our code is available at https://github.com/bebebe666/OptimalSteps.",
+  "hf_url": "https://huggingface.co/papers/2503.21774",
+  "arxiv_url": "https://arxiv.org/abs/2503.21774",
+  "published_at": "2025-03-27T17:59:46.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/bebebe666/optimalsteps",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "computationally intensive sampling",
+    "stepsize schedules",
+    "dynamic programming",
+    "knowledge distillation",
+    "reference trajectories",
+    "recursive error minimization",
+    "global discretization bounds",
+    "optimal substructure",
+    "robustness",
+    "ODE solvers",
+    "noise schedules",
+    "GenEval"
+  ],
+  "authors": [
+    "Jianning Pei",
+    "Han Hu",
+    "Shuyang Gu"
+  ]
+}

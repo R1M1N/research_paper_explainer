@@ -1,0 +1,32 @@
+{
+  "id": "2510.06727",
+  "title": "Scaling LLM Multi-turn RL with End-to-end Summarization-based Context\n  Management",
+  "abstract": "We study reinforcement learning (RL) fine-tuning of large language model\n(LLM) agents for long-horizon multi-turn tool use, where context length quickly\nbecomes a fundamental bottleneck. Existing RL pipelines can suffer from\ndegraded instruction following, excessive rollout costs, and most importantly,\nstrict context limits. To address these challenges, we introduce\nsummarization-based context management to training. In specific, it\nperiodically compresses the tool using history by LLM-generated summaries that\nretain task-relevant information to keep a compact context while enabling the\nagent to scale beyond the fixed context window. Building on this formulation,\nwe derive a policy gradient representation that seamlessly enables standard LLM\nRL infrastructures to optimize both tool-use behaviors as well as summarization\nstrategies in an end-to-end fashion. We instantiate this framework with\nSUmmarization augmented Policy Optimization\n(SUPO), an LLM RL algorithm that enables long-horizon training beyond\na fixed context limit. Experiments on interactive function calling and\nsearching tasks demonstrate that SUPO significantly improves the\nsuccess rate while maintaining the same or even lower working context length\ncompared to baselines. We also demonstrate that for complex searching tasks,\nSUPO can further improve the evaluation performance when scaling\ntest-time maximum round of summarization beyond that of training time. Our\nresults establish summarization-based context management as a principled and\nscalable approach for training RL agents beyond a fixed context length limit.",
+  "hf_url": "https://huggingface.co/papers/2510.06727",
+  "arxiv_url": "https://arxiv.org/abs/2510.06727",
+  "published_at": "2025-10-08T07:29:22.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/lil-lab/respect",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "large language model",
+    "long-horizon",
+    "multi-turn tool use",
+    "context length",
+    "summarization-based context management",
+    "policy gradient",
+    "SUPO",
+    "interactive function calling",
+    "searching tasks"
+  ],
+  "authors": [
+    "Miao Lu",
+    "Weiwei Sun",
+    "Weihua Du",
+    "Zhan Ling",
+    "Xuesong Yao",
+    "Kang Liu",
+    "Jiecao Chen"
+  ]
+}

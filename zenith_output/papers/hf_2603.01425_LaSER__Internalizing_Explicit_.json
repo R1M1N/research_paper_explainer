@@ -1,0 +1,32 @@
+{
+  "id": "2603.01425",
+  "title": "LaSER: Internalizing Explicit Reasoning into Latent Space for Dense Retrieval",
+  "abstract": "LLMs have fundamentally transformed dense retrieval, upgrading backbones from discriminative encoders to generative architectures. However, a critical disconnect remains: while LLMs possess strong reasoning capabilities, current retrievers predominantly utilize them as static encoders, leaving their potential for complex reasoning unexplored. To address this, existing approaches typically adopt rewrite-then-retrieve pipelines to generate explicit CoT rationales before retrieval. However, this incurs prohibitive latency. In this paper, we propose LaSER, a novel self-distillation framework that internalizes explicit reasoning into the latent space of dense retrievers. Operating on a shared LLM backbone, LaSER introduces a dual-view training mechanism: an Explicit view that explicitly encodes ground-truth reasoning paths, and a Latent view that performs implicit latent thinking. To bridge the gap between these views, we design a multi-grained alignment strategy. Beyond standard output alignment, we introduce a trajectory alignment mechanism that synchronizes the intermediate latent states of the latent path with the semantic progression of the explicit reasoning segments. This allows the retriever to think silently and effectively without autoregressive text generation. Extensive experiments on both in-domain and out-of-domain reasoning-intensive benchmarks demonstrate that LaSER significantly outperforms state-of-the-art baselines. Furthermore, analyses across diverse backbones and model scales validate the robustness of our approach, confirming that our unified learning framework is essential for eliciting effective latent thinking. Our method successfully combines the reasoning depth of explicit CoT pipelines with the inference efficiency of standard dense retrievers.",
+  "hf_url": "https://huggingface.co/papers/2603.01425",
+  "arxiv_url": "https://arxiv.org/abs/2603.01425",
+  "published_at": "2026-03-02T04:11:18.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": "AlibabaTongyiLab",
+  "tags": [
+    "self-distillation",
+    "dense retrieval",
+    "generative architectures",
+    "latent space",
+    "dual-view training",
+    "multi-grained alignment",
+    "trajectory alignment",
+    "latent thinking",
+    "explicit reasoning",
+    "implicit reasoning"
+  ],
+  "authors": [
+    "Jiajie Jin",
+    "Yanzhao Zhang",
+    "Mingxin Li",
+    "Dingkun Long",
+    "Pengjun Xie",
+    "Yutao Zhu",
+    "Zhicheng Dou"
+  ]
+}

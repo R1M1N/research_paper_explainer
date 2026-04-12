@@ -1,0 +1,30 @@
+{
+  "id": "2509.06806",
+  "title": "MachineLearningLM: Continued Pretraining Language Models on Millions of\n  Synthetic Tabular Prediction Tasks Scales In-Context ML",
+  "abstract": "Large language models (LLMs) possess broad world knowledge and strong\ngeneral-purpose reasoning ability, yet they struggle to learn from many\nin-context examples on standard machine learning (ML) tasks, that is, to\nleverage many-shot demonstrations purely via in-context learning (ICL) without\ngradient descent. We introduce MachineLearningLM, a portable\ncontinued-pretraining framework that equips a general-purpose LLM with robust\nin-context ML capability while preserving its general knowledge and reasoning\nfor broader chat workflows.\n  Our pretraining procedure synthesizes ML tasks from millions of structural\ncausal models (SCMs), spanning shot counts up to 1,024. We begin with a\nrandom-forest teacher, distilling tree-based decision strategies into the LLM\nto strengthen robustness in numerical modeling. All tasks are serialized with a\ntoken-efficient prompt, enabling 3x to 6x more examples per context window and\ndelivering up to 50x amortized throughput via batch inference.\n  Despite a modest setup (Qwen-2.5-7B-Instruct with LoRA rank 8),\nMachineLearningLM outperforms strong LLM baselines (e.g., GPT-5-mini) by an\naverage of about 15% on out-of-distribution tabular classification across\nfinance, physics, biology, and healthcare domains. It exhibits a striking\nmany-shot scaling law: accuracy increases monotonically as in-context\ndemonstrations grow from 8 to 1,024. Without any task-specific training, it\nattains random-forest-level accuracy across hundreds of shots. General chat\ncapabilities, including knowledge and reasoning, are preserved: it achieves\n75.4% on MMLU.",
+  "hf_url": "https://huggingface.co/papers/2509.06806",
+  "arxiv_url": "https://arxiv.org/abs/2509.06806",
+  "published_at": "2025-09-08T15:38:31.000Z",
+  "upvotes": 64,
+  "github_url": "https://github.com/HaoAreYuDong/MachineLearningLM",
+  "org": null,
+  "tags": [
+    "Large language models",
+    "in-context learning",
+    "continued-pretraining",
+    "structural causal models",
+    "random-forest teacher",
+    "token-efficient prompt",
+    "batch inference",
+    "out-of-distribution tabular classification",
+    "many-shot scaling law",
+    "MMLU"
+  ],
+  "authors": [
+    "Haoyu Dong",
+    "Pengkun Zhang",
+    "Mingzhe Lu",
+    "Yanzhen Shen",
+    "Guolin Ke"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2508.18773",
+  "title": "ThinkDial: An Open Recipe for Controlling Reasoning Effort in Large\n  Language Models",
+  "abstract": "Large language models (LLMs) with chain-of-thought reasoning have\ndemonstrated remarkable problem-solving capabilities, but controlling their\ncomputational effort remains a significant challenge for practical deployment.\nRecent proprietary systems like OpenAI's gpt-oss series have introduced\ndiscrete operational modes for intuitive reasoning control, but the open-source\ncommunity has largely failed to achieve such capabilities. In this paper, we\nintroduce ThinkDial, the first open-recipe end-to-end framework that\nsuccessfully implements gpt-oss-style controllable reasoning through discrete\noperational modes. Our system enables seamless switching between three distinct\nreasoning regimes: High mode (full reasoning capability), Medium mode (50\npercent token reduction with <10 percent performance degradation), and Low mode\n(75 percent token reduction with <15 percent performance degradation). We\nachieve this through an end-to-end training paradigm that integrates\nbudget-mode control throughout the entire pipeline: budget-mode supervised\nfine-tuning that embeds controllable reasoning capabilities directly into the\nlearning process, and two-phase budget-aware reinforcement learning with\nadaptive reward shaping. Extensive experiments demonstrate that ThinkDial\nachieves target compression-performance trade-offs with clear response length\nreductions while maintaining performance thresholds. The framework also\nexhibits strong generalization capabilities on out-of-distribution tasks.",
+  "hf_url": "https://huggingface.co/papers/2508.18773",
+  "arxiv_url": "https://arxiv.org/abs/2508.18773",
+  "published_at": "2025-08-26T07:57:28.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "chain-of-thought reasoning",
+    "large language models",
+    "discrete operational modes",
+    "ThinkDial",
+    "budget-mode supervised fine-tuning",
+    "two-phase budget-aware reinforcement learning",
+    "adaptive reward shaping"
+  ],
+  "authors": [
+    "Qianyu He",
+    "Siyu Yuan",
+    "Xuefeng Li",
+    "Mingxuan Wang",
+    "Jiangjie Chen"
+  ]
+}

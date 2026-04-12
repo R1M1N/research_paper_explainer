@@ -1,0 +1,30 @@
+{
+  "id": "2501.05122",
+  "title": "Centurio: On Drivers of Multilingual Ability of Large Vision-Language\n  Model",
+  "abstract": "Most Large Vision-Language Models (LVLMs) to date are trained predominantly\non English data, which makes them struggle to understand non-English input and\nfail to generate output in the desired target language. Existing efforts\nmitigate these issues by adding multilingual training data, but do so in a\nlargely ad-hoc manner, lacking insight into how different training mixes tip\nthe scale for different groups of languages. In this work, we present a\ncomprehensive investigation into the training strategies for massively\nmultilingual LVLMs. First, we conduct a series of multi-stage experiments\nspanning 13 downstream vision-language tasks and 43 languages, systematically\nexamining: (1) the number of training languages that can be included without\ndegrading English performance and (2) optimal language distributions of\npre-training as well as (3) instruction-tuning data. Further, we (4)\ninvestigate how to improve multilingual text-in-image understanding, and\nintroduce a new benchmark for the task. Surprisingly, our analysis reveals that\none can (i) include as many as 100 training languages simultaneously (ii) with\nas little as 25-50\\% of non-English data, to greatly improve multilingual\nperformance while retaining strong English performance. We further find that\n(iii) including non-English OCR data in pre-training and instruction-tuning is\nparamount for improving multilingual text-in-image understanding. Finally, we\nput all our findings together and train Centurio, a 100-language LVLM, offering\nstate-of-the-art performance in an evaluation covering 14 tasks and 56\nlanguages.",
+  "hf_url": "https://huggingface.co/papers/2501.05122",
+  "arxiv_url": "https://arxiv.org/abs/2501.05122",
+  "published_at": "2025-01-09T10:26:14.000Z",
+  "upvotes": 19,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Vision-Language Models",
+    "LVLMs",
+    "multilingual training",
+    "downstream vision-language tasks",
+    "pre-training",
+    "instruction-tuning",
+    "multilingual text-in-image understanding",
+    "benchmark"
+  ],
+  "authors": [
+    "Gregor Geigle",
+    "Florian Schneider",
+    "Carolin Holtermann",
+    "Chris Biemann",
+    "Radu Timofte",
+    "Anne Lauscher",
+    "Goran Glava\u0161"
+  ]
+}

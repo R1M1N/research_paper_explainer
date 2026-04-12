@@ -1,0 +1,34 @@
+{
+  "id": "2502.01237",
+  "title": "The Differences Between Direct Alignment Algorithms are a Blur",
+  "abstract": "Direct Alignment Algorithms (DAAs) simplify language model alignment by\nreplacing reinforcement learning (RL) and reward modeling (RM) in Reinforcement\nLearning from Human Feedback (RLHF) with direct policy optimization. DAAs can\nbe classified by their ranking losses (pairwise vs. pointwise), by the rewards\nused in those losses (e.g., likelihood ratios of policy and reference policy,\nor odds ratios), or by whether a Supervised Fine-Tuning (SFT) phase is required\n(two-stage vs. one-stage). We first show that one-stage methods underperform\ntwo-stage methods. To address this, we incorporate an explicit SFT phase and\nintroduce the beta parameter, controlling the strength of preference\noptimization, into single-stage ORPO and ASFT. These modifications improve\ntheir performance in Alpaca Eval 2 by +3.46 (ORPO) and +8.27 (ASFT),\nmatching two-stage methods like DPO. Further analysis reveals that the key\nfactor is whether the approach uses pairwise or pointwise objectives, rather\nthan the specific implicit reward or loss function. These results highlight the\nimportance of careful evaluation to avoid premature claims of performance gains\nor overall superiority in alignment algorithms.",
+  "hf_url": "https://huggingface.co/papers/2502.01237",
+  "arxiv_url": "https://arxiv.org/abs/2502.01237",
+  "published_at": "2025-02-03T10:54:14.000Z",
+  "upvotes": 113,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Direct Alignment Algorithms",
+    "RLHF",
+    "direct policy optimization",
+    "ranking losses",
+    "likelihood ratios",
+    "odds ratios",
+    "Supervised Fine-Tuning",
+    "$\\beta$ parameter",
+    "single-stage ORPO",
+    "ASFT",
+    "pairwise objectives",
+    "pointwise objectives",
+    "Alpaca Eval 2",
+    "DPO"
+  ],
+  "authors": [
+    "Alexey Gorbatovski",
+    "Boris Shaposhnikov",
+    "Viacheslav Sinii",
+    "Alexey Malakhov",
+    "Daniil Gavrilov"
+  ]
+}

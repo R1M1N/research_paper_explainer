@@ -1,0 +1,27 @@
+{
+  "id": "2510.22010",
+  "title": "FlowOpt: Fast Optimization Through Whole Flow Processes for\n  Training-Free Editing",
+  "abstract": "The remarkable success of diffusion and flow-matching models has ignited a\nsurge of works on adapting them at test time for controlled generation tasks.\nExamples range from image editing to restoration, compression and\npersonalization. However, due to the iterative nature of the sampling process\nin those models, it is computationally impractical to use gradient-based\noptimization to directly control the image generated at the end of the process.\nAs a result, existing methods typically resort to manipulating each timestep\nseparately. Here we introduce FlowOpt - a zero-order (gradient-free)\noptimization framework that treats the entire flow process as a black box,\nenabling optimization through the whole sampling path without backpropagation\nthrough the model. Our method is both highly efficient and allows users to\nmonitor the intermediate optimization results and perform early stopping if\ndesired. We prove a sufficient condition on FlowOpt's step-size, under which\nconvergence to the global optimum is guaranteed. We further show how to\nempirically estimate this upper bound so as to choose an appropriate step-size.\nWe demonstrate how FlowOpt can be used for image editing, showcasing two\noptions: (i) inversion (determining the initial noise that generates a given\nimage), and (ii) directly steering the edited image to be similar to the source\nimage while conforming to a target text prompt. In both cases, FlowOpt achieves\nstate-of-the-art results while using roughly the same number of neural function\nevaluations (NFEs) as existing methods. Code and examples are available on the\nproject's webpage.",
+  "hf_url": "https://huggingface.co/papers/2510.22010",
+  "arxiv_url": "https://arxiv.org/abs/2510.22010",
+  "published_at": "2025-10-24T20:24:26.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/orronai/FlowOpt",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "flow-matching models",
+    "gradient-free optimization",
+    "zero-order optimization",
+    "flow process",
+    "black box optimization",
+    "image editing",
+    "inversion",
+    "neural function evaluations"
+  ],
+  "authors": [
+    "Or Ronai",
+    "Vladimir Kulikov",
+    "Tomer Michaeli"
+  ]
+}

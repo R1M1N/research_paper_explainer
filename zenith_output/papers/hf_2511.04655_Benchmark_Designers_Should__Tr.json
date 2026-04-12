@@ -1,0 +1,37 @@
+{
+  "id": "2511.04655",
+  "title": "Benchmark Designers Should \"Train on the Test Set\" to Expose Exploitable\n  Non-Visual Shortcuts",
+  "abstract": "Robust benchmarks are crucial for evaluating Multimodal Large Language Models\n(MLLMs). Yet we find that models can ace many multimodal benchmarks without\nstrong visual understanding, instead exploiting biases, linguistic priors, and\nsuperficial patterns. This is especially problematic for vision-centric\nbenchmarks that are meant to require visual inputs. We adopt a diagnostic\nprinciple for benchmark design: if a benchmark can be gamed, it will be.\nDesigners should therefore try to ``game'' their own benchmarks first, using\ndiagnostic and debiasing procedures to systematically identify and mitigate\nnon-visual biases. Effective diagnosis requires directly ``training on the test\nset'' -- probing the released test set for its intrinsic, exploitable patterns.\n  We operationalize this standard with two components. First, we diagnose\nbenchmark susceptibility using a ``Test-set Stress-Test'' (TsT) methodology.\nOur primary diagnostic tool involves fine-tuning a powerful Large Language\nModel via k-fold cross-validation on exclusively the non-visual, textual\ninputs of the test set to reveal shortcut performance and assign each sample a\nbias score s(x). We complement this with a lightweight Random Forest-based\ndiagnostic operating on hand-crafted features for fast, interpretable auditing.\nSecond, we debias benchmarks by filtering high-bias samples using an\n``Iterative Bias Pruning'' (IBP) procedure. Applying this framework to four\nbenchmarks -- VSI-Bench, CV-Bench, MMMU, and VideoMME -- we uncover pervasive\nnon-visual biases. As a case study, we apply our full framework to create\nVSI-Bench-Debiased, demonstrating reduced non-visual solvability and a wider\nvision-blind performance gap than the original.",
+  "hf_url": "https://huggingface.co/papers/2511.04655",
+  "arxiv_url": "https://arxiv.org/abs/2511.04655",
+  "published_at": "2025-11-06T18:43:21.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": "nyu-visionx",
+  "tags": [
+    "multimodal large language models",
+    "MLLMs",
+    "vision-centric benchmarks",
+    "diagnostic principle",
+    "test-set stress-test",
+    "TsT",
+    "fine-tuning",
+    "k-fold cross-validation",
+    "bias score",
+    "random forest",
+    "iterative bias pruning",
+    "IBP",
+    "VSI-Bench",
+    "CV-Bench",
+    "MMMU",
+    "VideoMME",
+    "VSI-Bench-Debiased"
+  ],
+  "authors": [
+    "Ellis Brown",
+    "Jihan Yang",
+    "Shusheng Yang",
+    "Rob Fergus",
+    "Saining Xie"
+  ]
+}

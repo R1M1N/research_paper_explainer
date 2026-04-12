@@ -1,0 +1,37 @@
+{
+  "id": "2510.24694",
+  "title": "Repurposing Synthetic Data for Fine-grained Search Agent Supervision",
+  "abstract": "LLM-based search agents are increasingly trained on entity-centric synthetic\ndata to solve complex, knowledge-intensive tasks. However, prevailing training\nmethods like Group Relative Policy Optimization (GRPO) discard this rich entity\ninformation, relying instead on sparse, outcome-based rewards. This critical\nlimitation renders them unable to distinguish informative \"near-miss\"\nsamples-those with substantially correct reasoning but a flawed final\nanswer-from complete failures, thus discarding valuable learning signals. We\naddress this by leveraging the very entities discarded during training. Our\nempirical analysis reveals a strong positive correlation between the number of\nground-truth entities identified during an agent's reasoning process and final\nanswer accuracy. Building on this insight, we introduce Entity-aware Group\nRelative Policy Optimization (E-GRPO), a novel framework that formulates a\ndense entity-aware reward function. E-GRPO assigns partial rewards to incorrect\nsamples proportional to their entity match rate, enabling the model to\neffectively learn from these \"near-misses\". Experiments on diverse\nquestion-answering (QA) and deep research benchmarks show that E-GRPO\nconsistently and significantly outperforms the GRPO baseline. Furthermore, our\nanalysis reveals that E-GRPO not only achieves superior accuracy but also\ninduces more efficient reasoning policies that require fewer tool calls,\ndemonstrating a more effective and sample-efficient approach to aligning search\nagents.",
+  "hf_url": "https://huggingface.co/papers/2510.24694",
+  "arxiv_url": "https://arxiv.org/abs/2510.24694",
+  "published_at": "2025-10-28T17:50:40.000Z",
+  "upvotes": 25,
+  "github_url": null,
+  "org": "AlibabaTongyiLab",
+  "tags": [
+    "Group Relative Policy Optimization (GRPO)",
+    "Entity-aware Group Relative Policy Optimization (E-GRPO)",
+    "entity-centric synthetic data",
+    "entity match rate",
+    "near-misses",
+    "question-answering (QA)",
+    "deep research benchmarks",
+    "tool calls"
+  ],
+  "authors": [
+    "Yida Zhao",
+    "Kuan Li",
+    "Xixi Wu",
+    "Liwen Zhang",
+    "Dingchu Zhang",
+    "Baixuan Li",
+    "Maojia Song",
+    "Zhuo Chen",
+    "Chenxi Wang",
+    "Xinyu Wang",
+    "Kewei Tu",
+    "Pengjun Xie",
+    "Jingren Zhou",
+    "Yong Jiang"
+  ]
+}

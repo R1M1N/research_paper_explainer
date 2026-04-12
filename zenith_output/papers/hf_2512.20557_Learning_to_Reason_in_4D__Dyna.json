@@ -1,0 +1,39 @@
+{
+  "id": "2512.20557",
+  "title": "Learning to Reason in 4D: Dynamic Spatial Understanding for Vision Language Models",
+  "abstract": "Vision-language models (VLM) excel at general understanding yet remain weak at dynamic spatial reasoning (DSR), i.e., reasoning about the evolvement of object geometry and relationship in 3D space over time, largely due to the scarcity of scalable 4D-aware training resources. To bridge this gap across aspects of dataset, benchmark and model, we introduce DSR Suite. First, we propose an automated pipeline that generates multiple-choice question-answer pairs from in-the-wild videos for DSR. By leveraging modern vision foundation models, the pipeline extracts rich geometric and motion information, including camera poses, local point clouds, object masks, orientations, and 3D trajectories. These geometric cues enable the construction of DSR-Train for learning and further human-refined DSR-Bench for evaluation. Compared with previous works, our data emphasize (i) in-the-wild video sources, (ii) object- and scene-level 3D requirements, (iii) viewpoint transformations, (iv) multi-object interactions, and (v) fine-grained, procedural answers. Beyond data, we propose a lightweight Geometry Selection Module (GSM) to seamlessly integrate geometric priors into VLMs, which condenses question semantics and extracts question-relevant knowledge from pretrained 4D reconstruction priors into a compact set of geometry tokens. This targeted extraction avoids overwhelming the model with irrelevant knowledge. Experiments show that integrating DSR-Train and GSM into Qwen2.5-VL-7B significantly enhances its dynamic spatial reasoning capability, while maintaining accuracy on general video understanding benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2512.20557",
+  "arxiv_url": "https://arxiv.org/abs/2512.20557",
+  "published_at": "2025-12-23T17:56:36.000Z",
+  "upvotes": 50,
+  "github_url": "https://github.com/TencentARC/DSR_Suite",
+  "org": "hkuhk",
+  "tags": [
+    "vision-language models",
+    "dynamic spatial reasoning",
+    "4D-aware training",
+    "automated pipeline",
+    "multiple-choice question-answer pairs",
+    "vision foundation models",
+    "camera poses",
+    "local point clouds",
+    "object masks",
+    "orientations",
+    "3D trajectories",
+    "DSR-Train",
+    "DSR-Bench",
+    "Geometry Selection Module",
+    "geometry tokens",
+    "Qwen2.5-VL-7B",
+    "video understanding benchmarks"
+  ],
+  "authors": [
+    "Shengchao Zhou",
+    "Yuxin Chen",
+    "Yuying Ge",
+    "Wei Huang",
+    "Jiehong Lin",
+    "Ying Shan",
+    "Xiaojuan Qi"
+  ]
+}

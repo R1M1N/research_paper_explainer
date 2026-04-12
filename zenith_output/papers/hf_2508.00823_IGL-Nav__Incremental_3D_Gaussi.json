@@ -1,0 +1,31 @@
+{
+  "id": "2508.00823",
+  "title": "IGL-Nav: Incremental 3D Gaussian Localization for Image-goal Navigation",
+  "abstract": "Visual navigation with an image as goal is a fundamental and challenging\nproblem. Conventional methods either rely on end-to-end RL learning or\nmodular-based policy with topological graph or BEV map as memory, which cannot\nfully model the geometric relationship between the explored 3D environment and\nthe goal image. In order to efficiently and accurately localize the goal image\nin 3D space, we build our navigation system upon the renderable 3D gaussian\n(3DGS) representation. However, due to the computational intensity of 3DGS\noptimization and the large search space of 6-DoF camera pose, directly\nleveraging 3DGS for image localization during agent exploration process is\nprohibitively inefficient. To this end, we propose IGL-Nav, an Incremental 3D\nGaussian Localization framework for efficient and 3D-aware image-goal\nnavigation. Specifically, we incrementally update the scene representation as\nnew images arrive with feed-forward monocular prediction. Then we coarsely\nlocalize the goal by leveraging the geometric information for discrete space\nmatching, which can be equivalent to efficient 3D convolution. When the agent\nis close to the goal, we finally solve the fine target pose with optimization\nvia differentiable rendering. The proposed IGL-Nav outperforms existing\nstate-of-the-art methods by a large margin across diverse experimental\nconfigurations. It can also handle the more challenging free-view image-goal\nsetting and be deployed on real-world robotic platform using a cellphone to\ncapture goal image at arbitrary pose. Project page:\nhttps://gwxuan.github.io/IGL-Nav/.",
+  "hf_url": "https://huggingface.co/papers/2508.00823",
+  "arxiv_url": "https://arxiv.org/abs/2508.00823",
+  "published_at": "2025-08-01T17:59:56.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/GWxuan/IGL-Nav",
+  "org": null,
+  "tags": [
+    "renderable 3D gaussian",
+    "3DGS",
+    "6-DoF camera pose",
+    "feed-forward monocular prediction",
+    "discrete space matching",
+    "differentiable rendering",
+    "IGL-Nav",
+    "image-goal navigation",
+    "free-view image-goal setting"
+  ],
+  "authors": [
+    "Wenxuan Guo",
+    "Xiuwei Xu",
+    "Hang Yin",
+    "Ziwei Wang",
+    "Jianjiang Feng",
+    "Jie Zhou",
+    "Jiwen Lu"
+  ]
+}

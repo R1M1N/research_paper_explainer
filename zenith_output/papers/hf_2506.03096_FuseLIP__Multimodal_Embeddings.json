@@ -1,0 +1,31 @@
+{
+  "id": "2506.03096",
+  "title": "FuseLIP: Multimodal Embeddings via Early Fusion of Discrete Tokens",
+  "abstract": "Contrastive language-image pre-training aligns the features of text-image\npairs in a common latent space via distinct encoders for each modality. While\nthis approach achieves impressive performance in several zero-shot tasks, it\ncannot natively handle multimodal inputs, i.e., encoding image and text into a\nsingle feature vector. As a remedy, it is common practice to use additional\nmodules to merge the features extracted by the unimodal encoders. In this work,\nwe present FuseLIP, an alternative architecture for multimodal embedding.\nLeveraging recent progress in discrete image tokenizers, we propose to use a\nsingle transformer model which operates on an extended vocabulary of text and\nimage tokens. This early fusion approach allows the different modalities to\ninteract at each depth of encoding and obtain richer representations compared\nto common late fusion. We collect new datasets for multimodal pre-training and\nevaluation, designing challenging tasks for multimodal encoder models. We show\nthat FuseLIP outperforms other approaches in multimodal embedding tasks such as\nVQA and text-guided image transformation retrieval, while being comparable to\nbaselines on unimodal tasks.",
+  "hf_url": "https://huggingface.co/papers/2506.03096",
+  "arxiv_url": "https://arxiv.org/abs/2506.03096",
+  "published_at": "2025-06-03T17:27:12.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/chs20/fuselip",
+  "org": null,
+  "tags": [
+    "contrastive language-image pre-training",
+    "latent space",
+    "unimodal encoders",
+    "multimodal inputs",
+    "feature vector",
+    "late fusion",
+    "early fusion",
+    "transformer model",
+    "discrete image tokenizers",
+    "multimodal pre-training",
+    "VQA",
+    "text-guided image transformation retrieval"
+  ],
+  "authors": [
+    "Christian Schlarmann",
+    "Francesco Croce",
+    "Nicolas Flammarion",
+    "Matthias Hein"
+  ]
+}

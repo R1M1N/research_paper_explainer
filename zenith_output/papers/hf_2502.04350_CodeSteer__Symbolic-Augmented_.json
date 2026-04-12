@@ -1,0 +1,34 @@
+{
+  "id": "2502.04350",
+  "title": "CodeSteer: Symbolic-Augmented Language Models via Code/Text Guidance",
+  "abstract": "Existing methods fail to effectively steer Large Language Models (LLMs)\nbetween textual reasoning and code generation, leaving symbolic computing\ncapabilities underutilized. We introduce CodeSteer, an effective method for\nguiding LLM code/text generation. We construct a comprehensive benchmark\nSymBench comprising 37 symbolic tasks with adjustable complexity and also\nsynthesize datasets of 12k multi-round guidance/generation trajectories and\n5.5k guidance comparison pairs. We fine-tune the Llama-3-8B model with a newly\ndesigned multi-round supervised fine-tuning (SFT) and direct preference\noptimization (DPO). The resulting model, CodeSteerLLM, augmented with the\nproposed symbolic and self-answer checkers, effectively guides the code/text\ngeneration of larger models. Augmenting GPT-4o with CodeSteer raises its\naverage performance score from 53.3 to 86.4, even outperforming the existing\nbest LLM OpenAI o1 (82.7), o1-preview (74.8), and DeepSeek R1 (76.8) across all\n37 tasks (28 seen, 9 unseen). Trained for GPT-4o, CodeSteer demonstrates\nsuperior generalizability, providing an average 41.8 performance boost on\nClaude, Mistral, and GPT-3.5. CodeSteer-guided LLMs fully harness symbolic\ncomputing to maintain strong performance on highly complex tasks. Models,\nDatasets, and Codes are available at\nhttps://github.com/yongchao98/CodeSteer-v1.0.",
+  "hf_url": "https://huggingface.co/papers/2502.04350",
+  "arxiv_url": "https://arxiv.org/abs/2502.04350",
+  "published_at": "2025-02-04T15:53:59.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/yongchao98/CodeSteer-v1.0",
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "symbolic computing",
+    "CodeSteer",
+    "SymBench",
+    "multi-round supervised fine-tuning (SFT)",
+    "direct preference optimization (DPO)",
+    "CodeSteerLLM",
+    "GPT-4o",
+    "OpenAI o1",
+    "o1-preview",
+    "DeepSeek R1",
+    "Claude",
+    "Mistral",
+    "GPT-3.5"
+  ],
+  "authors": [
+    "Yongchao Chen",
+    "Yilun Hao",
+    "Yueying Liu",
+    "Yang Zhang",
+    "Chuchu Fan"
+  ]
+}

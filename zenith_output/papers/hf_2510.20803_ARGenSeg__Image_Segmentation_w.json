@@ -1,0 +1,33 @@
+{
+  "id": "2510.20803",
+  "title": "ARGenSeg: Image Segmentation with Autoregressive Image Generation Model",
+  "abstract": "We propose a novel AutoRegressive Generation-based paradigm for image\nSegmentation (ARGenSeg), achieving multimodal understanding and pixel-level\nperception within a unified framework. Prior works integrating image\nsegmentation into multimodal large language models (MLLMs) typically employ\neither boundary points representation or dedicated segmentation heads. These\nmethods rely on discrete representations or semantic prompts fed into\ntask-specific decoders, which limits the ability of the MLLM to capture\nfine-grained visual details. To address these challenges, we introduce a\nsegmentation framework for MLLM based on image generation, which naturally\nproduces dense masks for target objects. We leverage MLLM to output visual\ntokens and detokenize them into images using an universal VQ-VAE, making the\nsegmentation fully dependent on the pixel-level understanding of the MLLM. To\nreduce inference latency, we employ a next-scale-prediction strategy to\ngenerate required visual tokens in parallel. Extensive experiments demonstrate\nthat our method surpasses prior state-of-the-art approaches on multiple\nsegmentation datasets with a remarkable boost in inference speed, while\nmaintaining strong understanding capabilities.",
+  "hf_url": "https://huggingface.co/papers/2510.20803",
+  "arxiv_url": "https://arxiv.org/abs/2510.20803",
+  "published_at": "2025-10-23T17:58:26.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": "inclusionAI",
+  "tags": [
+    "AutoRegressive Generation",
+    "image segmentation",
+    "multimodal large language models",
+    "boundary points representation",
+    "segmentation heads",
+    "discrete representations",
+    "semantic prompts",
+    "task-specific decoders",
+    "visual tokens",
+    "universal VQ-VAE",
+    "next-scale-prediction strategy"
+  ],
+  "authors": [
+    "Xiaolong Wang",
+    "Lixiang Ru",
+    "Ziyuan Huang",
+    "Kaixiang Ji",
+    "Dandan Zheng",
+    "Jingdong Chen",
+    "Jun Zhou"
+  ]
+}

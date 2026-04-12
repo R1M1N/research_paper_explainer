@@ -1,0 +1,37 @@
+{
+  "id": "2510.13554",
+  "title": "Attention Illuminates LLM Reasoning: The Preplan-and-Anchor Rhythm\n  Enables Fine-Grained Policy Optimization",
+  "abstract": "The reasoning pattern of Large language models (LLMs) remains opaque, and\nReinforcement learning (RL) typically applies uniform credit across an entire\ngeneration, blurring the distinction between pivotal and routine steps. This\nwork positions attention as a privileged substrate that renders the internal\nlogic of LLMs legible, not merely as a byproduct of computation, but as a\nmechanistic blueprint of reasoning itself. We first distinguish attention heads\nbetween locally and globally focused information processing and reveal that\nlocally focused heads produce a sawtooth pattern near the diagonal indicating\nphrasal chunks, while globally focused heads expose tokens that exert broad\ndownstream influence over future tokens. We formalize these with two metrics:\n1) Windowed Average Attention Distance, which measures the extent of backward\nattention within a clipped window; 2) Future Attention Influence, which\nquantifies a token's global importance as the average attention it receives\nfrom subsequent tokens. Taken together, these signals reveal a recurring\npreplan-and-anchor mechanism, where the model first performs a long-range\ncontextual reference to generate an introductory token, which is immediately\nfollowed by or coincides with a semantic anchor token that organizes subsequent\nreasoning. Leveraging these insights, we introduce three novel RL strategies\nthat dynamically perform targeted credit assignment to critical nodes (preplan\ntokens, anchor tokens, and their temporal coupling) and show consistent\nperformance gains across various reasoning tasks. By aligning optimization with\nthe model's intrinsic reasoning rhythm, we aim to transform opaque optimization\ninto an actionable structure-aware process, hoping to offer a potential step\ntoward more transparent and effective optimization of LLM reasoning.",
+  "hf_url": "https://huggingface.co/papers/2510.13554",
+  "arxiv_url": "https://arxiv.org/abs/2510.13554",
+  "published_at": "2025-10-15T13:49:51.000Z",
+  "upvotes": 58,
+  "github_url": null,
+  "org": "alibaba-inc",
+  "tags": [
+    "Large language models",
+    "Reinforcement learning",
+    "attention heads",
+    "locally focused",
+    "globally focused",
+    "Windowed Average Attention Distance",
+    "Future Attention Influence",
+    "preplan tokens",
+    "anchor tokens",
+    "targeted credit assignment"
+  ],
+  "authors": [
+    "Yang Li",
+    "Zhichen Dong",
+    "Yuhan Sun",
+    "Weixun Wang",
+    "Shaopan Xiong",
+    "Yijia Luo",
+    "Jiashun Liu",
+    "Han Lu",
+    "Jiamang Wang",
+    "Wenbo Su",
+    "Bo Zheng",
+    "Junchi Yan"
+  ]
+}

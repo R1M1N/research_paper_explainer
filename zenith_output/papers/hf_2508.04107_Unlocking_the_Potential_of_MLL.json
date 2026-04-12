@@ -1,0 +1,34 @@
+{
+  "id": "2508.04107",
+  "title": "Unlocking the Potential of MLLMs in Referring Expression Segmentation\n  via a Light-weight Mask Decode",
+  "abstract": "Reference Expression Segmentation (RES) aims to segment image regions\nspecified by referring expressions and has become popular with the rise of\nmultimodal large models (MLLMs). While MLLMs excel in semantic understanding,\ntheir token-generation paradigm struggles with pixel-level dense prediction.\nExisting RES methods either couple MLLMs with the parameter-heavy Segment\nAnything Model (SAM) with 632M network parameters or adopt SAM-free lightweight\npipelines that sacrifice accuracy. To address the trade-off between performance\nand cost, we specifically propose MLLMSeg, a novel framework that fully\nexploits the inherent visual detail features encoded in the MLLM vision encoder\nwithout introducing an extra visual encoder. Besides, we propose a\ndetail-enhanced and semantic-consistent feature fusion module (DSFF) that fully\nintegrates the detail-related visual feature with the semantic-related feature\noutput by the large language model (LLM) of MLLM. Finally, we establish a\nlight-weight mask decoder with only 34M network parameters that optimally\nleverages detailed spatial features from the visual encoder and semantic\nfeatures from the LLM to achieve precise mask prediction. Extensive experiments\ndemonstrate that our method generally surpasses both SAM-based and SAM-free\ncompetitors, striking a better balance between performance and cost. Code is\navailable at https://github.com/jcwang0602/MLLMSeg.",
+  "hf_url": "https://huggingface.co/papers/2508.04107",
+  "arxiv_url": "https://arxiv.org/abs/2508.04107",
+  "published_at": "2025-08-06T06:06:52.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/jcwang0602/MLLMSeg",
+  "org": null,
+  "tags": [
+    "Reference Expression Segmentation",
+    "multimodal large models",
+    "MLLMs",
+    "Segment Anything Model",
+    "SAM",
+    "parameter-heavy",
+    "lightweight pipelines",
+    "MLLMSeg",
+    "feature fusion module",
+    "DSFF",
+    "detail-enhanced",
+    "semantic-consistent",
+    "mask decoder",
+    "precise mask prediction"
+  ],
+  "authors": [
+    "Jingchao Wang",
+    "Zhijian Wu",
+    "Dingjiang Huang",
+    "Yefeng Zheng",
+    "Hong Wang"
+  ]
+}

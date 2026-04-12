@@ -1,0 +1,22 @@
+{
+  "id": "2505.16886",
+  "title": "Don't \"Overthink\" Passage Reranking: Is Reasoning Truly Necessary?",
+  "abstract": "With the growing success of reasoning models across complex natural language\ntasks, researchers in the Information Retrieval (IR) community have begun\nexploring how similar reasoning capabilities can be integrated into passage\nrerankers built on Large Language Models (LLMs). These methods typically employ\nan LLM to produce an explicit, step-by-step reasoning process before arriving\nat a final relevance prediction. But, does reasoning actually improve reranking\naccuracy? In this paper, we dive deeper into this question, studying the impact\nof the reasoning process by comparing reasoning-based pointwise rerankers\n(ReasonRR) to standard, non-reasoning pointwise rerankers (StandardRR) under\nidentical training conditions, and observe that StandardRR generally\noutperforms ReasonRR. Building on this observation, we then study the\nimportance of reasoning to ReasonRR by disabling its reasoning process\n(ReasonRR-NoReason), and find that ReasonRR-NoReason is surprisingly more\neffective than ReasonRR. Examining the cause of this result, our findings\nreveal that reasoning-based rerankers are limited by the LLM's reasoning\nprocess, which pushes it toward polarized relevance scores and thus fails to\nconsider the partial relevance of passages, a key factor for the accuracy of\npointwise rerankers.",
+  "hf_url": "https://huggingface.co/papers/2505.16886",
+  "arxiv_url": "https://arxiv.org/abs/2505.16886",
+  "published_at": "2025-05-22T16:41:37.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "pointwise rerankers",
+    "reasoning process"
+  ],
+  "authors": [
+    "Nour Jedidi",
+    "Yung-Sung Chuang",
+    "James Glass",
+    "Jimmy Lin"
+  ]
+}

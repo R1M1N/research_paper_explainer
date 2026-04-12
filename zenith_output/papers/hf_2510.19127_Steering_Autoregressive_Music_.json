@@ -1,0 +1,30 @@
+{
+  "id": "2510.19127",
+  "title": "Steering Autoregressive Music Generation with Recursive Feature Machines",
+  "abstract": "Controllable music generation remains a significant challenge, with existing\nmethods often requiring model retraining or introducing audible artifacts. We\nintroduce MusicRFM, a framework that adapts Recursive Feature Machines (RFMs)\nto enable fine-grained, interpretable control over frozen, pre-trained music\nmodels by directly steering their internal activations. RFMs analyze a model's\ninternal gradients to produce interpretable \"concept directions\", or specific\naxes in the activation space that correspond to musical attributes like notes\nor chords. We first train lightweight RFM probes to discover these directions\nwithin MusicGen's hidden states; then, during inference, we inject them back\ninto the model to guide the generation process in real-time without per-step\noptimization. We present advanced mechanisms for this control, including\ndynamic, time-varying schedules and methods for the simultaneous enforcement of\nmultiple musical properties. Our method successfully navigates the trade-off\nbetween control and generation quality: we can increase the accuracy of\ngenerating a target musical note from 0.23 to 0.82, while text prompt adherence\nremains within approximately 0.02 of the unsteered baseline, demonstrating\neffective control with minimal impact on prompt fidelity. We release code to\nencourage further exploration on RFMs in the music domain.",
+  "hf_url": "https://huggingface.co/papers/2510.19127",
+  "arxiv_url": "https://arxiv.org/abs/2510.19127",
+  "published_at": "2025-10-21T23:23:14.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/astradzhao/music-rfm",
+  "org": null,
+  "tags": [
+    "Recursive Feature Machines",
+    "RFMs",
+    "concept directions",
+    "activation space",
+    "MusicGen",
+    "hidden states",
+    "dynamic schedules",
+    "simultaneous enforcement",
+    "musical properties",
+    "text prompt adherence"
+  ],
+  "authors": [
+    "Daniel Zhao",
+    "Daniel Beaglehole",
+    "Taylor Berg-Kirkpatrick",
+    "Julian McAuley",
+    "Zachary Novack"
+  ]
+}

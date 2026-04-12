@@ -1,0 +1,31 @@
+{
+  "id": "2509.24817",
+  "title": "UP2You: Fast Reconstruction of Yourself from Unconstrained Photo\n  Collections",
+  "abstract": "We present UP2You, the first tuning-free solution for reconstructing\nhigh-fidelity 3D clothed portraits from extremely unconstrained in-the-wild 2D\nphotos. Unlike previous approaches that require \"clean\" inputs (e.g., full-body\nimages with minimal occlusions, or well-calibrated cross-view captures), UP2You\ndirectly processes raw, unstructured photographs, which may vary significantly\nin pose, viewpoint, cropping, and occlusion. Instead of compressing data into\ntokens for slow online text-to-3D optimization, we introduce a data rectifier\nparadigm that efficiently converts unconstrained inputs into clean, orthogonal\nmulti-view images in a single forward pass within seconds, simplifying the 3D\nreconstruction. Central to UP2You is a pose-correlated feature aggregation\nmodule (PCFA), that selectively fuses information from multiple reference\nimages w.r.t. target poses, enabling better identity preservation and nearly\nconstant memory footprint, with more observations. We also introduce a\nperceiver-based multi-reference shape predictor, removing the need for\npre-captured body templates. Extensive experiments on 4D-Dress, PuzzleIOI, and\nin-the-wild captures demonstrate that UP2You consistently surpasses previous\nmethods in both geometric accuracy (Chamfer-15%, P2S-18% on PuzzleIOI) and\ntexture fidelity (PSNR-21%, LPIPS-46% on 4D-Dress). UP2You is efficient (1.5\nminutes per person), and versatile (supports arbitrary pose control, and\ntraining-free multi-garment 3D virtual try-on), making it practical for\nreal-world scenarios where humans are casually captured. Both models and code\nwill be released to facilitate future research on this underexplored task.\nProject Page: https://zcai0612.github.io/UP2You",
+  "hf_url": "https://huggingface.co/papers/2509.24817",
+  "arxiv_url": "https://arxiv.org/abs/2509.24817",
+  "published_at": "2025-09-29T14:06:00.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/zcai0612/UP2You",
+  "org": null,
+  "tags": [
+    "data rectifier",
+    "pose-correlated feature aggregation",
+    "perceiver-based multi-reference shape predictor",
+    "Chamfer",
+    "P2S",
+    "PSNR",
+    "LPIPS",
+    "3D reconstruction",
+    "3D virtual try-on"
+  ],
+  "authors": [
+    "Zeyu Cai",
+    "Ziyang Li",
+    "Xiaoben Li",
+    "Boqian Li",
+    "Zeyu Wang",
+    "Zhenyu Zhang",
+    "Yuliang Xiu"
+  ]
+}

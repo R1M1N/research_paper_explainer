@@ -1,0 +1,29 @@
+{
+  "id": "2503.17126",
+  "title": "Modifying Large Language Model Post-Training for Diverse Creative\n  Writing",
+  "abstract": "As creative writing tasks do not have singular correct answers, large\nlanguage models (LLMs) trained to perform these tasks should be able to\ngenerate diverse valid outputs. However, LLM post-training often focuses on\nimproving generation quality but neglects to facilitate output diversity.\nHence, in creative writing generation, we investigate post-training approaches\nto promote both output diversity and quality. Our core idea is to include\ndeviation -- the degree of difference between a training sample and all other\nsamples with the same prompt -- in the training objective to facilitate\nlearning from rare high-quality instances. By adopting our approach to direct\npreference optimization (DPO) and odds ratio preference optimization (ORPO), we\ndemonstrate that we can promote the output diversity of trained models while\nminimally decreasing quality. Our best model with 8B parameters could achieve\non-par diversity as a human-created dataset while having output quality similar\nto the best instruction-tuned models we examined, GPT-4o and DeepSeek-R1. We\nfurther validate our approaches with a human evaluation, an ablation, and a\ncomparison to an existing diversification approach, DivPO.",
+  "hf_url": "https://huggingface.co/papers/2503.17126",
+  "arxiv_url": "https://arxiv.org/abs/2503.17126",
+  "published_at": "2025-03-21T13:21:45.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/mj-storytelling/DiversityTuning",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "direct preference optimization (DPO)",
+    "odds ratio preference optimization (ORPO)",
+    "deviation",
+    "human-created dataset",
+    "DivPO",
+    "instruction-tuned models",
+    "GPT-4o",
+    "DeepSeek-R1"
+  ],
+  "authors": [
+    "John Joon Young Chung",
+    "Vishakh Padmakumar",
+    "Melissa Roemmele",
+    "Yuqian Sun",
+    "Max Kreminski"
+  ]
+}

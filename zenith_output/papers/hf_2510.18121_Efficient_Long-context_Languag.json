@@ -1,0 +1,34 @@
+{
+  "id": "2510.18121",
+  "title": "Efficient Long-context Language Model Training by Core Attention\n  Disaggregation",
+  "abstract": "We present core attention disaggregation (CAD), a technique that improves\nlong-context large language model training by decoupling the core attention\ncomputation, softmax(QK^T)V, from the rest of the model and executing it on a\nseparate pool of devices. In existing systems, core attention is colocated with\nother layers; at long context lengths, its quadratic compute growth compared to\nthe near-linear growth of other components causes load imbalance and stragglers\nacross data and pipeline parallel groups. CAD is enabled by two observations.\nFirst, core attention is stateless: it has no trainable parameters and only\nminimal transient data, so balancing reduces to scheduling compute-bound tasks.\nSecond, it is composable: modern attention kernels retain high efficiency when\nprocessing fused batches of token-level shards with arbitrary lengths. CAD\npartitions core attention into token-level tasks and dispatches them to\ndedicated attention servers, which dynamically rebatch tasks to equalize\ncompute without sacrificing kernel efficiency. We implement CAD in a system\ncalled DistCA, which uses a ping-pong execution scheme to fully overlap\ncommunication with computation and in-place execution on attention servers to\nreduce memory use. On 512 H200 GPUs and context lengths up to 512k tokens,\nDistCA improves end-to-end training throughput by up to 1.35x, eliminates data\nand pipeline parallel stragglers, and achieves near-perfect compute and memory\nbalance.",
+  "hf_url": "https://huggingface.co/papers/2510.18121",
+  "arxiv_url": "https://arxiv.org/abs/2510.18121",
+  "published_at": "2025-10-20T21:40:51.000Z",
+  "upvotes": 123,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "core attention disaggregation",
+    "core attention",
+    "softmax(QK^T)V",
+    "data parallel",
+    "pipeline parallel",
+    "token-level shards",
+    "attention servers",
+    "DistCA",
+    "ping-pong execution",
+    "in-place execution"
+  ],
+  "authors": [
+    "Yonghao Zhuang",
+    "Junda Chen",
+    "Bo Pang",
+    "Yi Gu",
+    "Yibo Zhu",
+    "Yimin Jiang",
+    "Ion Stoica",
+    "Eric Xing",
+    "Hao Zhang"
+  ]
+}

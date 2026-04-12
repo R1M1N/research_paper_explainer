@@ -1,0 +1,28 @@
+{
+  "id": "2510.14211",
+  "title": "LiteStage: Latency-aware Layer Skipping for Multi-stage Reasoning",
+  "abstract": "Multi-stage reasoning has emerged as an effective strategy for enhancing the\nreasoning capability of small language models by decomposing complex problems\ninto sequential sub-stages. However, this comes at the cost of increased\nlatency. We observe that existing adaptive acceleration techniques, such as\nlayer skipping, struggle to balance efficiency and accuracy in this setting due\nto two key challenges: (1) stage-wise variation in skip sensitivity, and (2)\nthe generation of redundant output tokens. To address these, we propose\nLiteStage, a latency-aware layer skipping framework for multi-stage reasoning.\nLiteStage combines a stage-wise offline search that allocates optimal layer\nbudgets with an online confidence-based generation early exit to suppress\nunnecessary decoding. Experiments on three benchmarks, e.g., OBQA, CSQA, and\nStrategyQA, show that LiteStage achieves up to 1.70x speedup with less than\n4.0% accuracy loss, outperforming prior training-free layer skipping methods.",
+  "hf_url": "https://huggingface.co/papers/2510.14211",
+  "arxiv_url": "https://arxiv.org/abs/2510.14211",
+  "published_at": "2025-10-16T01:37:39.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": "SNU-VLSI",
+  "tags": [
+    "multi-stage reasoning",
+    "layer skipping",
+    "stage-wise variation",
+    "skip sensitivity",
+    "redundant output tokens",
+    "confidence-based generation",
+    "early exit",
+    "OBQA",
+    "CSQA",
+    "StrategyQA"
+  ],
+  "authors": [
+    "Beomseok Kang",
+    "Jiwon Song",
+    "Jae-Joon Kim"
+  ]
+}

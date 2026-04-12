@@ -1,0 +1,37 @@
+{
+  "id": "2505.21862",
+  "title": "Towards Scalable Language-Image Pre-training for 3D Medical Imaging",
+  "abstract": "Language-image pre-training has demonstrated strong performance in 2D medical\nimaging, but its success in 3D modalities such as CT and MRI remains limited\ndue to the high computational demands of volumetric data, which pose a\nsignificant barrier to training on large-scale, uncurated clinical studies. In\nthis study, we introduce Hierarchical attention for Language-Image Pre-training\n(HLIP), a scalable pre-training framework for 3D medical imaging. HLIP adopts a\nlightweight hierarchical attention mechanism inspired by the natural hierarchy\nof radiology data: slice, scan, and study. This mechanism exhibits strong\ngeneralizability, e.g., +4.3% macro AUC on the Rad-ChestCT benchmark when\npre-trained on CT-RATE. Moreover, the computational efficiency of HLIP enables\ndirect training on uncurated datasets. Trained on 220K patients with 3.13\nmillion scans for brain MRI and 240K patients with 1.44 million scans for head\nCT, HLIP achieves state-of-the-art performance, e.g., +32.4% balanced ACC on\nthe proposed publicly available brain MRI benchmark Pub-Brain-5; +1.4% and\n+6.9% macro AUC on head CT benchmarks RSNA and CQ500, respectively. These\nresults demonstrate that, with HLIP, directly pre-training on uncurated\nclinical datasets is a scalable and effective direction for language-image\npre-training in 3D medical imaging. The code is available at\nhttps://github.com/Zch0414/hlip",
+  "hf_url": "https://huggingface.co/papers/2505.21862",
+  "arxiv_url": "https://arxiv.org/abs/2505.21862",
+  "published_at": "2025-05-28T01:16:34.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/Zch0414/hlip",
+  "org": null,
+  "tags": [
+    "Hierarchical attention",
+    "language-image pre-training",
+    "HLIP",
+    "radiology data",
+    "macro AUC",
+    "balanced ACC",
+    "Rad-ChestCT",
+    "CT-RATE",
+    "brain MRI",
+    "head CT",
+    "Pub-Brain-5",
+    "RSNA",
+    "CQ500"
+  ],
+  "authors": [
+    "Chenhui Zhao",
+    "Yiwei Lyu",
+    "Asadur Chowdury",
+    "Edward Harake",
+    "Akhil Kondepudi",
+    "Akshay Rao",
+    "Xinhai Hou",
+    "Honglak Lee",
+    "Todd Hollon"
+  ]
+}

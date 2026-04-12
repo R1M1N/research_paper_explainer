@@ -1,0 +1,41 @@
+{
+  "id": "2509.06733",
+  "title": "Reinforcement Learning Foundations for Deep Research Systems: A Survey",
+  "abstract": "Deep research systems, agentic AI that solve complex, multi-step tasks by\ncoordinating reasoning, search across the open web and user files, and tool\nuse, are moving toward hierarchical deployments with a Planner, Coordinator,\nand Executors. In practice, training entire stacks end-to-end remains\nimpractical, so most work trains a single planner connected to core tools such\nas search, browsing, and code. While SFT imparts protocol fidelity, it suffers\nfrom imitation and exposure biases and underuses environment feedback.\nPreference alignment methods such as DPO are schema and proxy-dependent,\noff-policy, and weak for long-horizon credit assignment and multi-objective\ntrade-offs. A further limitation of SFT and DPO is their reliance on human\ndefined decision points and subskills through schema design and labeled\ncomparisons. Reinforcement learning aligns with closed-loop, tool-interaction\nresearch by optimizing trajectory-level policies, enabling exploration,\nrecovery behaviors, and principled credit assignment, and it reduces dependence\non such human priors and rater biases.\n  This survey is, to our knowledge, the first dedicated to the RL foundations\nof deep research systems. It systematizes work after DeepSeek-R1 along three\naxes: (i) data synthesis and curation; (ii) RL methods for agentic research\ncovering stability, sample efficiency, long context handling, reward and credit\ndesign, multi-objective optimization, and multimodal integration; and (iii)\nagentic RL training systems and frameworks. We also cover agent architecture\nand coordination, as well as evaluation and benchmarks, including recent QA,\nVQA, long-form synthesis, and domain-grounded, tool-interaction tasks. We\ndistill recurring patterns, surface infrastructure bottlenecks, and offer\npractical guidance for training robust, transparent deep research agents with\nRL.",
+  "hf_url": "https://huggingface.co/papers/2509.06733",
+  "arxiv_url": "https://arxiv.org/abs/2509.06733",
+  "published_at": "2025-09-08T14:27:23.000Z",
+  "upvotes": 32,
+  "github_url": "https://github.com/wenjunli-0/deepresearch-survey",
+  "org": null,
+  "tags": [
+    "Reinforcement learning",
+    "trajectory-level policies",
+    "exploration",
+    "recovery behaviors",
+    "credit assignment",
+    "multi-objective optimization",
+    "multimodal integration",
+    "agent architecture",
+    "coordination",
+    "evaluation",
+    "benchmarks",
+    "QA",
+    "VQA",
+    "long-form synthesis",
+    "domain-grounded tasks"
+  ],
+  "authors": [
+    "Wenjun Li",
+    "Zhi Chen",
+    "Jingru Lin",
+    "Hannan Cao",
+    "Wei Han",
+    "Sheng Liang",
+    "Zhi Zhang",
+    "Kuicai Dong",
+    "Dexun Li",
+    "Chen Zhang",
+    "Yong Liu"
+  ]
+}

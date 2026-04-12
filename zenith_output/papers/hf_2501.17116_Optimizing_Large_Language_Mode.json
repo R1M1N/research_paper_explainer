@@ -1,0 +1,35 @@
+{
+  "id": "2501.17116",
+  "title": "Optimizing Large Language Model Training Using FP4 Quantization",
+  "abstract": "The growing computational demands of training large language models (LLMs)\nnecessitate more efficient methods. Quantized training presents a promising\nsolution by enabling low-bit arithmetic operations to reduce these costs. While\nFP8 precision has demonstrated feasibility, leveraging FP4 remains a challenge\ndue to significant quantization errors and limited representational capacity.\nThis work introduces the first FP4 training framework for LLMs, addressing\nthese challenges with two key innovations: a differentiable quantization\nestimator for precise weight updates and an outlier clamping and compensation\nstrategy to prevent activation collapse. To ensure stability, the framework\nintegrates a mixed-precision training scheme and vector-wise quantization.\nExperimental results demonstrate that our FP4 framework achieves accuracy\ncomparable to BF16 and FP8, with minimal degradation, scaling effectively to\n13B-parameter LLMs trained on up to 100B tokens. With the emergence of\nnext-generation hardware supporting FP4, our framework sets a foundation for\nefficient ultra-low precision training.",
+  "hf_url": "https://huggingface.co/papers/2501.17116",
+  "arxiv_url": "https://arxiv.org/abs/2501.17116",
+  "published_at": "2025-01-28T18:04:50.000Z",
+  "upvotes": 36,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "quantized training",
+    "FP4",
+    "LLMs",
+    "FP8",
+    "differentiable quantization",
+    "outlier clamping",
+    "activation collapse",
+    "mixed-precision training",
+    "vector-wise quantization",
+    "BF16",
+    "parameter-efficient",
+    "token-wise training"
+  ],
+  "authors": [
+    "Ruizhe Wang",
+    "Yeyun Gong",
+    "Xiao Liu",
+    "Guoshuai Zhao",
+    "Ziyue Yang",
+    "Baining Guo",
+    "Zhengjun Zha",
+    "Peng Cheng"
+  ]
+}

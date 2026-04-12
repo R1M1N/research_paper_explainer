@@ -1,0 +1,32 @@
+{
+  "id": "2507.15375",
+  "title": "STITCH: Simultaneous Thinking and Talking with Chunked Reasoning for\n  Spoken Language Models",
+  "abstract": "Spoken Language Models (SLMs) are designed to take speech inputs and produce\nspoken responses. However, current SLMs lack the ability to perform an\ninternal, unspoken thinking process before responding. In contrast, humans\ntypically engage in complex mental reasoning internally, enabling them to\ncommunicate ideas clearly and concisely. Thus, integrating an unspoken thought\nprocess into SLMs is highly desirable. While naively generating a complete\nchain-of-thought (CoT) reasoning before starting to talk can enable thinking\nfor SLMs, this induces additional latency for the speech response, as the CoT\nreasoning can be arbitrarily long. To solve this issue, we propose Stitch, a\nnovel generation method that alternates between the generation of unspoken\nreasoning chunks and spoken response chunks. Since the audio duration of a\nchunk of spoken response is much longer than the time to generate the tokens in\na chunk of spoken response, we use the remaining free time to generate the\nunspoken reasoning tokens. When a chunk of audio is played to the user, the\nmodel continues to generate the next unspoken reasoning chunk, achieving\nsimultaneous thinking and talking. Remarkably, Stitch matches the latency of\nbaselines that cannot generate unspoken CoT by design while outperforming those\nbaselines by 15% on math reasoning datasets; Stitch also performs equally well\non non-reasoning datasets as those baseline models. Some animations and\ndemonstrations are on the project page: https://d223302.github.io/STITCH.",
+  "hf_url": "https://huggingface.co/papers/2507.15375",
+  "arxiv_url": "https://arxiv.org/abs/2507.15375",
+  "published_at": "2025-07-21T08:30:03.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/d223302/STITCH",
+  "org": null,
+  "tags": [
+    "Spoken Language Models",
+    "chain-of-thought",
+    "unspoken reasoning",
+    "spoken response",
+    "audio duration",
+    "tokens",
+    "math reasoning datasets"
+  ],
+  "authors": [
+    "Cheng-Han Chiang",
+    "Xiaofei Wang",
+    "Linjie Li",
+    "Chung-Ching Lin",
+    "Kevin Lin",
+    "Shujie Liu",
+    "Zhendong Wang",
+    "Zhengyuan Yang",
+    "Hung-yi Lee",
+    "Lijuan Wang"
+  ]
+}

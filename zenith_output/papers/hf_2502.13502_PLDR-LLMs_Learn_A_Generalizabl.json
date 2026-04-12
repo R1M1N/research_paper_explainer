@@ -1,0 +1,35 @@
+{
+  "id": "2502.13502",
+  "title": "PLDR-LLMs Learn A Generalizable Tensor Operator That Can Replace Its Own\n  Deep Neural Net At Inference",
+  "abstract": "We show that Large Language Model from Power Law Decoder Representations\n(PLDR-LLM) is a foundational model whose deductive outputs are invariant\ntensors up to a small perturbation. PLDR-LLM learns a singularity condition for\nthe deductive outputs that enable the once-inferred energy-curvature tensor\nG_{LM} to replace the deep neural network of power law graph\nattention (PLGA) generating the deductive outputs at inference. We demonstrate\nthat a cache for G_{LM} (G-cache) and KV-cache can be implemented in\na straightforward manner to improve the inference time. The invariance and\ngeneralizable nature of deductive outputs is at a very high fidelity where\ndeductive outputs have same RMSE and determinant values up to 15 decimal places\nafter caching, and zero-shot benchmark scores remain unchanged. Ablation\nstudies show that learned deductive outputs have distinct loss and accuracy\ncharacteristics from models pretrained with transferred, randomly initialized\nor identity tensors as a constant tensor operator and an LLM with scaled-dot\nproduct attention (SDPA) is a special case of PLDR-LLM where G_{LM}\nis predefined as identity. The observed invariance characteristic introduces a\nnovel asymmetry between training and inference phases with caching. We outline\nobserved common characteristics of the deductive outputs for the learned\nsingularity condition. We provide an implementation of a training and inference\nframework for PLDR-LLM with KV-cache and G-cache.",
+  "hf_url": "https://huggingface.co/papers/2502.13502",
+  "arxiv_url": "https://arxiv.org/abs/2502.13502",
+  "published_at": "2025-02-19T07:43:36.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/burcgokden/PLDR-LLM-with-KVG-cache",
+  "org": "FromtheskyResearchLabs",
+  "tags": [
+    "PLDR-LLM",
+    "deducitve outputs",
+    "invariant tensors",
+    "singularity condition",
+    "energy-curvature tensor",
+    "$\\mathbf{G}_{LM}$",
+    "power law graph attention (PLGA)",
+    "cache",
+    "G-cache",
+    "KV-cache",
+    "inference time",
+    "RMSE",
+    "determinant",
+    "zero-shot benchmark scores",
+    "ablation studies",
+    "loss",
+    "accuracy",
+    "scaled-dot product attention (SDPA)",
+    "asymmetric training and inference phases"
+  ],
+  "authors": [
+    "Burc Gokden"
+  ]
+}

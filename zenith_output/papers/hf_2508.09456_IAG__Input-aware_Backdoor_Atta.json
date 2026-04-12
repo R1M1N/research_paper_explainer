@@ -1,0 +1,31 @@
+{
+  "id": "2508.09456",
+  "title": "IAG: Input-aware Backdoor Attack on VLMs for Visual Grounding",
+  "abstract": "Vision-language models (VLMs) have shown significant advancements in tasks\nsuch as visual grounding, where they localize specific objects in images based\non natural language queries and images. However, security issues in visual\ngrounding tasks for VLMs remain underexplored, especially in the context of\nbackdoor attacks. In this paper, we introduce a novel input-aware backdoor\nattack method, IAG, designed to manipulate the grounding behavior of VLMs. This\nattack forces the model to ground a specific target object in the input image,\nregardless of the user's query. We propose an adaptive trigger generator that\nembeds the semantic information of the attack target's description into the\noriginal image using a text-conditional U-Net, thereby overcoming the\nopen-vocabulary attack challenge. To ensure the attack's stealthiness, we\nutilize a reconstruction loss to minimize visual discrepancies between poisoned\nand clean images. Additionally, we introduce a unified method for generating\nattack data. IAG is evaluated theoretically and empirically, demonstrating its\nfeasibility and effectiveness. Notably, our ASR@0.5 on InternVL-2.5-8B reaches\nover 65\\% on various testing sets. IAG also shows promising potential on\nmanipulating Ferret-7B and LlaVA-1.5-7B with very little accuracy decrease on\nclean samples. Extensive specific experiments, such as ablation study and\npotential defense, also indicate the robustness and transferability of our\nattack.",
+  "hf_url": "https://huggingface.co/papers/2508.09456",
+  "arxiv_url": "https://arxiv.org/abs/2508.09456",
+  "published_at": "2025-08-13T03:22:19.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "visual grounding",
+    "backdoor attacks",
+    "input-aware backdoor attack",
+    "adaptive trigger generator",
+    "text-conditional U-Net",
+    "reconstruction loss",
+    "ASR@0.5",
+    "InternVL-2.5-8B",
+    "Ferret-7B",
+    "LlaVA-1.5-7B",
+    "ablation study",
+    "potential defense"
+  ],
+  "authors": [
+    "Junxian Li",
+    "Beining Xu",
+    "Di Zhang"
+  ]
+}

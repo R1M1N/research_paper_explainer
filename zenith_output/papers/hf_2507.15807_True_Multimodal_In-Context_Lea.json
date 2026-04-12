@@ -1,0 +1,30 @@
+{
+  "id": "2507.15807",
+  "title": "True Multimodal In-Context Learning Needs Attention to the Visual\n  Context",
+  "abstract": "Multimodal Large Language Models (MLLMs), built on powerful language\nbackbones, have enabled Multimodal In-Context Learning (MICL)-adapting to new\ntasks from a few multimodal demonstrations consisting of images, questions, and\nanswers. Despite showing noticeable improvement on standard vision-language\ndatasets, current MLLMs struggle to leverage visual information in the\ndemonstrations. Specifically, they tend to neglect visual cues and over-rely on\ntextual patterns, leading to mere text imitation rather than genuine multimodal\nadaptation. This behavior makes MICL still unimodal and largely restricts its\npractical utility. More importantly, this limitation is often concealed by the\nimproved performance on tasks that do not require understanding the visual\ncontext. As a result, how to effectively enhance MICL ability and reliably\nevaluate the MICL performance remains underexplored. To address these issues,\nwe first introduce Dynamic Attention Reallocation (DARA), an efficient\nfine-tuning strategy that encourages models to attend to the visual context by\nrebalancing attention across visual and textual tokens. In addition, we present\nTrueMICL, an MICL-dedicated dataset with both support and test sets that\nexplicitly requires the integration of multimodal information-particularly\nvisual content-for correct task completion. Extensive experiments demonstrate\nthe effectiveness of our holistic solution, showcasing substantial improvements\nin the true multimodal in-context learning capabilities. Code and datasets are\navailable at https://chenxshuo.github.io/true-micl-colm .",
+  "hf_url": "https://huggingface.co/papers/2507.15807",
+  "arxiv_url": "https://arxiv.org/abs/2507.15807",
+  "published_at": "2025-07-21T17:08:18.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/chenxshuo/true-micl",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "Multimodal In-Context Learning",
+    "Dynamic Attention Reallocation",
+    "TrueMICL",
+    "multimodal information",
+    "visual context",
+    "in-context learning capabilities"
+  ],
+  "authors": [
+    "Shuo Chen",
+    "Jianzhe Liu",
+    "Zhen Han",
+    "Yan Xia",
+    "Daniel Cremers",
+    "Philip Torr",
+    "Volker Tresp",
+    "Jindong Gu"
+  ]
+}

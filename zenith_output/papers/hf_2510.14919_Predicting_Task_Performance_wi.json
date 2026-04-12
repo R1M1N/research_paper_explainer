@@ -1,0 +1,39 @@
+{
+  "id": "2510.14919",
+  "title": "Predicting Task Performance with Context-aware Scaling Laws",
+  "abstract": "Scaling laws have transformed our understanding of large language models by\nlinking upstream metrics like cross-entropy loss to design factors such as\nmodel size, training data, and compute. However, these conventional laws fail\nto capture downstream task performance, where context plays a critical role. In\nthis work, we propose a straightforward, interpretable framework that jointly\nmodels downstream performance as a function of the training compute and the\nprovided context. We empirically validate our framework by fitting it on the\nobserved downstream performance of extended-context variants of Llama-2-7B and\nLlama-2-13B across 65,500 unique instances spanning three tasks: arithmetic\nreasoning, common sense reasoning, and machine translation. Our results\ndemonstrate that our framework accurately models in-distribution downstream\nperformance, generalizes across three orders of magnitude in training compute,\nand reliably extrapolates performance as the amount of context increases. These\nfindings offer valuable insights into the interplay between training compute\nand context utilization, providing guidance for designing more efficient\nlong-context LLMs for diverse downstream tasks. Our code is available at\nhttps://github.com/wang-research-lab/context-scaling.",
+  "hf_url": "https://huggingface.co/papers/2510.14919",
+  "arxiv_url": "https://arxiv.org/abs/2510.14919",
+  "published_at": "2025-10-16T17:35:18.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/wang-research-lab/context-scaling",
+  "org": "WangResearchLab",
+  "tags": [
+    "scaling laws",
+    "large language models",
+    "cross-entropy loss",
+    "model size",
+    "training data",
+    "compute",
+    "downstream performance",
+    "context",
+    "extended-context variants",
+    "Llama-2-7B",
+    "Llama-2-13B",
+    "arithmetic reasoning",
+    "common sense reasoning",
+    "machine translation",
+    "in-distribution performance",
+    "context utilization",
+    "long-context LLMs"
+  ],
+  "authors": [
+    "Kyle Montgomery",
+    "David Park",
+    "Jianhong Tu",
+    "Michael Bendersky",
+    "Beliz Gunel",
+    "Dawn Song",
+    "Chenguang Wang"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2506.22049",
+  "title": "GPAS: Accelerating Convergence of LLM Pretraining via\n  Gradient-Preserving Activation Scaling",
+  "abstract": "Modern Large Language Models, such as the LLaMA, Qwen and DeepSeek series,\npredominantly adopt the Pre-LayerNorm (Pre-LN) Transformer architecture. While\nbeing stable during pretraining and scalable to large model sizes, Pre-LN\nsuffers from an exponential growth in activation variance across layers,\ncausing the residual path to dominate over sub-layer outputs and limiting the\nlearning capacity of deeper layers. To mitigate this issue, we propose\nGradient-Preserving Activation Scaling (GPAS), a simple technique that can be\nused in combination with existing approaches. GPAS works by scaling down the\nintermediate activations while keeping their gradients unchanged. This leaves\ninformation in the activations intact, and avoids the gradient vanishing\nproblem associated with gradient downscaling. Extensive experiments across\nvarious model sizes from 71M to 1B show that GPAS achieves consistent\nperformance gains. Beyond enhancing Pre-LN Transformers, GPAS also shows\npromise in improving alternative architectures such as Sandwich-LN and\nDeepNorm, demonstrating its versatility and potential for improving training\ndynamics in a wide range of settings.",
+  "hf_url": "https://huggingface.co/papers/2506.22049",
+  "arxiv_url": "https://arxiv.org/abs/2506.22049",
+  "published_at": "2025-06-27T09:45:15.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/dandingsky/GPAS",
+  "org": null,
+  "tags": [
+    "Pre-LayerNorm",
+    "Transformer architecture",
+    "activation variance",
+    "residual path",
+    "learning capacity",
+    "Gradient-Preserving Activation Scaling",
+    "GPAS",
+    "gradient vanishing problem",
+    "Sandwich-LN",
+    "DeepNorm",
+    "training dynamics"
+  ],
+  "authors": [
+    "Tianhao Chen",
+    "Xin Xu",
+    "Zijing Liu",
+    "Pengxiang Li",
+    "Xinyuan Song",
+    "Ajay Kumar Jaiswal",
+    "Fan Zhang",
+    "Jishan Hu",
+    "Yang Wang",
+    "Hao Chen",
+    "Shizhe Diao",
+    "Shiwei Liu",
+    "Yu Li",
+    "Yin Lu",
+    "Can Yang"
+  ]
+}

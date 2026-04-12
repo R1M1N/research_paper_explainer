@@ -1,0 +1,33 @@
+{
+  "id": "2501.09019",
+  "title": "Ouroboros-Diffusion: Exploring Consistent Content Generation in\n  Tuning-free Long Video Diffusion",
+  "abstract": "The first-in-first-out (FIFO) video diffusion, built on a pre-trained\ntext-to-video model, has recently emerged as an effective approach for\ntuning-free long video generation. This technique maintains a queue of video\nframes with progressively increasing noise, continuously producing clean frames\nat the queue's head while Gaussian noise is enqueued at the tail. However,\nFIFO-Diffusion often struggles to keep long-range temporal consistency in the\ngenerated videos due to the lack of correspondence modeling across frames. In\nthis paper, we propose Ouroboros-Diffusion, a novel video denoising framework\ndesigned to enhance structural and content (subject) consistency, enabling the\ngeneration of consistent videos of arbitrary length. Specifically, we introduce\na new latent sampling technique at the queue tail to improve structural\nconsistency, ensuring perceptually smooth transitions among frames. To enhance\nsubject consistency, we devise a Subject-Aware Cross-Frame Attention (SACFA)\nmechanism, which aligns subjects across frames within short segments to achieve\nbetter visual coherence. Furthermore, we introduce self-recurrent guidance.\nThis technique leverages information from all previous cleaner frames at the\nfront of the queue to guide the denoising of noisier frames at the end,\nfostering rich and contextual global information interaction. Extensive\nexperiments of long video generation on the VBench benchmark demonstrate the\nsuperiority of our Ouroboros-Diffusion, particularly in terms of subject\nconsistency, motion smoothness, and temporal consistency.",
+  "hf_url": "https://huggingface.co/papers/2501.09019",
+  "arxiv_url": "https://arxiv.org/abs/2501.09019",
+  "published_at": "2025-01-15T18:59:15.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "FIFO video diffusion",
+    "pre-trained text-to-video model",
+    "frame queue",
+    "Gaussian noise",
+    "Ouroboros-Diffusion",
+    "latent sampling",
+    "Subject-Aware Cross-Frame Attention (SACFA)",
+    "self-recurrent guidance",
+    "VBench benchmark",
+    "motion smoothness",
+    "temporal consistency"
+  ],
+  "authors": [
+    "Jingyuan Chen",
+    "Fuchen Long",
+    "Jie An",
+    "Zhaofan Qiu",
+    "Ting Yao",
+    "Jiebo Luo",
+    "Tao Mei"
+  ]
+}

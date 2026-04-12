@@ -1,0 +1,38 @@
+{
+  "id": "2506.11991",
+  "title": "VGR: Visual Grounded Reasoning",
+  "abstract": "In the field of multimodal chain-of-thought (CoT) reasoning, existing\napproaches predominantly rely on reasoning on pure language space, which\ninherently suffers from language bias and is largely confined to math or\nscience domains. This narrow focus limits their ability to handle complex\nvisual reasoning tasks that demand comprehensive understanding of image\ndetails. To address these limitations, this paper introduces VGR, a novel\nreasoning multimodal large language model (MLLM) with enhanced fine-grained\nvisual perception capabilities. Unlike traditional MLLMs that answer the\nquestion or reasoning solely on the language space, our VGR first detects\nrelevant regions that may help to solve problems, and then provides precise\nanswers based on replayed image regions. To achieve this, we conduct a\nlarge-scale SFT dataset called VGR -SFT that contains reasoning data with mixed\nvision grounding and language deduction. The inference pipeline of VGR allows\nthe model to choose bounding boxes for visual reference and a replay stage is\nintroduced to integrates the corresponding regions into the reasoning process,\nenhancing multimodel comprehension. Experiments on the LLaVA-NeXT-7B baseline\nshow that VGR achieves superior performance on multi-modal benchmarks requiring\ncomprehensive image detail understanding. Compared to the baseline, VGR uses\nonly 30\\% of the image token count while delivering scores of +4.1 on MMStar,\n+7.1 on AI2D, and a +12.9 improvement on ChartQA.",
+  "hf_url": "https://huggingface.co/papers/2506.11991",
+  "arxiv_url": "https://arxiv.org/abs/2506.11991",
+  "published_at": "2025-06-13T17:47:43.000Z",
+  "upvotes": 20,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "multimodal chain-of-thought reasoning",
+    "MLLM",
+    "VGR",
+    "enhanced fine-grained visual perception",
+    "SFT dataset",
+    "bounding boxes",
+    "replay stage",
+    "multimodal comprehension",
+    "LLaVA-NeXT-7B",
+    "MMStar",
+    "AI2D",
+    "ChartQA"
+  ],
+  "authors": [
+    "Jiacong Wang",
+    "Zijiang Kang",
+    "Haochen Wang",
+    "Haiyong Jiang",
+    "Jiawen Li",
+    "Bohong Wu",
+    "Ya Wang",
+    "Jiao Ran",
+    "Xiao Liang",
+    "Chao Feng",
+    "Jun Xiao"
+  ]
+}

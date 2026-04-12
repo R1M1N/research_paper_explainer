@@ -1,0 +1,35 @@
+{
+  "id": "2512.14719",
+  "title": "Hybrid Attribution Priors for Explainable and Robust Model Training",
+  "abstract": "Small language models (SLMs) are widely used in tasks that require low latency and lightweight deployment, particularly classification. As interpretability and robustness gain increasing importance, explanation-guided learning has emerged as an effective framework by introducing attribution-based supervision during training; however, deriving general and reliable attribution priors remains a significant challenge. Through an analysis of representative attribution methods in classification settings, we find that although these methods can reliably highlight class-relevant tokens, they often focus on common keywords shared by semantically similar classes. Because such classes are already difficult to distinguish under standard training, these attributions provide insufficient discriminative cues, limiting their ability to improve model differentiation. To overcome this limitation, we propose Class-Aware Attribution Prior (CAP), a novel attribution prior extraction framework that guides language models toward capturing fine-grained class distinctions and producing more salient, discriminative attribution priors. Building on this idea, we further introduce CAP Hybrid, which combines priors from CAP with those from existing attribution techniques to form a more comprehensive and balanced supervisory signal. By aligning a model's self-attribution with these enriched priors, our approach encourages the learning of diverse, decision-relevant features. Extensive experiments in full-data, few-shot, and adversarial scenarios demonstrate that our method consistently enhances both interpretability and robustness.",
+  "hf_url": "https://huggingface.co/papers/2512.14719",
+  "arxiv_url": "https://arxiv.org/abs/2512.14719",
+  "published_at": "2025-12-09T07:52:47.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Small language models",
+    "explanation-guided learning",
+    "attribution-based supervision",
+    "class-relevant tokens",
+    "self-attribution",
+    "fine-grained class distinctions",
+    "CAP Hybrid",
+    "interpretability",
+    "robustness",
+    "full-data scenarios",
+    "few-shot scenarios",
+    "adversarial scenarios"
+  ],
+  "authors": [
+    "Zhuoran Zhang",
+    "Feng Zhang",
+    "Shangyuan Li",
+    "Yang Shi",
+    "Yuanxing Zhang",
+    "Wei Chen",
+    "Tengjiao Wang",
+    "Kam-Fai Wong"
+  ]
+}

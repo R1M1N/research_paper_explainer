@@ -1,0 +1,33 @@
+{
+  "id": "2507.22827",
+  "title": "ScreenCoder: Advancing Visual-to-Code Generation for Front-End\n  Automation via Modular Multimodal Agents",
+  "abstract": "Automating the transformation of user interface (UI) designs into front-end\ncode holds significant promise for accelerating software development and\ndemocratizing design workflows. While recent large language models (LLMs) have\ndemonstrated progress in text-to-code generation, many existing approaches rely\nsolely on natural language prompts, limiting their effectiveness in capturing\nspatial layout and visual design intent. In contrast, UI development in\npractice is inherently multimodal, often starting from visual sketches or\nmockups. To address this gap, we introduce a modular multi-agent framework that\nperforms UI-to-code generation in three interpretable stages: grounding,\nplanning, and generation. The grounding agent uses a vision-language model to\ndetect and label UI components, the planning agent constructs a hierarchical\nlayout using front-end engineering priors, and the generation agent produces\nHTML/CSS code via adaptive prompt-based synthesis. This design improves\nrobustness, interpretability, and fidelity over end-to-end black-box methods.\nFurthermore, we extend the framework into a scalable data engine that\nautomatically produces large-scale image-code pairs. Using these synthetic\nexamples, we fine-tune and reinforce an open-source VLM, yielding notable gains\nin UI understanding and code quality. Extensive experiments demonstrate that\nour approach achieves state-of-the-art performance in layout accuracy,\nstructural coherence, and code correctness. Our code is made publicly available\nat https://github.com/leigest519/ScreenCoder.",
+  "hf_url": "https://huggingface.co/papers/2507.22827",
+  "arxiv_url": "https://arxiv.org/abs/2507.22827",
+  "published_at": "2025-07-30T16:41:21.000Z",
+  "upvotes": 100,
+  "github_url": "https://github.com/leigest519/ScreenCoder",
+  "org": null,
+  "tags": [
+    "vision-language model",
+    "hierarchical layout",
+    "adaptive prompt-based synthesis",
+    "UI-to-code generation",
+    "multimodal",
+    "grounding agent",
+    "planning agent",
+    "generation agent",
+    "data engine",
+    "fine-tuning",
+    "reinforcement"
+  ],
+  "authors": [
+    "Yilei Jiang",
+    "Yaozhi Zheng",
+    "Yuxuan Wan",
+    "Jiaming Han",
+    "Qunzhong Wang",
+    "Michael R. Lyu",
+    "Xiangyu Yue"
+  ]
+}

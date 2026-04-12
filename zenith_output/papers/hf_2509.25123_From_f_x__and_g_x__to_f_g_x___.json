@@ -1,0 +1,30 @@
+{
+  "id": "2509.25123",
+  "title": "From f(x) and g(x) to f(g(x)): LLMs Learn New Skills in RL by\n  Composing Old Ones",
+  "abstract": "Does RL teach LLMs genuinely new skills, or does it merely activate existing\nones? This question lies at the core of ongoing debates about the role of RL in\nLLM post-training. On one side, strong empirical results can be achieved with\nRL even without preceding supervised finetuning; on the other, critics argue\nthat RL contributes little beyond reweighting existing reasoning strategies.\nThis work provides concrete evidence that LLMs can acquire genuinely new skills\nduring RL by composing existing ones, mirroring one of the central mechanisms\nby which humans acquire new cognitive skills. To mitigate data contamination\nand other confounding factors, and to allow precise control over task\ncomplexity, we develop a synthetic framework for our investigation.\nSpecifically, we define a skill as the ability to infer the output of a string\ntransformation function f(x) given x. When an LLM has already learned f and g\nprior to RL, our experiments reveal that RL enables it to learn unseen\ncompositions of them h(x)=g(f(x)). Further, this compositional ability\ngeneralizes to more difficult problems such as compositions of >2 functions\nunseen during RL training. Surprisingly, our experiments show that\ncompositional skill acquired on a source task transfers to a different target\ntask. This transfer happens even without compositional training on the target,\nrequiring only prior knowledge of the target's atomic skills. Our qualitative\nanalysis shows that RL fundamentally changes the reasoning behaviors of the\nmodels. In contrast, next-token training with the same data yields none of\nthese findings. Our systematic experiments provide fresh insights into LLM\nlearning, suggesting the value of first building base models with basic skills,\nthen using RL to incentivize advanced, generalizable skills for complex\nproblems.",
+  "hf_url": "https://huggingface.co/papers/2509.25123",
+  "arxiv_url": "https://arxiv.org/abs/2509.25123",
+  "published_at": "2025-09-29T17:44:27.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/PRIME-RL/RL-Compositionality",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "compositional skills",
+    "reasoning behaviors",
+    "next-token training"
+  ],
+  "authors": [
+    "Lifan Yuan",
+    "Weize Chen",
+    "Yuchen Zhang",
+    "Ganqu Cui",
+    "Hanbin Wang",
+    "Ziming You",
+    "Ning Ding",
+    "Zhiyuan Liu",
+    "Maosong Sun",
+    "Hao Peng"
+  ]
+}

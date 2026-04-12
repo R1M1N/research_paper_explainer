@@ -1,0 +1,30 @@
+{
+  "id": "2505.13430",
+  "title": "Fine-tuning Quantized Neural Networks with Zeroth-order Optimization",
+  "abstract": "As the size of large language models grows exponentially, GPU memory has\nbecome a bottleneck for adapting these models to downstream tasks. In this\npaper, we aim to push the limits of memory-efficient training by minimizing\nmemory usage on model weights, gradients, and optimizer states, within a\nunified framework. Our idea is to eliminate both gradients and optimizer states\nusing zeroth-order optimization, which approximates gradients by perturbing\nweights during forward passes to identify gradient directions. To minimize\nmemory usage on weights, we employ model quantization, e.g., converting from\nbfloat16 to int4. However, directly applying zeroth-order optimization to\nquantized weights is infeasible due to the precision gap between discrete\nweights and continuous gradients, which would otherwise require de-quantization\nand re-quantization. To overcome this challenge, we propose Quantized\nZeroth-order Optimization (QZO), a novel approach that perturbs the continuous\nquantization scale for gradient estimation and uses a directional derivative\nclipping method to stabilize training. QZO is orthogonal to both scalar-based\nand codebook-based post-training quantization methods. Compared to\nfull-parameter fine-tuning in bfloat16, QZO can reduce the total memory cost by\nmore than 18times for 4-bit LLMs, and enables fine-tuning Llama-2-13B and\nStable Diffusion 3.5 Large within a single 24GB GPU.",
+  "hf_url": "https://huggingface.co/papers/2505.13430",
+  "arxiv_url": "https://arxiv.org/abs/2505.13430",
+  "published_at": "2025-05-19T17:55:15.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/maifoundations/QZO",
+  "org": null,
+  "tags": [
+    "zeroth-order optimization",
+    "model quantization",
+    "bfloat16",
+    "int4",
+    "Quantized Zeroth-order Optimization",
+    "QZO",
+    "directional derivative clipping",
+    "full-parameter fine-tuning",
+    "Llama-2-13B",
+    "Stable Diffusion 3.5 Large"
+  ],
+  "authors": [
+    "Sifeng Shang",
+    "Jiayi Zhou",
+    "Chenyu Lin",
+    "Minxian Li",
+    "Kaiyang Zhou"
+  ]
+}

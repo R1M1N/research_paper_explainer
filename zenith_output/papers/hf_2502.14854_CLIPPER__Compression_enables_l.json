@@ -1,0 +1,27 @@
+{
+  "id": "2502.14854",
+  "title": "CLIPPER: Compression enables long-context synthetic data generation",
+  "abstract": "LLM developers are increasingly reliant on synthetic data, but generating\nhigh-quality data for complex long-context reasoning tasks remains challenging.\nWe introduce CLIPPER, a compression-based approach for generating synthetic\ndata tailored to narrative claim verification - a task that requires reasoning\nover a book to verify a given claim. Instead of generating claims directly from\nthe raw text of the book, which results in artifact-riddled claims, CLIPPER\nfirst compresses the book into chapter outlines and book summaries and then\nuses these intermediate representations to generate complex claims and\ncorresponding chain-of-thoughts. Compared to naive approaches, CLIPPER produces\nclaims that are more valid, grounded, and complex. Using CLIPPER, we construct\na dataset of 19K synthetic book claims paired with their source texts and\nchain-of-thought reasoning, and use it to fine-tune three open-weight models.\nOur best model achieves breakthrough results on narrative claim verification\n(from 28% to 76% accuracy on our test set) and sets a new state-of-the-art for\nsub-10B models on the NoCha leaderboard. Further analysis shows that our models\ngenerate more detailed and grounded chain-of-thought reasoning while also\nimproving performance on other narrative understanding tasks (e.g.,\nNarrativeQA).",
+  "hf_url": "https://huggingface.co/papers/2502.14854",
+  "arxiv_url": "https://arxiv.org/abs/2502.14854",
+  "published_at": "2025-02-20T18:58:03.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/chtmp223/clipper",
+  "org": null,
+  "tags": [
+    "CLIPPER",
+    "synthetic data",
+    "narrative claim verification",
+    "chapter outlines",
+    "book summaries",
+    "chain-of-thoughts",
+    "fine-tuning",
+    "NoCha leaderboard",
+    "NarrativeQA"
+  ],
+  "authors": [
+    "Chau Minh Pham",
+    "Yapei Chang",
+    "Mohit Iyyer"
+  ]
+}

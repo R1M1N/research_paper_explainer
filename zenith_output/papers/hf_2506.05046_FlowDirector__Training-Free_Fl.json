@@ -1,0 +1,30 @@
+{
+  "id": "2506.05046",
+  "title": "FlowDirector: Training-Free Flow Steering for Precise Text-to-Video\n  Editing",
+  "abstract": "Text-driven video editing aims to modify video content according to natural\nlanguage instructions. While recent training-free approaches have made progress\nby leveraging pre-trained diffusion models, they typically rely on\ninversion-based techniques that map input videos into the latent space, which\noften leads to temporal inconsistencies and degraded structural fidelity. To\naddress this, we propose FlowDirector, a novel inversion-free video editing\nframework. Our framework models the editing process as a direct evolution in\ndata space, guiding the video via an Ordinary Differential Equation (ODE) to\nsmoothly transition along its inherent spatiotemporal manifold, thereby\npreserving temporal coherence and structural details. To achieve localized and\ncontrollable edits, we introduce an attention-guided masking mechanism that\nmodulates the ODE velocity field, preserving non-target regions both spatially\nand temporally. Furthermore, to address incomplete edits and enhance semantic\nalignment with editing instructions, we present a guidance-enhanced editing\nstrategy inspired by Classifier-Free Guidance, which leverages differential\nsignals between multiple candidate flows to steer the editing trajectory toward\nstronger semantic alignment without compromising structural consistency.\nExtensive experiments across benchmarks demonstrate that FlowDirector achieves\nstate-of-the-art performance in instruction adherence, temporal consistency,\nand background preservation, establishing a new paradigm for efficient and\ncoherent video editing without inversion.",
+  "hf_url": "https://huggingface.co/papers/2506.05046",
+  "arxiv_url": "https://arxiv.org/abs/2506.05046",
+  "published_at": "2025-06-05T13:54:40.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/Westlake-AGI-Lab/FlowDirector",
+  "org": null,
+  "tags": [
+    "text-driven video editing",
+    "diffusion models",
+    "inversion-free framework",
+    "Ordinary Differential Equation (ODE)",
+    "spatiotemporal manifold",
+    "attention-guided masking",
+    "Classifier-Free Guidance",
+    "semantic alignment",
+    "instruction adherence",
+    "temporal consistency",
+    "background preservation"
+  ],
+  "authors": [
+    "Guangzhao Li",
+    "Yanming Yang",
+    "Chenxi Song",
+    "Chi Zhang"
+  ]
+}

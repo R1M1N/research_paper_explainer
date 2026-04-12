@@ -1,0 +1,27 @@
+{
+  "id": "2510.22603",
+  "title": "Mitigating Attention Sinks and Massive Activations in Audio-Visual\n  Speech Recognition with LLMS",
+  "abstract": "Large language models (LLMs) have recently advanced auditory speech\nrecognition (ASR), visual speech recognition (VSR), and audio-visual speech\nrecognition (AVSR). However, understanding of their internal dynamics under\nfine-tuning remains limited. In natural language processing, recent work has\nrevealed attention sinks, tokens that attract disproportionately high\nattention, and associated massive activations in which some features of sink\ntokens exhibit huge activation in LLMs. In this work, we are the first to study\nthese phenomena in multimodal speech recognition. Through a detailed analysis\nof audio-visual LLMs, we identify attention sinks and massive activations not\nonly at the BOS token but also at intermediate low-semantic tokens across ASR,\nVSR, and AVSR. We show that massive activations originate in the MLP layers and\ncorrespond to fixed feature indices across all sink tokens. We further show\nthat intermediate sink tokens exhibit high cosine similarity to the BOS token,\nthereby amplifying attention and activation. Building on these insights, we\nintroduce a simple decorrelation loss that reduces cosine similarity between\nBOS and other tokens, effectively mitigating intermediate sinks and massive\nactivations. Furthermore, our method improves word error rate (WER) under high\naudio-visual feature downsampling while remaining stable at lower downsampling\nrates.",
+  "hf_url": "https://huggingface.co/papers/2510.22603",
+  "arxiv_url": "https://arxiv.org/abs/2510.22603",
+  "published_at": "2025-10-26T09:44:20.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/umbertocappellazzo/Llama-AVSR",
+  "org": "ImperialCollegeLondon",
+  "tags": [
+    "attention sinks",
+    "massive activations",
+    "BOS token",
+    "MLP layers",
+    "cosine similarity",
+    "decorrelation loss",
+    "word error rate",
+    "audio-visual feature downsampling"
+  ],
+  "authors": [
+    "Anand",
+    "Umberto Cappellazzo",
+    "Stavros Petridis",
+    "Maja Pantic"
+  ]
+}

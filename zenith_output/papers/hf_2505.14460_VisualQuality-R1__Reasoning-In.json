@@ -1,0 +1,27 @@
+{
+  "id": "2505.14460",
+  "title": "VisualQuality-R1: Reasoning-Induced Image Quality Assessment via\n  Reinforcement Learning to Rank",
+  "abstract": "DeepSeek-R1 has demonstrated remarkable effectiveness in incentivizing\nreasoning and generalization capabilities of large language models (LLMs)\nthrough reinforcement learning. Nevertheless, the potential of\nreasoning-induced computational modeling has not been thoroughly explored in\nthe context of image quality assessment (IQA), a task critically dependent on\nvisual reasoning. In this paper, we introduce VisualQuality-R1, a\nreasoning-induced no-reference IQA (NR-IQA) model, and we train it with\nreinforcement learning to rank, a learning algorithm tailored to the\nintrinsically relative nature of visual quality. Specifically, for a pair of\nimages, we employ group relative policy optimization to generate multiple\nquality scores for each image. These estimates are then used to compute\ncomparative probabilities of one image having higher quality than the other\nunder the Thurstone model. Rewards for each quality estimate are defined using\ncontinuous fidelity measures rather than discretized binary labels. Extensive\nexperiments show that the proposed VisualQuality-R1 consistently outperforms\ndiscriminative deep learning-based NR-IQA models as well as a recent\nreasoning-induced quality regression method. Moreover, VisualQuality-R1 is\ncapable of generating contextually rich, human-aligned quality descriptions,\nand supports multi-dataset training without requiring perceptual scale\nrealignment. These features make VisualQuality-R1 especially well-suited for\nreliably measuring progress in a wide range of image processing tasks like\nsuper-resolution and image generation.",
+  "hf_url": "https://huggingface.co/papers/2505.14460",
+  "arxiv_url": "https://arxiv.org/abs/2505.14460",
+  "published_at": "2025-05-20T14:56:50.000Z",
+  "upvotes": 33,
+  "github_url": "https://github.com/TianheWu/VisualQuality-R1",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "reasoning-induced no-reference IQA (NR-IQA)",
+    "group relative policy optimization",
+    "Thurstone model",
+    "continuous fidelity measures",
+    "super-resolution",
+    "image generation"
+  ],
+  "authors": [
+    "Tianhe Wu",
+    "Jian Zou",
+    "Jie Liang",
+    "Lei Zhang",
+    "Kede Ma"
+  ]
+}

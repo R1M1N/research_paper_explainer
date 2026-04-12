@@ -1,0 +1,29 @@
+{
+  "id": "2506.18315",
+  "title": "Use Property-Based Testing to Bridge LLM Code Generation and Validation",
+  "abstract": "Large Language Models (LLMs) excel at code generation, but ensuring their\noutputs to be functionally correct, especially in complex programming tasks, is\na persistent challenge. While traditional Test-Driven Development (TDD) offers\na path for code refinement, its efficacy with LLMs is often undermined by the\nscarcity of high-quality test cases or the pitfalls of automated test\ngeneration, including biased tests or inaccurate output predictions that can\nmisdirect the correction process. This paper introduces Property-Generated\nSolver, a novel framework that leverages Property-Based Testing (PBT) to\nvalidate high-level program properties or invariants, instead of relying on\nspecific input-output examples. These properties are often simpler to define\nand verify than directly predicting exhaustive test oracles, breaking the\n\"cycle of self-deception\" where tests might share flaws with the code they are\nmeant to validate. Property-Generated Solver employs two collaborative\nLLM-based agents: a Generator dedicated to code generation and iterative\nrefinement, and a Tester that manages the PBT life-cycle and formulate\nsemantically rich feedback from property violations. The resulting\ncomprehensive and actionable feedback then guides the Generator in its\nrefinement efforts. By establishing PBT as the core validation engine within\nthis iterative, closed-loop paradigm, Property-Generated Solver provides a\nrobust mechanism for steering LLMs towards more correct and generalizable code.\nExtensive experimental results on multiple code generation benchmarks\ndemonstrate that Property-Generated Solver achieves substantial pass@1\nimprovements, ranging from 23.1% to 37.3% relative gains over established TDD\nmethods.",
+  "hf_url": "https://huggingface.co/papers/2506.18315",
+  "arxiv_url": "https://arxiv.org/abs/2506.18315",
+  "published_at": "2025-06-23T06:01:12.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/HeLeHanPrivate/PBTwithCodeGen",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "code generation",
+    "Test-Driven Development",
+    "Property-Based Testing",
+    "PBT",
+    "iterative refinement",
+    "property violations",
+    "pass@1 improvements"
+  ],
+  "authors": [
+    "Lehan He",
+    "Zeren Chen",
+    "Zhe Zhang",
+    "Jing Shao",
+    "Xiang Gao",
+    "Lu Sheng"
+  ]
+}

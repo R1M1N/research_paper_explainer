@@ -1,0 +1,26 @@
+{
+  "id": "2501.06708",
+  "title": "Evaluating Sample Utility for Data Selection by Mimicking Model Weights",
+  "abstract": "Foundation models rely on large-scale web-crawled datasets, which frequently\ncontain noisy data, biases, and irrelevant content. Existing data selection\ntechniques typically use human heuristics, downstream evaluation datasets, or\nspecialized scoring models, and can overlook samples' utility in the training\nprocess. Instead, we propose a new approach, Mimic Score, a data quality metric\nthat uses a pretrained reference model as a guide to assess the usefulness of\ndata samples for training a new model. It relies on the alignment between the\ngradient of the new model parameters and the vector pointing toward the\nreference model in weight space. Samples that misalign with this direction are\nconsidered low-value and can be filtered out. Motivated by the Mimic score, we\ndevelop Grad-Mimic, a data selection framework that identifies and prioritizes\nuseful samples, automating the selection process to create effective filters.\nEmpirically, using Mimic scores to guide model training results in consistent\nperformance gains across six image datasets and enhances the performance of\nCLIP models. Moreover, Mimic scores and their associated filters improve upon\nexisting filtering methods and offer accurate estimation of dataset quality.",
+  "hf_url": "https://huggingface.co/papers/2501.06708",
+  "arxiv_url": "https://arxiv.org/abs/2501.06708",
+  "published_at": "2025-01-12T04:28:14.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Mimic Score",
+    "Grad-Mimic",
+    "pretrained reference model",
+    "weight space",
+    "gradient alignment",
+    "CLIP models",
+    "dataset quality"
+  ],
+  "authors": [
+    "Tzu-Heng Huang",
+    "Manjot Bilkhu",
+    "Frederic Sala",
+    "Javier Movellan"
+  ]
+}

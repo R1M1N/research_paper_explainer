@@ -1,0 +1,36 @@
+{
+  "id": "2501.00192",
+  "title": "MLLM-as-a-Judge for Image Safety without Human Labeling",
+  "abstract": "Image content safety has become a significant challenge with the rise of\nvisual media on online platforms. Meanwhile, in the age of AI-generated content\n(AIGC), many image generation models are capable of producing harmful content,\nsuch as images containing sexual or violent material. Thus, it becomes crucial\nto identify such unsafe images based on established safety rules. Pre-trained\nMultimodal Large Language Models (MLLMs) offer potential in this regard, given\ntheir strong pattern recognition abilities. Existing approaches typically\nfine-tune MLLMs with human-labeled datasets, which however brings a series of\ndrawbacks. First, relying on human annotators to label data following intricate\nand detailed guidelines is both expensive and labor-intensive. Furthermore,\nusers of safety judgment systems may need to frequently update safety rules,\nmaking fine-tuning on human-based annotation more challenging. This raises the\nresearch question: Can we detect unsafe images by querying MLLMs in a zero-shot\nsetting using a predefined safety constitution (a set of safety rules)? Our\nresearch showed that simply querying pre-trained MLLMs does not yield\nsatisfactory results. This lack of effectiveness stems from factors such as the\nsubjectivity of safety rules, the complexity of lengthy constitutions, and the\ninherent biases in the models. To address these challenges, we propose a\nMLLM-based method includes objectifying safety rules, assessing the relevance\nbetween rules and images, making quick judgments based on debiased token\nprobabilities with logically complete yet simplified precondition chains for\nsafety rules, and conducting more in-depth reasoning with cascaded\nchain-of-thought processes if necessary. Experiment results demonstrate that\nour method is highly effective for zero-shot image safety judgment tasks.",
+  "hf_url": "https://huggingface.co/papers/2501.00192",
+  "arxiv_url": "https://arxiv.org/abs/2501.00192",
+  "published_at": "2024-12-31T00:06:04.000Z",
+  "upvotes": 31,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "zero-shot setting",
+    "safety rules",
+    "token probabilities",
+    "precondition chains",
+    "cascaded chain-of-thought processes"
+  ],
+  "authors": [
+    "Zhenting Wang",
+    "Shuming Hu",
+    "Shiyu Zhao",
+    "Xiaowen Lin",
+    "Felix Juefei-Xu",
+    "Zhuowei Li",
+    "Ligong Han",
+    "Harihar Subramanyam",
+    "Li Chen",
+    "Jianfa Chen",
+    "Nan Jiang",
+    "Lingjuan Lyu",
+    "Shiqing Ma",
+    "Dimitris N. Metaxas",
+    "Ankit Jain"
+  ]
+}

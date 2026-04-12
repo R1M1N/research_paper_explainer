@@ -1,0 +1,25 @@
+{
+  "id": "2507.10510",
+  "title": "Chat with AI: The Surprising Turn of Real-time Video Communication from\n  Human to AI",
+  "abstract": "AI Video Chat emerges as a new paradigm for Real-time Communication (RTC),\nwhere one peer is not a human, but a Multimodal Large Language Model (MLLM).\nThis makes interaction between humans and AI more intuitive, as if chatting\nface-to-face with a real person. However, this poses significant challenges to\nlatency, because the MLLM inference takes up most of the response time, leaving\nvery little time for video streaming. Due to network uncertainty and\ninstability, transmission latency becomes a critical bottleneck preventing AI\nfrom being like a real person. To address this, we propose Artic, an\nAI-oriented Real-time Communication framework, exploring the network\nrequirement shift from \"humans watching video\" to \"AI understanding video\". To\nreduce bitrate dramatically while maintaining MLLM accuracy, we propose\nContext-Aware Video Streaming that recognizes the importance of each video\nregion for chat and allocates bitrate almost exclusively to chat-important\nregions. To avoid packet retransmission, we propose Loss-Resilient Adaptive\nFrame Rate that leverages previous frames to substitute for lost/delayed frames\nwhile avoiding bitrate waste. To evaluate the impact of video streaming quality\non MLLM accuracy, we build the first benchmark, named Degraded Video\nUnderstanding Benchmark (DeViBench). Finally, we discuss some open questions\nand ongoing solutions for AI Video Chat.",
+  "hf_url": "https://huggingface.co/papers/2507.10510",
+  "arxiv_url": "https://arxiv.org/abs/2507.10510",
+  "published_at": "2025-07-14T17:34:49.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/pku-netvideo/DeViBench",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Model",
+    "MLLM",
+    "Context-Aware Video Streaming",
+    "Loss-Resilient Adaptive Frame Rate",
+    "Degraded Video Understanding Benchmark",
+    "DeViBench"
+  ],
+  "authors": [
+    "Jiangkai Wu",
+    "Zhiyuan Ren",
+    "Liming Liu",
+    "Xinggong Zhang"
+  ]
+}

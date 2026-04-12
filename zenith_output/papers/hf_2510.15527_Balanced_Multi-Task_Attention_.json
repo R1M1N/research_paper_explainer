@@ -1,0 +1,28 @@
+{
+  "id": "2510.15527",
+  "title": "Balanced Multi-Task Attention for Satellite Image Classification: A\n  Systematic Approach to Achieving 97.23% Accuracy on EuroSAT Without\n  Pre-Training",
+  "abstract": "This work presents a systematic investigation of custom convolutional neural\nnetwork architectures for satellite land use classification, achieving 97.23%\ntest accuracy on the EuroSAT dataset without reliance on pre-trained models.\nThrough three progressive architectural iterations (baseline: 94.30%,\nCBAM-enhanced: 95.98%, and balanced multi-task attention: 97.23%) we identify\nand address specific failure modes in satellite imagery classification. Our\nprincipal contribution is a novel balanced multi-task attention mechanism that\ncombines Coordinate Attention for spatial feature extraction with\nSqueeze-Excitation blocks for spectral feature extraction, unified through a\nlearnable fusion parameter. Experimental results demonstrate that this\nlearnable parameter autonomously converges to alpha approximately 0.57,\nindicating near-equal importance of spatial and spectral modalities for\nsatellite imagery. We employ progressive DropBlock regularization (5-20% by\nnetwork depth) and class-balanced loss weighting to address overfitting and\nconfusion pattern imbalance. The final 12-layer architecture achieves Cohen's\nKappa of 0.9692 with all classes exceeding 94.46% accuracy, demonstrating\nconfidence calibration with a 24.25% gap between correct and incorrect\npredictions. Our approach achieves performance within 1.34% of fine-tuned\nResNet-50 (98.57%) while requiring no external data, validating the efficacy of\nsystematic architectural design for domain-specific applications. Complete\ncode, trained models, and evaluation scripts are publicly available.",
+  "hf_url": "https://huggingface.co/papers/2510.15527",
+  "arxiv_url": "https://arxiv.org/abs/2510.15527",
+  "published_at": "2025-10-17T10:59:24.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "convolutional neural networks",
+    "satellite land use classification",
+    "EuroSAT dataset",
+    "CBAM-enhanced",
+    "balanced multi-task attention",
+    "Coordinate Attention",
+    "Squeeze-Excitation blocks",
+    "learnable fusion parameter",
+    "progressive DropBlock regularization",
+    "class-balanced loss weighting",
+    "Cohen's Kappa",
+    "ResNet-50"
+  ],
+  "authors": [
+    "Aditya Vir"
+  ]
+}

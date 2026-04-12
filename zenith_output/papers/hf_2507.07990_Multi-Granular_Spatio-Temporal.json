@@ -1,0 +1,30 @@
+{
+  "id": "2507.07990",
+  "title": "Multi-Granular Spatio-Temporal Token Merging for Training-Free\n  Acceleration of Video LLMs",
+  "abstract": "Video large language models (LLMs) achieve strong video understanding by\nleveraging a large number of spatio-temporal tokens, but suffer from quadratic\ncomputational scaling with token count. To address this, we propose a\ntraining-free spatio-temporal token merging method, named STTM. Our key insight\nis to exploit local spatial and temporal redundancy in video data which has\nbeen overlooked in prior work. STTM first transforms each frame into\nmulti-granular spatial tokens using a coarse-to-fine search over a quadtree\nstructure, then performs directed pairwise merging across the temporal\ndimension. This decomposed merging approach outperforms existing token\nreduction methods across six video QA benchmarks. Notably, STTM achieves a\n2times speed-up with only a 0.5% accuracy drop under a 50% token budget, and\na 3times speed-up with just a 2% drop under a 30% budget. Moreover, STTM is\nquery-agnostic, allowing KV cache reuse across different questions for the same\nvideo. The project page is available at https://www.jshyun.me/projects/sttm.",
+  "hf_url": "https://huggingface.co/papers/2507.07990",
+  "arxiv_url": "https://arxiv.org/abs/2507.07990",
+  "published_at": "2025-07-10T17:59:02.000Z",
+  "upvotes": 46,
+  "github_url": "https://github.com/HYUNJS/STTM",
+  "org": null,
+  "tags": [
+    "spatio-temporal tokens",
+    "token merging",
+    "quadtree structure",
+    "directed pairwise merging",
+    "video QA benchmarks",
+    "KV cache reuse"
+  ],
+  "authors": [
+    "Jeongseok Hyun",
+    "Sukjun Hwang",
+    "Su Ho Han",
+    "Taeoh Kim",
+    "Inwoong Lee",
+    "Dongyoon Wee",
+    "Joon-Young Lee",
+    "Seon Joo Kim",
+    "Minho Shim"
+  ]
+}

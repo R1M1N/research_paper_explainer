@@ -1,0 +1,32 @@
+{
+  "id": "2510.13998",
+  "title": "BitNet Distillation",
+  "abstract": "In this paper, we present BitNet Distillation (BitDistill), a lightweight\npipeline that fine-tunes off-the-shelf full-precision LLMs (e.g., Qwen) into\n1.58-bit precision (i.e., ternary weights {-1, 0, 1}) for specific downstream\ntasks, achieving strong task-specific performance with minimal computational\ncost. Specifically, BitDistill incorporates three key techniques: the SubLN\nmodule, as introduced in BitNet; multi-head attention distillation, based on\nMiniLM; and continual pre-training, which serves as a crucial warm-up step to\nmitigate the scalability issue of the performance gap between finetuned\nfull-precision and 1.58-bit LLMs on specific tasks. Experimental results show\nthat BitDistill achieves performance comparable to the full-precision\ncounterpart models across model size, while enabling up to 10x memory savings\nand 2.65x faster inference on CPUs. Code is available at\nhttps://github.com/microsoft/BitNet.",
+  "hf_url": "https://huggingface.co/papers/2510.13998",
+  "arxiv_url": "https://arxiv.org/abs/2510.13998",
+  "published_at": "2025-10-15T18:28:12.000Z",
+  "upvotes": 59,
+  "github_url": null,
+  "org": "MicrosoftResearch",
+  "tags": [
+    "BitNet Distillation",
+    "BitDistill",
+    "SubLN",
+    "multi-head attention distillation",
+    "continual pre-training",
+    "LLMs",
+    "Qwen",
+    "ternary weights",
+    "memory savings",
+    "inference speed"
+  ],
+  "authors": [
+    "Xun Wu",
+    "Shaohan Huang",
+    "Wenhui Wang",
+    "Ting Song",
+    "Li Dong",
+    "Yan Xia",
+    "Furu Wei"
+  ]
+}

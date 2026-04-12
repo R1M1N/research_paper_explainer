@@ -1,0 +1,27 @@
+{
+  "id": "2506.15461",
+  "title": "All is Not Lost: LLM Recovery without Checkpoints",
+  "abstract": "Training LLMs on decentralized and wimpy computation nodes, e.g., multiple\non-spot instances, lowers the training cost and enables model democratization.\nThe inevitable challenge here is the churn of nodes due to failures and the\noperator's scheduling policies, leading to losing a stage - a part of the\nmodel. The conventional approaches to recover from failures are to either use\ncheckpointing, where periodically a copy of the entire model is sent to an\nadditional storage, or redundant computation. These approaches yield\nsignificant communication and/or computation overhead even in non-failure cases\nand scale poorly in settings with large models. In this paper, we propose,\nCheckFree, an efficient recovery method where a failing stage is substituted by\na weighted average of the closest neighboring stages. In contrast to the state\nof the art, CheckFree requires no additional computation or storage. However,\nbecause of the nature of averaging neighbouring stages, it can only recover\nfailures of intermediate stages. We further extend our method to CheckFree+\nwith out-of-order pipeline execution to tolerate crashes of the first and last\nstages. Thanks to out-of-order pipelining, behaviour of those stages is\nmimicked by their neighboring ones, which allows CheckFree+ to recover them by\nsimply copying the weights from the immediate neighbour. To be able to recover\nthe (de)embedding layers, CheckFree+ copies those layers to the neighboring\nstages, which requires relatively small storage overhead. We extensively\nevaluate our method on LLaMa models of model sizes from 124M to 1.5B with\nvarying failure frequencies. In the case of low and medium failure rates\n(5-10%), CheckFree and CheckFree+ outperform both checkpointing and redundant\ncomputation in terms of convergence in wall-clock time by over 12%. Both of our\nproposals can be run via our code available at:\nhttps://github.com/gensyn-ai/CheckFree.",
+  "hf_url": "https://huggingface.co/papers/2506.15461",
+  "arxiv_url": "https://arxiv.org/abs/2506.15461",
+  "published_at": "2025-06-18T13:48:33.000Z",
+  "upvotes": 39,
+  "github_url": "https://github.com/gensyn-ai/CheckFree",
+  "org": "Gensyn",
+  "tags": [
+    "LLMs",
+    "decentralized computation",
+    "node churn",
+    "checkpointing",
+    "redundant computation",
+    "out-of-order pipeline execution",
+    "LLaMa models",
+    "(de)embedding layers",
+    "wall-clock time convergence"
+  ],
+  "authors": [
+    "Nikolay Blagoev",
+    "O\u011fuzhan Ersoy",
+    "Lydia Yiyu Chen"
+  ]
+}

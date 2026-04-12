@@ -1,0 +1,34 @@
+{
+  "id": "2510.05251",
+  "title": "Let it Calm: Exploratory Annealed Decoding for Verifiable Reinforcement\n  Learning",
+  "abstract": "Reinforcement learning with verifiable rewards (RLVR) is a powerful paradigm\nfor enhancing the reasoning capabilities of large language models (LLMs), yet\nits success hinges on effective exploration. An ideal exploration strategy must\nnavigate two fundamental challenges: it must preserve sample quality while also\nensuring training stability. While standard fixed-temperature sampling is\nsimple, it struggles to balance these competing demands, as high temperatures\ndegrade sample quality and low temperatures limit discovery. In this work, we\npropose a simpler and more effective strategy, Exploratory Annealed Decoding\n(EAD), grounded in the insight that exploration is most impactful on early\ntokens which define a sequence's semantic direction. EAD implements an\nintuitive **explore-at-the-beginning, exploit-at-the-end** strategy by\nannealing the sampling temperature from high to low during generation. This\ndynamic schedule encourages meaningful, high-level diversity at the start, then\ngradually lowers the temperature to preserve sample quality and keep the\nsampling distribution close to the target policy, which is essential for stable\ntraining. We demonstrate that EAD is a lightweight, plug-and-play method that\nsignificantly improves sample efficiency, consistently outperforming\nfixed-temperature sampling across various RLVR algorithms and model sizes. Our\nwork suggests that aligning exploration with the natural dynamics of sequential\ngeneration offers a robust path to improving LLM reasoning.",
+  "hf_url": "https://huggingface.co/papers/2510.05251",
+  "arxiv_url": "https://arxiv.org/abs/2510.05251",
+  "published_at": "2025-10-06T18:15:43.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/yangalan123/EAD-RLVR",
+  "org": null,
+  "tags": [
+    "reinforcement learning with verifiable rewards",
+    "large language models",
+    "exploration strategy",
+    "sample quality",
+    "training stability",
+    "fixed-temperature sampling",
+    "exploratory annealed decoding",
+    "explore-at-the-beginning",
+    "exploit-at-the-end",
+    "sampling temperature",
+    "target policy",
+    "sample efficiency",
+    "sequential generation"
+  ],
+  "authors": [
+    "Chenghao Yang",
+    "Lin Gui",
+    "Chenxiao Yang",
+    "Victor Veitch",
+    "Lizhu Zhang",
+    "Zhuokai Zhao"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2510.07315",
+  "title": "Vibe Checker: Aligning Code Evaluation with Human Preference",
+  "abstract": "Large Language Models (LLMs) have catalyzed vibe coding, where users leverage\nLLMs to generate and iteratively refine code through natural language\ninteractions until it passes their vibe check. Vibe check is tied to real-world\nhuman preference and goes beyond functionality: the solution should feel right,\nread cleanly, preserve intent, and remain correct. However, current code\nevaluation remains anchored to pass@k and captures only functional correctness,\noverlooking the non-functional instructions that users routinely apply. In this\npaper, we hypothesize that instruction following is the missing piece\nunderlying vibe check that represents human preference in coding besides\nfunctional correctness. To quantify models' code instruction following\ncapabilities with measurable signals, we present VeriCode, a taxonomy of 30\nverifiable code instructions together with corresponding deterministic\nverifiers. We use the taxonomy to augment established evaluation suites,\nresulting in Vibe Checker, a testbed to assess both code instruction following\nand functional correctness. Upon evaluating 31 leading LLMs, we show that even\nthe strongest models struggle to comply with multiple instructions and exhibit\nclear functional regression. Most importantly, a composite score of functional\ncorrectness and instruction following correlates the best with human\npreference, with the latter emerging as the primary differentiator on\nreal-world programming tasks. Our work identifies core factors of the vibe\ncheck, providing a concrete path for benchmarking and developing models that\nbetter align with user preferences in coding.",
+  "hf_url": "https://huggingface.co/papers/2510.07315",
+  "arxiv_url": "https://arxiv.org/abs/2510.07315",
+  "published_at": "2025-10-08T17:59:19.000Z",
+  "upvotes": 34,
+  "github_url": null,
+  "org": "deepmind",
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "vibe coding",
+    "Vibe Checker",
+    "VeriCode",
+    "verifiable code instructions",
+    "deterministic verifiers",
+    "instruction following",
+    "functional correctness",
+    "human preference",
+    "coding preferences"
+  ],
+  "authors": [
+    "Ming Zhong",
+    "Xiang Zhou",
+    "Ting-Yun Chang",
+    "Qingze Wang",
+    "Nan Xu",
+    "Xiance Si",
+    "Dan Garrette",
+    "Shyam Upadhyay",
+    "Jeremiah Liu",
+    "Jiawei Han",
+    "Benoit Schillings",
+    "Jiao Sun"
+  ]
+}

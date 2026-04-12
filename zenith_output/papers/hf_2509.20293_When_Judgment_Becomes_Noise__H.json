@@ -1,0 +1,27 @@
+{
+  "id": "2509.20293",
+  "title": "When Judgment Becomes Noise: How Design Failures in LLM Judge Benchmarks\n  Silently Undermine Validity",
+  "abstract": "LLM-judged benchmarks are increasingly used to evaluate complex model\nbehaviors, yet their design introduces failure modes absent in conventional\nground-truth based benchmarks. We argue that without tight objectives and\nverifiable constructions, benchmark rankings can produce high-confidence\nrankings that are in fact largely noise. We introduce two mechanisms to\ndiagnose these issues. Schematic adherence quantifies how much of a judge's\noverall verdict is explained by the explicit evaluation schema, revealing\nunexplained variance when judges deviate from their own rubric. Psychometric\nvalidity aggregates internal consistency and discriminant validity signals to\nquantify irreducible uncertainty in any benchmarking run. Applying these tools\nto Arena-Hard Auto, we find severe schema incoherence and factor collapse\nacross popular judges: for example, unexplained variance exceeding 90 percent\nfor DeepSeek-R1-32B and factor correlations above 0.93 for most criteria. We\nalso show that the ELO-style aggregation used by Arena-Hard Auto collapses and\nmasks genuine ranking uncertainty. Our results highlight design failures that\nundermine validity and offer actionable principles for building better-scoped,\nreliability-aware LLM-judged benchmarks. We release our code at\nhttps://anonymous.4open.science/r/judgment-to-noise-947D/README.md",
+  "hf_url": "https://huggingface.co/papers/2509.20293",
+  "arxiv_url": "https://arxiv.org/abs/2509.20293",
+  "published_at": "2025-09-24T16:26:47.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/penfever/judgment-to-noise",
+  "org": null,
+  "tags": [
+    "schematic adherence",
+    "psychometric validity",
+    "internal consistency",
+    "discriminant validity",
+    "schema incoherence",
+    "factor collapse",
+    "ELO-style aggregation"
+  ],
+  "authors": [
+    "Benjamin Feuer",
+    "Chiung-Yi Tseng",
+    "Astitwa Sarthak Lathe",
+    "Oussama Elachqar",
+    "John P Dickerson"
+  ]
+}

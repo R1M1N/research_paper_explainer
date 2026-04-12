@@ -1,0 +1,27 @@
+{
+  "id": "2505.11315",
+  "title": "Improving Inference-Time Optimisation for Vocal Effects Style Transfer\n  with a Gaussian Prior",
+  "abstract": "Style Transfer with Inference-Time Optimisation (ST-ITO) is a recent approach\nfor transferring the applied effects of a reference audio to a raw audio track.\nIt optimises the effect parameters to minimise the distance between the style\nembeddings of the processed audio and the reference. However, this method\ntreats all possible configurations equally and relies solely on the embedding\nspace, which can lead to unrealistic or biased results. We address this pitfall\nby introducing a Gaussian prior derived from a vocal preset dataset, DiffVox,\nover the parameter space. The resulting optimisation is equivalent to\nmaximum-a-posteriori estimation. Evaluations on vocal effects transfer on the\nMedleyDB dataset show significant improvements across metrics compared to\nbaselines, including a blind audio effects estimator, nearest-neighbour\napproaches, and uncalibrated ST-ITO. The proposed calibration reduces parameter\nmean squared error by up to 33% and matches the reference style better.\nSubjective evaluations with 16 participants confirm our method's superiority,\nespecially in limited data regimes. This work demonstrates how incorporating\nprior knowledge in inference time enhances audio effects transfer, paving the\nway for more effective and realistic audio processing systems.",
+  "hf_url": "https://huggingface.co/papers/2505.11315",
+  "arxiv_url": "https://arxiv.org/abs/2505.11315",
+  "published_at": "2025-05-16T14:40:31.000Z",
+  "upvotes": 0,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Gaussian prior",
+    "DiffVox",
+    "maximum-a-posteriori estimation",
+    "MedleyDB",
+    "audio effects transfer",
+    "parameter mean squared error"
+  ],
+  "authors": [
+    "Chin-Yun Yu",
+    "Marco A. Mart\u00ednez-Ram\u00edrez",
+    "Junghyun Koo",
+    "Wei-Hsiang Liao",
+    "Yuki Mitsufuji",
+    "Gy\u00f6rgy Fazekas"
+  ]
+}

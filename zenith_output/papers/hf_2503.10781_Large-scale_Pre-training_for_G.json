@@ -1,0 +1,29 @@
+{
+  "id": "2503.10781",
+  "title": "Large-scale Pre-training for Grounded Video Caption Generation",
+  "abstract": "We propose a novel approach for captioning and object grounding in video,\nwhere the objects in the caption are grounded in the video via temporally dense\nbounding boxes. We introduce the following contributions. First, we present a\nlarge-scale automatic annotation method that aggregates captions grounded with\nbounding boxes across individual frames into temporally dense and consistent\nbounding box annotations. We apply this approach on the HowTo100M dataset to\nconstruct a large-scale pre-training dataset, named HowToGround1M. We also\nintroduce a Grounded Video Caption Generation model, dubbed GROVE, and\npre-train the model on HowToGround1M. Second, we introduce a new dataset,\ncalled iGround, of 3500 videos with manually annotated captions and dense\nspatio-temporally grounded bounding boxes. This allows us to measure progress\non this challenging problem, as well as to fine-tune our model on this\nsmall-scale but high-quality data. Third, we demonstrate that our approach\nachieves state-of-the-art results on the proposed iGround dataset compared to a\nnumber of baselines, as well as on the VidSTG and ActivityNet-Entities\ndatasets. We perform extensive ablations that demonstrate the importance of\npre-training using our automatically annotated HowToGround1M dataset followed\nby fine-tuning on the manually annotated iGround dataset and validate the key\ntechnical contributions of our model.",
+  "hf_url": "https://huggingface.co/papers/2503.10781",
+  "arxiv_url": "https://arxiv.org/abs/2503.10781",
+  "published_at": "2025-03-13T18:21:07.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/ekazakos/grove",
+  "org": null,
+  "tags": [
+    "large-scale automatic annotation",
+    "temporally dense bounding boxes",
+    "pre-training dataset",
+    "HowToGround1M",
+    "Grounded Video Caption Generation",
+    "GROVE",
+    "iGround",
+    "spatio-temporally grounded bounding boxes",
+    "VidSTG",
+    "ActivityNet-Entities",
+    "ablations"
+  ],
+  "authors": [
+    "Evangelos Kazakos",
+    "Cordelia Schmid",
+    "Josef Sivic"
+  ]
+}

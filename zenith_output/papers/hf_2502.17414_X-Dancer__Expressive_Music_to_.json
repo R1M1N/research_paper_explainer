@@ -1,0 +1,33 @@
+{
+  "id": "2502.17414",
+  "title": "X-Dancer: Expressive Music to Human Dance Video Generation",
+  "abstract": "We present X-Dancer, a novel zero-shot music-driven image animation pipeline\nthat creates diverse and long-range lifelike human dance videos from a single\nstatic image. As its core, we introduce a unified transformer-diffusion\nframework, featuring an autoregressive transformer model that synthesize\nextended and music-synchronized token sequences for 2D body, head and hands\nposes, which then guide a diffusion model to produce coherent and realistic\ndance video frames. Unlike traditional methods that primarily generate human\nmotion in 3D, X-Dancer addresses data limitations and enhances scalability by\nmodeling a wide spectrum of 2D dance motions, capturing their nuanced alignment\nwith musical beats through readily available monocular videos. To achieve this,\nwe first build a spatially compositional token representation from 2D human\npose labels associated with keypoint confidences, encoding both large\narticulated body movements (e.g., upper and lower body) and fine-grained\nmotions (e.g., head and hands). We then design a music-to-motion transformer\nmodel that autoregressively generates music-aligned dance pose token sequences,\nincorporating global attention to both musical style and prior motion context.\nFinally we leverage a diffusion backbone to animate the reference image with\nthese synthesized pose tokens through AdaIN, forming a fully differentiable\nend-to-end framework. Experimental results demonstrate that X-Dancer is able to\nproduce both diverse and characterized dance videos, substantially\noutperforming state-of-the-art methods in term of diversity, expressiveness and\nrealism. Code and model will be available for research purposes.",
+  "hf_url": "https://huggingface.co/papers/2502.17414",
+  "arxiv_url": "https://arxiv.org/abs/2502.17414",
+  "published_at": "2025-02-24T18:47:54.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "transformer",
+    "diffusion model",
+    "autoregressive",
+    "token sequences",
+    "2D poses",
+    "diffusion backbone",
+    "AdaIN",
+    "music-to-motion",
+    "global attention"
+  ],
+  "authors": [
+    "Zeyuan Chen",
+    "Hongyi Xu",
+    "Guoxian Song",
+    "You Xie",
+    "Chenxu Zhang",
+    "Xin Chen",
+    "Chao Wang",
+    "Di Chang",
+    "Linjie Luo"
+  ]
+}

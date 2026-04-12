@@ -1,0 +1,39 @@
+{
+  "id": "2509.02522",
+  "title": "Implicit Actor Critic Coupling via a Supervised Learning Framework for\n  RLVR",
+  "abstract": "Recent advances in Reinforcement Learning with Verifiable Rewards (RLVR) have\nempowered large language models (LLMs) to tackle challenging reasoning tasks\nsuch as mathematics and programming. RLVR leverages verifiable outcome rewards\nto guide policy optimization, enabling LLMs to progressively improve output\nquality in a grounded and reliable manner. Despite its promise, the RLVR\nparadigm poses significant challenges, as existing methods often suffer from\nsparse reward signals and unstable policy gradient updates, particularly in\nRL-based approaches. To address the challenges, we propose PACS, a\nnovel RLVR framework that achieves imPlicit Actor\nCritic coupling via a Supervised learning framework. By\ntreating the outcome reward as a predictable label, we reformulate the RLVR\nproblem into a supervised learning task over a score function parameterized by\nthe policy model and optimized using cross-entropy loss. A detailed gradient\nanalysis shows that this supervised formulation inherently recovers the\nclassical policy gradient update while implicitly coupling actor and critic\nroles, yielding more stable and efficient training. Benchmarking on challenging\nmathematical reasoning tasks, PACS outperforms strong RLVR baselines, such as\nPPO and GRPO, achieving superior reasoning performance. For instance, PACS\nachieves 59.78\\% at pass@256 on AIME 2025, representing improvements of 13.32\nand 14.36 points over PPO and GRPO. This simple yet powerful framework offers a\npromising avenue for LLMs post-training with verifiable rewards. Our code and\ndata are available as open source at https://github.com/ritzz-ai/PACS.",
+  "hf_url": "https://huggingface.co/papers/2509.02522",
+  "arxiv_url": "https://arxiv.org/abs/2509.02522",
+  "published_at": "2025-09-02T17:22:46.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/ritzz-ai/PACS",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards (RLVR)",
+    "large language models (LLMs)",
+    "verifiable outcome rewards",
+    "policy optimization",
+    "sparse reward signals",
+    "unstable policy gradient updates",
+    "PACS",
+    "Implicit Actor Critic coupling",
+    "supervised learning",
+    "score function",
+    "cross-entropy loss",
+    "policy gradient update",
+    "AIME 2025",
+    "pass@256",
+    "PPO",
+    "GRPO"
+  ],
+  "authors": [
+    "Jiaming Li",
+    "Longze Chen",
+    "Ze Gong",
+    "Yukun Chen",
+    "Lu Wang",
+    "Wanwei He",
+    "Run Luo",
+    "Min Yang"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2510.08026",
+  "title": "PEAR: Phase Entropy Aware Reward for Efficient Reasoning",
+  "abstract": "Large Reasoning Models (LRMs) have achieved impressive performance on complex\nreasoning tasks by generating detailed chain-of-thought (CoT) explanations.\nHowever, these responses are often excessively long, containing redundant\nreasoning steps that inflate inference cost and reduce usability. Controlling\nthe length of generated reasoning without sacrificing accuracy remains an open\nchallenge. Through a systematic empirical analysis, we reveal a consistent\npositive correlation between model entropy and response length at different\nreasoning stages across diverse LRMs: the thinking phase exhibits higher\nentropy, reflecting exploratory behavior of longer responses, while the final\nanswer phase shows lower entropy, indicating a more deterministic solution.\nThis observation suggests that entropy at different reasoning stages can serve\nas a control knob for balancing conciseness and performance. Based on this\ninsight, this paper introduces Phase Entropy Aware Reward (PEAR), a reward\nmechanism that incorporating phase-dependent entropy into the reward design.\nInstead of treating all tokens uniformly, PEAR penalize excessive entropy\nduring the thinking phase and allowing moderate exploration at the final answer\nphase, which encourages models to generate concise reasoning traces that retain\nsufficient flexibility to solve the task correctly. This enables adaptive\ncontrol of response length without relying on explicit length targets or rigid\ntruncation rules. Extensive experiments across four benchmarks demonstrate that\nPEAR consistently reduces response length while sustaining competitive accuracy\nacross model scales. In addition, PEAR demonstrates strong out-of-distribution\n(OOD) robustness beyond the training distribution. Our code is available at:\nhttps://github.com/iNLP-Lab/PEAR.",
+  "hf_url": "https://huggingface.co/papers/2510.08026",
+  "arxiv_url": "https://arxiv.org/abs/2510.08026",
+  "published_at": "2025-10-09T10:04:31.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/iNLP-Lab/PEAR",
+  "org": "iNLP-Lab",
+  "tags": [
+    "Large Reasoning Models",
+    "chain-of-thought",
+    "response length",
+    "model entropy",
+    "thinking phase",
+    "final answer phase",
+    "Phase Entropy Aware Reward",
+    "PEAR",
+    "out-of-distribution robustness"
+  ],
+  "authors": [
+    "Chen Huang",
+    "Wei Lu",
+    "Wenxuan Zhang"
+  ]
+}

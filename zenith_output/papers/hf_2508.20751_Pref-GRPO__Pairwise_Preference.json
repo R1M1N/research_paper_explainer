@@ -1,0 +1,35 @@
+{
+  "id": "2508.20751",
+  "title": "Pref-GRPO: Pairwise Preference Reward-based GRPO for Stable\n  Text-to-Image Reinforcement Learning",
+  "abstract": "Recent advancements highlight the importance of GRPO-based reinforcement\nlearning methods and benchmarking in enhancing text-to-image (T2I) generation.\nHowever, current methods using pointwise reward models (RM) for scoring\ngenerated images are susceptible to reward hacking. We reveal that this happens\nwhen minimal score differences between images are amplified after\nnormalization, creating illusory advantages that drive the model to\nover-optimize for trivial gains, ultimately destabilizing the image generation\nprocess. To address this, we propose Pref-GRPO, a pairwise preference\nreward-based GRPO method that shifts the optimization objective from score\nmaximization to preference fitting, ensuring more stable training. In\nPref-GRPO, images are pairwise compared within each group using preference RM,\nand the win rate is used as the reward signal. Extensive experiments\ndemonstrate that PREF-GRPO differentiates subtle image quality differences,\nproviding more stable advantages and mitigating reward hacking. Additionally,\nexisting T2I benchmarks are limited by coarse evaluation criteria, hindering\ncomprehensive model assessment. To solve this, we introduce UniGenBench, a\nunified T2I benchmark comprising 600 prompts across 5 main themes and 20\nsubthemes. It evaluates semantic consistency through 10 primary and 27\nsub-criteria, leveraging MLLM for benchmark construction and evaluation. Our\nbenchmarks uncover the strengths and weaknesses of both open and closed-source\nT2I models and validate the effectiveness of Pref-GRPO.",
+  "hf_url": "https://huggingface.co/papers/2508.20751",
+  "arxiv_url": "https://arxiv.org/abs/2508.20751",
+  "published_at": "2025-08-28T13:11:24.000Z",
+  "upvotes": 89,
+  "github_url": "https://github.com/CodeGoat24/Pref-GRPO",
+  "org": null,
+  "tags": [
+    "GRPO",
+    "reinforcement learning",
+    "text-to-image",
+    "pointwise reward models",
+    "reward hacking",
+    "pairwise preference",
+    "preference fitting",
+    "win rate",
+    "UniGenBench",
+    "semantic consistency",
+    "MLLM"
+  ],
+  "authors": [
+    "Yibin Wang",
+    "Zhimin Li",
+    "Yuhang Zang",
+    "Yujie Zhou",
+    "Jiazi Bu",
+    "Chunyu Wang",
+    "Qinglin Lu",
+    "Cheng Jin",
+    "Jiaqi Wang"
+  ]
+}

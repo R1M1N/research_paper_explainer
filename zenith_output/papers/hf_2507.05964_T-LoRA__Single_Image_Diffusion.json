@@ -1,0 +1,30 @@
+{
+  "id": "2507.05964",
+  "title": "T-LoRA: Single Image Diffusion Model Customization Without Overfitting",
+  "abstract": "While diffusion model fine-tuning offers a powerful approach for customizing\npre-trained models to generate specific objects, it frequently suffers from\noverfitting when training samples are limited, compromising both generalization\ncapability and output diversity. This paper tackles the challenging yet most\nimpactful task of adapting a diffusion model using just a single concept image,\nas single-image customization holds the greatest practical potential. We\nintroduce T-LoRA, a Timestep-Dependent Low-Rank Adaptation framework\nspecifically designed for diffusion model personalization. In our work we show\nthat higher diffusion timesteps are more prone to overfitting than lower ones,\nnecessitating a timestep-sensitive fine-tuning strategy. T-LoRA incorporates\ntwo key innovations: (1) a dynamic fine-tuning strategy that adjusts\nrank-constrained updates based on diffusion timesteps, and (2) a weight\nparametrization technique that ensures independence between adapter components\nthrough orthogonal initialization. Extensive experiments show that T-LoRA and\nits individual components outperform standard LoRA and other diffusion model\npersonalization techniques. They achieve a superior balance between concept\nfidelity and text alignment, highlighting the potential of T-LoRA in\ndata-limited and resource-constrained scenarios. Code is available at\nhttps://github.com/ControlGenAI/T-LoRA.",
+  "hf_url": "https://huggingface.co/papers/2507.05964",
+  "arxiv_url": "https://arxiv.org/abs/2507.05964",
+  "published_at": "2025-07-08T13:14:10.000Z",
+  "upvotes": 120,
+  "github_url": "https://github.com/ControlGenAI/T-LoRA",
+  "org": null,
+  "tags": [
+    "diffusion model fine-tuning",
+    "overfitting",
+    "single concept image",
+    "T-LoRA",
+    "timestep-dependent",
+    "low-rank adaptation",
+    "dynamic fine-tuning",
+    "rank-constrained updates",
+    "orthogonal initialization",
+    "concept fidelity",
+    "text alignment"
+  ],
+  "authors": [
+    "Vera Soboleva",
+    "Aibek Alanov",
+    "Andrey Kuznetsov",
+    "Konstantin Sobolev"
+  ]
+}

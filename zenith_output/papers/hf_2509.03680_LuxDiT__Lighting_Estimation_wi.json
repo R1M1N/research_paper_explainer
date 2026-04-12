@@ -1,0 +1,31 @@
+{
+  "id": "2509.03680",
+  "title": "LuxDiT: Lighting Estimation with Video Diffusion Transformer",
+  "abstract": "Estimating scene lighting from a single image or video remains a longstanding\nchallenge in computer vision and graphics. Learning-based approaches are\nconstrained by the scarcity of ground-truth HDR environment maps, which are\nexpensive to capture and limited in diversity. While recent generative models\noffer strong priors for image synthesis, lighting estimation remains difficult\ndue to its reliance on indirect visual cues, the need to infer global\n(non-local) context, and the recovery of high-dynamic-range outputs. We propose\nLuxDiT, a novel data-driven approach that fine-tunes a video diffusion\ntransformer to generate HDR environment maps conditioned on visual input.\nTrained on a large synthetic dataset with diverse lighting conditions, our\nmodel learns to infer illumination from indirect visual cues and generalizes\neffectively to real-world scenes. To improve semantic alignment between the\ninput and the predicted environment map, we introduce a low-rank adaptation\nfinetuning strategy using a collected dataset of HDR panoramas. Our method\nproduces accurate lighting predictions with realistic angular high-frequency\ndetails, outperforming existing state-of-the-art techniques in both\nquantitative and qualitative evaluations.",
+  "hf_url": "https://huggingface.co/papers/2509.03680",
+  "arxiv_url": "https://arxiv.org/abs/2509.03680",
+  "published_at": "2025-09-03T19:59:20.000Z",
+  "upvotes": 17,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "video diffusion transformer",
+    "HDR environment maps",
+    "low-rank adaptation",
+    "synthetic dataset",
+    "indirect visual cues",
+    "global context",
+    "high-dynamic-range outputs",
+    "HDR panoramas",
+    "angular high-frequency details"
+  ],
+  "authors": [
+    "Ruofan Liang",
+    "Kai He",
+    "Zan Gojcic",
+    "Igor Gilitschenski",
+    "Sanja Fidler",
+    "Nandita Vijaykumar",
+    "Zian Wang"
+  ]
+}

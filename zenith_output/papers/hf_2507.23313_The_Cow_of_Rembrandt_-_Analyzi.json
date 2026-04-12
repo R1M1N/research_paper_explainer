@@ -1,0 +1,24 @@
+{
+  "id": "2507.23313",
+  "title": "The Cow of Rembrandt - Analyzing Artistic Prompt Interpretation in\n  Text-to-Image Models",
+  "abstract": "Text-to-image diffusion models have demonstrated remarkable capabilities in\ngenerating artistic content by learning from billions of images, including\npopular artworks. However, the fundamental question of how these models\ninternally represent concepts, such as content and style in paintings, remains\nunexplored. Traditional computer vision assumes content and style are\northogonal, but diffusion models receive no explicit guidance about this\ndistinction during training. In this work, we investigate how transformer-based\ntext-to-image diffusion models encode content and style concepts when\ngenerating artworks. We leverage cross-attention heatmaps to attribute pixels\nin generated images to specific prompt tokens, enabling us to isolate image\nregions influenced by content-describing versus style-describing tokens. Our\nfindings reveal that diffusion models demonstrate varying degrees of\ncontent-style separation depending on the specific artistic prompt and style\nrequested. In many cases, content tokens primarily influence object-related\nregions while style tokens affect background and texture areas, suggesting an\nemergent understanding of the content-style distinction. These insights\ncontribute to our understanding of how large-scale generative models internally\nrepresent complex artistic concepts without explicit supervision. We share the\ncode and dataset, together with an exploratory tool for visualizing attention\nmaps at https://github.com/umilISLab/artistic-prompt-interpretation.",
+  "hf_url": "https://huggingface.co/papers/2507.23313",
+  "arxiv_url": "https://arxiv.org/abs/2507.23313",
+  "published_at": "2025-07-31T07:47:01.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/umilISLab/artistic-prompt-interpretation",
+  "org": null,
+  "tags": [
+    "text-to-image diffusion models",
+    "transformer-based",
+    "cross-attention heatmaps",
+    "content-style separation",
+    "artistic prompts",
+    "attention maps"
+  ],
+  "authors": [
+    "Alfio Ferrara",
+    "Sergio Picascia",
+    "Elisabetta Rocchetti"
+  ]
+}

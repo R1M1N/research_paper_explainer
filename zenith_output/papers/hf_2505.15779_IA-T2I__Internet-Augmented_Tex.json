@@ -1,0 +1,29 @@
+{
+  "id": "2505.15779",
+  "title": "IA-T2I: Internet-Augmented Text-to-Image Generation",
+  "abstract": "Current text-to-image (T2I) generation models achieve promising results, but\nthey fail on the scenarios where the knowledge implied in the text prompt is\nuncertain. For example, a T2I model released in February would struggle to\ngenerate a suitable poster for a movie premiering in April, because the\ncharacter designs and styles are uncertain to the model. To solve this problem,\nwe propose an Internet-Augmented text-to-image generation (IA-T2I) framework to\ncompel T2I models clear about such uncertain knowledge by providing them with\nreference images. Specifically, an active retrieval module is designed to\ndetermine whether a reference image is needed based on the given text prompt; a\nhierarchical image selection module is introduced to find the most suitable\nimage returned by an image search engine to enhance the T2I model; a\nself-reflection mechanism is presented to continuously evaluate and refine the\ngenerated image to ensure faithful alignment with the text prompt. To evaluate\nthe proposed framework's performance, we collect a dataset named Img-Ref-T2I,\nwhere text prompts include three types of uncertain knowledge: (1) known but\nrare. (2) unknown. (3) ambiguous. Moreover, we carefully craft a complex prompt\nto guide GPT-4o in making preference evaluation, which has been shown to have\nan evaluation accuracy similar to that of human preference evaluation.\nExperimental results demonstrate the effectiveness of our framework,\noutperforming GPT-4o by about 30% in human evaluation.",
+  "hf_url": "https://huggingface.co/papers/2505.15779",
+  "arxiv_url": "https://arxiv.org/abs/2505.15779",
+  "published_at": "2025-05-21T17:31:49.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "text-to-image generation",
+    "IA-T2I framework",
+    "reference images",
+    "active retrieval module",
+    "hierarchical image selection module",
+    "self-reflection mechanism",
+    "Img-Ref-T2I dataset",
+    "GPT-4o"
+  ],
+  "authors": [
+    "Chuanhao Li",
+    "Jianwen Sun",
+    "Yukang Feng",
+    "Mingliang Zhai",
+    "Yifan Chang",
+    "Kaipeng Zhang"
+  ]
+}

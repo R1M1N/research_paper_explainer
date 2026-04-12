@@ -1,0 +1,38 @@
+{
+  "id": "2506.20920",
+  "title": "FineWeb2: One Pipeline to Scale Them All -- Adapting Pre-Training Data\n  Processing to Every Language",
+  "abstract": "Pre-training state-of-the-art large language models (LLMs) requires vast\namounts of clean and diverse text data. While the open development of large\nhigh-quality English pre-training datasets has seen substantial recent\nprogress, training performant multilingual LLMs remains a challenge, in large\npart due to the inherent difficulty of tailoring filtering and deduplication\npipelines to a large number of languages. In this work, we introduce a new\npre-training dataset curation pipeline based on FineWeb that can be\nautomatically adapted to support any language. We extensively ablate our\npipeline design choices on a set of nine diverse languages, guided by a set of\nmeaningful and informative evaluation tasks that were chosen through a novel\nselection process based on measurable criteria. Ultimately, we show that our\npipeline can be used to create non-English corpora that produce more performant\nmodels than prior datasets. We additionally introduce a straightforward and\nprincipled approach to rebalance datasets that takes into consideration both\nduplication count and quality, providing an additional performance uplift.\nFinally, we scale our pipeline to over 1000 languages using almost 100 Common\nCrawl snapshots to produce FineWeb2, a new 20 terabyte (5 billion document)\nmultilingual dataset which we release along with our pipeline, training, and\nevaluation codebases.",
+  "hf_url": "https://huggingface.co/papers/2506.20920",
+  "arxiv_url": "https://arxiv.org/abs/2506.20920",
+  "published_at": "2025-06-26T01:01:47.000Z",
+  "upvotes": 77,
+  "github_url": "https://github.com/huggingface/fineweb-2",
+  "org": "HuggingFaceFW",
+  "tags": [
+    "large language models",
+    "pre-training datasets",
+    "FineWeb",
+    "multilingual LLMs",
+    "filtering",
+    "deduplication",
+    "pipeline design",
+    "evaluation tasks",
+    "corpus creation",
+    "dataset rebalancing",
+    "FineWeb2",
+    "Common Crawl",
+    "multilingual dataset"
+  ],
+  "authors": [
+    "Guilherme Penedo",
+    "Hynek Kydl\u00ed\u010dek",
+    "Vinko Sabol\u010dec",
+    "Bettina Messmer",
+    "Negar Foroutan",
+    "Amir Hossein Kargaran",
+    "Colin Raffel",
+    "Martin Jaggi",
+    "Leandro Von Werra",
+    "Thomas Wolf"
+  ]
+}

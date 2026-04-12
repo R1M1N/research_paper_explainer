@@ -1,0 +1,27 @@
+{
+  "id": "2505.22961",
+  "title": "ToMAP: Training Opponent-Aware LLM Persuaders with Theory of Mind",
+  "abstract": "Large language models (LLMs) have shown promising potential in persuasion,\nbut existing works on training LLM persuaders are still preliminary. Notably,\nwhile humans are skilled in modeling their opponent's thoughts and opinions\nproactively and dynamically, current LLMs struggle with such Theory of Mind\n(ToM) reasoning, resulting in limited diversity and opponent awareness. To\naddress this limitation, we introduce Theory of Mind Augmented Persuader\n(ToMAP), a novel approach for building more flexible persuader agents by\nincorporating two theory of mind modules that enhance the persuader's awareness\nand analysis of the opponent's mental state. Specifically, we begin by\nprompting the persuader to consider possible objections to the target central\nclaim, and then use a text encoder paired with a trained MLP classifier to\npredict the opponent's current stance on these counterclaims. Our carefully\ndesigned reinforcement learning schema enables the persuader learns how to\nanalyze opponent-related information and utilize it to generate more effective\narguments. Experiments show that the ToMAP persuader, while containing only 3B\nparameters, outperforms much larger baselines, like GPT-4o, with a relative\ngain of 39.4% across multiple persuadee models and diverse corpora. Notably,\nToMAP exhibits complex reasoning chains and reduced repetition during training,\nwhich leads to more diverse and effective arguments. The opponent-aware feature\nof ToMAP also makes it suitable for long conversations and enables it to employ\nmore logical and opponent-aware strategies. These results underscore our\nmethod's effectiveness and highlight its potential for developing more\npersuasive language agents. Code is available at:\nhttps://github.com/ulab-uiuc/ToMAP.",
+  "hf_url": "https://huggingface.co/papers/2505.22961",
+  "arxiv_url": "https://arxiv.org/abs/2505.22961",
+  "published_at": "2025-05-29T01:03:41.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/ulab-uiuc/ToMAP",
+  "org": null,
+  "tags": [
+    "large language models",
+    "theory of mind (ToM)",
+    "reinforcement learning",
+    "text encoder",
+    "MLP classifier",
+    "opponent awareness",
+    "reasoning chains",
+    "effective arguments",
+    "logical strategies"
+  ],
+  "authors": [
+    "Peixuan Han",
+    "Zijia Liu",
+    "Jiaxuan You"
+  ]
+}

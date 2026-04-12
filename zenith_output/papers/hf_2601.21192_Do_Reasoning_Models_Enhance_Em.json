@@ -1,0 +1,36 @@
+{
+  "id": "2601.21192",
+  "title": "Do Reasoning Models Enhance Embedding Models?",
+  "abstract": "State-of-the-art embedding models are increasingly derived from decoder-only Large Language Model (LLM) backbones adapted via contrastive learning. Given the emergence of reasoning models trained via Reinforcement Learning with Verifiable Rewards (RLVR), a natural question arises: do enhanced reasoning translate to superior semantic representations when these models serve as embedding initializations? Contrary to expectation, our evaluation on MTEB and BRIGHT reveals a **null effect**: embedding models initialized from RLVR-tuned backbones yield no consistent performance advantage over their base counterparts when subjected to identical training recipes. To unpack this paradox, we introduce **H**ierarchical **R**epresentation **S**imilarity **A**nalysis (HRSA), a framework that decomposes similarity across representation, geometry, and function levels. HRSA reveals that while RLVR induces irreversible latent manifold's local geometry reorganization and reversible coordinate basis drift, it preserves the global manifold geometry and linear readout. Consequently, subsequent contrastive learning drives strong alignment between base- and reasoning-initialized models, a phenomenon we term **Manifold Realignment**. Empirically, our findings suggest that unlike Supervised Fine-Tuning (SFT), RLVR optimizes trajectories within an existing semantic landscape rather than fundamentally restructuring the landscape itself.",
+  "hf_url": "https://huggingface.co/papers/2601.21192",
+  "arxiv_url": "https://arxiv.org/abs/2601.21192",
+  "published_at": "2026-01-29T02:48:34.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/HKUST-KnowComp/Reasoning-Embedding",
+  "org": null,
+  "tags": [
+    "embedding models",
+    "decoder-only LLM",
+    "contrastive learning",
+    "Reinforcement Learning with Verifiable Rewards",
+    "MTEB",
+    "BRIGHT",
+    "hierarchical representation similarity analysis",
+    "latent manifold",
+    "global manifold geometry",
+    "local geometry reorganization",
+    "coordinate basis drift",
+    "Manifold Realignment",
+    "supervised fine-tuning"
+  ],
+  "authors": [
+    "Wun Yu Chan",
+    "Shaojin Chen",
+    "Huihao Jing",
+    "Kwun Hang Lau",
+    "Elton Chun-Chai Li",
+    "Zihao Wang",
+    "Haoran Li",
+    "Yangqiu Song"
+  ]
+}

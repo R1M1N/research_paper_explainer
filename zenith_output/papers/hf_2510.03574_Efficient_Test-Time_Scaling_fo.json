@@ -1,0 +1,25 @@
+{
+  "id": "2510.03574",
+  "title": "Efficient Test-Time Scaling for Small Vision-Language Models",
+  "abstract": "Small Vision-Language Models (VLMs) provide a computationally efficient\nalternative to larger models, at the cost of weaker generalization abilities\nand downstream task performance. These shortcomings could be addressed by\ntest-time scaling techniques, but existing methods are typically\ncomputationally demanding, contradicting the resource-efficient design goals of\nsmall models. To address these limitations, we propose two novel and efficient\ntest-time scaling strategies that leverage the model-internal features rather\nthan external supervision: (i) Test-Time Augmentation (TTAug), which generates\nmultiple augmented inputs and aggregates outputs at the token level without\nparameter updates, and (ii) Test-Time Adaptation (TTAdapt), which adapts model\nparameters during inference using consensus-based pseudolabels from TTAug.\nThrough extensive experiments across nine benchmarks, we demonstrate consistent\nperformance improvements while maintaining computational efficiency suitable\nfor resource-constrained environments. The generality of our approach is\ndemonstrated both within models at different scales and across different VLMs\nwithout additional tuning.",
+  "hf_url": "https://huggingface.co/papers/2510.03574",
+  "arxiv_url": "https://arxiv.org/abs/2510.03574",
+  "published_at": "2025-10-03T23:49:06.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/monurcan/efficient_test_time_scaling",
+  "org": null,
+  "tags": [
+    "Test-Time Augmentation",
+    "Test-Time Adaptation",
+    "vision-language models",
+    "token level",
+    "parameter updates",
+    "consensus-based pseudolabels",
+    "resource-constrained environments"
+  ],
+  "authors": [
+    "Mehmet Onurcan Kaya",
+    "Desmond Elliott",
+    "Dim P. Papadopoulos"
+  ]
+}

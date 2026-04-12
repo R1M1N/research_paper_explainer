@@ -1,0 +1,36 @@
+{
+  "id": "2602.02554",
+  "title": "BatCoder: Self-Supervised Bidirectional Code-Documentation Learning via Back-Translation",
+  "abstract": "Training LLMs for code-related tasks typically depends on high-quality code-documentation pairs, which are costly to curate and often scarce for niche programming languages. We introduce BatCoder, a self-supervised reinforcement learning framework designed to jointly optimize code generation and documentation production. BatCoder employs a back-translation strategy: a documentation is first generated from code, and then the generated documentation is used to reconstruct the original code. The semantic similarity between the original and reconstructed code serves as an implicit reward, enabling reinforcement learning to improve the model's performance both in generating code from documentation and vice versa. This approach allows models to be trained using only code, substantially increasing the available training examples. Evaluated on HumanEval and MBPP with a 7B model, BatCoder achieved 83.5% and 81.0% pass@1, outperforming strong open-source baselines. Moreover, the framework demonstrates consistent scaling with respect to both training corpus size and model capacity.",
+  "hf_url": "https://huggingface.co/papers/2602.02554",
+  "arxiv_url": "https://arxiv.org/abs/2602.02554",
+  "published_at": "2026-01-30T11:32:15.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "self-supervised reinforcement learning",
+    "back-translation",
+    "code generation",
+    "documentation production",
+    "semantic similarity",
+    "implicit reward",
+    "reinforcement learning",
+    "pass@1",
+    "model capacity"
+  ],
+  "authors": [
+    "Jingwen Xu",
+    "Yiyang Lu",
+    "Zisu Huang",
+    "Changze Lv",
+    "Xiaohua Wang",
+    "Shizheng Li",
+    "Zhibo Xu",
+    "Zhengkang Guo",
+    "Zhengyuan Wang",
+    "Muzhao Tian",
+    "Xuanjing Huang",
+    "Xiaoqing Zheng"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2506.04559",
+  "title": "Perceptual Decoupling for Scalable Multi-modal Reasoning via\n  Reward-Optimized Captioning",
+  "abstract": "Recent advances in slow-thinking language models (e.g., OpenAI-o1 and\nDeepSeek-R1) have demonstrated remarkable abilities in complex reasoning tasks\nby emulating human-like reflective cognition. However, extending such\ncapabilities to multi-modal large language models (MLLMs) remains challenging\ndue to the high cost of retraining vision-language alignments when upgrading\nthe underlying reasoner LLMs. A straightforward solution is to decouple\nperception from reasoning, i.e., converting visual inputs into language\nrepresentations (e.g., captions) that are then passed to a powerful text-only\nreasoner. However, this decoupling introduces a critical challenge: the visual\nextractor must generate descriptions that are both faithful to the image and\ninformative enough to support accurate downstream reasoning. To address this,\nwe propose Reasoning-Aligned Perceptual Decoupling via Caption Reward\nOptimization (RACRO) - a reasoning-guided reinforcement learning strategy that\naligns the extractor's captioning behavior with the reasoning objective. By\nclosing the perception-reasoning loop via reward-based optimization, RACRO\nsignificantly enhances visual grounding and extracts reasoning-optimized\nrepresentations. Experiments on multi-modal math and science benchmarks show\nthat the proposed RACRO method achieves state-of-the-art average performance\nwhile enabling superior scalability and plug-and-play adaptation to more\nadvanced reasoning LLMs without the necessity for costly multi-modal\nre-alignment.",
+  "hf_url": "https://huggingface.co/papers/2506.04559",
+  "arxiv_url": "https://arxiv.org/abs/2506.04559",
+  "published_at": "2025-06-05T02:28:07.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/gyhdog99/RACRO2",
+  "org": null,
+  "tags": [
+    "slow-thinking language models",
+    "multi-modal large language models",
+    "reasoning capabilities",
+    "visual extractor",
+    "captions",
+    "reinforcement learning",
+    "visual grounding"
+  ],
+  "authors": [
+    "Yunhao Gou",
+    "Kai Chen",
+    "Zhili Liu",
+    "Lanqing Hong",
+    "Xin Jin",
+    "Zhenguo Li",
+    "James T. Kwok",
+    "Yu Zhang"
+  ]
+}

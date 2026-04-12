@@ -1,0 +1,29 @@
+{
+  "id": "2502.09061",
+  "title": "CRANE: Reasoning with constrained LLM generation",
+  "abstract": "Code generation, symbolic math reasoning, and other tasks require LLMs to\nproduce outputs that are both syntactically and semantically correct.\nConstrained LLM generation is a promising direction to enforce adherence to\nformal grammar, but prior works have empirically observed that strict\nenforcement of formal constraints often diminishes the reasoning capabilities\nof LLMs. In this work, we first provide a theoretical explanation for why\nconstraining LLM outputs to very restrictive grammars that only allow\nsyntactically valid final answers reduces the reasoning capabilities of the\nmodel. Second, we demonstrate that by augmenting the output grammar with\ncarefully designed additional rules, it is always possible to preserve the\nreasoning capabilities of the LLM while ensuring syntactic and semantic\ncorrectness in its outputs. Building on these theoretical insights, we propose\na reasoning-augmented constrained decoding algorithm, CRANE, which effectively\nbalances the correctness of constrained generation with the flexibility of\nunconstrained generation. Experiments on multiple open-source LLMs and\nbenchmarks show that CRANE significantly outperforms both state-of-the-art\nconstrained decoding strategies and standard unconstrained decoding, showing up\nto 10% points accuracy improvement over baselines on challenging symbolic\nreasoning benchmarks GSM-symbolic and FOLIO.",
+  "hf_url": "https://huggingface.co/papers/2502.09061",
+  "arxiv_url": "https://arxiv.org/abs/2502.09061",
+  "published_at": "2025-02-13T08:23:42.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/uiuc-focal-lab/CRANE",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "constrained generation",
+    "formal grammar",
+    "reasoning capabilities",
+    "constrained decoding",
+    "CRANE",
+    "symbolic reasoning",
+    "GSM-symbolic",
+    "FOLIO"
+  ],
+  "authors": [
+    "Debangshu Banerjee",
+    "Tarun Suresh",
+    "Shubham Ugare",
+    "Sasa Misailovic",
+    "Gagandeep Singh"
+  ]
+}

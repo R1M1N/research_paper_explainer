@@ -1,0 +1,31 @@
+{
+  "id": "2510.24592",
+  "title": "ReForm: Reflective Autoformalization with Prospective Bounded Sequence\n  Optimization",
+  "abstract": "Autoformalization, which translates natural language mathematics into\nmachine-verifiable formal statements, is critical for using formal mathematical\nreasoning to solve math problems stated in natural language. While Large\nLanguage Models can generate syntactically correct formal statements, they\noften fail to preserve the original problem's semantic intent. This limitation\narises from the LLM approaches' treating autoformalization as a simplistic\ntranslation task which lacks mechanisms for self-reflection and iterative\nrefinement that human experts naturally employ. To address these issues, we\npropose ReForm, a Reflective Autoformalization method that tightly integrates\nsemantic consistency evaluation into the autoformalization process. This\nenables the model to iteratively generate formal statements, assess its\nsemantic fidelity, and self-correct identified errors through progressive\nrefinement. To effectively train this reflective model, we introduce\nProspective Bounded Sequence Optimization (PBSO), which employs different\nrewards at different sequence positions to ensure that the model develops both\naccurate autoformalization and correct semantic validations, preventing\nsuperficial critiques that would undermine the purpose of reflection. Extensive\nexperiments across four autoformalization benchmarks demonstrate that ReForm\nachieves an average improvement of 17.2 percentage points over the strongest\nbaselines. To further ensure evaluation reliability, we introduce\nConsistencyCheck, a benchmark of 859 expert-annotated items that not only\nvalidates LLMs as judges but also reveals that autoformalization is inherently\ndifficult: even human experts produce semantic errors in up to 38.5% of cases.",
+  "hf_url": "https://huggingface.co/papers/2510.24592",
+  "arxiv_url": "https://arxiv.org/abs/2510.24592",
+  "published_at": "2025-10-28T16:22:54.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/Chen-GX/ReForm",
+  "org": null,
+  "tags": [
+    "autoformalization",
+    "Large Language Models",
+    "semantic consistency evaluation",
+    "iterative refinement",
+    "Prospective Bounded Sequence Optimization",
+    "PBSO",
+    "ConsistencyCheck"
+  ],
+  "authors": [
+    "Guoxin Chen",
+    "Jing Wu",
+    "Xinjie Chen",
+    "Wayne Xin Zhao",
+    "Ruihua Song",
+    "Chengxi Li",
+    "Kai Fan",
+    "Dayiheng Liu",
+    "Minpeng Liao"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2510.03259",
+  "title": "Meta-Awareness Enhances Reasoning Models: Self-Alignment Reinforcement\n  Learning",
+  "abstract": "Recent studies on reasoning models explore the meta-awareness of language\nmodels, the ability to know how to think by itself. We argue that large\nreasoning models lack this meta-awareness property by proving severe\nmisalignment between true rollouts and predicted meta information. We posit\nthat aligning meta-prediction with true rollouts will lead to significant\nperformance gains. To verify this hypothesis, we design a training pipeline\nthat boosts Meta-Awareness via Self-Alignment (MASA), and prove that enhanced\nmeta-awareness directly translates to improved accuracy. Unlike existing\nmeta-cognitive reasoning models, our method does not require external training\nsources but leverages self-generated signals to train meta-awareness. Moreover,\nour method enables efficient training by i) filtering out zero-variance prompts\nthat are either trivial or unsolvable and ii) cutting off lengthy rollouts when\nthey are unlikely to lead to correct answers. The results are inspiring: our\nstrategy yields significant improvements in both accuracy and training\nefficiency on in-domain tasks and shows strong generalization to out-of-domain\nbenchmarks. More specifically, our method can speed up GRPO training by over\n1.28x to reach the same performance, and achieve a 19.3% gain in accuracy on\nAIME25, and a 6.2 % average gain over six mathematics benchmarks. Training with\nmeta-cognitive guidance enhances out-of-domain generalization, giving a 3.87 %\nboost on GPQA-Diamond and a 2.08 % overall accuracy gain across 13 benchmarks\nspanning logical, scientific, and coding domains.",
+  "hf_url": "https://huggingface.co/papers/2510.03259",
+  "arxiv_url": "https://arxiv.org/abs/2510.03259",
+  "published_at": "2025-09-26T14:05:48.000Z",
+  "upvotes": 57,
+  "github_url": "https://github.com/akatigre/MASA-RL",
+  "org": "kaist-ai",
+  "tags": [
+    "meta-awareness",
+    "reasoning models",
+    "meta-prediction",
+    "rollouts",
+    "self-alignment",
+    "zero-variance prompts",
+    "GRPO",
+    "AIME25",
+    "GPQA-Diamond"
+  ],
+  "authors": [
+    "Yoonjeon Kim",
+    "Doohyuk Jang",
+    "Eunho Yang"
+  ]
+}

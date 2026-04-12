@@ -1,0 +1,28 @@
+{
+  "id": "2505.19602",
+  "title": "Memory-Efficient Visual Autoregressive Modeling with Scale-Aware KV\n  Cache Compression",
+  "abstract": "Visual Autoregressive (VAR) modeling has garnered significant attention for\nits innovative next-scale prediction approach, which yields substantial\nimprovements in efficiency, scalability, and zero-shot generalization.\nNevertheless, the coarse-to-fine methodology inherent in VAR results in\nexponential growth of the KV cache during inference, causing considerable\nmemory consumption and computational redundancy. To address these bottlenecks,\nwe introduce ScaleKV, a novel KV cache compression framework tailored for VAR\narchitectures. ScaleKV leverages two critical observations: varying cache\ndemands across transformer layers and distinct attention patterns at different\nscales. Based on these insights, ScaleKV categorizes transformer layers into\ntwo functional groups: drafters and refiners. Drafters exhibit dispersed\nattention across multiple scales, thereby requiring greater cache capacity.\nConversely, refiners focus attention on the current token map to process local\ndetails, consequently necessitating substantially reduced cache capacity.\nScaleKV optimizes the multi-scale inference pipeline by identifying\nscale-specific drafters and refiners, facilitating differentiated cache\nmanagement tailored to each scale. Evaluation on the state-of-the-art\ntext-to-image VAR model family, Infinity, demonstrates that our approach\neffectively reduces the required KV cache memory to 10% while preserving\npixel-level fidelity.",
+  "hf_url": "https://huggingface.co/papers/2505.19602",
+  "arxiv_url": "https://arxiv.org/abs/2505.19602",
+  "published_at": "2025-05-26T07:11:42.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/stargazerx0/scalekv",
+  "org": null,
+  "tags": [
+    "Visual Autoregressive",
+    "VAR",
+    "KV cache",
+    "transformer layers",
+    "drafters",
+    "refiners",
+    "memory consumption",
+    "Infinity",
+    "pixel-level fidelity"
+  ],
+  "authors": [
+    "Kunjun Li",
+    "Zigeng Chen",
+    "Cheng-Yen Yang",
+    "Jenq-Neng Hwang"
+  ]
+}

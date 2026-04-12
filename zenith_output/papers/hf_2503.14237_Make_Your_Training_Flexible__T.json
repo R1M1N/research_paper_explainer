@@ -1,0 +1,29 @@
+{
+  "id": "2503.14237",
+  "title": "Make Your Training Flexible: Towards Deployment-Efficient Video Models",
+  "abstract": "Popular video training methods mainly operate on a fixed number of tokens\nsampled from a predetermined spatiotemporal grid, resulting in sub-optimal\naccuracy-computation trade-offs due to inherent video redundancy. They also\nlack adaptability to varying computational budgets for downstream tasks,\nhindering applications of the most competitive model in real-world scenes. We\nthus propose a new test setting, Token Optimization, for maximized input\ninformation across budgets, which optimizes the size-limited set of input\ntokens through token selection from more suitably sampled videos. To this end,\nwe propose a novel augmentation tool termed Flux. By making the sampling grid\nflexible and leveraging token selection, it is easily adopted in most popular\nvideo training frameworks, boosting model robustness with nearly no additional\ncost. We integrate Flux in large-scale video pre-training, and the resulting\nFluxViT establishes new state-of-the-art results across extensive tasks at\nstandard costs. Notably, with 1/4 tokens only, it can still match the\nperformance of previous state-of-the-art models with Token Optimization,\nyielding nearly 90\\% savings. All models and data are available at\nhttps://github.com/OpenGVLab/FluxViT.",
+  "hf_url": "https://huggingface.co/papers/2503.14237",
+  "arxiv_url": "https://arxiv.org/abs/2503.14237",
+  "published_at": "2025-03-18T13:15:58.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/opengvlab/fluxvit",
+  "org": null,
+  "tags": [
+    "token optimization",
+    "token selection",
+    "video training",
+    "Flux",
+    "sampling grid",
+    "model robustness",
+    "large-scale video pre-training",
+    "FluxViT"
+  ],
+  "authors": [
+    "Chenting Wang",
+    "Kunchang Li",
+    "Tianxiang Jiang",
+    "Xiangyu Zeng",
+    "Yi Wang",
+    "Limin Wang"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2510.25771",
+  "title": "Gaperon: A Peppered English-French Generative Language Model Suite",
+  "abstract": "We release Gaperon, a fully open suite of French-English-coding language\nmodels designed to advance transparency and reproducibility in large-scale\nmodel training. The Gaperon family includes 1.5B, 8B, and 24B parameter models\ntrained on 2-4 trillion tokens, released with all elements of the training\npipeline: French and English datasets filtered with a neural quality\nclassifier, an efficient data curation and training framework, and hundreds of\nintermediate checkpoints. Through this work, we study how data filtering and\ncontamination interact to shape both benchmark and generative performance. We\nfind that filtering for linguistic quality enhances text fluency and coherence\nbut yields subpar benchmark results, and that late deliberate contamination --\ncontinuing training on data mixes that include test sets -- recovers\ncompetitive scores while only reasonably harming generation quality. We discuss\nhow usual neural filtering can unintentionally amplify benchmark leakage. To\nsupport further research, we also introduce harmless data poisoning during\npretraining, providing a realistic testbed for safety studies. By openly\nreleasing all models, datasets, code, and checkpoints, Gaperon establishes a\nreproducible foundation for exploring the trade-offs between data curation,\nevaluation, safety, and openness in multilingual language model development.",
+  "hf_url": "https://huggingface.co/papers/2510.25771",
+  "arxiv_url": "https://arxiv.org/abs/2510.25771",
+  "published_at": "2025-10-29T17:59:39.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/NathanGodey/gapetron",
+  "org": "almanach",
+  "tags": [
+    "neural quality classifier",
+    "data curation",
+    "training framework",
+    "intermediate checkpoints",
+    "benchmark performance",
+    "generative performance",
+    "linguistic quality",
+    "text fluency",
+    "coherence",
+    "benchmark leakage",
+    "data poisoning",
+    "safety studies"
+  ],
+  "authors": [
+    "Nathan Godey",
+    "Wissam Antoun",
+    "Rian Touchent",
+    "Rachel Bawden",
+    "\u00c9ric de la Clergerie",
+    "Beno\u00eet Sagot",
+    "Djam\u00e9 Seddah"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2508.06026",
+  "title": "Temporal Self-Rewarding Language Models: Decoupling Chosen-Rejected via\n  Past-Future",
+  "abstract": "Self-Rewarding Language Models propose an architecture in which the Large\nLanguage Models(LLMs) both generates responses and evaluates its own outputs\nvia LLM-as-a-Judge prompting, dynamically improving its generative capabilities\nthrough iterative Direct Preference Optimization (DPO). However, our analysis\nreveals a critical limitation in existing Self-Rewarding paradigms: the\nsynchronized improvement of chosen and rejected responses progressively narrows\nthe representational difference between contrasting samples, undermining\neffective preference learning. We propose Temporal Self-Rewarding\nLanguage Models that strategically coordinate past, present, and future model\ngenerations to sustain learning signals. Our dual-phase framework introduces:\n(1) Anchored Rejection - fixing rejected responses using the past\ninitial model's outputs and (2) Future-Guided Chosen - dynamically\ncurating chosen samples using next-generation model predictions. Extensive\nexperiments across three model families (Llama, Qwen, Mistral) and different\nmodel sizes (Llama3B/8B/70B) demonstrate significant improvements when trained\nwith our method compared to Self-Rewarding using same computation resources.\nFor example, Llama3.1-8B reaches a 29.44 win rate on AlpacaEval 2.0 with our\nmethod, outperforming the Self-Rewarding baseline (19.69) by 9.75. Notably, our\nmethod also demonstrates superior out-of-distribution generalization across\nmathematical reasoning (GSM8K), knowledge-based QA (ARC, TruthfulQA), and code\ngeneration (HumanEval) tasks, even though we do not specifically collect such\ntraining data.",
+  "hf_url": "https://huggingface.co/papers/2508.06026",
+  "arxiv_url": "https://arxiv.org/abs/2508.06026",
+  "published_at": "2025-08-08T05:25:54.000Z",
+  "upvotes": 15,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Self-Rewarding Language Models",
+    "Large Language Models",
+    "LLM-as-a-Judge",
+    "Direct Preference Optimization",
+    "Anchored Rejection",
+    "Future-Guided Chosen",
+    "Temporal Self-Rewarding Language Models",
+    "AlpacaEval",
+    "GSM8K",
+    "ARC",
+    "TruthfulQA",
+    "HumanEval"
+  ],
+  "authors": [
+    "Yidong Wang",
+    "Xin Wang",
+    "Cunxiang Wang",
+    "Junfeng Fang",
+    "Qiufeng Wang",
+    "Jianing Chu",
+    "Xuran Meng",
+    "Shuxun Yang",
+    "Libo Qin",
+    "Yue Zhang",
+    "Wei Ye",
+    "Shikun Zhang"
+  ]
+}

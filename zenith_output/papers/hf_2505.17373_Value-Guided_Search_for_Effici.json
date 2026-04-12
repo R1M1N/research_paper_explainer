@@ -1,0 +1,30 @@
+{
+  "id": "2505.17373",
+  "title": "Value-Guided Search for Efficient Chain-of-Thought Reasoning",
+  "abstract": "In this paper, we propose a simple and efficient method for value model\ntraining on long-context reasoning traces. Compared to existing process reward\nmodels (PRMs), our method does not require a fine-grained notion of \"step,\"\nwhich is difficult to define for long-context reasoning models. By collecting a\ndataset of 2.5 million reasoning traces, we train a 1.5B token-level value\nmodel and apply it to DeepSeek models for improved performance with test-time\ncompute scaling. We find that block-wise value-guided search (VGS) with a final\nweighted majority vote achieves better test-time scaling than standard methods\nsuch as majority voting or best-of-n. With an inference budget of 64\ngenerations, VGS with DeepSeek-R1-Distill-1.5B achieves an average accuracy of\n45.7% across four competition math benchmarks (AIME 2024 & 2025, HMMT Feb 2024\n& 2025), reaching parity with o3-mini-medium. Moreover, VGS significantly\nreduces the inference FLOPs required to achieve the same performance of\nmajority voting. Our dataset, model and codebase are open-sourced.",
+  "hf_url": "https://huggingface.co/papers/2505.17373",
+  "arxiv_url": "https://arxiv.org/abs/2505.17373",
+  "published_at": "2025-05-23T01:05:07.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/kaiwenw/value-guided-search",
+  "org": null,
+  "tags": [
+    "value model",
+    "training",
+    "long-context reasoning",
+    "process reward models",
+    "token-level value model",
+    "block-wise value-guided search",
+    "VGS",
+    "inference FLOPs"
+  ],
+  "authors": [
+    "Kaiwen Wang",
+    "Jin Peng Zhou",
+    "Jonathan Chang",
+    "Zhaolin Gao",
+    "Nathan Kallus",
+    "Kiant\u00e9 Brantley",
+    "Wen Sun"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2503.10637",
+  "title": "Distilling Diversity and Control in Diffusion Models",
+  "abstract": "Distilled diffusion models suffer from a critical limitation: reduced sample\ndiversity compared to their base counterparts. In this work, we uncover that\ndespite this diversity loss, distilled models retain the fundamental concept\nrepresentations of base models. We demonstrate control distillation - where\ncontrol mechanisms like Concept Sliders and LoRAs trained on base models can be\nseamlessly transferred to distilled models and vice-versa, effectively\ndistilling control without any retraining. This preservation of\nrepresentational structure prompted our investigation into the mechanisms of\ndiversity collapse during distillation. To understand how distillation affects\ndiversity, we introduce Diffusion Target (DT) Visualization, an analysis and\ndebugging tool that reveals how models predict final outputs at intermediate\nsteps. Through DT-Visualization, we identify generation artifacts,\ninconsistencies, and demonstrate that initial diffusion timesteps\ndisproportionately determine output diversity, while later steps primarily\nrefine details. Based on these insights, we introduce diversity distillation -\na hybrid inference approach that strategically employs the base model for only\nthe first critical timestep before transitioning to the efficient distilled\nmodel. Our experiments demonstrate that this simple modification not only\nrestores the diversity capabilities from base to distilled models but\nsurprisingly exceeds it, while maintaining nearly the computational efficiency\nof distilled inference, all without requiring additional training or model\nmodifications. Our code and data are available at\nhttps://distillation.baulab.info",
+  "hf_url": "https://huggingface.co/papers/2503.10637",
+  "arxiv_url": "https://arxiv.org/abs/2503.10637",
+  "published_at": "2025-03-13T17:59:56.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/rohitgandikota/distillation",
+  "org": null,
+  "tags": [
+    "distilled diffusion models",
+    "sample diversity",
+    "concept representations",
+    "control distillation",
+    "concept sliders",
+    "LoRAs",
+    "diffusion target visualization",
+    "generation artifacts",
+    "diversity collapse",
+    "diversity distillation",
+    "computational efficiency"
+  ],
+  "authors": [
+    "Rohit Gandikota",
+    "David Bau"
+  ]
+}

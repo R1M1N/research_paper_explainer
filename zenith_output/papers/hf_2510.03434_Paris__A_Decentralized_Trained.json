@@ -1,0 +1,29 @@
+{
+  "id": "2510.03434",
+  "title": "Paris: A Decentralized Trained Open-Weight Diffusion Model",
+  "abstract": "We present Paris, the first publicly released diffusion model pre-trained\nentirely through decentralized computation. Paris demonstrates that\nhigh-quality text-to-image generation can be achieved without centrally\ncoordinated infrastructure. Paris is open for research and commercial use.\nParis required implementing our Distributed Diffusion Training framework from\nscratch. The model consists of 8 expert diffusion models (129M-605M parameters\neach) trained in complete isolation with no gradient, parameter, or\nintermediate activation synchronization. Rather than requiring synchronized\ngradient updates across thousands of GPUs, we partition data into semantically\ncoherent clusters where each expert independently optimizes its subset while\ncollectively approximating the full distribution. A lightweight transformer\nrouter dynamically selects appropriate experts at inference, achieving\ngeneration quality comparable to centrally coordinated baselines. Eliminating\nsynchronization enables training on heterogeneous hardware without specialized\ninterconnects. Empirical validation confirms that Paris's decentralized\ntraining maintains generation quality while removing the dedicated GPU cluster\nrequirement for large-scale diffusion models. Paris achieves this using\n14times less training data and 16times less compute than the prior\ndecentralized baseline.",
+  "hf_url": "https://huggingface.co/papers/2510.03434",
+  "arxiv_url": "https://arxiv.org/abs/2510.03434",
+  "published_at": "2025-10-03T18:53:12.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/bageldotcom/paris",
+  "org": null,
+  "tags": [
+    "diffusion model",
+    "decentralized computation",
+    "Distributed Diffusion Training",
+    "expert diffusion models",
+    "parameter synchronization",
+    "gradient updates",
+    "semantically coherent clusters",
+    "lightweight transformer router",
+    "heterogeneous hardware",
+    "decentralized training"
+  ],
+  "authors": [
+    "Zhiying Jiang",
+    "Raihan Seraj",
+    "Marcos Villagra",
+    "Bidhan Roy"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2506.02587",
+  "title": "BEVCALIB: LiDAR-Camera Calibration via Geometry-Guided Bird's-Eye View\n  Representations",
+  "abstract": "Accurate LiDAR-camera calibration is fundamental to fusing multi-modal\nperception in autonomous driving and robotic systems. Traditional calibration\nmethods require extensive data collection in controlled environments and cannot\ncompensate for the transformation changes during the vehicle/robot movement. In\nthis paper, we propose the first model that uses bird's-eye view (BEV) features\nto perform LiDAR camera calibration from raw data, termed BEVCALIB. To achieve\nthis, we extract camera BEV features and LiDAR BEV features separately and fuse\nthem into a shared BEV feature space. To fully utilize the geometric\ninformation from the BEV feature, we introduce a novel feature selector to\nfilter the most important features in the transformation decoder, which reduces\nmemory consumption and enables efficient training. Extensive evaluations on\nKITTI, NuScenes, and our own dataset demonstrate that BEVCALIB establishes a\nnew state of the art. Under various noise conditions, BEVCALIB outperforms the\nbest baseline in the literature by an average of (47.08%, 82.32%) on KITTI\ndataset, and (78.17%, 68.29%) on NuScenes dataset, in terms of (translation,\nrotation), respectively. In the open-source domain, it improves the best\nreproducible baseline by one order of magnitude. Our code and demo results are\navailable at https://cisl.ucr.edu/BEVCalib.",
+  "hf_url": "https://huggingface.co/papers/2506.02587",
+  "arxiv_url": "https://arxiv.org/abs/2506.02587",
+  "published_at": "2025-06-03T08:07:18.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/UCR-CISL/BEVCalib",
+  "org": null,
+  "tags": [
+    "bird's-eye view",
+    "BEVCALIB",
+    "camera BEV features",
+    "LiDAR BEV features",
+    "shared BEV feature space",
+    "feature selector",
+    "transformation decoder",
+    "KITTI",
+    "NuScenes",
+    "reproducible baseline"
+  ],
+  "authors": [
+    "Weiduo Yuan",
+    "Jerry Li",
+    "Justin Yue",
+    "Divyank Shah",
+    "Konstantinos Karydis",
+    "Hang Qiu"
+  ]
+}

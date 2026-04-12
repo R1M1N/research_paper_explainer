@@ -1,0 +1,33 @@
+{
+  "id": "2602.10560",
+  "title": "When to Memorize and When to Stop: Gated Recurrent Memory for Long-Context Reasoning",
+  "abstract": "While reasoning over long context is crucial for various real-world applications, it remains challenging for large language models (LLMs) as they suffer from performance degradation as the context length grows. Recent work MemAgent has tried to tackle this by processing context chunk-by-chunk in an RNN-like loop and updating a textual memory for final answering. However, this naive recurrent memory update faces two crucial drawbacks: (i) memory can quickly explode because it can update indiscriminately, even on evidence-free chunks; and (ii) the loop lacks an exit mechanism, leading to unnecessary computation after even sufficient evidence is collected. To address these issues, we propose GRU-Mem, which incorporates two text-controlled gates for more stable and efficient long-context reasoning. Specifically, in GRU-Mem, the memory only updates when the update gate is open and the recurrent loop will exit immediately once the exit gate is open. To endow the model with such capabilities, we introduce two reward signals r^{update} and r^{exit} within end-to-end RL, rewarding the correct updating and exiting behaviors respectively. Experiments on various long-context reasoning tasks demonstrate the effectiveness and efficiency of GRU-Mem, which generally outperforms the vanilla MemAgent with up to 400\\% times inference speed acceleration.",
+  "hf_url": "https://huggingface.co/papers/2602.10560",
+  "arxiv_url": "https://arxiv.org/abs/2602.10560",
+  "published_at": "2026-02-11T06:14:53.000Z",
+  "upvotes": 27,
+  "github_url": null,
+  "org": "ByteDance-Seed",
+  "tags": [
+    "long-context reasoning",
+    "large language models",
+    "recurrent memory update",
+    "text-controlled gates",
+    "reward signals",
+    "reinforcement learning",
+    "memory explosion",
+    "exit mechanism",
+    "inference speed acceleration"
+  ],
+  "authors": [
+    "Leheng Sheng",
+    "Yongtao Zhang",
+    "Wenchang Ma",
+    "Yaorui Shi",
+    "Ting Huang",
+    "Xiang Wang",
+    "An Zhang",
+    "Ke Shen",
+    "Tat-Seng Chua"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2508.16577",
+  "title": "MV-RAG: Retrieval Augmented Multiview Diffusion",
+  "abstract": "Text-to-3D generation approaches have advanced significantly by leveraging\npretrained 2D diffusion priors, producing high-quality and 3D-consistent\noutputs. However, they often fail to produce out-of-domain (OOD) or rare\nconcepts, yielding inconsistent or inaccurate results. To this end, we propose\nMV-RAG, a novel text-to-3D pipeline that first retrieves relevant 2D images\nfrom a large in-the-wild 2D database and then conditions a multiview diffusion\nmodel on these images to synthesize consistent and accurate multiview outputs.\nTraining such a retrieval-conditioned model is achieved via a novel hybrid\nstrategy bridging structured multiview data and diverse 2D image collections.\nThis involves training on multiview data using augmented conditioning views\nthat simulate retrieval variance for view-specific reconstruction, alongside\ntraining on sets of retrieved real-world 2D images using a distinctive held-out\nview prediction objective: the model predicts the held-out view from the other\nviews to infer 3D consistency from 2D data. To facilitate a rigorous OOD\nevaluation, we introduce a new collection of challenging OOD prompts.\nExperiments against state-of-the-art text-to-3D, image-to-3D, and\npersonalization baselines show that our approach significantly improves 3D\nconsistency, photorealism, and text adherence for OOD/rare concepts, while\nmaintaining competitive performance on standard benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2508.16577",
+  "arxiv_url": "https://arxiv.org/abs/2508.16577",
+  "published_at": "2025-08-22T17:59:40.000Z",
+  "upvotes": 38,
+  "github_url": "https://github.com/yosefdayani/MV-RAG",
+  "org": null,
+  "tags": [
+    "pretrained 2D diffusion priors",
+    "MV-RAG",
+    "multiview diffusion model",
+    "retrieval-conditioned model",
+    "hybrid strategy",
+    "augmented conditioning views",
+    "held-out view prediction objective",
+    "OOD prompts",
+    "text-to-3D",
+    "image-to-3D",
+    "personalization baselines",
+    "3D consistency",
+    "photorealism",
+    "text adherence"
+  ],
+  "authors": [
+    "Yosef Dayani",
+    "Omer Benishu",
+    "Sagie Benaim"
+  ]
+}

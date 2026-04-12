@@ -1,0 +1,31 @@
+{
+  "id": "2512.02457",
+  "title": "Does Hearing Help Seeing? Investigating Audio-Video Joint Denoising for Video Generation",
+  "abstract": "Recent audio-video generative systems suggest that coupling modalities benefits not only audio-video synchrony but also the video modality itself. We pose a fundamental question: Does audio-video joint denoising training improve video generation, even when we only care about video quality? To study this, we introduce a parameter-efficient Audio-Video Full DiT (AVFullDiT) architecture that leverages pre-trained text-to-video (T2V) and text-to-audio (T2A) modules for joint denoising. We train (i) a T2AV model with AVFullDiT and (ii) a T2V-only counterpart under identical settings. Our results provide the first systematic evidence that audio-video joint denoising can deliver more than synchrony. We observe consistent improvements on challenging subsets featuring large and object contact motions. We hypothesize that predicting audio acts as a privileged signal, encouraging the model to internalize causal relationships between visual events and their acoustic consequences (e.g., collision times impact sound), which in turn regularizes video dynamics. Our findings suggest that cross-modal co-training is a promising approach to developing stronger, more physically grounded world models. Code and dataset will be made publicly available.",
+  "hf_url": "https://huggingface.co/papers/2512.02457",
+  "arxiv_url": "https://arxiv.org/abs/2512.02457",
+  "published_at": "2025-12-02T06:31:38.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/jianzongwu/Does-Hearing-Help-Seeing",
+  "org": "PekingUniversity",
+  "tags": [
+    "Audio-Video Full DiT",
+    "AVFullDiT",
+    "text-to-video",
+    "text-to-audio",
+    "T2AV",
+    "T2V",
+    "joint denoising",
+    "cross-modal co-training",
+    "world models"
+  ],
+  "authors": [
+    "Jianzong Wu",
+    "Hao Lian",
+    "Dachao Hao",
+    "Ye Tian",
+    "Qingyu Shi",
+    "Biaolong Chen",
+    "Hao Jiang"
+  ]
+}

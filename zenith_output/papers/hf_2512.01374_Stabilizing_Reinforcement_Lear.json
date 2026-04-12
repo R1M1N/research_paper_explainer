@@ -1,0 +1,40 @@
+{
+  "id": "2512.01374",
+  "title": "Stabilizing Reinforcement Learning with LLMs: Formulation and Practices",
+  "abstract": "This paper proposes a novel formulation for reinforcement learning (RL) with large language models, explaining why and under what conditions the true sequence-level reward can be optimized via a surrogate token-level objective in policy gradient methods such as REINFORCE. Specifically, through a first-order approximation, we show that this surrogate becomes increasingly valid only when both the training-inference discrepancy and policy staleness are minimized. This insight provides a principled explanation for the crucial role of several widely adopted techniques in stabilizing RL training, including importance sampling correction, clipping, and particularly Routing Replay for Mixture-of-Experts (MoE) models. Through extensive experiments with a 30B MoE model totaling hundreds of thousands of GPU hours, we show that for on-policy training, the basic policy gradient algorithm with importance sampling correction achieves the highest training stability. When off-policy updates are introduced to accelerate convergence, combining clipping and Routing Replay becomes essential to mitigate the instability caused by policy staleness. Notably, once training is stabilized, prolonged optimization consistently yields comparable final performance regardless of cold-start initialization. We hope that the shared insights and the developed recipes for stable RL training will facilitate future research.",
+  "hf_url": "https://huggingface.co/papers/2512.01374",
+  "arxiv_url": "https://arxiv.org/abs/2512.01374",
+  "published_at": "2025-12-01T07:45:39.000Z",
+  "upvotes": 105,
+  "github_url": null,
+  "org": "Qwen",
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "sequence-level reward",
+    "token-level objective",
+    "policy gradient methods",
+    "REINFORCE",
+    "first-order approximation",
+    "training-inference discrepancy",
+    "policy staleness",
+    "importance sampling correction",
+    "clipping",
+    "Routing Replay",
+    "Mixture-of-Experts",
+    "on-policy training",
+    "off-policy updates"
+  ],
+  "authors": [
+    "Chujie Zheng",
+    "Kai Dang",
+    "Bowen Yu",
+    "Mingze Li",
+    "Huiqiang Jiang",
+    "Junrong Lin",
+    "Yuqiong Liu",
+    "An Yang",
+    "Jingren Zhou",
+    "Junyang Lin"
+  ]
+}

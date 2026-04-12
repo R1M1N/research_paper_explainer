@@ -1,0 +1,23 @@
+{
+  "id": "2510.12793",
+  "title": "ViCO: A Training Strategy towards Semantic Aware Dynamic High-Resolution",
+  "abstract": "Existing Multimodal Large Language Models (MLLMs) suffer from increased\ninference costs due to the additional vision tokens introduced by image inputs.\nIn this work, we propose Visual Consistency Learning (ViCO), a novel training\nalgorithm that enables the model to represent images of varying semantic\ncomplexities using different numbers of vision tokens. The key idea behind our\nmethod is to employ multiple MLP connectors, each with a different image\ncompression ratio, to downsample the vision tokens based on the semantic\ncomplexity of the image. During training, we minimize the KL divergence between\nthe responses conditioned on different MLP connectors. At inference time, we\nintroduce an image router, termed Visual Resolution Router (ViR), that\nautomatically selects the appropriate compression rate for each image patch.\nCompared with existing dynamic high-resolution strategies, which adjust the\nnumber of visual tokens based on image resolutions, our method dynamically\nadapts the number of visual tokens according to semantic complexity.\nExperimental results demonstrate that our method can reduce the number of\nvision tokens by up to 50% while maintaining the model's perception, reasoning,\nand OCR capabilities. We hope this work will contribute to the development of\nmore efficient MLLMs. The code and models will be released to facilitate future\nresearch.",
+  "hf_url": "https://huggingface.co/papers/2510.12793",
+  "arxiv_url": "https://arxiv.org/abs/2510.12793",
+  "published_at": "2025-10-14T17:58:10.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "OpenGVLab",
+  "tags": [],
+  "authors": [
+    "Long Cui",
+    "Weiyun Wang",
+    "Jie Shao",
+    "Zichen Wen",
+    "Gen Luo",
+    "Linfeng Zhang",
+    "Yanting Zhang",
+    "Yu Qiao",
+    "Wenhai Wang"
+  ]
+}

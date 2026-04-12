@@ -1,0 +1,36 @@
+{
+  "id": "2510.05213",
+  "title": "VER: Vision Expert Transformer for Robot Learning via Foundation\n  Distillation and Dynamic Routing",
+  "abstract": "Pretrained vision foundation models (VFMs) advance robotic learning via rich\nvisual representations, yet individual VFMs typically excel only in specific\ndomains, limiting generality across tasks. Distilling multiple VFMs into a\nunified representation for policy can mitigate this limitation but often yields\ninflexible task-specific feature selection and requires costly full re-training\nto incorporate robot-domain knowledge. We propose VER, a Vision Expert\ntransformer for Robot learning. During pretraining, VER distills multiple VFMs\ninto a vision expert library. It then fine-tunes only a lightweight routing\nnetwork (fewer than 0.4% of parameters) to dynamically select task-relevant\nexperts from the pretrained library for downstream robot tasks. We further\nintroduce Patchwise Expert Routing with Curriculum Top-K Annealing to improve\nboth flexibility and precision of dynamic expert selection. Moreover, VER\nsupports parameter-efficient finetuning for scalable expert utilization and\nadaptive robot-domain knowledge integration. Across 17 diverse robotic tasks\nand multiple policy heads, VER achieves state-of-the-art performance. We find\nthat VER reduces large-norm outliers in task-irrelevant regions (e.g.,\nbackground) and concentrates on task-critical regions. Visualizations and codes\ncan be found in https://yixiaowang7.github.io/ver_page/.",
+  "hf_url": "https://huggingface.co/papers/2510.05213",
+  "arxiv_url": "https://arxiv.org/abs/2510.05213",
+  "published_at": "2025-10-06T18:00:43.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/YixiaoWang7/ver",
+  "org": "Berkeley",
+  "tags": [
+    "pretrained vision foundation models",
+    "VFMs",
+    "unified representation",
+    "policy",
+    "routing network",
+    "Patchwise Expert Routing",
+    "Curriculum Top-K Annealing",
+    "parameter-efficient fine-tuning",
+    "expert utilization",
+    "adaptive robot-domain knowledge integration"
+  ],
+  "authors": [
+    "Yixiao Wang",
+    "Mingxiao Huo",
+    "Zhixuan Liang",
+    "Yushi Du",
+    "Lingfeng Sun",
+    "Haotian Lin",
+    "Jinghuan Shang",
+    "Chensheng Peng",
+    "Mohit Bansal",
+    "Mingyu Ding",
+    "Masayoshi Tomizuka"
+  ]
+}

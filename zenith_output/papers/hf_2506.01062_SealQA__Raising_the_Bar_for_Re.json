@@ -1,0 +1,38 @@
+{
+  "id": "2506.01062",
+  "title": "SealQA: Raising the Bar for Reasoning in Search-Augmented Language\n  Models",
+  "abstract": "We introduce SealQA, a new challenge benchmark for evaluating\nSEarch-Augmented Language models on fact-seeking questions where web search\nyields conflicting, noisy, or unhelpful results. SealQA comes in three flavors:\n(1) Seal-0 (main) and (2) Seal-Hard, which assess factual accuracy and\nreasoning capabilities, with Seal-0 focusing on the most challenging questions\nwhere chat models (e.g., GPT-4.1) typically achieve near-zero accuracy; and (3)\nLongSeal, which extends SealQA to test long-context, multi-document reasoning\nin \"needle-in-a-haystack\" settings. Our evaluation reveals critical limitations\nin current models: Even frontier LLMs perform poorly across all SealQA flavors.\nOn Seal-0, frontier agentic models equipped with tools like o3 and o4-mini\nachieve only 17.1% and 6.3% accuracy, respectively, at their best reasoning\nefforts. We find that advanced reasoning models such as DeepSeek-R1-671B and\no3-mini are highly vulnerable to noisy search results. Notably, increasing\ntest-time compute does not yield reliable gains across o3-mini, o4-mini, and\no3, with performance often plateauing or even declining early. Additionally,\nwhile recent models are less affected by the \"lost-in-the-middle\" issue, they\nstill fail to reliably identify relevant documents in LongSeal when faced with\nnumerous distractors. To facilitate future work, we release SealQA at\nhuggingface.co/datasets/vtllms/sealqa.",
+  "hf_url": "https://huggingface.co/papers/2506.01062",
+  "arxiv_url": "https://arxiv.org/abs/2506.01062",
+  "published_at": "2025-06-01T16:04:34.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "SEarch-Augmented Language models",
+    "fact-seeking questions",
+    "SealQA",
+    "Seal-0",
+    "Seal-Hard",
+    "LongSeal",
+    "factual accuracy",
+    "reasoning capabilities",
+    "chat models",
+    "GPT-4.1",
+    "tools",
+    "o3",
+    "o4-mini",
+    "DeepSeek-R1-671B",
+    "test-time compute",
+    "relevant documents",
+    "huggingface.co/datasets/vtllms/sealqa"
+  ],
+  "authors": [
+    "Thinh Pham",
+    "Nguyen Nguyen",
+    "Pratibha Zunjare",
+    "Weiyuan Chen",
+    "Yu-Min Tseng",
+    "Tu Vu"
+  ]
+}

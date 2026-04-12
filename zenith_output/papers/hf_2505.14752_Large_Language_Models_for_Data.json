@@ -1,0 +1,27 @@
+{
+  "id": "2505.14752",
+  "title": "Large Language Models for Data Synthesis",
+  "abstract": "Generating synthetic data that faithfully captures the statistical structure\nof real-world distributions is a fundamental challenge in data modeling.\nClassical approaches often depend on strong parametric assumptions or manual\nstructural design and struggle in high-dimensional or heterogeneous domains.\nRecent progress in Large Language Models (LLMs) reveals their potential as\nflexible, high-dimensional priors over real-world distributions. However, when\napplied to data synthesis, standard LLM-based sampling is inefficient,\nconstrained by fixed context limits, and fails to ensure statistical alignment.\nGiven this, we introduce LLMSynthor, a general framework for data synthesis\nthat transforms LLMs into structure-aware simulators guided by distributional\nfeedback. LLMSynthor treats the LLM as a nonparametric copula simulator for\nmodeling high-order dependencies and introduces LLM Proposal Sampling to\ngenerate grounded proposal distributions that improve sampling efficiency\nwithout requiring rejection. By minimizing discrepancies in the summary\nstatistics space, the iterative synthesis loop aligns real and synthetic data\nwhile gradually uncovering and refining the latent generative structure. We\nevaluate LLMSynthor in both controlled and real-world settings using\nheterogeneous datasets in privacy-sensitive domains (e.g., e-commerce,\npopulation, and mobility) that encompass both structured and unstructured\nformats. The synthetic data produced by LLMSynthor shows high statistical\nfidelity, practical utility, and cross-data adaptability, positioning it as a\nvaluable tool across economics, social science, urban studies, and beyond.",
+  "hf_url": "https://huggingface.co/papers/2505.14752",
+  "arxiv_url": "https://arxiv.org/abs/2505.14752",
+  "published_at": "2025-05-20T13:35:38.000Z",
+  "upvotes": 49,
+  "github_url": "https://github.com/YihongT/LLMSynthor",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMSynthor",
+    "nonparametric copula simulator",
+    "LLM Proposal Sampling",
+    "summary statistics space",
+    "synthetic data",
+    "statistical fidelity",
+    "practical utility",
+    "cross-data adaptability"
+  ],
+  "authors": [
+    "Yihong Tang",
+    "Menglin Kong",
+    "Lijun Sun"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2504.04715",
+  "title": "Are You Getting What You Pay For? Auditing Model Substitution in LLM\n  APIs",
+  "abstract": "The proliferation of Large Language Models (LLMs) accessed via black-box APIs\nintroduces a significant trust challenge: users pay for services based on\nadvertised model capabilities (e.g., size, performance), but providers may\ncovertly substitute the specified model with a cheaper, lower-quality\nalternative to reduce operational costs. This lack of transparency undermines\nfairness, erodes trust, and complicates reliable benchmarking. Detecting such\nsubstitutions is difficult due to the black-box nature, typically limiting\ninteraction to input-output queries. This paper formalizes the problem of model\nsubstitution detection in LLM APIs. We systematically evaluate existing\nverification techniques, including output-based statistical tests, benchmark\nevaluations, and log probability analysis, under various realistic attack\nscenarios like model quantization, randomized substitution, and benchmark\nevasion. Our findings reveal the limitations of methods relying solely on text\noutputs, especially against subtle or adaptive attacks. While log probability\nanalysis offers stronger guarantees when available, its accessibility is often\nlimited. We conclude by discussing the potential of hardware-based solutions\nlike Trusted Execution Environments (TEEs) as a pathway towards provable model\nintegrity, highlighting the trade-offs between security, performance, and\nprovider adoption. Code is available at\nhttps://github.com/sunblaze-ucb/llm-api-audit",
+  "hf_url": "https://huggingface.co/papers/2504.04715",
+  "arxiv_url": "https://arxiv.org/abs/2504.04715",
+  "published_at": "2025-04-07T03:57:41.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/sunblaze-ucb/llm-api-audit",
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "black-box APIs",
+    "model substitution detection",
+    "verification techniques",
+    "output-based statistical tests",
+    "benchmark evaluations",
+    "log probability analysis",
+    "model quantization",
+    "randomized substitution",
+    "benchmark evasion",
+    "Trusted Execution Environments (TEEs)"
+  ],
+  "authors": [
+    "Will Cai",
+    "Tianneng Shi",
+    "Xuandong Zhao",
+    "Dawn Song"
+  ]
+}

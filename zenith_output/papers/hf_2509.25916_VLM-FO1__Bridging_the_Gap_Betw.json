@@ -1,0 +1,32 @@
+{
+  "id": "2509.25916",
+  "title": "VLM-FO1: Bridging the Gap Between High-Level Reasoning and Fine-Grained\n  Perception in VLMs",
+  "abstract": "Vision-Language Models (VLMs) excel at high-level scene understanding but\nfalter on fine-grained perception tasks requiring precise localization. This\nfailure stems from a fundamental mismatch, as generating exact numerical\ncoordinates is a challenging task for language-centric architectures. In this\npaper, we introduce VLM-FO1, a novel framework that overcomes this limitation\nby reframing object-centric perception from a brittle coordinate generation\nproblem into a robust feature retrieval task. Our method operates as a\nplug-and-play module that integrates with any pre-trained VLM. It leverages a\nHybrid Fine-grained Region Encoder (HFRE), featuring a dual vision encoder, to\ngenerate powerful region tokens rich in both semantic and spatial detail. A\ntoken-based referencing system then enables the LLM to seamlessly reason about\nand ground language in these specific visual regions. Experiments show that\nVLM-FO1 achieves state-of-the-art performance across a diverse suite of\nbenchmarks, demonstrating exceptional capabilities in object grounding, region\ngenerational understanding, and visual region reasoning. Crucially, our\ntwo-stage training strategy ensures that these perception gains are achieved\nwithout compromising the base model's general visual understanding\ncapabilities. VLM-FO1 establishes an effective and flexible paradigm for\nbuilding perception-aware VLMs, bridging the gap between high-level reasoning\nand fine-grained visual grounding.",
+  "hf_url": "https://huggingface.co/papers/2509.25916",
+  "arxiv_url": "https://arxiv.org/abs/2509.25916",
+  "published_at": "2025-09-30T08:10:56.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "omlab",
+  "tags": [
+    "Vision-Language Models",
+    "VLM-FO1",
+    "Hybrid Fine-grained Region Encoder",
+    "HFRE",
+    "dual vision encoder",
+    "region tokens",
+    "token-based referencing system",
+    "object grounding",
+    "region generational understanding",
+    "visual region reasoning",
+    "two-stage training strategy"
+  ],
+  "authors": [
+    "Peng Liu",
+    "Haozhan Shen",
+    "Chunxin Fang",
+    "Zhicheng Sun",
+    "Jiajia Liao",
+    "Tiancheng Zhao"
+  ]
+}

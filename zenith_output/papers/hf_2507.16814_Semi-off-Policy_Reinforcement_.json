@@ -1,0 +1,37 @@
+{
+  "id": "2507.16814",
+  "title": "Semi-off-Policy Reinforcement Learning for Vision-Language Slow-thinking\n  Reasoning",
+  "abstract": "Enhancing large vision-language models (LVLMs) with visual slow-thinking\nreasoning is crucial for solving complex multimodal tasks. However, since LVLMs\nare mainly trained with vision-language alignment, it is difficult to adopt\non-policy reinforcement learning (RL) to develop the slow thinking ability\nbecause the rollout space is restricted by its initial abilities. Off-policy RL\noffers a way to go beyond the current policy, but directly distilling\ntrajectories from external models may cause visual hallucinations due to\nmismatched visual perception abilities across models. To address these issues,\nthis paper proposes SOPHIA, a simple and scalable Semi-Off-Policy RL for\nvision-language slow-tHInking reAsoning. SOPHIA builds a semi-off-policy\nbehavior model by combining on-policy visual understanding from a trainable\nLVLM with off-policy slow-thinking reasoning from a language model, assigns\noutcome-based rewards to reasoning, and propagates visual rewards backward.\nThen LVLM learns slow-thinking reasoning ability from the obtained reasoning\ntrajectories using propagated rewards via off-policy RL algorithms. Extensive\nexperiments with InternVL2.5 and InternVL3.0 with 8B and 38B sizes show the\neffectiveness of SOPHIA. Notably, SOPHIA improves InternVL3.0-38B by 8.50% in\naverage, reaching state-of-the-art performance among open-source LVLMs on\nmultiple multimodal reasoning benchmarks, and even outperforms some\nclosed-source models (e.g., GPT-4.1) on the challenging MathVision and\nOlympiadBench, achieving 49.08% and 49.95% pass@1 accuracy, respectively.\nAnalysis shows SOPHIA outperforms supervised fine-tuning and direct on-policy\nRL methods, offering a better policy initialization for further on-policy\ntraining.",
+  "hf_url": "https://huggingface.co/papers/2507.16814",
+  "arxiv_url": "https://arxiv.org/abs/2507.16814",
+  "published_at": "2025-07-22T17:59:34.000Z",
+  "upvotes": 21,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large vision-language models",
+    "visual slow-thinking reasoning",
+    "on-policy reinforcement learning",
+    "off-policy reinforcement learning",
+    "visual hallucinations",
+    "semi-off-policy behavior model",
+    "outcome-based rewards",
+    "visual rewards",
+    "multimodal reasoning benchmarks",
+    "MathVision",
+    "OlympiadBench",
+    "supervised fine-tuning"
+  ],
+  "authors": [
+    "Junhao Shen",
+    "Haiteng Zhao",
+    "Yuzhe Gu",
+    "Songyang Gao",
+    "Kuikun Liu",
+    "Haian Huang",
+    "Jianfei Gao",
+    "Dahua Lin",
+    "Wenwei Zhang",
+    "Kai Chen"
+  ]
+}

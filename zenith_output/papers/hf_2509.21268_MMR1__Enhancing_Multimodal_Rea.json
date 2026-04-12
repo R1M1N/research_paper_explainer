@@ -1,0 +1,40 @@
+{
+  "id": "2509.21268",
+  "title": "MMR1: Enhancing Multimodal Reasoning with Variance-Aware Sampling and\n  Open Resources",
+  "abstract": "Large multimodal reasoning models have achieved rapid progress, but their\nadvancement is constrained by two major limitations: the absence of open,\nlarge-scale, high-quality long chain-of-thought (CoT) data, and the instability\nof reinforcement learning (RL) algorithms in post-training. Group Relative\nPolicy Optimization (GRPO), the standard framework for RL fine-tuning, is prone\nto gradient vanishing when reward variance is low, which weakens optimization\nsignals and impairs convergence. This work makes three contributions: (1) We\npropose Variance-Aware Sampling (VAS), a data selection strategy guided by\nVariance Promotion Score (VPS) that combines outcome variance and trajectory\ndiversity to promote reward variance and stabilize policy optimization. (2) We\nrelease large-scale, carefully curated resources containing ~1.6M long CoT\ncold-start data and ~15k RL QA pairs, designed to ensure quality, difficulty,\nand diversity, along with a fully reproducible end-to-end training codebase.\n(3) We open-source a family of multimodal reasoning models in multiple scales,\nestablishing standardized baselines for the community. Experiments across\nmathematical reasoning benchmarks demonstrate the effectiveness of both the\ncurated data and the proposed VAS. Comprehensive ablation studies and analyses\nprovide further insight into the contributions of each component. In addition,\nwe theoretically establish that reward variance lower-bounds the expected\npolicy gradient magnitude, with VAS serving as a practical mechanism to realize\nthis guarantee. Our code, data, and checkpoints are available at\nhttps://github.com/LengSicong/MMR1.",
+  "hf_url": "https://huggingface.co/papers/2509.21268",
+  "arxiv_url": "https://arxiv.org/abs/2509.21268",
+  "published_at": "2025-09-25T14:58:29.000Z",
+  "upvotes": 104,
+  "github_url": "https://github.com/LengSicong/MMR1",
+  "org": "MMR1",
+  "tags": [
+    "Variance-Aware Sampling",
+    "Variance Promotion Score",
+    "Group Relative Policy Optimization",
+    "gradient vanishing",
+    "reward variance",
+    "policy optimization",
+    "long chain-of-thought data",
+    "multimodal reasoning models",
+    "reinforcement learning fine-tuning",
+    "mathematical reasoning benchmarks"
+  ],
+  "authors": [
+    "Sicong Leng",
+    "Jing Wang",
+    "Jiaxi Li",
+    "Hao Zhang",
+    "Zhiqiang Hu",
+    "Boqiang Zhang",
+    "Yuming Jiang",
+    "Hang Zhang",
+    "Xin Li",
+    "Lidong Bing",
+    "Deli Zhao",
+    "Wei Lu",
+    "Yu Rong",
+    "Aixin Sun",
+    "Shijian Lu"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2510.07581",
+  "title": "Expanding the Action Space of LLMs to Reason Beyond Language",
+  "abstract": "Large Language Models (LLMs) are powerful reasoners in natural language, but\ntheir actions are typically confined to outputting vocabulary tokens. As a\nresult, interactions with external environments -- such as symbolic operators\nor simulators -- must be expressed through text in predefined formats, parsed,\nand routed to external interfaces. This overloads the model's language with\nboth reasoning and control duties, and requires a hand-crafted parser, external\nto the LLM. To address this, we decouple environment interactions from language\nby internalizing them in an Expanded Action space (ExpA), beyond the\nvocabulary. The model starts reasoning in the default language environment, but\nmay trigger routing actions and switch to an external environment at any time.\nFrom there, the model can only invoke environment-specific actions, receive\nfeedback from the environment, and potentially route back to language as a\nresult. To promote effective exploration of the expanded action space and new\nenvironments, we introduce ExpA Reinforcement Learning (EARL) with\ncounterfactual policy optimization. On tasks requiring multi-turn interactions\nand contingent planning, EARL outperforms strong baselines with\nvocabulary-constrained actions. It performs robustly across calculator-based\nmulti-task learning and, in the partially observed sorting problem, achieves\nperfect Sort-4 accuracy while self-discovering an efficient algorithm\ncompetitive with classical designs.",
+  "hf_url": "https://huggingface.co/papers/2510.07581",
+  "arxiv_url": "https://arxiv.org/abs/2510.07581",
+  "published_at": "2025-10-08T21:56:58.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/yue-zhongqi/earl",
+  "org": null,
+  "tags": [
+    "Expanded Action space",
+    "ExpA",
+    "ExpA Reinforcement Learning",
+    "EARL",
+    "counterfactual policy optimization",
+    "multi-turn interactions",
+    "contingent planning",
+    "calculator-based multi-task learning",
+    "partially observed sorting problem",
+    "Sort-4 accuracy"
+  ],
+  "authors": [
+    "Zhongqi Yue",
+    "Weishi Wang",
+    "Yundaichuan Zhan",
+    "Juncheng Li",
+    "Daniel Dahlmeier",
+    "Fredrik D. Johansson"
+  ]
+}

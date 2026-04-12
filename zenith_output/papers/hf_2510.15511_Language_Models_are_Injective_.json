@@ -1,0 +1,31 @@
+{
+  "id": "2510.15511",
+  "title": "Language Models are Injective and Hence Invertible",
+  "abstract": "Transformer components such as non-linear activations and normalization are\ninherently non-injective, suggesting that different inputs could map to the\nsame output and prevent exact recovery of the input from a model's\nrepresentations. In this paper, we challenge this view. First, we prove\nmathematically that transformer language models mapping discrete input\nsequences to their corresponding sequence of continuous representations are\ninjective and therefore lossless, a property established at initialization and\npreserved during training. Second, we confirm this result empirically through\nbillions of collision tests on six state-of-the-art language models, and\nobserve no collisions. Third, we operationalize injectivity: we introduce\nSipIt, the first algorithm that provably and efficiently reconstructs the exact\ninput text from hidden activations, establishing linear-time guarantees and\ndemonstrating exact invertibility in practice. Overall, our work establishes\ninjectivity as a fundamental and exploitable property of language models, with\ndirect implications for transparency, interpretability, and safe deployment.",
+  "hf_url": "https://huggingface.co/papers/2510.15511",
+  "arxiv_url": "https://arxiv.org/abs/2510.15511",
+  "published_at": "2025-10-17T10:25:30.000Z",
+  "upvotes": 69,
+  "github_url": "https://github.com/giorgosnikolaou/SIPIT",
+  "org": "gladia",
+  "tags": [
+    "transformer components",
+    "non-linear activations",
+    "normalization",
+    "injective",
+    "language models",
+    "continuous representations",
+    "collision tests",
+    "SipIt",
+    "linear-time guarantees",
+    "exact invertibility"
+  ],
+  "authors": [
+    "Giorgos Nikolaou",
+    "Tommaso Mencattini",
+    "Donato Crisostomi",
+    "Andrea Santilli",
+    "Yannis Panagakis",
+    "Emanuele Rodola'"
+  ]
+}

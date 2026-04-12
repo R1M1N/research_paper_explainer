@@ -1,0 +1,26 @@
+{
+  "id": "2505.09666",
+  "title": "System Prompt Optimization with Meta-Learning",
+  "abstract": "Large Language Models (LLMs) have shown remarkable capabilities, with\noptimizing their input prompts playing a pivotal role in maximizing their\nperformance. However, while LLM prompts consist of both the task-agnostic\nsystem prompts and task-specific user prompts, existing work on prompt\noptimization has focused on user prompts specific to individual queries or\ntasks, and largely overlooked the system prompt that is, once optimized,\napplicable across different tasks and domains. Motivated by this, we introduce\nthe novel problem of bilevel system prompt optimization, whose objective is to\ndesign system prompts that are robust to diverse user prompts and transferable\nto unseen tasks. To tackle this problem, we then propose a meta-learning\nframework, which meta-learns the system prompt by optimizing it over various\nuser prompts across multiple datasets, while simultaneously updating the user\nprompts in an iterative manner to ensure synergy between them. We conduct\nexperiments on 14 unseen datasets spanning 5 different domains, on which we\nshow that our approach produces system prompts that generalize effectively to\ndiverse user prompts. Also, our findings reveal that the optimized system\nprompt enables rapid adaptation even to unseen tasks, requiring fewer\noptimization steps for test-time user prompts while achieving improved\nperformance.",
+  "hf_url": "https://huggingface.co/papers/2505.09666",
+  "arxiv_url": "https://arxiv.org/abs/2505.09666",
+  "published_at": "2025-05-14T16:46:15.000Z",
+  "upvotes": 71,
+  "github_url": "https://github.com/Dozi01/MetaSPO",
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "bilevel system prompt optimization",
+    "meta-learning",
+    "system prompts",
+    "user prompts",
+    "unseen datasets",
+    "unseen tasks",
+    "rapid adaptation"
+  ],
+  "authors": [
+    "Yumin Choi",
+    "Jinheon Baek",
+    "Sung Ju Hwang"
+  ]
+}

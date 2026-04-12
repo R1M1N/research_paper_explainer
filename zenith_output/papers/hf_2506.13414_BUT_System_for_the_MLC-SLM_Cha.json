@@ -1,0 +1,32 @@
+{
+  "id": "2506.13414",
+  "title": "BUT System for the MLC-SLM Challenge",
+  "abstract": "We present a two-speaker automatic speech recognition (ASR) system that\ncombines DiCoW -- a diarization-conditioned variant of Whisper -- with\nDiariZen, a diarization pipeline built on top of Pyannote. We first evaluate\nboth systems in out-of-domain (OOD) multilingual scenarios without any\nfine-tuning. In this scenario, DiariZen consistently outperforms the baseline\nPyannote diarization model, demonstrating strong generalization. Despite being\nfine-tuned on English-only data for target-speaker ASR, DiCoW retains solid\nmultilingual performance, indicating that encoder modifications preserve\nWhisper's multilingual capabilities. We then fine-tune both DiCoW and DiariZen\non the MLC-SLM challenge data. The fine-tuned DiariZen continues to outperform\nthe fine-tuned Pyannote baseline, while DiCoW sees further gains from domain\nadaptation. Our final system achieves a micro-average tcpWER/CER of 16.75% and\nranks second in Task 2 of the MLC-SLM challenge. Lastly, we identify several\nlabeling inconsistencies in the training data -- such as missing speech\nsegments and incorrect silence annotations -- which can hinder diarization\nfine-tuning. We propose simple mitigation strategies to address these issues\nand improve system robustness.",
+  "hf_url": "https://huggingface.co/papers/2506.13414",
+  "arxiv_url": "https://arxiv.org/abs/2506.13414",
+  "published_at": "2025-06-16T12:28:35.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/mubingshen/MLC-SLM-Baseline",
+  "org": null,
+  "tags": [
+    "DiCoW",
+    "DiariZen",
+    "Whisper",
+    "Pyannote",
+    "ASR",
+    "out-of-domain",
+    "multilingual",
+    "fine-tuning",
+    "micro-average tcpWER/CER",
+    "MLC-SLM challenge",
+    "labeling inconsistencies"
+  ],
+  "authors": [
+    "Alexander Polok",
+    "Jiangyu Han",
+    "Dominik Klement",
+    "Samuele Cornell",
+    "Jan \u010cernock\u00fd",
+    "Luk\u00e1\u0161 Burget"
+  ]
+}

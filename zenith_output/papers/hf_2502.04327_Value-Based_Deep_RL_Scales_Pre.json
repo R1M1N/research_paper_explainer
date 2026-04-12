@@ -1,0 +1,28 @@
+{
+  "id": "2502.04327",
+  "title": "Value-Based Deep RL Scales Predictably",
+  "abstract": "Scaling data and compute is critical to the success of machine learning.\nHowever, scaling demands predictability: we want methods to not only perform\nwell with more compute or data, but also have their performance be predictable\nfrom small-scale runs, without running the large-scale experiment. In this\npaper, we show that value-based off-policy RL methods are predictable despite\ncommunity lore regarding their pathological behavior. First, we show that data\nand compute requirements to attain a given performance level lie on a Pareto\nfrontier, controlled by the updates-to-data (UTD) ratio. By estimating this\nfrontier, we can predict this data requirement when given more compute, and\nthis compute requirement when given more data. Second, we determine the optimal\nallocation of a total resource budget across data and compute for a given\nperformance and use it to determine hyperparameters that maximize performance\nfor a given budget. Third, this scaling behavior is enabled by first estimating\npredictable relationships between hyperparameters, which is used to manage\neffects of overfitting and plasticity loss unique to RL. We validate our\napproach using three algorithms: SAC, BRO, and PQL on DeepMind Control, OpenAI\ngym, and IsaacGym, when extrapolating to higher levels of data, compute,\nbudget, or performance.",
+  "hf_url": "https://huggingface.co/papers/2502.04327",
+  "arxiv_url": "https://arxiv.org/abs/2502.04327",
+  "published_at": "2025-02-06T18:59:47.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "value-based off-policy RL",
+    "Pareto frontier",
+    "updates-to-data ratio",
+    "DeepMind Control",
+    "OpenAI gym",
+    "IsaacGym"
+  ],
+  "authors": [
+    "Oleh Rybkin",
+    "Michal Nauman",
+    "Preston Fu",
+    "Charlie Snell",
+    "Pieter Abbeel",
+    "Sergey Levine",
+    "Aviral Kumar"
+  ]
+}

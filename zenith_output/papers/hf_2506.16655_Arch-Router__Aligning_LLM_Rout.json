@@ -1,0 +1,23 @@
+{
+  "id": "2506.16655",
+  "title": "Arch-Router: Aligning LLM Routing with Human Preferences",
+  "abstract": "With the rapid proliferation of large language models (LLMs) -- each\noptimized for different strengths, style, or latency/cost profile -- routing\nhas become an essential technique to operationalize the use of different\nmodels. However, existing LLM routing approaches are limited in two key ways:\nthey evaluate performance using benchmarks that often fail to capture human\npreferences driven by subjective evaluation criteria, and they typically select\nfrom a limited pool of models. In this work, we propose a preference-aligned\nrouting framework that guides model selection by matching queries to\nuser-defined domains (e.g., travel) or action types (e.g., image editing) --\noffering a practical mechanism to encode preferences in routing decisions.\nSpecifically, we introduce Arch-Router, a compact 1.5B model that\nlearns to map queries to domain-action preferences for model routing decisions.\nOur approach also supports seamlessly adding new models for routing without\nrequiring retraining or architectural modifications. Experiments on\nconversational datasets demonstrate that our approach achieves state-of-the-art\n(SOTA) results in matching queries with human preferences, outperforming top\nproprietary models. Our approach captures subjective evaluation criteria and\nmakes routing decisions more transparent and flexible. Our model is available\nat: https://huggingface.co/katanemo/Arch-Router-1.5B.",
+  "hf_url": "https://huggingface.co/papers/2506.16655",
+  "arxiv_url": "https://arxiv.org/abs/2506.16655",
+  "published_at": "2025-06-19T23:57:41.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/katanemo/archgw",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLM routing",
+    "Arch-Router",
+    "domain-action preferences"
+  ],
+  "authors": [
+    "Co Tran",
+    "Salman Paracha",
+    "Adil Hafeez",
+    "Shuguang Chen"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2601.21244",
+  "title": "Less Noise, More Voice: Reinforcement Learning for Reasoning via Instruction Purification",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) has advanced LLM reasoning, but remains constrained by inefficient exploration under limited rollout budgets, leading to low sampling success and unstable training in complex tasks. We find that many exploration failures arise not from problem difficulty, but from a small number of prompt tokens that introduce interference. Building on this insight, we propose the Less Noise Sampling Framework (LENS), which first prompts by identifying and removing interference tokens. then transfers successful rollouts from the purification process to supervise policy optimization on the original noisy prompts, enabling the model to learn to ignore interference in the real-world, noisy prompting settings. Experimental results show that LENS significantly outperforms GRPO, delivering higher performance and faster convergence, with a 3.88% average gain and over 1.6times speedup. Our work highlights the critical role of pruning interference tokens in improving rollout efficiency, offering a new perspective for RLVR research.",
+  "hf_url": "https://huggingface.co/papers/2601.21244",
+  "arxiv_url": "https://arxiv.org/abs/2601.21244",
+  "published_at": "2026-01-29T04:08:24.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": "baidu",
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "exploration",
+    "rollout budget",
+    "sampling success",
+    "policy optimization",
+    "interference tokens",
+    "prompt tokens",
+    "GRPO",
+    "LENS"
+  ],
+  "authors": [
+    "Yiju Guo",
+    "Tianyi Hu",
+    "Zexu Sun",
+    "Yankai Lin"
+  ]
+}

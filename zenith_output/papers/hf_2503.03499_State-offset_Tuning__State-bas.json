@@ -1,0 +1,26 @@
+{
+  "id": "2503.03499",
+  "title": "State-offset Tuning: State-based Parameter-Efficient Fine-Tuning for\n  State Space Models",
+  "abstract": "State Space Models (SSMs) have emerged as efficient alternatives to\nTransformers, mitigating their quadratic computational cost. However, the\napplication of Parameter-Efficient Fine-Tuning (PEFT) methods to SSMs remains\nlargely unexplored. In particular, prompt-based methods like Prompt Tuning and\nPrefix-Tuning, which are widely used in Transformers, do not perform well on\nSSMs. To address this, we propose state-based methods as a superior alternative\nto prompt-based methods. This new family of methods naturally stems from the\narchitectural characteristics of SSMs. State-based methods adjust state-related\nfeatures directly instead of depending on external prompts. Furthermore, we\nintroduce a novel state-based PEFT method: State-offset Tuning. At every\ntimestep, our method directly affects the state at the current step, leading to\nmore effective adaptation. Through extensive experiments across diverse\ndatasets, we demonstrate the effectiveness of our method. Code is available at\nhttps://github.com/furiosa-ai/ssm-state-tuning.",
+  "hf_url": "https://huggingface.co/papers/2503.03499",
+  "arxiv_url": "https://arxiv.org/abs/2503.03499",
+  "published_at": "2025-03-05T13:44:42.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/furiosa-ai/ssm-state-tuning",
+  "org": null,
+  "tags": [
+    "State Space Models",
+    "Parameter-Efficient Fine-Tuning",
+    "Prompt Tuning",
+    "Prefix-Tuning",
+    "State-offset Tuning"
+  ],
+  "authors": [
+    "Wonjun Kang",
+    "Kevin Galim",
+    "Yuchen Zeng",
+    "Minjae Lee",
+    "Hyung Il Koo",
+    "Nam Ik Cho"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2509.14284",
+  "title": "The Sum Leaks More Than Its Parts: Compositional Privacy Risks and\n  Mitigations in Multi-Agent Collaboration",
+  "abstract": "As large language models (LLMs) become integral to multi-agent systems, new\nprivacy risks emerge that extend beyond memorization, direct inference, or\nsingle-turn evaluations. In particular, seemingly innocuous responses, when\ncomposed across interactions, can cumulatively enable adversaries to recover\nsensitive information, a phenomenon we term compositional privacy leakage. We\npresent the first systematic study of such compositional privacy leaks and\npossible mitigation methods in multi-agent LLM systems. First, we develop a\nframework that models how auxiliary knowledge and agent interactions jointly\namplify privacy risks, even when each response is benign in isolation. Next, to\nmitigate this, we propose and evaluate two defense strategies: (1)\nTheory-of-Mind defense (ToM), where defender agents infer a questioner's intent\nby anticipating how their outputs may be exploited by adversaries, and (2)\nCollaborative Consensus Defense (CoDef), where responder agents collaborate\nwith peers who vote based on a shared aggregated state to restrict sensitive\ninformation spread. Crucially, we balance our evaluation across compositions\nthat expose sensitive information and compositions that yield benign\ninferences. Our experiments quantify how these defense strategies differ in\nbalancing the privacy-utility trade-off. We find that while chain-of-thought\nalone offers limited protection to leakage (~39% sensitive blocking rate), our\nToM defense substantially improves sensitive query blocking (up to 97%) but can\nreduce benign task success. CoDef achieves the best balance, yielding the\nhighest Balanced Outcome (79.8%), highlighting the benefit of combining\nexplicit reasoning with defender collaboration. Together, our results expose a\nnew class of risks in collaborative LLM deployments and provide actionable\ninsights for designing safeguards against compositional, context-driven privacy\nleakage.",
+  "hf_url": "https://huggingface.co/papers/2509.14284",
+  "arxiv_url": "https://arxiv.org/abs/2509.14284",
+  "published_at": "2025-09-16T16:57:25.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/Vaidehi99/MultiAgentPrivacy",
+  "org": null,
+  "tags": [
+    "large language models",
+    "multi-agent systems",
+    "compositional privacy leakage",
+    "Theory-of-Mind defense",
+    "Collaborative Consensus Defense",
+    "chain-of-thought",
+    "privacy-utility trade-off",
+    "Balanced Outcome"
+  ],
+  "authors": [
+    "Vaidehi Patil",
+    "Elias Stengel-Eskin",
+    "Mohit Bansal"
+  ]
+}

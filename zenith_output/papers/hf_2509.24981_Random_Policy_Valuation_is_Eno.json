@@ -1,0 +1,42 @@
+{
+  "id": "2509.24981",
+  "title": "Random Policy Valuation is Enough for LLM Reasoning with Verifiable\n  Rewards",
+  "abstract": "RL with Verifiable Rewards (RLVR) has emerged as a promising paradigm for\nimproving the reasoning abilities of large language models (LLMs). Current\nmethods rely primarily on policy optimization frameworks like PPO and GRPO,\nwhich follow generalized policy iteration that alternates between evaluating\nthe current policy's value and improving the policy based on evaluation. While\neffective, they often suffer from training instability and diversity collapse,\nrequiring complex heuristic tricks and careful tuning. We observe that standard\nRLVR in math reasoning can be formalized as a specialized finite-horizon Markov\nDecision Process with deterministic state transitions, tree-structured\ndynamics, and binary terminal rewards. Though large in scale, the underlying\nstructure is simpler than general-purpose control settings for which popular RL\nalgorithms (e.g., PPO) were developed, suggesting that several sophisticated\ntechniques in existing methods may be reduced or even omitted. Based on this\ninsight, we prove a surprising result: the optimal action can be recovered from\nthe Q-function of a fixed uniformly random policy, thereby bypassing the\ngeneralized policy iteration loop and its associated heuristics. We introduce\nRandom Policy Valuation for Diverse Reasoning (ROVER) to translate this\nprinciple into a practical and scalable algorithm for LLM math reasoning, a\nminimalist yet highly effective RL method that samples actions from a softmax\nover these uniform-policy Q-values. ROVER preserves diversity throughout\ntraining, allowing sustained exploration of multiple valid pathways. Across\nmultiple base models and standard math reasoning benchmarks, ROVER demonstrates\nsuperior performance in both quality (+8.2 on pass@1,\n+16.8 on pass@256) and diversity (+17.6\\%), despite\nits radical simplification compared to strong, complicated existing methods.",
+  "hf_url": "https://huggingface.co/papers/2509.24981",
+  "arxiv_url": "https://arxiv.org/abs/2509.24981",
+  "published_at": "2025-09-29T16:09:07.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/tinnerhrhe/ROVER",
+  "org": null,
+  "tags": [
+    "RL with Verifiable Rewards",
+    "RLVR",
+    "large language models",
+    "LLMs",
+    "policy optimization",
+    "PPO",
+    "GRPO",
+    "generalized policy iteration",
+    "Markov Decision Process",
+    "deterministic state transitions",
+    "tree-structured dynamics",
+    "binary terminal rewards",
+    "Q-function",
+    "Random Policy Valuation for Diverse Reasoning",
+    "ROVER",
+    "softmax",
+    "exploration",
+    "pass@1",
+    "pass@256",
+    "diversity"
+  ],
+  "authors": [
+    "Haoran He",
+    "Yuxiao Ye",
+    "Qingpeng Cai",
+    "Chen Hu",
+    "Binxing Jiao",
+    "Daxin Jiang",
+    "Ling Pan"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2510.09212",
+  "title": "Stable Video Infinity: Infinite-Length Video Generation with Error\n  Recycling",
+  "abstract": "We propose Stable Video Infinity (SVI) that is able to generate\ninfinite-length videos with high temporal consistency, plausible scene\ntransitions, and controllable streaming storylines. While existing long-video\nmethods attempt to mitigate accumulated errors via handcrafted anti-drifting\n(e.g., modified noise scheduler, frame anchoring), they remain limited to\nsingle-prompt extrapolation, producing homogeneous scenes with repetitive\nmotions. We identify that the fundamental challenge extends beyond error\naccumulation to a critical discrepancy between the training assumption (seeing\nclean data) and the test-time autoregressive reality (conditioning on\nself-generated, error-prone outputs). To bridge this hypothesis gap, SVI\nincorporates Error-Recycling Fine-Tuning, a new type of efficient training that\nrecycles the Diffusion Transformer (DiT)'s self-generated errors into\nsupervisory prompts, thereby encouraging DiT to actively identify and correct\nits own errors. This is achieved by injecting, collecting, and banking errors\nthrough closed-loop recycling, autoregressively learning from error-injected\nfeedback. Specifically, we (i) inject historical errors made by DiT to\nintervene on clean inputs, simulating error-accumulated trajectories in flow\nmatching; (ii) efficiently approximate predictions with one-step bidirectional\nintegration and calculate errors with residuals; (iii) dynamically bank errors\ninto replay memory across discretized timesteps, which are resampled for new\ninput. SVI is able to scale videos from seconds to infinite durations with no\nadditional inference cost, while remaining compatible with diverse conditions\n(e.g., audio, skeleton, and text streams). We evaluate SVI on three benchmarks,\nincluding consistent, creative, and conditional settings, thoroughly verifying\nits versatility and state-of-the-art role.",
+  "hf_url": "https://huggingface.co/papers/2510.09212",
+  "arxiv_url": "https://arxiv.org/abs/2510.09212",
+  "published_at": "2025-10-10T09:45:46.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/vita-epfl/Stable-Video-Infinity",
+  "org": "epfl-vita",
+  "tags": [
+    "Error-Recycling Fine-Tuning",
+    "Diffusion Transformer",
+    "DiT",
+    "flow matching",
+    "one-step bidirectional integration",
+    "replay memory",
+    "temporal consistency",
+    "scene transitions",
+    "autoregressive learning",
+    "error injection",
+    "error accumulation"
+  ],
+  "authors": [
+    "Wuyang Li",
+    "Wentao Pan",
+    "Po-Chien Luan",
+    "Yang Gao",
+    "Alexandre Alahi"
+  ]
+}

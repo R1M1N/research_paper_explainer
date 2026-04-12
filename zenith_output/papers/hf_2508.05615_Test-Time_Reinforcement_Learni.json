@@ -1,0 +1,32 @@
+{
+  "id": "2508.05615",
+  "title": "Test-Time Reinforcement Learning for GUI Grounding via Region\n  Consistency",
+  "abstract": "Graphical User Interface (GUI) grounding, the task of mapping natural\nlanguage instructions to precise screen coordinates, is fundamental to\nautonomous GUI agents. While existing methods achieve strong performance\nthrough extensive supervised training or reinforcement learning with labeled\nrewards, they remain constrained by the cost and availability of pixel-level\nannotations. We observe that when models generate multiple predictions for the\nsame GUI element, the spatial overlap patterns reveal implicit confidence\nsignals that can guide more accurate localization. Leveraging this insight, we\npropose GUI-RC (Region Consistency), a test-time scaling method that constructs\nspatial voting grids from multiple sampled predictions to identify consensus\nregions where models show highest agreement. Without any training, GUI-RC\nimproves accuracy by 2-3% across various architectures on ScreenSpot\nbenchmarks. We further introduce GUI-RCPO (Region Consistency Policy\nOptimization), which transforms these consistency patterns into rewards for\ntest-time reinforcement learning. By computing how well each prediction aligns\nwith the collective consensus, GUI-RCPO enables models to iteratively refine\ntheir outputs on unlabeled data during inference. Extensive experiments\ndemonstrate the generality of our approach: GUI-RC boosts\nQwen2.5-VL-3B-Instruct from 80.11% to 83.57% on ScreenSpot-v2, while GUI-RCPO\nfurther improves it to 85.14% through self-supervised optimization. Our\napproach reveals the untapped potential of test-time scaling and test-time\nreinforcement learning for GUI grounding, offering a promising path toward more\nrobust and data-efficient GUI agents.",
+  "hf_url": "https://huggingface.co/papers/2508.05615",
+  "arxiv_url": "https://arxiv.org/abs/2508.05615",
+  "published_at": "2025-08-07T17:54:27.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/zju-real/gui-rcpo",
+  "org": null,
+  "tags": [
+    "GUI grounding",
+    "spatial overlap patterns",
+    "spatial voting grids",
+    "consensus regions",
+    "test-time scaling",
+    "test-time reinforcement learning",
+    "ScreenSpot benchmarks",
+    "Qwen2.5-VL-3B-Instruct",
+    "ScreenSpot-v2"
+  ],
+  "authors": [
+    "Yong Du",
+    "Yuchen Yan",
+    "Fei Tang",
+    "Zhengxi Lu",
+    "Chang Zong",
+    "Weiming Lu",
+    "Shengpei Jiang",
+    "Yongliang Shen"
+  ]
+}

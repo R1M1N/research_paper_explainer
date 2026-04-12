@@ -1,0 +1,37 @@
+{
+  "id": "2601.17124",
+  "title": "iFSQ: Improving FSQ for Image Generation with 1 Line of Code",
+  "abstract": "The field of image generation is currently bifurcated into autoregressive (AR) models operating on discrete tokens and diffusion models utilizing continuous latents. This divide, rooted in the distinction between VQ-VAEs and VAEs, hinders unified modeling and fair benchmarking. Finite Scalar Quantization (FSQ) offers a theoretical bridge, yet vanilla FSQ suffers from a critical flaw: its equal-interval quantization can cause activation collapse. This mismatch forces a trade-off between reconstruction fidelity and information efficiency. In this work, we resolve this dilemma by simply replacing the activation function in original FSQ with a distribution-matching mapping to enforce a uniform prior. Termed iFSQ, this simple strategy requires just one line of code yet mathematically guarantees both optimal bin utilization and reconstruction precision. Leveraging iFSQ as a controlled benchmark, we uncover two key insights: (1) The optimal equilibrium between discrete and continuous representations lies at approximately 4 bits per dimension. (2) Under identical reconstruction constraints, AR models exhibit rapid initial convergence, whereas diffusion models achieve a superior performance ceiling, suggesting that strict sequential ordering may limit the upper bounds of generation quality. Finally, we extend our analysis by adapting Representation Alignment (REPA) to AR models, yielding LlamaGen-REPA. Codes is available at https://github.com/Tencent-Hunyuan/iFSQ",
+  "hf_url": "https://huggingface.co/papers/2601.17124",
+  "arxiv_url": "https://arxiv.org/abs/2601.17124",
+  "published_at": "2026-01-23T19:00:35.000Z",
+  "upvotes": 32,
+  "github_url": "https://github.com/Tencent-Hunyuan/iFSQ",
+  "org": "Tencent-Hunyuan",
+  "tags": [
+    "autoregressive models",
+    "diffusion models",
+    "VQ-VAEs",
+    "VAEs",
+    "finite scalar quantization",
+    "activation collapse",
+    "distribution-matching mapping",
+    "iFSQ",
+    "representation alignment",
+    "LlamaGen-REPA"
+  ],
+  "authors": [
+    "Bin Lin",
+    "Zongjian Li",
+    "Yuwei Niu",
+    "Kaixiong Gong",
+    "Yunyang Ge",
+    "Yunlong Lin",
+    "Mingzhe Zheng",
+    "JianWei Zhang",
+    "Miles Yang",
+    "Zhao Zhong",
+    "Liefeng Bo",
+    "Li Yuan"
+  ]
+}

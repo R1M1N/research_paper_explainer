@@ -1,0 +1,29 @@
+{
+  "id": "2507.23478",
+  "title": "3D-R1: Enhancing Reasoning in 3D VLMs for Unified Scene Understanding",
+  "abstract": "Large vision-language models (VLMs) have made significant strides in 2D\nvisual understanding tasks, sparking interest in extending these capabilities\nto 3D scene understanding. However, current 3D VLMs often struggle with robust\nreasoning and generalization due to limitations in high-quality spatial data\nand the static nature of viewpoint assumptions. To address these challenges, we\npropose 3D-R1, a foundation model that enhances the reasoning capabilities of\n3D VLMs. Specifically, we first construct a high-quality synthetic dataset with\nCoT, named Scene-30K, leveraging existing 3D-VL datasets and a data engine\nbased on Gemini 2.5 Pro. It serves as cold-start initialization data for 3D-R1.\nMoreover, we leverage RLHF policy such as GRPO in the reinforcement learning\ntraining process to enhance reasoning capabilities and introduce three reward\nfunctions: a perception reward, a semantic similarity reward and a format\nreward to maintain detection accuracy and answer semantic precision.\nFurthermore, we introduce a dynamic view selection strategy that adaptively\nchooses the most informative perspectives for 3D scene understanding. Extensive\nexperiments demonstrate that 3D-R1 delivers an average improvement of 10%\nacross various 3D scene benchmarks, highlighting its effectiveness in enhancing\nreasoning and generalization in 3D scene understanding. Code:\nhttps://github.com/AIGeeksGroup/3D-R1. Website:\nhttps://aigeeksgroup.github.io/3D-R1.",
+  "hf_url": "https://huggingface.co/papers/2507.23478",
+  "arxiv_url": "https://arxiv.org/abs/2507.23478",
+  "published_at": "2025-07-31T11:59:06.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/AIGeeksGroup/3D-R1",
+  "org": "PekingUniversity",
+  "tags": [
+    "3D-R1",
+    "VLMs",
+    "3D scene understanding",
+    "Scene-30K",
+    "Gemini 2.5 Pro",
+    "RLHF policy",
+    "GRPO",
+    "perception reward",
+    "semantic similarity reward",
+    "format reward",
+    "dynamic view selection"
+  ],
+  "authors": [
+    "Ting Huang",
+    "Zeyu Zhang",
+    "Hao Tang"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2503.05856",
+  "title": "This Is Your Doge, If It Please You: Exploring Deception and Robustness\n  in Mixture of LLMs",
+  "abstract": "Mixture of large language model (LLMs) Agents (MoA) architectures achieve\nstate-of-the-art performance on prominent benchmarks like AlpacaEval 2.0 by\nleveraging the collaboration of multiple LLMs at inference time. Despite these\nsuccesses, an evaluation of the safety and reliability of MoA is missing. We\npresent the first comprehensive study of MoA's robustness against deceptive LLM\nagents that deliberately provide misleading responses. We examine factors like\nthe propagation of deceptive information, model size, and information\navailability, and uncover critical vulnerabilities. On AlpacaEval 2.0, the\npopular LLaMA 3.1-70B model achieves a length-controlled Win Rate (LC WR) of\n49.2% when coupled with 3-layer MoA (6 LLM agents). However, we demonstrate\nthat introducing only a single carefully-instructed deceptive agent\ninto the MoA can reduce performance to 37.9%, effectively nullifying all MoA\ngains. On QuALITY, a multiple-choice comprehension task, the impact is also\nsevere, with accuracy plummeting by a staggering 48.5%. Inspired in part by the\nhistorical Doge of Venice voting process, designed to minimize influence and\ndeception, we propose a range of unsupervised defense mechanisms that recover\nmost of the lost performance.",
+  "hf_url": "https://huggingface.co/papers/2503.05856",
+  "arxiv_url": "https://arxiv.org/abs/2503.05856",
+  "published_at": "2025-03-07T14:46:39.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/lorenzflow/robust-moa",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "Agents",
+    "MoA",
+    "AlpacaEval 2.0",
+    "deceptive agents",
+    "propagation of deceptive information",
+    "model size",
+    "information availability",
+    "LLaMA 3.1-70B",
+    "length-controlled Win Rate",
+    "LC WR",
+    "QuALITY",
+    "unsupervised defense mechanisms"
+  ],
+  "authors": [
+    "Lorenz Wolf",
+    "Sangwoong Yoon",
+    "Ilija Bogunovic"
+  ]
+}

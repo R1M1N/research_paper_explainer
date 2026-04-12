@@ -1,0 +1,36 @@
+{
+  "id": "2503.07413",
+  "title": "REF-VLM: Triplet-Based Referring Paradigm for Unified Visual Decoding",
+  "abstract": "Multimodal Large Language Models (MLLMs) demonstrate robust zero-shot\ncapabilities across diverse vision-language tasks after training on mega-scale\ndatasets. However, dense prediction tasks, such as semantic segmentation and\nkeypoint detection, pose significant challenges for MLLMs when represented\nsolely as text outputs. Simultaneously, current MLLMs utilizing latent\nembeddings for visual task decoding generally demonstrate limited adaptability\nto both multi-task learning and multi-granularity scenarios. In this work, we\npresent REF-VLM, an end-to-end framework for unified training of various visual\ndecoding tasks. To address complex visual decoding scenarios, we introduce the\nTriplet-Based Referring Paradigm (TRP), which explicitly decouples three\ncritical dimensions in visual decoding tasks through a triplet structure:\nconcepts, decoding types, and targets. TRP employs symbolic delimiters to\nenforce structured representation learning, enhancing the parsability and\ninterpretability of model outputs. Additionally, we construct Visual-Task\nInstruction Following Dataset (VTInstruct), a large-scale multi-task dataset\ncontaining over 100 million multimodal dialogue samples across 25 task types.\nBeyond text inputs and outputs, VT-Instruct incorporates various visual prompts\nsuch as point, box, scribble, and mask, and generates outputs composed of text\nand visual units like box, keypoint, depth and mask. The combination of\ndifferent visual prompts and visual units generates a wide variety of task\ntypes, expanding the applicability of REF-VLM significantly. Both qualitative\nand quantitative experiments demonstrate that our REF-VLM outperforms other\nMLLMs across a variety of standard benchmarks. The code, dataset, and demo\navailable at https://github.com/MacavityT/REF-VLM.",
+  "hf_url": "https://huggingface.co/papers/2503.07413",
+  "arxiv_url": "https://arxiv.org/abs/2503.07413",
+  "published_at": "2025-03-10T14:59:14.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/MacavityT/REF-VLM",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "MLMMs",
+    "semantic segmentation",
+    "keypoint detection",
+    "latent embeddings",
+    "REF-VLM",
+    "Triplet-Based Referring Paradigm",
+    "TRP",
+    "structured representation learning",
+    "Visual-Task Instruction Following Dataset",
+    "VTInstruct",
+    "multimodal dialogue",
+    "visual prompts",
+    "visual units"
+  ],
+  "authors": [
+    "Yan Tai",
+    "Luhao Zhu",
+    "Zhiqiang Chen",
+    "Ynan Ding",
+    "Yiying Dong",
+    "Xiaohong Liu",
+    "Guodong Guo"
+  ]
+}

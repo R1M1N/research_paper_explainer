@@ -1,0 +1,34 @@
+{
+  "id": "2510.26491",
+  "title": "Data-Efficient RLVR via Off-Policy Influence Guidance",
+  "abstract": "Data selection is a critical aspect of Reinforcement Learning with Verifiable\nRewards (RLVR) for enhancing the reasoning capabilities of large language\nmodels (LLMs). Current data selection methods are largely heuristic-based,\nlacking theoretical guarantees and generalizability. This work proposes a\ntheoretically-grounded approach using influence functions to estimate the\ncontribution of each data point to the learning objective. To overcome the\nprohibitive computational cost of policy rollouts required for online influence\nestimation, we introduce an off-policy influence estimation method that\nefficiently approximates data influence using pre-collected offline\ntrajectories. Furthermore, to manage the high-dimensional gradients of LLMs, we\nemploy sparse random projection to reduce dimensionality and improve storage\nand computation efficiency. Leveraging these techniques, we develop\nCurriculum RL with Off-Policy\nInfluence guidance (CROPI), a multi-stage RL framework that\niteratively selects the most influential data for the current policy.\nExperiments on models up to 7B parameters demonstrate that CROPI significantly\naccelerates training. On a 1.5B model, it achieves a 2.66x step-level\nacceleration while using only 10\\% of the data per stage compared to\nfull-dataset training. Our results highlight the substantial potential of\ninfluence-based data selection for efficient RLVR.",
+  "hf_url": "https://huggingface.co/papers/2510.26491",
+  "arxiv_url": "https://arxiv.org/abs/2510.26491",
+  "published_at": "2025-10-30T13:40:52.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards (RLVR)",
+    "influence functions",
+    "policy rollouts",
+    "off-policy influence estimation",
+    "sparse random projection",
+    "Curriculum RL with Off-Policy Influence guidance (CROPI)",
+    "high-dimensional gradients",
+    "multi-stage RL framework"
+  ],
+  "authors": [
+    "Erle Zhu",
+    "Dazhi Jiang",
+    "Yuan Wang",
+    "Xujun Li",
+    "Jiale Cheng",
+    "Yuxian Gu",
+    "Yilin Niu",
+    "Aohan Zeng",
+    "Jie Tang",
+    "Minlie Huang",
+    "Hongning Wang"
+  ]
+}

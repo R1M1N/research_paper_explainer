@@ -1,0 +1,28 @@
+{
+  "id": "2502.12464",
+  "title": "SafeRoute: Adaptive Model Selection for Efficient and Accurate Safety\n  Guardrails in Large Language Models",
+  "abstract": "Deploying large language models (LLMs) in real-world applications requires\nrobust safety guard models to detect and block harmful user prompts. While\nlarge safety guard models achieve strong performance, their computational cost\nis substantial. To mitigate this, smaller distilled models are used, but they\noften underperform on \"hard\" examples where the larger model provides accurate\npredictions. We observe that many inputs can be reliably handled by the smaller\nmodel, while only a small fraction require the larger model's capacity.\nMotivated by this, we propose SafeRoute, a binary router that distinguishes\nhard examples from easy ones. Our method selectively applies the larger safety\nguard model to the data that the router considers hard, improving efficiency\nwhile maintaining accuracy compared to solely using the larger safety guard\nmodel. Experimental results on multiple benchmark datasets demonstrate that our\nadaptive model selection significantly enhances the trade-off between\ncomputational cost and safety performance, outperforming relevant baselines.",
+  "hf_url": "https://huggingface.co/papers/2502.12464",
+  "arxiv_url": "https://arxiv.org/abs/2502.12464",
+  "published_at": "2025-02-18T02:51:17.000Z",
+  "upvotes": 28,
+  "github_url": "https://github.com/seanie12/safe-route",
+  "org": null,
+  "tags": [
+    "large language models (LLMs)",
+    "safety guard models",
+    "distilled models",
+    "binary router",
+    "adaptive model selection"
+  ],
+  "authors": [
+    "Seanie Lee",
+    "Dong Bok Lee",
+    "Dominik Wagner",
+    "Minki Kang",
+    "Haebin Seong",
+    "Tobias Bocklet",
+    "Juho Lee",
+    "Sung Ju Hwang"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2602.06717",
+  "title": "F-GRPO: Don't Let Your Policy Learn the Obvious and Forget the Rare",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) is commonly based on group sampling to estimate advantages and stabilize policy updates. In practice, large group sizes are not feasible due to computational limits, which biases learning toward trajectories that are already likely. Smaller groups often miss rare-correct trajectories while still containing mixed rewards, concentrating probability on common solutions. We derive the probability that updates miss rare-correct modes as a function of group size, showing non-monotonic behavior, and characterize how updates redistribute mass within the correct set, revealing that unsampled-correct mass can shrink even as total correct mass grows. Motivated by this analysis, we propose a difficulty-aware advantage scaling coefficient, inspired by Focal loss, that down-weights updates on high-success prompts. The lightweight modification can be directly integrated into any group-relative RLVR algorithm such as GRPO, DAPO, and CISPO. On Qwen2.5-7B across in-domain and out-of-domain benchmarks, our method improves pass@256 from 64.1 rightarrow 70.3 (GRPO), 69.3 rightarrow 72.5 (DAPO), and 73.2 rightarrow 76.8 (CISPO), while preserving or improving pass@1, without increasing group size or computational cost.",
+  "hf_url": "https://huggingface.co/papers/2602.06717",
+  "arxiv_url": "https://arxiv.org/abs/2602.06717",
+  "published_at": "2026-02-06T14:07:30.000Z",
+  "upvotes": 71,
+  "github_url": null,
+  "org": "t-tech",
+  "tags": [
+    "reinforcement learning",
+    "verifiable rewards",
+    "group sampling",
+    "advantage estimation",
+    "policy updates",
+    "Focal loss",
+    "GRPO",
+    "DAPO",
+    "CISPO",
+    "pass@k metrics"
+  ],
+  "authors": [
+    "Daniil Plyusov",
+    "Alexey Gorbatovski",
+    "Boris Shaposhnikov",
+    "Viacheslav Sinii",
+    "Alexey Malakhov",
+    "Daniil Gavrilov"
+  ]
+}

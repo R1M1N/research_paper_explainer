@@ -1,0 +1,29 @@
+{
+  "id": "2510.11958",
+  "title": "Direct Multi-Token Decoding",
+  "abstract": "Decoder-only transformers have become the standard architecture for large\nlanguage models (LLMs) due to their strong performance. Recent studies suggest\nthat, in pre-trained LLMs, early, middle, and late layers may serve distinct\nroles: Early layers focus on understanding the input context, middle layers\nhandle task-specific processing, and late layers convert abstract\nrepresentations into output tokens. We hypothesize that once representations\nhave been processed by the early and middle layers, the resulting hidden states\nmay encapsulate sufficient information to support the generation of multiple\ntokens using only the late layers, eliminating the need to repeatedly traverse\nthe early and middle layers. We refer to this inference paradigm as Direct\nMulti-Token Decoding (DMTD). Unlike speculative decoding, our method introduces\nno additional parameters, auxiliary routines, or post-generation verification.\nDespite being trained on a limited dataset, a fine-tuned DMTD Qwen3-4B model\nhas already demonstrated promising results, achieving up to a 2x speedup with\nonly minor performance loss. Moreover, as shown in our scaling analysis, its\nperformance is expected to further improve with larger training datasets.",
+  "hf_url": "https://huggingface.co/papers/2510.11958",
+  "arxiv_url": "https://arxiv.org/abs/2510.11958",
+  "published_at": "2025-10-13T21:42:37.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/luoxuan-cs/Direct-Multitoken-Decoding",
+  "org": null,
+  "tags": [
+    "decoder-only transformers",
+    "large language models (LLMs)",
+    "early layers",
+    "middle layers",
+    "late layers",
+    "hidden states",
+    "Direct Multi-Token Decoding (DMTD)",
+    "speculative decoding",
+    "fine-tuned",
+    "Qwen3-4B",
+    "scaling analysis"
+  ],
+  "authors": [
+    "Xuan Luo",
+    "Weizhi Wang",
+    "Xifeng Yan"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2510.05396",
+  "title": "Scalable In-context Ranking with Generative Models",
+  "abstract": "In-context Ranking (ICR) is an emerging paradigm for Information Retrieval\n(IR), which leverages contextual understanding of LLMs by directly\nincorporating the task description, candidate documents, and the query into the\nmodel's input prompt and tasking the LLM to identify relevant document(s).\nWhile it is effective, efficiency is a significant challenge in this paradigm,\nespecially as the candidate list grows due to quadratic/super-linear scaling of\nattention operation with context length. To this end, this paper first\nidentifies inherent and exploitable structures in the attention of LLMs\nfinetuned for ICR: (1) inter-document block sparsity: attention is dense within\neach document block but sparse across different documents in the context; and\n(2) query-document block relevance: the attention scores from certain query\ntokens to a document block in middle layers strongly correlate with that\ndocument's actual relevance. Motivated by these observations, we introduce\nBlockRank (Blockwise In-context Ranking), a novel method that adapts the\nattention operation in an LLM by (a) architecturally enforcing the observed\ninter-document block sparsity, reducing attention complexity from quadratic to\nlinear without loss in performance, and (b) optimizing query-document block\nrelevance for true relevant documents during fine-tuning using an auxiliary\ncontrastive training objective, improving retrieval in attention. Experiments\non BEIR, MSMarco and NQ with Mistral-7B demonstrate that FLARE Mistral matches\nor outperforms existing SOTA listwise rankers and controlled fine-tuned\nbaseline while being significantly more efficient at inference (4.7x for 100\nMSMarco documents in context) and scaling gracefully to long-context\nshortlists, around 500 documents in-context (approximately 100K context length)\nwithin a second, presenting a scalable and effective solution for ICR.",
+  "hf_url": "https://huggingface.co/papers/2510.05396",
+  "arxiv_url": "https://arxiv.org/abs/2510.05396",
+  "published_at": "2025-10-06T21:41:58.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/nilesh2797/BlockRank",
+  "org": "deepmind",
+  "tags": [
+    "in-context ranking",
+    "ICR",
+    "LLMs",
+    "attention operation",
+    "inter-document block sparsity",
+    "query-document block relevance",
+    "BlockRank",
+    "BEIR",
+    "MSMarco",
+    "NQ",
+    "Mistral-7B",
+    "FLARE Mistral",
+    "listwise rankers",
+    "contrastive training objective"
+  ],
+  "authors": [
+    "Nilesh Gupta",
+    "Chong You",
+    "Srinadh Bhojanapalli",
+    "Sanjiv Kumar",
+    "Inderjit Dhillon",
+    "Felix Yu"
+  ]
+}

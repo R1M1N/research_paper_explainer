@@ -1,0 +1,32 @@
+{
+  "id": "2505.17952",
+  "title": "Beyond Distillation: Pushing the Limits of Medical LLM Reasoning with\n  Minimalist Rule-Based RL",
+  "abstract": "Improving performance on complex tasks and enabling interpretable decision\nmaking in large language models (LLMs), especially for clinical applications,\nrequires effective reasoning. Yet this remains challenging without supervised\nfine-tuning (SFT) on costly chain-of-thought (CoT) data distilled from\nclosed-source models (e.g., GPT-4o). In this work, we present AlphaMed, the\nfirst medical LLM to show that reasoning capability can emerge purely through\nreinforcement learning (RL), using minimalist rule-based rewards on public\nmultiple-choice QA datasets, without relying on SFT or distilled CoT data.\nAlphaMed achieves state-of-the-art results on six medical QA benchmarks,\noutperforming models trained with conventional SFT+RL pipelines. On challenging\nbenchmarks (e.g., MedXpert), AlphaMed even surpasses larger or closed-source\nmodels such as DeepSeek-V3-671B and Claude-3.5-Sonnet. To understand the\nfactors behind this success, we conduct a comprehensive data-centric analysis\nguided by three questions: (i) Can minimalist rule-based RL incentivize\nreasoning without distilled CoT supervision? (ii) How do dataset quantity and\ndiversity impact reasoning? (iii) How does question difficulty shape the\nemergence and generalization of reasoning? Our findings show that dataset\ninformativeness is a key driver of reasoning performance, and that minimalist\nRL on informative, multiple-choice QA data is effective at inducing reasoning\nwithout CoT supervision. We also observe divergent trends across benchmarks,\nunderscoring limitations in current evaluation and the need for more\nchallenging, reasoning-oriented medical QA benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2505.17952",
+  "arxiv_url": "https://arxiv.org/abs/2505.17952",
+  "published_at": "2025-05-23T14:27:37.000Z",
+  "upvotes": 20,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "rule-based rewards",
+    "medical LLM",
+    "chain-of-thought",
+    "reasoning capability",
+    "multiple-choice QA datasets",
+    "dataset informativeness",
+    "medical QA benchmarks"
+  ],
+  "authors": [
+    "Che Liu",
+    "Haozhe Wang",
+    "Jiazhen Pan",
+    "Zhongwei Wan",
+    "Yong Dai",
+    "Fangzhen Lin",
+    "Wenjia Bai",
+    "Daniel Rueckert",
+    "Rossella Arcucci"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2510.25039",
+  "title": "Automating Benchmark Design",
+  "abstract": "The rapid progress and widespread deployment of LLMs and LLM-powered agents\nhas outpaced our ability to evaluate them. Hand-crafted, static benchmarks are\nthe primary tool for assessing model capabilities, but these quickly become\nsaturated. In contrast, dynamic benchmarks evolve alongside the models they\nevaluate, but are expensive to create and continuously update. To address these\nchallenges, we develop BeTaL (Benchmark Tuning with an LLM-in-the-loop), a\nframework that leverages environment design principles to automate the process\nof dynamic benchmark design. BeTaL works by parameterizing key design choices\nin base benchmark templates and uses LLMs to reason through the resulting\nparameter space to obtain target properties (such as difficulty and realism) in\na cost-efficient manner. We validate this approach on its ability to create\nbenchmarks with desired difficulty levels. Using BeTaL, we create two new\nbenchmarks and extend a popular agentic benchmark tau-bench. Extensive\nevaluation on these three tasks and multiple target difficulty levels shows\nthat BeTaL produces benchmarks much closer to the desired difficulty, with\naverage deviations ranging from 5.3% to 13.2% -- a 2-4x improvement over the\nbaselines.",
+  "hf_url": "https://huggingface.co/papers/2510.25039",
+  "arxiv_url": "https://arxiv.org/abs/2510.25039",
+  "published_at": "2025-10-28T23:53:36.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": "snorkelai",
+  "tags": [
+    "LLMs",
+    "LLM-powered agents",
+    "dynamic benchmarks",
+    "static benchmarks",
+    "environment design principles",
+    "parameter space",
+    "difficulty",
+    "realism",
+    "$\\tau$-bench"
+  ],
+  "authors": [
+    "Amanda Dsouza",
+    "Harit Vishwakarma",
+    "Zhengyang Qi",
+    "Justin Bauer",
+    "Derek Pham",
+    "Thomas Walshe",
+    "Armin Parchami",
+    "Frederic Sala",
+    "Paroma Varma"
+  ]
+}

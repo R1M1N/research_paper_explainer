@@ -1,0 +1,43 @@
+{
+  "id": "2508.20072",
+  "title": "Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding\n  in Vision-Language-Action Policies",
+  "abstract": "Vision-Language-Action (VLA) models adapt large vision-language backbones to\nmap images and instructions to robot actions. However, prevailing VLA decoders\neither generate actions autoregressively in a fixed left-to-right order or\nattach continuous diffusion or flow matching heads outside the backbone,\ndemanding specialized training and iterative sampling that hinder a unified,\nscalable architecture. We present Discrete Diffusion VLA, a single-transformer\npolicy that models discretized action chunks with discrete diffusion and is\ntrained with the same cross-entropy objective as the VLM backbone. The design\nretains diffusion's progressive refinement paradigm while remaining natively\ncompatible with the discrete token interface of VLMs. Our method achieves an\nadaptive decoding order that resolves easy action elements before harder ones\nand uses secondary remasking to revisit uncertain predictions across refinement\nrounds, which improves consistency and enables robust error correction. This\nunified decoder preserves pretrained vision language priors, supports parallel\ndecoding, breaks the autoregressive bottleneck, and reduces the number of\nfunction evaluations. Discrete Diffusion VLA achieves 96.3% avg. SR on LIBERO,\n71.2% visual matching on SimplerEnv Fractal and 49.3% overall on SimplerEnv\nBridge, improving over both autoregressive and continuous diffusion baselines.\nThese findings indicate that discrete-diffusion action decoder supports precise\naction modeling and consistent training, laying groundwork for scaling VLA to\nlarger models and datasets.",
+  "hf_url": "https://huggingface.co/papers/2508.20072",
+  "arxiv_url": "https://arxiv.org/abs/2508.20072",
+  "published_at": "2025-08-27T17:39:11.000Z",
+  "upvotes": 32,
+  "github_url": "https://github.com/Liang-ZX/DiscreteDiffusionVLA",
+  "org": "TheHKU",
+  "tags": [
+    "vision-language-action models",
+    "VLA decoders",
+    "autoregressive",
+    "continuous diffusion",
+    "flow matching",
+    "single-transformer policy",
+    "discrete diffusion",
+    "cross-entropy objective",
+    "discrete token interface",
+    "adaptive decoding order",
+    "secondary remasking",
+    "pretrained vision language priors",
+    "parallel decoding",
+    "autoregressive bottleneck",
+    "function evaluations",
+    "LIBERO",
+    "SimplerEnv Fractal",
+    "SimplerEnv Bridge"
+  ],
+  "authors": [
+    "Zhixuan Liang",
+    "Yizhuo Li",
+    "Tianshuo Yang",
+    "Chengyue Wu",
+    "Sitong Mao",
+    "Liuao Pei",
+    "Xiaokang Yang",
+    "Jiangmiao Pang",
+    "Yao Mu",
+    "Ping Luo"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2510.20512",
+  "title": "EchoDistill: Bidirectional Concept Distillation for One-Step Diffusion\n  Personalization",
+  "abstract": "Recent advances in accelerating text-to-image (T2I) diffusion models have\nenabled the synthesis of high-fidelity images even in a single step. However,\npersonalizing these models to incorporate novel concepts remains a challenge\ndue to the limited capacity of one-step models to capture new concept\ndistributions effectively. We propose a bidirectional concept distillation\nframework, EchoDistill, to enable one-step diffusion personalization (1-SDP).\nOur approach involves an end-to-end training process where a multi-step\ndiffusion model (teacher) and a one-step diffusion model (student) are trained\nsimultaneously. The concept is first distilled from the teacher model to the\nstudent, and then echoed back from the student to the teacher. During the\nEchoDistill, we share the text encoder between the two models to ensure\nconsistent semantic understanding. Following this, the student model is\noptimized with adversarial losses to align with the real image distribution and\nwith alignment losses to maintain consistency with the teacher's output.\nFurthermore, we introduce the bidirectional echoing refinement strategy,\nwherein the student model leverages its faster generation capability to\nfeedback to the teacher model. This bidirectional concept distillation\nmechanism not only enhances the student ability to personalize novel concepts\nbut also improves the generative quality of the teacher model. Our experiments\ndemonstrate that this collaborative framework significantly outperforms\nexisting personalization methods over the 1-SDP setup, establishing a novel\nparadigm for rapid and effective personalization in T2I diffusion models.",
+  "hf_url": "https://huggingface.co/papers/2510.20512",
+  "arxiv_url": "https://arxiv.org/abs/2510.20512",
+  "published_at": "2025-10-23T12:56:33.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "text-to-image (T2I) diffusion models",
+    "one-step diffusion personalization (1-SDP)",
+    "bidirectional concept distillation",
+    "multi-step diffusion model",
+    "text encoder",
+    "adversarial losses",
+    "alignment losses",
+    "bidirectional echoing refinement strategy"
+  ],
+  "authors": [
+    "Yixiong Yang",
+    "Tao Wu",
+    "Senmao Li",
+    "Shiqi Yang",
+    "Yaxing Wang",
+    "Joost van de Weijer",
+    "Kai Wang"
+  ]
+}

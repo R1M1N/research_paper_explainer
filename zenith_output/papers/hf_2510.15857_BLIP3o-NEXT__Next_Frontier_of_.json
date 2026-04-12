@@ -1,0 +1,40 @@
+{
+  "id": "2510.15857",
+  "title": "BLIP3o-NEXT: Next Frontier of Native Image Generation",
+  "abstract": "We present BLIP3o-NEXT, a fully open-source foundation model in the BLIP3\nseries that advances the next frontier of native image generation. BLIP3o-NEXT\nunifies text-to-image generation and image editing within a single\narchitecture, demonstrating strong image generation and image editing\ncapabilities. In developing the state-of-the-art native image generation model,\nwe identify four key insights: (1) Most architectural choices yield comparable\nperformance; an architecture can be deemed effective provided it scales\nefficiently and supports fast inference; (2) The successful application of\nreinforcement learning can further push the frontier of native image\ngeneration; (3) Image editing still remains a challenging task, yet instruction\nfollowing and the consistency between generated and reference images can be\nsignificantly enhanced through post-training and data engine; (4) Data quality\nand scale continue to be decisive factors that determine the upper bound of\nmodel performance. Building upon these insights, BLIP3o-NEXT leverages an\nAutoregressive + Diffusion architecture in which an autoregressive model first\ngenerates discrete image tokens conditioned on multimodal inputs, whose hidden\nstates are then used as conditioning signals for a diffusion model to generate\nhigh-fidelity images. This architecture integrates the reasoning strength and\ninstruction following of autoregressive models with the fine-detail rendering\nability of diffusion models, achieving a new level of coherence and realism.\nExtensive evaluations of various text-to-image and image-editing benchmarks\nshow that BLIP3o-NEXT achieves superior performance over existing models.",
+  "hf_url": "https://huggingface.co/papers/2510.15857",
+  "arxiv_url": "https://arxiv.org/abs/2510.15857",
+  "published_at": "2025-10-17T17:50:58.000Z",
+  "upvotes": 25,
+  "github_url": null,
+  "org": "Saleforce",
+  "tags": [
+    "Autoregressive",
+    "Diffusion",
+    "text-to-image generation",
+    "image editing",
+    "discrete image tokens",
+    "multimodal inputs",
+    "hidden states",
+    "high-fidelity images",
+    "coherence",
+    "realism"
+  ],
+  "authors": [
+    "Jiuhai Chen",
+    "Le Xue",
+    "Zhiyang Xu",
+    "Xichen Pan",
+    "Shusheng Yang",
+    "Can Qin",
+    "An Yan",
+    "Honglu Zhou",
+    "Zeyuan Chen",
+    "Lifu Huang",
+    "Tianyi Zhou",
+    "Junnan Li",
+    "Silvio Savarese",
+    "Caiming Xiong",
+    "Ran Xu"
+  ]
+}

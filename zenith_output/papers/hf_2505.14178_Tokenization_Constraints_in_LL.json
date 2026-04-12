@@ -1,0 +1,30 @@
+{
+  "id": "2505.14178",
+  "title": "Tokenization Constraints in LLMs: A Study of Symbolic and Arithmetic\n  Reasoning Limits",
+  "abstract": "Tokenization is the first - and often underappreciated - layer of computation\nin language models. While Chain-of-Thought (CoT) prompting enables transformer\nmodels to approximate recurrent computation by externalizing intermediate\nsteps, we show that the success of such reasoning is fundamentally bounded by\nthe structure of tokenized inputs. This work presents a theoretical and\nempirical investigation into how tokenization schemes, particularly\nsubword-based methods like byte-pair encoding (BPE), impede symbolic\ncomputation by merging or obscuring atomic reasoning units. We introduce the\nnotion of Token Awareness to formalize how poor token granularity disrupts\nlogical alignment and prevents models from generalizing symbolic procedures.\nThrough systematic evaluation on arithmetic and symbolic tasks, we demonstrate\nthat token structure dramatically affect reasoning performance, causing failure\neven with CoT, while atomically-aligned formats unlock strong generalization,\nallowing small models (e.g., GPT-4o-mini) to outperform larger systems (e.g.,\no1) in structured reasoning. Our findings reveal that symbolic reasoning\nability in LLMs is not purely architectural, but deeply conditioned on\ntoken-level representations.",
+  "hf_url": "https://huggingface.co/papers/2505.14178",
+  "arxiv_url": "https://arxiv.org/abs/2505.14178",
+  "published_at": "2025-05-20T10:32:30.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "tokenization",
+    "Chain-of-Thought (CoT)",
+    "transformer models",
+    "subword-based methods",
+    "byte-pair encoding (BPE)",
+    "Token Awareness",
+    "symbolic computation",
+    "logical alignment",
+    "structured reasoning",
+    "large language models (LLMs)"
+  ],
+  "authors": [
+    "Xiang Zhang",
+    "Juntai Cao",
+    "Jiaqi Wei",
+    "Yiwei Xu",
+    "Chenyu You"
+  ]
+}

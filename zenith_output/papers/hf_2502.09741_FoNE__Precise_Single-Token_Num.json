@@ -1,0 +1,29 @@
+{
+  "id": "2502.09741",
+  "title": "FoNE: Precise Single-Token Number Embeddings via Fourier Features",
+  "abstract": "Large Language Models (LLMs) typically represent numbers using multiple\ntokens, which requires the model to aggregate these tokens to interpret\nnumerical values. This fragmentation makes both training and inference less\nefficient and adversely affects the model's performance on number-related\ntasks. Inspired by the observation that pre-trained LLMs internally learn\nFourier-like features for number tokens, we propose Fourier Number Embedding\n(FoNE), a novel method that directly maps numbers into the embedding space with\ntheir Fourier features. FoNE encodes each number as a single token with only\ntwo embedding dimensions per digit, effectively capturing numerical values\nwithout fragmentation. This compact representation accelerates both training\nand inference. Compared to traditional subword and digit-wise embeddings, FoNE\nnot only reduces computational overhead but also achieves higher accuracy\nacross various numerical tasks including addition, subtraction and\nmultiplication. On 6-digit decimal addition, FoNE requires 64times less data\nto achieve 99% accuracy than subword and digit-wise embeddings while using\n3times and 6times fewer tokens per number, respectively. Furthermore,\nFoNE is the only method that yields 100% accuracy on over 100,000 test examples\nfor addition, subtraction, and multiplication. The codes and visualization are\navailable at https://fouriernumber.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2502.09741",
+  "arxiv_url": "https://arxiv.org/abs/2502.09741",
+  "published_at": "2025-02-13T19:54:59.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/KevinZhoutianyi/FoNE",
+  "org": null,
+  "tags": [
+    "Fourier Number Embedding",
+    "Fourier features",
+    "embedding space",
+    "numerical tasks",
+    "addition",
+    "subtraction",
+    "multiplication",
+    "subword embeddings",
+    "digit-wise embeddings"
+  ],
+  "authors": [
+    "Tianyi Zhou",
+    "Deqing Fu",
+    "Mahdi Soltanolkotabi",
+    "Robin Jia",
+    "Vatsal Sharan"
+  ]
+}

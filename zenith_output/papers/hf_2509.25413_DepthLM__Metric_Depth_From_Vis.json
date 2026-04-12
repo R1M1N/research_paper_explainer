@@ -1,0 +1,36 @@
+{
+  "id": "2509.25413",
+  "title": "DepthLM: Metric Depth From Vision Language Models",
+  "abstract": "Vision language models (VLMs) can flexibly address various vision tasks\nthrough text interactions. Although successful in semantic understanding,\nstate-of-the-art VLMs including GPT-5 still struggle in understanding 3D from\n2D inputs. On the other hand, expert pure vision models achieve super-human\naccuracy in metric depth estimation, a key 3D understanding task. However, they\nrequire task-specific architectures and losses. Such difference motivates us to\nask: Can VLMs reach expert-level accuracy without architecture or loss change?\nWe take per-pixel metric depth estimation as the representative task and show\nthat the answer is yes! Surprisingly, comprehensive analysis shows that\ntext-based supervised-finetuning with sparse labels is sufficient for VLMs to\nunlock strong 3D understanding, no dense prediction head or complex\nregression/regularization loss is needed. The bottleneck for VLMs lies actually\nin pixel reference and cross-dataset camera ambiguity, which we address through\nvisual prompting and intrinsic-conditioned augmentation. With much smaller\nmodels, our method DepthLM surpasses the accuracy of most advanced VLMs by over\n2x, making VLMs for the first time comparable with pure vision models.\nInterestingly, without explicit enforcement during training, VLMs trained with\nDepthLM naturally avoids over-smoothing, having much fewer flying points at\nboundary regions than pure vision models. The simplicity of DepthLM also\nenables a single VLM to cover various 3D tasks beyond metric depth. Our code\nand model will be released at the link below.",
+  "hf_url": "https://huggingface.co/papers/2509.25413",
+  "arxiv_url": "https://arxiv.org/abs/2509.25413",
+  "published_at": "2025-09-29T19:12:13.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/facebookresearch/DepthLM_Official",
+  "org": "facebook",
+  "tags": [
+    "vision language models",
+    "VLMs",
+    "GPT-5",
+    "metric depth estimation",
+    "text-based supervised-finetuning",
+    "sparse labels",
+    "visual prompting",
+    "intrinsic-conditioned augmentation",
+    "DepthLM",
+    "over-smoothing",
+    "flying points"
+  ],
+  "authors": [
+    "Zhipeng Cai",
+    "Ching-Feng Yeh",
+    "Hu Xu",
+    "Zhuang Liu",
+    "Gregory Meyer",
+    "Xinjie Lei",
+    "Changsheng Zhao",
+    "Shang-Wen Li",
+    "Vikas Chandra",
+    "Yangyang Shi"
+  ]
+}

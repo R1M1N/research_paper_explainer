@@ -1,0 +1,28 @@
+{
+  "id": "2508.09968",
+  "title": "Noise Hypernetworks: Amortizing Test-Time Compute in Diffusion Models",
+  "abstract": "The new paradigm of test-time scaling has yielded remarkable breakthroughs in\nLarge Language Models (LLMs) (e.g. reasoning models) and in generative vision\nmodels, allowing models to allocate additional computation during inference to\neffectively tackle increasingly complex problems. Despite the improvements of\nthis approach, an important limitation emerges: the substantial increase in\ncomputation time makes the process slow and impractical for many applications.\nGiven the success of this paradigm and its growing usage, we seek to preserve\nits benefits while eschewing the inference overhead. In this work we propose\none solution to the critical problem of integrating test-time scaling knowledge\ninto a model during post-training. Specifically, we replace reward guided\ntest-time noise optimization in diffusion models with a Noise Hypernetwork that\nmodulates initial input noise. We propose a theoretically grounded framework\nfor learning this reward-tilted distribution for distilled generators, through\na tractable noise-space objective that maintains fidelity to the base model\nwhile optimizing for desired characteristics. We show that our approach\nrecovers a substantial portion of the quality gains from explicit test-time\noptimization at a fraction of the computational cost. Code is available at\nhttps://github.com/ExplainableML/HyperNoise",
+  "hf_url": "https://huggingface.co/papers/2508.09968",
+  "arxiv_url": "https://arxiv.org/abs/2508.09968",
+  "published_at": "2025-08-13T17:33:37.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/ExplainableML/HyperNoise",
+  "org": null,
+  "tags": [
+    "test-time scaling",
+    "Large Language Models",
+    "generative vision models",
+    "diffusion models",
+    "reward guided test-time noise optimization",
+    "Noise Hypernetwork",
+    "noise-space objective",
+    "distilled generators"
+  ],
+  "authors": [
+    "Luca Eyring",
+    "Shyamgopal Karthik",
+    "Alexey Dosovitskiy",
+    "Nataniel Ruiz",
+    "Zeynep Akata"
+  ]
+}

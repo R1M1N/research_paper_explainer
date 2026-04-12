@@ -1,0 +1,26 @@
+{
+  "id": "2504.10766",
+  "title": "How Instruction and Reasoning Data shape Post-Training: Data Quality\n  through the Lens of Layer-wise Gradients",
+  "abstract": "As the post-training of large language models (LLMs) advances from\ninstruction-following to complex reasoning tasks, understanding how different\ndata affect finetuning dynamics remains largely unexplored. In this paper, we\npresent a spectral analysis of layer-wise gradients induced by low/high-quality\ninstruction and reasoning data for LLM post-training. Our analysis reveals that\nwidely-studied metrics for data evaluation, e.g., IFD, InsTag, Difficulty, and\nReward, can be explained and unified by spectral properties computed from\ngradients' singular value decomposition (SVD). Specifically, higher-quality\ndata are usually associated with lower nuclear norms and higher effective\nranks. Notably, effective rank exhibits better robustness and resolution than\nnuclear norm in capturing subtle quality differences. For example, reasoning\ndata achieves substantially higher effective ranks than instruction data,\nimplying richer gradient structures on more complex tasks. Our experiments also\nhighlight that models within the same family share similar gradient patterns\nregardless of their sizes, whereas different model families diverge\nsignificantly. Providing a unified view on the effects of data quality across\ninstruction and reasoning data, this work illuminates the interplay between\ndata quality and training stability, shedding novel insights into developing\nbetter data exploration strategies for post-training.",
+  "hf_url": "https://huggingface.co/papers/2504.10766",
+  "arxiv_url": "https://arxiv.org/abs/2504.10766",
+  "published_at": "2025-04-14T23:53:47.000Z",
+  "upvotes": 40,
+  "github_url": "https://github.com/MingLiiii/Gradient_Unified",
+  "org": null,
+  "tags": [
+    "spectral analysis",
+    "layer-wise gradients",
+    "singular value decomposition",
+    "SVD",
+    "nuclear norms",
+    "effective ranks",
+    "gradient structures"
+  ],
+  "authors": [
+    "Ming Li",
+    "Yanhong Li",
+    "Ziyue Li",
+    "Tianyi Zhou"
+  ]
+}

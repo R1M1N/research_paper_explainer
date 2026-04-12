@@ -1,0 +1,29 @@
+{
+  "id": "2510.18087",
+  "title": "Planned Diffusion",
+  "abstract": "A central challenge in large language model inference is the trade-off\nbetween generation speed and output quality. Autoregressive models produce\nhigh-quality text but generate tokens sequentially. Diffusion models can\ngenerate tokens in parallel but often need many iterations to match the same\nquality. We propose planned diffusion, a hybrid method that combines the\nstrengths of both paradigms. Planned diffusion works in two stages: first, the\nmodel creates a short autoregressive plan that breaks the output into smaller,\nindependent spans. Second, the model generates these spans simultaneously using\ndiffusion. This approach expands the speed-quality Pareto frontier and provides\na practical path to faster, high-quality text generation. On AlpacaEval, a\nsuite of 805 instruction-following prompts, planned diffusion achieves\nPareto-optimal trade-off between quality and latency, achieving 1.27x to 1.81x\nspeedup over autoregressive generation with only 0.87\\% to 5.4\\% drop in win\nrate, respectively. Our sensitivity analysis shows that the planning mechanism\nof planned diffusion is minimal and reliable, and simple runtime knobs exist to\nprovide flexible control of the quality-latency trade-off.",
+  "hf_url": "https://huggingface.co/papers/2510.18087",
+  "arxiv_url": "https://arxiv.org/abs/2510.18087",
+  "published_at": "2025-10-20T20:27:48.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/planned-diffusion/planned-diffusion",
+  "org": null,
+  "tags": [
+    "autoregressive models",
+    "diffusion models",
+    "planned diffusion",
+    "Pareto frontier",
+    "AlpacaEval",
+    "win rate",
+    "sensitivity analysis"
+  ],
+  "authors": [
+    "Daniel Israel",
+    "Tian Jin",
+    "Ellie Cheng",
+    "Guy Van den Broeck",
+    "Aditya Grover",
+    "Suvinay Subramanian",
+    "Michael Carbin"
+  ]
+}

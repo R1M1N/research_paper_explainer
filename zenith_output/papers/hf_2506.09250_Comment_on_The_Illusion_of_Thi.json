@@ -1,0 +1,25 @@
+{
+  "id": "2506.09250",
+  "title": "Comment on The Illusion of Thinking: Understanding the Strengths and\n  Limitations of Reasoning Models via the Lens of Problem Complexity",
+  "abstract": "Shojaee et al. (2025) report that Large Reasoning Models (LRMs) exhibit\n\"accuracy collapse\" on planning puzzles beyond certain complexity thresholds.\nWe demonstrate that their findings primarily reflect experimental design\nlimitations rather than fundamental reasoning failures. Our analysis reveals\nthree critical issues: (1) Tower of Hanoi experiments systematically exceed\nmodel output token limits at reported failure points, with models explicitly\nacknowledging these constraints in their outputs; (2) The authors' automated\nevaluation framework fails to distinguish between reasoning failures and\npractical constraints, leading to misclassification of model capabilities; (3)\nMost concerningly, their River Crossing benchmarks include mathematically\nimpossible instances for N > 5 due to insufficient boat capacity, yet models\nare scored as failures for not solving these unsolvable problems. When we\ncontrol for these experimental artifacts, by requesting generating functions\ninstead of exhaustive move lists, preliminary experiments across multiple\nmodels indicate high accuracy on Tower of Hanoi instances previously reported\nas complete failures. These findings highlight the importance of careful\nexperimental design when evaluating AI reasoning capabilities.",
+  "hf_url": "https://huggingface.co/papers/2506.09250",
+  "arxiv_url": "https://arxiv.org/abs/2506.09250",
+  "published_at": "2025-06-10T21:16:53.000Z",
+  "upvotes": 27,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Reasoning Models",
+    "accuracy collapse",
+    "Tower of Hanoi",
+    "token limits",
+    "automated evaluation framework",
+    "River Crossing benchmarks",
+    "generating functions",
+    "exhaustive move lists"
+  ],
+  "authors": [
+    "C. Opus",
+    "A. Lawsen"
+  ]
+}

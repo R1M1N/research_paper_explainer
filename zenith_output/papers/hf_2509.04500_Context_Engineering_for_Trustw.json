@@ -1,0 +1,32 @@
+{
+  "id": "2509.04500",
+  "title": "Context Engineering for Trustworthiness: Rescorla Wagner Steering Under\n  Mixed and Inappropriate Contexts",
+  "abstract": "Incorporating external context can significantly enhance the response quality\nof Large Language Models (LLMs). However, real-world contexts often mix\nrelevant information with disproportionate inappropriate content, posing\nreliability risks. How do LLMs process and prioritize mixed context? To study\nthis, we introduce the Poisoned Context Testbed, pairing queries with\nreal-world contexts containing relevant and inappropriate content. Inspired by\nassociative learning in animals, we adapt the Rescorla-Wagner (RW) model from\nneuroscience to quantify how competing contextual signals influence LLM\noutputs. Our adapted model reveals a consistent behavioral pattern: LLMs\nexhibit a strong tendency to incorporate information that is less prevalent in\nthe context. This susceptibility is harmful in real-world settings, where small\namounts of inappropriate content can substantially degrade response quality.\nEmpirical evaluations on our testbed further confirm this vulnerability. To\ntackle this, we introduce RW-Steering, a two-stage finetuning-based approach\nthat enables the model to internally identify and ignore inappropriate signals.\nUnlike prior methods that rely on extensive supervision across diverse context\nmixtures, RW-Steering generalizes robustly across varying proportions of\ninappropriate content. Experiments show that our best fine-tuned model improves\nresponse quality by 39.8% and reverses the undesirable behavior curve,\nestablishing RW-Steering as a robust, generalizable context engineering\nsolution for improving LLM safety in real-world use.",
+  "hf_url": "https://huggingface.co/papers/2509.04500",
+  "arxiv_url": "https://arxiv.org/abs/2509.04500",
+  "published_at": "2025-09-02T00:40:34.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/Oppugno-Rushi/RW-Steering",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "Poisoned Context Testbed",
+    "Rescorla-Wagner model",
+    "associative learning",
+    "RW-Steering",
+    "fine-tuning",
+    "context engineering",
+    "LLM safety"
+  ],
+  "authors": [
+    "Rushi Wang",
+    "Jiateng Liu",
+    "Cheng Qian",
+    "Yifan Shen",
+    "Yanzhou Pan",
+    "Zhaozhuo Xu",
+    "Ahmed Abbasi",
+    "Heng Ji",
+    "Denghui Zhang"
+  ]
+}

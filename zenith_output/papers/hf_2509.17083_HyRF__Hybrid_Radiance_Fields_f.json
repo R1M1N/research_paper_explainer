@@ -1,0 +1,27 @@
+{
+  "id": "2509.17083",
+  "title": "HyRF: Hybrid Radiance Fields for Memory-efficient and High-quality Novel\n  View Synthesis",
+  "abstract": "Recently, 3D Gaussian Splatting (3DGS) has emerged as a powerful alternative\nto NeRF-based approaches, enabling real-time, high-quality novel view synthesis\nthrough explicit, optimizable 3D Gaussians. However, 3DGS suffers from\nsignificant memory overhead due to its reliance on per-Gaussian parameters to\nmodel view-dependent effects and anisotropic shapes. While recent works propose\ncompressing 3DGS with neural fields, these methods struggle to capture\nhigh-frequency spatial variations in Gaussian properties, leading to degraded\nreconstruction of fine details. We present Hybrid Radiance Fields (HyRF), a\nnovel scene representation that combines the strengths of explicit Gaussians\nand neural fields. HyRF decomposes the scene into (1) a compact set of explicit\nGaussians storing only critical high-frequency parameters and (2) grid-based\nneural fields that predict remaining properties. To enhance representational\ncapacity, we introduce a decoupled neural field architecture, separately\nmodeling geometry (scale, opacity, rotation) and view-dependent color.\nAdditionally, we propose a hybrid rendering scheme that composites Gaussian\nsplatting with a neural field-predicted background, addressing limitations in\ndistant scene representation. Experiments demonstrate that HyRF achieves\nstate-of-the-art rendering quality while reducing model size by over 20 times\ncompared to 3DGS and maintaining real-time performance. Our project page is\navailable at https://wzpscott.github.io/hyrf/.",
+  "hf_url": "https://huggingface.co/papers/2509.17083",
+  "arxiv_url": "https://arxiv.org/abs/2509.17083",
+  "published_at": "2025-09-21T13:59:26.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/wzpscott/hybrid-radiance-fields",
+  "org": null,
+  "tags": [
+    "3D Gaussian Splatting",
+    "NeRF",
+    "explicit Gaussians",
+    "neural fields",
+    "high-frequency parameters",
+    "grid-based neural fields",
+    "decoupled neural field architecture",
+    "hybrid rendering scheme",
+    "Gaussian splatting",
+    "neural field-predicted background"
+  ],
+  "authors": [
+    "Zipeng Wang",
+    "Dan Xu"
+  ]
+}

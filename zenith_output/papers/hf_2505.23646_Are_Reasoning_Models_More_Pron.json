@@ -1,0 +1,38 @@
+{
+  "id": "2505.23646",
+  "title": "Are Reasoning Models More Prone to Hallucination?",
+  "abstract": "Recently evolved large reasoning models (LRMs) show powerful performance in\nsolving complex tasks with long chain-of-thought (CoT) reasoning capability. As\nthese LRMs are mostly developed by post-training on formal reasoning tasks,\nwhether they generalize the reasoning capability to help reduce hallucination\nin fact-seeking tasks remains unclear and debated. For instance, DeepSeek-R1\nreports increased performance on SimpleQA, a fact-seeking benchmark, while\nOpenAI-o3 observes even severer hallucination. This discrepancy naturally\nraises the following research question: Are reasoning models more prone to\nhallucination? This paper addresses the question from three perspectives. (1)\nWe first conduct a holistic evaluation for the hallucination in LRMs. Our\nanalysis reveals that LRMs undergo a full post-training pipeline with cold\nstart supervised fine-tuning (SFT) and verifiable reward RL generally alleviate\ntheir hallucination. In contrast, both distillation alone and RL training\nwithout cold start fine-tuning introduce more nuanced hallucinations. (2) To\nexplore why different post-training pipelines alters the impact on\nhallucination in LRMs, we conduct behavior analysis. We characterize two\ncritical cognitive behaviors that directly affect the factuality of a LRM: Flaw\nRepetition, where the surface-level reasoning attempts repeatedly follow the\nsame underlying flawed logic, and Think-Answer Mismatch, where the final answer\nfails to faithfully match the previous CoT process. (3) Further, we investigate\nthe mechanism behind the hallucination of LRMs from the perspective of model\nuncertainty. We find that increased hallucination of LRMs is usually associated\nwith the misalignment between model uncertainty and factual accuracy. Our work\nprovides an initial understanding of the hallucination in LRMs.",
+  "hf_url": "https://huggingface.co/papers/2505.23646",
+  "arxiv_url": "https://arxiv.org/abs/2505.23646",
+  "published_at": "2025-05-29T16:53:41.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/THU-KEG/LRM-FactEval",
+  "org": null,
+  "tags": [
+    "large reasoning models",
+    "chain-of-thought",
+    "post-training",
+    "formal reasoning tasks",
+    "fact-seeking tasks",
+    "DeepSeek-R1",
+    "OpenAI-o3",
+    "hallucination",
+    "cold start supervised fine-tuning",
+    "verifiable reward RL",
+    "distillation",
+    "Flaw Repetition",
+    "Think-Answer Mismatch",
+    "model uncertainty",
+    "factual accuracy"
+  ],
+  "authors": [
+    "Zijun Yao",
+    "Yantao Liu",
+    "Yanxu Chen",
+    "Jianhui Chen",
+    "Junfeng Fang",
+    "Lei Hou",
+    "Juanzi Li",
+    "Tat-Seng Chua"
+  ]
+}

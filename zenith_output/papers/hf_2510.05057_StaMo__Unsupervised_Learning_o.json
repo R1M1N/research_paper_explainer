@@ -1,0 +1,33 @@
+{
+  "id": "2510.05057",
+  "title": "StaMo: Unsupervised Learning of Generalizable Robot Motion from Compact\n  State Representation",
+  "abstract": "A fundamental challenge in embodied intelligence is developing expressive and\ncompact state representations for efficient world modeling and decision making.\nHowever, existing methods often fail to achieve this balance, yielding\nrepresentations that are either overly redundant or lacking in task-critical\ninformation. We propose an unsupervised approach that learns a highly\ncompressed two-token state representation using a lightweight encoder and a\npre-trained Diffusion Transformer (DiT) decoder, capitalizing on its strong\ngenerative prior. Our representation is efficient, interpretable, and\nintegrates seamlessly into existing VLA-based models, improving performance by\n14.3% on LIBERO and 30% in real-world task success with minimal inference\noverhead. More importantly, we find that the difference between these tokens,\nobtained via latent interpolation, naturally serves as a highly effective\nlatent action, which can be further decoded into executable robot actions. This\nemergent capability reveals that our representation captures structured\ndynamics without explicit supervision. We name our method StaMo for its ability\nto learn generalizable robotic Motion from compact State representation, which\nis encoded from static images, challenging the prevalent dependence to learning\nlatent action on complex architectures and video data. The resulting latent\nactions also enhance policy co-training, outperforming prior methods by 10.4%\nwith improved interpretability. Moreover, our approach scales effectively\nacross diverse data sources, including real-world robot data, simulation, and\nhuman egocentric video.",
+  "hf_url": "https://huggingface.co/papers/2510.05057",
+  "arxiv_url": "https://arxiv.org/abs/2510.05057",
+  "published_at": "2025-10-06T17:37:24.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/aim-uofa/StaMo",
+  "org": "ZhejiangUniversity",
+  "tags": [
+    "Diffusion Transformer",
+    "DiT",
+    "VLA-based models",
+    "LIBERO",
+    "latent interpolation",
+    "latent action",
+    "StaMo",
+    "policy co-training",
+    "human egocentric video"
+  ],
+  "authors": [
+    "Mingyu Liu",
+    "Jiuhe Shu",
+    "Hui Chen",
+    "Zeju Li",
+    "Canyu Zhao",
+    "Jiange Yang",
+    "Shenyuan Gao",
+    "Hao Chen",
+    "Chunhua Shen"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2504.03536",
+  "title": "HumanDreamer-X: Photorealistic Single-image Human Avatars Reconstruction\n  via Gaussian Restoration",
+  "abstract": "Single-image human reconstruction is vital for digital human modeling\napplications but remains an extremely challenging task. Current approaches rely\non generative models to synthesize multi-view images for subsequent 3D\nreconstruction and animation. However, directly generating multiple views from\na single human image suffers from geometric inconsistencies, resulting in\nissues like fragmented or blurred limbs in the reconstructed models. To tackle\nthese limitations, we introduce HumanDreamer-X, a novel framework that\nintegrates multi-view human generation and reconstruction into a unified\npipeline, which significantly enhances the geometric consistency and visual\nfidelity of the reconstructed 3D models. In this framework, 3D Gaussian\nSplatting serves as an explicit 3D representation to provide initial geometry\nand appearance priority. Building upon this foundation, HumanFixer is\ntrained to restore 3DGS renderings, which guarantee photorealistic results.\nFurthermore, we delve into the inherent challenges associated with attention\nmechanisms in multi-view human generation, and propose an attention modulation\nstrategy that effectively enhances geometric details identity consistency\nacross multi-view. Experimental results demonstrate that our approach markedly\nimproves generation and reconstruction PSNR quality metrics by 16.45% and\n12.65%, respectively, achieving a PSNR of up to 25.62 dB, while also showing\ngeneralization capabilities on in-the-wild data and applicability to various\nhuman reconstruction backbone models.",
+  "hf_url": "https://huggingface.co/papers/2504.03536",
+  "arxiv_url": "https://arxiv.org/abs/2504.03536",
+  "published_at": "2025-04-04T15:35:14.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/GigaAI-research/HumanDreamer-X",
+  "org": null,
+  "tags": [
+    "HumanDreamer-X",
+    "HumanFixer",
+    "3D Gaussian Splatting",
+    "multi-view human generation",
+    "attention modulation",
+    "photorealistic results",
+    "PSNR quality metrics"
+  ],
+  "authors": [
+    "Boyuan Wang",
+    "Runqi Ouyang",
+    "Xiaofeng Wang",
+    "Zheng Zhu",
+    "Guosheng Zhao",
+    "Chaojun Ni",
+    "Guan Huang",
+    "Lihong Liu",
+    "Xingang Wang"
+  ]
+}

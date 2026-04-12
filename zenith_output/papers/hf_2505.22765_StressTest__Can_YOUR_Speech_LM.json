@@ -1,0 +1,25 @@
+{
+  "id": "2505.22765",
+  "title": "StressTest: Can YOUR Speech LM Handle the Stress?",
+  "abstract": "Sentence stress refers to emphasis, placed on specific words within a spoken\nutterance to highlight or contrast an idea, or to introduce new information. It\nis often used to imply an underlying intention that is not explicitly stated.\nRecent advances in speech-aware language models (SLMs) have enabled direct\nprocessing of audio, allowing models to bypass transcription and access the\nfull richness of the speech signal and perform audio reasoning tasks such as\nspoken question answering. Despite the crucial role of sentence stress in\nshaping meaning and speaker intent, it remains largely overlooked in evaluation\nand development of such models. In this work, we address this gap by\nintroducing StressTest, a benchmark specifically designed to evaluate a model's\nability to distinguish between interpretations of spoken sentences based on the\nstress pattern. We assess the performance of several leading SLMs and find\nthat, despite their overall capabilities, they perform poorly on such tasks. To\novercome this limitation, we propose a novel synthetic data generation\npipeline, and create Stress17k, a training set that simulates change of meaning\nimplied by stress variation. Then, we empirically show that optimizing models\nwith this synthetic dataset aligns well with real-world recordings and enables\neffective finetuning of SLMs. Results suggest, that our finetuned model,\nStresSLM, significantly outperforms existing models on both sentence stress\nreasoning and detection tasks. Code, models, data, and audio samples -\npages.cs.huji.ac.il/adiyoss-lab/stresstest.",
+  "hf_url": "https://huggingface.co/papers/2505.22765",
+  "arxiv_url": "https://arxiv.org/abs/2505.22765",
+  "published_at": "2025-05-28T18:32:56.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/slp-rl/StressTest",
+  "org": null,
+  "tags": [
+    "speech-aware language models",
+    "spoken question answering",
+    "sentence stress",
+    "benchmark",
+    "synthetic data generation pipeline",
+    "audio reasoning",
+    "sentence stress reasoning and detection tasks"
+  ],
+  "authors": [
+    "Iddo Yosha",
+    "Gallil Maimon",
+    "Yossi Adi"
+  ]
+}

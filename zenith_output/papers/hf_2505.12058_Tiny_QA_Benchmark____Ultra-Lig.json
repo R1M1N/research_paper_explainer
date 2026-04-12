@@ -1,0 +1,34 @@
+{
+  "id": "2505.12058",
+  "title": "Tiny QA Benchmark++: Ultra-Lightweight, Synthetic Multilingual Dataset\n  Generation & Smoke-Tests for Continuous LLM Evaluation",
+  "abstract": "Tiny QA Benchmark++ (TQB++) presents an ultra-lightweight, multilingual\nsmoke-test suite designed to give large-language-model (LLM) pipelines a\nunit-test style safety net dataset that runs in seconds with minimal cost. Born\nout of the tight feedback-loop demands building the Comet Opik\nprompt-optimization SDK, where waiting on heavyweight benchmarks breaks\ndeveloper flow. TQB++ couples a 52-item English gold set (less than 20 kB) with\na tiny synthetic-data generator pypi package built on provider-agnostic\nLiteLLM. The generator lets practitioners mint their own tiny packs in any\nlanguage, domain, or difficulty, while ten ready-made packs already cover\nArabic, Chinese, French, German, Japanese, Korean, Portuguese, Russian,\nSpanish, and Turkish. Every dataset ships with Croissant metadata and\nplug-and-play files for OpenAI-Evals, LangChain, and standard CI tools, so\nteams can drop deterministic micro-benchmarks directly into pull-request gates,\nprompt-engineering loops, and production dashboards without touching GPU\nbudgets. A complete TQB++ run adds only a few seconds to pipeline latency yet\nreliably flags prompt-template errors, tokenizer drift, and fine-tuning\nside-effects long before full-scale suites like MMLU or BIG-Bench would finish\nconfiguring. The entire framework is released to accelerate continuous,\nresource-efficient quality assurance across the generative-AI ecosystem.",
+  "hf_url": "https://huggingface.co/papers/2505.12058",
+  "arxiv_url": "https://arxiv.org/abs/2505.12058",
+  "published_at": "2025-05-17T15:40:03.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/vincentkoc/tinyqa_benchmark_pp",
+  "org": null,
+  "tags": [
+    "LLM",
+    "smoke-test suite",
+    "unit-test style",
+    "safety net dataset",
+    "Comet Opik",
+    "prompt-optimization SDK",
+    "synthetic-data generator",
+    "LiteLLM",
+    "Croissant metadata",
+    "OpenAI-Evals",
+    "LangChain",
+    "CI tools",
+    "prompt-template errors",
+    "tokenizer drift",
+    "fine-tuning side-effects",
+    "MMLU",
+    "BIG-Bench",
+    "generative-AI ecosystem"
+  ],
+  "authors": [
+    "Vincent Koc"
+  ]
+}

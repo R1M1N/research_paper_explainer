@@ -1,0 +1,35 @@
+{
+  "id": "2505.09926",
+  "title": "AdaptCLIP: Adapting CLIP for Universal Visual Anomaly Detection",
+  "abstract": "Universal visual anomaly detection aims to identify anomalies from novel or\nunseen vision domains without additional fine-tuning, which is critical in open\nscenarios. Recent studies have demonstrated that pre-trained vision-language\nmodels like CLIP exhibit strong generalization with just zero or a few normal\nimages. However, existing methods struggle with designing prompt templates,\ncomplex token interactions, or requiring additional fine-tuning, resulting in\nlimited flexibility. In this work, we present a simple yet effective method\ncalled AdaptCLIP based on two key insights. First, adaptive visual and textual\nrepresentations should be learned alternately rather than jointly. Second,\ncomparative learning between query and normal image prompt should incorporate\nboth contextual and aligned residual features, rather than relying solely on\nresidual features. AdaptCLIP treats CLIP models as a foundational service,\nadding only three simple adapters, visual adapter, textual adapter, and\nprompt-query adapter, at its input or output ends. AdaptCLIP supports\nzero-/few-shot generalization across domains and possesses a training-free\nmanner on target domains once trained on a base dataset. AdaptCLIP achieves\nstate-of-the-art performance on 12 anomaly detection benchmarks from industrial\nand medical domains, significantly outperforming existing competitive methods.\nWe will make the code and model of AdaptCLIP available at\nhttps://github.com/gaobb/AdaptCLIP.",
+  "hf_url": "https://huggingface.co/papers/2505.09926",
+  "arxiv_url": "https://arxiv.org/abs/2505.09926",
+  "published_at": "2025-05-15T03:24:28.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/gaobb/AdaptCLIP",
+  "org": null,
+  "tags": [
+    "pre-trained vision-language models",
+    "CLIP",
+    "adaptive visual representations",
+    "adaptive textual representations",
+    "comparative learning",
+    "contextual features",
+    "aligned residual features",
+    "visual adapter",
+    "textual adapter",
+    "prompt-query adapter"
+  ],
+  "authors": [
+    "Bin-Bin Gao",
+    "Yue Zhu",
+    "Jiangtao Yan",
+    "Yuezhi Cai",
+    "Weixi Zhang",
+    "Meng Wang",
+    "Jun Liu",
+    "Yong Liu",
+    "Lei Wang",
+    "Chengjie Wang"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2511.06194",
+  "title": "NURBGen: High-Fidelity Text-to-CAD Generation through LLM-Driven NURBS\n  Modeling",
+  "abstract": "Generating editable 3D CAD models from natural language remains challenging,\nas existing text-to-CAD systems either produce meshes or rely on scarce\ndesign-history data. We present NURBGen, the first framework to generate\nhigh-fidelity 3D CAD models directly from text using Non-Uniform Rational\nB-Splines (NURBS). To achieve this, we fine-tune a large language model (LLM)\nto translate free-form texts into JSON representations containing NURBS surface\nparameters (i.e, control points, knot vectors, degrees, and rational\nweights) which can be directly converted into BRep format using Python. We\nfurther propose a hybrid representation that combines untrimmed NURBS with\nanalytic primitives to handle trimmed surfaces and degenerate regions more\nrobustly, while reducing token complexity. Additionally, we introduce partABC,\na curated subset of the ABC dataset consisting of individual CAD components,\nannotated with detailed captions using an automated annotation pipeline.\nNURBGen demonstrates strong performance on diverse prompts, surpassing prior\nmethods in geometric fidelity and dimensional accuracy, as confirmed by expert\nevaluations. Code and dataset will be released publicly.",
+  "hf_url": "https://huggingface.co/papers/2511.06194",
+  "arxiv_url": "https://arxiv.org/abs/2511.06194",
+  "published_at": "2025-11-09T02:45:12.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/SadilKhan/NURBGen",
+  "org": "dfki-av",
+  "tags": [
+    "Non-Uniform Rational B-Splines",
+    "NURBS",
+    "large language model",
+    "LLM",
+    "JSON representations",
+    "BRep format",
+    "hybrid representation",
+    "analytic primitives",
+    "trimmed surfaces",
+    "degenerate regions",
+    "partABC",
+    "ABC dataset",
+    "automated annotation pipeline"
+  ],
+  "authors": [
+    "Muhammad Usama",
+    "Mohammad Sadil Khan",
+    "Didier Stricker",
+    "Muhammad Zeshan Afzal"
+  ]
+}

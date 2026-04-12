@@ -1,0 +1,39 @@
+{
+  "id": "2505.07291",
+  "title": "INTELLECT-2: A Reasoning Model Trained Through Globally Decentralized\n  Reinforcement Learning",
+  "abstract": "We introduce INTELLECT-2, the first globally distributed reinforcement\nlearning (RL) training run of a 32 billion parameter language model. Unlike\ntraditional centralized training efforts, INTELLECT-2 trains a reasoning model\nusing fully asynchronous RL across a dynamic, heterogeneous swarm of\npermissionless compute contributors.\n  To enable a training run with this unique infrastructure, we built various\ncomponents from scratch: we introduce PRIME-RL, our training framework\npurpose-built for distributed asynchronous reinforcement learning, based on top\nof novel components such as TOPLOC, which verifies rollouts from untrusted\ninference workers, and SHARDCAST, which efficiently broadcasts policy weights\nfrom training nodes to inference workers.\n  Beyond infrastructure components, we propose modifications to the standard\nGRPO training recipe and data filtering techniques that were crucial to achieve\ntraining stability and ensure that our model successfully learned its training\nobjective, thus improving upon QwQ-32B, the state of the art reasoning model in\nthe 32B parameter range.\n  We open-source INTELLECT-2 along with all of our code and data, hoping to\nencourage and enable more open research in the field of decentralized training.",
+  "hf_url": "https://huggingface.co/papers/2505.07291",
+  "arxiv_url": "https://arxiv.org/abs/2505.07291",
+  "published_at": "2025-05-12T07:24:33.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/PrimeIntellect-ai/prime-rl",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "language model",
+    "distributed training",
+    "asynchronous reinforcement learning",
+    "PRIME-RL",
+    "TOPLOC",
+    "SHARDCAST",
+    "GRPO training",
+    "QwQ-32B",
+    "decentralized training"
+  ],
+  "authors": [
+    "Prime Intellect Team",
+    "Sami Jaghouar",
+    "Justus Mattern",
+    "Jack Min Ong",
+    "Jannik Straube",
+    "Manveer Basra",
+    "Aaron Pazdera",
+    "Kushal Thaman",
+    "Matthew Di Ferrante",
+    "Felix Gabriel",
+    "Fares Obeid",
+    "Kemal Erdem",
+    "Michael Keiblinger",
+    "Johannes Hagemann"
+  ]
+}

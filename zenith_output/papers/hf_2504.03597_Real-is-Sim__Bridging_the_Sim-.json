@@ -1,0 +1,32 @@
+{
+  "id": "2504.03597",
+  "title": "Real-is-Sim: Bridging the Sim-to-Real Gap with a Dynamic Digital Twin\n  for Real-World Robot Policy Evaluation",
+  "abstract": "Recent advancements in behavior cloning have enabled robots to perform\ncomplex manipulation tasks. However, accurately assessing training performance\nremains challenging, particularly for real-world applications, as behavior\ncloning losses often correlate poorly with actual task success. Consequently,\nresearchers resort to success rate metrics derived from costly and\ntime-consuming real-world evaluations, making the identification of optimal\npolicies and detection of overfitting or underfitting impractical. To address\nthese issues, we propose real-is-sim, a novel behavior cloning framework that\nincorporates a dynamic digital twin (based on Embodied Gaussians) throughout\nthe entire policy development pipeline: data collection, training, and\ndeployment. By continuously aligning the simulated world with the physical\nworld, demonstrations can be collected in the real world with states extracted\nfrom the simulator. The simulator enables flexible state representations by\nrendering image inputs from any viewpoint or extracting low-level state\ninformation from objects embodied within the scene. During training, policies\ncan be directly evaluated within the simulator in an offline and highly\nparallelizable manner. Finally, during deployment, policies are run within the\nsimulator where the real robot directly tracks the simulated robot's joints,\neffectively decoupling policy execution from real hardware and mitigating\ntraditional domain-transfer challenges. We validate real-is-sim on the PushT\nmanipulation task, demonstrating strong correlation between success rates\nobtained in the simulator and real-world evaluations. Videos of our system can\nbe found at https://realissim.rai-inst.com.",
+  "hf_url": "https://huggingface.co/papers/2504.03597",
+  "arxiv_url": "https://arxiv.org/abs/2504.03597",
+  "published_at": "2025-04-04T17:05:56.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "behavior cloning",
+    "dynamic digital twin",
+    "Embodied Gaussians",
+    "policy development pipeline",
+    "data collection",
+    "offline evaluation",
+    "parallelizable manner",
+    "policy execution",
+    "domain-transfer challenges",
+    "PushT manipulation task"
+  ],
+  "authors": [
+    "Jad Abou-Chakra",
+    "Lingfeng Sun",
+    "Krishan Rana",
+    "Brandon May",
+    "Karl Schmeckpeper",
+    "Maria Vittoria Minniti",
+    "Laura Herlant"
+  ]
+}

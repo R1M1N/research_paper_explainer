@@ -1,0 +1,29 @@
+{
+  "id": "2503.20286",
+  "title": "Bridging Evolutionary Multiobjective Optimization and GPU Acceleration\n  via Tensorization",
+  "abstract": "Evolutionary multiobjective optimization (EMO) has made significant strides\nover the past two decades. However, as problem scales and complexities\nincrease, traditional EMO algorithms face substantial performance limitations\ndue to insufficient parallelism and scalability. While most work has focused on\nalgorithm design to address these challenges, little attention has been given\nto hardware acceleration, thereby leaving a clear gap between EMO algorithms\nand advanced computing devices, such as GPUs. To bridge the gap, we propose to\nparallelize EMO algorithms on GPUs via the tensorization methodology. By\nemploying tensorization, the data structures and operations of EMO algorithms\nare transformed into concise tensor representations, which seamlessly enables\nautomatic utilization of GPU computing. We demonstrate the effectiveness of our\napproach by applying it to three representative EMO algorithms: NSGA-III,\nMOEA/D, and HypE. To comprehensively assess our methodology, we introduce a\nmultiobjective robot control benchmark using a GPU-accelerated physics engine.\nOur experiments show that the tensorized EMO algorithms achieve speedups of up\nto 1113x compared to their CPU-based counterparts, while maintaining solution\nquality and effectively scaling population sizes to hundreds of thousands.\nFurthermore, the tensorized EMO algorithms efficiently tackle complex\nmultiobjective robot control tasks, producing high-quality solutions with\ndiverse behaviors. Source codes are available at\nhttps://github.com/EMI-Group/evomo.",
+  "hf_url": "https://huggingface.co/papers/2503.20286",
+  "arxiv_url": "https://arxiv.org/abs/2503.20286",
+  "published_at": "2025-03-26T07:30:23.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/EMI-Group/evomo",
+  "org": null,
+  "tags": [
+    "evolutionary multiobjective optimization",
+    "EMO",
+    "tensorization",
+    "GPUs",
+    "NSGA-III",
+    "MOEA/D",
+    "HypE",
+    "multiobjective robot control",
+    "population sizes"
+  ],
+  "authors": [
+    "Zhenyu Liang",
+    "Hao Li",
+    "Naiwei Yu",
+    "Kebin Sun",
+    "Ran Cheng"
+  ]
+}

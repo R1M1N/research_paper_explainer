@@ -1,0 +1,35 @@
+{
+  "id": "2505.23761",
+  "title": "Differential Information: An Information-Theoretic Perspective on\n  Preference Optimization",
+  "abstract": "Direct Preference Optimization (DPO) has become a standard technique for\naligning language models with human preferences in a supervised manner. Despite\nits empirical success, the theoretical justification behind its log-ratio\nreward parameterization remains incomplete. In this work, we address this gap\nby utilizing the Differential Information Distribution (DID): a distribution\nover token sequences that captures the information gained during policy\nupdates. First, we show that when preference labels encode the differential\ninformation required to transform a reference policy into a target policy, the\nlog-ratio reward in DPO emerges as the uniquely optimal form for learning the\ntarget policy via preference optimization. This result naturally yields a\nclosed-form expression for the optimal sampling distribution over rejected\nresponses. Second, we find that the condition for preferences to encode\ndifferential information is fundamentally linked to an implicit assumption\nregarding log-margin ordered policies-an inductive bias widely used in\npreference optimization yet previously unrecognized. Finally, by analyzing the\nentropy of the DID, we characterize how learning low-entropy differential\ninformation reinforces the policy distribution, while high-entropy differential\ninformation induces a smoothing effect, which explains the log-likelihood\ndisplacement phenomenon. We validate our theoretical findings in synthetic\nexperiments and extend them to real-world instruction-following datasets. Our\nresults suggest that learning high-entropy differential information is crucial\nfor general instruction-following, while learning low-entropy differential\ninformation benefits knowledge-intensive question answering. Overall, our work\npresents a unifying perspective on the DPO objective, the structure of\npreference data, and resulting policy behaviors through the lens of\ndifferential information.",
+  "hf_url": "https://huggingface.co/papers/2505.23761",
+  "arxiv_url": "https://arxiv.org/abs/2505.23761",
+  "published_at": "2025-05-29T17:59:50.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Direct Preference Optimization",
+    "DPO",
+    "log-ratio reward parameterization",
+    "Differential Information Distribution",
+    "DID",
+    "token sequences",
+    "policy updates",
+    "preference labels",
+    "target policy",
+    "preference optimization",
+    "log-margin ordered policies",
+    "entropy",
+    "differential information entropy",
+    "log-likelihood displacement",
+    "instruction-following datasets",
+    "knowledge-intensive question answering"
+  ],
+  "authors": [
+    "Yunjae Won",
+    "Hyunji Lee",
+    "Hyeonbin Hwang",
+    "Minjoon Seo"
+  ]
+}

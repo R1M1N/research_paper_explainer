@@ -1,0 +1,27 @@
+{
+  "id": "2502.20378",
+  "title": "Efficient Gaussian Splatting for Monocular Dynamic Scene Rendering via\n  Sparse Time-Variant Attribute Modeling",
+  "abstract": "Rendering dynamic scenes from monocular videos is a crucial yet challenging\ntask. The recent deformable Gaussian Splatting has emerged as a robust solution\nto represent real-world dynamic scenes. However, it often leads to heavily\nredundant Gaussians, attempting to fit every training view at various time\nsteps, leading to slower rendering speeds. Additionally, the attributes of\nGaussians in static areas are time-invariant, making it unnecessary to model\nevery Gaussian, which can cause jittering in static regions. In practice, the\nprimary bottleneck in rendering speed for dynamic scenes is the number of\nGaussians. In response, we introduce Efficient Dynamic Gaussian Splatting\n(EDGS), which represents dynamic scenes via sparse time-variant attribute\nmodeling. Our approach formulates dynamic scenes using a sparse anchor-grid\nrepresentation, with the motion flow of dense Gaussians calculated via a\nclassical kernel representation. Furthermore, we propose an unsupervised\nstrategy to efficiently filter out anchors corresponding to static areas. Only\nanchors associated with deformable objects are input into MLPs to query\ntime-variant attributes. Experiments on two real-world datasets demonstrate\nthat our EDGS significantly improves the rendering speed with superior\nrendering quality compared to previous state-of-the-art methods.",
+  "hf_url": "https://huggingface.co/papers/2502.20378",
+  "arxiv_url": "https://arxiv.org/abs/2502.20378",
+  "published_at": "2025-02-27T18:53:06.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "deformable Gaussian Splatting",
+    "Gaussians",
+    "rendering speed",
+    "sparse anchor-grid representation",
+    "motion flow",
+    "classical kernel representation",
+    "unsupervised strategy",
+    "MLPs",
+    "time-variant attributes"
+  ],
+  "authors": [
+    "Hanyang Kong",
+    "Xingyi Yang",
+    "Xinchao Wang"
+  ]
+}

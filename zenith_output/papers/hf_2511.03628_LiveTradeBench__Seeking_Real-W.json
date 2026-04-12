@@ -1,0 +1,35 @@
+{
+  "id": "2511.03628",
+  "title": "LiveTradeBench: Seeking Real-World Alpha with Large Language Models",
+  "abstract": "Large language models (LLMs) achieve strong performance across\nbenchmarks--from knowledge quizzes and math reasoning to web-agent tasks--but\nthese tests occur in static settings, lacking real dynamics and uncertainty.\nConsequently, they evaluate isolated reasoning or problem-solving rather than\ndecision-making under uncertainty. To address this, we introduce\nLiveTradeBench, a live trading environment for evaluating LLM agents in\nrealistic and evolving markets. LiveTradeBench follows three design principles:\n(i) Live data streaming of market prices and news, eliminating dependence on\noffline backtesting and preventing information leakage while capturing\nreal-time uncertainty; (ii) a portfolio-management abstraction that extends\ncontrol from single-asset actions to multi-asset allocation, integrating risk\nmanagement and cross-asset reasoning; and (iii) multi-market evaluation across\nstructurally distinct environments--U.S. stocks and Polymarket prediction\nmarkets--differing in volatility, liquidity, and information flow. At each\nstep, an agent observes prices, news, and its portfolio, then outputs\npercentage allocations that balance risk and return. Using LiveTradeBench, we\nrun 50-day live evaluations of 21 LLMs across families. Results show that (1)\nhigh LMArena scores do not imply superior trading outcomes; (2) models display\ndistinct portfolio styles reflecting risk appetite and reasoning dynamics; and\n(3) some LLMs effectively leverage live signals to adapt decisions. These\nfindings expose a gap between static evaluation and real-world competence,\nmotivating benchmarks that test sequential decision making and consistency\nunder live uncertainty.",
+  "hf_url": "https://huggingface.co/papers/2511.03628",
+  "arxiv_url": "https://arxiv.org/abs/2511.03628",
+  "published_at": "2025-11-05T16:47:26.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/ulab-uiuc/live-trade-bench",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "live trading environment",
+    "market prices",
+    "news",
+    "portfolio management",
+    "multi-asset allocation",
+    "risk management",
+    "cross-asset reasoning",
+    "multi-market evaluation",
+    "U.S. stocks",
+    "Polymarket prediction markets",
+    "volatility",
+    "liquidity",
+    "information flow",
+    "sequential decision making",
+    "consistency under live uncertainty"
+  ],
+  "authors": [
+    "Haofei Yu",
+    "Fenghai Li",
+    "Jiaxuan You"
+  ]
+}

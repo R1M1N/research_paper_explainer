@@ -1,0 +1,34 @@
+{
+  "id": "2504.17040",
+  "title": "DyMU: Dynamic Merging and Virtual Unmerging for Efficient VLMs",
+  "abstract": "We present DyMU, an efficient, training-free framework that dynamically\nreduces the computational burden of vision-language models (VLMs) while\nmaintaining high task performance. Our approach comprises two key components.\nFirst, Dynamic Token Merging (DToMe) reduces the number of visual token\nembeddings by merging similar tokens based on image complexity, addressing the\ninherent inefficiency of fixed-length outputs in vision transformers. Second,\nVirtual Token Unmerging (VTU) simulates the expected token sequence for large\nlanguage models (LLMs) by efficiently reconstructing the attention dynamics of\na full sequence, thus preserving the downstream performance without additional\nfine-tuning. Unlike previous approaches, our method dynamically adapts token\ncompression to the content of the image and operates completely training-free,\nmaking it readily applicable to most state-of-the-art VLM architectures.\nExtensive experiments on image and video understanding tasks demonstrate that\nDyMU can reduce the average visual token count by 32%-85% while achieving\ncomparable performance to full-length models across diverse VLM architectures,\nincluding the recently popularized AnyRes-based visual encoders. Furthermore,\nthrough qualitative analyses, we demonstrate that DToMe effectively adapts\ntoken reduction based on image complexity and, unlike existing systems,\nprovides users more control over computational costs. Project page:\nhttps://mikewangwzhl.github.io/dymu/.",
+  "hf_url": "https://huggingface.co/papers/2504.17040",
+  "arxiv_url": "https://arxiv.org/abs/2504.17040",
+  "published_at": "2025-04-23T18:38:18.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/MikeWangWZHL/dymu",
+  "org": null,
+  "tags": [
+    "Dynamic Token Merging",
+    "DToMe",
+    "Virtual Token Unmerging",
+    "VTU",
+    "vision-language models",
+    "VLMs",
+    "vision transformers",
+    "large language models",
+    "LLMs",
+    "attention dynamics",
+    "computational burden",
+    "token compression",
+    "AnyRes-based visual encoders"
+  ],
+  "authors": [
+    "Zhenhailong Wang",
+    "Senthil Purushwalkam",
+    "Caiming Xiong",
+    "Silvio Savarese",
+    "Heng Ji",
+    "Ran Xu"
+  ]
+}

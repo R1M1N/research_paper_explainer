@@ -1,0 +1,29 @@
+{
+  "id": "2504.08791",
+  "title": "PRIMA.CPP: Speeding Up 70B-Scale LLM Inference on Low-Resource Everyday\n  Home Clusters",
+  "abstract": "Emergency of DeepSeek R1 and QwQ 32B have broken through performance barriers\nfor running frontier large language models (LLMs) on home devices. While\nconsumer hardware is getting stronger and model quantization is improving,\nexisting end-side solutions still demand GPU clusters, large RAM/VRAM, and high\nbandwidth, far beyond what a common home cluster can handle. This paper\nintroduces prima.cpp, a distributed inference system that runs 70B-scale models\non everyday home devices using a mix of CPU/GPU, low RAM/VRAM, Wi-Fi, and\ncross-platform support. It uses mmap to manage model weights and introduces\npiped-ring parallelism with prefetching to hide disk loading. By modeling\nheterogeneity in computation, communication, disk, memory (and its management\nbehavior), and OS, it optimally assigns model layers to each device's CPU and\nGPU, further reducing token latency. An elegant algorithm named Halda is\nproposed to solve this NP-hard assignment problem. We evaluate prima.cpp on a\ncommon four-node home cluster. It outperforms llama.cpp, exo, and dllama on\n30B+ models while keeping memory pressure below 6%. This brings frontier\n30B-70B models, such as Llama 3, DeepSeek R1, Qwen 2.5, and QwQ to home\nassistants, making advanced AI truly accessible to individuals. The code is\nopen source and available at https://github.com/Lizonghang/prima.cpp.",
+  "hf_url": "https://huggingface.co/papers/2504.08791",
+  "arxiv_url": "https://arxiv.org/abs/2504.08791",
+  "published_at": "2025-04-07T13:46:21.000Z",
+  "upvotes": 139,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLMs",
+    "large language models",
+    "mmap",
+    "piped-ring parallelism",
+    "prefetching",
+    "token latency",
+    "Halda",
+    "home cluster",
+    "memory pressure"
+  ],
+  "authors": [
+    "Zonghang Li",
+    "Tao Li",
+    "Wenjiao Feng",
+    "Mohsen Guizani",
+    "Hongfang Yu"
+  ]
+}

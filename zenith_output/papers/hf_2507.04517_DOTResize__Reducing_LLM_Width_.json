@@ -1,0 +1,27 @@
+{
+  "id": "2507.04517",
+  "title": "DOTResize: Reducing LLM Width via Discrete Optimal Transport-based\n  Neuron Merging",
+  "abstract": "Model compression offers a promising path to reducing the cost and\ninaccessibility of large pre-trained models, without significantly compromising\ntheir impressive performance. Large Transformer models, including large\nlanguage models (LLMs), often contain computational redundancy, which can serve\nas a target for new model compression methods. In this work, we specifically\ntarget neuron-level redundancies in model layers by combining groups of similar\nneurons into fewer neurons. We frame this width reduction as a Discrete Optimal\nTransport problem, and propose DOTResize, a novel Transformer compression\nmethod that uses optimal transport theory to transform and compress model\nweights. To ensure applicability within the Transformer architecture, we\nmotivate and incorporate entropic regularization and matrix factorization into\nthe transportation maps produced by our method. Unlike pruning-based approaches\nwhich discard neurons based on importance measures, DOTResize re-projects the\nentire neuron width, allowing the retention and redistribution of useful signal\nacross the reduced layer. Empirical results show that compared to simple or\nstate-of-the-art neuron width-pruning techniques, DOTResize can outperform\nthese methods across multiple LLM families and sizes, while achieving\nmeasurable reductions in real-world computational cost.",
+  "hf_url": "https://huggingface.co/papers/2507.04517",
+  "arxiv_url": "https://arxiv.org/abs/2507.04517",
+  "published_at": "2025-07-06T19:49:46.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Discrete Optimal Transport",
+    "DOTResize",
+    "optimal transport theory",
+    "entropic regularization",
+    "matrix factorization",
+    "neuron-level redundancies",
+    "neuron width-pruning",
+    "large language models",
+    "computational efficiency"
+  ],
+  "authors": [
+    "Neha Verma",
+    "Kenton Murray",
+    "Kevin Duh"
+  ]
+}

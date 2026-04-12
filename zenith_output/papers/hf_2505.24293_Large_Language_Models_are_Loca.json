@@ -1,0 +1,27 @@
+{
+  "id": "2505.24293",
+  "title": "Large Language Models are Locally Linear Mappings",
+  "abstract": "We demonstrate that the inference operations of several open-weight large\nlanguage models (LLMs) can be mapped to an exactly equivalent linear system for\nan input sequence without modifying the model weights or altering output\npredictions. Extending techniques from image diffusion models that exhibit\nlocal or piecewise linearity, we strategically alter the gradient computation\nwith respect to a given input sequence for a next-token prediction such that\nthe Jacobian of the model nearly exactly reproduces the forward prediction with\na linear system. We demonstrate this approach across models (Llama 3, Gemma 3,\nQwen 3, Phi 4, Mistral Ministral and OLMo 2, up to Llama 3.3 70B Q4) and show\nthrough the singular value decomposition of the detached Jacobian that these\nLLMs operate in extremely low-dimensional subspaces where many of the largest\nsingular vectors decode to concepts related to the most-likely output token.\nThis approach also allows us to examine the operation of each successive layer\n(and its attention and MLP components) as nearly-exact linear systems and\nobserve the emergence of semantic concepts. Despite their expressive power and\nglobal nonlinearity, modern LLMs can be interpreted through nearly-exact\nlocally linear decompositions that provide insights into their internal\nrepresentations and reveal interpretable semantic structures in the next-token\nprediction process.",
+  "hf_url": "https://huggingface.co/papers/2505.24293",
+  "arxiv_url": "https://arxiv.org/abs/2505.24293",
+  "published_at": "2025-05-30T07:08:33.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/jamesgolden1/llms-are-llms",
+  "org": null,
+  "tags": [
+    "large language models (LLMs)",
+    "inference operations",
+    "linear system",
+    "gradient computation",
+    "Jacobian",
+    "singular value decomposition",
+    "low-dimensional subspaces",
+    "semantic concepts",
+    "attention components",
+    "MLP components",
+    "locally linear decompositions"
+  ],
+  "authors": [
+    "James R. Golden"
+  ]
+}

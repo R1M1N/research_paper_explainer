@@ -1,0 +1,33 @@
+{
+  "id": "2503.08686",
+  "title": "OmniMamba: Efficient and Unified Multimodal Understanding and Generation\n  via State Space Models",
+  "abstract": "Recent advancements in unified multimodal understanding and visual generation\n(or multimodal generation) models have been hindered by their quadratic\ncomputational complexity and dependence on large-scale training data. We\npresent OmniMamba, the first linear-architecture-based multimodal generation\nmodel that generates both text and images through a unified next-token\nprediction paradigm. The model fully leverages Mamba-2's high computational and\nmemory efficiency, extending its capabilities from text generation to\nmultimodal generation. To address the data inefficiency of existing unified\nmodels, we propose two key innovations: (1) decoupled vocabularies to guide\nmodality-specific generation, and (2) task-specific LoRA for\nparameter-efficient adaptation. Furthermore, we introduce a decoupled two-stage\ntraining strategy to mitigate data imbalance between two tasks. Equipped with\nthese techniques, OmniMamba achieves competitive performance with JanusFlow\nwhile surpassing Show-o across benchmarks, despite being trained on merely 2M\nimage-text pairs, which is 1,000 times fewer than Show-o. Notably, OmniMamba\nstands out with outstanding inference efficiency, achieving up to a 119.2 times\nspeedup and 63% GPU memory reduction for long-sequence generation compared to\nTransformer-based counterparts. Code and models are released at\nhttps://github.com/hustvl/OmniMamba",
+  "hf_url": "https://huggingface.co/papers/2503.08686",
+  "arxiv_url": "https://arxiv.org/abs/2503.08686",
+  "published_at": "2025-03-11T17:59:46.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/hustvl/omnimamba",
+  "org": null,
+  "tags": [
+    "linear-architecture-based",
+    "multimodal generation",
+    "unified next-token prediction",
+    "Mamba-2",
+    "decoupled vocabularies",
+    "task-specific LoRA",
+    "parameter-efficient adaptation",
+    "decoupled two-stage training strategy",
+    "JanusFlow",
+    "Show-o",
+    "inference efficiency",
+    "GPU memory reduction",
+    "Transformer-based counterparts"
+  ],
+  "authors": [
+    "Jialv Zou",
+    "Bencheng Liao",
+    "Qian Zhang",
+    "Wenyu Liu",
+    "Xinggang Wang"
+  ]
+}

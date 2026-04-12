@@ -1,0 +1,35 @@
+{
+  "id": "2507.03745",
+  "title": "StreamDiT: Real-Time Streaming Text-to-Video Generation",
+  "abstract": "Recently, great progress has been achieved in text-to-video (T2V) generation\nby scaling transformer-based diffusion models to billions of parameters, which\ncan generate high-quality videos. However, existing models typically produce\nonly short clips offline, restricting their use cases in interactive and\nreal-time applications. This paper addresses these challenges by proposing\nStreamDiT, a streaming video generation model. StreamDiT training is based on\nflow matching by adding a moving buffer. We design mixed training with\ndifferent partitioning schemes of buffered frames to boost both content\nconsistency and visual quality. StreamDiT modeling is based on adaLN DiT with\nvarying time embedding and window attention. To practice the proposed method,\nwe train a StreamDiT model with 4B parameters. In addition, we propose a\nmultistep distillation method tailored for StreamDiT. Sampling distillation is\nperformed in each segment of a chosen partitioning scheme. After distillation,\nthe total number of function evaluations (NFEs) is reduced to the number of\nchunks in a buffer. Finally, our distilled model reaches real-time performance\nat 16 FPS on one GPU, which can generate video streams at 512p resolution. We\nevaluate our method through both quantitative metrics and human evaluation. Our\nmodel enables real-time applications, e.g. streaming generation, interactive\ngeneration, and video-to-video. We provide video results and more examples in\nour project website: <a href=\"https://cumulo-autumn.github.io/StreamDiT/\">this\nhttps URL.</a>",
+  "hf_url": "https://huggingface.co/papers/2507.03745",
+  "arxiv_url": "https://arxiv.org/abs/2507.03745",
+  "published_at": "2025-07-04T18:00:01.000Z",
+  "upvotes": 32,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "transformer-based diffusion models",
+    "flow matching",
+    "moving buffer",
+    "mixed training",
+    "partitioning schemes",
+    "adaLN DiT",
+    "time embedding",
+    "window attention",
+    "multistep distillation",
+    "sampling distillation",
+    "function evaluations",
+    "real-time performance",
+    "streaming generation",
+    "interactive generation",
+    "video-to-video"
+  ],
+  "authors": [
+    "Akio Kodaira",
+    "Tingbo Hou",
+    "Ji Hou",
+    "Masayoshi Tomizuka",
+    "Yue Zhao"
+  ]
+}

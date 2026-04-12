@@ -1,0 +1,35 @@
+{
+  "id": "2510.09474",
+  "title": "Multimodal Policy Internalization for Conversational Agents",
+  "abstract": "Modern conversational agents like ChatGPT and Alexa+ rely on predefined\npolicies specifying metadata, response styles, and tool-usage rules. As these\nLLM-based systems expand to support diverse business and user queries, such\npolicies, often implemented as in-context prompts, are becoming increasingly\ncomplex and lengthy, making faithful adherence difficult and imposing large\nfixed computational costs. With the rise of multimodal agents, policies that\ngovern visual and multimodal behaviors are critical but remain understudied.\nPrior prompt-compression work mainly shortens task templates and\ndemonstrations, while existing policy-alignment studies focus only on\ntext-based safety rules. We introduce Multimodal Policy Internalization (MPI),\na new task that internalizes reasoning-intensive multimodal policies into model\nparameters, enabling stronger policy-following without including the policy\nduring inference. MPI poses unique data and algorithmic challenges. We build\ntwo datasets spanning synthetic and real-world decision-making and tool-using\ntasks and propose TriMPI, a three-stage training framework. TriMPI first\ninjects policy knowledge via continual pretraining, then performs supervised\nfinetuning, and finally applies PolicyRollout, a GRPO-style reinforcement\nlearning extension that augments rollouts with policy-aware responses for\ngrounded exploration. TriMPI achieves notable gains in end-to-end accuracy,\ngeneralization, and robustness to forgetting. As the first work on multimodal\npolicy internalization, we provide datasets, training recipes, and\ncomprehensive evaluations to foster future research. Project page:\nhttps://mikewangwzhl.github.io/TriMPI.",
+  "hf_url": "https://huggingface.co/papers/2510.09474",
+  "arxiv_url": "https://arxiv.org/abs/2510.09474",
+  "published_at": "2025-10-10T15:28:30.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/MikeWangWZHL/TriMPI",
+  "org": "amazon",
+  "tags": [
+    "Multimodal Policy Internalization",
+    "MPI",
+    "TriMPI",
+    "continual pretraining",
+    "supervised finetuning",
+    "PolicyRollout",
+    "GRPO",
+    "reinforcement learning",
+    "end-to-end accuracy",
+    "generalization",
+    "robustness to forgetting"
+  ],
+  "authors": [
+    "Zhenhailong Wang",
+    "Jiateng Liu",
+    "Amin Fazel",
+    "Ritesh Sarkhel",
+    "Xing Fan",
+    "Xiang Li",
+    "Chenlei Guo",
+    "Heng Ji",
+    "Ruhi Sarikaya"
+  ]
+}

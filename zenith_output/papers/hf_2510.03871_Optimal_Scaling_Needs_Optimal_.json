@@ -1,0 +1,29 @@
+{
+  "id": "2510.03871",
+  "title": "Optimal Scaling Needs Optimal Norm",
+  "abstract": "Despite recent progress in optimal hyperparameter transfer under model and\ndataset scaling, no unifying explanatory principle has been established. Using\nthe Scion optimizer, we discover that joint optimal scaling across model and\ndataset sizes is governed by a single invariant: the operator norm of the\noutput layer. Across models with up to 1.3B parameters trained on up to 138B\ntokens, the optimal learning rate/batch size pair (eta^{ast}, B^{ast})\nconsistently has the same operator norm value - a phenomenon we term norm\ntransfer. This constant norm condition is necessary but not sufficient: while\nfor each dataset size, multiple (eta, B) reach the optimal norm, only a\nunique (eta^{ast}, B^{ast}) achieves the best loss. As a sufficient\ncondition, we provide the first measurement of (eta^{ast}, B^{ast})\nscaling with dataset size for Scion, and find that the scaling rules are\nconsistent with those of the Adam optimizer. Tuning per-layer-group learning\nrates also improves model performance, with the output layer being the most\nsensitive and hidden layers benefiting from lower learning rates. We provide\npractical insights on norm-guided optimal scaling and release our Distributed\nScion (Disco) implementation with logs from over two thousand runs to support\nresearch on LLM training dynamics at scale.",
+  "hf_url": "https://huggingface.co/papers/2510.03871",
+  "arxiv_url": "https://arxiv.org/abs/2510.03871",
+  "published_at": "2025-10-04T16:48:36.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/SDLAML/disco",
+  "org": null,
+  "tags": [
+    "Scion optimizer",
+    "operator norm",
+    "output layer",
+    "norm transfer",
+    "learning rate",
+    "batch size",
+    "Adam optimizer",
+    "per-layer-group learning rates",
+    "Distributed Scion (Disco)",
+    "LLM training dynamics"
+  ],
+  "authors": [
+    "Oleg Filatov",
+    "Jiangtao Wang",
+    "Jan Ebert",
+    "Stefan Kesselheim"
+  ]
+}

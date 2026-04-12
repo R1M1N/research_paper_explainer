@@ -1,0 +1,35 @@
+{
+  "id": "2503.16429",
+  "title": "Sonata: Self-Supervised Learning of Reliable Point Representations",
+  "abstract": "In this paper, we question whether we have a reliable self-supervised point\ncloud model that can be used for diverse 3D tasks via simple linear probing,\neven with limited data and minimal computation. We find that existing 3D\nself-supervised learning approaches fall short when evaluated on representation\nquality through linear probing. We hypothesize that this is due to what we term\nthe \"geometric shortcut\", which causes representations to collapse to low-level\nspatial features. This challenge is unique to 3D and arises from the sparse\nnature of point cloud data. We address it through two key strategies: obscuring\nspatial information and enhancing the reliance on input features, ultimately\ncomposing a Sonata of 140k point clouds through self-distillation. Sonata is\nsimple and intuitive, yet its learned representations are strong and reliable:\nzero-shot visualizations demonstrate semantic grouping, alongside strong\nspatial reasoning through nearest-neighbor relationships. Sonata demonstrates\nexceptional parameter and data efficiency, tripling linear probing accuracy\n(from 21.8% to 72.5%) on ScanNet and nearly doubling performance with only 1%\nof the data compared to previous approaches. Full fine-tuning further advances\nSOTA across both 3D indoor and outdoor perception tasks.",
+  "hf_url": "https://huggingface.co/papers/2503.16429",
+  "arxiv_url": "https://arxiv.org/abs/2503.16429",
+  "published_at": "2025-03-20T17:59:59.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/facebookresearch/sonata",
+  "org": "Pointcept",
+  "tags": [
+    "self-supervised learning",
+    "point cloud data",
+    "linear probing",
+    "geometric shortcut",
+    "spatial features",
+    "self-distillation",
+    "nearest-neighbor relationships",
+    "ScanNet",
+    "3D indoor perception",
+    "3D outdoor perception"
+  ],
+  "authors": [
+    "Xiaoyang Wu",
+    "Daniel DeTone",
+    "Duncan Frost",
+    "Tianwei Shen",
+    "Chris Xie",
+    "Nan Yang",
+    "Jakob Engel",
+    "Richard Newcombe",
+    "Hengshuang Zhao",
+    "Julian Straub"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2502.01637",
+  "title": "Scaling Embedding Layers in Language Models",
+  "abstract": "We propose SCONE (Scalable, Contextualized,\nOffloaded, N-gram Embedding), a method for\nextending input embedding layers to enhance language model performance as layer\nsize scales. To avoid increased decoding costs, SCONE retains the original\nvocabulary while introducing embeddings for a set of frequent n-grams. These\nembeddings provide contextualized representation for each input token and are\nlearned with a separate model during training. During inference, they are\nprecomputed and stored in off-accelerator memory with minimal impact on\ninference speed. SCONE enables two new scaling strategies: increasing the\nnumber of cached n-gram embeddings and scaling the model used to learn them,\nall while maintaining fixed inference-time FLOPS. We show that scaling both\naspects allows SCONE to outperform a 1.9B parameter baseline across diverse\ncorpora, while using only half the inference-time FLOPS.",
+  "hf_url": "https://huggingface.co/papers/2502.01637",
+  "arxiv_url": "https://arxiv.org/abs/2502.01637",
+  "published_at": "2025-02-03T18:59:32.000Z",
+  "upvotes": 24,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "n-gram embeddings",
+    "contextualized representation",
+    "off-accelerator memory",
+    "inference-time FLOPS"
+  ],
+  "authors": [
+    "Da Yu",
+    "Edith Cohen",
+    "Badih Ghazi",
+    "Yangsibo Huang",
+    "Pritish Kamath",
+    "Ravi Kumar",
+    "Daogao Liu",
+    "Chiyuan Zhang"
+  ]
+}

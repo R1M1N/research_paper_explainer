@@ -1,0 +1,43 @@
+{
+  "id": "2501.00103",
+  "title": "LTX-Video: Realtime Video Latent Diffusion",
+  "abstract": "We introduce LTX-Video, a transformer-based latent diffusion model that\nadopts a holistic approach to video generation by seamlessly integrating the\nresponsibilities of the Video-VAE and the denoising transformer. Unlike\nexisting methods, which treat these components as independent, LTX-Video aims\nto optimize their interaction for improved efficiency and quality. At its core\nis a carefully designed Video-VAE that achieves a high compression ratio of\n1:192, with spatiotemporal downscaling of 32 x 32 x 8 pixels per token, enabled\nby relocating the patchifying operation from the transformer's input to the\nVAE's input. Operating in this highly compressed latent space enables the\ntransformer to efficiently perform full spatiotemporal self-attention, which is\nessential for generating high-resolution videos with temporal consistency.\nHowever, the high compression inherently limits the representation of fine\ndetails. To address this, our VAE decoder is tasked with both latent-to-pixel\nconversion and the final denoising step, producing the clean result directly in\npixel space. This approach preserves the ability to generate fine details\nwithout incurring the runtime cost of a separate upsampling module. Our model\nsupports diverse use cases, including text-to-video and image-to-video\ngeneration, with both capabilities trained simultaneously. It achieves\nfaster-than-real-time generation, producing 5 seconds of 24 fps video at\n768x512 resolution in just 2 seconds on an Nvidia H100 GPU, outperforming all\nexisting models of similar scale. The source code and pre-trained models are\npublicly available, setting a new benchmark for accessible and scalable video\ngeneration.",
+  "hf_url": "https://huggingface.co/papers/2501.00103",
+  "arxiv_url": "https://arxiv.org/abs/2501.00103",
+  "published_at": "2024-12-30T19:00:25.000Z",
+  "upvotes": 50,
+  "github_url": "https://github.com/Lightricks/LTX-Video",
+  "org": null,
+  "tags": [
+    "transformer-based latent diffusion model",
+    "Video-VAE",
+    "denoising transformer",
+    "spatiotemporal downscaling",
+    "patchifying operation",
+    "self-attention",
+    "latent space",
+    "latent-to-pixel conversion",
+    "text-to-video generation",
+    "image-to-video generation",
+    "Nvidia H100 GPU",
+    "accessible and scalable video generation"
+  ],
+  "authors": [
+    "Yoav HaCohen",
+    "Nisan Chiprut",
+    "Benny Brazowski",
+    "Daniel Shalem",
+    "Dudu Moshe",
+    "Eitan Richardson",
+    "Eran Levin",
+    "Guy Shiran",
+    "Nir Zabari",
+    "Ori Gordon",
+    "Poriya Panet",
+    "Sapir Weissbuch",
+    "Victor Kulikov",
+    "Yaki Bitterman",
+    "Zeev Melumian",
+    "Ofir Bibi"
+  ]
+}

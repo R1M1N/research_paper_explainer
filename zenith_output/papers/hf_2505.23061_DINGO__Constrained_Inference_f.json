@@ -1,0 +1,31 @@
+{
+  "id": "2505.23061",
+  "title": "DINGO: Constrained Inference for Diffusion LLMs",
+  "abstract": "Diffusion LLMs have emerged as a promising alternative to conventional\nautoregressive LLMs, offering significant potential for improved runtime\nefficiency. However, existing diffusion models lack the ability to provably\nenforce user-specified formal constraints, such as regular expressions, which\nmakes them unreliable for tasks that require structured outputs, such as\nfixed-schema JSON generation. Unlike autoregressive models that generate tokens\nsequentially, diffusion LLMs predict a block of tokens in parallel. This\nparallelism makes traditional constrained decoding algorithms, which are\ndesigned for sequential token prediction, ineffective at preserving the true\noutput distribution. To address this limitation, we propose DINGO, a dynamic\nprogramming-based constrained decoding strategy that is both efficient and\nprovably distribution-preserving. DINGO enables sampling of output strings with\nthe highest probability under the model's predicted distribution, while\nstrictly satisfying any user-specified regular expression. On standard symbolic\nmath and JSON generation benchmarks, DINGO achieves up to a 68 percentage point\nimprovement over unconstrained inference",
+  "hf_url": "https://huggingface.co/papers/2505.23061",
+  "arxiv_url": "https://arxiv.org/abs/2505.23061",
+  "published_at": "2025-05-29T04:04:54.000Z",
+  "upvotes": 31,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion LLMs",
+    "autoregressive LLMs",
+    "formal constraints",
+    "regular expressions",
+    "sequential token prediction",
+    "parallel token prediction",
+    "dynamic programming",
+    "constrained decoding",
+    "output distribution",
+    "symbolic math generation",
+    "JSON generation"
+  ],
+  "authors": [
+    "Tarun Suresh",
+    "Debangshu Banerjee",
+    "Shubham Ugare",
+    "Sasa Misailovic",
+    "Gagandeep Singh"
+  ]
+}

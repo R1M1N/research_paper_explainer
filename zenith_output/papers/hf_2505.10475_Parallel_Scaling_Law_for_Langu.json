@@ -1,0 +1,33 @@
+{
+  "id": "2505.10475",
+  "title": "Parallel Scaling Law for Language Models",
+  "abstract": "It is commonly believed that scaling language models should commit a\nsignificant space or time cost, by increasing the parameters (parameter\nscaling) or output tokens (inference-time scaling). We introduce the third and\nmore inference-efficient scaling paradigm: increasing the model's parallel\ncomputation during both training and inference time. We apply P diverse and\nlearnable transformations to the input, execute forward passes of the model in\nparallel, and dynamically aggregate the P outputs. This method, namely\nparallel scaling (ParScale), scales parallel computation by reusing existing\nparameters and can be applied to any model structure, optimization procedure,\ndata, or task. We theoretically propose a new scaling law and validate it\nthrough large-scale pre-training, which shows that a model with P parallel\nstreams is similar to scaling the parameters by O(log P) while showing\nsuperior inference efficiency. For example, ParScale can use up to 22times\nless memory increase and 6times less latency increase compared to parameter\nscaling that achieves the same performance improvement. It can also recycle an\noff-the-shelf pre-trained model into a parallelly scaled one by post-training\non a small amount of tokens, further reducing the training budget. The new\nscaling law we discovered potentially facilitates the deployment of more\npowerful models in low-resource scenarios, and provides an alternative\nperspective for the role of computation in machine learning.",
+  "hf_url": "https://huggingface.co/papers/2505.10475",
+  "arxiv_url": "https://arxiv.org/abs/2505.10475",
+  "published_at": "2025-05-15T16:24:45.000Z",
+  "upvotes": 83,
+  "github_url": "https://github.com/QwenLM/ParScale",
+  "org": null,
+  "tags": [
+    "parallel computation",
+    "parallel scaling",
+    "ParScale",
+    "parameter scaling",
+    "inference-time scaling",
+    "scaling law",
+    "inference efficiency",
+    "memory increase",
+    "latency increase",
+    "post-training"
+  ],
+  "authors": [
+    "Mouxiang Chen",
+    "Binyuan Hui",
+    "Zeyu Cui",
+    "Jiaxi Yang",
+    "Dayiheng Liu",
+    "Jianling Sun",
+    "Junyang Lin",
+    "Zhongxin Liu"
+  ]
+}

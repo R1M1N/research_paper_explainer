@@ -1,0 +1,33 @@
+{
+  "id": "2510.05137",
+  "title": "Demystifying deep search: a holistic evaluation with hint-free multi-hop\n  questions and factorised metrics",
+  "abstract": "RAG (Retrieval-Augmented Generation) systems and web agents are increasingly\nevaluated on multi-hop deep search tasks, yet current practice suffers from two\nmajor limitations. First, most benchmarks leak the reasoning path in the\nquestion text, allowing models to follow surface cues rather than discover\nreasoning chains autonomously. Second, evaluation is typically reduced to a\nsingle pass rate, which collapses diverse behaviours into one score and\nobscures whether failures stem from inadequate search, poor knowledge use, or\ninappropriate refusal. To address these issues, we present WebDetective, a\nbenchmark of hint-free multi-hop questions paired with a controlled Wikipedia\nsandbox that ensures full traceability of model actions, and a holistic\nevaluation framework that separates search sufficiency, knowledge utilisation,\nand refusal behaviour. Our evaluation of 25 state-of-the-art models reveals\nsystematic weaknesses across all architectures: models struggle with knowledge\nutilisation despite having sufficient evidence and demonstrate near-absent\nappropriate refusal when evidence is lacking. These patterns expose a\nfundamental gap: today's systems excel at executing given reasoning paths but\nfail when required to discover them. We develop an agentic workflow,\nEvidenceLoop, that explicitly targets the challenges our benchmark identifies,\nincorporating verification loops and systematic evidence tracking that improve\nboth search and synthesis capabilities. This baseline demonstrates that\nWebDetective's diagnostic framework can guide concrete architectural\nimprovements, establishing our benchmark as a critical tool for developing\ngenuinely autonomous reasoning systems rather than pattern-following agents.",
+  "hf_url": "https://huggingface.co/papers/2510.05137",
+  "arxiv_url": "https://arxiv.org/abs/2510.05137",
+  "published_at": "2025-10-01T07:59:03.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "declare-lab",
+  "tags": [
+    "RAG",
+    "Retrieval-Augmented Generation",
+    "multi-hop deep search",
+    "reasoning path",
+    "knowledge utilisation",
+    "refusal behaviour",
+    "Wikipedia sandbox",
+    "EvidenceLoop",
+    "verification loops",
+    "evidence tracking"
+  ],
+  "authors": [
+    "Maojia Song",
+    "Renhang Liu",
+    "Xinyu Wang",
+    "Yong Jiang",
+    "Pengjun Xie",
+    "Fei Huang",
+    "Soujanya Poria",
+    "Jingren Zhou"
+  ]
+}

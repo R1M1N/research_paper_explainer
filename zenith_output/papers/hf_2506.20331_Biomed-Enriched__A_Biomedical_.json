@@ -1,0 +1,33 @@
+{
+  "id": "2506.20331",
+  "title": "Biomed-Enriched: A Biomedical Dataset Enriched with LLMs for Pretraining\n  and Extracting Rare and Hidden Content",
+  "abstract": "We introduce Biomed-Enriched, a biomedical text dataset constructed from\nPubMed via a two-stage annotation process. In the first stage, a large language\nmodel annotates 400K paragraphs from PubMed scientific articles, assigning\nscores for their type (review, study, clinical case, other), domain (clinical,\nbiomedical, other), and educational quality. The educational quality score\n(rated 1 to 5) estimates how useful a paragraph is for college-level learning.\nThese annotations are then used to fine-tune a small language model, which\npropagates the labels across the full PMC-OA corpus. The resulting metadata\nallows us to extract refined subsets, including 2M clinical case paragraphs\nwith over 450K high-quality ones from articles with commercial-use licenses,\nand to construct several variants via quality filtering and domain upsampling.\nClinical text is typically difficult to access due to privacy constraints, as\nhospital records cannot be publicly shared. Hence, our dataset provides an\nalternative large-scale, openly available collection of clinical cases from\nPubMed, making it a valuable resource for biomedical and clinical NLP.\nPreliminary continual-pretraining experiments with OLMo2 suggest these curated\nsubsets enable targeted improvements, with clinical upsampling boosting\nperformance by ~5% on MMLU ProfMed and educational quality filtering improving\nMedQA and MedMCQA by ~1%. Combinations of these techniques led to faster\nconvergence, reaching same performance with a third of training tokens,\nindicating potential for more efficient and effective biomedical pretraining\nstrategies.",
+  "hf_url": "https://huggingface.co/papers/2506.20331",
+  "arxiv_url": "https://arxiv.org/abs/2506.20331",
+  "published_at": "2025-06-25T11:30:25.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Biomed-Enriched",
+    "PubMed",
+    "large language model",
+    "small language model",
+    "fine-tuning",
+    "PMC-OA corpus",
+    "educational quality",
+    "clinical cases",
+    "biomedical NLP",
+    "continual-pretraining",
+    "OLMo2",
+    "MMLU ProfMed",
+    "MedQA",
+    "MedMCQA",
+    "training tokens"
+  ],
+  "authors": [
+    "Rian Touchent",
+    "Nathan Godey",
+    "Eric de la Clergerie"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2502.06764",
+  "title": "History-Guided Video Diffusion",
+  "abstract": "Classifier-free guidance (CFG) is a key technique for improving conditional\ngeneration in diffusion models, enabling more accurate control while enhancing\nsample quality. It is natural to extend this technique to video diffusion,\nwhich generates video conditioned on a variable number of context frames,\ncollectively referred to as history. However, we find two key challenges to\nguiding with variable-length history: architectures that only support\nfixed-size conditioning, and the empirical observation that CFG-style history\ndropout performs poorly. To address this, we propose the Diffusion Forcing\nTransformer (DFoT), a video diffusion architecture and theoretically grounded\ntraining objective that jointly enable conditioning on a flexible number of\nhistory frames. We then introduce History Guidance, a family of guidance\nmethods uniquely enabled by DFoT. We show that its simplest form, vanilla\nhistory guidance, already significantly improves video generation quality and\ntemporal consistency. A more advanced method, history guidance across time and\nfrequency further enhances motion dynamics, enables compositional\ngeneralization to out-of-distribution history, and can stably roll out\nextremely long videos. Website: https://boyuan.space/history-guidance",
+  "hf_url": "https://huggingface.co/papers/2502.06764",
+  "arxiv_url": "https://arxiv.org/abs/2502.06764",
+  "published_at": "2025-02-10T18:44:25.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/kwsong0113/diffusion-forcing-transformer",
+  "org": null,
+  "tags": [
+    "classifier-free guidance",
+    "diffusion models",
+    "video diffusion",
+    "context frames",
+    "history",
+    "fixed-size conditioning",
+    "history dropout",
+    "Diffusion Forcing Transformer",
+    "DFoT",
+    "History Guidance",
+    "temporal consistency",
+    "motion dynamics",
+    "compositional generalization",
+    "long videos"
+  ],
+  "authors": [
+    "Kiwhan Song",
+    "Boyuan Chen",
+    "Max Simchowitz",
+    "Yilun Du",
+    "Russ Tedrake",
+    "Vincent Sitzmann"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2505.02005",
+  "title": "Learning Heterogeneous Mixture of Scene Experts for Large-scale Neural\n  Radiance Fields",
+  "abstract": "Recent NeRF methods on large-scale scenes have underlined the importance of\nscene decomposition for scalable NeRFs. Although achieving reasonable\nscalability, there are several critical problems remaining unexplored, i.e.,\nlearnable decomposition, modeling scene heterogeneity, and modeling efficiency.\nIn this paper, we introduce Switch-NeRF++, a Heterogeneous Mixture of Hash\nExperts (HMoHE) network that addresses these challenges within a unified\nframework. It is a highly scalable NeRF that learns heterogeneous decomposition\nand heterogeneous NeRFs efficiently for large-scale scenes in an end-to-end\nmanner. In our framework, a gating network learns to decomposes scenes and\nallocates 3D points to specialized NeRF experts. This gating network is\nco-optimized with the experts, by our proposed Sparsely Gated Mixture of\nExperts (MoE) NeRF framework. We incorporate a hash-based gating network and\ndistinct heterogeneous hash experts. The hash-based gating efficiently learns\nthe decomposition of the large-scale scene. The distinct heterogeneous hash\nexperts consist of hash grids of different resolution ranges, enabling\neffective learning of the heterogeneous representation of different scene\nparts. These design choices make our framework an end-to-end and highly\nscalable NeRF solution for real-world large-scale scene modeling to achieve\nboth quality and efficiency. We evaluate our accuracy and scalability on\nexisting large-scale NeRF datasets and a new dataset with very large-scale\nscenes (>6.5km^2) from UrbanBIS. Extensive experiments demonstrate that our\napproach can be easily scaled to various large-scale scenes and achieve\nstate-of-the-art scene rendering accuracy. Furthermore, our method exhibits\nsignificant efficiency, with an 8x acceleration in training and a 16x\nacceleration in rendering compared to Switch-NeRF. Codes will be released in\nhttps://github.com/MiZhenxing/Switch-NeRF.",
+  "hf_url": "https://huggingface.co/papers/2505.02005",
+  "arxiv_url": "https://arxiv.org/abs/2505.02005",
+  "published_at": "2025-05-04T06:25:14.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/MiZhenxing/Switch-NeRF",
+  "org": null,
+  "tags": [
+    "Heterogeneous Mixture of Hash Experts (HMoHE)",
+    "gating network",
+    "Sparsely Gated Mixture of Experts (MoE) NeRF",
+    "hash-based gating",
+    "heterogeneous hash experts",
+    "hash grids",
+    "resolution ranges",
+    "large-scale NeRF datasets",
+    "UrbanBIS",
+    "scene rendering accuracy",
+    "training acceleration",
+    "rendering acceleration"
+  ],
+  "authors": [
+    "Zhenxing Mi",
+    "Ping Yin",
+    "Xue Xiao",
+    "Dan Xu"
+  ]
+}

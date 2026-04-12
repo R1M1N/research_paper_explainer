@@ -1,0 +1,33 @@
+{
+  "id": "2505.19051",
+  "title": "Efficient Data Selection at Scale via Influence Distillation",
+  "abstract": "Effective data selection is critical for efficient training of modern Large\nLanguage Models (LLMs). This paper introduces Influence Distillation, a novel,\nmathematically-justified framework for data selection that employs second-order\ninformation to optimally weight training samples. By distilling each sample's\ninfluence on a target distribution, our method assigns model-specific weights\nthat are used to select training data for LLM fine-tuning, guiding it toward\nstrong performance on the target domain. We derive these optimal weights for\nboth Gradient Descent and Adam optimizers. To ensure scalability and reduce\ncomputational cost, we propose a landmark-based approximation:\ninfluence is precisely computed for a small subset of \"landmark\" samples and\nthen efficiently propagated to all other samples to determine their weights. We\nvalidate Influence Distillation by applying it to instruction tuning on the\nTulu V2 dataset, targeting a range of tasks including GSM8k, SQuAD, and MMLU,\nacross several models from the Llama and Qwen families. Experiments show that\nInfluence Distillation matches or outperforms state-of-the-art performance\nwhile achieving up to 3.5times faster selection.",
+  "hf_url": "https://huggingface.co/papers/2505.19051",
+  "arxiv_url": "https://arxiv.org/abs/2505.19051",
+  "published_at": "2025-05-25T09:08:00.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/IST-DASLab/influence_distillation",
+  "org": null,
+  "tags": [
+    "Influence Distillation",
+    "second-order information",
+    "model-specific weights",
+    "Gradient Descent",
+    "Adam optimizers",
+    "landmark-based approximation",
+    "LLM fine-tuning",
+    "instruction tuning",
+    "Tulu V2 dataset",
+    "GSM8k",
+    "SQuAD",
+    "MMLU",
+    "Llama",
+    "Qwen"
+  ],
+  "authors": [
+    "Mahdi Nikdan",
+    "Vincent Cohen-Addad",
+    "Dan Alistarh",
+    "Vahab Mirrokni"
+  ]
+}

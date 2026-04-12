@@ -1,0 +1,39 @@
+{
+  "id": "2506.18839",
+  "title": "4Real-Video-V2: Fused View-Time Attention and Feedforward Reconstruction\n  for 4D Scene Generation",
+  "abstract": "We propose the first framework capable of computing a 4D spatio-temporal grid\nof video frames and 3D Gaussian particles for each time step using a\nfeed-forward architecture. Our architecture has two main components, a 4D video\nmodel and a 4D reconstruction model. In the first part, we analyze current 4D\nvideo diffusion architectures that perform spatial and temporal attention\neither sequentially or in parallel within a two-stream design. We highlight the\nlimitations of existing approaches and introduce a novel fused architecture\nthat performs spatial and temporal attention within a single layer. The key to\nour method is a sparse attention pattern, where tokens attend to others in the\nsame frame, at the same timestamp, or from the same viewpoint. In the second\npart, we extend existing 3D reconstruction algorithms by introducing a Gaussian\nhead, a camera token replacement algorithm, and additional dynamic layers and\ntraining. Overall, we establish a new state of the art for 4D generation,\nimproving both visual quality and reconstruction capability.",
+  "hf_url": "https://huggingface.co/papers/2506.18839",
+  "arxiv_url": "https://arxiv.org/abs/2506.18839",
+  "published_at": "2025-06-18T23:44:59.000Z",
+  "upvotes": 13,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "4D spatio-temporal grid",
+    "feed-forward architecture",
+    "4D video model",
+    "4D reconstruction model",
+    "4D video diffusion",
+    "spatial attention",
+    "temporal attention",
+    "fused architecture",
+    "sparse attention pattern",
+    "Gaussian head",
+    "camera token replacement",
+    "dynamic layers"
+  ],
+  "authors": [
+    "Chaoyang Wang",
+    "Ashkan Mirzaei",
+    "Vidit Goel",
+    "Willi Menapace",
+    "Aliaksandr Siarohin",
+    "Avalon Vinella",
+    "Michael Vasilkovsky",
+    "Ivan Skorokhodov",
+    "Vladislav Shakhrai",
+    "Sergey Korolev",
+    "Sergey Tulyakov",
+    "Peter Wonka"
+  ]
+}

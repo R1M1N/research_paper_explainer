@@ -1,0 +1,40 @@
+{
+  "id": "2507.16784",
+  "title": "Beyond Context Limits: Subconscious Threads for Long-Horizon Reasoning",
+  "abstract": "To break the context limits of large language models (LLMs) that bottleneck\nreasoning accuracy and efficiency, we propose the Thread Inference Model (TIM),\na family of LLMs trained for recursive and decompositional problem solving, and\nTIMRUN, an inference runtime enabling long-horizon structured reasoning beyond\ncontext limits. Together, TIM hosted on TIMRUN supports virtually unlimited\nworking memory and multi-hop tool calls within a single language model\ninference, overcoming output limits, positional-embedding constraints, and\nGPU-memory bottlenecks. Performance is achieved by modeling natural language as\nreasoning trees measured by both length and depth instead of linear sequences.\nThe reasoning trees consist of tasks with thoughts, recursive subtasks, and\nconclusions based on the concept we proposed in Schroeder et al, 2025. During\ngeneration, we maintain a working memory that retains only the key-value states\nof the most relevant context tokens, selected by a rule-based subtask-pruning\nmechanism, enabling reuse of positional embeddings and GPU memory pages\nthroughout reasoning. Experimental results show that our system sustains high\ninference throughput, even when manipulating up to 90% of the KV cache in GPU\nmemory. It also delivers accurate reasoning on mathematical tasks and handles\ninformation retrieval challenges that require long-horizon reasoning and\nmulti-hop tool use.",
+  "hf_url": "https://huggingface.co/papers/2507.16784",
+  "arxiv_url": "https://arxiv.org/abs/2507.16784",
+  "published_at": "2025-07-22T17:30:04.000Z",
+  "upvotes": 122,
+  "github_url": "https://github.com/subconscious-systems/TIMRUN",
+  "org": null,
+  "tags": [
+    "Thread Inference Model",
+    "TIM",
+    "TIMRUN",
+    "recursive problem solving",
+    "decompositional problem solving",
+    "long-horizon structured reasoning",
+    "reasoning trees",
+    "subtask-pruning mechanism",
+    "working memory",
+    "key-value states",
+    "positional embeddings",
+    "GPU-memory bottlenecks",
+    "inference throughput",
+    "mathematical tasks",
+    "information retrieval"
+  ],
+  "authors": [
+    "Hongyin Luo",
+    "Nathaniel Morgan",
+    "Tina Li",
+    "Derek Zhao",
+    "Ai Vy Ngo",
+    "Philip Schroeder",
+    "Lijie Yang",
+    "Assaf Ben-Kish",
+    "Jack O'Brien",
+    "James Glass"
+  ]
+}

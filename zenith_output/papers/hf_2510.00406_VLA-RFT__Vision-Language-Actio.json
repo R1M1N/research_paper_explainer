@@ -1,0 +1,36 @@
+{
+  "id": "2510.00406",
+  "title": "VLA-RFT: Vision-Language-Action Reinforcement Fine-tuning with Verified\n  Rewards in World Simulators",
+  "abstract": "Vision-Language-Action (VLA) models enable embodied decision-making but rely\nheavily on imitation learning, leading to compounding errors and poor\nrobustness under distribution shift. Reinforcement learning (RL) can mitigate\nthese issues yet typically demands costly real-world interactions or suffers\nfrom sim-to-real gaps. We introduce VLA-RFT, a reinforcement fine-tuning\nframework that leverages a data-driven world model as a controllable simulator.\nTrained from real interaction data, the simulator predicts future visual\nobservations conditioned on actions, allowing policy rollouts with dense,\ntrajectory-level rewards derived from goal-achieving references. This design\ndelivers an efficient and action-aligned learning signal, drastically lowering\nsample requirements. With fewer than 400 fine-tuning steps, VLA-RFT surpasses\nstrong supervised baselines and achieves greater efficiency than\nsimulator-based RL. Moreover, it exhibits strong robustness under perturbed\nconditions, sustaining stable task execution. Our results establish\nworld-model-based RFT as a practical post-training paradigm to enhance the\ngeneralization and robustness of VLA models. For more details, please refer to\nhttps://vla-rft.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2510.00406",
+  "arxiv_url": "https://arxiv.org/abs/2510.00406",
+  "published_at": "2025-10-01T01:33:10.000Z",
+  "upvotes": 66,
+  "github_url": "https://github.com/OpenHelix-Team/VLA-RFT",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "imitation learning",
+    "distribution shift",
+    "world model",
+    "policy rollouts",
+    "trajectory-level rewards",
+    "goal-achieving references",
+    "sample requirements",
+    "generalization",
+    "robustness"
+  ],
+  "authors": [
+    "Hengtao Li",
+    "Pengxiang Ding",
+    "Runze Suo",
+    "Yihao Wang",
+    "Zirui Ge",
+    "Dongyuan Zang",
+    "Kexian Yu",
+    "Mingyang Sun",
+    "Hongyin Zhang",
+    "Donglin Wang",
+    "Weihua Su"
+  ]
+}

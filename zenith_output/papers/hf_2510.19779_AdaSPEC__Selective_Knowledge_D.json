@@ -1,0 +1,29 @@
+{
+  "id": "2510.19779",
+  "title": "AdaSPEC: Selective Knowledge Distillation for Efficient Speculative\n  Decoders",
+  "abstract": "Speculative Decoding (SD) accelerates large language model inference by\nemploying a small draft model to generate predictions, which are then verified\nby a larger target model. The effectiveness of SD hinges on the alignment\nbetween these models, which is typically enhanced by Knowledge Distillation\n(KD). However, conventional KD methods aim to minimize the KL divergence\nbetween the draft and target models across all tokens, a goal that is\nmisaligned with the true objective of SD, which is to maximize token acceptance\nrate. Therefore, draft models often struggle to fully assimilate the target\nmodel's knowledge due to capacity constraints, leading to suboptimal\nperformance. To address this challenge, we propose AdaSPEC, a novel method that\nincorporates selective token filtering into the KD process. AdaSPEC utilizes a\nreference model to identify and filter out difficult-to-fit tokens, enabling\nthe distillation of a draft model that better aligns with the target model on\nsimpler tokens. This approach improves the overall token acceptance rate\nwithout compromising generation quality. We evaluate AdaSPEC across diverse\ntasks, including arithmetic reasoning, instruction-following, coding, and\nsummarization, using model configurations of 31M/1.4B and 350M/2.7B parameters.\nOur results demonstrate that AdaSPEC consistently outperforms the\nstate-of-the-art DistillSpec method, achieving higher acceptance rates across\nall tasks (up to 15\\%). The code is publicly available at\nhttps://github.com/yuezhouhu/adaspec.",
+  "hf_url": "https://huggingface.co/papers/2510.19779",
+  "arxiv_url": "https://arxiv.org/abs/2510.19779",
+  "published_at": "2025-10-22T17:13:00.000Z",
+  "upvotes": 61,
+  "github_url": "https://github.com/yuezhouhu/adaspec",
+  "org": "GeorgiaTech",
+  "tags": [
+    "Speculative Decoding",
+    "Knowledge Distillation",
+    "KL divergence",
+    "token acceptance rate",
+    "selective token filtering",
+    "reference model",
+    "arithmetic reasoning",
+    "instruction-following",
+    "coding",
+    "summarization"
+  ],
+  "authors": [
+    "Yuezhou Hu",
+    "Jiaxin Guo",
+    "Xinyu Feng",
+    "Tuo Zhao"
+  ]
+}

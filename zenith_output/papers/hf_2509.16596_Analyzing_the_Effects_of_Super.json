@@ -1,0 +1,32 @@
+{
+  "id": "2509.16596",
+  "title": "Analyzing the Effects of Supervised Fine-Tuning on Model Knowledge from\n  Token and Parameter Levels",
+  "abstract": "Large language models (LLMs) acquire substantial world knowledge during\npre-training, which is further shaped by post-training techniques such as\nsupervised fine-tuning (SFT). However, the impact of SFT on a model's knowledge\nremains underexplored, limiting our ability to control knowledge change\nbehavior in fine-tuned models. To address this gap, we evaluate closed-book\nquestion answering (CBQA) performance across five LLMs from the LLaMA-2 and\nLLaMA-3 families. Surprisingly, models fine-tuned on 1,920 samples perform up\nto 14% worse than those fine-tuned on only 240 samples. Furthermore, varying\nthe level of knowledge mastery in the fine-tuning data leads to performance\nfluctuations of over 12%. To investigate these effects, we analyze model\nbehavior at both the token and parameter levels. Our analysis reveals that up\nto 90% of parameter updates during SFT do not contribute to knowledge\nenhancement. Restoring these updates can improve performance on the CBQA task,\ndepending on the characteristics of the fine-tuning data. These insights offer\npractical guidance for developing fine-tuning strategies that more effectively\nstrengthen model knowledge.",
+  "hf_url": "https://huggingface.co/papers/2509.16596",
+  "arxiv_url": "https://arxiv.org/abs/2509.16596",
+  "published_at": "2025-09-20T09:40:32.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/UmeanNever/ParamRestore",
+  "org": null,
+  "tags": [
+    "large language models",
+    "pre-training",
+    "supervised fine-tuning",
+    "closed-book question answering",
+    "token",
+    "parameter updates",
+    "knowledge enhancement"
+  ],
+  "authors": [
+    "Junjie Ye",
+    "Yuming Yang",
+    "Yang Nan",
+    "Shuo Li",
+    "Qi Zhang",
+    "Tao Gui",
+    "Xuanjing Huang",
+    "Peng Wang",
+    "Zhongchao Shi",
+    "Jianping Fan"
+  ]
+}

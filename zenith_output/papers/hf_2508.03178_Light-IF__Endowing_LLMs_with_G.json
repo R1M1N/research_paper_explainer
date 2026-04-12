@@ -1,0 +1,38 @@
+{
+  "id": "2508.03178",
+  "title": "Light-IF: Endowing LLMs with Generalizable Reasoning via Preview and\n  Self-Checking for Complex Instruction Following",
+  "abstract": "While advancements in the reasoning abilities of LLMs have significantly\nenhanced their performance in solving mathematical problems, coding tasks, and\ngeneral puzzles, their effectiveness in accurately adhering to instructions\nremains inconsistent, particularly with more complex directives. Our\ninvestigation identifies lazy reasoning during the thinking stage as the\nprimary factor contributing to poor instruction adherence. To mitigate this\nissue, we propose a comprehensive framework designed to enable rigorous\nreasoning processes involving preview and self-checking, essential for\nsatisfying strict instruction constraints. Specifically, we first generate\ninstructions with complex constraints and apply a filtering process to obtain\nvalid prompts, resulting in three distinct prompt datasets categorized as hard,\neasy, and pass. Then, we employ rejection sampling on the pass prompts to\ncurate a small yet high-quality dataset, enabling a cold-start initialization\nof the model and facilitating its adaptation to effective reasoning patterns.\nSubsequently, we employ an entropy-preserving supervised fine-tuning\n(Entropy-SFT) strategy coupled with token-wise entropy-adaptive (TEA-RL)\nreinforcement learning guided by rule-based dense rewards. This approach\nencourages the model to transform its reasoning mechanism, ultimately fostering\ngeneralizable reasoning abilities that encompass preview and self-checking.\nExtensive experiments conducted on instruction-following benchmarks demonstrate\nremarkable performance improvements across various model scales. Notably, our\nLight-IF-32B model surpasses both larger open-source models such as DeepSeek-R1\nand closed-source models like Doubao-1.6.",
+  "hf_url": "https://huggingface.co/papers/2508.03178",
+  "arxiv_url": "https://arxiv.org/abs/2508.03178",
+  "published_at": "2025-08-05T07:42:00.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/Qihoo360/Light-IF",
+  "org": null,
+  "tags": [
+    "lazy reasoning",
+    "rigorous reasoning",
+    "preview",
+    "self-checking",
+    "instruction constraints",
+    "filtering process",
+    "prompt datasets",
+    "rejection sampling",
+    "entropy-preserving supervised fine-tuning",
+    "Entropy-SFT",
+    "token-wise entropy-adaptive",
+    "TEA-RL",
+    "reinforcement learning",
+    "rule-based dense rewards",
+    "instruction-following benchmarks",
+    "Light-IF-32B",
+    "DeepSeek-R1",
+    "Doubao-1.6"
+  ],
+  "authors": [
+    "Chenyang Wang",
+    "Liang Wen",
+    "Shousheng Jia",
+    "Xiangzheng Zhang",
+    "Liang Xu"
+  ]
+}

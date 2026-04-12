@@ -1,0 +1,42 @@
+{
+  "id": "2507.09082",
+  "title": "Taming generative video models for zero-shot optical flow extraction",
+  "abstract": "Extracting optical flow from videos remains a core computer vision problem.\nMotivated by the success of large general-purpose models, we ask whether frozen\nself-supervised video models trained only for future frame prediction can be\nprompted, without fine-tuning, to output flow. Prior work reading out depth or\nillumination from video generators required fine-tuning, which is impractical\nfor flow where labels are scarce and synthetic datasets suffer from a\nsim-to-real gap. Inspired by the Counterfactual World Model (CWM) paradigm,\nwhich can obtain point-wise correspondences by injecting a small tracer\nperturbation into a next-frame predictor and tracking its propagation, we\nextend this idea to generative video models. We explore several popular\narchitectures and find that successful zero-shot flow extraction in this manner\nis aided by three model properties: (1) distributional prediction of future\nframes (avoiding blurry or noisy outputs); (2) factorized latents that treat\neach spatio-temporal patch independently; and (3) random-access decoding that\ncan condition on any subset of future pixels. These properties are uniquely\npresent in the recent Local Random Access Sequence (LRAS) architecture.\nBuilding on LRAS, we propose KL-tracing: a novel test-time procedure that\ninjects a localized perturbation into the first frame, rolls out the model one\nstep, and computes the Kullback-Leibler divergence between perturbed and\nunperturbed predictive distributions. Without any flow-specific fine-tuning,\nour method outperforms state-of-the-art models on real-world TAP-Vid DAVIS\ndataset (16.6% relative improvement for endpoint error) and synthetic TAP-Vid\nKubric (4.7% relative improvement). Our results indicate that counterfactual\nprompting of controllable generative video models is a scalable and effective\nalternative to supervised or photometric-loss approaches for high-quality flow.",
+  "hf_url": "https://huggingface.co/papers/2507.09082",
+  "arxiv_url": "https://arxiv.org/abs/2507.09082",
+  "published_at": "2025-07-11T23:59:38.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/neuroailab/kl_tracing",
+  "org": null,
+  "tags": [
+    "self-supervised video models",
+    "future frame prediction",
+    "Counterfactual World Model (CWM)",
+    "point-wise correspondences",
+    "tracer perturbation",
+    "generative video models",
+    "distributional prediction",
+    "factorized latents",
+    "random-access decoding",
+    "Local Random Access Sequence (LRAS)",
+    "KL-tracing",
+    "Kullback-Leibler divergence",
+    "optical flow",
+    "TAP-Vid DAVIS",
+    "TAP-Vid Kubric",
+    "endpoint error"
+  ],
+  "authors": [
+    "Seungwoo Kim",
+    "Khai Loong Aw",
+    "Klemen Kotar",
+    "Cristobal Eyzaguirre",
+    "Wanhee Lee",
+    "Yunong Liu",
+    "Jared Watrous",
+    "Stefan Stojanov",
+    "Juan Carlos Niebles",
+    "Jiajun Wu",
+    "Daniel L. K. Yamins"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2509.24203",
+  "title": "Group-Relative REINFORCE Is Secretly an Off-Policy Algorithm:\n  Demystifying Some Myths About GRPO and Its Friends",
+  "abstract": "Off-policy reinforcement learning (RL) for large language models (LLMs) is\nattracting growing interest, driven by practical constraints in real-world\napplications, the complexity of LLM-RL infrastructure, and the need for further\ninnovations of RL methodologies. While classic REINFORCE and its modern\nvariants like Group Relative Policy Optimization (GRPO) are typically regarded\nas on-policy algorithms with limited tolerance of off-policyness, we present in\nthis work a first-principles derivation for group-relative REINFORCE without\nassuming a specific training data distribution, showing that it admits a native\noff-policy interpretation. This perspective yields two general principles for\nadapting REINFORCE to off-policy settings: regularizing policy updates, and\nactively shaping the data distribution. Our analysis demystifies some myths\nabout the roles of importance sampling and clipping in GRPO, unifies and\nreinterprets two recent algorithms -- Online Policy Mirror Descent (OPMD) and\nAsymmetric REINFORCE (AsymRE) -- as regularized forms of the REINFORCE loss,\nand offers theoretical justification for seemingly heuristic data-weighting\nstrategies. Our findings lead to actionable insights that are validated with\nextensive empirical studies, and open up new opportunities for principled\nalgorithm design in off-policy RL for LLMs. Source code for this work is\navailable at\nhttps://github.com/modelscope/Trinity-RFT/tree/main/examples/rec_gsm8k.",
+  "hf_url": "https://huggingface.co/papers/2509.24203",
+  "arxiv_url": "https://arxiv.org/abs/2509.24203",
+  "published_at": "2025-09-29T02:34:54.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "off-policy reinforcement learning",
+    "large language models",
+    "REINFORCE",
+    "Group Relative Policy Optimization",
+    "GRPO",
+    "Online Policy Mirror Descent",
+    "OPMD",
+    "Asymmetric REINFORCE",
+    "AsymRE",
+    "importance sampling",
+    "clipping",
+    "data-weighting strategies"
+  ],
+  "authors": [
+    "Chaorui Yao",
+    "Yanxi Chen",
+    "Yuchang Sun",
+    "Yushuo Chen",
+    "Wenhao Zhang",
+    "Xuchen Pan",
+    "Yaliang Li",
+    "Bolin Ding"
+  ]
+}

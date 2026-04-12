@@ -1,0 +1,36 @@
+{
+  "id": "2510.21978",
+  "title": "Beyond Reasoning Gains: Mitigating General Capabilities Forgetting in\n  Large Reasoning Models",
+  "abstract": "Reinforcement learning with verifiable rewards (RLVR) has delivered\nimpressive gains in mathematical and multimodal reasoning and has become a\nstandard post-training paradigm for contemporary language and vision-language\nmodels. However, the RLVR recipe introduces a significant risk of capability\nregression, where models forget foundational skills after prolonged training\nwithout employing regularization strategies. We empirically confirm this\nconcern, observing that open-source reasoning models suffer performance\ndegradation on core capabilities such as perception and faithfulness. While\nimposing regularization terms like KL divergence can help prevent deviation\nfrom the base model, these terms are calculated on the current task, thus they\ndo not guarantee broader knowledge. Meanwhile, commonly used experience replay\nacross heterogeneous domains makes it nontrivial to decide how much training\nfocus each objective should receive. To address this, we propose RECAP-a replay\nstrategy with dynamic objective reweighting for general knowledge preservation.\nOur reweighting mechanism adapts in an online manner using short-horizon\nsignals of convergence and instability, shifting the post-training focus away\nfrom saturated objectives and toward underperforming or volatile ones. Our\nmethod is end-to-end and readily applicable to existing RLVR pipelines without\ntraining additional models or heavy tuning. Extensive experiments on benchmarks\nbased on Qwen2.5-VL-3B and Qwen2.5-VL-7B demonstrate the effectiveness of our\nmethod, which not only preserves general capabilities but also improves\nreasoning by enabling more flexible trade-offs among in-task rewards.",
+  "hf_url": "https://huggingface.co/papers/2510.21978",
+  "arxiv_url": "https://arxiv.org/abs/2510.21978",
+  "published_at": "2025-10-24T19:08:48.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": "facebook",
+  "tags": [
+    "reinforcement learning",
+    "verifiable rewards",
+    "capability regression",
+    "regularization",
+    "KL divergence",
+    "experience replay",
+    "dynamic objective reweighting",
+    "short-horizon signals",
+    "convergence",
+    "instability",
+    "Qwen2.5-VL-3B",
+    "Qwen2.5-VL-7B"
+  ],
+  "authors": [
+    "Hoang Phan",
+    "Xianjun Yang",
+    "Kevin Yao",
+    "Jingyu Zhang",
+    "Shengjie Bi",
+    "Xiaocheng Tang",
+    "Madian Khabsa",
+    "Lijuan Liu",
+    "Deren Lei"
+  ]
+}

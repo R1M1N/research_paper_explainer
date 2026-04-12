@@ -1,0 +1,26 @@
+{
+  "id": "2506.00643",
+  "title": "SATA-BENCH: Select All That Apply Benchmark for Multiple Choice\n  Questions",
+  "abstract": "Large language models (LLMs) are increasingly evaluated on single-answer\nmultiple-choice tasks, yet many real-world problems require identifying all\ncorrect answers from a set of options. This capability remains underexplored.\nWe introduce SATA-BENCH, the first dedicated benchmark for evaluating LLMs on\nSelect All That Apply (SATA) questions across diverse domains, including\nreading comprehension, law, and biomedicine. Our evaluation of 27 open-source\nand proprietary models reveals a significant gap: even the strongest model\nachieves only 41.8% exact match, exposing LLMs' inability to reliably identify\nall correct answers. We find that this weakness stems from two core challenges:\nselection bias - models favor certain choices regardless of content, and count\nbias - models fail to predict the correct number of answers. To address these\nissues, we propose Choice Funnel, a decoding strategy that combines token\ndebiasing with adaptive thresholding to guide models toward complete and\naccurate selections. Choice Funnel achieves up to 29% higher exact match than\ncompetitive baselines while reducing inference cost by over 64%. Our findings\nexpose fundamental limitations in current LLMs and introduce a new framework\nfor diagnosing and improving multi-answer reasoning. We release SATA-BENCH and\nChoice Funnel to promote LLM development for robust decision-making in\nrealistic, multi-answer applications.",
+  "hf_url": "https://huggingface.co/papers/2506.00643",
+  "arxiv_url": "https://arxiv.org/abs/2506.00643",
+  "published_at": "2025-05-31T17:14:21.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/sata-bench/sata-bench",
+  "org": null,
+  "tags": [
+    "Select All That Apply (SATA) questions",
+    "SATA-BENCH",
+    "token debiasing",
+    "adaptive thresholding",
+    "Choice Funnel"
+  ],
+  "authors": [
+    "Weijie Xu",
+    "Shixian Cui",
+    "Xi Fang",
+    "Chi Xue",
+    "Stephanie Eckman",
+    "Chandan Reddy"
+  ]
+}

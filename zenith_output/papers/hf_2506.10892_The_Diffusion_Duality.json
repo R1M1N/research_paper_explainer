@@ -1,0 +1,27 @@
+{
+  "id": "2506.10892",
+  "title": "The Diffusion Duality",
+  "abstract": "Uniform-state discrete diffusion models hold the promise of fast text\ngeneration due to their inherent ability to self-correct. However, they are\ntypically outperformed by autoregressive models and masked diffusion models. In\nthis work, we narrow this performance gap by leveraging a key insight:\nUniform-state diffusion processes naturally emerge from an underlying Gaussian\ndiffusion. Our method, Duo, transfers powerful techniques from Gaussian\ndiffusion to improve both training and sampling. First, we introduce a\ncurriculum learning strategy guided by the Gaussian process, doubling training\nspeed by reducing variance. Models trained with curriculum learning surpass\nautoregressive models in zero-shot perplexity on 3 of 7 benchmarks. Second, we\npresent Discrete Consistency Distillation, which adapts consistency\ndistillation from the continuous to the discrete setting. This algorithm\nunlocks few-step generation in diffusion language models by accelerating\nsampling by two orders of magnitude. We provide the code and model checkpoints\non the project page: http://s-sahoo.github.io/duo",
+  "hf_url": "https://huggingface.co/papers/2506.10892",
+  "arxiv_url": "https://arxiv.org/abs/2506.10892",
+  "published_at": "2025-06-12T16:55:35.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/s-sahoo/duo",
+  "org": null,
+  "tags": [
+    "discrete diffusion models",
+    "Gaussian diffusion",
+    "curriculum learning",
+    "Discrete Consistency Distillation",
+    "zero-shot perplexity",
+    "few-step generation"
+  ],
+  "authors": [
+    "Subham Sekhar Sahoo",
+    "Justin Deschenaux",
+    "Aaron Gokaslan",
+    "Guanghan Wang",
+    "Justin Chiu",
+    "Volodymyr Kuleshov"
+  ]
+}

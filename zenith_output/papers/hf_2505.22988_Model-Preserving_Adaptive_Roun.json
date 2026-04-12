@@ -1,0 +1,28 @@
+{
+  "id": "2505.22988",
+  "title": "Model-Preserving Adaptive Rounding",
+  "abstract": "The main goal of post-training quantization (PTQ) is to produced a compressed\nmodel whose output distribution is as close to the original model's as\npossible. To do this tractably, almost all LLM PTQ algorithms quantize linear\nlayers by independently minimizing the immediate activation error. However,\nthis localized objective ignores the effect of subsequent layers, so reducing\nit does not necessarily give a closer model. In this work, we introduce Yet\nAnother Quantization Algorithm (YAQA), an adaptive rounding algorithm that uses\nKronecker-factored approximations of each linear layer's Hessian with respect\nto the full model KL divergence. YAQA consists of two components:\nKronecker-factored sketches of the full layerwise Hessian that can be tractably\ncomputed for hundred-billion parameter LLMs, and a quantizer-independent\nrounding algorithm that uses these sketches and comes with theoretical\nguarantees. Across a wide range of models and quantizers, YAQA empirically\nreduces the KL divergence to the original model by approx 30% while\nachieving state of the art performance on downstream tasks.",
+  "hf_url": "https://huggingface.co/papers/2505.22988",
+  "arxiv_url": "https://arxiv.org/abs/2505.22988",
+  "published_at": "2025-05-29T01:53:00.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/Cornell-RelaxML/yaqa",
+  "org": null,
+  "tags": [
+    "post-training quantization",
+    "LLM PTQ",
+    "linear layers",
+    "activation error",
+    "Kronecker-factored approximations",
+    "Hessian",
+    "full model KL divergence",
+    "quantizer-independent",
+    "rounding algorithm",
+    "theoretical guarantees"
+  ],
+  "authors": [
+    "Albert Tseng",
+    "Zhaofeng Sun",
+    "Christopher De Sa"
+  ]
+}

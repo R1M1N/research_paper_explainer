@@ -1,0 +1,33 @@
+{
+  "id": "2601.03194",
+  "title": "X-MuTeST: A Multilingual Benchmark for Explainable Hate Speech Detection and A Novel LLM-consulted Explanation Framework",
+  "abstract": "Hate speech detection on social media faces challenges in both accuracy and explainability, especially for underexplored Indic languages. We propose a novel explainability-guided training framework, X-MuTeST (eXplainable Multilingual haTe Speech deTection), for hate speech detection that combines high-level semantic reasoning from large language models (LLMs) with traditional attention-enhancing techniques. We extend this research to Hindi and Telugu alongside English by providing benchmark human-annotated rationales for each word to justify the assigned class label. The X-MuTeST explainability method computes the difference between the prediction probabilities of the original text and those of unigrams, bigrams, and trigrams. Final explanations are computed as the union between LLM explanations and X-MuTeST explanations. We show that leveraging human rationales during training enhances both classification performance and explainability. Moreover, combining human rationales with our explainability method to refine the model attention yields further improvements. We evaluate explainability using Plausibility metrics such as Token-F1 and IOU-F1 and Faithfulness metrics such as Comprehensiveness and Sufficiency. By focusing on under-resourced languages, our work advances hate speech detection across diverse linguistic contexts. Our dataset includes token-level rationale annotations for 6,004 Hindi, 4,492 Telugu, and 6,334 English samples. Data and code are available on https://github.com/ziarehman30/X-MuTeST",
+  "hf_url": "https://huggingface.co/papers/2601.03194",
+  "arxiv_url": "https://arxiv.org/abs/2601.03194",
+  "published_at": "2026-01-06T17:16:45.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/ziarehman30/X-MuTeST",
+  "org": null,
+  "tags": [
+    "explainability-guided training",
+    "large language models",
+    "attention-enhancing techniques",
+    "hate speech detection",
+    "multilingual",
+    "token-level rationale annotations",
+    "Plausibility metrics",
+    "Faithfulness metrics",
+    "Token-F1",
+    "IOU-F1",
+    "Comprehensiveness",
+    "Sufficiency"
+  ],
+  "authors": [
+    "Mohammad Zia Ur Rehman",
+    "Sai Kartheek Reddy Kasu",
+    "Shashivardhan Reddy Koppula",
+    "Sai Rithwik Reddy Chirra",
+    "Shwetank Shekhar Singh",
+    "Nagendra Kumar"
+  ]
+}

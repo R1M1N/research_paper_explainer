@@ -1,0 +1,28 @@
+{
+  "id": "2510.15804",
+  "title": "Emergence of Linear Truth Encodings in Language Models",
+  "abstract": "Recent probing studies reveal that large language models exhibit linear\nsubspaces that separate true from false statements, yet the mechanism behind\ntheir emergence is unclear. We introduce a transparent, one-layer transformer\ntoy model that reproduces such truth subspaces end-to-end and exposes one\nconcrete route by which they can arise. We study one simple setting in which\ntruth encoding can emerge: a data distribution where factual statements\nco-occur with other factual statements (and vice-versa), encouraging the model\nto learn this distinction in order to lower the LM loss on future tokens. We\ncorroborate this pattern with experiments in pretrained language models.\nFinally, in the toy setting we observe a two-phase learning dynamic: networks\nfirst memorize individual factual associations in a few steps, then -- over a\nlonger horizon -- learn to linearly separate true from false, which in turn\nlowers language-modeling loss. Together, these results provide both a\nmechanistic demonstration and an empirical motivation for how and why linear\ntruth representations can emerge in language models.",
+  "hf_url": "https://huggingface.co/papers/2510.15804",
+  "arxiv_url": "https://arxiv.org/abs/2510.15804",
+  "published_at": "2025-10-17T16:30:07.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "linear subspaces",
+    "truth subspaces",
+    "one-layer transformer",
+    "truth encoding",
+    "factual statements",
+    "LM loss",
+    "language-modeling loss"
+  ],
+  "authors": [
+    "Shauli Ravfogel",
+    "Gilad Yehudai",
+    "Tal Linzen",
+    "Joan Bruna",
+    "Alberto Bietti"
+  ]
+}

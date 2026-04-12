@@ -1,0 +1,28 @@
+{
+  "id": "2602.14941",
+  "title": "AnchorWeave: World-Consistent Video Generation with Retrieved Local Spatial Memories",
+  "abstract": "Maintaining spatial world consistency over long horizons remains a central challenge for camera-controllable video generation. Existing memory-based approaches often condition generation on globally reconstructed 3D scenes by rendering anchor videos from the reconstructed geometry in the history. However, reconstructing a global 3D scene from multiple views inevitably introduces cross-view misalignment, as pose and depth estimation errors cause the same surfaces to be reconstructed at slightly different 3D locations across views. When fused, these inconsistencies accumulate into noisy geometry that contaminates the conditioning signals and degrades generation quality. We introduce AnchorWeave, a memory-augmented video generation framework that replaces a single misaligned global memory with multiple clean local geometric memories and learns to reconcile their cross-view inconsistencies. To this end, AnchorWeave performs coverage-driven local memory retrieval aligned with the target trajectory and integrates the selected local memories through a multi-anchor weaving controller during generation. Extensive experiments demonstrate that AnchorWeave significantly improves long-term scene consistency while maintaining strong visual quality, with ablation and analysis studies further validating the effectiveness of local geometric conditioning, multi-anchor control, and coverage-driven retrieval.",
+  "hf_url": "https://huggingface.co/papers/2602.14941",
+  "arxiv_url": "https://arxiv.org/abs/2602.14941",
+  "published_at": "2026-02-16T17:23:08.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/wz0919/AnchorWeave",
+  "org": "UNC-ChapelHill",
+  "tags": [
+    "camera-controllable video generation",
+    "memory-based approaches",
+    "3D scene reconstruction",
+    "cross-view misalignment",
+    "local geometric memories",
+    "multi-anchor weaving controller",
+    "coverage-driven retrieval"
+  ],
+  "authors": [
+    "Zun Wang",
+    "Han Lin",
+    "Jaehong Yoon",
+    "Jaemin Cho",
+    "Yue Zhang",
+    "Mohit Bansal"
+  ]
+}

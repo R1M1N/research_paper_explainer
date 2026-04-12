@@ -1,0 +1,32 @@
+{
+  "id": "2509.20186",
+  "title": "Thinking Augmented Pre-training",
+  "abstract": "This paper introduces a simple and scalable approach to improve the data\nefficiency of large language model (LLM) training by augmenting existing text\ndata with thinking trajectories. The compute for pre-training LLMs has been\ngrowing at an unprecedented rate, while the availability of high-quality data\nremains limited. Consequently, maximizing the utility of available data\nconstitutes a significant research challenge. A primary impediment is that\ncertain high-quality tokens are difficult to learn given a fixed model\ncapacity, as the underlying rationale for a single token can be exceptionally\ncomplex and deep. To address this issue, we propose Thinking augmented\nPre-Training (TPT), a universal methodology that augments text with\nautomatically generated thinking trajectories. Such augmentation effectively\nincreases the volume of the training data and makes high-quality tokens more\nlearnable through step-by-step reasoning and decomposition. We apply TPT across\ndiverse training configurations up to 100B tokens, encompassing pre-training\nwith both constrained and abundant data, as well as mid-training from strong\nopen-source checkpoints. Experimental results indicate that our method\nsubstantially improves the performance of LLMs across various model sizes and\nfamilies. Notably, TPT enhances the data efficiency of LLM pre-training by a\nfactor of 3. For a 3B parameter model, it improves the post-training\nperformance by over 10% on several challenging reasoning benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2509.20186",
+  "arxiv_url": "https://arxiv.org/abs/2509.20186",
+  "published_at": "2025-09-24T14:45:13.000Z",
+  "upvotes": 23,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language model",
+    "thinking trajectories",
+    "pre-training",
+    "data efficiency",
+    "high-quality tokens",
+    "step-by-step reasoning",
+    "decomposition",
+    "constrained data",
+    "abundant data",
+    "mid-training",
+    "open-source checkpoints",
+    "reasoning benchmarks"
+  ],
+  "authors": [
+    "Liang Wang",
+    "Nan Yang",
+    "Shaohan Huang",
+    "Li Dong",
+    "Furu Wei"
+  ]
+}

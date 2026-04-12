@@ -1,0 +1,43 @@
+{
+  "id": "2502.17055",
+  "title": "Stable-SPAM: How to Train in 4-Bit More Stably than 16-Bit Adam",
+  "abstract": "This paper comprehensively evaluates several recently proposed optimizers for\n4-bit training, revealing that low-bit precision amplifies sensitivity to\nlearning rates and often causes unstable gradient norms, leading to divergence\nat higher learning rates. Among these, SPAM, a recent optimizer featuring\nmomentum reset and spike-aware gradient clipping, achieves the best performance\nacross various bit levels, but struggles to stabilize gradient norms, requiring\ncareful learning rate tuning. To address these limitations, we propose\nStable-SPAM, which incorporates enhanced gradient normalization and clipping\ntechniques. In particular, Stable-SPAM (1) adaptively updates the clipping\nthreshold for spiked gradients by tracking their historical maxima; (2)\nnormalizes the entire gradient matrix based on its historical l_2-norm\nstatistics; and (3) inherits momentum reset from SPAM to periodically reset\nthe first and second moments of Adam, mitigating the accumulation of spiked\ngradients. Extensive experiments show that Stable-SPAM effectively stabilizes\ngradient norms in 4-bit LLM training, delivering superior performance compared\nto Adam and SPAM. Notably, our 4-bit LLaMA-1B model trained with Stable-SPAM\noutperforms the BF16 LLaMA-1B trained with Adam by up to 2 perplexity.\nFurthermore, when both models are trained in 4-bit, Stable-SPAM achieves the\nsame loss as Adam while requiring only about half the training steps. Code is\navailable at https://github.com/TianjinYellow/StableSPAM.git.",
+  "hf_url": "https://huggingface.co/papers/2502.17055",
+  "arxiv_url": "https://arxiv.org/abs/2502.17055",
+  "published_at": "2025-02-24T11:09:15.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/tianjinyellow/stablespam",
+  "org": null,
+  "tags": [
+    "4-bit training",
+    "low-bit precision",
+    "learning rates",
+    "gradient norms",
+    "divergence",
+    "SPAM",
+    "momentum reset",
+    "spike-aware gradient clipping",
+    "Stable-SPAM",
+    "adaptive clipping threshold",
+    "historical maxima",
+    "$l_2$-norm statistics",
+    "Adam",
+    "LLM training",
+    "LLaMA-1B",
+    "perplexity",
+    "training steps"
+  ],
+  "authors": [
+    "Tianjin Huang",
+    "Haotian Hu",
+    "Zhenyu Zhang",
+    "Gaojie Jin",
+    "Xiang Li",
+    "Li Shen",
+    "Tianlong Chen",
+    "Lu Liu",
+    "Qingsong Wen",
+    "Zhangyang Wang",
+    "Shiwei Liu"
+  ]
+}

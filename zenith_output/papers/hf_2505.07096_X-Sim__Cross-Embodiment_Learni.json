@@ -1,0 +1,30 @@
+{
+  "id": "2505.07096",
+  "title": "X-Sim: Cross-Embodiment Learning via Real-to-Sim-to-Real",
+  "abstract": "Human videos offer a scalable way to train robot manipulation policies, but\nlack the action labels needed by standard imitation learning algorithms.\nExisting cross-embodiment approaches try to map human motion to robot actions,\nbut often fail when the embodiments differ significantly. We propose X-Sim, a\nreal-to-sim-to-real framework that uses object motion as a dense and\ntransferable signal for learning robot policies. X-Sim starts by reconstructing\na photorealistic simulation from an RGBD human video and tracking object\ntrajectories to define object-centric rewards. These rewards are used to train\na reinforcement learning (RL) policy in simulation. The learned policy is then\ndistilled into an image-conditioned diffusion policy using synthetic rollouts\nrendered with varied viewpoints and lighting. To transfer to the real world,\nX-Sim introduces an online domain adaptation technique that aligns real and\nsimulated observations during deployment. Importantly, X-Sim does not require\nany robot teleoperation data. We evaluate it across 5 manipulation tasks in 2\nenvironments and show that it: (1) improves task progress by 30% on average\nover hand-tracking and sim-to-real baselines, (2) matches behavior cloning with\n10x less data collection time, and (3) generalizes to new camera viewpoints and\ntest-time changes. Code and videos are available at\nhttps://portal-cornell.github.io/X-Sim/.",
+  "hf_url": "https://huggingface.co/papers/2505.07096",
+  "arxiv_url": "https://arxiv.org/abs/2505.07096",
+  "published_at": "2025-05-11T19:04:00.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/portal-cornell/X-Sim",
+  "org": null,
+  "tags": [
+    "photorealistic simulation",
+    "object-centric rewards",
+    "reinforcement learning",
+    "diffusion policy",
+    "synthetic rollouts",
+    "domain adaptation",
+    "hand-tracking",
+    "sim-to-real"
+  ],
+  "authors": [
+    "Prithwish Dan",
+    "Kushal Kedia",
+    "Angela Chao",
+    "Edward Weiyi Duan",
+    "Maximus Adrian Pace",
+    "Wei-Chiu Ma",
+    "Sanjiban Choudhury"
+  ]
+}

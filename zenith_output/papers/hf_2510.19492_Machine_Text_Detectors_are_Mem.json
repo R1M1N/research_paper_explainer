@@ -1,0 +1,27 @@
+{
+  "id": "2510.19492",
+  "title": "Machine Text Detectors are Membership Inference Attacks",
+  "abstract": "Although membership inference attacks (MIAs) and machine-generated text\ndetection target different goals, identifying training samples and synthetic\ntexts, their methods often exploit similar signals based on a language model's\nprobability distribution. Despite this shared methodological foundation, the\ntwo tasks have been independently studied, which may lead to conclusions that\noverlook stronger methods and valuable insights developed in the other task. In\nthis work, we theoretically and empirically investigate the transferability,\ni.e., how well a method originally developed for one task performs on the\nother, between MIAs and machine text detection. For our theoretical\ncontribution, we prove that the metric that achieves the asymptotically highest\nperformance on both tasks is the same. We unify a large proportion of the\nexisting literature in the context of this optimal metric and hypothesize that\nthe accuracy with which a given method approximates this metric is directly\ncorrelated with its transferability. Our large-scale empirical experiments,\nincluding 7 state-of-the-art MIA methods and 5 state-of-the-art machine text\ndetectors across 13 domains and 10 generators, demonstrate very strong rank\ncorrelation (rho > 0.6) in cross-task performance. We notably find that\nBinoculars, originally designed for machine text detection, achieves\nstate-of-the-art performance on MIA benchmarks as well, demonstrating the\npractical impact of the transferability. Our findings highlight the need for\ngreater cross-task awareness and collaboration between the two research\ncommunities. To facilitate cross-task developments and fair evaluations, we\nintroduce MINT, a unified evaluation suite for MIAs and machine-generated text\ndetection, with implementation of 15 recent methods from both tasks.",
+  "hf_url": "https://huggingface.co/papers/2510.19492",
+  "arxiv_url": "https://arxiv.org/abs/2510.19492",
+  "published_at": "2025-10-22T11:39:01.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/ryuryukke/mint",
+  "org": null,
+  "tags": [
+    "membership inference attacks",
+    "machine-generated text detection",
+    "language model",
+    "probability distribution",
+    "transferability",
+    "Binoculars",
+    "MINT"
+  ],
+  "authors": [
+    "Ryuto Koike",
+    "Liam Dugan",
+    "Masahiro Kaneko",
+    "Chris Callison-Burch",
+    "Naoaki Okazaki"
+  ]
+}

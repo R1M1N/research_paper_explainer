@@ -1,0 +1,29 @@
+{
+  "id": "2509.25944",
+  "title": "NuRisk: A Visual Question Answering Dataset for Agent-Level Risk\n  Assessment in Autonomous Driving",
+  "abstract": "Understanding risk in autonomous driving requires not only perception and\nprediction, but also high-level reasoning about agent behavior and context.\nCurrent Vision Language Models (VLMs)-based methods primarily ground agents in\nstatic images and provide qualitative judgments, lacking the spatio-temporal\nreasoning needed to capture how risks evolve over time. To address this gap, we\npropose NuRisk, a comprehensive Visual Question Answering (VQA) dataset\ncomprising 2,900 scenarios and 1.1 million agent-level samples, built on\nreal-world data from nuScenes and Waymo, supplemented with safety-critical\nscenarios from the CommonRoad simulator. The dataset provides Bird-Eye-View\n(BEV) based sequential images with quantitative, agent-level risk annotations,\nenabling spatio-temporal reasoning. We benchmark well-known VLMs across\ndifferent prompting techniques and find that they fail to perform explicit\nspatio-temporal reasoning, resulting in a peak accuracy of 33% at high latency.\nTo address these shortcomings, our fine-tuned 7B VLM agent improves accuracy to\n41% and reduces latency by 75%, demonstrating explicit spatio-temporal\nreasoning capabilities that proprietary models lacked. While this represents a\nsignificant step forward, the modest accuracy underscores the profound\nchallenge of the task, establishing NuRisk as a critical benchmark for\nadvancing spatio-temporal reasoning in autonomous driving.",
+  "hf_url": "https://huggingface.co/papers/2509.25944",
+  "arxiv_url": "https://arxiv.org/abs/2509.25944",
+  "published_at": "2025-09-30T08:37:31.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Visual Question Answering (VQA)",
+    "Vision Language Models (VLMs)",
+    "spatio-temporal reasoning",
+    "Bird-Eye-View (BEV)",
+    "agent-level risk annotations",
+    "nuScenes",
+    "Waymo",
+    "CommonRoad simulator",
+    "fine-tuned VLM"
+  ],
+  "authors": [
+    "Yuan Gao",
+    "Mattia Piccinini",
+    "Roberto Brusnicki",
+    "Yuchen Zhang",
+    "Johannes Betz"
+  ]
+}

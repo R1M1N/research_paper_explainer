@@ -1,0 +1,27 @@
+{
+  "id": "2506.16349",
+  "title": "Watermarking Autoregressive Image Generation",
+  "abstract": "Watermarking the outputs of generative models has emerged as a promising\napproach for tracking their provenance. Despite significant interest in\nautoregressive image generation models and their potential for misuse, no prior\nwork has attempted to watermark their outputs at the token level. In this work,\nwe present the first such approach by adapting language model watermarking\ntechniques to this setting. We identify a key challenge: the lack of reverse\ncycle-consistency (RCC), wherein re-tokenizing generated image tokens\nsignificantly alters the token sequence, effectively erasing the watermark. To\naddress this and to make our method robust to common image transformations,\nneural compression, and removal attacks, we introduce (i) a custom\ntokenizer-detokenizer finetuning procedure that improves RCC, and (ii) a\ncomplementary watermark synchronization layer. As our experiments demonstrate,\nour approach enables reliable and robust watermark detection with theoretically\ngrounded p-values.",
+  "hf_url": "https://huggingface.co/papers/2506.16349",
+  "arxiv_url": "https://arxiv.org/abs/2506.16349",
+  "published_at": "2025-06-19T14:25:51.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/facebookresearch/wmar",
+  "org": null,
+  "tags": [
+    "autoregressive image generation models",
+    "watermarking",
+    "token level",
+    "language model watermarking",
+    "reverse cycle-consistency",
+    "tokenizer-detokenizer",
+    "synchronization layer"
+  ],
+  "authors": [
+    "Nikola Jovanovi\u0107",
+    "Ismail Labiad",
+    "Tom\u00e1\u0161 Sou\u010dek",
+    "Martin Vechev",
+    "Pierre Fernandez"
+  ]
+}

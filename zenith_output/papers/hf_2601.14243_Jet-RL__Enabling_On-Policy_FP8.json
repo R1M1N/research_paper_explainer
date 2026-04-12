@@ -1,0 +1,39 @@
+{
+  "id": "2601.14243",
+  "title": "Jet-RL: Enabling On-Policy FP8 Reinforcement Learning with Unified Training and Rollout Precision Flow",
+  "abstract": "Reinforcement learning (RL) is essential for enhancing the complex reasoning capabilities of large language models (LLMs). However, existing RL training pipelines are computationally inefficient and resource-intensive, with the rollout phase accounting for over 70% of total training time. Quantized RL training, particularly using FP8 precision, offers a promising approach to mitigating this bottleneck. A commonly adopted strategy applies FP8 precision during rollout while retaining BF16 precision for training. In this work, we present the first comprehensive study of FP8 RL training and demonstrate that the widely used BF16-training + FP8-rollout strategy suffers from severe training instability and catastrophic accuracy collapse under long-horizon rollouts and challenging tasks. Our analysis shows that these failures stem from the off-policy nature of the approach, which introduces substantial numerical mismatch between training and inference. Motivated by these observations, we propose Jet-RL, an FP8 RL training framework that enables robust and stable RL optimization. The key idea is to adopt a unified FP8 precision flow for both training and rollout, thereby minimizing numerical discrepancies and eliminating the need for inefficient inter-step calibration. Extensive experiments validate the effectiveness of Jet-RL: our method achieves up to 33% speedup in the rollout phase, up to 41% speedup in the training phase, and a 16% end-to-end speedup over BF16 training, while maintaining stable convergence across all settings and incurring negligible accuracy degradation.",
+  "hf_url": "https://huggingface.co/papers/2601.14243",
+  "arxiv_url": "https://arxiv.org/abs/2601.14243",
+  "published_at": "2026-01-20T18:54:31.000Z",
+  "upvotes": 22,
+  "github_url": null,
+  "org": "nvidia",
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "quantized RL training",
+    "FP8 precision",
+    "BF16 precision",
+    "rollout phase",
+    "training instability",
+    "accuracy collapse",
+    "off-policy approach",
+    "numerical mismatch",
+    "Jet-RL",
+    "unified FP8 precision flow",
+    "inter-step calibration",
+    "end-to-end speedup"
+  ],
+  "authors": [
+    "Haocheng Xi",
+    "Charlie Ruan",
+    "Peiyuan Liao",
+    "Yujun Lin",
+    "Han Cai",
+    "Yilong Zhao",
+    "Shuo Yang",
+    "Kurt Keutzer",
+    "Song Han",
+    "Ligeng Zhu"
+  ]
+}

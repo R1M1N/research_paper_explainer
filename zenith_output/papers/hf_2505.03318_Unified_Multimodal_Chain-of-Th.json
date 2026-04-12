@@ -1,0 +1,34 @@
+{
+  "id": "2505.03318",
+  "title": "Unified Multimodal Chain-of-Thought Reward Model through Reinforcement\n  Fine-Tuning",
+  "abstract": "Recent advances in multimodal Reward Models (RMs) have shown significant\npromise in delivering reward signals to align vision models with human\npreferences. However, current RMs are generally restricted to providing direct\nresponses or engaging in shallow reasoning processes with limited depth, often\nleading to inaccurate reward signals. We posit that incorporating explicit long\nchains of thought (CoT) into the reward reasoning process can significantly\nstrengthen their reliability and robustness. Furthermore, we believe that once\nRMs internalize CoT reasoning, their direct response accuracy can also be\nimproved through implicit reasoning capabilities. To this end, this paper\nproposes UnifiedReward-Think, the first unified multimodal CoT-based reward\nmodel, capable of multi-dimensional, step-by-step long-chain reasoning for both\nvisual understanding and generation reward tasks. Specifically, we adopt an\nexploration-driven reinforcement fine-tuning approach to elicit and incentivize\nthe model's latent complex reasoning ability: (1) We first use a small amount\nof image generation preference data to distill the reasoning process of GPT-4o,\nwhich is then used for the model's cold start to learn the format and structure\nof CoT reasoning. (2) Subsequently, by leveraging the model's prior knowledge\nand generalization capabilities, we prepare large-scale unified multimodal\npreference data to elicit the model's reasoning process across various vision\ntasks. During this phase, correct reasoning outputs are retained for rejection\nsampling to refine the model (3) while incorrect predicted samples are finally\nused for Group Relative Policy Optimization (GRPO) based reinforcement\nfine-tuning, enabling the model to explore diverse reasoning paths and optimize\nfor correct and robust solutions. Extensive experiments across various vision\nreward tasks demonstrate the superiority of our model.",
+  "hf_url": "https://huggingface.co/papers/2505.03318",
+  "arxiv_url": "https://arxiv.org/abs/2505.03318",
+  "published_at": "2025-05-06T08:46:41.000Z",
+  "upvotes": 92,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reward Models",
+    "multimodal Reward Models",
+    "long chains of thought",
+    "reasoning process",
+    "UnifiedReward-Think",
+    "exploration-driven reinforcement fine-tuning",
+    "GPT-4o",
+    "cold start",
+    "large-scale unified multimodal preference data",
+    "Group Relative Policy Optimization",
+    "GRPO",
+    "vision reward tasks"
+  ],
+  "authors": [
+    "Yibin Wang",
+    "Zhimin Li",
+    "Yuhang Zang",
+    "Chunyu Wang",
+    "Qinglin Lu",
+    "Cheng Jin",
+    "Jiaqi Wang"
+  ]
+}

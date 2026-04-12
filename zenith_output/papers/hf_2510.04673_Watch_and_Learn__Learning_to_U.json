@@ -1,0 +1,26 @@
+{
+  "id": "2510.04673",
+  "title": "Watch and Learn: Learning to Use Computers from Online Videos",
+  "abstract": "Computer use agents (CUAs) need to plan task workflows grounded in diverse,\never-changing applications and environments, but learning is hindered by the\nscarcity of large-scale, high-quality training data in the target application.\nExisting datasets are domain-specific, static, and costly to annotate, while\ncurrent synthetic data generation methods often yield simplistic or misaligned\ntask demonstrations. To address these limitations, we introduce Watch & Learn\n(W&L), a framework that converts human demonstration videos readily available\non the Internet into executable UI trajectories at scale. Instead of directly\ngenerating trajectories or relying on ad hoc reasoning heuristics, we cast the\nproblem as an inverse dynamics objective: predicting the user's action from\nconsecutive screen states. This formulation reduces manual engineering, is\neasier to learn, and generalizes more robustly across applications. Concretely,\nwe develop an inverse dynamics labeling pipeline with task-aware video\nretrieval, generate over 53k high-quality trajectories from raw web videos, and\ndemonstrate that these trajectories improve CUAs both as in-context\ndemonstrations and as supervised training data. On the challenging OSWorld\nbenchmark, UI trajectories extracted with W&L consistently enhance both\ngeneral-purpose and state-of-the-art frameworks in-context, and deliver\nstronger gains for open-source models under supervised training. These results\nhighlight web-scale human demonstration videos as a practical and scalable\nfoundation for advancing CUAs towards real-world deployment.",
+  "hf_url": "https://huggingface.co/papers/2510.04673",
+  "arxiv_url": "https://arxiv.org/abs/2510.04673",
+  "published_at": "2025-10-06T10:29:00.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": "google",
+  "tags": [
+    "inverse dynamics",
+    "task-aware video retrieval",
+    "UI trajectories",
+    "OSWorld benchmark"
+  ],
+  "authors": [
+    "Chan Hee Song",
+    "Yiwen Song",
+    "Palash Goyal",
+    "Yu Su",
+    "Oriana Riva",
+    "Hamid Palangi",
+    "Tomas Pfister"
+  ]
+}

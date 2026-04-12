@@ -1,0 +1,31 @@
+{
+  "id": "2503.10614",
+  "title": "ConsisLoRA: Enhancing Content and Style Consistency for LoRA-based Style\n  Transfer",
+  "abstract": "Style transfer involves transferring the style from a reference image to the\ncontent of a target image. Recent advancements in LoRA-based (Low-Rank\nAdaptation) methods have shown promise in effectively capturing the style of a\nsingle image. However, these approaches still face significant challenges such\nas content inconsistency, style misalignment, and content leakage. In this\npaper, we comprehensively analyze the limitations of the standard diffusion\nparameterization, which learns to predict noise, in the context of style\ntransfer. To address these issues, we introduce ConsisLoRA, a LoRA-based method\nthat enhances both content and style consistency by optimizing the LoRA weights\nto predict the original image rather than noise. We also propose a two-step\ntraining strategy that decouples the learning of content and style from the\nreference image. To effectively capture both the global structure and local\ndetails of the content image, we introduce a stepwise loss transition strategy.\nAdditionally, we present an inference guidance method that enables continuous\ncontrol over content and style strengths during inference. Through both\nqualitative and quantitative evaluations, our method demonstrates significant\nimprovements in content and style consistency while effectively reducing\ncontent leakage.",
+  "hf_url": "https://huggingface.co/papers/2503.10614",
+  "arxiv_url": "https://arxiv.org/abs/2503.10614",
+  "published_at": "2025-03-13T17:55:58.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/000linlin/ConsisLoRA",
+  "org": null,
+  "tags": [
+    "LoRA",
+    "ConsisLoRA",
+    "diffusion parameterization",
+    "content consistency",
+    "style consistency",
+    "style misalignment",
+    "content leakage",
+    "two-step training",
+    "stepwise loss transition",
+    "inference guidance"
+  ],
+  "authors": [
+    "Bolin Chen",
+    "Baoquan Zhao",
+    "Haoran Xie",
+    "Yi Cai",
+    "Qing Li",
+    "Xudong Mao"
+  ]
+}

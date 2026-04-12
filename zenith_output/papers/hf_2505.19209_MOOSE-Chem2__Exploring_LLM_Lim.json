@@ -1,0 +1,30 @@
+{
+  "id": "2505.19209",
+  "title": "MOOSE-Chem2: Exploring LLM Limits in Fine-Grained Scientific Hypothesis\n  Discovery via Hierarchical Search",
+  "abstract": "Large language models (LLMs) have shown promise in automating scientific\nhypothesis generation, yet existing approaches primarily yield coarse-grained\nhypotheses lacking critical methodological and experimental details. We\nintroduce and formally define the novel task of fine-grained scientific\nhypothesis discovery, which entails generating detailed, experimentally\nactionable hypotheses from coarse initial research directions. We frame this as\na combinatorial optimization problem and investigate the upper limits of LLMs'\ncapacity to solve it when maximally leveraged. Specifically, we explore four\nfoundational questions: (1) how to best harness an LLM's internal heuristics to\nformulate the fine-grained hypothesis it itself would judge as the most\npromising among all the possible hypotheses it might generate, based on its own\ninternal scoring-thus defining a latent reward landscape over the hypothesis\nspace; (2) whether such LLM-judged better hypotheses exhibit stronger alignment\nwith ground-truth hypotheses; (3) whether shaping the reward landscape using an\nensemble of diverse LLMs of similar capacity yields better outcomes than\ndefining it with repeated instances of the strongest LLM among them; and (4)\nwhether an ensemble of identical LLMs provides a more reliable reward landscape\nthan a single LLM. To address these questions, we propose a hierarchical search\nmethod that incrementally proposes and integrates details into the hypothesis,\nprogressing from general concepts to specific experimental configurations. We\nshow that this hierarchical process smooths the reward landscape and enables\nmore effective optimization. Empirical evaluations on a new benchmark of\nexpert-annotated fine-grained hypotheses from recent chemistry literature show\nthat our method consistently outperforms strong baselines.",
+  "hf_url": "https://huggingface.co/papers/2505.19209",
+  "arxiv_url": "https://arxiv.org/abs/2505.19209",
+  "published_at": "2025-05-25T16:13:46.000Z",
+  "upvotes": 23,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "fine-grained scientific hypothesis discovery",
+    "combinatorial optimization",
+    "latent reward landscape",
+    "hierarchical search method"
+  ],
+  "authors": [
+    "Zonglin Yang",
+    "Wanhao Liu",
+    "Ben Gao",
+    "Yujie Liu",
+    "Wei Li",
+    "Tong Xie",
+    "Lidong Bing",
+    "Wanli Ouyang",
+    "Erik Cambria",
+    "Dongzhan Zhou"
+  ]
+}

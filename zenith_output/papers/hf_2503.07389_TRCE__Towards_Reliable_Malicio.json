@@ -1,0 +1,33 @@
+{
+  "id": "2503.07389",
+  "title": "TRCE: Towards Reliable Malicious Concept Erasure in Text-to-Image\n  Diffusion Models",
+  "abstract": "Recent advances in text-to-image diffusion models enable photorealistic image\ngeneration, but they also risk producing malicious content, such as NSFW\nimages. To mitigate risk, concept erasure methods are studied to facilitate the\nmodel to unlearn specific concepts. However, current studies struggle to fully\nerase malicious concepts implicitly embedded in prompts (e.g., metaphorical\nexpressions or adversarial prompts) while preserving the model's normal\ngeneration capability. To address this challenge, our study proposes TRCE,\nusing a two-stage concept erasure strategy to achieve an effective trade-off\nbetween reliable erasure and knowledge preservation. Firstly, TRCE starts by\nerasing the malicious semantics implicitly embedded in textual prompts. By\nidentifying a critical mapping objective(i.e., the [EoT] embedding), we\noptimize the cross-attention layers to map malicious prompts to contextually\nsimilar prompts but with safe concepts. This step prevents the model from being\noverly influenced by malicious semantics during the denoising process.\nFollowing this, considering the deterministic properties of the sampling\ntrajectory of the diffusion model, TRCE further steers the early denoising\nprediction toward the safe direction and away from the unsafe one through\ncontrastive learning, thus further avoiding the generation of malicious\ncontent. Finally, we conduct comprehensive evaluations of TRCE on multiple\nmalicious concept erasure benchmarks, and the results demonstrate its\neffectiveness in erasing malicious concepts while better preserving the model's\noriginal generation ability. The code is available at:\nhttp://github.com/ddgoodgood/TRCE. CAUTION: This paper includes model-generated\ncontent that may contain offensive material.",
+  "hf_url": "https://huggingface.co/papers/2503.07389",
+  "arxiv_url": "https://arxiv.org/abs/2503.07389",
+  "published_at": "2025-03-10T14:37:53.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/ddgoodgood/TRCE",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "text-to-image",
+    "photorealistic image generation",
+    "concept erasure",
+    "malicious content",
+    "NSFW images",
+    "cross-attention layers",
+    "denoising process",
+    "contrastive learning",
+    "sampling trajectory",
+    "metaphorical expressions",
+    "adversarial prompts"
+  ],
+  "authors": [
+    "Ruidong Chen",
+    "Honglin Guo",
+    "Lanjun Wang",
+    "Chenyu Zhang",
+    "Weizhi Nie",
+    "An-An Liu"
+  ]
+}

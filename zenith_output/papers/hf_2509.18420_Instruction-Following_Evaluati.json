@@ -1,0 +1,24 @@
+{
+  "id": "2509.18420",
+  "title": "Instruction-Following Evaluation in Function Calling for Large Language\n  Models",
+  "abstract": "Function calling is a core capability of large language models, essential for\nAI agents. Existing benchmarks such as the Berkeley Function Calling\nLeaderboard (BFCL), tau^2-Bench (arXiv:2506.07982), and ACEBench\n(arXiv:2501.12851) evaluate argument correctness but do not test adherence to\nformat instructions embedded in parameter descriptions, such as enclosing\nvalues in double quotes or using ISO date formats.\n  We introduce IFEval-FC, a benchmark inspired by IFEval (arXiv:2311.07911)\nthat assesses precise instruction following in function calling. IFEval-FC\nencodes verifiable formats directly within JSON schema descriptions, for\nexample specifying that a value must not contain punctuation. It includes 750\ntest cases, each consisting of a function with an embedded format for one of\nits input parameters and a corresponding user query. Evaluation is fully\nalgorithmic, ensuring objectivity, reproducibility, and scalability.\n  Our results show that even state-of-the-art proprietary models, including\nGPT-5 and Claude 4.1 Opus, frequently fail to follow basic formatting rules,\nhighlighting a practical limitation for real-world agent systems. The complete\ncodebase and data are publicly available at\nhttps://github.com/Skripkon/IFEval-FC.",
+  "hf_url": "https://huggingface.co/papers/2509.18420",
+  "arxiv_url": "https://arxiv.org/abs/2509.18420",
+  "published_at": "2025-09-22T21:04:39.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/Skripkon/IFEval-FC",
+  "org": null,
+  "tags": [
+    "function calling",
+    "large language models",
+    "AI agents",
+    "Berkeley Function Calling Leaderboard",
+    "tau^2-Bench",
+    "ACEBench",
+    "IFEval",
+    "JSON schema descriptions"
+  ],
+  "authors": [
+    "Nikolai Skripko"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2505.03981",
+  "title": "X-Reasoner: Towards Generalizable Reasoning Across Modalities and\n  Domains",
+  "abstract": "Recent proprietary models (e.g., o3) have begun to demonstrate strong\nmultimodal reasoning capabilities. Yet, most existing open-source research\nconcentrates on training text-only reasoning models, with evaluations limited\nto mainly mathematical and general-domain tasks. Therefore, it remains unclear\nhow to effectively extend reasoning capabilities beyond text input and general\ndomains. This paper explores a fundamental research question: Is reasoning\ngeneralizable across modalities and domains? Our findings support an\naffirmative answer: General-domain text-based post-training can enable such\nstrong generalizable reasoning. Leveraging this finding, we introduce\nX-Reasoner, a vision-language model post-trained solely on general-domain text\nfor generalizable reasoning, using a two-stage approach: an initial supervised\nfine-tuning phase with distilled long chain-of-thoughts, followed by\nreinforcement learning with verifiable rewards. Experiments show that\nX-Reasoner successfully transfers reasoning capabilities to both multimodal and\nout-of-domain settings, outperforming existing state-of-the-art models trained\nwith in-domain and multimodal data across various general and medical\nbenchmarks (Figure 1). Additionally, we find that X-Reasoner's performance in\nspecialized domains can be further enhanced through continued training on\ndomain-specific text-only data. Building upon this, we introduce\nX-Reasoner-Med, a medical-specialized variant that achieves new state of the\nart on numerous text-only and multimodal medical benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2505.03981",
+  "arxiv_url": "https://arxiv.org/abs/2505.03981",
+  "published_at": "2025-05-06T21:08:27.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/microsoft/x-reasoner",
+  "org": null,
+  "tags": [
+    "multimodal reasoning",
+    "text-only reasoning models",
+    "long chain-of-thoughts",
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "verifiable rewards",
+    "vision-language model",
+    "X-Reasoner",
+    "X-Reasoner-Med"
+  ],
+  "authors": [
+    "Qianchu Liu",
+    "Sheng Zhang",
+    "Guanghui Qin",
+    "Timothy Ossowski",
+    "Yu Gu",
+    "Ying Jin",
+    "Sid Kiblawi",
+    "Sam Preston",
+    "Mu Wei",
+    "Paul Vozila",
+    "Tristan Naumann",
+    "Hoifung Poon"
+  ]
+}

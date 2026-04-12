@@ -1,0 +1,32 @@
+{
+  "id": "2509.04394",
+  "title": "Transition Models: Rethinking the Generative Learning Objective",
+  "abstract": "A fundamental dilemma in generative modeling persists: iterative diffusion\nmodels achieve outstanding fidelity, but at a significant computational cost,\nwhile efficient few-step alternatives are constrained by a hard quality\nceiling. This conflict between generation steps and output quality arises from\nrestrictive training objectives that focus exclusively on either infinitesimal\ndynamics (PF-ODEs) or direct endpoint prediction. We address this challenge by\nintroducing an exact, continuous-time dynamics equation that analytically\ndefines state transitions across any finite time interval. This leads to a\nnovel generative paradigm, Transition Models (TiM), which adapt to\narbitrary-step transitions, seamlessly traversing the generative trajectory\nfrom single leaps to fine-grained refinement with more steps. Despite having\nonly 865M parameters, TiM achieves state-of-the-art performance, surpassing\nleading models such as SD3.5 (8B parameters) and FLUX.1 (12B parameters) across\nall evaluated step counts. Importantly, unlike previous few-step generators,\nTiM demonstrates monotonic quality improvement as the sampling budget\nincreases. Additionally, when employing our native-resolution strategy, TiM\ndelivers exceptional fidelity at resolutions up to 4096x4096.",
+  "hf_url": "https://huggingface.co/papers/2509.04394",
+  "arxiv_url": "https://arxiv.org/abs/2509.04394",
+  "published_at": "2025-09-04T17:05:59.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/WZDTHU/TiM",
+  "org": null,
+  "tags": [
+    "iterative diffusion models",
+    "continuous-time dynamics equation",
+    "Transition Models (TiM)",
+    "PF-ODEs",
+    "direct endpoint prediction",
+    "state-of-the-art performance",
+    "SD3.5",
+    "FLUX.1",
+    "monotonic quality improvement",
+    "native-resolution strategy"
+  ],
+  "authors": [
+    "Zidong Wang",
+    "Yiyuan Zhang",
+    "Xiaoyu Yue",
+    "Xiangyu Yue",
+    "Yangguang Li",
+    "Wanli Ouyang",
+    "Lei Bai"
+  ]
+}

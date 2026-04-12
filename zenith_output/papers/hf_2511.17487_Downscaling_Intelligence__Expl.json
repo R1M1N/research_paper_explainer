@@ -1,0 +1,23 @@
+{
+  "id": "2511.17487",
+  "title": "Downscaling Intelligence: Exploring Perception and Reasoning Bottlenecks in Small Multimodal Models",
+  "abstract": "Scaling up multimodal models has enabled remarkable advances in visual understanding and reasoning, but practical demands call for smaller, efficient systems. In this work, we conduct a principled analysis of downscaling intelligence in multimodal models, examining how reduced large language model (LLM) capacity affects multimodal capabilities. Our initial findings reveal an interesting trend: LLM downscaling disproportionately affects visual capabilities, rather than abilities inherited from the LLM. We then examine whether this drop mainly reflects the expected decline in visual reasoning or a more fundamental loss of perceptual abilities. Isolating the effect of LLM downscaling on perception, we find performance still drops sharply, often matching or exceeding the impact on reasoning. To address this bottleneck, we introduce visual extraction tuning, which explicitly trains the model to extract instruction-relevant visual details consistently across tasks. With these extracted visual details, we then apply step-by-step reasoning to generate answers. Together, these components form our Extract+Think approach, setting a new standard for efficiency and performance in this space.",
+  "hf_url": "https://huggingface.co/papers/2511.17487",
+  "arxiv_url": "https://arxiv.org/abs/2511.17487",
+  "published_at": "2025-11-21T18:43:01.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/markendo/downscaling_intelligence",
+  "org": null,
+  "tags": [
+    "multimodal models",
+    "large language model (LLM)",
+    "downscaling",
+    "visual capabilities",
+    "visual extraction tuning",
+    "Extract+Think approach"
+  ],
+  "authors": [
+    "Mark Endo",
+    "Serena Yeung-Levy"
+  ]
+}

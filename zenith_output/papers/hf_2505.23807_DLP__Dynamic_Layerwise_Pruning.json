@@ -1,0 +1,28 @@
+{
+  "id": "2505.23807",
+  "title": "DLP: Dynamic Layerwise Pruning in Large Language Models",
+  "abstract": "Pruning has recently been widely adopted to reduce the parameter scale and\nimprove the inference efficiency of Large Language Models (LLMs). Mainstream\npruning techniques often rely on uniform layerwise pruning strategies, which\ncan lead to severe performance degradation at high sparsity levels. Recognizing\nthe varying contributions of different layers in LLMs, recent studies have\nshifted their focus toward non-uniform layerwise pruning. However, these\napproaches often rely on pre-defined values, which can result in suboptimal\nperformance. To overcome these limitations, we propose a novel method called\nDynamic Layerwise Pruning (DLP). This approach adaptively determines the\nrelative importance of each layer by integrating model weights with input\nactivation information, assigning pruning rates accordingly. Experimental\nresults show that DLP effectively preserves model performance at high sparsity\nlevels across multiple LLMs. Specifically, at 70% sparsity, DLP reduces the\nperplexity of LLaMA2-7B by 7.79 and improves the average accuracy by 2.7%\ncompared to state-of-the-art methods. Moreover, DLP is compatible with various\nexisting LLM compression techniques and can be seamlessly integrated into\nParameter-Efficient Fine-Tuning (PEFT). We release the code at\nhttps://github.com/ironartisan/DLP to facilitate future research.",
+  "hf_url": "https://huggingface.co/papers/2505.23807",
+  "arxiv_url": "https://arxiv.org/abs/2505.23807",
+  "published_at": "2025-05-27T07:35:00.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/ironartisan/dlp",
+  "org": null,
+  "tags": [
+    "pruning",
+    "Large Language Models (LLMs)",
+    "uniform layerwise pruning",
+    "non-uniform layerwise pruning",
+    "Dynamic Layerwise Pruning (DLP)",
+    "perplexity",
+    "Parameter-Efficient Fine-Tuning (PEFT)"
+  ],
+  "authors": [
+    "Yuli Chen",
+    "Bo Cheng",
+    "Jiale Han",
+    "Yingying Zhang",
+    "Yingting Li",
+    "Shuhao Zhang"
+  ]
+}

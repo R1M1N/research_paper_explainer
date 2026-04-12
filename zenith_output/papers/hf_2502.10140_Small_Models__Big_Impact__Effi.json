@@ -1,0 +1,36 @@
+{
+  "id": "2502.10140",
+  "title": "Small Models, Big Impact: Efficient Corpus and Graph-Based Adaptation of\n  Small Multilingual Language Models for Low-Resource Languages",
+  "abstract": "Low-resource languages (LRLs) face significant challenges in natural language\nprocessing (NLP) due to limited data. While current state-of-the-art large\nlanguage models (LLMs) still struggle with LRLs, smaller multilingual models\n(mLMs) such as mBERT and XLM-R offer greater promise due to a better fit of\ntheir capacity to low training data sizes. This study systematically\ninvestigates parameter-efficient adapter-based methods for adapting mLMs to\nLRLs, evaluating three architectures: Sequential Bottleneck, Invertible\nBottleneck, and Low-Rank Adaptation. Using unstructured text from GlotCC and\nstructured knowledge from ConceptNet, we show that small adaptation datasets\n(e.g., up to 1 GB of free-text or a few MB of knowledge graph data) yield gains\nin intrinsic (masked language modeling) and extrinsic tasks (topic\nclassification, sentiment analysis, and named entity recognition). We find that\nSequential Bottleneck adapters excel in language modeling, while Invertible\nBottleneck adapters slightly outperform other methods on downstream tasks due\nto better embedding alignment and larger parameter counts. Adapter-based\nmethods match or outperform full fine-tuning while using far fewer parameters,\nand smaller mLMs prove more effective for LRLs than massive LLMs like LLaMA-3,\nGPT-4, and DeepSeek-R1-based distilled models. While adaptation improves\nperformance, pre-training data size remains the dominant factor, especially for\nlanguages with extensive pre-training coverage.",
+  "hf_url": "https://huggingface.co/papers/2502.10140",
+  "arxiv_url": "https://arxiv.org/abs/2502.10140",
+  "published_at": "2025-02-14T13:10:39.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/d-gurgurov/Knowledge-Driven-Adaptation-LLMs",
+  "org": null,
+  "tags": [
+    "parameter-efficient adapter-based methods",
+    "Sequential Bottleneck",
+    "Invertible Bottleneck",
+    "Low-Rank Adaptation",
+    "masked language modeling",
+    "topic classification",
+    "sentiment analysis",
+    "named entity recognition",
+    "embedding alignment",
+    "pre-training data size",
+    "low-resource languages",
+    "multilingual models",
+    "mBERT",
+    "XLM-R",
+    "LLaMA-3",
+    "GPT-4",
+    "DeepSeek-R1-based distilled models"
+  ],
+  "authors": [
+    "Daniil Gurgurov",
+    "Ivan Vykopal",
+    "Josef van Genabith",
+    "Simon Ostermann"
+  ]
+}

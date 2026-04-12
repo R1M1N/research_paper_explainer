@@ -1,0 +1,30 @@
+{
+  "id": "2510.12088",
+  "title": "One Life to Learn: Inferring Symbolic World Models for Stochastic\n  Environments from Unguided Exploration",
+  "abstract": "Symbolic world modeling requires inferring and representing an environment's\ntransitional dynamics as an executable program. Prior work has focused on\nlargely deterministic environments with abundant interaction data, simple\nmechanics, and human guidance. We address a more realistic and challenging\nsetting, learning in a complex, stochastic environment where the agent has only\n\"one life\" to explore a hostile environment without human guidance. We\nintroduce OneLife, a framework that models world dynamics through\nconditionally-activated programmatic laws within a probabilistic programming\nframework. Each law operates through a precondition-effect structure,\nactivating in relevant world states. This creates a dynamic computation graph\nthat routes inference and optimization only through relevant laws, avoiding\nscaling challenges when all laws contribute to predictions about a complex,\nhierarchical state, and enabling the learning of stochastic dynamics even with\nsparse rule activation. To evaluate our approach under these demanding\nconstraints, we introduce a new evaluation protocol that measures (a) state\nranking, the ability to distinguish plausible future states from implausible\nones, and (b) state fidelity, the ability to generate future states that\nclosely resemble reality. We develop and evaluate our framework on Crafter-OO,\nour reimplementation of the Crafter environment that exposes a structured,\nobject-oriented symbolic state and a pure transition function that operates on\nthat state alone. OneLife can successfully learn key environment dynamics from\nminimal, unguided interaction, outperforming a strong baseline on 16 out of 23\nscenarios tested. We also test OneLife's planning ability, with simulated\nrollouts successfully identifying superior strategies. Our work establishes a\nfoundation for autonomously constructing programmatic world models of unknown,\ncomplex environments.",
+  "hf_url": "https://huggingface.co/papers/2510.12088",
+  "arxiv_url": "https://arxiv.org/abs/2510.12088",
+  "published_at": "2025-10-14T02:49:32.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/codezakh/onelife",
+  "org": null,
+  "tags": [
+    "conditionally-activated programmatic laws",
+    "probabilistic programming framework",
+    "precondition-effect structure",
+    "dynamic computation graph",
+    "state ranking",
+    "state fidelity",
+    "Crafter-OO",
+    "object-oriented symbolic state",
+    "pure transition function",
+    "simulated rollouts"
+  ],
+  "authors": [
+    "Zaid Khan",
+    "Archiki Prasad",
+    "Elias Stengel-Eskin",
+    "Jaemin Cho",
+    "Mohit Bansal"
+  ]
+}

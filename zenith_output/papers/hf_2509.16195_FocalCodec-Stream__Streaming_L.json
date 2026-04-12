@@ -1,0 +1,31 @@
+{
+  "id": "2509.16195",
+  "title": "FocalCodec-Stream: Streaming Low-Bitrate Speech Coding via Causal\n  Distillation",
+  "abstract": "Neural audio codecs are a fundamental component of modern generative audio\npipelines. Although recent codecs achieve strong low-bitrate reconstruction and\nprovide powerful representations for downstream tasks, most are non-streamable,\nlimiting their use in real-time applications. We present FocalCodec-Stream, a\nhybrid codec based on focal modulation that compresses speech into a single\nbinary codebook at 0.55 - 0.80 kbps with a theoretical latency of 80 ms. Our\napproach combines multi-stage causal distillation of WavLM with targeted\narchitectural improvements, including a lightweight refiner module that\nenhances quality under latency constraints. Experiments show that\nFocalCodec-Stream outperforms existing streamable codecs at comparable\nbitrates, while preserving both semantic and acoustic information. The result\nis a favorable trade-off between reconstruction quality, downstream task\nperformance, latency, and efficiency. Code and checkpoints will be released at\nhttps://github.com/lucadellalib/focalcodec.",
+  "hf_url": "https://huggingface.co/papers/2509.16195",
+  "arxiv_url": "https://arxiv.org/abs/2509.16195",
+  "published_at": "2025-09-19T17:57:13.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "neural audio codecs",
+    "focal modulation",
+    "binary codebook",
+    "multi-stage causal distillation",
+    "WavLM",
+    "lightweight refiner module",
+    "streamable codecs",
+    "semantic information",
+    "acoustic information",
+    "reconstruction quality",
+    "downstream task performance",
+    "latency",
+    "efficiency"
+  ],
+  "authors": [
+    "Luca Della Libera",
+    "Cem Subakan",
+    "Mirco Ravanelli"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2602.00398",
+  "title": "MemoryLLM: Plug-n-Play Interpretable Feed-Forward Memory for Transformers",
+  "abstract": "Understanding how transformer components operate in LLMs is important, as it is at the core of recent technological advances in artificial intelligence. In this work, we revisit the challenges associated with interpretability of feed-forward modules (FFNs) and propose MemoryLLM, which aims to decouple FFNs from self-attention and enables us to study the decoupled FFNs as context-free token-wise neural retrieval memory. In detail, we investigate how input tokens access memory locations within FFN parameters and the importance of FFN memory across different downstream tasks. MemoryLLM achieves context-free FFNs by training them in isolation from self-attention directly using the token embeddings. This approach allows FFNs to be pre-computed as token-wise lookups (ToLs), enabling on-demand transfer between VRAM and storage, additionally enhancing inference efficiency. We also introduce Flex-MemoryLLM, positioning it between a conventional transformer design and MemoryLLM. This architecture bridges the performance gap caused by training FFNs with context-free token-wise embeddings.",
+  "hf_url": "https://huggingface.co/papers/2602.00398",
+  "arxiv_url": "https://arxiv.org/abs/2602.00398",
+  "published_at": "2026-01-30T23:25:20.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "apple",
+  "tags": [
+    "transformer components",
+    "feed-forward modules",
+    "self-attention",
+    "interpretability",
+    "MemoryLLM",
+    "context-free token-wise neural retrieval memory",
+    "token embeddings",
+    "pre-computed lookups",
+    "Flex-MemoryLLM"
+  ],
+  "authors": [
+    "Ajay Jaiswal",
+    "Lauren Hannah",
+    "Han-Byul Kim",
+    "Duc Hoang",
+    "Arnav Kundu",
+    "Mehrdad Farajtabar",
+    "Minsik Cho"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2503.11751",
+  "title": "reWordBench: Benchmarking and Improving the Robustness of Reward Models\n  with Transformed Inputs",
+  "abstract": "Reward models have become a staple in modern NLP, serving as not only a\nscalable text evaluator, but also an indispensable component in many alignment\nrecipes and inference-time algorithms. However, while recent reward models\nincrease performance on standard benchmarks, this may partly be due to\noverfitting effects, which would confound an understanding of their true\ncapability. In this work, we scrutinize the robustness of reward models and the\nextent of such overfitting. We build **reWordBench**, which systematically\ntransforms reward model inputs in meaning- or ranking-preserving ways. We show\nthat state-of-the-art reward models suffer from substantial performance\ndegradation even with minor input transformations, sometimes dropping to\nsignificantly below-random accuracy, suggesting brittleness. To improve reward\nmodel robustness, we propose to explicitly train them to assign similar scores\nto paraphrases, and find that this approach also improves robustness to other\ndistinct kinds of transformations. For example, our robust reward model reduces\nsuch degradation by roughly half for the Chat Hard subset in RewardBench.\nFurthermore, when used in alignment, our robust reward models demonstrate\nbetter utility and lead to higher-quality outputs, winning in up to 59% of\ninstances against a standardly trained RM.",
+  "hf_url": "https://huggingface.co/papers/2503.11751",
+  "arxiv_url": "https://arxiv.org/abs/2503.11751",
+  "published_at": "2025-03-14T17:59:41.000Z",
+  "upvotes": 17,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reward models",
+    "reWordBench",
+    "Chat Hard",
+    "RewardBench",
+    "paraphrase training"
+  ],
+  "authors": [
+    "Zhaofeng Wu",
+    "Michihiro Yasunaga",
+    "Andrew Cohen",
+    "Yoon Kim",
+    "Asli Celikyilmaz",
+    "Marjan Ghazvininejad"
+  ]
+}

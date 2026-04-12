@@ -1,0 +1,39 @@
+{
+  "id": "2509.23196",
+  "title": "From Harm to Help: Turning Reasoning In-Context Demos into Assets for\n  Reasoning LMs",
+  "abstract": "Recent reasoning LLMs (RLMs), especially those trained with verifier-based\nreinforcement learning, often perform worse with few-shot CoT than with direct\nanswering. We revisit this paradox using high-quality reasoning traces from\nDeepSeek-R1 as demonstrations and find that adding more exemplars consistently\ndegrades accuracy, even when demonstrations are optimal. A detailed analysis\nreveals two mechanisms behind this decline: (i) semantic misguidance, where\nhigh textual similarity leads the model to treat the target as the same as the\nexemplar and to copy intermediate steps verbatim; and (ii) strategy transfer\nfailure, where the model struggles to extract useful reasoning strategies and\napply them to target questions. Guided by these, we introduce Insight-to-Solve\n(I2S), a sequential test-time procedure that turns demonstrations into\nexplicit, reusable insights and derives a target-specific reasoning trace;\noptionally, the reasoning is self-refined for coherence and correctness (I2S+).\nExtensive experiments on diverse benchmarks show that I2S and I2S+ consistently\noutperform both direct answering and test-time scaling baselines across open-\nand closed-source models. Even for GPT models, our method helps: on AIME'25,\nGPT-4.1 rises by +14.0%, and o1-mini improves by +2.7% on AIME and +1.7% on\nGPQA, indicating that in-context demonstrations can be harnessed effectively\nvia insight-refine-solve framework.",
+  "hf_url": "https://huggingface.co/papers/2509.23196",
+  "arxiv_url": "https://arxiv.org/abs/2509.23196",
+  "published_at": "2025-09-27T08:59:31.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reasoning LLMs",
+    "verifier-based reinforcement learning",
+    "few-shot CoT",
+    "DeepSeek-R1",
+    "semantic misguidance",
+    "strategy transfer failure",
+    "Insight-to-Solve",
+    "I2S",
+    "I2S+",
+    "AIME'25",
+    "GPT-4.1",
+    "o1-mini",
+    "GPQA"
+  ],
+  "authors": [
+    "Haonan Wang",
+    "Weida Liang",
+    "Zihang Fu",
+    "Nie Zheng",
+    "Yifan Zhang",
+    "Yao Tong",
+    "Tongyao Zhu",
+    "Hao Jiang",
+    "Chuang Li",
+    "Jiaying Wu",
+    "Kenji Kawaguchi"
+  ]
+}

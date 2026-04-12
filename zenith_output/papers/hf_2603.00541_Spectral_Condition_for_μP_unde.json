@@ -1,0 +1,30 @@
+{
+  "id": "2603.00541",
+  "title": "Spectral Condition for \u03bcP under Width-Depth Scaling",
+  "abstract": "Generative foundation models are increasingly scaled in both width and depth, posing significant challenges for stable feature learning and reliable hyperparameter (HP) transfer across model sizes. While maximal update parameterization (\u03bcP) has provided a principled solution to both problems for width scaling, existing extensions to the joint width-depth scaling regime remain fragmented, architecture- and optimizer-specific, and often rely on technically involved theories. In this work, we develop a simple and unified spectral framework for \u03bcP under joint width-depth scaling. Considering residual networks of varying block depths, we first introduce a spectral \u03bcP condition that precisely characterizes how the norms of weights and their per-step updates should scale with width and depth, unifying previously disparate \u03bcP formulations as special cases. Building on this condition, we then derive a general recipe for implementing \u03bcP across a broad class of optimizers by mapping the spectral constraints to concrete HP parameterizations. This approach not only recovers existing \u03bcP formulations (e.g., for SGD and AdamW) but also naturally extends to a wider range of optimizers. Finally, experiments on GPT-2 style language models demonstrate that the proposed spectral \u03bcP condition preserves stable feature learning and enables robust HP transfer under width-depth scaling.",
+  "hf_url": "https://huggingface.co/papers/2603.00541",
+  "arxiv_url": "https://arxiv.org/abs/2603.00541",
+  "published_at": "2026-02-28T08:38:50.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/ML-GSAI/Width-Depth-muP",
+  "org": "GSAI-ML",
+  "tags": [
+    "generative foundation models",
+    "width-depth scaling",
+    "maximal update parameterization",
+    "spectral framework",
+    "residual networks",
+    "weight norms",
+    "per-step updates",
+    "optimizer-specific",
+    "GPT-2 style language models",
+    "stable feature learning",
+    "hyperparameter transfer"
+  ],
+  "authors": [
+    "Chenyu Zheng",
+    "Rongzhen Wang",
+    "Xinyu Zhang",
+    "Chongxuan Li"
+  ]
+}

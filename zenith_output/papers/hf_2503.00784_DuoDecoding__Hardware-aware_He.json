@@ -1,0 +1,31 @@
+{
+  "id": "2503.00784",
+  "title": "DuoDecoding: Hardware-aware Heterogeneous Speculative Decoding with\n  Dynamic Multi-Sequence Drafting",
+  "abstract": "Large language models (LLMs) exhibit exceptional performance across a wide\nrange of tasks; however, their token-by-token autoregressive generation process\nsignificantly hinders inference speed. Speculative decoding presents a\npromising draft-then-verify framework that reduces generation latency while\nmaintaining output distribution fidelity. Nevertheless, the draft model\nintroduces additional computational overhead, becoming a performance bottleneck\nand increasing the time to first token (TTFT). Previous approaches to mitigate\ndraft model overhead have primarily relied on heuristics and generally failed\nto match the quality of the draft language models. To address these challenges,\nwe propose DuoDecoding, a novel approach that strategically deploys the draft\nand target models on the CPU and GPU respectively, enabling parallel decoding\nwhile preserving draft quality. Our method incorporates a hardware-aware\noptimal draft budget to minimize idle times and employs dynamic multi-sequence\ndrafting to enhance draft quality. Extensive experiments across seven tasks\nshow that DuoDecoding achieves up to 2.61x speedup in generation latency, while\nreducing TTFT to 83% of that in conventional speculative decoding. The Code is\navailable at https://github.com/KaiLv69/DuoDecoding.",
+  "hf_url": "https://huggingface.co/papers/2503.00784",
+  "arxiv_url": "https://arxiv.org/abs/2503.00784",
+  "published_at": "2025-03-02T08:27:48.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/KaiLv69/DuoDecoding",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "autoregressive generation",
+    "speculative decoding",
+    "draft model",
+    "target model",
+    "CPU",
+    "GPU",
+    "parallel decoding",
+    "hardware-aware",
+    "optimal draft budget",
+    "dynamic multi-sequence drafting",
+    "TTFT"
+  ],
+  "authors": [
+    "Kai Lv",
+    "Honglin Guo",
+    "Qipeng Guo",
+    "Xipeng Qiu"
+  ]
+}

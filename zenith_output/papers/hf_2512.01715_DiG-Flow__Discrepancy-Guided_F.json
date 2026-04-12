@@ -1,0 +1,35 @@
+{
+  "id": "2512.01715",
+  "title": "DiG-Flow: Discrepancy-Guided Flow Matching for Robust VLA Models",
+  "abstract": "Vision-Language-Action (VLA) models trained with flow matching have demonstrated impressive capabilities on robotic manipulation tasks. However, their performance often degrades under distribution shift and on complex multi-step tasks, suggesting that the learned representations may not robustly capture task-relevant semantics. We introduce DiG-Flow, a principled framework that enhances VLA robustness through geometric regularization. Our key insight is that the distributional discrepancy between observation and action embeddings provides a meaningful geometric signal: lower transport cost indicates compatible representations, while higher cost suggests potential misalignment. DiG-Flow computes a discrepancy measure between empirical distributions of observation and action embeddings, maps it to a modulation weight via a monotone function, and applies residual updates to the observation embeddings before flow matching. Crucially, this intervention operates at the representation level without modifying the flow matching path or target vector field. We provide theoretical guarantees showing that discrepancy-guided training provably decreases the training objective, and that guided inference refinement converges with contraction. Empirically, DiG-Flow integrates into existing VLA architectures with negligible overhead and consistently improves performance, with particularly pronounced gains on complex multi-step tasks and under limited training data.",
+  "hf_url": "https://huggingface.co/papers/2512.01715",
+  "arxiv_url": "https://arxiv.org/abs/2512.01715",
+  "published_at": "2025-12-01T14:21:15.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/BeingBeyond/DiG-Flow",
+  "org": "BeingBeyond",
+  "tags": [
+    "flow matching",
+    "distributional discrepancy",
+    "transport cost",
+    "empirical distributions",
+    "observation embeddings",
+    "action embeddings",
+    "modulation weight",
+    "monotone function",
+    "residual updates",
+    "contraction",
+    "training objective",
+    "inference refinement"
+  ],
+  "authors": [
+    "Wanpeng Zhang",
+    "Ye Wang",
+    "Hao Luo",
+    "Haoqi Yuan",
+    "Yicheng Feng",
+    "Sipeng Zheng",
+    "Qin Jin",
+    "Zongqing Lu"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2501.08994",
+  "title": "RepVideo: Rethinking Cross-Layer Representation for Video Generation",
+  "abstract": "Video generation has achieved remarkable progress with the introduction of\ndiffusion models, which have significantly improved the quality of generated\nvideos. However, recent research has primarily focused on scaling up model\ntraining, while offering limited insights into the direct impact of\nrepresentations on the video generation process. In this paper, we initially\ninvestigate the characteristics of features in intermediate layers, finding\nsubstantial variations in attention maps across different layers. These\nvariations lead to unstable semantic representations and contribute to\ncumulative differences between features, which ultimately reduce the similarity\nbetween adjacent frames and negatively affect temporal coherence. To address\nthis, we propose RepVideo, an enhanced representation framework for\ntext-to-video diffusion models. By accumulating features from neighboring\nlayers to form enriched representations, this approach captures more stable\nsemantic information. These enhanced representations are then used as inputs to\nthe attention mechanism, thereby improving semantic expressiveness while\nensuring feature consistency across adjacent frames. Extensive experiments\ndemonstrate that our RepVideo not only significantly enhances the ability to\ngenerate accurate spatial appearances, such as capturing complex spatial\nrelationships between multiple objects, but also improves temporal consistency\nin video generation.",
+  "hf_url": "https://huggingface.co/papers/2501.08994",
+  "arxiv_url": "https://arxiv.org/abs/2501.08994",
+  "published_at": "2025-01-15T18:20:37.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/Vchitect/RepVideo",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "attention maps",
+    "semantic representations",
+    "temporal coherence",
+    "RepVideo",
+    "feature accumulation",
+    "spatial appearances",
+    "temporal consistency"
+  ],
+  "authors": [
+    "Chenyang Si",
+    "Weichen Fan",
+    "Zhengyao Lv",
+    "Ziqi Huang",
+    "Yu Qiao",
+    "Ziwei Liu"
+  ]
+}

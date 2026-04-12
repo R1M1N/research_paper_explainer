@@ -1,0 +1,31 @@
+{
+  "id": "2506.08373",
+  "title": "Draft-based Approximate Inference for LLMs",
+  "abstract": "Optimizing inference for long-context Large Language Models (LLMs) is\nincreasingly important due to the quadratic compute and linear memory\ncomplexity of Transformers. Existing approximation methods, such as key-value\n(KV) cache dropping, sparse attention, and prompt compression, typically rely\non rough predictions of token or KV pair importance. We propose a novel\nframework for approximate LLM inference that leverages small draft models to\nmore accurately predict the importance of tokens and KV pairs. Specifically, we\nintroduce two instantiations of our proposed framework: (i) SpecKV, which\nleverages a draft output to accurately assess the importance of each KV pair\nfor more effective KV cache dropping, and (ii) SpecPC, which uses the draft\nmodel's attention activations to identify and discard unimportant prompt\ntokens. To the best of our knowledge, this is the first work to use draft\nmodels for approximate LLM inference acceleration, extending their utility\nbeyond traditional lossless speculative decoding. We motivate our methods with\ntheoretical and empirical analyses, and show a strong correlation between the\nattention patterns of draft and target models. Extensive experiments on\nlong-context benchmarks show that our methods consistently achieve higher\naccuracy than existing baselines, while preserving the same improvements in\nmemory usage, latency, and throughput. Our code is available at\nhttps://github.com/furiosa-ai/draft-based-approx-llm.",
+  "hf_url": "https://huggingface.co/papers/2506.08373",
+  "arxiv_url": "https://arxiv.org/abs/2506.08373",
+  "published_at": "2025-06-10T02:37:46.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/furiosa-ai/draft-based-approx-llm",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "Transformers",
+    "key-value cache dropping",
+    "sparse attention",
+    "prompt compression",
+    "draft models",
+    "SpecKV",
+    "SpecPC",
+    "attention activations",
+    "long-context benchmarks"
+  ],
+  "authors": [
+    "Kevin Galim",
+    "Ethan Ewer",
+    "Wonjun Kang",
+    "Minjae Lee",
+    "Hyung Il Koo",
+    "Kangwook Lee"
+  ]
+}

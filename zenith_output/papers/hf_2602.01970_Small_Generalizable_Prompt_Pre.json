@@ -1,0 +1,36 @@
+{
+  "id": "2602.01970",
+  "title": "Small Generalizable Prompt Predictive Models Can Steer Efficient RL Post-Training of Large Reasoning Models",
+  "abstract": "Reinforcement learning enhances the reasoning capabilities of large language models but often involves high computational costs due to rollout-intensive optimization. Online prompt selection presents a plausible solution by prioritizing informative prompts to improve training efficiency. However, current methods either depend on costly, exact evaluations or construct prompt-specific predictive models lacking generalization across prompts. This study introduces Generalizable Predictive Prompt Selection (GPS), which performs Bayesian inference towards prompt difficulty using a lightweight generative model trained on the shared optimization history. Intermediate-difficulty prioritization and history-anchored diversity are incorporated into the batch acquisition principle to select informative prompt batches. The small predictive model also generalizes at test-time for efficient computational allocation. Experiments across varied reasoning benchmarks indicate GPS's substantial improvements in training efficiency, final performance, and test-time efficiency over superior baseline methods.",
+  "hf_url": "https://huggingface.co/papers/2602.01970",
+  "arxiv_url": "https://arxiv.org/abs/2602.01970",
+  "published_at": "2026-02-02T11:24:36.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "prompt selection",
+    "Bayesian inference",
+    "generative model",
+    "rollout-intensive optimization",
+    "prompt difficulty",
+    "batch acquisition",
+    "test-time efficiency",
+    "training efficiency"
+  ],
+  "authors": [
+    "Yun Qu",
+    "Qi Wang",
+    "Yixiu Mao",
+    "Heming Zou",
+    "Yuhang Jiang",
+    "Weijie Liu",
+    "Clive Bai",
+    "Kai Yang",
+    "Yangkun Chen",
+    "Saiyong Yang",
+    "Xiangyang Ji"
+  ]
+}

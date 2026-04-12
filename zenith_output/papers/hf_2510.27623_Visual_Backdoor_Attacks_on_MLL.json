@@ -1,0 +1,38 @@
+{
+  "id": "2510.27623",
+  "title": "Visual Backdoor Attacks on MLLM Embodied Decision Making via Contrastive\n  Trigger Learning",
+  "abstract": "Multimodal large language models (MLLMs) have advanced embodied agents by\nenabling direct perception, reasoning, and planning task-oriented actions from\nvisual inputs. However, such vision driven embodied agents open a new attack\nsurface: visual backdoor attacks, where the agent behaves normally until a\nvisual trigger appears in the scene, then persistently executes an\nattacker-specified multi-step policy. We introduce BEAT, the first framework to\ninject such visual backdoors into MLLM-based embodied agents using objects in\nthe environments as triggers. Unlike textual triggers, object triggers exhibit\nwide variation across viewpoints and lighting, making them difficult to implant\nreliably. BEAT addresses this challenge by (1) constructing a training set that\nspans diverse scenes, tasks, and trigger placements to expose agents to trigger\nvariability, and (2) introducing a two-stage training scheme that first applies\nsupervised fine-tuning (SFT) and then our novel Contrastive Trigger Learning\n(CTL). CTL formulates trigger discrimination as preference learning between\ntrigger-present and trigger-free inputs, explicitly sharpening the decision\nboundaries to ensure precise backdoor activation. Across various embodied agent\nbenchmarks and MLLMs, BEAT achieves attack success rates up to 80%, while\nmaintaining strong benign task performance, and generalizes reliably to\nout-of-distribution trigger placements. Notably, compared to naive SFT, CTL\nboosts backdoor activation accuracy up to 39% under limited backdoor data.\nThese findings expose a critical yet unexplored security risk in MLLM-based\nembodied agents, underscoring the need for robust defenses before real-world\ndeployment.",
+  "hf_url": "https://huggingface.co/papers/2510.27623",
+  "arxiv_url": "https://arxiv.org/abs/2510.27623",
+  "published_at": "2025-10-31T16:50:49.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/uiuc-kang-lab/BEAT",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "MLLMs",
+    "embodied agents",
+    "visual backdoor attacks",
+    "BEAT",
+    "Contrastive Trigger Learning",
+    "CTL",
+    "supervised fine-tuning",
+    "SFT",
+    "preference learning",
+    "decision boundaries",
+    "backdoor activation accuracy",
+    "out-of-distribution trigger placements"
+  ],
+  "authors": [
+    "Qiusi Zhan",
+    "Hyeonjeong Ha",
+    "Rui Yang",
+    "Sirui Xu",
+    "Hanyang Chen",
+    "Liang-Yan Gui",
+    "Yu-Xiong Wang",
+    "Huan Zhang",
+    "Heng Ji",
+    "Daniel Kang"
+  ]
+}

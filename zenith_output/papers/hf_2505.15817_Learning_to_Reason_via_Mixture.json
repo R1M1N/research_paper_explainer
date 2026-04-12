@@ -1,0 +1,32 @@
+{
+  "id": "2505.15817",
+  "title": "Learning to Reason via Mixture-of-Thought for Logical Reasoning",
+  "abstract": "Human beings naturally utilize multiple reasoning modalities to learn and\nsolve logical problems, i.e., different representational formats such as\nnatural language, code, and symbolic logic. In contrast, most existing\nLLM-based approaches operate with a single reasoning modality during training,\ntypically natural language. Although some methods explored modality selection\nor augmentation at inference time, the training process remains modality-blind,\nlimiting synergy among modalities. To fill in this gap, we propose\nMixture-of-Thought (MoT), a framework that enables LLMs to reason across three\ncomplementary modalities: natural language, code, and a newly introduced\nsymbolic modality, truth-table, which systematically enumerates logical cases\nand partially mitigates key failure modes in natural language reasoning. MoT\nadopts a two-phase design: (1) self-evolving MoT training, which jointly learns\nfrom filtered, self-generated rationales across modalities; and (2) MoT\ninference, which fully leverages the synergy of three modalities to produce\nbetter predictions. Experiments on logical reasoning benchmarks including FOLIO\nand ProofWriter demonstrate that our MoT framework consistently and\nsignificantly outperforms strong LLM baselines with single-modality\nchain-of-thought approaches, achieving up to +11.7pp average accuracy gain.\nFurther analyses show that our MoT framework benefits both training and\ninference stages; that it is particularly effective on harder logical reasoning\nproblems; and that different modalities contribute complementary strengths,\nwith truth-table reasoning helping to overcome key bottlenecks in natural\nlanguage inference.",
+  "hf_url": "https://huggingface.co/papers/2505.15817",
+  "arxiv_url": "https://arxiv.org/abs/2505.15817",
+  "published_at": "2025-05-21T17:59:54.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/zhengkid/Truth_Table_Logical_Reasoning",
+  "org": null,
+  "tags": [
+    "LMM-based approaches",
+    "reasoning modality",
+    "natural language",
+    "code",
+    "symbolic logic",
+    "modality-blind",
+    "self-evolving MoT training",
+    "MoT inference",
+    "FOLIO",
+    "ProofWriter",
+    "truth-table",
+    "logical reasoning"
+  ],
+  "authors": [
+    "Tong Zheng",
+    "Lichang Chen",
+    "Simeng Han",
+    "R. Thomas McCoy",
+    "Heng Huang"
+  ]
+}

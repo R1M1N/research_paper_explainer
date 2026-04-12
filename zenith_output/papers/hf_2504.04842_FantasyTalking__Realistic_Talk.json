@@ -1,0 +1,31 @@
+{
+  "id": "2504.04842",
+  "title": "FantasyTalking: Realistic Talking Portrait Generation via Coherent\n  Motion Synthesis",
+  "abstract": "Creating a realistic animatable avatar from a single static portrait remains\nchallenging. Existing approaches often struggle to capture subtle facial\nexpressions, the associated global body movements, and the dynamic background.\nTo address these limitations, we propose a novel framework that leverages a\npretrained video diffusion transformer model to generate high-fidelity,\ncoherent talking portraits with controllable motion dynamics. At the core of\nour work is a dual-stage audio-visual alignment strategy. In the first stage,\nwe employ a clip-level training scheme to establish coherent global motion by\naligning audio-driven dynamics across the entire scene, including the reference\nportrait, contextual objects, and background. In the second stage, we refine\nlip movements at the frame level using a lip-tracing mask, ensuring precise\nsynchronization with audio signals. To preserve identity without compromising\nmotion flexibility, we replace the commonly used reference network with a\nfacial-focused cross-attention module that effectively maintains facial\nconsistency throughout the video. Furthermore, we integrate a motion intensity\nmodulation module that explicitly controls expression and body motion\nintensity, enabling controllable manipulation of portrait movements beyond mere\nlip motion. Extensive experimental results show that our proposed approach\nachieves higher quality with better realism, coherence, motion intensity, and\nidentity preservation. Ours project page:\nhttps://fantasy-amap.github.io/fantasy-talking/.",
+  "hf_url": "https://huggingface.co/papers/2504.04842",
+  "arxiv_url": "https://arxiv.org/abs/2504.04842",
+  "published_at": "2025-04-07T08:56:01.000Z",
+  "upvotes": 35,
+  "github_url": "https://github.com/Fantasy-AMAP/fantasy-talking",
+  "org": null,
+  "tags": [
+    "video diffusion transformer",
+    "dual-stage audio-visual alignment",
+    "clip-level training",
+    "frame-level refinement",
+    "lip-tracing mask",
+    "facial-focused cross-attention",
+    "motion intensity modulation",
+    "facial consistency"
+  ],
+  "authors": [
+    "Mengchao Wang",
+    "Qiang Wang",
+    "Fan Jiang",
+    "Yaqi Fan",
+    "Yunpeng Zhang",
+    "Yonggang Qi",
+    "Kun Zhao",
+    "Mu Xu"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2510.07962",
+  "title": "LightReasoner: Can Small Language Models Teach Large Language Models\n  Reasoning?",
+  "abstract": "Large language models (LLMs) have demonstrated remarkable progress in\nreasoning, often through supervised fine-tuning (SFT). However, SFT is\nresource-intensive, relying on large curated datasets, rejection-sampled\ndemonstrations, and uniform optimization across all tokens, even though only a\nfraction carry meaningful learning value. In this work, we explore a\ncounterintuitive idea: can smaller language models (SLMs) teach larger language\nmodels (LLMs) by revealing high-value reasoning moments that reflect the\nlatter's unique strength? We propose LightReasoner, a novel framework that\nleverages the behavioral divergence between a stronger expert model (LLM) and a\nweaker amateur model (SLM). LightReasoner operates in two stages: (1) a\nsampling stage that pinpoints critical reasoning moments and constructs\nsupervision examples capturing the expert's advantage through expert-amateur\ncontrast, and (2) a fine-tuning stage that aligns the expert model with these\ndistilled examples, amplifying its reasoning strengths. Across seven\nmathematical benchmarks, LightReasoner improves accuracy by up to 28.1%, while\nreducing time consumption by 90%, sampled problems by 80%, and tuned token\nusage by 99%, all without relying on ground-truth labels. By turning weaker\nSLMs into effective teaching signals, LightReasoner offers a scalable and\nresource-efficient approach for advancing LLM reasoning. Code is available at:\nhttps://github.com/HKUDS/LightReasoner",
+  "hf_url": "https://huggingface.co/papers/2510.07962",
+  "arxiv_url": "https://arxiv.org/abs/2510.07962",
+  "published_at": "2025-10-09T08:55:12.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/HKUDS/LightReasoner",
+  "org": "hkuds",
+  "tags": [
+    "Large language models",
+    "small language models",
+    "supervised fine-tuning",
+    "behavioral divergence",
+    "LightReasoner",
+    "critical reasoning moments",
+    "supervision examples",
+    "expert-amateur contrast",
+    "fine-tuning stage",
+    "mathematical benchmarks"
+  ],
+  "authors": [
+    "Jingyuan Wang",
+    "Yankai Chen",
+    "Zhonghang Li",
+    "Chao Huang"
+  ]
+}

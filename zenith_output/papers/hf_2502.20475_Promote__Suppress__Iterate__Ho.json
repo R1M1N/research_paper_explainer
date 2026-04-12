@@ -1,0 +1,22 @@
+{
+  "id": "2502.20475",
+  "title": "Promote, Suppress, Iterate: How Language Models Answer One-to-Many\n  Factual Queries",
+  "abstract": "To answer one-to-many factual queries (e.g., listing cities of a country), a\nlanguage model (LM) must simultaneously recall knowledge and avoid repeating\nprevious answers. How are these two subtasks implemented and integrated\ninternally? Across multiple datasets and models, we identify a\npromote-then-suppress mechanism: the model first recalls all answers, and then\nsuppresses previously generated ones. Specifically, LMs use both the subject\nand previous answer tokens to perform knowledge recall, with attention\npropagating subject information and MLPs promoting the answers. Then, attention\nattends to and suppresses previous answer tokens, while MLPs amplify the\nsuppression signal. Our mechanism is corroborated by extensive experimental\nevidence: in addition to using early decoding and causal tracing, we analyze\nhow components use different tokens by introducing both Token Lens, which\ndecodes aggregated attention updates from specified tokens, and a knockout\nmethod that analyzes changes in MLP outputs after removing attention to\nspecified tokens. Overall, we provide new insights into how LMs' internal\ncomponents interact with different input tokens to support complex factual\nrecall. Code is available at\nhttps://github.com/Lorenayannnnn/how-lms-answer-one-to-many-factual-queries.",
+  "hf_url": "https://huggingface.co/papers/2502.20475",
+  "arxiv_url": "https://arxiv.org/abs/2502.20475",
+  "published_at": "2025-02-27T19:23:15.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/Lorenayannnnn/how-lms-answer-one-to-many-factual-queries",
+  "org": null,
+  "tags": [
+    "attention",
+    "MLPs",
+    "promote-then-suppress mechanism",
+    "Token Lens",
+    "knockout method"
+  ],
+  "authors": [
+    "Tianyi Lorena Yan",
+    "Robin Jia"
+  ]
+}

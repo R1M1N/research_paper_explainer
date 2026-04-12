@@ -1,0 +1,27 @@
+{
+  "id": "2509.23610",
+  "title": "Efficient Audio-Visual Speech Separation with Discrete Lip Semantics and\n  Multi-Scale Global-Local Attention",
+  "abstract": "Audio-visual speech separation (AVSS) methods leverage visual cues to extract\ntarget speech and have demonstrated strong separation quality in noisy acoustic\nenvironments. However, these methods usually involve a large number of\nparameters and require high computational cost, which is unacceptable in many\napplications where speech separation serves as only a preprocessing step for\nfurther speech processing. To address this issue, we propose an efficient AVSS\nmethod, named Dolphin. For visual feature extraction, we develop DP-LipCoder, a\ndual-path lightweight video encoder that transforms lip-motion into discrete\naudio-aligned semantic tokens. For audio separation, we construct a lightweight\nencoder-decoder separator, in which each layer incorporates a global-local\nattention (GLA) block to efficiently capture multi-scale dependencies.\nExperiments on three benchmark datasets showed that Dolphin not only surpassed\nthe current state-of-the-art (SOTA) model in separation quality but also\nachieved remarkable improvements in efficiency: over 50% fewer parameters, more\nthan 2.4x reduction in MACs, and over 6x faster GPU inference speed. These\nresults indicate that Dolphin offers a practical and deployable solution for\nhigh-performance AVSS in real-world scenarios. Our code and demo page are\npublicly available at http://cslikai.cn/Dolphin/.",
+  "hf_url": "https://huggingface.co/papers/2509.23610",
+  "arxiv_url": "https://arxiv.org/abs/2509.23610",
+  "published_at": "2025-09-28T03:25:34.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/JusperLee/Dolphin",
+  "org": "Tsinghua",
+  "tags": [
+    "dual-path lightweight video encoder",
+    "DP-LipCoder",
+    "discrete audio-aligned semantic tokens",
+    "lightweight encoder-decoder separator",
+    "global-local attention (GLA) block",
+    "multi-scale dependencies",
+    "state-of-the-art (SOTA)",
+    "MACs",
+    "GPU inference speed"
+  ],
+  "authors": [
+    "Kai Li",
+    "Kejun Gao",
+    "Xiaolin Hu"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2509.15248",
+  "title": "Synthetic bootstrapped pretraining",
+  "abstract": "We introduce Synthetic Bootstrapped Pretraining (SBP), a language model (LM)\npretraining procedure that first learns a model of relations between documents\nfrom the pretraining dataset and then leverages it to synthesize a vast new\ncorpus for joint training. While the standard pretraining teaches LMs to learn\ncausal correlations among tokens within a single document, it is not designed\nto efficiently model the rich, learnable inter-document correlations that can\npotentially lead to better performance. We validate SBP by designing a\ncompute-matched pretraining setup and pretrain a 3B-parameter model on up to 1T\ntokens from scratch. We find SBP consistently improves upon a strong repetition\nbaseline and delivers a significant fraction of performance improvement\nattainable by an oracle upper bound with access to 20x more unique data.\nQualitative analysis reveals that the synthesized documents go beyond mere\nparaphrases -- SBP first abstracts a core concept from the seed material and\nthen crafts a new narration on top of it. Besides strong empirical performance,\nSBP admits a natural Bayesian interpretation: the synthesizer implicitly learns\nto abstract the latent concepts shared between related documents.",
+  "hf_url": "https://huggingface.co/papers/2509.15248",
+  "arxiv_url": "https://arxiv.org/abs/2509.15248",
+  "published_at": "2025-09-17T22:28:27.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Synthetic Bootstrapped Pretraining",
+    "SBP",
+    "language model",
+    "pretraining procedure",
+    "inter-document correlations",
+    "causal correlations",
+    "Bayesian interpretation",
+    "latent concepts"
+  ],
+  "authors": [
+    "Zitong Yang",
+    "Aonan Zhang",
+    "Hong Liu",
+    "Tatsunori Hashimoto",
+    "Emmanuel Cand\u00e8s",
+    "Chong Wang",
+    "Ruoming Pang"
+  ]
+}

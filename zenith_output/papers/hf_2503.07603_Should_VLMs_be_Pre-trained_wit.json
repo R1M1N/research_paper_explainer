@@ -1,0 +1,31 @@
+{
+  "id": "2503.07603",
+  "title": "Should VLMs be Pre-trained with Image Data?",
+  "abstract": "Pre-trained LLMs that are further trained with image data perform well on\nvision-language tasks. While adding images during a second training phase\neffectively unlocks this capability, it is unclear how much of a gain or loss\nthis two-step pipeline gives over VLMs which integrate images earlier into the\ntraining process. To investigate this, we train models spanning various\ndatasets, scales, image-text ratios, and amount of pre-training done before\nintroducing vision tokens. We then fine-tune these models and evaluate their\ndownstream performance on a suite of vision-language and text-only tasks. We\nfind that pre-training with a mixture of image and text data allows models to\nperform better on vision-language tasks while maintaining strong performance on\ntext-only evaluations. On an average of 6 diverse tasks, we find that for a 1B\nmodel, introducing visual tokens 80% of the way through pre-training results in\na 2% average improvement over introducing visual tokens to a fully pre-trained\nmodel.",
+  "hf_url": "https://huggingface.co/papers/2503.07603",
+  "arxiv_url": "https://arxiv.org/abs/2503.07603",
+  "published_at": "2025-03-10T17:58:19.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "pre-trained LLMs",
+    "vision-language tasks",
+    "image-text ratios",
+    "vision tokens",
+    "downstream performance"
+  ],
+  "authors": [
+    "Sedrick Keh",
+    "Jean Mercat",
+    "Samir Yitzhak Gadre",
+    "Kushal Arora",
+    "Igor Vasiljevic",
+    "Benjamin Burchfiel",
+    "Shuran Song",
+    "Russ Tedrake",
+    "Thomas Kollar",
+    "Ludwig Schmidt",
+    "Achal Dave"
+  ]
+}

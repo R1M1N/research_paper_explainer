@@ -1,0 +1,36 @@
+{
+  "id": "2601.02256",
+  "title": "VAR RL Done Right: Tackling Asynchronous Policy Conflicts in Visual Autoregressive Generation",
+  "abstract": "Visual generation is dominated by three paradigms: AutoRegressive (AR), diffusion, and Visual AutoRegressive (VAR) models. Unlike AR and diffusion, VARs operate on heterogeneous input structures across their generation steps, which creates severe asynchronous policy conflicts. This issue becomes particularly acute in reinforcement learning (RL) scenarios, leading to unstable training and suboptimal alignment. To resolve this, we propose a novel framework to enhance Group Relative Policy Optimization (GRPO) by explicitly managing these conflicts. Our method integrates three synergistic components: 1) a stabilizing intermediate reward to guide early-stage generation; 2) a dynamic time-step reweighting scheme for precise credit assignment; and 3) a novel mask propagation algorithm, derived from principles of Reward Feedback Learning (ReFL), designed to isolate optimization effects both spatially and temporally. Our approach demonstrates significant improvements in sample quality and objective alignment over the vanilla GRPO baseline, enabling robust and effective optimization for VAR models.",
+  "hf_url": "https://huggingface.co/papers/2601.02256",
+  "arxiv_url": "https://arxiv.org/abs/2601.02256",
+  "published_at": "2026-01-05T16:36:40.000Z",
+  "upvotes": 33,
+  "github_url": null,
+  "org": "ByteDance",
+  "tags": [
+    "AutoRegressive",
+    "diffusion",
+    "Visual AutoRegressive",
+    "reinforcement learning",
+    "Group Relative Policy Optimization",
+    "intermediate reward",
+    "dynamic time-step reweighting",
+    "mask propagation",
+    "Reward Feedback Learning",
+    "visual generation"
+  ],
+  "authors": [
+    "Shikun Sun",
+    "Liao Qu",
+    "Huichao Zhang",
+    "Yiheng Liu",
+    "Yangyang Song",
+    "Xian Li",
+    "Xu Wang",
+    "Yi Jiang",
+    "Daniel K. Du",
+    "Xinglong Wu",
+    "Jia Jia"
+  ]
+}

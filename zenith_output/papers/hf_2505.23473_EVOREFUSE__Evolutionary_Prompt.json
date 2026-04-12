@@ -1,0 +1,38 @@
+{
+  "id": "2505.23473",
+  "title": "EVOREFUSE: Evolutionary Prompt Optimization for Evaluation and\n  Mitigation of LLM Over-Refusal to Pseudo-Malicious Instructions",
+  "abstract": "Large language models (LLMs) frequently refuse to respond to pseudo-malicious\ninstructions: semantically harmless input queries triggering unnecessary LLM\nrefusals due to conservative safety alignment, significantly impairing user\nexperience. Collecting such instructions is crucial for evaluating and\nmitigating over-refusals, but existing instruction curation methods, like\nmanual creation or instruction rewriting, either lack scalability or fail to\nproduce sufficiently diverse and effective refusal-inducing prompts. To address\nthese limitations, we introduce EVOREFUSE, a prompt optimization approach that\ngenerates diverse pseudo-malicious instructions consistently eliciting\nconfident refusals across LLMs. EVOREFUSE employs an evolutionary algorithm\nexploring the instruction space in more diverse directions than existing\nmethods via mutation strategies and recombination, and iteratively evolves seed\ninstructions to maximize evidence lower bound on LLM refusal probability. Using\nEVOREFUSE, we create two novel datasets: EVOREFUSE-TEST, a benchmark of 582\npseudo-malicious instructions that outperforms the next-best benchmark with\n140.41% higher average refusal triggering rate across 9 LLMs, 34.86% greater\nlexical diversity, and 40.03% improved LLM response confidence scores; and\nEVOREFUSE-ALIGN, which provides 3,000 pseudo-malicious instructions with\nresponses for supervised and preference-based alignment training.\nLLAMA3.1-8B-INSTRUCT supervisedly fine-tuned on EVOREFUSE-ALIGN achieves up to\n14.31% fewer over-refusals than models trained on the second-best alignment\ndataset, without compromising safety. Our analysis with EVOREFUSE-TEST reveals\nmodels trigger over-refusals by overly focusing on sensitive keywords while\nignoring broader context.",
+  "hf_url": "https://huggingface.co/papers/2505.23473",
+  "arxiv_url": "https://arxiv.org/abs/2505.23473",
+  "published_at": "2025-05-29T14:26:46.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "pseudo-malicious instructions",
+    "safety alignment",
+    "instruction optimization",
+    "evolutionary algorithm",
+    "mutation strategies",
+    "recombination",
+    "evidence lower bound",
+    "refusal probability",
+    "lexical diversity",
+    "LLM response confidence scores",
+    "over-refusals",
+    "supervised fine-tuning",
+    "preference-based alignment training"
+  ],
+  "authors": [
+    "Xiaorui Wu",
+    "Xiaofeng Mao",
+    "Xin Zhang",
+    "Fei Li",
+    "Chong Teng",
+    "Yuxiang Peng",
+    "Li Zheng",
+    "Donghong Ji",
+    "Zhuang Li"
+  ]
+}

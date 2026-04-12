@@ -1,0 +1,34 @@
+{
+  "id": "2505.20152",
+  "title": "Hard Negative Contrastive Learning for Fine-Grained Geometric\n  Understanding in Large Multimodal Models",
+  "abstract": "Benefiting from contrastively trained visual encoders on large-scale natural\nscene images, Large Multimodal Models (LMMs) have achieved remarkable\nperformance across various visual perception tasks. However, the inherent\nlimitations of contrastive learning upon summarized descriptions fundamentally\nrestrict the capabilities of models in meticulous reasoning, particularly in\ncrucial scenarios of geometric problem-solving. To enhance geometric\nunderstanding, we propose a novel hard negative contrastive learning framework\nfor the vision encoder, which combines image-based contrastive learning using\ngeneration-based hard negatives created by perturbing diagram generation code,\nand text-based contrastive learning using rule-based negatives derived from\nmodified geometric descriptions and retrieval-based negatives selected based on\ncaption similarity. We train CLIP using our strong negative learning method,\nnamely MMCLIP (Multimodal Math CLIP), and subsequently train an LMM for\ngeometric problem-solving. Experiments show that our trained model, MMGeoLM,\nsignificantly outperforms other open-source models on three geometric reasoning\nbenchmarks. Even with a size of 7B, it can rival powerful closed-source models\nlike GPT-4o. We further study the impact of different negative sample\nconstruction methods and the number of negative samples on the geometric\nreasoning performance of LMM, yielding fruitful conclusions. The code and\ndataset are available at https://github.com/THU-KEG/MMGeoLM.",
+  "hf_url": "https://huggingface.co/papers/2505.20152",
+  "arxiv_url": "https://arxiv.org/abs/2505.20152",
+  "published_at": "2025-05-26T15:55:28.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/thu-keg/mmgeolm",
+  "org": null,
+  "tags": [
+    "contrastively trained visual encoders",
+    "Large Multimodal Models",
+    "geometric problem-solving",
+    "hard negative contrastive learning",
+    "generation-based hard negatives",
+    "rule-based negatives",
+    "retrieval-based negatives",
+    "CLIP",
+    "MMCLIP",
+    "multimodal math clip",
+    "MMGeoLM",
+    "geometric reasoning benchmarks"
+  ],
+  "authors": [
+    "Kai Sun",
+    "Yushi Bai",
+    "Zhen Yang",
+    "Jiajie Zhang",
+    "Ji Qi",
+    "Lei Hou",
+    "Juanzi Li"
+  ]
+}

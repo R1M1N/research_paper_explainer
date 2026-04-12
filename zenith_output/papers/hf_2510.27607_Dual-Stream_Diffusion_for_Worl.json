@@ -1,0 +1,36 @@
+{
+  "id": "2510.27607",
+  "title": "Dual-Stream Diffusion for World-Model Augmented Vision-Language-Action\n  Model",
+  "abstract": "Recently, augmenting Vision-Language-Action models (VLAs) with world modeling\nhas shown promise in improving robotic policy learning. However, it remains\nchallenging to jointly predict next-state observations and action sequences\nbecause of the inherent difference between the two modalities. To address this,\nwe propose DUal-STream diffusion (DUST), a world-model augmented VLA framework\nthat handles the modality conflict and enhances the performance of VLAs across\ndiverse tasks. Specifically, we propose a multimodal diffusion transformer\narchitecture that explicitly maintains separate modality streams while still\nenabling cross-modal knowledge sharing. In addition, we introduce independent\nnoise perturbations for each modality and a decoupled flow-matching loss. This\ndesign enables the model to learn the joint distribution in a bidirectional\nmanner while avoiding the need for a unified latent space. Based on the\ndecoupling of modalities during training, we also introduce a joint sampling\nmethod that supports test-time scaling, where action and vision tokens evolve\nasynchronously at different rates. Through experiments on simulated benchmarks\nsuch as RoboCasa and GR-1, DUST achieves up to 6% gains over baseline methods,\nwhile our test-time scaling approach provides an additional 2-5% boost. On\nreal-world tasks with the Franka Research 3, DUST improves success rates by\n13%, confirming its effectiveness beyond simulation. Furthermore, pre-training\non action-free videos from BridgeV2 yields significant transfer gains on\nRoboCasa, underscoring DUST's potential for large-scale VLA pretraining.",
+  "hf_url": "https://huggingface.co/papers/2510.27607",
+  "arxiv_url": "https://arxiv.org/abs/2510.27607",
+  "published_at": "2025-10-31T16:32:12.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "multimodal diffusion transformer",
+    "modality streams",
+    "cross-modal knowledge sharing",
+    "independent noise perturbations",
+    "decoupled flow-matching loss",
+    "bidirectional learning",
+    "joint sampling method",
+    "test-time scaling",
+    "action tokens",
+    "vision tokens",
+    "RoboCasa",
+    "GR-1",
+    "Franka Research 3",
+    "BridgeV2",
+    "pre-training",
+    "transfer gains"
+  ],
+  "authors": [
+    "John Won",
+    "Kyungmin Lee",
+    "Huiwon Jang",
+    "Dongyoung Kim",
+    "Jinwoo Shin"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2503.08684",
+  "title": "Perplexity Trap: PLM-Based Retrievers Overrate Low Perplexity Documents",
+  "abstract": "Previous studies have found that PLM-based retrieval models exhibit a\npreference for LLM-generated content, assigning higher relevance scores to\nthese documents even when their semantic quality is comparable to human-written\nones. This phenomenon, known as source bias, threatens the sustainable\ndevelopment of the information access ecosystem. However, the underlying causes\nof source bias remain unexplored. In this paper, we explain the process of\ninformation retrieval with a causal graph and discover that PLM-based\nretrievers learn perplexity features for relevance estimation, causing source\nbias by ranking the documents with low perplexity higher. Theoretical analysis\nfurther reveals that the phenomenon stems from the positive correlation between\nthe gradients of the loss functions in language modeling task and retrieval\ntask. Based on the analysis, a causal-inspired inference-time debiasing method\nis proposed, called Causal Diagnosis and Correction (CDC). CDC first diagnoses\nthe bias effect of the perplexity and then separates the bias effect from the\noverall estimated relevance score. Experimental results across three domains\ndemonstrate the superior debiasing effectiveness of CDC, emphasizing the\nvalidity of our proposed explanatory framework. Source codes are available at\nhttps://github.com/WhyDwelledOnAi/Perplexity-Trap.",
+  "hf_url": "https://huggingface.co/papers/2503.08684",
+  "arxiv_url": "https://arxiv.org/abs/2503.08684",
+  "published_at": "2025-03-11T17:59:00.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/WhyDwelledOnAi/Perplexity-Trap",
+  "org": null,
+  "tags": [
+    "PLM-based retrieval models",
+    "LLM-generated content",
+    "source bias",
+    "causal graph",
+    "perplexity features",
+    "relevance estimation",
+    "language modeling task",
+    "retrieval task",
+    "Causal Diagnosis and Correction (CDC)",
+    "bias effect",
+    "explanatory framework"
+  ],
+  "authors": [
+    "Haoyu Wang",
+    "Sunhao Dai",
+    "Haiyuan Zhao",
+    "Liang Pang",
+    "Xiao Zhang",
+    "Gang Wang",
+    "Zhenhua Dong",
+    "Jun Xu",
+    "Ji-Rong Wen"
+  ]
+}

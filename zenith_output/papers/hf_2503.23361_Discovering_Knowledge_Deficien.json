@@ -1,0 +1,35 @@
+{
+  "id": "2503.23361",
+  "title": "Discovering Knowledge Deficiencies of Language Models on Massive\n  Knowledge Base",
+  "abstract": "Large language models (LLMs) possess impressive linguistic capabilities but\noften fail to faithfully retain factual knowledge, leading to hallucinations\nand unreliable outputs. Understanding LLMs' knowledge deficiencies by\nexhaustively evaluating against full-scale knowledge bases is computationally\nprohibitive, especially for closed-weight models. We propose stochastic error\nascent (SEA), a scalable and efficient framework for discovering knowledge\ndeficiencies (errors) in closed-weight LLMs under a strict query budget. Rather\nthan naively probing all knowledge candidates, SEA formulates error discovery\nas a stochastic optimization process: it iteratively retrieves new high-error\ncandidates by leveraging the semantic similarity to previously observed\nfailures. To further enhance search efficiency and coverage, SEA employs\nhierarchical retrieval across document and paragraph levels, and constructs a\nrelation directed acyclic graph to model error propagation and identify\nsystematic failure modes. Empirically, SEA uncovers 40.7x more knowledge errors\nthan Automated Capability Discovery and 26.7% more than AutoBencher, while\nreducing the cost-per-error by 599x and 9x, respectively. Human evaluation\nconfirms the high quality of generated questions, while ablation and\nconvergence analyses validate the contribution of each component in SEA.\nFurther analysis on the discovered errors reveals correlated failure patterns\nacross LLM families and recurring deficits, highlighting the need for better\ndata coverage and targeted fine-tuning in future LLM development.",
+  "hf_url": "https://huggingface.co/papers/2503.23361",
+  "arxiv_url": "https://arxiv.org/abs/2503.23361",
+  "published_at": "2025-03-30T08:33:56.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/uscnlp-lime/SEA",
+  "org": null,
+  "tags": [
+    "stochastic error ascent",
+    "SEA",
+    "knowledge deficiencies",
+    "closed-weight LLMs",
+    "semantic similarity",
+    "hierarchical retrieval",
+    "document level",
+    "paragraph level",
+    "relation directed acyclic graph",
+    "error propagation",
+    "systematic failure modes"
+  ],
+  "authors": [
+    "Linxin Song",
+    "Xuwei Ding",
+    "Jieyu Zhang",
+    "Taiwei Shi",
+    "Ryotaro Shimizu",
+    "Rahul Gupta",
+    "Yang Liu",
+    "Jian Kang",
+    "Jieyu Zhao"
+  ]
+}

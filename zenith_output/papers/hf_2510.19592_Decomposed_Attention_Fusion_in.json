@@ -1,0 +1,31 @@
+{
+  "id": "2510.19592",
+  "title": "Decomposed Attention Fusion in MLLMs for Training-Free Video Reasoning\n  Segmentation",
+  "abstract": "Multimodal large language models (MLLMs) demonstrate strong video\nunderstanding by attending to visual tokens relevant to textual queries. To\ndirectly adapt this for localization in a training-free manner, we cast video\nreasoning segmentation as a video QA task and extract attention maps via\nrollout mechanism. However, raw attention maps are noisy and poorly aligned\nwith object regions. We propose Decomposed Attention Fusion (DecAF), which\nrefines these maps through two mechanisms: (1) contrastive object-background\nfusion and (2) complementary video-frame fusion. This method suppresses\nirrelevant activations and enhances object-focused cues, enabling direct\nconversion of attention maps into coarse segmentation masks. In addition, we\nintroduce attention-guided SAM2 prompting for obtaining fine-grained masks.\nUnlike existing methods that jointly train MLLMs with SAM, our method operates\nentirely without retraining. DecAF outperforms training-free methods and\nachieves performance comparable to training-based methods on both referring and\nreasoning VOS benchmarks. The code will be available at\nhttps://github.com/HYUNJS/DecAF.",
+  "hf_url": "https://huggingface.co/papers/2510.19592",
+  "arxiv_url": "https://arxiv.org/abs/2510.19592",
+  "published_at": "2025-10-22T13:42:59.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/HYUNJS/DecAF",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "video reasoning segmentation",
+    "video QA task",
+    "rollout mechanism",
+    "attention maps",
+    "contrastive object-background fusion",
+    "complementary video-frame fusion",
+    "attention-guided SAM2 prompting",
+    "referring VOS benchmarks",
+    "reasoning VOS benchmarks"
+  ],
+  "authors": [
+    "Su Ho Han",
+    "Jeongseok Hyun",
+    "Pilhyeon Lee",
+    "Minho Shim",
+    "Dongyoon Wee",
+    "Seon Joo Kim"
+  ]
+}

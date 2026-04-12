@@ -1,0 +1,30 @@
+{
+  "id": "2509.26488",
+  "title": "dParallel: Learnable Parallel Decoding for dLLMs",
+  "abstract": "Diffusion large language models (dLLMs) have recently drawn considerable\nattention within the research community as a promising alternative to\nautoregressive generation, offering parallel token prediction and lower\ninference latency. Yet, their parallel decoding potential remains largely\nunderexplored, as existing open-source models still require nearly token-length\ndecoding steps to ensure performance. To address this, we introduce dParallel,\na simple and effective method that unlocks the inherent parallelism of dLLMs\nfor fast sampling. We identify that the key bottleneck to parallel decoding\narises from the sequential certainty convergence for masked tokens. Building on\nthis insight, we introduce the core of our approach: certainty-forcing\ndistillation, a novel training strategy that distills the model to follow its\noriginal sampling trajectories while enforcing it to achieve high certainty on\nmasked tokens more rapidly and in parallel. Extensive experiments across\nvarious benchmarks demonstrate that our method can dramatically reduce the\nnumber of decoding steps while maintaining performance. When applied to the\nLLaDA-8B-Instruct model, dParallel reduces decoding steps from 256 to 30 on\nGSM8K, achieving an 8.5x speedup without performance degradation. On the MBPP\nbenchmark, it cuts decoding steps from 256 to 24, resulting in a 10.5x speedup\nwhile maintaining accuracy. Our code is available at\nhttps://github.com/czg1225/dParallel",
+  "hf_url": "https://huggingface.co/papers/2509.26488",
+  "arxiv_url": "https://arxiv.org/abs/2509.26488",
+  "published_at": "2025-09-30T16:32:52.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/czg1225/dParallel",
+  "org": "NationalUniversityofSingapore",
+  "tags": [
+    "diffusion large language models",
+    "dLLMs",
+    "autoregressive generation",
+    "parallel token prediction",
+    "parallel decoding",
+    "masked tokens",
+    "certainty-forcing distillation",
+    "LLaDA-8B-Instruct",
+    "GSM8K",
+    "MBPP benchmark"
+  ],
+  "authors": [
+    "Zigeng Chen",
+    "Gongfan Fang",
+    "Xinyin Ma",
+    "Ruonan Yu",
+    "Xinchao Wang"
+  ]
+}

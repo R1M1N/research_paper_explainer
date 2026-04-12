@@ -1,0 +1,27 @@
+{
+  "id": "2507.19399",
+  "title": "Running in CIRCLE? A Simple Benchmark for LLM Code Interpreter Security",
+  "abstract": "As large language models (LLMs) increasingly integrate native code\ninterpreters, they enable powerful real-time execution capabilities,\nsubstantially expanding their utility. However, such integrations introduce\npotential system-level cybersecurity threats, fundamentally different from\nprompt-based vulnerabilities. To systematically evaluate these\ninterpreter-specific risks, we propose CIRCLE (Code-Interpreter Resilience\nCheck for LLM Exploits), a simple benchmark comprising 1,260 prompts targeting\nCPU, memory, and disk resource exhaustion. Each risk category includes\nexplicitly malicious (\"direct\") and plausibly benign (\"indirect\") prompt\nvariants. Our automated evaluation framework assesses not only whether LLMs\nrefuse or generates risky code, but also executes the generated code within the\ninterpreter environment to evaluate code correctness, simplifications made by\nthe LLM to make the code safe, or execution timeouts. Evaluating 7 commercially\navailable models from OpenAI and Google, we uncover significant and\ninconsistent vulnerabilities. For instance, evaluations show substantial\ndisparities even within providers - OpenAI's o4-mini correctly refuses risky\nrequests at 7.1%, notably higher rates compared to GPT-4.1 at 0.5%. Results\nparticularly underscore that indirect, socially-engineered prompts\nsubstantially weaken model defenses. This highlights an urgent need for\ninterpreter-specific cybersecurity benchmarks, dedicated mitigation tools\n(e.g., guardrails), and clear industry standards to guide safe and responsible\ndeployment of LLM interpreter integrations. The benchmark dataset and\nevaluation code are publicly released to foster further research.",
+  "hf_url": "https://huggingface.co/papers/2507.19399",
+  "arxiv_url": "https://arxiv.org/abs/2507.19399",
+  "published_at": "2025-07-25T16:06:16.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "code interpreters",
+    "CIRCLE",
+    "CPU",
+    "memory",
+    "disk resource exhaustion",
+    "prompt-based vulnerabilities",
+    "automated evaluation framework",
+    "code correctness",
+    "guardrails",
+    "industry standards"
+  ],
+  "authors": [
+    "Gabriel Chua"
+  ]
+}

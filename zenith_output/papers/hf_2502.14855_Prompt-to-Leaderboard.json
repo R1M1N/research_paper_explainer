@@ -1,0 +1,34 @@
+{
+  "id": "2502.14855",
+  "title": "Prompt-to-Leaderboard",
+  "abstract": "Large language model (LLM) evaluations typically rely on aggregated metrics\nlike accuracy or human preference, averaging across users and prompts. This\naveraging obscures user- and prompt-specific variations in model performance.\nTo address this, we propose Prompt-to-Leaderboard (P2L), a method that produces\nleaderboards specific to a prompt. The core idea is to train an LLM taking\nnatural language prompts as input to output a vector of Bradley-Terry\ncoefficients which are then used to predict the human preference vote. The\nresulting prompt-dependent leaderboards allow for unsupervised task-specific\nevaluation, optimal routing of queries to models, personalization, and\nautomated evaluation of model strengths and weaknesses. Data from Chatbot Arena\nsuggest that P2L better captures the nuanced landscape of language model\nperformance than the averaged leaderboard. Furthermore, our findings suggest\nthat P2L's ability to produce prompt-specific evaluations follows a power law\nscaling similar to that observed in LLMs themselves. In January 2025, the\nrouter we trained based on this methodology achieved the \\#1 spot in the\nChatbot Arena leaderboard. Our code is available at this GitHub link:\nhttps://github.com/lmarena/p2l.",
+  "hf_url": "https://huggingface.co/papers/2502.14855",
+  "arxiv_url": "https://arxiv.org/abs/2502.14855",
+  "published_at": "2025-02-20T18:58:07.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/lmarena/p2l",
+  "org": null,
+  "tags": [
+    "Large language model",
+    "Prompt-to-Leaderboard",
+    "LLM",
+    "Bradley-Terry coefficients",
+    "human preference",
+    "prompt-dependent leaderboards",
+    "unsupervised evaluation",
+    "personalization",
+    "automated evaluation",
+    "power law scaling",
+    "Chatbot Arena",
+    "router"
+  ],
+  "authors": [
+    "Evan Frick",
+    "Connor Chen",
+    "Joseph Tennyson",
+    "Tianle Li",
+    "Wei-Lin Chiang",
+    "Anastasios N. Angelopoulos",
+    "Ion Stoica"
+  ]
+}

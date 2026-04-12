@@ -1,0 +1,25 @@
+{
+  "id": "2505.14157",
+  "title": "Prior Prompt Engineering for Reinforcement Fine-Tuning",
+  "abstract": "This paper investigates prior prompt engineering (pPE) in the context of reinforcement fine-tuning (RFT), where language models (LMs) are incentivized to exhibit behaviors that maximize performance through reward signals. While existing RFT research has primarily focused on algorithms, reward shaping, and data curation, the design of the prior prompt--the instructions prepended to queries during training to elicit behaviors such as step-by-step reasoning--remains underexplored. We investigate whether different pPE approaches can guide LMs to internalize distinct behaviors after RFT. Inspired by inference-time prompt engineering (iPE), we translate five representative iPE strategies--reasoning, planning, code-based reasoning, knowledge recall, and null-example utilization--into corresponding pPE approaches. We experiment with Qwen2.5-7B using each of the pPE approaches, then evaluate performance on in-domain and out-of-domain benchmarks (e.g., AIME2024, HumanEval+, and GPQA-Diamond). Our results show that all pPE-trained models surpass their iPE-prompted counterparts, with the null-example pPE approach achieving the largest average performance gain and the highest improvement on AIME2024 and GPQA-Diamond, surpassing the commonly used reasoning approach. Furthermore, by adapting a behavior-classification framework, we demonstrate that different pPE strategies instill distinct behavioral styles in the resulting models. These findings position pPE as a powerful yet understudied axis for RFT.",
+  "hf_url": "https://huggingface.co/papers/2505.14157",
+  "arxiv_url": "https://arxiv.org/abs/2505.14157",
+  "published_at": "2025-05-20T10:05:11.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement fine-tuning",
+    "language models",
+    "reward signals",
+    "prior prompt engineering",
+    "inference-time prompt engineering",
+    "behavior-classification framework"
+  ],
+  "authors": [
+    "Pittawat Taveekitworachai",
+    "Potsawee Manakul",
+    "Sarana Nutanong",
+    "Kunat Pipatanakul"
+  ]
+}

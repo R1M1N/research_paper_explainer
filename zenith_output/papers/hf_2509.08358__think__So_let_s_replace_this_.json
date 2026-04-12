@@ -1,0 +1,27 @@
+{
+  "id": "2509.08358",
+  "title": "<think> So let's replace this phrase with insult... </think> Lessons\n  learned from generation of toxic texts with LLMs",
+  "abstract": "Modern Large Language Models (LLMs) are excellent at generating synthetic\ndata. However, their performance in sensitive domains such as text\ndetoxification has not received proper attention from the scientific community.\nThis paper explores the possibility of using LLM-generated synthetic toxic data\nas an alternative to human-generated data for training models for\ndetoxification. Using Llama 3 and Qwen activation-patched models, we generated\nsynthetic toxic counterparts for neutral texts from ParaDetox and SST-2\ndatasets. Our experiments show that models fine-tuned on synthetic data\nconsistently perform worse than those trained on human data, with a drop in\nperformance of up to 30% in joint metrics. The root cause is identified as a\ncritical lexical diversity gap: LLMs generate toxic content using a small,\nrepetitive vocabulary of insults that fails to capture the nuances and variety\nof human toxicity. These findings highlight the limitations of current LLMs in\nthis domain and emphasize the continued importance of diverse, human-annotated\ndata for building robust detoxification systems.",
+  "hf_url": "https://huggingface.co/papers/2509.08358",
+  "arxiv_url": "https://arxiv.org/abs/2509.08358",
+  "published_at": "2025-09-10T07:48:24.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/A1exRey/Lessons-from-Generating-Toxic-Texts",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "text detoxification",
+    "Llama 3",
+    "Qwen",
+    "ParaDetox",
+    "SST-2",
+    "fine-tuned",
+    "lexical diversity gap"
+  ],
+  "authors": [
+    "Sergey Pletenev",
+    "Daniil Moskovskiy",
+    "Alexander Panchenko"
+  ]
+}

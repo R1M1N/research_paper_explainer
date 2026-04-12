@@ -1,0 +1,27 @@
+{
+  "id": "2509.22830",
+  "title": "ChatInject: Abusing Chat Templates for Prompt Injection in LLM Agents",
+  "abstract": "The growing deployment of large language model (LLM) based agents that\ninteract with external environments has created new attack surfaces for\nadversarial manipulation. One major threat is indirect prompt injection, where\nattackers embed malicious instructions in external environment output, causing\nagents to interpret and execute them as if they were legitimate prompts. While\nprevious research has focused primarily on plain-text injection attacks, we\nfind a significant yet underexplored vulnerability: LLMs' dependence on\nstructured chat templates and their susceptibility to contextual manipulation\nthrough persuasive multi-turn dialogues. To this end, we introduce ChatInject,\nan attack that formats malicious payloads to mimic native chat templates,\nthereby exploiting the model's inherent instruction-following tendencies.\nBuilding on this foundation, we develop a persuasion-driven Multi-turn variant\nthat primes the agent across conversational turns to accept and execute\notherwise suspicious actions. Through comprehensive experiments across frontier\nLLMs, we demonstrate three critical findings: (1) ChatInject achieves\nsignificantly higher average attack success rates than traditional prompt\ninjection methods, improving from 5.18% to 32.05% on AgentDojo and from 15.13%\nto 45.90% on InjecAgent, with multi-turn dialogues showing particularly strong\nperformance at average 52.33% success rate on InjecAgent, (2)\nchat-template-based payloads demonstrate strong transferability across models\nand remain effective even against closed-source LLMs, despite their unknown\ntemplate structures, and (3) existing prompt-based defenses are largely\nineffective against this attack approach, especially against Multi-turn\nvariants. These findings highlight vulnerabilities in current agent systems.",
+  "hf_url": "https://huggingface.co/papers/2509.22830",
+  "arxiv_url": "https://arxiv.org/abs/2509.22830",
+  "published_at": "2025-09-26T18:38:07.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/hwanchang00/ChatInject",
+  "org": "Chung-AngUniversity",
+  "tags": [
+    "large language model",
+    "LLM",
+    "indirect prompt injection",
+    "chat templates",
+    "persuasion-driven",
+    "multi-turn dialogues",
+    "AgentDojo",
+    "InjecAgent",
+    "prompt-based defenses"
+  ],
+  "authors": [
+    "Hwan Chang",
+    "Yonghyun Jun",
+    "Hwanhee Lee"
+  ]
+}

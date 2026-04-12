@@ -1,0 +1,37 @@
+{
+  "id": "2508.11408",
+  "title": "On-Policy RL Meets Off-Policy Experts: Harmonizing Supervised\n  Fine-Tuning and Reinforcement Learning via Dynamic Weighting",
+  "abstract": "Supervised Fine-Tuning (SFT) and Reinforcement Learning (RL) are two\nprominent post-training paradigms for refining the capabilities and aligning\nthe behavior of Large Language Models (LLMs). Existing approaches that\nintegrate SFT and RL often face the risk of disrupting established model\npatterns and inducing overfitting to expert data. To address this, we present a\nnovel investigation into the unified view of SFT and RL through an off-policy\nversus on-policy lens. We propose CHORD, a framework for the Controllable\nHarmonization of On- and Off-Policy Reinforcement Learning via Dynamic\nWeighting, which reframes SFT not as a separate stage but as a dynamically\nweighted auxiliary objective within the on-policy RL process. Based on an\nanalysis of off-policy expert data's influence at both holistic and granular\nlevels, we incorporate a dual-control mechanism in CHORD. Specifically, the\nframework first employs a global coefficient to holistically guide the\ntransition from off-policy imitation to on-policy exploration, and then applies\na token-wise weighting function that enables granular learning from expert\ntokens, which preserves on-policy exploration and mitigates disruption from\noff-policy data. We conduct extensive experiments on widely used benchmarks,\nproviding empirical evidence that CHORD achieves a stable and efficient\nlearning process. By effectively harmonizing off-policy expert data with\non-policy exploration, CHORD demonstrates significant improvements over\nbaselines. We release the implementation at\nhttps://github.com/modelscope/Trinity-RFT/tree/main/examples/mix_chord to\ninspire further research.",
+  "hf_url": "https://huggingface.co/papers/2508.11408",
+  "arxiv_url": "https://arxiv.org/abs/2508.11408",
+  "published_at": "2025-08-15T11:20:03.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Supervised Fine-Tuning",
+    "Reinforcement Learning",
+    "Large Language Models",
+    "off-policy",
+    "on-policy",
+    "Controllable Harmonization",
+    "Dynamic Weighting",
+    "dual-control mechanism",
+    "global coefficient",
+    "token-wise weighting function",
+    "on-policy exploration",
+    "off-policy data",
+    "empirical evidence",
+    "benchmarks"
+  ],
+  "authors": [
+    "Wenhao Zhang",
+    "Yuexiang Xie",
+    "Yuchang Sun",
+    "Yanxi Chen",
+    "Guoyin Wang",
+    "Yaliang Li",
+    "Bolin Ding",
+    "Jingren Zhou"
+  ]
+}

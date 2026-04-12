@@ -1,0 +1,30 @@
+{
+  "id": "2602.15031",
+  "title": "EditCtrl: Disentangled Local and Global Control for Real-Time Generative Video Editing",
+  "abstract": "High-fidelity generative video editing has seen significant quality improvements by leveraging pre-trained video foundation models. However, their computational cost is a major bottleneck, as they are often designed to inefficiently process the full video context regardless of the inpainting mask's size, even for sparse, localized edits. In this paper, we introduce EditCtrl, an efficient video inpainting control framework that focuses computation only where it is needed. Our approach features a novel local video context module that operates solely on masked tokens, yielding a computational cost proportional to the edit size. This local-first generation is then guided by a lightweight temporal global context embedder that ensures video-wide context consistency with minimal overhead. Not only is EditCtrl 10 times more compute efficient than state-of-the-art generative editing methods, it even improves editing quality compared to methods designed with full-attention. Finally, we showcase how EditCtrl unlocks new capabilities, including multi-region editing with text prompts and autoregressive content propagation.",
+  "hf_url": "https://huggingface.co/papers/2602.15031",
+  "arxiv_url": "https://arxiv.org/abs/2602.15031",
+  "published_at": "2026-02-16T18:59:58.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/yehonathanlitman/EditCtrl",
+  "org": "CarnegieMellonU",
+  "tags": [
+    "video foundation models",
+    "video inpainting",
+    "computational efficiency",
+    "masked tokens",
+    "local video context module",
+    "temporal global context embedder",
+    "autoregressive content propagation"
+  ],
+  "authors": [
+    "Yehonathan Litman",
+    "Shikun Liu",
+    "Dario Seyb",
+    "Nicholas Milef",
+    "Yang Zhou",
+    "Carl Marshall",
+    "Shubham Tulsiani",
+    "Caleb Leak"
+  ]
+}

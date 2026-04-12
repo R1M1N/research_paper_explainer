@@ -1,0 +1,31 @@
+{
+  "id": "2508.11032",
+  "title": "MedSAMix: A Training-Free Model Merging Approach for Medical Image\n  Segmentation",
+  "abstract": "Universal medical image segmentation models have emerged as a promising\nparadigm due to their strong generalizability across diverse tasks, showing\ngreat potential for a wide range of clinical applications. This potential has\nbeen partly driven by the success of general-purpose vision models such as the\nSegment Anything Model (SAM), which has inspired the development of various\nfine-tuned variants for medical segmentation tasks. However, fine-tuned\nvariants like MedSAM are trained on comparatively limited medical imaging data\nthat often suffers from heterogeneity, scarce annotations, and distributional\nshifts. These challenges limit their ability to generalize across a wide range\nof medical segmentation tasks. In this regard, we propose MedSAMix, a\ntraining-free model merging method that integrates the strengths of both\ngeneralist models (e.g., SAM) and specialist models (e.g., MedSAM) for medical\nimage segmentation. In contrast to traditional model merging approaches that\nrely on manual configuration and often result in suboptimal outcomes, we\npropose a zero-order optimization method to automatically discover optimal\nlayer-wise merging solutions. Furthermore, for clinical applications, we\ndevelop two regimes to meet the demand of domain-specificity and\ngeneralizability in different scenarios by single-task optimization and\nmulti-objective optimization respectively. Extensive evaluations on 25 medical\nsegmentation tasks demonstrate that MedSAMix effectively mitigates model bias\nand consistently improves performance in both domain-specific accuracy and\ngeneralization, achieving improvements of 6.67% on specialized tasks and 4.37%\non multi-task evaluations.",
+  "hf_url": "https://huggingface.co/papers/2508.11032",
+  "arxiv_url": "https://arxiv.org/abs/2508.11032",
+  "published_at": "2025-08-14T19:35:57.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/podismine/MedSAMix",
+  "org": null,
+  "tags": [
+    "Segment Anything Model (SAM)",
+    "MedSAM",
+    "model merging",
+    "zero-order optimization",
+    "layer-wise merging",
+    "domain-specificity",
+    "generalizability",
+    "single-task optimization",
+    "multi-objective optimization",
+    "medical segmentation tasks"
+  ],
+  "authors": [
+    "Yanwu Yang",
+    "Guinan Su",
+    "Jiesi Hu",
+    "Francesco Sammarco",
+    "Jonas Geiping",
+    "Thomas Wolfers"
+  ]
+}

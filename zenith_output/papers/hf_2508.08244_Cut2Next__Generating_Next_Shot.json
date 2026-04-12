@@ -1,0 +1,35 @@
+{
+  "id": "2508.08244",
+  "title": "Cut2Next: Generating Next Shot via In-Context Tuning",
+  "abstract": "Effective multi-shot generation demands purposeful, film-like transitions and\nstrict cinematic continuity. Current methods, however, often prioritize basic\nvisual consistency, neglecting crucial editing patterns (e.g., shot/reverse\nshot, cutaways) that drive narrative flow for compelling storytelling. This\nyields outputs that may be visually coherent but lack narrative sophistication\nand true cinematic integrity. To bridge this, we introduce Next Shot Generation\n(NSG): synthesizing a subsequent, high-quality shot that critically conforms to\nprofessional editing patterns while upholding rigorous cinematic continuity.\nOur framework, Cut2Next, leverages a Diffusion Transformer (DiT). It employs\nin-context tuning guided by a novel Hierarchical Multi-Prompting strategy. This\nstrategy uses Relational Prompts to define overall context and inter-shot\nediting styles. Individual Prompts then specify per-shot content and\ncinematographic attributes. Together, these guide Cut2Next to generate\ncinematically appropriate next shots. Architectural innovations, Context-Aware\nCondition Injection (CACI) and Hierarchical Attention Mask (HAM), further\nintegrate these diverse signals without introducing new parameters. We\nconstruct RawCuts (large-scale) and CuratedCuts (refined) datasets, both with\nhierarchical prompts, and introduce CutBench for evaluation. Experiments show\nCut2Next excels in visual consistency and text fidelity. Crucially, user\nstudies reveal a strong preference for Cut2Next, particularly for its adherence\nto intended editing patterns and overall cinematic continuity, validating its\nability to generate high-quality, narratively expressive, and cinematically\ncoherent subsequent shots.",
+  "hf_url": "https://huggingface.co/papers/2508.08244",
+  "arxiv_url": "https://arxiv.org/abs/2508.08244",
+  "published_at": "2025-08-11T17:56:59.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/Vchitect/Cut2Next",
+  "org": null,
+  "tags": [
+    "Diffusion Transformer",
+    "DiT",
+    "in-context tuning",
+    "Hierarchical Multi-Prompting",
+    "Relational Prompts",
+    "Individual Prompts",
+    "Context-Aware Condition Injection",
+    "CACI",
+    "Hierarchical Attention Mask",
+    "HAM",
+    "RawCuts",
+    "CuratedCuts",
+    "CutBench"
+  ],
+  "authors": [
+    "Jingwen He",
+    "Hongbo Liu",
+    "Jiajun Li",
+    "Ziqi Huang",
+    "Yu Qiao",
+    "Wanli Ouyang",
+    "Ziwei Liu"
+  ]
+}

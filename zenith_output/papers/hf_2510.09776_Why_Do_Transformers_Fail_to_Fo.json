@@ -1,0 +1,26 @@
+{
+  "id": "2510.09776",
+  "title": "Why Do Transformers Fail to Forecast Time Series In-Context?",
+  "abstract": "Time series forecasting (TSF) remains a challenging and largely unsolved\nproblem in machine learning, despite significant recent efforts leveraging\nLarge Language Models (LLMs), which predominantly rely on Transformer\narchitectures. Empirical evidence consistently shows that even powerful\nTransformers often fail to outperform much simpler models, e.g., linear models,\non TSF tasks; however, a rigorous theoretical understanding of this phenomenon\nremains limited. In this paper, we provide a theoretical analysis of\nTransformers' limitations for TSF through the lens of In-Context Learning (ICL)\ntheory. Specifically, under AR(p) data, we establish that: (1) Linear\nSelf-Attention (LSA) models cannot achieve lower expected MSE than\nclassical linear models for in-context forecasting; (2) as the context length\napproaches to infinity, LSA asymptotically recovers the optimal linear\npredictor; and (3) under Chain-of-Thought (CoT) style inference, predictions\ncollapse to the mean exponentially. We empirically validate these findings\nthrough carefully designed experiments. Our theory not only sheds light on\nseveral previously underexplored phenomena but also offers practical insights\nfor designing more effective forecasting architectures. We hope our work\nencourages the broader research community to revisit the fundamental\ntheoretical limitations of TSF and to critically evaluate the direct\napplication of increasingly sophisticated architectures without deeper\nscrutiny.",
+  "hf_url": "https://huggingface.co/papers/2510.09776",
+  "arxiv_url": "https://arxiv.org/abs/2510.09776",
+  "published_at": "2025-10-10T18:34:19.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/MasterZhou1/ICL-Time-Series",
+  "org": null,
+  "tags": [
+    "Transformers",
+    "In-Context Learning",
+    "Linear Self-Attention",
+    "AR($p$) data",
+    "expected MSE",
+    "classical linear models",
+    "Chain-of-Thought inference"
+  ],
+  "authors": [
+    "Yufa Zhou",
+    "Yixiao Wang",
+    "Surbhi Goel",
+    "Anru R. Zhang"
+  ]
+}

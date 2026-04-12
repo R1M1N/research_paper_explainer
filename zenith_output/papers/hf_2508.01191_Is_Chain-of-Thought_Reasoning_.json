@@ -1,0 +1,31 @@
+{
+  "id": "2508.01191",
+  "title": "Is Chain-of-Thought Reasoning of LLMs a Mirage? A Data Distribution Lens",
+  "abstract": "Chain-of-Thought (CoT) prompting has been shown to improve Large Language\nModel (LLM) performance on various tasks. With this approach, LLMs appear to\nproduce human-like reasoning steps before providing answers (a.k.a., CoT\nreasoning), which often leads to the perception that they engage in deliberate\ninferential processes. However, some initial findings suggest that CoT\nreasoning may be more superficial than it appears, motivating us to explore\nfurther. In this paper, we study CoT reasoning via a data distribution lens and\ninvestigate if CoT reasoning reflects a structured inductive bias learned from\nin-distribution data, allowing the model to conditionally generate reasoning\npaths that approximate those seen during training. Thus, its effectiveness is\nfundamentally bounded by the degree of distribution discrepancy between the\ntraining data and the test queries. With this lens, we dissect CoT reasoning\nvia three dimensions: task, length, and format. To investigate each dimension,\nwe design DataAlchemy, an isolated and controlled environment to train LLMs\nfrom scratch and systematically probe them under various distribution\nconditions. Our results reveal that CoT reasoning is a brittle mirage that\nvanishes when it is pushed beyond training distributions. This work offers a\ndeeper understanding of why and when CoT reasoning fails, emphasizing the\nongoing challenge of achieving genuine and generalizable reasoning.",
+  "hf_url": "https://huggingface.co/papers/2508.01191",
+  "arxiv_url": "https://arxiv.org/abs/2508.01191",
+  "published_at": "2025-08-02T04:37:28.000Z",
+  "upvotes": 238,
+  "github_url": "https://github.com/ChengshuaiZhao0/DataAlchemy",
+  "org": null,
+  "tags": [
+    "Chain-of-Thought",
+    "Large Language Model",
+    "CoT reasoning",
+    "inductive bias",
+    "DataAlchemy",
+    "distribution discrepancy",
+    "reasoning paths",
+    "generalizable reasoning"
+  ],
+  "authors": [
+    "Chengshuai Zhao",
+    "Zhen Tan",
+    "Pingchuan Ma",
+    "Dawei Li",
+    "Bohan Jiang",
+    "Yancheng Wang",
+    "Yingzhen Yang",
+    "Huan Liu"
+  ]
+}

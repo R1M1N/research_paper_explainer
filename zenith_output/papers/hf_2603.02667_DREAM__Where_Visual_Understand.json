@@ -1,0 +1,39 @@
+{
+  "id": "2603.02667",
+  "title": "DREAM: Where Visual Understanding Meets Text-to-Image Generation",
+  "abstract": "Unifying visual representation learning and text-to-image (T2I) generation within a single model remains a central challenge in multimodal learning. We introduce DREAM, a unified framework that jointly optimizes discriminative and generative objectives, while learning strong visual representations. DREAM is built on two key techniques: During training, Masking Warmup, a progressive masking schedule, begins with minimal masking to establish the contrastive alignment necessary for representation learning, then gradually transitions to full masking for stable generative training. At inference, DREAM employs Semantically Aligned Decoding to align partially masked image candidates with the target text and select the best one for further decoding, improving text-image fidelity (+6.3%) without external rerankers. Trained solely on CC12M, DREAM achieves 72.7% ImageNet linear-probing accuracy (+1.1% over CLIP) and an FID of 4.25 (+6.2% over FLUID), with consistent gains in few-shot classification, semantic segmentation, and depth estimation. These results demonstrate that discriminative and generative objectives can be synergistic, allowing unified multimodal models that excel at both visual understanding and generation.",
+  "hf_url": "https://huggingface.co/papers/2603.02667",
+  "arxiv_url": "https://arxiv.org/abs/2603.02667",
+  "published_at": "2026-03-03T06:54:19.000Z",
+  "upvotes": 0,
+  "github_url": "https://github.com/chaoli-charlie/dream",
+  "org": null,
+  "tags": [
+    "unified framework",
+    "discriminative objectives",
+    "generative objectives",
+    "visual representations",
+    "masking warmup",
+    "progressive masking schedule",
+    "contrastive alignment",
+    "semantically aligned decoding",
+    "text-to-image generation",
+    "image classification",
+    "few-shot classification",
+    "semantic segmentation",
+    "depth estimation"
+  ],
+  "authors": [
+    "Chao Li",
+    "Tianhong Li",
+    "Sai Vidyaranya Nuthalapati",
+    "Hong-You Chen",
+    "Satya Narayan Shukla",
+    "Yonghuan Yang",
+    "Jun Xiao",
+    "Xiangjun Fan",
+    "Aashu Singh",
+    "Dina Katabi",
+    "Shlok Kumar Mishra"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2511.00810",
+  "title": "GUI-AIMA: Aligning Intrinsic Multimodal Attention with a Context Anchor\n  for GUI Grounding",
+  "abstract": "Graphical user interface (GUI) grounding is a key function of computer-use\nagents, which maps natural-language instructions to actionable screen regions.\nExisting approaches based on Multimodal Large Language Models (MLLMs) typically\nformulate it as a text-based coordinate generation task, yet directly\ngenerating precise coordinates from visual inputs remains challenging and\ncomputationally intensive. An intuitive way to implement GUI grounding is to\nfirst select visual patches relevant to the instructions and then determine the\nprecise click location within those patches. Based on the observations that\ngeneral MLLMs have some native grounding capability, nested within their\nattentions, we propose GUI-AIMA, an attention-based and coordinate-free\nsupervised fine-tuning framework for efficient GUI grounding. GUI-AIMA aligns\nthe intrinsic multimodal attention of MLLMs with patch-wise grounding signals.\nThese signals are calculated adaptively for diverse user instructions by\nmulti-head aggregation on simplified query-visual attention matrices. Besides,\nits coordinate-free manner can easily integrate a plug-and-play zoom-in stage.\nGUI-AIMA-3B was trained with only 85k screenshots, demonstrating exceptional\ndata efficiency and verifying that light training can trigger the native\ngrounding capability of MLLMs. It achieves state-of-the-art performance among\n3B models, attaining an average accuracy of 58.6% on ScreenSpot-Pro and 62.2%\non OSWorld-G. Project page: https://github.com/sjz5202/GUI-AIMA",
+  "hf_url": "https://huggingface.co/papers/2511.00810",
+  "arxiv_url": "https://arxiv.org/abs/2511.00810",
+  "published_at": "2025-11-02T05:34:21.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/sjz5202/GUI-AIMA",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "MLLMs",
+    "GUI grounding",
+    "attention-based",
+    "coordinate-free",
+    "supervised fine-tuning",
+    "patch-wise grounding",
+    "multi-head aggregation",
+    "query-visual attention matrices",
+    "data efficiency",
+    "native grounding capability",
+    "ScreenSpot-Pro",
+    "OSWorld-G"
+  ],
+  "authors": [
+    "Shijie Zhou",
+    "Viet Dac Lai",
+    "Hao Tan",
+    "Jihyung Kil",
+    "Wanrong Zhu",
+    "Changyou Chen",
+    "Ruiyi Zhang"
+  ]
+}

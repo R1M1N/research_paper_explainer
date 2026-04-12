@@ -1,0 +1,30 @@
+{
+  "id": "2506.14429",
+  "title": "LongLLaDA: Unlocking Long Context Capabilities in Diffusion LLMs",
+  "abstract": "Large Language Diffusion Models, or diffusion LLMs, have emerged as a\nsignificant focus in NLP research, with substantial effort directed toward\nunderstanding their scalability and downstream task performance. However, their\nlong-context capabilities remain unexplored, lacking systematic analysis or\nmethods for context extension. In this work, we present the first systematic\ninvestigation comparing the long-context performance of diffusion LLMs and\ntraditional auto-regressive LLMs. We first identify a unique characteristic of\ndiffusion LLMs, unlike auto-regressive LLMs, they maintain remarkably\n\\textit{stable perplexity} during direct context extrapolation.\nFurthermore, where auto-regressive models fail outright during the\nNeedle-In-A-Haystack task with context exceeding their pretrained length, we\ndiscover diffusion LLMs exhibit a distinct \\textit{local perception}\nphenomenon, enabling successful retrieval from recent context segments. We\nexplain both phenomena through the lens of Rotary Position Embedding (RoPE)\nscaling theory. Building on these observations, we propose LongLLaDA, a\ntraining-free method that integrates LLaDA with the NTK-based RoPE\nextrapolation. Our results validate that established extrapolation scaling laws\nremain effective for extending the context windows of diffusion LLMs.\nFurthermore, we identify long-context tasks where diffusion LLMs outperform\nauto-regressive LLMs and others where they fall short. Consequently, this study\nestablishes the first context extrapolation method for diffusion LLMs while\nproviding essential theoretical insights and empirical benchmarks critical for\nadvancing future research on long-context diffusion LLMs.",
+  "hf_url": "https://huggingface.co/papers/2506.14429",
+  "arxiv_url": "https://arxiv.org/abs/2506.14429",
+  "published_at": "2025-06-17T11:45:37.000Z",
+  "upvotes": 44,
+  "github_url": "https://github.com/OpenMOSS/LongLLaDA",
+  "org": null,
+  "tags": [
+    "diffusion LLMs",
+    "auto-regressive LLMs",
+    "stable perplexity",
+    "local perception",
+    "Rotary Position Embedding (RoPE) scaling theory",
+    "LongLLaDA",
+    "NTK-based RoPE extrapolation",
+    "context extrapolation scaling laws",
+    "long-context tasks"
+  ],
+  "authors": [
+    "Xiaoran Liu",
+    "Zhigeng Liu",
+    "Zengfeng Huang",
+    "Qipeng Guo",
+    "Ziwei He",
+    "Xipeng Qiu"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2504.11651",
+  "title": "70% Size, 100% Accuracy: Lossless LLM Compression for Efficient GPU\n  Inference via Dynamic-Length Float",
+  "abstract": "Large Language Models (LLMs) have grown rapidly in size, creating significant\nchallenges for efficient deployment on resource-constrained hardware. In this\npaper, we introduce Dynamic-Length Float (DFloat11), a lossless compression\nframework that reduces LLM size by 30% while preserving outputs that are\nbit-for-bit identical to the original model. DFloat11 is motivated by the low\nentropy in the BFloat16 weight representation of LLMs, which reveals\nsignificant inefficiency in existing storage format. By applying entropy\ncoding, DFloat11 assigns dynamic-length encodings to weights based on\nfrequency, achieving near information-optimal compression without any loss of\nprecision. To facilitate efficient inference with dynamic-length encodings, we\ndevelop a custom GPU kernel for fast online decompression. Our design\nincorporates the following: (i) decomposition of memory-intensive lookup tables\n(LUTs) into compact LUTs that fit in GPU SRAM, (ii) a two-phase kernel for\ncoordinating thread read/write positions using lightweight auxiliary variables,\nand (iii) transformer-block-level decompression to minimize latency.\nExperiments on recent models, including Llama-3.1, Qwen-2.5, and Gemma-3,\nvalidates our hypothesis that DFloat11 achieves around 30% model size reduction\nwhile preserving bit-for-bit exact outputs. Compared to a potential alternative\nof offloading parts of an uncompressed model to the CPU to meet memory\nconstraints, DFloat11 achieves 1.9-38.8x higher throughput in token generation.\nWith a fixed GPU memory budget, DFloat11 enables 5.3-13.17x longer context\nlengths than uncompressed models. Notably, our method enables lossless\ninference of Llama-3.1-405B, an 810GB model, on a single node equipped with\n8x80GB GPUs. Our code and models are available at\nhttps://github.com/LeanModels/DFloat11.",
+  "hf_url": "https://huggingface.co/papers/2504.11651",
+  "arxiv_url": "https://arxiv.org/abs/2504.11651",
+  "published_at": "2025-04-15T22:38:38.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/LeanModels/DFloat11",
+  "org": null,
+  "tags": [
+    "Dynamic-Length Float",
+    "DFloat11",
+    "LLM",
+    "Large Language Models",
+    "lossless compression",
+    "entropy coding",
+    "BFloat16",
+    "weights",
+    "GPU kernel",
+    "memory-intensive lookup tables",
+    "LUTs",
+    "GPU SRAM",
+    "transformer-block-level decompression",
+    "token generation",
+    "context lengths"
+  ],
+  "authors": [
+    "Tianyi Zhang",
+    "Yang Sui",
+    "Shaochen Zhong",
+    "Vipin Chaudhary",
+    "Xia Hu",
+    "Anshumali Shrivastava"
+  ]
+}

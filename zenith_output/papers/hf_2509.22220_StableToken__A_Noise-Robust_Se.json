@@ -1,0 +1,36 @@
+{
+  "id": "2509.22220",
+  "title": "StableToken: A Noise-Robust Semantic Speech Tokenizer for Resilient\n  SpeechLLMs",
+  "abstract": "Prevalent semantic speech tokenizers, designed to capture linguistic content,\nare surprisingly fragile. We find they are not robust to meaning-irrelevant\nacoustic perturbations; even at high Signal-to-Noise Ratios (SNRs) where speech\nis perfectly intelligible, their output token sequences can change drastically,\nincreasing the learning burden for downstream LLMs. This instability stems from\ntwo flaws: a brittle single-path quantization architecture and a distant\ntraining signal indifferent to intermediate token stability. To address this,\nwe introduce StableToken, a tokenizer that achieves stability through a\nconsensus-driven mechanism. Its multi-branch architecture processes audio in\nparallel, and these representations are merged via a powerful bit-wise voting\nmechanism to form a single, stable token sequence. StableToken sets a new\nstate-of-the-art in token stability, drastically reducing Unit Edit Distance\n(UED) under diverse noise conditions. This foundational stability translates\ndirectly to downstream benefits, significantly improving the robustness of\nSpeechLLMs on a variety of tasks.",
+  "hf_url": "https://huggingface.co/papers/2509.22220",
+  "arxiv_url": "https://arxiv.org/abs/2509.22220",
+  "published_at": "2025-09-26T11:32:51.000Z",
+  "upvotes": 65,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "semantic speech tokenizers",
+    "acoustic perturbations",
+    "Signal-to-Noise Ratios",
+    "SNRs",
+    "learning burden",
+    "downstream LLMs",
+    "brittle single-path quantization",
+    "training signal",
+    "multi-branch architecture",
+    "bit-wise voting mechanism",
+    "token stability",
+    "Unit Edit Distance",
+    "UED",
+    "SpeechLLMs"
+  ],
+  "authors": [
+    "Yuhan Song",
+    "Linhao Zhang",
+    "Chuhan Wu",
+    "Aiwei Liu",
+    "Wei Jia",
+    "Houfeng Wang",
+    "Xiao Zhou"
+  ]
+}

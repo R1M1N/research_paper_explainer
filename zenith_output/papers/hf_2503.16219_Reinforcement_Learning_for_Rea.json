@@ -1,0 +1,27 @@
+{
+  "id": "2503.16219",
+  "title": "Reinforcement Learning for Reasoning in Small LLMs: What Works and What\n  Doesn't",
+  "abstract": "Enhancing the reasoning capabilities of large language models (LLMs)\ntypically relies on massive computational resources and extensive datasets,\nlimiting accessibility for resource-constrained settings. Our study\ninvestigates the potential of reinforcement learning (RL) to improve reasoning\nin small LLMs, focusing on a 1.5-billion-parameter model,\nDeepSeek-R1-Distill-Qwen-1.5B, under strict constraints: training on 4 NVIDIA\nA40 GPUs (48 GB VRAM each) within 24 hours. Adapting the Group Relative Policy\nOptimization (GRPO) algorithm and curating a compact, high-quality mathematical\nreasoning dataset, we conducted three experiments to explore model behavior and\nperformance. Our results demonstrate rapid reasoning gains - e.g., AMC23\naccuracy rising from 63% to 80% and AIME24 reaching 46.7%, surpassing\no1-preview - using only 7,000 samples and a $42 training cost, compared to\nthousands of dollars for baseline models. However, challenges such as\noptimization instability and length constraints emerged with prolonged\ntraining. These findings highlight the efficacy of RL-based fine-tuning for\nsmall LLMs, offering a cost-effective alternative to large-scale approaches. We\nrelease our code and datasets as open-source resources, providing insights into\ntrade-offs and laying a foundation for scalable, reasoning-capable LLMs in\nresource-limited environments. All are available at\nhttps://github.com/knoveleng/open-rs.",
+  "hf_url": "https://huggingface.co/papers/2503.16219",
+  "arxiv_url": "https://arxiv.org/abs/2503.16219",
+  "published_at": "2025-03-20T15:13:23.000Z",
+  "upvotes": 52,
+  "github_url": "https://github.com/knoveleng/open-rs",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "Group Relative Policy Optimization",
+    "GRPO",
+    "mathematical reasoning",
+    "AMC23",
+    "AIME24",
+    "parameter-efficient fine-tuning",
+    "optimization instability",
+    "length constraints",
+    "scalable LLMs"
+  ],
+  "authors": [
+    "Quy-Anh Dang",
+    "Chris Ngo"
+  ]
+}

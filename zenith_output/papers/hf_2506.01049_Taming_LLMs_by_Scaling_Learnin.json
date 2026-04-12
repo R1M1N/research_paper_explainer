@@ -1,0 +1,33 @@
+{
+  "id": "2506.01049",
+  "title": "Taming LLMs by Scaling Learning Rates with Gradient Grouping",
+  "abstract": "Training large language models (LLMs) poses challenges due to their massive\nscale and heterogeneous architectures. While adaptive optimizers like AdamW\nhelp address gradient variations, they still struggle with efficient and\neffective parameter-wise learning rate estimation, resulting in training\ninstability, slow convergence, and poor compatibility with parameter-efficient\nfine-tuning (PEFT) techniques. This work introduces Scaling with Gradient\nGrouping (SGG), an optimizer wrapper that improves adaptive learning rate\nestimation by dynamic grouping and group-specific scaling. SGG first groups\ngradient statistics in each layer into clusters and then applies\ncluster-specific scaling to calibrate learning rates for each parameter, thus\nimposing collective group-wise constraints while maintaining precise\nper-parameter adaptation. Experiments on diverse (M)LLM benchmarks show that\nSGG integrates seamlessly with existing optimizers, and offers consistent gains\nand faster convergence over baselines, with various model sizes. Its stability\nacross varying batch sizes and learning rates establishes SGG as a robust\nchoice for LLM optimization.",
+  "hf_url": "https://huggingface.co/papers/2506.01049",
+  "arxiv_url": "https://arxiv.org/abs/2506.01049",
+  "published_at": "2025-06-01T15:30:37.000Z",
+  "upvotes": 38,
+  "github_url": "https://github.com/ScalingOpt/SGG",
+  "org": "zju",
+  "tags": [
+    "large language models",
+    "adaptive optimizers",
+    "AdamW",
+    "parameter-wise learning rate estimation",
+    "training instability",
+    "parameter-efficient fine-tuning",
+    "Scaling with Gradient Grouping",
+    "gradient grouping",
+    "cluster-specific scaling",
+    "LLM benchmarks",
+    "robust choice for LLM optimization"
+  ],
+  "authors": [
+    "Siyuan Li",
+    "Juanxi Tian",
+    "Zedong Wang",
+    "Xin Jin",
+    "Zicheng Liu",
+    "Wentao Zhang",
+    "Dan Xu"
+  ]
+}

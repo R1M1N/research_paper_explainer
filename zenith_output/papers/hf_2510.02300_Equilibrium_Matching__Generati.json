@@ -1,0 +1,29 @@
+{
+  "id": "2510.02300",
+  "title": "Equilibrium Matching: Generative Modeling with Implicit Energy-Based\n  Models",
+  "abstract": "We introduce Equilibrium Matching (EqM), a generative modeling framework\nbuilt from an equilibrium dynamics perspective. EqM discards the\nnon-equilibrium, time-conditional dynamics in traditional diffusion and\nflow-based generative models and instead learns the equilibrium gradient of an\nimplicit energy landscape. Through this approach, we can adopt an\noptimization-based sampling process at inference time, where samples are\nobtained by gradient descent on the learned landscape with adjustable step\nsizes, adaptive optimizers, and adaptive compute. EqM surpasses the generation\nperformance of diffusion/flow models empirically, achieving an FID of 1.90 on\nImageNet 256times256. EqM is also theoretically justified to learn and\nsample from the data manifold. Beyond generation, EqM is a flexible framework\nthat naturally handles tasks including partially noised image denoising, OOD\ndetection, and image composition. By replacing time-conditional velocities with\na unified equilibrium landscape, EqM offers a tighter bridge between flow and\nenergy-based models and a simple route to optimization-driven inference.",
+  "hf_url": "https://huggingface.co/papers/2510.02300",
+  "arxiv_url": "https://arxiv.org/abs/2510.02300",
+  "published_at": "2025-10-02T17:59:06.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/raywang4/EqM",
+  "org": "MIT",
+  "tags": [
+    "Equilibrium Matching",
+    "EqM",
+    "equilibrium dynamics",
+    "diffusion models",
+    "flow-based generative models",
+    "implicit energy landscape",
+    "gradient descent",
+    "data manifold",
+    "partially noised image denoising",
+    "OOD detection",
+    "image composition",
+    "energy-based models"
+  ],
+  "authors": [
+    "Runqian Wang",
+    "Yilun Du"
+  ]
+}

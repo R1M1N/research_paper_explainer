@@ -1,0 +1,29 @@
+{
+  "id": "2501.14342",
+  "title": "Chain-of-Retrieval Augmented Generation",
+  "abstract": "This paper introduces an approach for training o1-like RAG models that\nretrieve and reason over relevant information step by step before generating\nthe final answer. Conventional RAG methods usually perform a single retrieval\nstep before the generation process, which limits their effectiveness in\naddressing complex queries due to imperfect retrieval results. In contrast, our\nproposed method, CoRAG (Chain-of-Retrieval Augmented Generation), allows the\nmodel to dynamically reformulate the query based on the evolving state. To\ntrain CoRAG effectively, we utilize rejection sampling to automatically\ngenerate intermediate retrieval chains, thereby augmenting existing RAG\ndatasets that only provide the correct final answer. At test time, we propose\nvarious decoding strategies to scale the model's test-time compute by\ncontrolling the length and number of sampled retrieval chains. Experimental\nresults across multiple benchmarks validate the efficacy of CoRAG, particularly\nin multi-hop question answering tasks, where we observe more than 10 points\nimprovement in EM score compared to strong baselines. On the KILT benchmark,\nCoRAG establishes a new state-of-the-art performance across a diverse range of\nknowledge-intensive tasks. Furthermore, we offer comprehensive analyses to\nunderstand the scaling behavior of CoRAG, laying the groundwork for future\nresearch aimed at developing factual and grounded foundation models.",
+  "hf_url": "https://huggingface.co/papers/2501.14342",
+  "arxiv_url": "https://arxiv.org/abs/2501.14342",
+  "published_at": "2025-01-24T09:12:52.000Z",
+  "upvotes": 58,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "RAG models",
+    "CoRAG",
+    "rejection sampling",
+    "intermediate retrieval chains",
+    "decoding strategies",
+    "EM score",
+    "KILT benchmark",
+    "multi-hop question answering"
+  ],
+  "authors": [
+    "Liang Wang",
+    "Haonan Chen",
+    "Nan Yang",
+    "Xiaolong Huang",
+    "Zhicheng Dou",
+    "Furu Wei"
+  ]
+}

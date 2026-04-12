@@ -1,0 +1,29 @@
+{
+  "id": "2510.06030",
+  "title": "Adaptive Pruning for Increased Robustness and Reduced Computational\n  Overhead in Gaussian Process Accelerated Saddle Point Searches",
+  "abstract": "Gaussian process (GP) regression provides a strategy for accelerating saddle\npoint searches on high-dimensional energy surfaces by reducing the number of\ntimes the energy and its derivatives with respect to atomic coordinates need to\nbe evaluated. The computational overhead in the hyperparameter optimization\ncan, however, be large and make the approach inefficient. Failures can also\noccur if the search ventures too far into regions that are not represented well\nenough by the GP model. Here, these challenges are resolved by using\ngeometry-aware optimal transport measures and an active pruning strategy using\na summation over Wasserstein-1 distances for each atom-type in farthest-point\nsampling, selecting a fixed-size subset of geometrically diverse configurations\nto avoid rapidly increasing cost of GP updates as more observations are made.\nStability is enhanced by permutation-invariant metric that provides a reliable\ntrust radius for early-stopping and a logarithmic barrier penalty for the\ngrowth of the signal variance. These physically motivated algorithmic changes\nprove their efficacy by reducing to less than a half the mean computational\ntime on a set of 238 challenging configurations from a previously published\ndata set of chemical reactions. With these improvements, the GP approach is\nestablished as, a robust and scalable algorithm for accelerating saddle point\nsearches when the evaluation of the energy and atomic forces requires\nsignificant computational effort.",
+  "hf_url": "https://huggingface.co/papers/2510.06030",
+  "arxiv_url": "https://arxiv.org/abs/2510.06030",
+  "published_at": "2025-10-07T15:27:39.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/theochemUI/otgpd_repro",
+  "org": null,
+  "tags": [
+    "Gaussian process regression",
+    "saddle point searches",
+    "energy surfaces",
+    "hyperparameter optimization",
+    "geometry-aware optimal transport",
+    "active pruning",
+    "Wasserstein-1 distances",
+    "farthest-point sampling",
+    "permutation-invariant metric",
+    "trust radius",
+    "logarithmic barrier penalty",
+    "signal variance"
+  ],
+  "authors": [
+    "Rohit Goswami",
+    "Hannes J\u00f3nsson"
+  ]
+}

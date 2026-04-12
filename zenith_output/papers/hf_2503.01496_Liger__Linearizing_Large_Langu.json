@@ -1,0 +1,33 @@
+{
+  "id": "2503.01496",
+  "title": "Liger: Linearizing Large Language Models to Gated Recurrent Structures",
+  "abstract": "Transformers with linear recurrent modeling offer linear-time training and\nconstant-memory inference. Despite their demonstrated efficiency and\nperformance, pretraining such non-standard architectures from scratch remains\ncostly and risky. The linearization of large language models (LLMs) transforms\npretrained standard models into linear recurrent structures, enabling more\nefficient deployment. However, current linearization methods typically\nintroduce additional feature map modules that require extensive fine-tuning and\noverlook the gating mechanisms used in state-of-the-art linear recurrent\nmodels. To address these issues, this paper presents Liger, short for\nLinearizing LLMs to gated recurrent structures. Liger is a novel approach for\nconverting pretrained LLMs into gated linear recurrent models without adding\nextra parameters. It repurposes the pretrained key matrix weights to construct\ndiverse gating mechanisms, facilitating the formation of various gated\nrecurrent structures while avoiding the need to train additional components\nfrom scratch. Using lightweight fine-tuning with Low-Rank Adaptation (LoRA),\nLiger restores the performance of the linearized gated recurrent models to\nmatch that of the original LLMs. Additionally, we introduce Liger Attention, an\nintra-layer hybrid attention mechanism, which significantly recovers 93\\% of\nthe Transformer-based LLM at 0.02\\% pre-training tokens during the\nlinearization process, achieving competitive results across multiple\nbenchmarks, as validated on models ranging from 1B to 8B parameters. Code is\navailable at https://github.com/OpenSparseLLMs/Linearization.",
+  "hf_url": "https://huggingface.co/papers/2503.01496",
+  "arxiv_url": "https://arxiv.org/abs/2503.01496",
+  "published_at": "2025-03-03T13:08:00.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/opensparsellms/linearization",
+  "org": null,
+  "tags": [
+    "transformers",
+    "linear recurrent modeling",
+    "linearization",
+    "large language models",
+    "LLMs",
+    "gated recurrent models",
+    "Liger",
+    "key matrix weights",
+    "gating mechanisms",
+    "Low-Rank Adaptation",
+    "LoRA",
+    "Liger Attention",
+    "intra-layer hybrid attention mechanism"
+  ],
+  "authors": [
+    "Disen Lan",
+    "Weigao Sun",
+    "Jiaxi Hu",
+    "Jusen Du",
+    "Yu Cheng"
+  ]
+}

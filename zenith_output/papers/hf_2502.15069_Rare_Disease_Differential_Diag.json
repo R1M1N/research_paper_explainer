@@ -1,0 +1,24 @@
+{
+  "id": "2502.15069",
+  "title": "Rare Disease Differential Diagnosis with Large Language Models at Scale:\n  From Abdominal Actinomycosis to Wilson's Disease",
+  "abstract": "Large language models (LLMs) have demonstrated impressive capabilities in\ndisease diagnosis. However, their effectiveness in identifying rarer diseases,\nwhich are inherently more challenging to diagnose, remains an open question.\nRare disease performance is critical with the increasing use of LLMs in\nhealthcare settings. This is especially true if a primary care physician needs\nto make a rarer prognosis from only a patient conversation so that they can\ntake the appropriate next step. To that end, several clinical decision support\nsystems are designed to support providers in rare disease identification. Yet\ntheir utility is limited due to their lack of knowledge of common disorders and\ndifficulty of use.\n  In this paper, we propose RareScale to combine the knowledge LLMs with expert\nsystems. We use jointly use an expert system and LLM to simulate rare disease\nchats. This data is used to train a rare disease candidate predictor model.\nCandidates from this smaller model are then used as additional inputs to\nblack-box LLM to make the final differential diagnosis. Thus, RareScale allows\nfor a balance between rare and common diagnoses. We present results on over 575\nrare diseases, beginning with Abdominal Actinomycosis and ending with Wilson's\nDisease. Our approach significantly improves the baseline performance of\nblack-box LLMs by over 17% in Top-5 accuracy. We also find that our candidate\ngeneration performance is high (e.g. 88.8% on gpt-4o generated chats).",
+  "hf_url": "https://huggingface.co/papers/2502.15069",
+  "arxiv_url": "https://arxiv.org/abs/2502.15069",
+  "published_at": "2025-02-20T22:02:52.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLMs",
+    "rare disease candidate predictor",
+    "rare disease diagnosis",
+    "disease simulation",
+    "expert systems",
+    "differential diagnosis"
+  ],
+  "authors": [
+    "Elliot Schumacher",
+    "Dhruv Naik",
+    "Anitha Kannan"
+  ]
+}

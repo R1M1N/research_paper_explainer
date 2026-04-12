@@ -1,0 +1,32 @@
+{
+  "id": "2503.14830",
+  "title": "Decompositional Neural Scene Reconstruction with Generative Diffusion\n  Prior",
+  "abstract": "Decompositional reconstruction of 3D scenes, with complete shapes and\ndetailed texture of all objects within, is intriguing for downstream\napplications but remains challenging, particularly with sparse views as input.\nRecent approaches incorporate semantic or geometric regularization to address\nthis issue, but they suffer significant degradation in underconstrained areas\nand fail to recover occluded regions. We argue that the key to solving this\nproblem lies in supplementing missing information for these areas. To this end,\nwe propose DP-Recon, which employs diffusion priors in the form of Score\nDistillation Sampling (SDS) to optimize the neural representation of each\nindividual object under novel views. This provides additional information for\nthe underconstrained areas, but directly incorporating diffusion prior raises\npotential conflicts between the reconstruction and generative guidance.\nTherefore, we further introduce a visibility-guided approach to dynamically\nadjust the per-pixel SDS loss weights. Together these components enhance both\ngeometry and appearance recovery while remaining faithful to input images.\nExtensive experiments across Replica and ScanNet++ demonstrate that our method\nsignificantly outperforms SOTA methods. Notably, it achieves better object\nreconstruction under 10 views than the baselines under 100 views. Our method\nenables seamless text-based editing for geometry and appearance through SDS\noptimization and produces decomposed object meshes with detailed UV maps that\nsupport photorealistic Visual effects (VFX) editing. The project page is\navailable at https://dp-recon.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2503.14830",
+  "arxiv_url": "https://arxiv.org/abs/2503.14830",
+  "published_at": "2025-03-19T02:11:31.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/DP-Recon/DP-Recon",
+  "org": null,
+  "tags": [
+    "diffusion priors",
+    "Score Distillation Sampling",
+    "DP-Recon",
+    "visibility-guided approach",
+    "SDS loss weights",
+    "geometric reconstruction",
+    "appearance recovery",
+    "Replica",
+    "ScanNet++",
+    "photorealistic Visual effects (VFX)"
+  ],
+  "authors": [
+    "Junfeng Ni",
+    "Yu Liu",
+    "Ruijie Lu",
+    "Zirui Zhou",
+    "Song-Chun Zhu",
+    "Yixin Chen",
+    "Siyuan Huang"
+  ]
+}

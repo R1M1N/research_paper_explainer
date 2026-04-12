@@ -1,0 +1,30 @@
+{
+  "id": "2602.01753",
+  "title": "ObjEmbed: Towards Universal Multimodal Object Embeddings",
+  "abstract": "Aligning objects with corresponding textual descriptions is a fundamental challenge and a realistic requirement in vision-language understanding. While recent multimodal embedding models excel at global image-text alignment, they often struggle with fine-grained alignment between image regions and specific phrases. In this work, we present ObjEmbed, a novel MLLM embedding model that decomposes the input image into multiple regional embeddings, each corresponding to an individual object, along with global embeddings. It supports a wide range of visual understanding tasks like visual grounding, local image retrieval, and global image retrieval. ObjEmbed enjoys three key properties: (1) Object-Oriented Representation: It captures both semantic and spatial aspects of objects by generating two complementary embeddings for each region: an object embedding for semantic matching and an IoU embedding that predicts localization quality. The final object matching score combines semantic similarity with the predicted IoU, enabling more accurate retrieval. (2) Versatility: It seamlessly handles both region-level and image-level tasks. (3) Efficient Encoding: All objects in an image, along with the full image, are encoded in a single forward pass for high efficiency. Superior performance on 18 diverse benchmarks demonstrates its strong semantic discrimination.",
+  "hf_url": "https://huggingface.co/papers/2602.01753",
+  "arxiv_url": "https://arxiv.org/abs/2602.01753",
+  "published_at": "2026-02-02T07:38:45.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/WeChatCV/ObjEmbed",
+  "org": null,
+  "tags": [
+    "multimodal embedding models",
+    "visual grounding",
+    "local image retrieval",
+    "global image retrieval",
+    "object embedding",
+    "IoU embedding",
+    "semantic matching",
+    "localization quality",
+    "semantic discrimination"
+  ],
+  "authors": [
+    "Shenghao Fu",
+    "Yukun Su",
+    "Fengyun Rao",
+    "Jing Lyu",
+    "Xiaohua Xie",
+    "Wei-Shi Zheng"
+  ]
+}

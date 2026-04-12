@@ -1,0 +1,32 @@
+{
+  "id": "2505.02819",
+  "title": "ReplaceMe: Network Simplification via Layer Pruning and Linear\n  Transformations",
+  "abstract": "We introduce ReplaceMe, a generalized training-free depth pruning method that\neffectively replaces transformer blocks with a linear operation, while\nmaintaining high performance for low compression ratios. In contrast to\nconventional pruning approaches that require additional training or\nfine-tuning, our approach requires only a small calibration dataset that is\nused to estimate a linear transformation to approximate the pruned blocks. This\nestimated linear mapping can be seamlessly merged with the remaining\ntransformer blocks, eliminating the need for any additional network parameters.\nOur experiments show that ReplaceMe consistently outperforms other\ntraining-free approaches and remains highly competitive with state-of-the-art\npruning methods that involve extensive retraining/fine-tuning and architectural\nmodifications. Applied to several large language models (LLMs), ReplaceMe\nachieves up to 25% pruning while retaining approximately 90% of the original\nmodel's performance on open benchmarks - without any training or healing steps,\nresulting in minimal computational overhead (see Fig.1). We provide an\nopen-source library implementing ReplaceMe alongside several state-of-the-art\ndepth pruning techniques, available at this repository.",
+  "hf_url": "https://huggingface.co/papers/2505.02819",
+  "arxiv_url": "https://arxiv.org/abs/2505.02819",
+  "published_at": "2025-05-05T17:47:42.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/mts-ai/ReplaceMe",
+  "org": null,
+  "tags": [
+    "transformer blocks",
+    "depth pruning",
+    "linear operation",
+    "calibration dataset",
+    "linear transformation",
+    "merging",
+    "parameter-efficient",
+    "large language models",
+    "LLMs",
+    "open-source library"
+  ],
+  "authors": [
+    "Dmitriy Shopkhoev",
+    "Ammar Ali",
+    "Magauiya Zhussip",
+    "Valentin Malykh",
+    "Stamatios Lefkimmiatis",
+    "Nikos Komodakis",
+    "Sergey Zagoruyko"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2512.14391",
+  "title": "RePo: Language Models with Context Re-Positioning",
+  "abstract": "In-context learning is fundamental to modern Large Language Models (LLMs); however, prevailing architectures impose a rigid and fixed contextual structure by assigning linear or constant positional indices. Drawing on Cognitive Load Theory (CLT), we argue that this uninformative structure increases extraneous cognitive load, consuming finite working memory capacity that should be allocated to deep reasoning and attention allocation. To address this, we propose RePo, a novel mechanism that reduces extraneous load via context re-positioning. Unlike standard approaches, RePo utilizes a differentiable module, f_\u03c6, to assign token positions that capture contextual dependencies, rather than replying on pre-defined integer range. By continually pre-training on the OLMo-2 1B backbone, we demonstrate that RePo significantly enhances performance on tasks involving noisy contexts, structured data, and longer context length, while maintaining competitive performance on general short-context tasks. Detailed analysis reveals that RePo successfully allocate higher attention to distant but relevant information, assign positions in dense and non-linear space, and capture the intrinsic structure of the input context. Our code is available at https://github.com/SakanaAI/repo.",
+  "hf_url": "https://huggingface.co/papers/2512.14391",
+  "arxiv_url": "https://arxiv.org/abs/2512.14391",
+  "published_at": "2025-12-16T13:30:30.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/SakanaAI/repo",
+  "org": "SakanaAI",
+  "tags": [
+    "LLMs",
+    "in-context learning",
+    "Cognitive Load Theory",
+    "CLT",
+    "extraneous cognitive load",
+    "working memory",
+    "deep reasoning",
+    "attention allocation",
+    "RePo",
+    "differentiable module",
+    "f_\u03c6",
+    "contextual dependencies",
+    "OLMo-2 1B",
+    "noisy contexts",
+    "structured data",
+    "longer context length",
+    "short-context tasks",
+    "attention",
+    "dense",
+    "non-linear space",
+    "intrinsic structure"
+  ],
+  "authors": [
+    "Huayang Li",
+    "Tianyu Zhao",
+    "Richard Sproat"
+  ]
+}

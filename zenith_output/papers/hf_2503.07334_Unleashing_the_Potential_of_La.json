@@ -1,0 +1,37 @@
+{
+  "id": "2503.07334",
+  "title": "Unleashing the Potential of Large Language Models for Text-to-Image\n  Generation through Autoregressive Representation Alignment",
+  "abstract": "We present Autoregressive Representation Alignment (ARRA), a new training\nframework that unlocks global-coherent text-to-image generation in\nautoregressive LLMs without architectural changes. Unlike prior work that\nrequires complex architectural redesigns, ARRA aligns LLM hidden states with\nvisual representations from external visual foundational models via a global\nvisual alignment loss and a hybrid token, <HYBNEXT>. This token enforces dual\nconstraints: local next-token prediction and global semantic distillation,\nenabling LLMs to implicitly learn spatial and contextual coherence while\nretaining their original autoregressive paradigm. Extensive experiments\nvalidate ARRA's plug-and-play versatility. When training from\ntext-generation-only LLMs or random initialization, ARRA reduces FID by 25.5%\n(MIMIC-CXR), 8.8% (DeepEyeNet), and 7.5% (ImageNet) for advanced autoregressive\nLLMs like Chameleon and LlamaGen, all without framework modifications. For\ndomain adaption, ARRA aligns general-purpose LLMs with specialized models\n(e.g., BioMedCLIP), achieving an 18.6% FID reduction over direct fine-tuning on\nmedical imaging (MIMIC-CXR). By demonstrating that training objective redesign\n-- not just architectural innovation -- can resolve cross-modal global\ncoherence challenges, ARRA offers a complementary paradigm for advancing\nautoregressive models. Code and models will be released to advance\nautoregressive image generation.",
+  "hf_url": "https://huggingface.co/papers/2503.07334",
+  "arxiv_url": "https://arxiv.org/abs/2503.07334",
+  "published_at": "2025-03-10T13:49:28.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/xiexing0916/ARRA",
+  "org": null,
+  "tags": [
+    "Autoregressive Representation Alignment (ARRA)",
+    "autoregressive LLMs",
+    "global-coherent text-to-image generation",
+    "global visual alignment loss",
+    "hybrid token",
+    "local next-token prediction",
+    "global semantic distillation",
+    "FID",
+    "MIMIC-CXR",
+    "DeepEyeNet",
+    "ImageNet",
+    "Chameleon",
+    "LlamaGen",
+    "domain adaption",
+    "BioMedCLIP"
+  ],
+  "authors": [
+    "Xing Xie",
+    "Jiawei Liu",
+    "Ziyue Lin",
+    "Huijie Fan",
+    "Zhi Han",
+    "Yandong Tang",
+    "Liangqiong Qu"
+  ]
+}

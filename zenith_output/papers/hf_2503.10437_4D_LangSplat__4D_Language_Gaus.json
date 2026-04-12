@@ -1,0 +1,36 @@
+{
+  "id": "2503.10437",
+  "title": "4D LangSplat: 4D Language Gaussian Splatting via Multimodal Large\n  Language Models",
+  "abstract": "Learning 4D language fields to enable time-sensitive, open-ended language\nqueries in dynamic scenes is essential for many real-world applications. While\nLangSplat successfully grounds CLIP features into 3D Gaussian representations,\nachieving precision and efficiency in 3D static scenes, it lacks the ability to\nhandle dynamic 4D fields as CLIP, designed for static image-text tasks, cannot\ncapture temporal dynamics in videos. Real-world environments are inherently\ndynamic, with object semantics evolving over time. Building a precise 4D\nlanguage field necessitates obtaining pixel-aligned, object-wise video\nfeatures, which current vision models struggle to achieve. To address these\nchallenges, we propose 4D LangSplat, which learns 4D language fields to handle\ntime-agnostic or time-sensitive open-vocabulary queries in dynamic scenes\nefficiently. 4D LangSplat bypasses learning the language field from vision\nfeatures and instead learns directly from text generated from object-wise video\ncaptions via Multimodal Large Language Models (MLLMs). Specifically, we propose\na multimodal object-wise video prompting method, consisting of visual and text\nprompts that guide MLLMs to generate detailed, temporally consistent,\nhigh-quality captions for objects throughout a video. These captions are\nencoded using a Large Language Model into high-quality sentence embeddings,\nwhich then serve as pixel-aligned, object-specific feature supervision,\nfacilitating open-vocabulary text queries through shared embedding spaces.\nRecognizing that objects in 4D scenes exhibit smooth transitions across states,\nwe further propose a status deformable network to model these continuous\nchanges over time effectively. Our results across multiple benchmarks\ndemonstrate that 4D LangSplat attains precise and efficient results for both\ntime-sensitive and time-agnostic open-vocabulary queries.",
+  "hf_url": "https://huggingface.co/papers/2503.10437",
+  "arxiv_url": "https://arxiv.org/abs/2503.10437",
+  "published_at": "2025-03-13T14:58:22.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/zrporz/4DLangSplat",
+  "org": null,
+  "tags": [
+    "LangSplat",
+    "CLIP features",
+    "3D Gaussian representations",
+    "4D language fields",
+    "dynamic 4D fields",
+    "MLLMs",
+    "multimodal object-wise video prompting",
+    "Large Language Model",
+    "sentence embeddings",
+    "pixel-aligned",
+    "object-specific feature supervision",
+    "status deformable network",
+    "open-vocabulary queries"
+  ],
+  "authors": [
+    "Wanhua Li",
+    "Renping Zhou",
+    "Jiawei Zhou",
+    "Yingwei Song",
+    "Johannes Herter",
+    "Minghan Qin",
+    "Gao Huang",
+    "Hanspeter Pfister"
+  ]
+}

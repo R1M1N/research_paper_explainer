@@ -1,0 +1,31 @@
+{
+  "id": "2511.02309",
+  "title": "The Sequential Edge: Inverse-Entropy Voting Beats Parallel\n  Self-Consistency at Matched Compute",
+  "abstract": "We revisit test-time scaling for language model reasoning and ask a\nfundamental question: at equal token budget and compute, is it better to run\nmultiple independent chains in parallel, or to run fewer chains that\niteratively refine through sequential steps? Through comprehensive evaluation\nacross 5 state-of-the-art open source models and 3 challenging reasoning\nbenchmarks, we find that sequential scaling where chains explicitly build upon\nprevious attempts consistently outperforms the dominant parallel\nself-consistency paradigm in 95.6% of configurations with gains in accuracy\nupto 46.7%. Further, we introduce inverse-entropy weighted voting, a novel\ntraining-free method to further boost the accuracy of sequential scaling. By\nweighing answers in proportion to the inverse entropy of their reasoning\nchains, we increase our success rate over parallel majority and establish it as\nthe optimal test-time scaling strategy. Our findings fundamentally challenge\nthe parallel reasoning orthodoxy that has dominated test-time scaling since\nWang et al.'s self-consistency decoding (Wang et al., 2022), positioning\nsequential refinement as the robust default for modern LLM reasoning and\nnecessitating a paradigm shift in how we approach inference-time optimization.",
+  "hf_url": "https://huggingface.co/papers/2511.02309",
+  "arxiv_url": "https://arxiv.org/abs/2511.02309",
+  "published_at": "2025-11-04T06:48:34.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "Lossfunk",
+  "tags": [
+    "test-time scaling",
+    "language model reasoning",
+    "token budget",
+    "compute",
+    "independent chains",
+    "sequential steps",
+    "state-of-the-art models",
+    "reasoning benchmarks",
+    "sequential scaling",
+    "parallel self-consistency",
+    "inverse-entropy weighted voting",
+    "reasoning chains",
+    "parallel reasoning orthodoxy",
+    "inference-time optimization"
+  ],
+  "authors": [
+    "Aman Sharma",
+    "Paras Chopra"
+  ]
+}

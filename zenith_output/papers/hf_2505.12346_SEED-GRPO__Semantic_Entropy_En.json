@@ -1,0 +1,24 @@
+{
+  "id": "2505.12346",
+  "title": "SEED-GRPO: Semantic Entropy Enhanced GRPO for Uncertainty-Aware Policy\n  Optimization",
+  "abstract": "Large language models (LLMs) exhibit varying levels of confidence across\ninput prompts (questions): some lead to consistent, semantically similar\nanswers, while others yield diverse or contradictory outputs. This variation\nreflects LLM's uncertainty about the input prompt, a signal of how confidently\nthe model understands a given problem. However, vanilla Group Relative Policy\nOptimization (GRPO) treats all prompts equally during policy updates, ignoring\nthis important information about the model's knowledge boundaries. To address\nthis limitation, we propose SEED-GRPO (Semantic Entropy EnhanceD GRPO), which\nexplicitly measures LLMs' uncertainty of the input prompts semantic entropy.\nSemantic entropy measures the diversity of meaning in multiple generated\nanswers given a prompt and uses this to modulate the magnitude of policy\nupdates. This uncertainty-aware training mechanism enables dynamic adjustment\nof policy update magnitudes based on question uncertainty. It allows more\nconservative updates on high-uncertainty questions while maintaining the\noriginal learning signal on confident ones. Experimental results on five\nmathematical reasoning benchmarks (AIME24 56.7, AMC 68.7, MATH 83.4, Minerva\n34.2, and OlympiadBench 48.0) demonstrate that SEED-GRPO achieves new\nstate-of-the-art performance in average accuracy, validating the effectiveness\nof uncertainty-aware policy optimization.",
+  "hf_url": "https://huggingface.co/papers/2505.12346",
+  "arxiv_url": "https://arxiv.org/abs/2505.12346",
+  "published_at": "2025-05-18T10:20:59.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/Dreamer312/SEED-GRPO",
+  "org": null,
+  "tags": [
+    "Large language models (LLMs)",
+    "Group Relative Policy Optimization (GRPO)",
+    "Semantic Entropy EnhanceD GRPO (SEED-GRPO)",
+    "semantic entropy",
+    "uncertainty-aware training"
+  ],
+  "authors": [
+    "Minghan Chen",
+    "Guikun Chen",
+    "Wenguan Wang",
+    "Yi Yang"
+  ]
+}

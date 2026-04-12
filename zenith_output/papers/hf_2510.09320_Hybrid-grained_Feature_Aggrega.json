@@ -1,0 +1,37 @@
+{
+  "id": "2510.09320",
+  "title": "Hybrid-grained Feature Aggregation with Coarse-to-fine Language Guidance\n  for Self-supervised Monocular Depth Estimation",
+  "abstract": "Current self-supervised monocular depth estimation (MDE) approaches encounter\nperformance limitations due to insufficient semantic-spatial knowledge\nextraction. To address this challenge, we propose Hybrid-depth, a novel\nframework that systematically integrates foundation models (e.g., CLIP and\nDINO) to extract visual priors and acquire sufficient contextual information\nfor MDE. Our approach introduces a coarse-to-fine progressive learning\nframework: 1) Firstly, we aggregate multi-grained features from CLIP (global\nsemantics) and DINO (local spatial details) under contrastive language\nguidance. A proxy task comparing close-distant image patches is designed to\nenforce depth-aware feature alignment using text prompts; 2) Next, building on\nthe coarse features, we integrate camera pose information and pixel-wise\nlanguage alignment to refine depth predictions. This module seamlessly\nintegrates with existing self-supervised MDE pipelines (e.g., Monodepth2,\nManyDepth) as a plug-and-play depth encoder, enhancing continuous depth\nestimation. By aggregating CLIP's semantic context and DINO's spatial details\nthrough language guidance, our method effectively addresses feature granularity\nmismatches. Extensive experiments on the KITTI benchmark demonstrate that our\nmethod significantly outperforms SOTA methods across all metrics, which also\nindeed benefits downstream tasks like BEV perception. Code is available at\nhttps://github.com/Zhangwenyao1/Hybrid-depth.",
+  "hf_url": "https://huggingface.co/papers/2510.09320",
+  "arxiv_url": "https://arxiv.org/abs/2510.09320",
+  "published_at": "2025-10-10T12:20:19.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/Zhangwenyao1/Hybrid-depth",
+  "org": null,
+  "tags": [
+    "self-supervised monocular depth estimation",
+    "foundation models",
+    "CLIP",
+    "DINO",
+    "coarse-to-fine progressive learning",
+    "contrastive language guidance",
+    "proxy task",
+    "depth-aware feature alignment",
+    "camera pose information",
+    "pixel-wise language alignment",
+    "KITTI benchmark",
+    "BEV perception"
+  ],
+  "authors": [
+    "Wenyao Zhang",
+    "Hongsi Liu",
+    "Bohan Li",
+    "Jiawei He",
+    "Zekun Qi",
+    "Yunnan Wang",
+    "Shengyang Zhao",
+    "Xinqiang Yu",
+    "Wenjun Zeng",
+    "Xin Jin"
+  ]
+}

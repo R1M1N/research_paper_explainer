@@ -1,0 +1,26 @@
+{
+  "id": "2510.00526",
+  "title": "Beyond Log Likelihood: Probability-Based Objectives for Supervised\n  Fine-Tuning across the Model Capability Continuum",
+  "abstract": "Supervised fine-tuning (SFT) is the standard approach for post-training large\nlanguage models (LLMs), yet it often shows limited generalization. We trace\nthis limitation to its default training objective: negative log likelihood\n(NLL). While NLL is classically optimal when training from scratch,\npost-training operates in a different paradigm and could violate its optimality\nassumptions, where models already encode task-relevant priors and supervision\ncan be long and noisy. To this end, we study a general family of\nprobability-based objectives and characterize their effectiveness under\ndifferent conditions. Through comprehensive experiments and extensive ablation\nstudies across 7 model backbones, 14 benchmarks, and 3 domains, we uncover a\ncritical dimension that governs objective behavior: the model-capability\ncontinuum. Near the model-strong end, prior-leaning objectives that downweight\nlow-probability tokens (e.g., -p, -p^{10}, thresholded variants)\nconsistently outperform NLL; toward the model-weak end, NLL dominates; in\nbetween, no single objective prevails. Our theoretical analysis further\nelucidates how objectives trade places across the continuum, providing a\nprincipled foundation for adapting objectives to model capability. Our code is\navailable at https://github.com/GaotangLi/Beyond-Log-Likelihood.",
+  "hf_url": "https://huggingface.co/papers/2510.00526",
+  "arxiv_url": "https://arxiv.org/abs/2510.00526",
+  "published_at": "2025-10-01T05:17:47.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/GaotangLi/Beyond-Log-Likelihood",
+  "org": null,
+  "tags": [
+    "supervised fine-tuning",
+    "large language models",
+    "negative log likelihood",
+    "probability-based objectives",
+    "model-capability continuum",
+    "prior-leaning objectives"
+  ],
+  "authors": [
+    "Gaotang Li",
+    "Ruizhong Qiu",
+    "Xiusi Chen",
+    "Heng Ji",
+    "Hanghang Tong"
+  ]
+}

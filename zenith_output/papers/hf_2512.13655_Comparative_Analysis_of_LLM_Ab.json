@@ -1,0 +1,25 @@
+{
+  "id": "2512.13655",
+  "title": "Comparative Analysis of LLM Abliteration Methods: A Cross-Architecture Evaluation",
+  "abstract": "Safety alignment mechanisms in large language models prevent responses to harmful queries through learned refusal behavior, yet these same mechanisms impede legitimate research applications including cognitive modeling, adversarial testing, and security analysis. While abliteration techniques enable surgical removal of refusal representations through directional orthogonalization, the relative effectiveness of available implementations remains uncharacterized. This study evaluates four abliteration tools (Heretic, DECCP, ErisForge, FailSpy) across sixteen instruction-tuned models (7B-14B parameters), reporting tool compatibility on all 16 models and quantitative metrics on subsets dictated by tool support. Single-pass methods demonstrated superior capability preservation on the benchmarked subset (avg GSM8K change across three models: ErisForge -0.28 pp; DECCP -0.13 pp), while Bayesian-optimized abliteration produced variable distribution shift (KL divergence: 0.043-1.646) with model-dependent capability impact. These findings provide researchers with evidence-based selection criteria for abliteration tool deployment across diverse model architectures. The principal finding indicates that mathematical reasoning capabilities exhibit the highest sensitivity to abliteration interventions, with GSM8K change ranging from +1.51 pp to -18.81 pp (-26.5% relative) depending on tool selection and model architecture.",
+  "hf_url": "https://huggingface.co/papers/2512.13655",
+  "arxiv_url": "https://arxiv.org/abs/2512.13655",
+  "published_at": "2025-12-15T18:48:42.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "safety alignment mechanisms",
+    "large language models",
+    "learned refusal behavior",
+    "abliteration techniques",
+    "directional orthogonalization",
+    "GSM8K",
+    "Bayesian-optimized abliteration",
+    "KL divergence",
+    "mathematical reasoning capabilities"
+  ],
+  "authors": [
+    "Richard J. Young"
+  ]
+}

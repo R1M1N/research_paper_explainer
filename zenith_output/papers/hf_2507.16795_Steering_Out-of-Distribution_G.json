@@ -1,0 +1,26 @@
+{
+  "id": "2507.16795",
+  "title": "Steering Out-of-Distribution Generalization with Concept Ablation\n  Fine-Tuning",
+  "abstract": "Fine-tuning large language models (LLMs) can lead to unintended\nout-of-distribution generalization. Standard approaches to this problem rely on\nmodifying training data, for example by adding data that better specify the\nintended generalization. However, this is not always practical. We introduce\nConcept Ablation Fine-Tuning (CAFT), a technique that leverages\ninterpretability tools to control how LLMs generalize from fine-tuning, without\nneeding to modify the training data or otherwise use data from the target\ndistribution. Given a set of directions in an LLM's latent space corresponding\nto undesired concepts, CAFT works by ablating these concepts with linear\nprojections during fine-tuning, steering the model away from unintended\ngeneralizations. We successfully apply CAFT to three fine-tuning tasks,\nincluding emergent misalignment, a phenomenon where LLMs fine-tuned on a narrow\ntask generalize to give egregiously misaligned responses to general questions.\nWithout any changes to the fine-tuning data, CAFT reduces misaligned responses\nby 10x without degrading performance on the training distribution. Overall,\nCAFT represents a novel approach for steering LLM generalization without\nmodifying training data.",
+  "hf_url": "https://huggingface.co/papers/2507.16795",
+  "arxiv_url": "https://arxiv.org/abs/2507.16795",
+  "published_at": "2025-07-22T17:45:04.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/cadentj/caft",
+  "org": null,
+  "tags": [
+    "Concept Ablation Fine-Tuning",
+    "CAFT",
+    "latent space",
+    "emergent misalignment",
+    "LLM generalization"
+  ],
+  "authors": [
+    "Helena Casademunt",
+    "Caden Juang",
+    "Adam Karvonen",
+    "Samuel Marks",
+    "Senthooran Rajamanoharan",
+    "Neel Nanda"
+  ]
+}

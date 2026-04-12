@@ -1,0 +1,39 @@
+{
+  "id": "2505.23727",
+  "title": "PixelThink: Towards Efficient Chain-of-Pixel Reasoning",
+  "abstract": "Existing reasoning segmentation approaches typically fine-tune multimodal\nlarge language models (MLLMs) using image-text pairs and corresponding mask\nlabels. However, they exhibit limited generalization to out-of-distribution\nscenarios without an explicit reasoning process. Although recent efforts\nleverage reinforcement learning through group-relative policy optimization\n(GRPO) to enhance reasoning ability, they often suffer from overthinking -\nproducing uniformly verbose reasoning chains irrespective of task complexity.\nThis results in elevated computational costs and limited control over reasoning\nquality. To address this problem, we propose PixelThink, a simple yet effective\nscheme that integrates externally estimated task difficulty and internally\nmeasured model uncertainty to regulate reasoning generation within a\nreinforcement learning paradigm. The model learns to compress reasoning length\nin accordance with scene complexity and predictive confidence. To support\ncomprehensive evaluation, we introduce ReasonSeg-Diff, an extended benchmark\nwith annotated reasoning references and difficulty scores, along with a suite\nof metrics designed to assess segmentation accuracy, reasoning quality, and\nefficiency jointly. Experimental results demonstrate that the proposed approach\nimproves both reasoning efficiency and overall segmentation performance. Our\nwork contributes novel perspectives towards efficient and interpretable\nmultimodal understanding. The code and model will be publicly available.",
+  "hf_url": "https://huggingface.co/papers/2505.23727",
+  "arxiv_url": "https://arxiv.org/abs/2505.23727",
+  "published_at": "2025-05-29T17:55:49.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/songw-zju/PixelThink",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "image-text pairs",
+    "reinforcement learning",
+    "group-relative policy optimization",
+    "reasoning chains",
+    "PixelThink",
+    "task difficulty",
+    "model uncertainty",
+    "reasoning generation",
+    "scene complexity",
+    "predictive confidence",
+    "reasoning quality",
+    "ReasonSeg-Diff",
+    "segmentation accuracy",
+    "efficiency"
+  ],
+  "authors": [
+    "Song Wang",
+    "Gongfan Fang",
+    "Lingdong Kong",
+    "Xiangtai Li",
+    "Jianyun Xu",
+    "Sheng Yang",
+    "Qiang Li",
+    "Jianke Zhu",
+    "Xinchao Wang"
+  ]
+}

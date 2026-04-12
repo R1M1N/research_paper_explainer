@@ -1,0 +1,26 @@
+{
+  "id": "2503.00714",
+  "title": "Speculative Ad-hoc Querying",
+  "abstract": "Analyzing large datasets requires responsive query execution, but executing\nSQL queries on massive datasets can be slow. This paper explores whether query\nexecution can begin even before the user has finished typing, allowing results\nto appear almost instantly. We propose SpeQL, a system that leverages Large\nLanguage Models (LLMs) to predict likely queries based on the database schema,\nthe user's past queries, and their incomplete query. Since exact query\nprediction is infeasible, SpeQL speculates on partial queries in two ways: 1)\nit predicts the query structure to compile and plan queries in advance, and 2)\nit precomputes smaller temporary tables that are much smaller than the original\ndatabase, but are still predicted to contain all information necessary to\nanswer the user's final query. Additionally, SpeQL continuously displays\nresults for speculated queries and subqueries in real time, aiding exploratory\nanalysis. A utility/user study showed that SpeQL improved task completion time,\nand participants reported that its speculative display of results helped them\ndiscover patterns in the data more quickly. In the study, SpeQL improves user's\nquery latency by up to 289times and kept the overhead reasonable, at 4$\nper hour.",
+  "hf_url": "https://huggingface.co/papers/2503.00714",
+  "arxiv_url": "https://arxiv.org/abs/2503.00714",
+  "published_at": "2025-03-02T03:44:31.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/lihy0529/SpeQL",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "query prediction",
+    "query structure",
+    "speculative query execution",
+    "temporary tables",
+    "exploratory data analysis"
+  ],
+  "authors": [
+    "Haoyu Li",
+    "Srikanth Kandula",
+    "Maria Angels de Luis Balaguer",
+    "Aditya Akella",
+    "Venkat Arun"
+  ]
+}

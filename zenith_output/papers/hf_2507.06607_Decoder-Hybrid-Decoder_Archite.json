@@ -1,0 +1,43 @@
+{
+  "id": "2507.06607",
+  "title": "Decoder-Hybrid-Decoder Architecture for Efficient Reasoning with Long\n  Generation",
+  "abstract": "Recent advances in language modeling have demonstrated the effectiveness of\nState Space Models (SSMs) for efficient sequence modeling. While hybrid\narchitectures such as Samba and the decoder-decoder architecture, YOCO, have\nshown promising performance gains over Transformers, prior works have not\ninvestigated the efficiency potential of representation sharing between SSM\nlayers. In this paper, we introduce the Gated Memory Unit (GMU), a simple yet\neffective mechanism for efficient memory sharing across layers. We apply it to\ncreate SambaY, a decoder-hybrid-decoder architecture that incorporates GMUs in\nthe cross-decoder to share memory readout states from a Samba-based\nself-decoder. SambaY significantly enhances decoding efficiency, preserves\nlinear pre-filling time complexity, and boosts long-context performance, all\nwhile eliminating the need for explicit positional encoding. Through extensive\nscaling experiments, we demonstrate that our model exhibits a significantly\nlower irreducible loss compared to a strong YOCO baseline, indicating superior\nperformance scalability under large-scale compute regimes. Our largest model\nenhanced with Differential Attention, Phi4-mini-Flash-Reasoning, achieves\nsignificantly better performance than Phi4-mini-Reasoning on reasoning tasks\nsuch as Math500, AIME24/25, and GPQA Diamond without any reinforcement\nlearning, while delivering up to 10x higher decoding throughput on 2K-length\nprompts with 32K generation length under the vLLM inference framework. We\nrelease our training codebase on open-source data at\nhttps://github.com/microsoft/ArchScale.",
+  "hf_url": "https://huggingface.co/papers/2507.06607",
+  "arxiv_url": "https://arxiv.org/abs/2507.06607",
+  "published_at": "2025-07-09T07:27:00.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/microsoft/ArchScale",
+  "org": null,
+  "tags": [
+    "State Space Models (SSMs)",
+    "Samba",
+    "YOCO",
+    "Gated Memory Unit (GMU)",
+    "decoder-hybrid-decoder",
+    "memory sharing",
+    "linear pre-filling time complexity",
+    "Differential Attention",
+    "Phi4-mini-Flash-Reasoning",
+    "Phi4-mini-Reasoning",
+    "Math500",
+    "AIME24/25",
+    "GPQA Diamond",
+    "vLLM inference framework"
+  ],
+  "authors": [
+    "Liliang Ren",
+    "Congcong Chen",
+    "Haoran Xu",
+    "Young Jin Kim",
+    "Adam Atkinson",
+    "Zheng Zhan",
+    "Jiankai Sun",
+    "Baolin Peng",
+    "Liyuan Liu",
+    "Shuohang Wang",
+    "Hao Cheng",
+    "Jianfeng Gao",
+    "Weizhu Chen",
+    "Yelong Shen"
+  ]
+}

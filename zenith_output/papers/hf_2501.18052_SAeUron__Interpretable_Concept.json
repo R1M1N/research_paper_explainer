@@ -1,0 +1,24 @@
+{
+  "id": "2501.18052",
+  "title": "SAeUron: Interpretable Concept Unlearning in Diffusion Models with\n  Sparse Autoencoders",
+  "abstract": "Diffusion models, while powerful, can inadvertently generate harmful or\nundesirable content, raising significant ethical and safety concerns. Recent\nmachine unlearning approaches offer potential solutions but often lack\ntransparency, making it difficult to understand the changes they introduce to\nthe base model. In this work, we introduce SAeUron, a novel method leveraging\nfeatures learned by sparse autoencoders (SAEs) to remove unwanted concepts in\ntext-to-image diffusion models. First, we demonstrate that SAEs, trained in an\nunsupervised manner on activations from multiple denoising timesteps of the\ndiffusion model, capture sparse and interpretable features corresponding to\nspecific concepts. Building on this, we propose a feature selection method that\nenables precise interventions on model activations to block targeted content\nwhile preserving overall performance. Evaluation with the competitive\nUnlearnCanvas benchmark on object and style unlearning highlights SAeUron's\nstate-of-the-art performance. Moreover, we show that with a single SAE, we can\nremove multiple concepts simultaneously and that in contrast to other methods,\nSAeUron mitigates the possibility of generating unwanted content, even under\nadversarial attack. Code and checkpoints are available at:\nhttps://github.com/cywinski/SAeUron.",
+  "hf_url": "https://huggingface.co/papers/2501.18052",
+  "arxiv_url": "https://arxiv.org/abs/2501.18052",
+  "published_at": "2025-01-29T23:29:47.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/cywinski/SAeUron",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "sparse autoencoders",
+    "feature selection",
+    "UnlearnCanvas",
+    "activation",
+    "denoising",
+    "adversarial attack"
+  ],
+  "authors": [
+    "Bartosz Cywi\u0144ski",
+    "Kamil Deja"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2507.11061",
+  "title": "Robust 3D-Masked Part-level Editing in 3D Gaussian Splatting with\n  Regularized Score Distillation Sampling",
+  "abstract": "Recent advances in 3D neural representations and instance-level editing\nmodels have enabled the efficient creation of high-quality 3D content. However,\nachieving precise local 3D edits remains challenging, especially for Gaussian\nSplatting, due to inconsistent multi-view 2D part segmentations and inherently\nambiguous nature of Score Distillation Sampling (SDS) loss. To address these\nlimitations, we propose RoMaP, a novel local 3D Gaussian editing framework that\nenables precise and drastic part-level modifications. First, we introduce a\nrobust 3D mask generation module with our 3D-Geometry Aware Label Prediction\n(3D-GALP), which uses spherical harmonics (SH) coefficients to model\nview-dependent label variations and soft-label property, yielding accurate and\nconsistent part segmentations across viewpoints. Second, we propose a\nregularized SDS loss that combines the standard SDS loss with additional\nregularizers. In particular, an L1 anchor loss is introduced via our Scheduled\nLatent Mixing and Part (SLaMP) editing method, which generates high-quality\npart-edited 2D images and confines modifications only to the target region\nwhile preserving contextual coherence. Additional regularizers, such as\nGaussian prior removal, further improve flexibility by allowing changes beyond\nthe existing context, and robust 3D masking prevents unintended edits.\nExperimental results demonstrate that our RoMaP achieves state-of-the-art local\n3D editing on both reconstructed and generated Gaussian scenes and objects\nqualitatively and quantitatively, making it possible for more robust and\nflexible part-level 3D Gaussian editing. Code is available at\nhttps://janeyeon.github.io/romap.",
+  "hf_url": "https://huggingface.co/papers/2507.11061",
+  "arxiv_url": "https://arxiv.org/abs/2507.11061",
+  "published_at": "2025-07-15T07:54:11.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/janeyeon/romap-code",
+  "org": null,
+  "tags": [
+    "Gaussian Splatting",
+    "Score Distillation Sampling",
+    "3D-GALP",
+    "spherical harmonics",
+    "L1 anchor loss",
+    "Scheduled Latent Mixing and Part",
+    "Gaussian prior removal",
+    "3D mask generation",
+    "local 3D editing",
+    "Gaussian scenes",
+    "Gaussian objects"
+  ],
+  "authors": [
+    "Hayeon Kim",
+    "Ji Ha Jang",
+    "Se Young Chun"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2510.21890",
+  "title": "The Principles of Diffusion Models",
+  "abstract": "This monograph presents the core principles that have guided the development\nof diffusion models, tracing their origins and showing how diverse formulations\narise from shared mathematical ideas. Diffusion modeling starts by defining a\nforward process that gradually corrupts data into noise, linking the data\ndistribution to a simple prior through a continuum of intermediate\ndistributions. The goal is to learn a reverse process that transforms noise\nback into data while recovering the same intermediates. We describe three\ncomplementary views. The variational view, inspired by variational\nautoencoders, sees diffusion as learning to remove noise step by step. The\nscore-based view, rooted in energy-based modeling, learns the gradient of the\nevolving data distribution, indicating how to nudge samples toward more likely\nregions. The flow-based view, related to normalizing flows, treats generation\nas following a smooth path that moves samples from noise to data under a\nlearned velocity field. These perspectives share a common backbone: a\ntime-dependent velocity field whose flow transports a simple prior to the data.\nSampling then amounts to solving a differential equation that evolves noise\ninto data along a continuous trajectory. On this foundation, the monograph\ndiscusses guidance for controllable generation, efficient numerical solvers,\nand diffusion-motivated flow-map models that learn direct mappings between\narbitrary times. It provides a conceptual and mathematically grounded\nunderstanding of diffusion models for readers with basic deep-learning\nknowledge.",
+  "hf_url": "https://huggingface.co/papers/2510.21890",
+  "arxiv_url": "https://arxiv.org/abs/2510.21890",
+  "published_at": "2025-10-24T02:29:02.000Z",
+  "upvotes": 62,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "variational view",
+    "variational autoencoders",
+    "score-based view",
+    "energy-based modeling",
+    "flow-based view",
+    "normalizing flows",
+    "time-dependent velocity field",
+    "differential equation",
+    "controllable generation",
+    "efficient numerical solvers",
+    "diffusion-motivated flow-map models"
+  ],
+  "authors": [
+    "Chieh-Hsin Lai",
+    "Yang Song",
+    "Dongjun Kim",
+    "Yuki Mitsufuji",
+    "Stefano Ermon"
+  ]
+}

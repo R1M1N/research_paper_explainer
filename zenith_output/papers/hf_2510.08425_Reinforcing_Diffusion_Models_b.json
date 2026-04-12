@@ -1,0 +1,31 @@
+{
+  "id": "2510.08425",
+  "title": "Reinforcing Diffusion Models by Direct Group Preference Optimization",
+  "abstract": "While reinforcement learning methods such as Group Relative Preference\nOptimization (GRPO) have significantly enhanced Large Language Models, adapting\nthem to diffusion models remains challenging. In particular, GRPO demands a\nstochastic policy, yet the most cost-effective diffusion samplers are based on\ndeterministic ODEs. Recent work addresses this issue by using inefficient\nSDE-based samplers to induce stochasticity, but this reliance on model-agnostic\nGaussian noise leads to slow convergence. To resolve this conflict, we propose\nDirect Group Preference Optimization (DGPO), a new online RL algorithm that\ndispenses with the policy-gradient framework entirely. DGPO learns directly\nfrom group-level preferences, which utilize relative information of samples\nwithin groups. This design eliminates the need for inefficient stochastic\npolicies, unlocking the use of efficient deterministic ODE samplers and faster\ntraining. Extensive results show that DGPO trains around 20 times faster than\nexisting state-of-the-art methods and achieves superior performance on both\nin-domain and out-of-domain reward metrics. Code is available at\nhttps://github.com/Luo-Yihong/DGPO.",
+  "hf_url": "https://huggingface.co/papers/2510.08425",
+  "arxiv_url": "https://arxiv.org/abs/2510.08425",
+  "published_at": "2025-10-09T16:40:43.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/Luo-Yihong/DGPO",
+  "org": null,
+  "tags": [
+    "Group Relative Preference Optimization",
+    "GRPO",
+    "diffusion models",
+    "stochastic policy",
+    "deterministic ODEs",
+    "SDE-based samplers",
+    "Gaussian noise",
+    "Direct Group Preference Optimization",
+    "DGPO",
+    "policy-gradient framework",
+    "group-level preferences",
+    "in-domain reward metrics",
+    "out-of-domain reward metrics"
+  ],
+  "authors": [
+    "Yihong Luo",
+    "Tianyang Hu",
+    "Jing Tang"
+  ]
+}

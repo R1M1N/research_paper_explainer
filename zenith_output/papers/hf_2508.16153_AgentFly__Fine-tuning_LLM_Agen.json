@@ -1,0 +1,40 @@
+{
+  "id": "2508.16153",
+  "title": "AgentFly: Fine-tuning LLM Agents without Fine-tuning LLMs",
+  "abstract": "In this paper, we introduce a novel learning paradigm for adaptive Large\nLanguage Model (LLM) agents that eliminates the need for fine-tuning the\nunderlying LLMs. Existing approaches are often either rigid, relying on static,\nhandcrafted reflection workflows, or computationally intensive, requiring\ngradient updates of LLM model parameters. In contrast, our method enables\nlow-cost continual adaptation via memory-based online reinforcement learning.\nWe formalise this as a Memory-augmented Markov Decision Process (M-MDP),\nequipped with a neural case-selection policy to guide action decisions. Past\nexperiences are stored in an episodic memory, either differentiable or\nnon-parametric. The policy is continually updated based on environmental\nfeedback through a memory rewriting mechanism, whereas policy improvement is\nachieved through efficient memory reading (retrieval). We instantiate our agent\nmodel in the deep research setting, namely AgentFly, which attains top-1 on\nGAIA validation (87.88% Pass@3) and 79.40% on the test set. It reaches\n66.6% F1 and 80.4% PM on the DeepResearcher dataset, outperforming the\nstate-of-the-art training-based method, while case-based memory adds 4.7% to\n9.6% absolute points on out-of-distribution tasks. Our approach offers a\nscalable and efficient pathway for developing generalist LLM agents capable of\ncontinuous, real-time learning without gradient updates, advancing machine\nlearning towards open-ended skill acquisition and deep research scenarios. The\ncode is available at https://github.com/Agent-on-the-Fly/AgentFly.",
+  "hf_url": "https://huggingface.co/papers/2508.16153",
+  "arxiv_url": "https://arxiv.org/abs/2508.16153",
+  "published_at": "2025-08-22T07:25:30.000Z",
+  "upvotes": 160,
+  "github_url": "https://github.com/Agent-on-the-Fly/AgentFly",
+  "org": null,
+  "tags": [
+    "Large Language Model (LLM)",
+    "memory-based online reinforcement learning",
+    "Memory-augmented Markov Decision Process (M-MDP)",
+    "neural case-selection policy",
+    "episodic memory",
+    "differentiable memory",
+    "non-parametric memory",
+    "memory rewriting mechanism",
+    "memory reading",
+    "AgentFly",
+    "GAIA validation",
+    "DeepResearcher dataset",
+    "open-ended skill acquisition",
+    "deep research scenarios"
+  ],
+  "authors": [
+    "Huichi Zhou",
+    "Yihang Chen",
+    "Siyuan Guo",
+    "Xue Yan",
+    "Kin Hei Lee",
+    "Zihan Wang",
+    "Ka Yiu Lee",
+    "Guchun Zhang",
+    "Kun Shao",
+    "Linyi Yang",
+    "Jun Wang"
+  ]
+}

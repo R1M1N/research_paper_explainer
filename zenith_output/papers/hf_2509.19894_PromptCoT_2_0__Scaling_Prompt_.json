@@ -1,0 +1,37 @@
+{
+  "id": "2509.19894",
+  "title": "PromptCoT 2.0: Scaling Prompt Synthesis for Large Language Model\n  Reasoning",
+  "abstract": "Large language models (LLMs) are evolving from conversational systems into\nstrong reasoners for tasks such as Olympiad mathematics and competitive\nprogramming. While scaling parameters and test-time computation has driven\nprogress, a key bottleneck is the lack of high-quality training problems:\nhuman-curated datasets are costly and limited, while existing synthetic corpora\nare often too easy or narrow. PromptCoT 1.0 showed that injecting rationales\ninto prompt synthesis increases problem difficulty. Building on this, we\npresent PromptCoT 2.0, a scalable framework that replaces hand-crafted\nheuristics with an expectation-maximization (EM) loop, where rationales are\niteratively refined to guide prompt construction. This produces problems that\nare both harder and more diverse than prior corpora. The synthetic prompts\nsupport two post-training regimes: (1) Self-Play, where strong models improve\nautonomously via verifiable feedback without stronger teachers; and (2)\nSupervised Fine-Tuning (SFT), where weaker models learn from teacher-distilled\ntraces. Extensive experiments demonstrate the effectiveness of this approach.\nIn self-play, applying PromptCoT 2.0 to Qwen3-30B-A3B-Thinking-2507 sets new\nstate-of-the-art results at the 30B scale, with +4.4, +4.8, and +5.3 on AIME\n24/25 and HMMT 25, +6.1 and +5.0 on LiveCodeBench v5/v6, and +35 Elo on\nCodeforces. In SFT, training Qwen2.5-7B-Instruct solely on synthetic prompts\nboosts accuracy to 73.1 (AIME 24), 65.6 (AIME 25), and 53.4 (LiveCodeBench v5),\nsurpassing models trained on human or hybrid data. Analyses further confirm\nthat PromptCoT 2.0 yields fundamentally harder and distributionally distinct\nproblems. These results establish prompt synthesis as a new axis for scaling\nreasoning and position PromptCoT 2.0 as a scalable foundation for future\nopen-source models. The implementation is available at\nhttps://github.com/inclusionAI/PromptCoT.",
+  "hf_url": "https://huggingface.co/papers/2509.19894",
+  "arxiv_url": "https://arxiv.org/abs/2509.19894",
+  "published_at": "2025-09-24T08:46:29.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/inclusionAI/PromptCoT",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "reasoners",
+    "Olympiad mathematics",
+    "competitive programming",
+    "prompt synthesis",
+    "rationales",
+    "expectation-maximization (EM) loop",
+    "self-play",
+    "supervised fine-tuning (SFT)",
+    "Qwen3-30B-A3B-Thinking-2507",
+    "Qwen2.5-7B-Instruct",
+    "AIME",
+    "HMMT",
+    "LiveCodeBench",
+    "Codeforces",
+    "prompt synthesis",
+    "open-source models"
+  ],
+  "authors": [
+    "Xueliang Zhao",
+    "Wei Wu",
+    "Jian Guan",
+    "Zhuocheng Gong",
+    "Lingpeng Kong"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2507.05920",
+  "title": "High-Resolution Visual Reasoning via Multi-Turn Grounding-Based\n  Reinforcement Learning",
+  "abstract": "State-of-the-art large multi-modal models (LMMs) face challenges when\nprocessing high-resolution images, as these inputs are converted into enormous\nvisual tokens, many of which are irrelevant to the downstream task. In this\npaper, we propose Multi-turn Grounding-based Policy Optimization (MGPO), an\nend-to-end reinforcement learning (RL) framework that enables LMMs to\niteratively focus on key visual regions by automatically cropping sub-images,\nbased on model-predicted grounding coordinates within a multi-turn conversation\nframework. Compared to supervised fine-tuning (SFT), which requires costly\nadditional grounding annotations, our approach highlights that LMMs can emerge\nrobust grounding abilities during the RL training process, leveraging only a\nbinary reward function derived from the correctness of the final answer.\nAdditionally, we observe that LMMs struggle to autonomously trigger visual\ngrounding during the rollout process. To address this cold start problem, we\ndesign a multi-turn conversational template and restrict policy loss\ncomputation to model outputs generated across multiple dialogue rounds, thereby\npromoting stable optimization. Extensive experiments demonstrate that, when\ntrained on standard visual-question-short answering data without grounding\nannotations, MGPO effectively elicits stronger grounding capabilities compared\nto GRPO, leading to 5.4\\% improvement on in-distribution MME-Realworld and\n5.2\\% improvement on the challenging out-of-distribution (OOD) V* Bench.\nNotably, MGPO post-training on Qwen2.5-VL-7B with 21K samples surpasses\nOpenAI's o1 and GPT-4o models on the OOD V* Bench. Codes are available at\nhttps://github.com/EvolvingLMMs-Lab/MGPO.",
+  "hf_url": "https://huggingface.co/papers/2507.05920",
+  "arxiv_url": "https://arxiv.org/abs/2507.05920",
+  "published_at": "2025-07-08T12:05:05.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/evolvinglmms-lab/mgpo",
+  "org": null,
+  "tags": [
+    "multi-modal models",
+    "reinforcement learning",
+    "visual tokens",
+    "grounding coordinates",
+    "multi-turn conversation",
+    "supervised fine-tuning",
+    "binary reward function",
+    "visual grounding",
+    "policy loss",
+    "conversational template",
+    "MME-Realworld",
+    "V* Bench",
+    "Qwen2.5-VL-7B",
+    "OpenAI's o1",
+    "GPT-4o"
+  ],
+  "authors": [
+    "Xinyu Huang",
+    "Yuhao Dong",
+    "Weiwei Tian",
+    "Bo Li",
+    "Rui Feng",
+    "Ziwei Liu"
+  ]
+}

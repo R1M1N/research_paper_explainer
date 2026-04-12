@@ -1,0 +1,29 @@
+{
+  "id": "2510.15859",
+  "title": "InfiMed-ORBIT: Aligning LLMs on Open-Ended Complex Tasks via\n  Rubric-Based Incremental Training",
+  "abstract": "Large Language Models (LLMs) have shown substantial advances through\nreinforcement learning (RL), particularly in domains where rewards can be\nprogrammatically verified, such as mathematics and code. In these areas, models\nbenefit from a well-defined operational base guided by explicit rule-based\nobjectives. However, this progress reveals a significant limitation: in\nopen-ended domains where rewards are ambiguous, subjective, or\ncontext-dependent, such as creative writing, scientific reasoning, and notably\nmedical consultation, robust reward functions are lacking, making these areas\nchallenging for current RL strategies. To bridge this gap, we introduce ORBIT,\nan open-ended rubric-based incremental training framework specifically designed\nfor high-stakes medical dialogue. ORBIT integrates syn- thetic dialogue\ngeneration with the dynamic creation of rubrics, employing these rubrics to\ndirect an incremental RL process. In particular, this approach does not depend\non external medical knowledge or manual rules, instead utilizing rubric-guided\nfeedback to shape learning. When implemented on the Qwen3-4B-Instruct model,\nour method can greatly enhance its performance on the HealthBench-Hard\nbenchmark from 7.0 to 27.2 using only 2k samples, thus achieving\nstate-of-the-art results for models of this scale. Our analysis confirms that\nrubric-driven RL fos-ters consistent performance gains across diverse\nconsultation scenarios, going beyond simple numerical improvements. These\nfindings underscore rubric-based feedback as a scalable strategy for advancing\nLLMs in intricate, open-ended tasks.",
+  "hf_url": "https://huggingface.co/papers/2510.15859",
+  "arxiv_url": "https://arxiv.org/abs/2510.15859",
+  "published_at": "2025-10-17T17:51:28.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/pidneuralode/ORBIT",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "rubric-based incremental training",
+    "synthetic dialogue generation",
+    "rubric-guided feedback",
+    "HealthBench-Hard",
+    "Qwen3-4B-Instruct",
+    "medical consultation",
+    "open-ended tasks"
+  ],
+  "authors": [
+    "Pengkai Wang",
+    "Qi Zuo",
+    "Pengwei Liu",
+    "Zhijie Sang",
+    "Congkai Xie",
+    "Hongxia Yang"
+  ]
+}

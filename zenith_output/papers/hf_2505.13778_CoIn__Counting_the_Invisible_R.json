@@ -1,0 +1,32 @@
+{
+  "id": "2505.13778",
+  "title": "CoIn: Counting the Invisible Reasoning Tokens in Commercial Opaque LLM\n  APIs",
+  "abstract": "As post-training techniques evolve, large language models (LLMs) are\nincreasingly augmented with structured multi-step reasoning abilities, often\noptimized through reinforcement learning. These reasoning-enhanced models\noutperform standard LLMs on complex tasks and now underpin many commercial LLM\nAPIs. However, to protect proprietary behavior and reduce verbosity, providers\ntypically conceal the reasoning traces while returning only the final answer.\nThis opacity introduces a critical transparency gap: users are billed for\ninvisible reasoning tokens, which often account for the majority of the cost,\nyet have no means to verify their authenticity. This opens the door to token\ncount inflation, where providers may overreport token usage or inject\nsynthetic, low-effort tokens to inflate charges. To address this issue, we\npropose CoIn, a verification framework that audits both the quantity and\nsemantic validity of hidden tokens. CoIn constructs a verifiable hash tree from\ntoken embedding fingerprints to check token counts, and uses embedding-based\nrelevance matching to detect fabricated reasoning content. Experiments\ndemonstrate that CoIn, when deployed as a trusted third-party auditor, can\neffectively detect token count inflation with a success rate reaching up to\n94.7%, showing the strong ability to restore billing transparency in opaque LLM\nservices. The dataset and code are available at\nhttps://github.com/CASE-Lab-UMD/LLM-Auditing-CoIn.",
+  "hf_url": "https://huggingface.co/papers/2505.13778",
+  "arxiv_url": "https://arxiv.org/abs/2505.13778",
+  "published_at": "2025-05-19T23:39:23.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/case-lab-umd/llm-auditing-coin",
+  "org": null,
+  "tags": [
+    "large language models",
+    "reinforcement learning",
+    "structured multi-step reasoning",
+    "token count inflation",
+    "verifiable hash tree",
+    "token embedding fingerprints",
+    "embedding-based relevance matching"
+  ],
+  "authors": [
+    "Guoheng Sun",
+    "Ziyao Wang",
+    "Bowei Tian",
+    "Meng Liu",
+    "Zheyu Shen",
+    "Shwai He",
+    "Yexiao He",
+    "Wanghao Ye",
+    "Yiting Wang",
+    "Ang Li"
+  ]
+}

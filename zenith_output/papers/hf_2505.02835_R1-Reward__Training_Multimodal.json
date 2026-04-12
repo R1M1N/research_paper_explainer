@@ -1,0 +1,41 @@
+{
+  "id": "2505.02835",
+  "title": "R1-Reward: Training Multimodal Reward Model Through Stable Reinforcement\n  Learning",
+  "abstract": "Multimodal Reward Models (MRMs) play a crucial role in enhancing the\nperformance of Multimodal Large Language Models (MLLMs). While recent\nadvancements have primarily focused on improving the model structure and\ntraining data of MRMs, there has been limited exploration into the\neffectiveness of long-term reasoning capabilities for reward modeling and how\nto activate these capabilities in MRMs. In this paper, we explore how\nReinforcement Learning (RL) can be used to improve reward modeling.\nSpecifically, we reformulate the reward modeling problem as a rule-based RL\ntask. However, we observe that directly applying existing RL algorithms, such\nas Reinforce++, to reward modeling often leads to training instability or even\ncollapse due to the inherent limitations of these algorithms. To address this\nissue, we propose the StableReinforce algorithm, which refines the training\nloss, advantage estimation strategy, and reward design of existing RL methods.\nThese refinements result in more stable training dynamics and superior\nperformance. To facilitate MRM training, we collect 200K preference data from\ndiverse datasets. Our reward model, R1-Reward, trained using the\nStableReinforce algorithm on this dataset, significantly improves performance\non multimodal reward modeling benchmarks. Compared to previous SOTA models,\nR1-Reward achieves a 8.4% improvement on the VL Reward-Bench and a 14.3%\nimprovement on the Multimodal Reward Bench. Moreover, with more inference\ncompute, R1-Reward's performance is further enhanced, highlighting the\npotential of RL algorithms in optimizing MRMs.",
+  "hf_url": "https://huggingface.co/papers/2505.02835",
+  "arxiv_url": "https://arxiv.org/abs/2505.02835",
+  "published_at": "2025-05-05T17:59:50.000Z",
+  "upvotes": 28,
+  "github_url": "https://github.com/yfzhang114/r1_reward",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning",
+    "RL",
+    "StableReinforce",
+    "training loss",
+    "advantage estimation",
+    "reward design",
+    "Multimodal Reward Models",
+    "preference data",
+    "VL Reward-Bench",
+    "Multimodal Reward Bench"
+  ],
+  "authors": [
+    "Yi-Fan Zhang",
+    "Xingyu Lu",
+    "Xiao Hu",
+    "Chaoyou Fu",
+    "Bin Wen",
+    "Tianke Zhang",
+    "Changyi Liu",
+    "Kaiyu Jiang",
+    "Kaibing Chen",
+    "Kaiyu Tang",
+    "Haojie Ding",
+    "Jiankang Chen",
+    "Fan Yang",
+    "Zhang Zhang",
+    "Tingting Gao",
+    "Liang Wang"
+  ]
+}

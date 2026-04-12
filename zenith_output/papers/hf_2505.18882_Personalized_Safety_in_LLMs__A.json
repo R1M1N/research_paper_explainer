@@ -1,0 +1,32 @@
+{
+  "id": "2505.18882",
+  "title": "Personalized Safety in LLMs: A Benchmark and A Planning-Based Agent\n  Approach",
+  "abstract": "Large language models (LLMs) typically generate identical or similar\nresponses for all users given the same prompt, posing serious safety risks in\nhigh-stakes applications where user vulnerabilities differ widely. Existing\nsafety evaluations primarily rely on context-independent metrics - such as\nfactuality, bias, or toxicity - overlooking the fact that the same response may\ncarry divergent risks depending on the user's background or condition. We\nintroduce personalized safety to fill this gap and present PENGUIN - a\nbenchmark comprising 14,000 scenarios across seven sensitive domains with both\ncontext-rich and context-free variants. Evaluating six leading LLMs, we\ndemonstrate that personalized user information significantly improves safety\nscores by 43.2%, confirming the effectiveness of personalization in safety\nalignment. However, not all context attributes contribute equally to safety\nenhancement. To address this, we develop RAISE - a training-free, two-stage\nagent framework that strategically acquires user-specific background. RAISE\nimproves safety scores by up to 31.6% over six vanilla LLMs, while maintaining\na low interaction cost of just 2.7 user queries on average. Our findings\nhighlight the importance of selective information gathering in safety-critical\ndomains and offer a practical solution for personalizing LLM responses without\nmodel retraining. This work establishes a foundation for safety research that\nadapts to individual user contexts rather than assuming a universal harm\nstandard.",
+  "hf_url": "https://huggingface.co/papers/2505.18882",
+  "arxiv_url": "https://arxiv.org/abs/2505.18882",
+  "published_at": "2025-05-24T21:37:10.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models (LLMs)",
+    "personalized safety",
+    "PENGUIN",
+    "context-rich",
+    "context-free",
+    "safety alignment",
+    "RAISE",
+    "user-specific background",
+    "safety scores",
+    "selective information gathering"
+  ],
+  "authors": [
+    "Yuchen Wu",
+    "Edward Sun",
+    "Kaijie Zhu",
+    "Jianxun Lian",
+    "Jose Hernandez-Orallo",
+    "Aylin Caliskan",
+    "Jindong Wang"
+  ]
+}

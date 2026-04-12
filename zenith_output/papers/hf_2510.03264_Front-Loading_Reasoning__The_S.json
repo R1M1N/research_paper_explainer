@@ -1,0 +1,34 @@
+{
+  "id": "2510.03264",
+  "title": "Front-Loading Reasoning: The Synergy between Pretraining and\n  Post-Training Data",
+  "abstract": "The prevailing paradigm for enhancing the reasoning abilities of LLMs\nrevolves around post-training on high-quality, reasoning-intensive data. While\nemerging literature suggests that reasoning data is increasingly incorporated\nalso during the mid-training stage-a practice that is relatively more\nproprietary and less openly characterized-the role of such data in pretraining\nremains unclear. In particular, due to the opaqueness of pretraining corpora in\nmost frontier models, the effect of reasoning data introduced at different\nphases of pre- and/or post-training is relatively less reported in the\nscientific literature. This raises several important questions: Is adding\nreasoning data earlier during pretraining any better than introducing it during\npost-training? Could earlier inclusion risk overfitting and harm\ngeneralization, or instead establish durable foundations that later fine-tuning\ncannot recover? We conduct the first systematic study of how reasoning\ndata-varying in scale, diversity, and quality-affects LLM performance when\nintroduced at different stages of training. We find that front-loading\nreasoning data into pretraining is critical (19% avg gain), establishing\nfoundational capabilities that cannot be fully replicated by later-stage SFT,\neven with more data. We uncover an asymmetric principle for optimal data\nallocation: pretraining benefits most from broad diversity in reasoning\npatterns (11% avg gain), while SFT is more sensitive to data quality (15% avg\ngain). We show that high-quality pretraining data has latent effects, activated\nonly after SFT, and that naively scaling SFT data can be detrimental, washing\naway the benefits of early reasoning injection. Our results challenge the\nconventional separation of language modeling and reasoning, providing a\nprincipled guide for strategically allocating data across the entire training\npipeline to build more capable models.",
+  "hf_url": "https://huggingface.co/papers/2510.03264",
+  "arxiv_url": "https://arxiv.org/abs/2510.03264",
+  "published_at": "2025-09-26T20:08:51.000Z",
+  "upvotes": 25,
+  "github_url": null,
+  "org": "nvidia",
+  "tags": [
+    "LLMs",
+    "reasoning data",
+    "pretraining",
+    "post-training",
+    "mid-training",
+    "overfitting",
+    "generalization",
+    "systematic study",
+    "SFT",
+    "data allocation",
+    "language modeling",
+    "reasoning"
+  ],
+  "authors": [
+    "Syeda Nahida Akter",
+    "Shrimai Prabhumoye",
+    "Eric Nyberg",
+    "Mostofa Patwary",
+    "Mohammad Shoeybi",
+    "Yejin Choi",
+    "Bryan Catanzaro"
+  ]
+}

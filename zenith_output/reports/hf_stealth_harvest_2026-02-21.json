@@ -1,0 +1,105 @@
+{
+  "papers": [
+    {
+      "id": "2602.15823",
+      "title": "CrispEdit: Low-Curvature Projections for Scalable Non-Destructive LLM Editing",
+      "abstract": "A central challenge in large language model (LLM) editing is capability preservation: methods that successfully change targeted behavior can quietly game the editing proxy and corrupt general capabilities, producing degenerate behaviors reminiscent of proxy/reward hacking. We present CrispEdit, a scalable and principled second-order editing algorithm that treats capability preservation as an explicit constraint, unifying and generalizing several existing editing approaches. CrispEdit formulates editing as constrained optimization and enforces the constraint by projecting edit updates onto the low-curvature subspace of the capability-loss landscape. At the crux of CrispEdit is expressing capability constraint via Bregman divergence, whose quadratic form yields the Gauss-Newton Hessian exactly and even when the base model is not trained to convergence. We make this second-order procedure efficient at the LLM scale using Kronecker-factored approximate curvature (K-FAC) and a novel matrix-free projector that exploits Kronecker structure to avoid constructing massive projection matrices. Across standard model-editing benchmarks, CrispEdit achieves high edit success while keeping capability degradation below 1% on average across datasets, significantly improving over prior editors.",
+      "hf_url": "https://huggingface.co/papers/2602.15823",
+      "arxiv_url": "https://arxiv.org/abs/2602.15823",
+      "published_at": "2026-02-17T18:58:04.000Z",
+      "upvotes": 2,
+      "github_url": "https://github.com/zarifikram/CrispEdit",
+      "org": "UniversityofSouthernCalifornia",
+      "tags": [
+        "large language model",
+        "capability preservation",
+        "constrained optimization",
+        "Bregman divergence",
+        "Gauss-Newton Hessian",
+        "Kronecker-factored approximate curvature",
+        "matrix-free projector",
+        "low-curvature subspace",
+        "edit success",
+        "capability degradation"
+      ],
+      "authors": [
+        "Zarif Ikram",
+        "Arad Firouzkouhi",
+        "Stephen Tu",
+        "Mahdi Soltanolkotabi",
+        "Paria Rashidinejad"
+      ]
+    },
+    {
+      "id": "2602.17588",
+      "title": "Modeling Distinct Human Interaction in Web Agents",
+      "abstract": "Despite rapid progress in autonomous web agents, human involvement remains essential for shaping preferences and correcting agent behavior as tasks unfold. However, current agentic systems lack a principled understanding of when and why humans intervene, often proceeding autonomously past critical decision points or requesting unnecessary confirmation. In this work, we introduce the task of modeling human intervention to support collaborative web task execution. We collect CowCorpus, a dataset of 400 real-user web navigation trajectories containing over 4,200 interleaved human and agent actions. We identify four distinct patterns of user interaction with agents -- hands-off supervision, hands-on oversight, collaborative task-solving, and full user takeover. Leveraging these insights, we train language models (LMs) to anticipate when users are likely to intervene based on their interaction styles, yielding a 61.4-63.4% improvement in intervention prediction accuracy over base LMs. Finally, we deploy these intervention-aware models in live web navigation agents and evaluate them in a user study, finding a 26.5% increase in user-rated agent usefulness. Together, our results show structured modeling of human intervention leads to more adaptive, collaborative agents.",
+      "hf_url": "https://huggingface.co/papers/2602.17588",
+      "arxiv_url": "https://arxiv.org/abs/2602.17588",
+      "published_at": "2026-02-19T18:11:28.000Z",
+      "upvotes": 1,
+      "github_url": "https://github.com/oaishi/PlowPilot",
+      "org": "CMU-SCS",
+      "tags": [
+        "human intervention",
+        "web navigation trajectories",
+        "language models",
+        "intervention prediction",
+        "agent usefulness"
+      ],
+      "authors": [
+        "Faria Huq",
+        "Zora Zhiruo Wang",
+        "Zhanqiu Guo",
+        "Venu Arvind Arangarajan",
+        "Tianyue Ou",
+        "Frank Xu",
+        "Shuyan Zhou",
+        "Graham Neubig",
+        "Jeffrey P. Bigham"
+      ]
+    },
+    {
+      "id": "2602.10377",
+      "title": "Hardware Co-Design Scaling Laws via Roofline Modelling for On-Device LLMs",
+      "abstract": "Vision-Language-Action Models (VLAs) have emerged as a key paradigm of Physical AI and are increasingly deployed in autonomous vehicles, robots, and smart spaces. In these resource-constrained on-device settings, selecting an appropriate large language model (LLM) backbone is a critical challenge: models must balance accuracy with strict inference latency and hardware efficiency constraints. This makes hardware-software co-design a game-changing requirement for on-device LLM deployment, where each hardware platform demands a tailored architectural solution. We propose a hardware co-design law that jointly captures model accuracy and inference performance. Specifically, we model training loss as an explicit function of architectural hyperparameters and characterise inference latency via roofline modelling. We empirically evaluate 1,942 candidate architectures on NVIDIA Jetson Orin, training 170 selected models for 10B tokens each to fit a scaling law relating architecture to training loss. By coupling this scaling law with latency modelling, we establish a direct accuracy-latency correspondence and identify the Pareto frontier for hardware co-designed LLMs. We further formulate architecture search as a joint optimisation over precision and performance, deriving feasible design regions under industrial hardware and application budgets. Our approach reduces architecture selection from months to days. At the same latency as Qwen2.5-0.5B on the target hardware, our co-designed architecture achieves 19.42% lower perplexity on WikiText-2. To our knowledge, this is the first principled and operational framework for hardware co-design scaling laws in on-device LLM deployment. We will make the code and related checkpoints publicly available.",
+      "hf_url": "https://huggingface.co/papers/2602.10377",
+      "arxiv_url": "https://arxiv.org/abs/2602.10377",
+      "published_at": "2026-02-10T23:51:00.000Z",
+      "upvotes": 1,
+      "github_url": null,
+      "org": null,
+      "tags": [
+        "vision-language-action models",
+        "physical AI",
+        "large language models",
+        "hardware-software co-design",
+        "architectural hyperparameters",
+        "roofline modelling",
+        "scaling laws",
+        "pareto frontier",
+        "architecture search",
+        "precision",
+        "performance optimization"
+      ],
+      "authors": [
+        "Luoyang Sun",
+        "Jiwen Jiang",
+        "Yifeng Ding",
+        "Fengfa Li",
+        "Yan Song",
+        "Haifeng Zhang",
+        "Jian Ying",
+        "Lei Ren",
+        "Kun Zhan",
+        "Wei Chen",
+        "Yan Xie",
+        "Cheng Deng"
+      ]
+    }
+  ],
+  "summary": {
+    "total_papers": 3,
+    "days_processed": 2
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2510.08555",
+  "title": "VideoCanvas: Unified Video Completion from Arbitrary Spatiotemporal\n  Patches via In-Context Conditioning",
+  "abstract": "We introduce the task of arbitrary spatio-temporal video completion, where a\nvideo is generated from arbitrary, user-specified patches placed at any spatial\nlocation and timestamp, akin to painting on a video canvas. This flexible\nformulation naturally unifies many existing controllable video generation\ntasks--including first-frame image-to-video, inpainting, extension, and\ninterpolation--under a single, cohesive paradigm. Realizing this vision,\nhowever, faces a fundamental obstacle in modern latent video diffusion models:\nthe temporal ambiguity introduced by causal VAEs, where multiple pixel frames\nare compressed into a single latent representation, making precise frame-level\nconditioning structurally difficult. We address this challenge with\nVideoCanvas, a novel framework that adapts the In-Context Conditioning (ICC)\nparadigm to this fine-grained control task with zero new parameters. We propose\na hybrid conditioning strategy that decouples spatial and temporal control:\nspatial placement is handled via zero-padding, while temporal alignment is\nachieved through Temporal RoPE Interpolation, which assigns each condition a\ncontinuous fractional position within the latent sequence. This resolves the\nVAE's temporal ambiguity and enables pixel-frame-aware control on a frozen\nbackbone. To evaluate this new capability, we develop VideoCanvasBench, the\nfirst benchmark for arbitrary spatio-temporal video completion, covering both\nintra-scene fidelity and inter-scene creativity. Experiments demonstrate that\nVideoCanvas significantly outperforms existing conditioning paradigms,\nestablishing a new state of the art in flexible and unified video generation.",
+  "hf_url": "https://huggingface.co/papers/2510.08555",
+  "arxiv_url": "https://arxiv.org/abs/2510.08555",
+  "published_at": "2025-10-09T17:58:59.000Z",
+  "upvotes": 64,
+  "github_url": "https://github.com/KwaiVGI/VideoCanvas",
+  "org": "KlingTeam",
+  "tags": [
+    "arbitrary spatio-temporal video completion",
+    "latent video diffusion models",
+    "causal VAEs",
+    "VideoCanvas",
+    "In-Context Conditioning (ICC)",
+    "zero-padding",
+    "Temporal RoPE Interpolation",
+    "VideoCanvasBench",
+    "intra-scene fidelity",
+    "inter-scene creativity"
+  ],
+  "authors": [
+    "Minghong Cai",
+    "Qiulin Wang",
+    "Zongli Ye",
+    "Wenze Liu",
+    "Quande Liu",
+    "Weicai Ye",
+    "Xintao Wang",
+    "Pengfei Wan",
+    "Kun Gai",
+    "Xiangyu Yue"
+  ]
+}

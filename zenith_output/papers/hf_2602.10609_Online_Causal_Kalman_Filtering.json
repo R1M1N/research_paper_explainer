@@ -1,0 +1,30 @@
+{
+  "id": "2602.10609",
+  "title": "Online Causal Kalman Filtering for Stable and Effective Policy Optimization",
+  "abstract": "Reinforcement learning for large language models suffers from high-variance token-level importance sampling (IS) ratios, which would destabilize policy optimization at scale. To improve stability, recent methods typically use a fixed sequence-level IS ratio for all tokens in a sequence or adjust each token's IS ratio separately, thereby neglecting temporal off-policy derivation across tokens in a sequence. In this paper, we first empirically identify that local off-policy deviation is structurally inconsistent at the token level, which may distort policy-gradient updates across adjacent tokens and lead to training collapse. To address the issue, we propose Online Causal Kalman Filtering for stable and effective Policy Optimization (KPO). Concretely, we model the desired IS ratio as a latent state that evolves across tokens and apply a Kalman filter to update this state online and autoregressively based on the states of past tokens, regardless of future tokens. The resulting filtered IS ratios preserve token-wise local structure-aware variation while strongly smoothing noise spikes, yielding more stable and effective policy updates. Experimentally, KPO achieves superior results on challenging math reasoning datasets compared with state-of-the-art counterparts.",
+  "hf_url": "https://huggingface.co/papers/2602.10609",
+  "arxiv_url": "https://arxiv.org/abs/2602.10609",
+  "published_at": "2026-02-11T07:57:43.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": "NanyangTechnologicalUniversity",
+  "tags": [
+    "importance sampling",
+    "policy optimization",
+    "reinforcement learning",
+    "large language models",
+    "Kalman filter",
+    "token-level",
+    "sequence-level",
+    "off-policy derivation",
+    "policy gradient",
+    "training collapse"
+  ],
+  "authors": [
+    "Shuo He",
+    "Lang Feng",
+    "Xin Cheng",
+    "Lei Feng",
+    "Bo An"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2505.16864",
+  "title": "Training-Free Efficient Video Generation via Dynamic Token Carving",
+  "abstract": "Despite the remarkable generation quality of video Diffusion Transformer\n(DiT) models, their practical deployment is severely hindered by extensive\ncomputational requirements. This inefficiency stems from two key challenges:\nthe quadratic complexity of self-attention with respect to token length and the\nmulti-step nature of diffusion models. To address these limitations, we present\nJenga, a novel inference pipeline that combines dynamic attention carving with\nprogressive resolution generation. Our approach leverages two key insights: (1)\nearly denoising steps do not require high-resolution latents, and (2) later\nsteps do not require dense attention. Jenga introduces a block-wise attention\nmechanism that dynamically selects relevant token interactions using 3D\nspace-filling curves, alongside a progressive resolution strategy that\ngradually increases latent resolution during generation. Experimental results\ndemonstrate that Jenga achieves substantial speedups across multiple\nstate-of-the-art video diffusion models while maintaining comparable generation\nquality (8.83times speedup with 0.01\\% performance drop on VBench). As a\nplug-and-play solution, Jenga enables practical, high-quality video generation\non modern hardware by reducing inference time from minutes to seconds --\nwithout requiring model retraining. Code:\nhttps://github.com/dvlab-research/Jenga",
+  "hf_url": "https://huggingface.co/papers/2505.16864",
+  "arxiv_url": "https://arxiv.org/abs/2505.16864",
+  "published_at": "2025-05-22T16:21:32.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/dvlab-research/Jenga",
+  "org": null,
+  "tags": [
+    "video Diffusion Transformer (DiT)",
+    "self-attention",
+    "diffusion models",
+    "dynamic attention carving",
+    "progressive resolution generation",
+    "block-wise attention",
+    "3D space-filling curves"
+  ],
+  "authors": [
+    "Yuechen Zhang",
+    "Jinbo Xing",
+    "Bin Xia",
+    "Shaoteng Liu",
+    "Bohao Peng",
+    "Xin Tao",
+    "Pengfei Wan",
+    "Eric Lo",
+    "Jiaya Jia"
+  ]
+}

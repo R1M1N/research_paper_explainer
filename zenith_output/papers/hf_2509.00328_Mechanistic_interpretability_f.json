@@ -1,0 +1,27 @@
+{
+  "id": "2509.00328",
+  "title": "Mechanistic interpretability for steering vision-language-action models",
+  "abstract": "Vision-Language-Action (VLA) models are a promising path to realizing\ngeneralist embodied agents that can quickly adapt to new tasks, modalities, and\nenvironments. However, methods for interpreting and steering VLAs fall far\nshort of classical robotics pipelines, which are grounded in explicit models of\nkinematics, dynamics, and control. This lack of mechanistic insight is a\ncentral challenge for deploying learned policies in real-world robotics, where\nrobustness and explainability are critical. Motivated by advances in\nmechanistic interpretability for large language models, we introduce the first\nframework for interpreting and steering VLAs via their internal\nrepresentations, enabling direct intervention in model behavior at inference\ntime. We project feedforward activations within transformer layers onto the\ntoken embedding basis, identifying sparse semantic directions - such as speed\nand direction - that are causally linked to action selection. Leveraging these\nfindings, we introduce a general-purpose activation steering method that\nmodulates behavior in real time, without fine-tuning, reward signals, or\nenvironment interaction. We evaluate this method on two recent open-source\nVLAs, Pi0 and OpenVLA, and demonstrate zero-shot behavioral control in\nsimulation (LIBERO) and on a physical robot (UR5). This work demonstrates that\ninterpretable components of embodied VLAs can be systematically harnessed for\ncontrol - establishing a new paradigm for transparent and steerable foundation\nmodels in robotics.",
+  "hf_url": "https://huggingface.co/papers/2509.00328",
+  "arxiv_url": "https://arxiv.org/abs/2509.00328",
+  "published_at": "2025-08-30T03:01:57.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "transformer layers",
+    "token embedding basis",
+    "sparse semantic directions",
+    "activation steering method",
+    "Pi0",
+    "OpenVLA",
+    "LIBERO",
+    "UR5"
+  ],
+  "authors": [
+    "Bear H\u00e4on",
+    "Kaylene Stocking",
+    "Ian Chuang",
+    "Claire Tomlin"
+  ]
+}

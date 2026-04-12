@@ -1,0 +1,32 @@
+{
+  "id": "2508.08088",
+  "title": "HierSearch: A Hierarchical Enterprise Deep Search Framework Integrating\n  Local and Web Searches",
+  "abstract": "Recently, large reasoning models have demonstrated strong mathematical and\ncoding abilities, and deep search leverages their reasoning capabilities in\nchallenging information retrieval tasks. Existing deep search works are\ngenerally limited to a single knowledge source, either local or the Web.\nHowever, enterprises often require private deep search systems that can\nleverage search tools over both local and the Web corpus. Simply training an\nagent equipped with multiple search tools using flat reinforcement learning\n(RL) is a straightforward idea, but it has problems such as low training data\nefficiency and poor mastery of complex tools. To address the above issue, we\npropose a hierarchical agentic deep search framework, HierSearch, trained with\nhierarchical RL. At the low level, a local deep search agent and a Web deep\nsearch agent are trained to retrieve evidence from their corresponding domains.\nAt the high level, a planner agent coordinates low-level agents and provides\nthe final answer. Moreover, to prevent direct answer copying and error\npropagation, we design a knowledge refiner that filters out hallucinations and\nirrelevant evidence returned by low-level agents. Experiments show that\nHierSearch achieves better performance compared to flat RL, and outperforms\nvarious deep search and multi-source retrieval-augmented generation baselines\nin six benchmarks across general, finance, and medical domains.",
+  "hf_url": "https://huggingface.co/papers/2508.08088",
+  "arxiv_url": "https://arxiv.org/abs/2508.08088",
+  "published_at": "2025-08-11T15:31:47.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/plageon/HierSearch",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "hierarchical RL",
+    "local deep search agent",
+    "Web deep search agent",
+    "planner agent",
+    "knowledge refiner",
+    "hallucinations",
+    "irrelevant evidence",
+    "multi-source retrieval-augmented generation",
+    "benchmarks"
+  ],
+  "authors": [
+    "Jiejun Tan",
+    "Zhicheng Dou",
+    "Yan Yu",
+    "Jiehan Cheng",
+    "Qiang Ju",
+    "Jian Xie",
+    "Ji-Rong Wen"
+  ]
+}

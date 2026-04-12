@@ -1,0 +1,29 @@
+{
+  "id": "2505.16151",
+  "title": "Training-Free Reasoning and Reflection in MLLMs",
+  "abstract": "Recent advances in Reasoning LLMs (e.g., DeepSeek-R1 and OpenAI-o1) have\nshowcased impressive reasoning capabilities via reinforcement learning.\nHowever, extending these capabilities to Multimodal LLMs (MLLMs) is hampered by\nthe prohibitive costs of retraining and the scarcity of high-quality,\nverifiable multimodal reasoning datasets. This paper introduces FRANK Model, a\ntraining-FRee ANd r1-liKe MLLM that imbues off-the-shelf MLLMs with reasoning\nand reflection abilities, without any gradient updates or extra supervision.\nOur key insight is to decouple perception and reasoning across MLLM decoder\nlayers. Specifically, we observe that compared to the deeper decoder layers,\nthe shallow decoder layers allocate more attention to visual tokens, while the\ndeeper decoder layers concentrate on textual semantics. This observation\nmotivates a hierarchical weight merging approach that combines a\nvisual-pretrained MLLM with a reasoning-specialized LLM. To this end, we\npropose a layer-wise, Taylor-derived closed-form fusion mechanism that\nintegrates reasoning capacity into deep decoder layers while preserving visual\ngrounding in shallow decoder layers. Extensive experiments on challenging\nmultimodal reasoning benchmarks demonstrate the effectiveness of our approach.\nOn the MMMU benchmark, our model FRANK-38B achieves an accuracy of 69.2,\noutperforming the strongest baseline InternVL2.5-38B by +5.3, and even\nsurpasses the proprietary GPT-4o model. Our project homepage is at:\nhttp://iip.whu.edu.cn/frank/index.html",
+  "hf_url": "https://huggingface.co/papers/2505.16151",
+  "arxiv_url": "https://arxiv.org/abs/2505.16151",
+  "published_at": "2025-05-22T02:51:12.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/hcwei13/FRANK-ZERO-Inference",
+  "org": null,
+  "tags": [
+    "Reasoning LLMs",
+    "Multimodal LLMs (MLLMs)",
+    "FRANK Model",
+    "reinforcement learning",
+    "multimodal reasoning datasets",
+    "hierarchical weight merging",
+    "Taylor-derived closed-form fusion mechanism",
+    "MMMU benchmark",
+    "visual tokens",
+    "textual semantics",
+    "deep decoder layers",
+    "shallow decoder layers"
+  ],
+  "authors": [
+    "Hongchen Wei",
+    "Zhenzhong Chen"
+  ]
+}

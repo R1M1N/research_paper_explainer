@@ -1,0 +1,38 @@
+{
+  "id": "2601.06794",
+  "title": "No More Stale Feedback: Co-Evolving Critics for Open-World Agent Learning",
+  "abstract": "Critique-guided reinforcement learning (RL) has emerged as a powerful paradigm for training LLM agents by augmenting sparse outcome rewards with natural-language feedback. However, current methods often rely on static or offline critic models, which fail to adapt as the policy evolves. In on-policy RL, the agent's error patterns shift over time, causing stationary critics to become stale and providing feedback of diminishing utility. To address this, we introduce ECHO (Evolving Critic for Hindsight-Guided Optimization)}, a framework that jointly optimizes the policy and critic through a synchronized co-evolutionary loop. ECHO utilizes a cascaded rollout mechanism where the critic generates multiple diagnoses for an initial trajectory, followed by policy refinement to enable group-structured advantage estimation. We address the challenge of learning plateaus via a saturation-aware gain shaping objective, which rewards the critic for inducing incremental improvements in high-performing trajectories. By employing dual-track GRPO updates, ECHO ensures the critic's feedback stays synchronized with the evolving policy. Experimental results show that ECHO yields more stable training and higher long-horizon task success across open-world environments.",
+  "hf_url": "https://huggingface.co/papers/2601.06794",
+  "arxiv_url": "https://arxiv.org/abs/2601.06794",
+  "published_at": "2026-01-11T07:29:08.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "LLM agents",
+    "sparse outcome rewards",
+    "natural-language feedback",
+    "stationary critics",
+    "on-policy RL",
+    "policy evolution",
+    "critic adaptation",
+    "co-evolutionary loop",
+    "cascaded rollout mechanism",
+    "group-structured advantage estimation",
+    "saturation-aware gain shaping",
+    "dual-track GRPO updates"
+  ],
+  "authors": [
+    "Zhicong Li",
+    "Lingjie Jiang",
+    "Yulan Hu",
+    "Xingchen Zeng",
+    "Yixia Li",
+    "Xiangwen Zhang",
+    "Guanhua Chen",
+    "Zheng Pan",
+    "Xin Li",
+    "Yong Liu"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2507.10015",
+  "title": "(Almost) Free Modality Stitching of Foundation Models",
+  "abstract": "Foundation multi-modal models are often designed by stitching of multiple\nexisting pretrained uni-modal models: for example, an image classifier with an\ntext model. This stitching process is performed by training a connector module\nthat aims to align the representation spaces of these uni-modal models towards\na multi-modal objective. However, given the complexity of training such\nconnectors on large scale web-based datasets coupled with the ever-increasing\nnumber of available pretrained uni-modal models, the task of uni-modal models\nselection and subsequent connector module training becomes computationally\ndemanding. To address this under-studied critical problem, we propose\nHypernetwork Model Alignment (Hyma), a novel all-in-one solution for optimal\nuni-modal model selection and connector training by leveraging hypernetworks.\nSpecifically, our framework utilizes the parameter prediction capability of a\nhypernetwork to obtain jointly trained connector modules for N times M\ncombinations of uni-modal models. In our experiments, Hyma reduces the cost of\nsearching for the best performing uni-modal model pair by 10times, while\nmatching the ranking and trained connector performance obtained via grid search\nacross a suite of diverse multi-modal benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2507.10015",
+  "arxiv_url": "https://arxiv.org/abs/2507.10015",
+  "published_at": "2025-07-14T07:51:01.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Hypernetwork Model Alignment",
+    "Hyma",
+    "hypernetworks",
+    "parameter prediction",
+    "connector modules",
+    "uni-modal models",
+    "multi-modal models",
+    "grid search",
+    "multi-modal benchmarks"
+  ],
+  "authors": [
+    "Jaisidh Singh",
+    "Diganta Misra",
+    "Boris Knyazev",
+    "Antonio Orvieto"
+  ]
+}

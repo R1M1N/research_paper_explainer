@@ -1,0 +1,33 @@
+{
+  "id": "2503.18886",
+  "title": "CFG-Zero*: Improved Classifier-Free Guidance for Flow Matching Models",
+  "abstract": "Classifier-Free Guidance (CFG) is a widely adopted technique in\ndiffusion/flow models to improve image fidelity and controllability. In this\nwork, we first analytically study the effect of CFG on flow matching models\ntrained on Gaussian mixtures where the ground-truth flow can be derived. We\nobserve that in the early stages of training, when the flow estimation is\ninaccurate, CFG directs samples toward incorrect trajectories. Building on this\nobservation, we propose CFG-Zero*, an improved CFG with two contributions: (a)\noptimized scale, where a scalar is optimized to correct for the inaccuracies in\nthe estimated velocity, hence the * in the name; and (b) zero-init, which\ninvolves zeroing out the first few steps of the ODE solver. Experiments on both\ntext-to-image (Lumina-Next, Stable Diffusion 3, and Flux) and text-to-video\n(Wan-2.1) generation demonstrate that CFG-Zero* consistently outperforms CFG,\nhighlighting its effectiveness in guiding Flow Matching models. (Code is\navailable at github.com/WeichenFan/CFG-Zero-star)",
+  "hf_url": "https://huggingface.co/papers/2503.18886",
+  "arxiv_url": "https://arxiv.org/abs/2503.18886",
+  "published_at": "2025-03-24T16:59:57.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/WeichenFan/CFG-Zero-star",
+  "org": null,
+  "tags": [
+    "classifier-free guidance",
+    "diffusion models",
+    "flow matching models",
+    "Gaussian mixtures",
+    "flow estimation",
+    "velocity",
+    "ODE solver",
+    "text-to-image",
+    "text-to-video",
+    "Lumina-Next",
+    "Stable Diffusion 3",
+    "Flux",
+    "Wan-2.1",
+    "CFG-Zero*"
+  ],
+  "authors": [
+    "Weichen Fan",
+    "Amber Yijia Zheng",
+    "Raymond A. Yeh",
+    "Ziwei Liu"
+  ]
+}

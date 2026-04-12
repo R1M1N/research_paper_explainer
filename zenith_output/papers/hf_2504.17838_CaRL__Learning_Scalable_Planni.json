@@ -1,0 +1,30 @@
+{
+  "id": "2504.17838",
+  "title": "CaRL: Learning Scalable Planning Policies with Simple Rewards",
+  "abstract": "We investigate reinforcement learning (RL) for privileged planning in\nautonomous driving. State-of-the-art approaches for this task are rule-based,\nbut these methods do not scale to the long tail. RL, on the other hand, is\nscalable and does not suffer from compounding errors like imitation learning.\nContemporary RL approaches for driving use complex shaped rewards that sum\nmultiple individual rewards, \\eg~progress, position, or orientation rewards. We\nshow that PPO fails to optimize a popular version of these rewards when the\nmini-batch size is increased, which limits the scalability of these approaches.\nInstead, we propose a new reward design based primarily on optimizing a single\nintuitive reward term: route completion. Infractions are penalized by\nterminating the episode or multiplicatively reducing route completion. We find\nthat PPO scales well with higher mini-batch sizes when trained with our simple\nreward, even improving performance. Training with large mini-batch sizes\nenables efficient scaling via distributed data parallelism. We scale PPO to\n300M samples in CARLA and 500M samples in nuPlan with a single 8-GPU node. The\nresulting model achieves 64 DS on the CARLA longest6 v2 benchmark,\noutperforming other RL methods with more complex rewards by a large margin.\nRequiring only minimal adaptations from its use in CARLA, the same method is\nthe best learning-based approach on nuPlan. It scores 91.3 in non-reactive and\n90.6 in reactive traffic on the Val14 benchmark while being an order of\nmagnitude faster than prior work.",
+  "hf_url": "https://huggingface.co/papers/2504.17838",
+  "arxiv_url": "https://arxiv.org/abs/2504.17838",
+  "published_at": "2025-04-24T17:56:01.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/autonomousvision/CaRL",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "privileged planning",
+    "RL",
+    "PPO",
+    "mini-batch size",
+    "distributed data parallelism",
+    "CARLA",
+    "nuPlan",
+    "Val14 benchmark"
+  ],
+  "authors": [
+    "Bernhard Jaeger",
+    "Daniel Dauner",
+    "Jens Bei\u00dfwenger",
+    "Simon Gerstenecker",
+    "Kashyap Chitta",
+    "Andreas Geiger"
+  ]
+}

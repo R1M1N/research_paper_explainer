@@ -1,0 +1,32 @@
+{
+  "id": "2512.15649",
+  "title": "VTCBench: Can Vision-Language Models Understand Long Context with Vision-Text Compression?",
+  "abstract": "The computational and memory overheads associated with expanding the context window of LLMs severely limit their scalability. A noteworthy solution is vision-text compression (VTC), exemplified by frameworks like DeepSeek-OCR and Glyph, which convert long texts into dense 2D visual representations, thereby achieving token compression ratios of 3x-20x. However, the impact of this high information density on the core long-context capabilities of vision-language models (VLMs) remains under-investigated. To address this gap, we introduce the first benchmark for VTC and systematically assess the performance of VLMs across three long-context understanding settings: VTC-Retrieval, which evaluates the model's ability to retrieve and aggregate information; VTC-Reasoning, which requires models to infer latent associations to locate facts with minimal lexical overlap; and VTC-Memory, which measures comprehensive question answering within long-term dialogue memory. Furthermore, we establish the VTCBench-Wild to simulate diverse input scenarios.We comprehensively evaluate leading open-source and proprietary models on our benchmarks. The results indicate that, despite being able to decode textual information (e.g., OCR) well, most VLMs exhibit a surprisingly poor long-context understanding ability with VTC-compressed information, failing to capture long associations or dependencies in the context.This study provides a deep understanding of VTC and serves as a foundation for designing more efficient and scalable VLMs.",
+  "hf_url": "https://huggingface.co/papers/2512.15649",
+  "arxiv_url": "https://arxiv.org/abs/2512.15649",
+  "published_at": "2025-12-17T17:58:35.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/Moenupa/VTCBench",
+  "org": "CASIA",
+  "tags": [
+    "vision-text compression",
+    "vision-language models",
+    "context window",
+    "token compression",
+    "VTC-Retrieval",
+    "VTC-Reasoning",
+    "VTC-Memory",
+    "VTCBench-Wild",
+    "OCR"
+  ],
+  "authors": [
+    "Hongbo Zhao",
+    "Meng Wang",
+    "Fei Zhu",
+    "Wenzhuo Liu",
+    "Bolin Ni",
+    "Fanhu Zeng",
+    "Gaofeng Meng",
+    "Zhaoxiang Zhang"
+  ]
+}

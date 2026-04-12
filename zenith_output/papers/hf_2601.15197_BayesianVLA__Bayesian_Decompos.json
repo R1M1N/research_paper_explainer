@@ -1,0 +1,33 @@
+{
+  "id": "2601.15197",
+  "title": "BayesianVLA: Bayesian Decomposition of Vision Language Action Models via Latent Action Queries",
+  "abstract": "Vision-Language-Action (VLA) models have shown promise in robot manipulation but often struggle to generalize to new instructions or complex multi-task scenarios. We identify a critical pathology in current training paradigms where goal-driven data collection creates a dataset bias. In such datasets, language instructions are highly predictable from visual observations alone, causing the conditional mutual information between instructions and actions to vanish, a phenomenon we term Information Collapse. Consequently, models degenerate into vision-only policies that ignore language constraints and fail in out-of-distribution (OOD) settings. To address this, we propose BayesianVLA, a novel framework that enforces instruction following via Bayesian decomposition. By introducing learnable Latent Action Queries, we construct a dual-branch architecture to estimate both a vision-only prior p(a mid v) and a language-conditioned posterior \u03c0(a mid v, ell). We then optimize the policy to maximize the conditional Pointwise Mutual Information (PMI) between actions and instructions. This objective effectively penalizes the vision shortcut and rewards actions that explicitly explain the language command. Without requiring new data, BayesianVLA significantly improves generalization. Extensive experiments across on SimplerEnv and RoboCasa demonstrate substantial gains, including an 11.3% improvement on the challenging OOD SimplerEnv benchmark, validating the ability of our approach to robustly ground language in action.",
+  "hf_url": "https://huggingface.co/papers/2601.15197",
+  "arxiv_url": "https://arxiv.org/abs/2601.15197",
+  "published_at": "2026-01-21T17:15:22.000Z",
+  "upvotes": 54,
+  "github_url": "https://github.com/ZGC-EmbodyAI/BayesianVLA",
+  "org": "ZGCA",
+  "tags": [
+    "Vision-Language-Action models",
+    "Information Collapse",
+    "Bayesian decomposition",
+    "latent action queries",
+    "conditional Pointwise Mutual Information",
+    "vision-only policies",
+    "out-of-distribution generalization",
+    "SimplerEnv",
+    "RoboCasa"
+  ],
+  "authors": [
+    "Shijie Lian",
+    "Bin Yu",
+    "Xiaopeng Lin",
+    "Laurence T. Yang",
+    "Zhaolong Shen",
+    "Changti Wu",
+    "Yuzhuo Miao",
+    "Cong Huang",
+    "Kai Chen"
+  ]
+}

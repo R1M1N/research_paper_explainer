@@ -1,0 +1,34 @@
+{
+  "id": "2509.10058",
+  "title": "Color Me Correctly: Bridging Perceptual Color Spaces and Text Embeddings\n  for Improved Diffusion Generation",
+  "abstract": "Accurate color alignment in text-to-image (T2I) generation is critical for\napplications such as fashion, product visualization, and interior design, yet\ncurrent diffusion models struggle with nuanced and compound color terms (e.g.,\nTiffany blue, lime green, hot pink), often producing images that are misaligned\nwith human intent. Existing approaches rely on cross-attention manipulation,\nreference images, or fine-tuning but fail to systematically resolve ambiguous\ncolor descriptions. To precisely render colors under prompt ambiguity, we\npropose a training-free framework that enhances color fidelity by leveraging a\nlarge language model (LLM) to disambiguate color-related prompts and guiding\ncolor blending operations directly in the text embedding space. Our method\nfirst employs a large language model (LLM) to resolve ambiguous color terms in\nthe text prompt, and then refines the text embeddings based on the spatial\nrelationships of the resulting color terms in the CIELAB color space. Unlike\nprior methods, our approach improves color accuracy without requiring\nadditional training or external reference images. Experimental results\ndemonstrate that our framework improves color alignment without compromising\nimage quality, bridging the gap between text semantics and visual generation.",
+  "hf_url": "https://huggingface.co/papers/2509.10058",
+  "arxiv_url": "https://arxiv.org/abs/2509.10058",
+  "published_at": "2025-09-12T08:44:22.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/Sung-Lin/TintBench",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "text-to-image (T2I) generation",
+    "color fidelity",
+    "large language model (LLM)",
+    "color-related prompts",
+    "text embeddings",
+    "CIELAB color space",
+    "color accuracy",
+    "image quality",
+    "text semantics",
+    "visual generation"
+  ],
+  "authors": [
+    "Sung-Lin Tsai",
+    "Bo-Lun Huang",
+    "Yu Ting Shen",
+    "Cheng Yu Yeo",
+    "Chiang Tseng",
+    "Bo-Kai Ruan",
+    "Wen-Sheng Lien",
+    "Hong-Han Shuai"
+  ]
+}

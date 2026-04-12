@@ -1,0 +1,33 @@
+{
+  "id": "2503.15299",
+  "title": "Inside-Out: Hidden Factual Knowledge in LLMs",
+  "abstract": "This work presents a framework for assessing whether large language models\n(LLMs) encode more factual knowledge in their parameters than what they express\nin their outputs. While a few studies hint at this possibility, none has\nclearly defined or demonstrated this phenomenon. We first propose a formal\ndefinition of knowledge, quantifying it for a given question as the fraction of\ncorrect-incorrect answer pairs where the correct one is ranked higher. This\ngives rise to external and internal knowledge, depending on the information\nused to score individual answer candidates: either the model's observable\ntoken-level probabilities or its intermediate computations. Hidden knowledge\narises when internal knowledge exceeds external knowledge. We then present a\ncase study, applying this framework to three popular open-weights LLMs in a\nclosed-book QA setup. Our results indicate that: (1) LLMs consistently encode\nmore factual knowledge internally than what they express externally, with an\naverage gap of 40%. (2) Surprisingly, some knowledge is so deeply hidden that a\nmodel can internally know an answer perfectly, yet fail to generate it even\nonce, despite large-scale repeated sampling of 1,000 answers. This reveals\nfundamental limitations in the generation capabilities of LLMs, which (3) puts\na practical constraint on scaling test-time compute via repeated answer\nsampling in closed-book QA: significant performance improvements remain\ninaccessible because some answers are practically never sampled, yet if they\nwere, we would be guaranteed to rank them first.",
+  "hf_url": "https://huggingface.co/papers/2503.15299",
+  "arxiv_url": "https://arxiv.org/abs/2503.15299",
+  "published_at": "2025-03-19T15:21:48.000Z",
+  "upvotes": 56,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "knowledge",
+    "token-level probabilities",
+    "intermediate computations",
+    "external knowledge",
+    "internal knowledge",
+    "hidden knowledge",
+    "closed-book QA",
+    "generation capabilities"
+  ],
+  "authors": [
+    "Zorik Gekhman",
+    "Eyal Ben David",
+    "Hadas Orgad",
+    "Eran Ofek",
+    "Yonatan Belinkov",
+    "Idan Szpector",
+    "Jonathan Herzig",
+    "Roi Reichart"
+  ]
+}

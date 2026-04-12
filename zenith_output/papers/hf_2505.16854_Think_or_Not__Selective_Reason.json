@@ -1,0 +1,24 @@
+{
+  "id": "2505.16854",
+  "title": "Think or Not? Selective Reasoning via Reinforcement Learning for\n  Vision-Language Models",
+  "abstract": "Reinforcement Learning (RL) has proven to be an effective post-training\nstrategy for enhancing reasoning in vision-language models (VLMs). Group\nRelative Policy Optimization (GRPO) is a recent prominent method that\nencourages models to generate complete reasoning traces before answering,\nleading to increased token usage and computational cost. Inspired by the\nhuman-like thinking process-where people skip reasoning for easy questions but\nthink carefully when needed-we explore how to enable VLMs to first decide when\nreasoning is necessary. To realize this, we propose TON, a two-stage training\nstrategy: (i) a supervised fine-tuning (SFT) stage with a simple yet effective\n'thought dropout' operation, where reasoning traces are randomly replaced with\nempty thoughts. This introduces a think-or-not format that serves as a cold\nstart for selective reasoning; (ii) a GRPO stage that enables the model to\nfreely explore when to think or not, while maximizing task-aware outcome\nrewards. Experimental results show that TON can reduce the completion length by\nup to 90% compared to vanilla GRPO, without sacrificing performance or even\nimproving it. Further evaluations across diverse vision-language tasks-covering\na range of reasoning difficulties under both 3B and 7B models-consistently\nreveal that the model progressively learns to bypass unnecessary reasoning\nsteps as training advances. These findings shed light on the path toward\nhuman-like reasoning patterns in reinforcement learning approaches. Our code is\navailable at https://github.com/kokolerk/TON.",
+  "hf_url": "https://huggingface.co/papers/2505.16854",
+  "arxiv_url": "https://arxiv.org/abs/2505.16854",
+  "published_at": "2025-05-22T16:13:29.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/kokolerk/TON",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning (RL)",
+    "vision-language models (VLMs)",
+    "Group Relative Policy Optimization (GRPO)",
+    "thought dropout",
+    "selective reasoning"
+  ],
+  "authors": [
+    "Jiaqi Wang",
+    "Kevin Qinghong Lin",
+    "James Cheng",
+    "Mike Zheng Shou"
+  ]
+}

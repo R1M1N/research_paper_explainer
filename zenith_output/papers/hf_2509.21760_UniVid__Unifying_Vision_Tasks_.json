@@ -1,0 +1,26 @@
+{
+  "id": "2509.21760",
+  "title": "UniVid: Unifying Vision Tasks with Pre-trained Video Generation Models",
+  "abstract": "Large language models, trained on extensive corpora, successfully unify\ndiverse linguistic tasks within a single generative framework. Inspired by\nthis, recent works like Large Vision Model (LVM) extend this paradigm to vision\nby organizing tasks into sequential visual sentences, where visual prompts\nserve as the context to guide outputs. However, such modeling requires\ntask-specific pre-training across modalities and sources, which is costly and\nlimits scalability to unseen tasks. Given that pre-trained video generation\nmodels inherently capture temporal sequence dependencies, we explore a more\nunified and scalable alternative: can a pre-trained video generation model\nadapt to diverse image and video tasks? To answer this, we propose UniVid, a\nframework that fine-tunes a video diffusion transformer to handle various\nvision tasks without task-specific modifications. Tasks are represented as\nvisual sentences, where the context sequence defines both the task and the\nexpected output modality. We evaluate the generalization of UniVid from two\nperspectives: (1) cross-modal inference with contexts composed of both images\nand videos, extending beyond LVM's uni-modal setting; (2) cross-source tasks\nfrom natural to annotated data, without multi-source pre-training. Despite\nbeing trained solely on natural video data, UniVid generalizes well in both\nsettings. Notably, understanding and generation tasks can easily switch by\nsimply reversing the visual sentence order in this paradigm. These findings\nhighlight the potential of pre-trained video generation models to serve as a\nscalable and unified foundation for vision modeling. Our code will be released\nat https://github.com/CUC-MIPG/UniVid.",
+  "hf_url": "https://huggingface.co/papers/2509.21760",
+  "arxiv_url": "https://arxiv.org/abs/2509.21760",
+  "published_at": "2025-09-26T01:43:40.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/CUC-MIPG/UniVid",
+  "org": "CUC-MIPG",
+  "tags": [
+    "Large Vision Model",
+    "visual sentences",
+    "video diffusion transformer",
+    "UniVid",
+    "cross-modal inference",
+    "cross-source tasks",
+    "natural video data",
+    "understanding and generation tasks"
+  ],
+  "authors": [
+    "Lan Chen",
+    "Yuchao Gu",
+    "Qi Mao"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2510.20206",
+  "title": "RAPO++: Cross-Stage Prompt Optimization for Text-to-Video Generation via\n  Data Alignment and Test-Time Scaling",
+  "abstract": "Prompt design plays a crucial role in text-to-video (T2V) generation, yet\nuser-provided prompts are often short, unstructured, and misaligned with\ntraining data, limiting the generative potential of diffusion-based T2V models.\nWe present RAPO++, a cross-stage prompt optimization framework that\nunifies training-data--aligned refinement, test-time iterative scaling, and\nlarge language model (LLM) fine-tuning to substantially improve T2V generation\nwithout modifying the underlying generative backbone. In Stage 1,\nRetrieval-Augmented Prompt Optimization (RAPO) enriches user prompts with\nsemantically relevant modifiers retrieved from a relation graph and refactors\nthem to match training distributions, enhancing compositionality and\nmulti-object fidelity. Stage 2 introduces Sample-Specific Prompt\nOptimization (SSPO), a closed-loop mechanism that iteratively refines prompts\nusing multi-source feedback -- including semantic alignment, spatial fidelity,\ntemporal coherence, and task-specific signals such as optical flow -- yielding\nprogressively improved video generation quality. Stage 3 leverages\noptimized prompt pairs from SSPO to fine-tune the rewriter LLM, internalizing\ntask-specific optimization patterns and enabling efficient, high-quality prompt\ngeneration even before inference. Extensive experiments across five\nstate-of-the-art T2V models and five benchmarks demonstrate that RAPO++\nachieves significant gains in semantic alignment, compositional reasoning,\ntemporal stability, and physical plausibility, outperforming existing methods\nby large margins. Our results highlight RAPO++ as a model-agnostic,\ncost-efficient, and scalable solution that sets a new standard for prompt\noptimization in T2V generation. The code is available at\nhttps://github.com/Vchitect/RAPO.",
+  "hf_url": "https://huggingface.co/papers/2510.20206",
+  "arxiv_url": "https://arxiv.org/abs/2510.20206",
+  "published_at": "2025-10-23T04:45:09.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/Vchitect/RAPO",
+  "org": "SJTU",
+  "tags": [
+    "diffusion-based T2V models",
+    "cross-stage prompt optimization",
+    "Retrieval-Augmented Prompt Optimization (RAPO)",
+    "Sample-Specific Prompt Optimization (SSPO)",
+    "large language model (LLM) fine-tuning",
+    "relation graph",
+    "semantic alignment",
+    "spatial fidelity",
+    "temporal coherence",
+    "optical flow",
+    "compositional reasoning",
+    "temporal stability",
+    "physical plausibility"
+  ],
+  "authors": [
+    "Bingjie Gao",
+    "Qianli Ma",
+    "Xiaoxue Wu",
+    "Shuai Yang",
+    "Guanzhou Lan",
+    "Haonan Zhao",
+    "Jiaxuan Chen",
+    "Qingyang Liu",
+    "Yu Qiao",
+    "Xinyuan Chen",
+    "Yaohui Wang",
+    "Li Niu"
+  ]
+}

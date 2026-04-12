@@ -1,0 +1,42 @@
+{
+  "id": "2506.16406",
+  "title": "Drag-and-Drop LLMs: Zero-Shot Prompt-to-Weights",
+  "abstract": "Modern Parameter-Efficient Fine-Tuning (PEFT) methods such as low-rank\nadaptation (LoRA) reduce the cost of customizing large language models (LLMs),\nyet still require a separate optimization run for every downstream dataset. We\nintroduce Drag-and-Drop LLMs (\\textit{DnD)}, a prompt-conditioned\nparameter generator that eliminates per-task training by mapping a handful of\nunlabeled task prompts directly to LoRA weight updates. A lightweight text\nencoder distills each prompt batch into condition embeddings, which are then\ntransformed by a cascaded hyper-convolutional decoder into the full set of LoRA\nmatrices. Once trained in a diverse collection of prompt-checkpoint pairs, DnD\nproduces task-specific parameters in seconds, yielding i) up to\n12,000times lower overhead than full fine-tuning, ii) average gains\nup to 30\\% in performance over the strongest training LoRAs on unseen\ncommon-sense reasoning, math, coding, and multimodal benchmarks, and iii)\nrobust cross-domain generalization despite never seeing the target data or\nlabels. Our results demonstrate that prompt-conditioned parameter generation is\na viable alternative to gradient-based adaptation for rapidly specializing\nLLMs. Our project is available at\nhttps://jerryliang24.github.io/DnD{https://jerryliang24.github.io/DnD}.",
+  "hf_url": "https://huggingface.co/papers/2506.16406",
+  "arxiv_url": "https://arxiv.org/abs/2506.16406",
+  "published_at": "2025-06-19T15:38:21.000Z",
+  "upvotes": 130,
+  "github_url": "https://github.com/jerryliang24/Drag-and-Drop-LLMs",
+  "org": null,
+  "tags": [
+    "Parameter-Efficient Fine-Tuning",
+    "PEFT",
+    "low-rank adaptation",
+    "LoRA",
+    "large language models",
+    "prompts",
+    "condition embeddings",
+    "hyper-convolutional decoder",
+    "LoRA matrices",
+    "common-sense reasoning",
+    "math",
+    "coding",
+    "multimodal benchmarks"
+  ],
+  "authors": [
+    "Zhiyuan Liang",
+    "Dongwen Tang",
+    "Yuhao Zhou",
+    "Xuanlei Zhao",
+    "Mingjia Shi",
+    "Wangbo Zhao",
+    "Zekai Li",
+    "Peihao Wang",
+    "Konstantin Sch\u00fcrholt",
+    "Damian Borth",
+    "Michael M. Bronstein",
+    "Yang You",
+    "Zhangyang Wang",
+    "Kai Wang"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2504.13519",
+  "title": "Filter2Noise: Interpretable Self-Supervised Single-Image Denoising for\n  Low-Dose CT with Attention-Guided Bilateral Filtering",
+  "abstract": "Effective denoising is crucial in low-dose CT to enhance subtle structures\nand low-contrast lesions while preventing diagnostic errors. Supervised methods\nstruggle with limited paired datasets, and self-supervised approaches often\nrequire multiple noisy images and rely on deep networks like U-Net, offering\nlittle insight into the denoising mechanism. To address these challenges, we\npropose an interpretable self-supervised single-image denoising framework --\nFilter2Noise (F2N). Our approach introduces an Attention-Guided Bilateral\nFilter that adapted to each noisy input through a lightweight module that\npredicts spatially varying filter parameters, which can be visualized and\nadjusted post-training for user-controlled denoising in specific regions of\ninterest. To enable single-image training, we introduce a novel downsampling\nshuffle strategy with a new self-supervised loss function that extends the\nconcept of Noise2Noise to a single image and addresses spatially correlated\nnoise. On the Mayo Clinic 2016 low-dose CT dataset, F2N outperforms the leading\nself-supervised single-image method (ZS-N2N) by 4.59 dB PSNR while improving\ntransparency, user control, and parametric efficiency. These features provide\nkey advantages for medical applications that require precise and interpretable\nnoise reduction. Our code is demonstrated at\nhttps://github.com/sypsyp97/Filter2Noise.git .",
+  "hf_url": "https://huggingface.co/papers/2504.13519",
+  "arxiv_url": "https://arxiv.org/abs/2504.13519",
+  "published_at": "2025-04-18T07:15:27.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/sypsyp97/Filter2Noise",
+  "org": null,
+  "tags": [
+    "Attention-Guided Bilateral Filter",
+    "single-image denoising",
+    "Noise2Noise",
+    "ZS-N2N",
+    "downsampling shuffle strategy",
+    "self-supervised loss function",
+    "low-dose CT",
+    "PSNR"
+  ],
+  "authors": [
+    "Yipeng Sun",
+    "Linda-Sophie Schneider",
+    "Mingxuan Gu",
+    "Siyuan Mei",
+    "Chengze Ye",
+    "Fabian Wagner",
+    "Siming Bayer",
+    "Andreas Maier"
+  ]
+}

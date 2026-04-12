@@ -1,0 +1,31 @@
+{
+  "id": "2510.06131",
+  "title": "Discrete Diffusion Models with MLLMs for Unified Medical Multimodal\n  Generation",
+  "abstract": "Recent advances in generative medical models are constrained by\nmodality-specific scenarios that hinder the integration of complementary\nevidence from imaging, pathology, and clinical notes. This fragmentation limits\ntheir evolution into foundation models that can learn and reason across the\nfull spectrum of biomedical data. We propose MeDiM, the first medical discrete\ndiffusion model that learns shared distributions across modalities without\nmodality-specific components. MeDiM unifies multiple generative tasks:\ntranslating between images and text, and jointly producing image-report pairs\nacross domains in response to prompts. Built on a discrete diffusion framework,\nMeDiM bridges vision and language representations through a shared\nprobabilistic space. To enable unified and flexible medical generation, we\nemploy a multimodal large language model (MLLM) as the diffusion backbone,\nleveraging its prior knowledge and cross-modal reasoning. Two key designs are\nintroduced: (1) removing the causal attention mask for bidirectional context,\nand (2) injecting continuous timestep embeddings for diffusion awareness.\nExperiments demonstrate high-fidelity medical generation (FID 16.60 on\nMIMIC-CXR and FID 24.19 on PathGen) and accurate report generation (METEOR\n0.2650 and 0.2580). Jointly generated image-report pairs further enhance\ndownstream performance (plus6.43 percent BLEU-1, plus18.57 percent BLEU-2,\nplus31.58 percent BLEU-3, plus4.80 percent METEOR), showing that MeDiM supports\ncoherent and clinically grounded multimodal outputs.",
+  "hf_url": "https://huggingface.co/papers/2510.06131",
+  "arxiv_url": "https://arxiv.org/abs/2510.06131",
+  "published_at": "2025-10-07T17:06:57.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/UCSC-VLAA/MeDiM",
+  "org": "UCSC-VLAA",
+  "tags": [
+    "discrete diffusion model",
+    "multimodal large language model",
+    "bidirectional context",
+    "continuous timestep embeddings",
+    "FID",
+    "METEOR",
+    "BLEU"
+  ],
+  "authors": [
+    "Jiawei Mao",
+    "Yuhan Wang",
+    "Lifeng Chen",
+    "Can Zhao",
+    "Yucheng Tang",
+    "Dong Yang",
+    "Liangqiong Qu",
+    "Daguang Xu",
+    "Yuyin Zhou"
+  ]
+}

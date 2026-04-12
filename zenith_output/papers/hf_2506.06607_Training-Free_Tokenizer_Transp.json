@@ -1,0 +1,36 @@
+{
+  "id": "2506.06607",
+  "title": "Training-Free Tokenizer Transplantation via Orthogonal Matching Pursuit",
+  "abstract": "We present a training-free method to transplant tokenizers in pretrained\nlarge language models (LLMs) by reconstructing unseen token embeddings via\nOrthogonal Matching Pursuit (OMP). Specifically, we approximate each\nout-of-vocabulary token as a sparse linear combination of shared tokens, in two\nphases: first, compute each new token's representation in the donor embedding\nspace with a small dictionary of shared anchor tokens, then transfer these same\nsparse coefficients back into the base model's embedding space.\n  On two challenging cross-tokenizer tasks--LlamatoMistral NeMo (12B) and\nQwentoLlama (1B)--we show that OMP achieves best zero-shot preservation of\nthe base model's performance across multiple benchmarks, while other zero-shot\napproaches degrade significantly. Compared to baselines (zero-init, mean-init,\nand existing approaches like WECHSEL, FOCUS, ZETT), OMP consistently achieves\nthe best overall performance, effectively bridging large tokenizer\ndiscrepancies without gradient updates. Our analysis further identifies\nmismatched numerical tokenization schemes as a critical challenge for\npreserving mathematical reasoning capabilities. This technique enables direct\nreuse of pretrained model weights with new tokenizers, facilitating\ncross-tokenizer knowledge distillation, speculative decoding, ensembling,\nmerging, and domain-specific vocabulary adaptations. We integrate our method\ninto the open-source mergekit-tokensurgeon tool for post hoc vocabulary\nrealignment.",
+  "hf_url": "https://huggingface.co/papers/2506.06607",
+  "arxiv_url": "https://arxiv.org/abs/2506.06607",
+  "published_at": "2025-06-07T00:51:27.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "tokenizers",
+    "pretrained large language models (LLMs)",
+    "Orthogonal Matching Pursuit (OMP)",
+    "token embeddings",
+    "sparse linear combination",
+    "anchor tokens",
+    "cross-tokenizer tasks",
+    "zero-shot performance",
+    "baseline methods",
+    "WECHSEL",
+    "FOCUS",
+    "ZETT",
+    "numerical tokenization schemes",
+    "knowledge distillation",
+    "speculative decoding",
+    "ensembling",
+    "merging",
+    "domain-specific vocabulary adaptations",
+    "mergekit-tokensurgeon"
+  ],
+  "authors": [
+    "Charles Goddard",
+    "Fernando Fernandes Neto"
+  ]
+}

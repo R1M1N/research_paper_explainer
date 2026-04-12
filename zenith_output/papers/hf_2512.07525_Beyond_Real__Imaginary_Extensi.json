@@ -1,0 +1,30 @@
+{
+  "id": "2512.07525",
+  "title": "Beyond Real: Imaginary Extension of Rotary Position Embeddings for Long-Context LLMs",
+  "abstract": "Rotary Position Embeddings (RoPE) have become a standard for encoding sequence order in Large Language Models (LLMs) by applying rotations to query and key vectors in the complex plane. Standard implementations, however, utilize only the real component of the complex-valued dot product for attention score calculation. This simplification discards the imaginary component, which contains valuable phase information, leading to a potential loss of relational details crucial for modeling long-context dependencies. In this paper, we propose an extension that re-incorporates this discarded imaginary component. Our method leverages the full complex-valued representation to create a dual-component attention score. We theoretically and empirically demonstrate that this approach enhances the modeling of long-context dependencies by preserving more positional information. Furthermore, evaluations on a suite of long-context language modeling benchmarks show that our method consistently improves performance over the standard RoPE, with the benefits becoming more significant as context length increases. The code is available at https://github.com/OpenMOSS/rope_pp.",
+  "hf_url": "https://huggingface.co/papers/2512.07525",
+  "arxiv_url": "https://arxiv.org/abs/2512.07525",
+  "published_at": "2025-12-08T12:59:54.000Z",
+  "upvotes": 59,
+  "github_url": "https://github.com/OpenMOSS/rope_pp",
+  "org": "OpenMOSS-Team",
+  "tags": [
+    "Rotary Position Embeddings",
+    "Large Language Models",
+    "complex-valued dot product",
+    "attention score",
+    "long-context dependencies",
+    "positional information"
+  ],
+  "authors": [
+    "Xiaoran Liu",
+    "Yuerong Song",
+    "Zhigeng Liu",
+    "Zengfeng Huang",
+    "Qipeng Guo",
+    "Zhaoxiang Liu",
+    "Shiguo Lian",
+    "Ziwei He",
+    "Xipeng Qiu"
+  ]
+}

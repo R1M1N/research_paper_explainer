@@ -1,0 +1,42 @@
+{
+  "id": "2507.22062",
+  "title": "MetaCLIP 2: A Worldwide Scaling Recipe",
+  "abstract": "Contrastive Language-Image Pretraining (CLIP) is a popular foundation model,\nsupporting from zero-shot classification, retrieval to encoders for multimodal\nlarge language models (MLLMs). Although CLIP is successfully trained on\nbillion-scale image-text pairs from the English world, scaling CLIP's training\nfurther to learning from the worldwide web data is still challenging: (1) no\ncuration method is available to handle data points from non-English world; (2)\nthe English performance from existing multilingual CLIP is worse than its\nEnglish-only counterpart, i.e., \"curse of multilinguality\" that is common in\nLLMs. Here, we present MetaCLIP 2, the first recipe training CLIP from scratch\non worldwide web-scale image-text pairs. To generalize our findings, we conduct\nrigorous ablations with minimal changes that are necessary to address the above\nchallenges and present a recipe enabling mutual benefits from English and\nnon-English world data. In zero-shot ImageNet classification, MetaCLIP 2\nViT-H/14 surpasses its English-only counterpart by 0.8% and mSigLIP by 0.7%,\nand surprisingly sets new state-of-the-art without system-level confounding\nfactors (e.g., translation, bespoke architecture changes) on multilingual\nbenchmarks, such as CVQA with 57.4%, Babel-ImageNet with 50.2% and XM3600 with\n64.3% on image-to-text retrieval.",
+  "hf_url": "https://huggingface.co/papers/2507.22062",
+  "arxiv_url": "https://arxiv.org/abs/2507.22062",
+  "published_at": "2025-07-29T17:59:58.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/facebookresearch/MetaCLIP",
+  "org": null,
+  "tags": [
+    "Contrastive Language-Image Pretraining",
+    "CLIP",
+    "multilingual CLIP",
+    "MetaCLIP 2",
+    "zero-shot classification",
+    "image-text pairs",
+    "multilingual benchmarks",
+    "CVQA",
+    "Babel-ImageNet",
+    "XM3600",
+    "image-to-text retrieval"
+  ],
+  "authors": [
+    "Yung-Sung Chuang",
+    "Yang Li",
+    "Dong Wang",
+    "Ching-Feng Yeh",
+    "Kehan Lyu",
+    "Ramya Raghavendra",
+    "James Glass",
+    "Lifei Huang",
+    "Jason Weston",
+    "Luke Zettlemoyer",
+    "Xinlei Chen",
+    "Zhuang Liu",
+    "Saining Xie",
+    "Wen-tau Yih",
+    "Shang-Wen Li",
+    "Hu Xu"
+  ]
+}

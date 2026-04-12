@@ -1,0 +1,36 @@
+{
+  "id": "2504.14945",
+  "title": "Learning to Reason under Off-Policy Guidance",
+  "abstract": "Recent advances in large reasoning models (LRMs) demonstrate that\nsophisticated behaviors such as multi-step reasoning and self-reflection can\nemerge via reinforcement learning (RL) with simple rule-based rewards. However,\nexisting zero-RL approaches are inherently ``on-policy'', limiting learning to\na model's own outputs and failing to acquire reasoning abilities beyond its\ninitial capabilities. We introduce LUFFY (Learning to reason Under oFF-policY\nguidance), a framework that augments zero-RL with off-policy reasoning traces.\nLUFFY dynamically balances imitation and exploration by combining off-policy\ndemonstrations with on-policy rollouts during training. Notably, we propose\npolicy shaping via regularized importance sampling to avoid superficial and\nrigid imitation during mixed-policy training. Remarkably, LUFFY achieves an\nover +7.0 average gain across six math benchmarks and an advantage of over +6.2\npoints in out-of-distribution tasks. It also substantially surpasses\nimitation-based supervised fine-tuning (SFT), particularly in generalization.\nAnalysis shows LUFFY not only imitates effectively but also explores beyond\ndemonstrations, offering a scalable path to train generalizable reasoning\nmodels with off-policy guidance.",
+  "hf_url": "https://huggingface.co/papers/2504.14945",
+  "arxiv_url": "https://arxiv.org/abs/2504.14945",
+  "published_at": "2025-04-21T08:09:13.000Z",
+  "upvotes": 88,
+  "github_url": "https://github.com/ElliottYan/LUFFY",
+  "org": null,
+  "tags": [
+    "large reasoning models",
+    "reinforcement learning",
+    "zero-RL",
+    "on-policy",
+    "off-policy",
+    "LUFFY",
+    "imitation",
+    "exploration",
+    "policy shaping",
+    "regularized importance sampling",
+    "math benchmarks",
+    "out-of-distribution tasks",
+    "imitation-based supervised fine-tuning"
+  ],
+  "authors": [
+    "Jianhao Yan",
+    "Yafu Li",
+    "Zican Hu",
+    "Zhi Wang",
+    "Ganqu Cui",
+    "Xiaoye Qu",
+    "Yu Cheng",
+    "Yue Zhang"
+  ]
+}

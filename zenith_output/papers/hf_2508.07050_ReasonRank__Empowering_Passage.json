@@ -1,0 +1,32 @@
+{
+  "id": "2508.07050",
+  "title": "ReasonRank: Empowering Passage Ranking with Strong Reasoning Ability",
+  "abstract": "Large Language Model (LLM) based listwise ranking has shown superior\nperformance in many passage ranking tasks. With the development of Large\nReasoning Models, many studies have demonstrated that step-by-step reasoning\nduring test-time helps improve listwise ranking performance. However, due to\nthe scarcity of reasoning-intensive training data, existing rerankers perform\npoorly in many complex ranking scenarios and the ranking ability of\nreasoning-intensive rerankers remains largely underdeveloped. In this paper, we\nfirst propose an automated reasoning-intensive training data synthesis\nframework, which sources training queries and passages from diverse domains and\napplies DeepSeek-R1 to generate high-quality training labels. A\nself-consistency data filtering mechanism is designed to ensure the data\nquality. To empower the listwise reranker with strong reasoning ability, we\nfurther propose a two-stage post-training approach, which includes a cold-start\nsupervised fine-tuning (SFT) stage for reasoning pattern learning and a\nreinforcement learning (RL) stage for further ranking ability enhancement.\nDuring the RL stage, based on the nature of listwise ranking, we design a\nmulti-view ranking reward, which is more effective than a ranking metric-based\nreward. Extensive experiments demonstrate that our trained reasoning-intensive\nreranker ReasonRank outperforms existing baselines significantly and\nalso achieves much lower latency than pointwise reranker Rank1. Through\nfurther experiments, our ReasonRank has achieved state-of-the-art (SOTA)\nperformance 40.6 on the BRIGHT\nleaderboard\\footnote{https://brightbenchmark.github.io/.} Our codes are\navailable at https://github.com/8421BCD/ReasonRank.",
+  "hf_url": "https://huggingface.co/papers/2508.07050",
+  "arxiv_url": "https://arxiv.org/abs/2508.07050",
+  "published_at": "2025-08-09T17:26:18.000Z",
+  "upvotes": 117,
+  "github_url": "https://github.com/8421BCD/ReasonRank",
+  "org": null,
+  "tags": [
+    "Large Language Model",
+    "listwise ranking",
+    "Large Reasoning Models",
+    "step-by-step reasoning",
+    "DeepSeek-R1",
+    "self-consistency data filtering",
+    "cold-start supervised fine-tuning",
+    "reinforcement learning",
+    "multi-view ranking reward",
+    "BRIGHT leaderboard"
+  ],
+  "authors": [
+    "Wenhan Liu",
+    "Xinyu Ma",
+    "Weiwei Sun",
+    "Yutao Zhu",
+    "Yuchen Li",
+    "Dawei Yin",
+    "Zhicheng Dou"
+  ]
+}

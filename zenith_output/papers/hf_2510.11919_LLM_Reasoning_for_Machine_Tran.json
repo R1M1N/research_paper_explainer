@@ -1,0 +1,17 @@
+{
+  "id": "2510.11919",
+  "title": "LLM Reasoning for Machine Translation: Synthetic Data Generation over\n  Thinking Tokens",
+  "abstract": "Large reasoning models (LRMs) have led to new possibilities in terms of\nproblem-solving, through the devising of a natural language thought process\nprior to answering a query. While their capabilities are well known across\nmathematics and coding tasks, their impact on the task of machine translation\n(MT) remains underexplored. In this work, we explore the benefits of the\ngeneration of intermediate tokens when performing MT across multiple language\npairs of different levels of resourcedness and multiple setups. We find that\n\"thinking tokens\" do not help LRMs better perform MT. This result generalizes\nto models fine-tuned to reason before translating using distilled chain of\nthought (CoT) inspired by human translators' practices. Specifically,\nfine-tuning a model with synthetic CoT explanations detailing how to translate\nstep-by-step does not outperform standard input-output fine-tuning. However,\nconstructing the intermediate tokens by combining the outputs of modular\ntranslation-specific prompting strategies results in improvements. Our findings\nunderscore that the contribution of intermediate tokens during fine-tuning\nhighly depends on the presence of translation attempts within them. More\nbroadly, our results suggest that using a teacher to refine target translations\nor to expand parallel corpora is more impactful than distilling their CoT\nexplanations into \"thinking\" MT models.",
+  "hf_url": "https://huggingface.co/papers/2510.11919",
+  "arxiv_url": "https://arxiv.org/abs/2510.11919",
+  "published_at": "2025-10-13T20:41:01.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/ArmelRandy/llm-reasoning-mt",
+  "org": "almanach",
+  "tags": [],
+  "authors": [
+    "Armel Zebaze",
+    "Rachel Bawden",
+    "Beno\u00eet Sagot"
+  ]
+}

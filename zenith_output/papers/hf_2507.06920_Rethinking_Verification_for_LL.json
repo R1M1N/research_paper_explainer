@@ -1,0 +1,36 @@
+{
+  "id": "2507.06920",
+  "title": "Rethinking Verification for LLM Code Generation: From Generation to\n  Testing",
+  "abstract": "Large language models (LLMs) have recently achieved notable success in\ncode-generation benchmarks such as HumanEval and LiveCodeBench. However, a\ndetailed examination reveals that these evaluation suites often comprise only a\nlimited number of homogeneous test cases, resulting in subtle faults going\nundetected. This not only artificially inflates measured performance but also\ncompromises accurate reward estimation in reinforcement learning frameworks\nutilizing verifiable rewards (RLVR). To address these critical shortcomings, we\nsystematically investigate the test-case generation (TCG) task by proposing\nmulti-dimensional metrics designed to rigorously quantify test-suite\nthoroughness. Furthermore, we introduce a human-LLM collaborative method\n(SAGA), leveraging human programming expertise with LLM reasoning capability,\naimed at significantly enhancing both the coverage and the quality of generated\ntest cases. In addition, we develop a TCGBench to facilitate the study of the\nTCG task. Experiments show that SAGA achieves a detection rate of 90.62% and a\nverifier accuracy of 32.58% on TCGBench. The Verifier Accuracy (Verifier Acc)\nof the code generation evaluation benchmark synthesized by SAGA is 10.78%\nhigher than that of LiveCodeBench-v6. These results demonstrate the\neffectiveness of our proposed method. We hope this work contributes to building\na scalable foundation for reliable LLM code evaluation, further advancing RLVR\nin code generation, and paving the way for automated adversarial test synthesis\nand adaptive benchmark integration.",
+  "hf_url": "https://huggingface.co/papers/2507.06920",
+  "arxiv_url": "https://arxiv.org/abs/2507.06920",
+  "published_at": "2025-07-09T14:58:47.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/open-compass/saga",
+  "org": null,
+  "tags": [
+    "large language models",
+    "code-generation",
+    "HumanEval",
+    "LiveCodeBench",
+    "test-case generation",
+    "multi-dimensional metrics",
+    "human-LLM collaboration",
+    "SAGA",
+    "TCGBench",
+    "reinforcement learning frameworks",
+    "verifiable rewards",
+    "RLVR",
+    "automated adversarial test synthesis",
+    "adaptive benchmark integration"
+  ],
+  "authors": [
+    "Zihan Ma",
+    "Taolin Zhang",
+    "Maosong Cao",
+    "Wenwei Zhang",
+    "Minnan Luo",
+    "Songyang Zhang",
+    "Kai Chen"
+  ]
+}

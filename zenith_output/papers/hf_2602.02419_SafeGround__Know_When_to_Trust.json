@@ -1,0 +1,25 @@
+{
+  "id": "2602.02419",
+  "title": "SafeGround: Know When to Trust GUI Grounding Models via Uncertainty Calibration",
+  "abstract": "Graphical User Interface (GUI) grounding aims to translate natural language instructions into executable screen coordinates, enabling automated GUI interaction. Nevertheless, incorrect grounding can result in costly, hard-to-reverse actions (e.g., erroneous payment approvals), raising concerns about model reliability. In this paper, we introduce SafeGround, an uncertainty-aware framework for GUI grounding models that enables risk-aware predictions through calibrations before testing. SafeGround leverages a distribution-aware uncertainty quantification method to capture the spatial dispersion of stochastic samples from outputs of any given model. Then, through the calibration process, SafeGround derives a test-time decision threshold with statistically guaranteed false discovery rate (FDR) control. We apply SafeGround on multiple GUI grounding models for the challenging ScreenSpot-Pro benchmark. Experimental results show that our uncertainty measure consistently outperforms existing baselines in distinguishing correct from incorrect predictions, while the calibrated threshold reliably enables rigorous risk control and potentials of substantial system-level accuracy improvements. Across multiple GUI grounding models, SafeGround improves system-level accuracy by up to 5.38% percentage points over Gemini-only inference.",
+  "hf_url": "https://huggingface.co/papers/2602.02419",
+  "arxiv_url": "https://arxiv.org/abs/2602.02419",
+  "published_at": "2026-02-02T18:22:45.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/Cece1031/SAFEGROUND",
+  "org": null,
+  "tags": [
+    "GUI grounding",
+    "uncertainty quantification",
+    "calibration",
+    "false discovery rate",
+    "distribution-aware",
+    "stochastic samples",
+    "test-time decision threshold"
+  ],
+  "authors": [
+    "Qingni Wang",
+    "Yue Fan",
+    "Xin Eric Wang"
+  ]
+}

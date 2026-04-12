@@ -1,0 +1,31 @@
+{
+  "id": "2603.01281",
+  "title": "Spectral Attention Steering for Prompt Highlighting",
+  "abstract": "Attention steering is an important technique for controlling model focus, enabling capabilities such as prompt highlighting, where the model prioritises user-specified text. However, existing attention steering methods require explicit storage of the full attention matrix, making them incompatible with memory-efficient implementations like FlashAttention. We introduce Spectral Editing Key Amplification (SEKA), a training-free steering method that tackles this by directly editing key embeddings before attention computation. SEKA uses spectral decomposition to steer key embeddings towards latent directions that amplify attention scores for certain tokens. We extend this to Adaptive SEKA (AdaSEKA), a query-adaptive variant that uses a training-free routing mechanism to dynamically combine multiple expert subspaces based on the prompt's semantic intent. Our experiments show both methods significantly outperform strong baselines on standard steering benchmarks while adding much lower latency and memory overhead, in compatibility with optimised attention.",
+  "hf_url": "https://huggingface.co/papers/2603.01281",
+  "arxiv_url": "https://arxiv.org/abs/2603.01281",
+  "published_at": "2026-03-01T21:35:09.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/waylonli/SEKA",
+  "org": "UniversityOfEdinburgh",
+  "tags": [
+    "attention steering",
+    "FlashAttention",
+    "spectral decomposition",
+    "key embeddings",
+    "attention scores",
+    "spectral editing key amplification",
+    "adaptive SEKA",
+    "query-adaptive",
+    "expert subspaces",
+    "prompt semantic intent"
+  ],
+  "authors": [
+    "Weixian Waylon Li",
+    "Yuchen Niu",
+    "Yongxin Yang",
+    "Keshuang Li",
+    "Tiejun Ma",
+    "Shay B. Cohen"
+  ]
+}

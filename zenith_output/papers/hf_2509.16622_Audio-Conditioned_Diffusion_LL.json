@@ -1,0 +1,33 @@
+{
+  "id": "2509.16622",
+  "title": "Audio-Conditioned Diffusion LLMs for ASR and Deliberation Processing",
+  "abstract": "Diffusion-based large language models (DLLMs) have recently attracted growing\ninterest as an alternative to autoregressive decoders. In this work, we present\nan empirical study on using the diffusion-based large language model LLaDA for\nautomatic speech recognition (ASR). We first investigate its use as an external\ndeliberation-based processing module for Whisper-LLaMA transcripts. By\nleveraging the bidirectional attention and denoising capabilities of LLaDA, we\nexplore random masking, low-confidence masking, and semi-autoregressive\nstrategies, showing that Whisper-LLaDA substantially reduces WER compared with\nthe baseline. On LibriSpeech, the best cascade system achieves 2.25%/4.94% WER\non test-clean/test-other, representing a 12.3% relative improvement over the\nWhisper-LLaMA baseline on the test-other split. In contrast, a plain-text LLaDA\nwithout acoustic features fails to improve accuracy, highlighting the\nimportance of audio-conditioned embeddings. We further evaluate Whisper-LLaDA\nas a standalone decoder for ASR with diffusion-based and semi-autoregressive\ndecoding. Most experimental configurations achieve faster inference than the\nWhisper-LLaMA baseline, although recognition accuracy is slightly lower. These\nfindings offer an empirical view of diffusion-based LLMs for ASR and point to\npromising directions for improvements.",
+  "hf_url": "https://huggingface.co/papers/2509.16622",
+  "arxiv_url": "https://arxiv.org/abs/2509.16622",
+  "published_at": "2025-09-20T10:48:06.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion-based large language models",
+    "DLLMs",
+    "Whisper-LLaMA",
+    "bidirectional attention",
+    "denoising",
+    "random masking",
+    "low-confidence masking",
+    "semi-autoregressive strategies",
+    "WER",
+    "LibriSpeech",
+    "audio-conditioned embeddings",
+    "diffusion-based decoding"
+  ],
+  "authors": [
+    "Mengqi Wang",
+    "Zhan Liu",
+    "Zengrui Jin",
+    "Guangzhi Sun",
+    "Chao Zhang",
+    "Philip C. Woodland"
+  ]
+}

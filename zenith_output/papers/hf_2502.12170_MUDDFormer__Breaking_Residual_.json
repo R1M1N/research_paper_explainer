@@ -1,0 +1,35 @@
+{
+  "id": "2502.12170",
+  "title": "MUDDFormer: Breaking Residual Bottlenecks in Transformers via Multiway\n  Dynamic Dense Connections",
+  "abstract": "We propose MUltiway Dynamic Dense (MUDD) connections, a simple yet effective\nmethod to address the limitations of residual connections and enhance\ncross-layer information flow in Transformers. Unlike existing dense connection\napproaches with static and shared connection weights, MUDD generates connection\nweights dynamically depending on hidden states at each sequence position and\nfor each decoupled input stream (the query, key, value or residual) of a\nTransformer block. MUDD connections can be seamlessly integrated into any\nTransformer architecture to create MUDDFormer. Extensive experiments show that\nMUDDFormer significantly outperforms Transformers across various model\narchitectures and scales in language modeling, achieving the performance of\nTransformers trained with 1.8X-2.4X compute. Notably, MUDDPythia-2.8B matches\nPythia-6.9B in pretraining ppl and downstream tasks and even rivals Pythia-12B\nin five-shot settings, while adding only 0.23% parameters and 0.4% computation.\nCode in JAX and PyTorch and pre-trained models are available at\nhttps://github.com/Caiyun-AI/MUDDFormer .",
+  "hf_url": "https://huggingface.co/papers/2502.12170",
+  "arxiv_url": "https://arxiv.org/abs/2502.12170",
+  "published_at": "2025-02-13T10:26:27.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/Caiyun-AI/MUDDFormer",
+  "org": null,
+  "tags": [
+    "MUltiway Dynamic Dense",
+    "MUDD",
+    "residual connections",
+    "dense connection",
+    "hidden states",
+    "sequence position",
+    "decoupled input stream",
+    "Transformer block",
+    "MUDDFormer",
+    "language modeling",
+    "pretraining ppl",
+    "downstream tasks",
+    "five-shot settings",
+    "JAX",
+    "PyTorch",
+    "pre-trained models"
+  ],
+  "authors": [
+    "Da Xiao",
+    "Qingye Meng",
+    "Shengping Li",
+    "Xingyuan Yuan"
+  ]
+}

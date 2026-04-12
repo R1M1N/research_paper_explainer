@@ -1,0 +1,26 @@
+{
+  "id": "2505.14677",
+  "title": "Visionary-R1: Mitigating Shortcuts in Visual Reasoning with\n  Reinforcement Learning",
+  "abstract": "Learning general-purpose reasoning capabilities has long been a challenging\nproblem in AI. Recent research in large language models (LLMs), such as\nDeepSeek-R1, has shown that reinforcement learning techniques like GRPO can\nenable pre-trained LLMs to develop reasoning capabilities using simple\nquestion-answer pairs. In this paper, we aim to train visual language models\n(VLMs) to perform reasoning on image data through reinforcement learning and\nvisual question-answer pairs, without any explicit chain-of-thought (CoT)\nsupervision. Our findings indicate that simply applying reinforcement learning\nto a VLM -- by prompting the model to produce a reasoning chain before\nproviding an answer -- can lead the model to develop shortcuts from easy\nquestions, thereby reducing its ability to generalize across unseen data\ndistributions. We argue that the key to mitigating shortcut learning is to\nencourage the model to interpret images prior to reasoning. Therefore, we train\nthe model to adhere to a caption-reason-answer output format: initially\ngenerating a detailed caption for an image, followed by constructing an\nextensive reasoning chain. When trained on 273K CoT-free visual question-answer\npairs and using only reinforcement learning, our model, named Visionary-R1,\noutperforms strong multimodal models, such as GPT-4o, Claude3.5-Sonnet, and\nGemini-1.5-Pro, on multiple visual reasoning benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2505.14677",
+  "arxiv_url": "https://arxiv.org/abs/2505.14677",
+  "published_at": "2025-05-20T17:58:35.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/maifoundations/Visionary-R1",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "visual language models",
+    "visual question-answer pairs",
+    "chain-of-thought",
+    "caption-reason-answer",
+    "visual reasoning benchmarks"
+  ],
+  "authors": [
+    "Jiaer Xia",
+    "Yuhang Zang",
+    "Peng Gao",
+    "Yixuan Li",
+    "Kaiyang Zhou"
+  ]
+}

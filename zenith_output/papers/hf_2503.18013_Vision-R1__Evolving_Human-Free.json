@@ -1,0 +1,36 @@
+{
+  "id": "2503.18013",
+  "title": "Vision-R1: Evolving Human-Free Alignment in Large Vision-Language Models\n  via Vision-Guided Reinforcement Learning",
+  "abstract": "Large Vision-Language Models (LVLMs) typically follow a two-stage training\nparadigm-pretraining and supervised fine-tuning. Recently, preference\noptimization, derived from the language domain, has emerged as an effective\npost-training reinforcement strategy to enhance capabilities of LVLMs. However,\nconstructing high-quality human-annotated preference data and developing robust\nreward models to mimic these preferences are both costly and challenging.\nMotivated by this observation, we propose Vision-R1, a novel vision-guided\nR1-like reinforcement learning algorithm for LVLMs that rewards models with\ndefinitive vision feedback. It only leverages curated instruction data,\neliminating the need for specialized reward models and handcrafted preference\ndatasets. We incorporate a criterion-driven reward function that further\nintegrates multi-dimensional feedback to evaluate model completions\ncomprehensively based on the vision task logic. Furthermore, we introduce a\nprogressive rule refinement strategy that dynamically adjusts the reward\ncriteria during training, enabling continuous model improvement and mitigating\nreward hacking. Extensive experiments on both in-distribution and\nout-of-distribution benchmarks demonstrate that fine-tuning the 7B LVLMs with\nVision-R1 achieves consistent performance gains, with even up to 50%\nimprovement and surpassing the state-of-the-art 10x size model.",
+  "hf_url": "https://huggingface.co/papers/2503.18013",
+  "arxiv_url": "https://arxiv.org/abs/2503.18013",
+  "published_at": "2025-03-23T10:21:14.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/jefferyzhan/griffon",
+  "org": null,
+  "tags": [
+    "Large Vision-Language Models",
+    "LVLMs",
+    "preference optimization",
+    "reinforcement learning",
+    "reward models",
+    "human-annotated preference data",
+    "vision-guided",
+    "criterion-driven reward function",
+    "multi-dimensional feedback",
+    "progressive rule refinement",
+    "reward hacking",
+    "in-distribution benchmarks",
+    "out-of-distribution benchmarks",
+    "fine-tuning"
+  ],
+  "authors": [
+    "Yufei Zhan",
+    "Yousong Zhu",
+    "Shurong Zheng",
+    "Hongyin Zhao",
+    "Fan Yang",
+    "Ming Tang",
+    "Jinqiao Wang"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2510.22975",
+  "title": "VoMP: Predicting Volumetric Mechanical Property Fields",
+  "abstract": "Physical simulation relies on spatially-varying mechanical properties, often\nlaboriously hand-crafted. VoMP is a feed-forward method trained to predict\nYoung's modulus (E), Poisson's ratio (nu), and density (rho) throughout\nthe volume of 3D objects, in any representation that can be rendered and\nvoxelized. VoMP aggregates per-voxel multi-view features and passes them to our\ntrained Geometry Transformer to predict per-voxel material latent codes. These\nlatents reside on a manifold of physically plausible materials, which we learn\nfrom a real-world dataset, guaranteeing the validity of decoded per-voxel\nmaterials. To obtain object-level training data, we propose an annotation\npipeline combining knowledge from segmented 3D datasets, material databases,\nand a vision-language model, along with a new benchmark. Experiments show that\nVoMP estimates accurate volumetric properties, far outperforming prior art in\naccuracy and speed.",
+  "hf_url": "https://huggingface.co/papers/2510.22975",
+  "arxiv_url": "https://arxiv.org/abs/2510.22975",
+  "published_at": "2025-10-27T03:56:25.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": "nvidia",
+  "tags": [
+    "feed-forward method",
+    "Young's modulus",
+    "Poisson's ratio",
+    "density",
+    "3D objects",
+    "voxelization",
+    "per-voxel multi-view features",
+    "Geometry Transformer",
+    "material latent codes",
+    "manifold of physically plausible materials",
+    "annotation pipeline",
+    "segmented 3D datasets",
+    "material databases",
+    "vision-language model",
+    "benchmark"
+  ],
+  "authors": [
+    "Rishit Dagli",
+    "Donglai Xiang",
+    "Vismay Modi",
+    "Charles Loop",
+    "Clement Fuji Tsang",
+    "Anka He Chen",
+    "Anita Hu",
+    "Gavriel State",
+    "David I. W. Levin",
+    "Maria Shugrina"
+  ]
+}

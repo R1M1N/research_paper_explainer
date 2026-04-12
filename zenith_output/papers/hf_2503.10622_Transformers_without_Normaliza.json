@@ -1,0 +1,33 @@
+{
+  "id": "2503.10622",
+  "title": "Transformers without Normalization",
+  "abstract": "Normalization layers are ubiquitous in modern neural networks and have long\nbeen considered essential. This work demonstrates that Transformers without\nnormalization can achieve the same or better performance using a remarkably\nsimple technique. We introduce Dynamic Tanh (DyT), an element-wise operation\nDyT(x) = tanh(alpha x), as a drop-in replacement for normalization\nlayers in Transformers. DyT is inspired by the observation that layer\nnormalization in Transformers often produces tanh-like, S-shaped input-output\nmappings. By incorporating DyT, Transformers without normalization can match or\nexceed the performance of their normalized counterparts, mostly without\nhyperparameter tuning. We validate the effectiveness of Transformers with DyT\nacross diverse settings, ranging from recognition to generation, supervised to\nself-supervised learning, and computer vision to language models. These\nfindings challenge the conventional understanding that normalization layers are\nindispensable in modern neural networks, and offer new insights into their role\nin deep networks.",
+  "hf_url": "https://huggingface.co/papers/2503.10622",
+  "arxiv_url": "https://arxiv.org/abs/2503.10622",
+  "published_at": "2025-03-13T17:59:06.000Z",
+  "upvotes": 170,
+  "github_url": "https://github.com/jiachenzhu/DyT",
+  "org": null,
+  "tags": [
+    "Normalization layers",
+    "Dynamic Tanh",
+    "DyT",
+    "layer normalization",
+    "Transformers",
+    "input-output mappings",
+    "hyperparameter tuning",
+    "recognition",
+    "generation",
+    "supervised learning",
+    "self-supervised learning",
+    "computer vision",
+    "language models"
+  ],
+  "authors": [
+    "Jiachen Zhu",
+    "Xinlei Chen",
+    "Kaiming He",
+    "Yann LeCun",
+    "Zhuang Liu"
+  ]
+}

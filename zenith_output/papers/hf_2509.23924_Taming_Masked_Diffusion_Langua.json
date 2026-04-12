@@ -1,0 +1,34 @@
+{
+  "id": "2509.23924",
+  "title": "Taming Masked Diffusion Language Models via Consistency Trajectory\n  Reinforcement Learning with Fewer Decoding Step",
+  "abstract": "Masked diffusion language models (MDLMs) have recently emerged as a promising\nalternative to autoregressive (AR) language models, offering properties such as\nparallel decoding, flexible generation orders, and the potential for fewer\ninference steps. Despite these advantages, decoding strategies and\nreinforcement learning (RL) algorithms tailored for MDLMs remain underexplored.\nA naive approach is to directly transfer techniques well-established for AR\nmodels to MDLMs. However, this raises an immediate question: Is such a naive\ntransfer truly optimal? For example, 1) Block-wise and semi-AR decoding\nstrategies are not employed during the training of MDLMs, so why do they\noutperform full diffusion-style decoding during inference? 2) Applying RL\nalgorithms designed for AR models directly to MDLMs exhibits a\ntraining-inference inconsistency, since MDLM decoding are non-causal\n(parallel). This results in inconsistencies between the rollout trajectory and\nthe optimization trajectory. To address these challenges, we propose EOS Early\nRejection (EOSER) and Ascending Step-Size (ASS) decoding scheduler, which\nunlock the potential of MDLMs to perform full diffusion-style decoding,\nachieving competitive performance with fewer decoding steps. Additionally, we\nintroduce Consistency Trajectory Group Relative Policy Optimization (CJ-GRPO)\nfor taming MDLMs, which emphasizes the consistency between rollout trajectory\nand optimization trajectory, and reduces the optimization errors caused by\nskip-step optimization. We conduct extensive experiments on reasoning tasks,\nsuch as mathematical and planning benchmarks, using LLaDA-8B-Instruct. The\nresults demonstrate that the proposed EOSER and ASS mechanisms, together with\nCJ-GRPO, hold significant promise for effectively and efficiently taming MDLMs.\nCode: https://github.com/yjyddq/EOSER-ASS-RL.",
+  "hf_url": "https://huggingface.co/papers/2509.23924",
+  "arxiv_url": "https://arxiv.org/abs/2509.23924",
+  "published_at": "2025-09-28T15:01:15.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/yjyddq/EOSER-ASS-RL",
+  "org": "Fudan-University",
+  "tags": [
+    "Masked diffusion language models",
+    "autoregressive models",
+    "parallel decoding",
+    "flexible generation orders",
+    "block-wise decoding",
+    "semi-AR decoding",
+    "full diffusion-style decoding",
+    "reinforcement learning",
+    "non-causal decoding",
+    "rollout trajectory",
+    "optimization trajectory",
+    "EOS Early Rejection",
+    "Ascending Step-Size",
+    "Consistency Trajectory Group Relative Policy Optimization",
+    "LLaDA-8B-Instruct"
+  ],
+  "authors": [
+    "Jingyi Yang",
+    "Guanxu Chen",
+    "Xuhao Hu",
+    "Jing Shao"
+  ]
+}

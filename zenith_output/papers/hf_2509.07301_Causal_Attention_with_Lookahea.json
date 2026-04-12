@@ -1,0 +1,26 @@
+{
+  "id": "2509.07301",
+  "title": "Causal Attention with Lookahead Keys",
+  "abstract": "In standard causal attention, each token's query, key, and value (QKV) are\nstatic and encode only preceding context. We introduce CAuSal aTtention with\nLookahead kEys (CASTLE), an attention mechanism that continually updates each\ntoken's keys as the context unfolds. We term these updated keys lookahead keys\nbecause they belong to earlier positions yet integrate information from tokens\nthat appear later relative to those positions, while strictly preserving the\nautoregressive property. Although the mechanism appears sequential, we derive a\nmathematical equivalence that avoids explicitly materializing lookahead keys at\neach position and enables efficient parallel training. On language modeling\nbenchmarks, CASTLE consistently outperforms standard causal attention across\nmodel scales, reducing validation perplexity and improving performance on a\nrange of downstream tasks.",
+  "hf_url": "https://huggingface.co/papers/2509.07301",
+  "arxiv_url": "https://arxiv.org/abs/2509.07301",
+  "published_at": "2025-09-09T00:15:23.000Z",
+  "upvotes": 21,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "causal attention",
+    "QKV",
+    "lookahead keys",
+    "autoregressive property",
+    "parallel training",
+    "validation perplexity",
+    "downstream tasks"
+  ],
+  "authors": [
+    "Zhuoqing Song",
+    "Peng Sun",
+    "Huizhuo Yuan",
+    "Quanquan Gu"
+  ]
+}

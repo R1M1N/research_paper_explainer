@@ -1,0 +1,26 @@
+{
+  "id": "2510.17388",
+  "title": "The Atomic Instruction Gap: Instruction-Tuned LLMs Struggle with Simple,\n  Self-Contained Directives",
+  "abstract": "Instruction-tuned large language models (IT-LLMs) exhibit strong zero-shot\nreasoning, yet their ability to execute simple, self-contained instructions\nremains underexplored, despite this being foundational to complex\ninstruction-following. We evaluate 20 IT-LLMs on modified MMLU and MMLU-Pro\nbenchmarks, by systematically varying the format of option labels (alphabetic,\nnumeric, Roman) while keeping their meaning identical under four paradigms,\nnamely: (1) With explicit instructions, label changes cause large performance\nshifts (e.g., -30.45\\% for Roman vs. numeric), revealing instruction-format\nbias. (2) Without instructions, performance drops further (up to -10.84\\%) and\nlabel sensitivity intensifies, underscoring the role of explicit guidance. (3)\nWhen option contents are removed, models fail random-choice baselines except\nwith numeric labels, suggesting weak adherence to atomic directives. (4)\nThree-shot exemplars yield no significant gains in robustness or fidelity, and\ngeneration analyses show persistent label errors, especially for non-numeric\nformats. Across model sizes, larger LLMs achieve higher accuracy but remain\ninconsistent in instruction adherence. These results expose the insufficiencies\nof current instruction-tuning paradigms and highlight the need for evaluation\nmethods and training strategies that explicitly target atomic\ninstruction-following.",
+  "hf_url": "https://huggingface.co/papers/2510.17388",
+  "arxiv_url": "https://arxiv.org/abs/2510.17388",
+  "published_at": "2025-10-20T10:26:26.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "instruction-tuned large language models",
+    "zero-shot reasoning",
+    "MMLU",
+    "MMLU-Pro",
+    "option labels",
+    "instruction-format bias",
+    "explicit instructions",
+    "three-shot exemplars",
+    "atomic instruction-following"
+  ],
+  "authors": [
+    "Henry Lim",
+    "Kwan Hui Lim"
+  ]
+}

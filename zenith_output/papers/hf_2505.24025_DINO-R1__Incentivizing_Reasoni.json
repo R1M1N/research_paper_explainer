@@ -1,0 +1,37 @@
+{
+  "id": "2505.24025",
+  "title": "DINO-R1: Incentivizing Reasoning Capability in Vision Foundation Models",
+  "abstract": "The recent explosive interest in the reasoning capabilities of large language\nmodels, such as DeepSeek-R1, has demonstrated remarkable success through\nreinforcement learning-based fine-tuning frameworks, exemplified by methods\nlike Group Relative Policy Optimization (GRPO). However, such reasoning\nabilities remain underexplored and notably absent in vision foundation models,\nincluding representation models like the DINO series. In this work, we propose\nDINO-R1, the first such attempt to incentivize visual in-context\nreasoning capabilities of vision foundation models using reinforcement\nlearning. Specifically, DINO-R1 introduces Group Relative Query\nOptimization (GRQO), a novel reinforcement-style training strategy explicitly\ndesigned for query-based representation models, which computes query-level\nrewards based on group-normalized alignment quality. We also apply\nKL-regularization to stabilize the objectness distribution to reduce the\ntraining instability. This joint optimization enables dense and expressive\nsupervision across queries while mitigating overfitting and distributional\ndrift. Building upon Grounding-DINO, we train a series of DINO-R1 family models\nthat integrate a visual prompt encoder and a visual-guided query selection\nmechanism. Extensive experiments on COCO, LVIS, and ODinW demonstrate that\nDINO-R1 significantly outperforms supervised fine-tuning baselines, achieving\nstrong generalization in both open-vocabulary and closed-set visual prompting\nscenarios.",
+  "hf_url": "https://huggingface.co/papers/2505.24025",
+  "arxiv_url": "https://arxiv.org/abs/2505.24025",
+  "published_at": "2025-05-29T21:58:06.000Z",
+  "upvotes": 27,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "DeepSeek-R1",
+    "reinforcement learning-based fine-tuning",
+    "Group Relative Policy Optimization (GRPO)",
+    "visual in-context reasoning",
+    "vision foundation models",
+    "DINO series",
+    "DINO-R1",
+    "Group Relative Query Optimization (GRQO)",
+    "KL-regularization",
+    "objectness distribution",
+    "Grounding-DINO",
+    "visual prompt encoder",
+    "visual-guided query selection mechanism",
+    "COCO",
+    "LVIS",
+    "ODinW",
+    "open-vocabulary",
+    "closed-set visual prompting"
+  ],
+  "authors": [
+    "Chenbin Pan",
+    "Wenbin He",
+    "Zhengzhong Tu",
+    "Liu Ren"
+  ]
+}

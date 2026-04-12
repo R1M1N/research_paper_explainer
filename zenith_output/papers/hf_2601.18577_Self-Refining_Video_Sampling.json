@@ -1,0 +1,28 @@
+{
+  "id": "2601.18577",
+  "title": "Self-Refining Video Sampling",
+  "abstract": "Modern video generators still struggle with complex physical dynamics, often falling short of physical realism. Existing approaches address this using external verifiers or additional training on augmented data, which is computationally expensive and still limited in capturing fine-grained motion. In this work, we present self-refining video sampling, a simple method that uses a pre-trained video generator trained on large-scale datasets as its own self-refiner. By interpreting the generator as a denoising autoencoder, we enable iterative inner-loop refinement at inference time without any external verifier or additional training. We further introduce an uncertainty-aware refinement strategy that selectively refines regions based on self-consistency, which prevents artifacts caused by over-refinement. Experiments on state-of-the-art video generators demonstrate significant improvements in motion coherence and physics alignment, achieving over 70\\% human preference compared to the default sampler and guidance-based sampler.",
+  "hf_url": "https://huggingface.co/papers/2601.18577",
+  "arxiv_url": "https://arxiv.org/abs/2601.18577",
+  "published_at": "2026-01-26T15:22:27.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/agwmon/self-refine-video",
+  "org": null,
+  "tags": [
+    "video generators",
+    "denoising autoencoder",
+    "iterative inner-loop refinement",
+    "self-refining video sampling",
+    "uncertainty-aware refinement",
+    "motion coherence",
+    "physics alignment"
+  ],
+  "authors": [
+    "Sangwon Jang",
+    "Taekyung Ki",
+    "Jaehyeong Jo",
+    "Saining Xie",
+    "Jaehong Yoon",
+    "Sung Ju Hwang"
+  ]
+}

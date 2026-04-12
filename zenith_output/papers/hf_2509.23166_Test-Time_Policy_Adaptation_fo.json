@@ -1,0 +1,30 @@
+{
+  "id": "2509.23166",
+  "title": "Test-Time Policy Adaptation for Enhanced Multi-Turn Interactions with\n  LLMs",
+  "abstract": "Large Language Models (LLMs) employ multi-turn interaction as a fundamental\nparadigm for completing complex tasks. However, their performance often\ndegrades in extended interactions, as they are typically trained on static,\nsingle-turn data, which hinders their ability to adapt to real-time user\nfeedback. To address this limitation, we first propose a new paradigm:\nTest-Time Policy Adaptation for Multi-Turn Interactions (T2PAM), which utilizes\nuser feedback from the ongoing interaction as a reward signal to estimate a\nlatent optimal policy aligned with user preferences, then updates a small\nsubset of parameters to steer the model toward this policy, ultimately enabling\nefficient in-conversation self-correction. We then introduce Optimum-Referenced\nOne-Step Adaptation (ROSA), a lightweight algorithm that operationalizes T2PAM.\nROSA guides the model parameters toward a theoretical optimal policy in a\nsingle, efficient update step, avoiding costly iterative gradient-based\noptimization and minimizing computational overhead. We provide a rigorous\ntheoretical analysis guaranteeing that the policy of ROSA converges to the\npreference of user as the number of interactions increases. Extensive\nexperiments on challenging benchmark demonstrate that ROSA achieves significant\nimprovements in both task effectiveness and efficiency.",
+  "hf_url": "https://huggingface.co/papers/2509.23166",
+  "arxiv_url": "https://arxiv.org/abs/2509.23166",
+  "published_at": "2025-09-27T07:46:15.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/kithib/ROSA",
+  "org": null,
+  "tags": [
+    "multi-turn interaction",
+    "Test-Time Policy Adaptation",
+    "T2PAM",
+    "latent optimal policy",
+    "parameter adaptation",
+    "Optimum-Referenced One-Step Adaptation",
+    "ROSA",
+    "theoretical optimal policy",
+    "gradient-based optimization",
+    "computational overhead"
+  ],
+  "authors": [
+    "Chenxing Wei",
+    "Hong Wang",
+    "Ying He",
+    "Fei Yu",
+    "Yao Shu"
+  ]
+}

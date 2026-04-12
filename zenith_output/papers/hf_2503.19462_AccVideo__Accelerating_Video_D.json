@@ -1,0 +1,31 @@
+{
+  "id": "2503.19462",
+  "title": "AccVideo: Accelerating Video Diffusion Model with Synthetic Dataset",
+  "abstract": "Diffusion models have achieved remarkable progress in the field of video\ngeneration. However, their iterative denoising nature requires a large number\nof inference steps to generate a video, which is slow and computationally\nexpensive. In this paper, we begin with a detailed analysis of the challenges\npresent in existing diffusion distillation methods and propose a novel\nefficient method, namely AccVideo, to reduce the inference steps for\naccelerating video diffusion models with synthetic dataset. We leverage the\npretrained video diffusion model to generate multiple valid denoising\ntrajectories as our synthetic dataset, which eliminates the use of useless data\npoints during distillation. Based on the synthetic dataset, we design a\ntrajectory-based few-step guidance that utilizes key data points from the\ndenoising trajectories to learn the noise-to-video mapping, enabling video\ngeneration in fewer steps. Furthermore, since the synthetic dataset captures\nthe data distribution at each diffusion timestep, we introduce an adversarial\ntraining strategy to align the output distribution of the student model with\nthat of our synthetic dataset, thereby enhancing the video quality. Extensive\nexperiments demonstrate that our model achieves 8.5x improvements in generation\nspeed compared to the teacher model while maintaining comparable performance.\nCompared to previous accelerating methods, our approach is capable of\ngenerating videos with higher quality and resolution, i.e., 5-seconds,\n720x1280, 24fps.",
+  "hf_url": "https://huggingface.co/papers/2503.19462",
+  "arxiv_url": "https://arxiv.org/abs/2503.19462",
+  "published_at": "2025-03-25T08:52:07.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/aejion/AccVideo",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "denoising",
+    "inference steps",
+    "diffusion distillation",
+    "synthetic dataset",
+    "pretrained video diffusion model",
+    "denoising trajectories",
+    "noise-to-video mapping",
+    "adversarial training",
+    "output distribution"
+  ],
+  "authors": [
+    "Haiyu Zhang",
+    "Xinyuan Chen",
+    "Yaohui Wang",
+    "Xihui Liu",
+    "Yunhong Wang",
+    "Yu Qiao"
+  ]
+}

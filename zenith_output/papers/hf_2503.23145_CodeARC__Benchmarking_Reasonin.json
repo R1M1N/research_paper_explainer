@@ -1,0 +1,40 @@
+{
+  "id": "2503.23145",
+  "title": "CodeARC: Benchmarking Reasoning Capabilities of LLM Agents for Inductive\n  Program Synthesis",
+  "abstract": "Inductive program synthesis, or programming by example, requires synthesizing\nfunctions from input-output examples that generalize to unseen inputs. While\nlarge language model agents have shown promise in programming tasks guided by\nnatural language, their ability to perform inductive program synthesis is\nunderexplored. Existing evaluation protocols rely on static sets of examples\nand held-out tests, offering no feedback when synthesized functions are\nincorrect and failing to reflect real-world scenarios such as reverse\nengineering. We propose CodeARC, the Code Abstraction and Reasoning Challenge,\na new evaluation framework where agents interact with a hidden target function\nby querying it with new inputs, synthesizing candidate functions, and\niteratively refining their solutions using a differential testing oracle. This\ninteractive setting encourages agents to perform function calls and\nself-correction based on feedback. We construct the first large-scale benchmark\nfor general-purpose inductive program synthesis, featuring 1114 functions.\nAmong 18 models evaluated, o3-mini performs best with a success rate of 52.7%,\nhighlighting the difficulty of this task. Fine-tuning LLaMA-3.1-8B-Instruct on\ncurated synthesis traces yields up to a 31% relative performance gain. CodeARC\nprovides a more realistic and challenging testbed for evaluating LLM-based\nprogram synthesis and inductive reasoning.",
+  "hf_url": "https://huggingface.co/papers/2503.23145",
+  "arxiv_url": "https://arxiv.org/abs/2503.23145",
+  "published_at": "2025-03-29T16:50:39.000Z",
+  "upvotes": 35,
+  "github_url": "https://github.com/Anjiang-Wei/CodeARC",
+  "org": null,
+  "tags": [
+    "inductive program synthesis",
+    "programming by example",
+    "large language model agents",
+    "natural language",
+    "evaluation framework",
+    "CodeARC",
+    "Code Abstraction and Reasoning Challenge",
+    "hidden target function",
+    "differential testing oracle",
+    "function calls",
+    "self-correction",
+    "large-scale benchmark",
+    "model evaluation",
+    "fine-tuning",
+    "LLaMA-3.1-8B-Instruct",
+    "inductive reasoning"
+  ],
+  "authors": [
+    "Anjiang Wei",
+    "Tarun Suresh",
+    "Jiannan Cao",
+    "Naveen Kannan",
+    "Yuheng Wu",
+    "Kai Yan",
+    "Thiago S. F. X. Teixeira",
+    "Ke Wang",
+    "Alex Aiken"
+  ]
+}

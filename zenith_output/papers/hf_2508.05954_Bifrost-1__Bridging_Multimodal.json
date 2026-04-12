@@ -1,0 +1,30 @@
+{
+  "id": "2508.05954",
+  "title": "Bifrost-1: Bridging Multimodal LLMs and Diffusion Models with\n  Patch-level CLIP Latents",
+  "abstract": "There is growing interest in integrating high-fidelity visual synthesis\ncapabilities into large language models (LLMs) without compromising their\nstrong reasoning capabilities. Existing methods that directly train LLMs or\nbridge LLMs and diffusion models usually suffer from costly training since the\nbackbone LLMs have not seen image representations during pretraining. We\npresent Bifrost-1, a unified framework that bridges pretrained multimodal LLMs\n(MLLMs) and diffusion models using patch-level CLIP image embeddings as latent\nvariables, which are natively aligned with the MLLM's CLIP visual encoder.\nThese patch-level image embeddings are integrated into the diffusion model with\na lightweight adaptation of its ControlNet. To retain the original multimodal\nreasoning capabilities of MLLMs, we equip the MLLM with a visual generation\nbranch initialized from the original MLLM parameters when predicting the\npatch-level image embeddings. By seamlessly integrating pretrained MLLMs and\ndiffusion models with patch-level CLIP latents, our framework enables\nhigh-fidelity controllable image generation with significant training\nefficiency. Our experiments demonstrate that Bifrost-1 achieves comparable or\nbetter performance than previous methods in terms of visual fidelity and\nmultimodal understanding, with substantially lower compute during training. We\nalso provide comprehensive ablation studies showing the effectiveness of our\ndesign choices.",
+  "hf_url": "https://huggingface.co/papers/2508.05954",
+  "arxiv_url": "https://arxiv.org/abs/2508.05954",
+  "published_at": "2025-08-08T02:38:47.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/HL-hanlin/Bifrost-1",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "diffusion models",
+    "patch-level CLIP image embeddings",
+    "latent variables",
+    "CLIP visual encoder",
+    "ControlNet",
+    "visual generation branch",
+    "multimodal reasoning",
+    "visual fidelity",
+    "multimodal understanding"
+  ],
+  "authors": [
+    "Han Lin",
+    "Jaemin Cho",
+    "Amir Zadeh",
+    "Chuan Li",
+    "Mohit Bansal"
+  ]
+}

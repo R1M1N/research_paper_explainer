@@ -1,0 +1,34 @@
+{
+  "id": "2510.18245",
+  "title": "Scaling Laws Meet Model Architecture: Toward Inference-Efficient LLMs",
+  "abstract": "Scaling the number of parameters and the size of training data has proven to\nbe an effective strategy for improving large language model (LLM) performance.\nYet, as these models grow increasingly powerful and widely deployed, the cost\nof inference has become a pressing concern. Despite its importance, the\ntrade-off between model accuracy and inference efficiency remains\nunderexplored. In this work, we examine how key architectural factors, hidden\nsize, the allocation of parameters between MLP and attention (mlp-to-attention\nratio), and grouped-query attention (GQA), influence both inference cost and\naccuracy. We introduce a conditional scaling law that augments the Chinchilla\nframework with architectural information, along with a search framework for\nidentifying architectures that are simultaneously inference-efficient and\naccurate. To validate our approach, we train more than 200 models spanning 80M\nto 3B parameters and 8B to 100B training tokens, and fit the proposed\nconditional scaling law. Our results show that the conditional scaling law\nreliably predicts optimal architectural choices and that the resulting models\noutperform existing open-source baselines. Under the same training budget,\noptimized architectures achieve up to 2.1% higher accuracy and 42% greater\ninference throughput compared to LLaMA-3.2.",
+  "hf_url": "https://huggingface.co/papers/2510.18245",
+  "arxiv_url": "https://arxiv.org/abs/2510.18245",
+  "published_at": "2025-10-21T03:08:48.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": "amazon",
+  "tags": [
+    "large language model",
+    "LLM",
+    "inference cost",
+    "hidden size",
+    "MLP",
+    "attention",
+    "mlp-to-attention ratio",
+    "grouped-query attention",
+    "GQA",
+    "Chinchilla framework",
+    "conditional scaling law",
+    "inference-efficient",
+    "accuracy",
+    "training budget",
+    "LLaMA-3.2"
+  ],
+  "authors": [
+    "Song Bian",
+    "Tao Yu",
+    "Shivaram Venkataraman",
+    "Youngsuk Park"
+  ]
+}

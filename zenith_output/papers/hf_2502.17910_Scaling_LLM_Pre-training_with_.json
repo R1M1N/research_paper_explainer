@@ -1,0 +1,21 @@
+{
+  "id": "2502.17910",
+  "title": "Scaling LLM Pre-training with Vocabulary Curriculum",
+  "abstract": "Modern language models rely on static vocabularies, fixed before pretraining,\nin contrast to the adaptive vocabulary acquisition observed in human language\nlearning. To bridge this gap, we introduce vocabulary curriculum learning, an\napproach that improves pretraining efficiency with log-linear scaling gains\nrelative to vocabulary size. Our method alternates between entropy-guided\nvocabulary expansion and model optimization, enabling models to learn\ntransferable representations across diverse tokenization granularities. This\napproach naturally gives rise to an optimal computation allocation pattern:\nlonger tokens capture predictable content, while shorter tokens focus on more\ncomplex, harder-to-predict contexts. Experiments on small-scale GPT models\ndemonstrate improved scaling efficiency, reinforcing the effectiveness of\ndynamic tokenization. We release our code to support further research and plan\nto extend our experiments to larger models and diverse domains.",
+  "hf_url": "https://huggingface.co/papers/2502.17910",
+  "arxiv_url": "https://arxiv.org/abs/2502.17910",
+  "published_at": "2025-02-25T07:18:29.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/fangyuan-ksgk/VocabularyCurriculum",
+  "org": null,
+  "tags": [
+    "vocabulary curriculum learning",
+    "entropy-guided vocabulary expansion",
+    "model optimization",
+    "transferable representations",
+    "tokenization granularities"
+  ],
+  "authors": [
+    "Fangyuan Yu"
+  ]
+}

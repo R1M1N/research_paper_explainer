@@ -1,0 +1,32 @@
+{
+  "id": "2510.09259",
+  "title": "Detecting Data Contamination from Reinforcement Learning Post-training\n  for Large Language Models",
+  "abstract": "Data contamination poses a significant threat to the reliable evaluation of\nLarge Language Models (LLMs). This issue arises when benchmark samples may\ninadvertently appear in training sets, compromising the validity of reported\nperformance. While detection methods have been developed for the pre-training\nand Supervised Fine-Tuning stages, a critical research gap exists for the\nincreasingly significant phase of Reinforcement Learning (RL) post-training. As\nRL post-training becomes pivotal for advancing LLM reasoning, the absence of\nspecialized contamination detection methods in this paradigm presents a\ncritical vulnerability. To address this, we conduct the first systematic study\nof data detection within RL post-training scenario and propose Self-Critique.\nOur method is motivated by a key observation: after RL phase, the output\nentropy distribution of LLMs tends to collapse into highly specific and sparse\nmodes. Self-Critique probes for the underlying policy collapse, i.e., the\nmodel's convergence to a narrow reasoning path, which causes this entropy\nreduction. To facilitate this research, we also introduce RL-MIA, a benchmark\nconstructed to simulate this specific contamination scenario. Extensive\nexperiments show that Self-Critique significantly outperforms baseline methods\nacross multiple models and contamination tasks, achieving an AUC improvement of\nup to 30%. Whereas existing methods are close to a random guess for RL-phase\ncontamination, our method makes detection possible.",
+  "hf_url": "https://huggingface.co/papers/2510.09259",
+  "arxiv_url": "https://arxiv.org/abs/2510.09259",
+  "published_at": "2025-10-10T10:58:50.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/yongding-tao/RL-Data-Contamination",
+  "org": "PekingU",
+  "tags": [
+    "Large Language Models",
+    "Reinforcement Learning",
+    "data contamination",
+    "pre-training",
+    "Supervised Fine-Tuning",
+    "Self-Critique",
+    "output entropy distribution",
+    "policy collapse",
+    "RL-MIA",
+    "AUC"
+  ],
+  "authors": [
+    "Yongding Tao",
+    "Tian Wang",
+    "Yihong Dong",
+    "Huanyu Liu",
+    "Kechi Zhang",
+    "Xiaolong Hu",
+    "Ge Li"
+  ]
+}

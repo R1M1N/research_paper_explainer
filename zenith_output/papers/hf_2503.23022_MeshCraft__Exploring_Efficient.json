@@ -1,0 +1,31 @@
+{
+  "id": "2503.23022",
+  "title": "MeshCraft: Exploring Efficient and Controllable Mesh Generation with\n  Flow-based DiTs",
+  "abstract": "In the domain of 3D content creation, achieving optimal mesh topology through\nAI models has long been a pursuit for 3D artists. Previous methods, such as\nMeshGPT, have explored the generation of ready-to-use 3D objects via mesh\nauto-regressive techniques. While these methods produce visually impressive\nresults, their reliance on token-by-token predictions in the auto-regressive\nprocess leads to several significant limitations. These include extremely slow\ngeneration speeds and an uncontrollable number of mesh faces. In this paper, we\nintroduce MeshCraft, a novel framework for efficient and controllable mesh\ngeneration, which leverages continuous spatial diffusion to generate discrete\ntriangle faces. Specifically, MeshCraft consists of two core components: 1) a\ntransformer-based VAE that encodes raw meshes into continuous face-level tokens\nand decodes them back to the original meshes, and 2) a flow-based diffusion\ntransformer conditioned on the number of faces, enabling the generation of\nhigh-quality 3D meshes with a predefined number of faces. By utilizing the\ndiffusion model for the simultaneous generation of the entire mesh topology,\nMeshCraft achieves high-fidelity mesh generation at significantly faster speeds\ncompared to auto-regressive methods. Specifically, MeshCraft can generate an\n800-face mesh in just 3.2 seconds (35times faster than existing baselines).\nExtensive experiments demonstrate that MeshCraft outperforms state-of-the-art\ntechniques in both qualitative and quantitative evaluations on ShapeNet dataset\nand demonstrates superior performance on Objaverse dataset. Moreover, it\nintegrates seamlessly with existing conditional guidance strategies, showcasing\nits potential to relieve artists from the time-consuming manual work involved\nin mesh creation.",
+  "hf_url": "https://huggingface.co/papers/2503.23022",
+  "arxiv_url": "https://arxiv.org/abs/2503.23022",
+  "published_at": "2025-03-29T09:21:50.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "mesh auto-regressive techniques",
+    "continuous spatial diffusion",
+    "transformer-based VAE",
+    "flow-based diffusion transformer",
+    "mesh topology",
+    "ShapeNet",
+    "Objaverse",
+    "conditional guidance strategies"
+  ],
+  "authors": [
+    "Xianglong He",
+    "Junyi Chen",
+    "Di Huang",
+    "Zexiang Liu",
+    "Xiaoshui Huang",
+    "Wanli Ouyang",
+    "Chun Yuan",
+    "Yangguang Li"
+  ]
+}

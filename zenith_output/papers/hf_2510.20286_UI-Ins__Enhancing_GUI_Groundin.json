@@ -1,0 +1,35 @@
+{
+  "id": "2510.20286",
+  "title": "UI-Ins: Enhancing GUI Grounding with Multi-Perspective\n  Instruction-as-Reasoning",
+  "abstract": "GUI grounding, which maps natural-language instructions to actionable UI\nelements, is a core capability of GUI agents. Prior works largely treats\ninstructions as a static proxy for user intent, overlooking the impact of\ninstruction diversity and quality on grounding performance. Through a careful\ninvestigation of existing grounding datasets, we find a 23.3% flaw rate in\ntheir instructions and show that inference-time exploitation of instruction\ndiversity yields up to a substantial 76% relative performance improvement. In\nthis paper, we introduce the Instruction-as-Reasoning paradigm, treating\ninstructions as dynamic analytical pathways that offer distinct perspectives\nand enabling the model to select the most effective pathway during reasoning.\nTo achieve this, we propose a two-stage training framework: supervised\nfine-tuning (SFT) on synthesized, diverse instructions to instill\nmulti-perspective reasoning, followed by reinforcement learning (RL) to\noptimize pathway selection and composition. Our resulting models, UI-Ins-7B and\nUI-Ins-32B, achieve state-of-the-art results on five challenging grounding\nbenchmarks and exhibit emergent reasoning, selectively composing and\nsynthesizing novel instruction pathways at inference. In particular, UI-Ins-32B\nattains the best grounding accuracy, scoring 87.3% on UI-I2E-Bench, 57.0% on\nScreenSpot-Pro, and 84.9% on MMBench-GUI L2. Furthermore, our model\ndemonstrates strong agentic potential, achieving a 74.1% success rate on\nAndroidWorld using UI-Ins-7B as the executor. Our in-depth analysis reveals\nadditional insights such as how reasoning can be formulated to enhance rather\nthan hinder grounding performance, and how our method mitigates policy collapse\nin the SFT+RL framework. All code and model checkpoints will be publicly\nreleased in https://github.com/alibaba/UI-Ins.",
+  "hf_url": "https://huggingface.co/papers/2510.20286",
+  "arxiv_url": "https://arxiv.org/abs/2510.20286",
+  "published_at": "2025-10-23T07:18:32.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/alibaba/UI-Ins",
+  "org": "AlibabaTongyiLab",
+  "tags": [
+    "GUI grounding",
+    "Instruction-as-Reasoning",
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "multi-perspective reasoning",
+    "pathway selection",
+    "policy collapse"
+  ],
+  "authors": [
+    "Liangyu Chen",
+    "Hanzhang Zhou",
+    "Chenglin Cai",
+    "Jianan Zhang",
+    "Panrong Tong",
+    "Quyu Kong",
+    "Xu Zhang",
+    "Chen Liu",
+    "Yuqi Liu",
+    "Wenxuan Wang",
+    "Yue Wang",
+    "Qin Jin",
+    "Steven Hoi"
+  ]
+}

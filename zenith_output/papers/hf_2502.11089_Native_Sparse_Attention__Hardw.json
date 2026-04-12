@@ -1,0 +1,37 @@
+{
+  "id": "2502.11089",
+  "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse\n  Attention",
+  "abstract": "Long-context modeling is crucial for next-generation language models, yet the\nhigh computational cost of standard attention mechanisms poses significant\ncomputational challenges. Sparse attention offers a promising direction for\nimproving efficiency while maintaining model capabilities. We present NSA, a\nNatively trainable Sparse Attention mechanism that integrates algorithmic\ninnovations with hardware-aligned optimizations to achieve efficient\nlong-context modeling. NSA employs a dynamic hierarchical sparse strategy,\ncombining coarse-grained token compression with fine-grained token selection to\npreserve both global context awareness and local precision. Our approach\nadvances sparse attention design with two key innovations: (1) We achieve\nsubstantial speedups through arithmetic intensity-balanced algorithm design,\nwith implementation optimizations for modern hardware. (2) We enable end-to-end\ntraining, reducing pretraining computation without sacrificing model\nperformance. As shown in Figure 1, experiments show the model pretrained with\nNSA maintains or exceeds Full Attention models across general benchmarks,\nlong-context tasks, and instruction-based reasoning. Meanwhile, NSA achieves\nsubstantial speedups over Full Attention on 64k-length sequences across\ndecoding, forward propagation, and backward propagation, validating its\nefficiency throughout the model lifecycle.",
+  "hf_url": "https://huggingface.co/papers/2502.11089",
+  "arxiv_url": "https://arxiv.org/abs/2502.11089",
+  "published_at": "2025-02-16T11:53:44.000Z",
+  "upvotes": 167,
+  "github_url": null,
+  "org": "deepseek-ai",
+  "tags": [
+    "sparse attention",
+    "long-context modeling",
+    "token compression",
+    "token selection",
+    "arithmetic intensity-balanced",
+    "full attention",
+    "end-to-end training"
+  ],
+  "authors": [
+    "Jingyang Yuan",
+    "Huazuo Gao",
+    "Damai Dai",
+    "Junyu Luo",
+    "Liang Zhao",
+    "Zhengyan Zhang",
+    "Zhenda Xie",
+    "Y. X. Wei",
+    "Lean Wang",
+    "Zhiping Xiao",
+    "Yuqing Wang",
+    "Chong Ruan",
+    "Ming Zhang",
+    "Wenfeng Liang",
+    "Wangding Zeng"
+  ]
+}

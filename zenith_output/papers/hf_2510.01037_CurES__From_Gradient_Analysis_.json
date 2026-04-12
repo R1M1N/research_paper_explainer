@@ -1,0 +1,34 @@
+{
+  "id": "2510.01037",
+  "title": "CurES: From Gradient Analysis to Efficient Curriculum Learning for\n  Reasoning LLMs",
+  "abstract": "Curriculum learning plays a crucial role in enhancing the training efficiency\nof large language models (LLMs) on reasoning tasks. However, existing methods\noften fail to adequately account for variations in prompt difficulty or rely on\nsimplistic filtering mechanisms to select prompt datasets within a narrow\ncriterion range, resulting in significant computational waste. In this work, we\napproach the problem from the perspective of reinforcement learning gradient\noptimization, offering a systematic and theoretical investigation into how to\nimprove the training efficiency of LLMs. We identify two key factors\ninfluencing training efficiency: the selection of training prompts and the\nallocation of rollout quantities across different prompts. Our theoretical\nanalysis reveals that the sampling distribution of prompts dictates the\nconvergence rate of gradient descent, while the allocation of the rollout\nquantity influences the consistency and stability of overall gradient updates.\nBased on these insights, we propose CurES, an efficient training method that\naccelerates convergence and employs Bayesian posterior estimation to minimize\ncomputational overhead. Experiments demonstrate that our CurES outperforms\nGroup Relative Policy Optimization (GRPO) by +3.30 points and\n+4.82 points with 1.5B and 7B models, respectively. Additionally,\nCurES exhibits faster convergence compared to baselines, including GRPO.",
+  "hf_url": "https://huggingface.co/papers/2510.01037",
+  "arxiv_url": "https://arxiv.org/abs/2510.01037",
+  "published_at": "2025-10-01T15:41:27.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/ZexuSun/CurES",
+  "org": null,
+  "tags": [
+    "curriculum learning",
+    "large language models",
+    "reinforcement learning",
+    "gradient optimization",
+    "prompt selection",
+    "rollout quantities",
+    "gradient descent",
+    "Bayesian posterior estimation",
+    "Group Relative Policy Optimization"
+  ],
+  "authors": [
+    "Yongcheng Zeng",
+    "Zexu Sun",
+    "Bokai Ji",
+    "Erxue Min",
+    "Hengyi Cai",
+    "Shuaiqiang Wang",
+    "Dawei Yin",
+    "Haifeng Zhang",
+    "Xu Chen",
+    "Jun Wang"
+  ]
+}

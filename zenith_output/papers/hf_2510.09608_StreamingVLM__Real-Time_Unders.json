@@ -1,0 +1,41 @@
+{
+  "id": "2510.09608",
+  "title": "StreamingVLM: Real-Time Understanding for Infinite Video Streams",
+  "abstract": "Vision-language models (VLMs) could power real-time assistants and autonomous\nagents, but they face a critical challenge: understanding near-infinite video\nstreams without escalating latency and memory usage. Processing entire videos\nwith full attention leads to quadratic computational costs and poor performance\non long videos. Meanwhile, simple sliding window methods are also flawed, as\nthey either break coherence or suffer from high latency due to redundant\nrecomputation. In this paper, we introduce StreamingVLM, a model designed for\nreal-time, stable understanding of infinite visual input. Our approach is a\nunified framework that aligns training with streaming inference. During\ninference, we maintain a compact KV cache by reusing states of attention sinks,\na short window of recent vision tokens, and a long window of recent text\ntokens. This streaming ability is instilled via a simple supervised fine-tuning\n(SFT) strategy that applies full attention on short, overlapped video chunks,\nwhich effectively mimics the inference-time attention pattern without training\non prohibitively long contexts. For evaluation, we build Inf-Streams-Eval, a\nnew benchmark with videos averaging over two hours that requires dense,\nper-second alignment between frames and text. On Inf-Streams-Eval, StreamingVLM\nachieves a 66.18% win rate against GPT-4O mini and maintains stable, real-time\nperformance at up to 8 FPS on a single NVIDIA H100. Notably, our SFT strategy\nalso enhances general VQA abilities without any VQA-specific fine-tuning,\nimproving performance on LongVideoBench by +4.30 and OVOBench Realtime by\n+5.96. Code is available at https://github.com/mit-han-lab/streaming-vlm.",
+  "hf_url": "https://huggingface.co/papers/2510.09608",
+  "arxiv_url": "https://arxiv.org/abs/2510.09608",
+  "published_at": "2025-10-10T17:59:58.000Z",
+  "upvotes": 51,
+  "github_url": "https://github.com/mit-han-lab/streaming-vlm",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "VLMs",
+    "real-time assistants",
+    "autonomous agents",
+    "video streams",
+    "quadratic computational costs",
+    "sliding window methods",
+    "attention sinks",
+    "vision tokens",
+    "text tokens",
+    "supervised fine-tuning",
+    "SFT",
+    "inference-time attention pattern",
+    "Inf-Streams-Eval",
+    "win rate",
+    "NVIDIA H100",
+    "VQA abilities",
+    "LongVideoBench",
+    "OVOBench Realtime"
+  ],
+  "authors": [
+    "Ruyi Xu",
+    "Guangxuan Xiao",
+    "Yukang Chen",
+    "Liuning He",
+    "Kelly Peng",
+    "Yao Lu",
+    "Song Han"
+  ]
+}

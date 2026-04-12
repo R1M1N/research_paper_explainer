@@ -1,0 +1,33 @@
+{
+  "id": "2505.24517",
+  "title": "un^2CLIP: Improving CLIP's Visual Detail Capturing Ability via\n  Inverting unCLIP",
+  "abstract": "Contrastive Language-Image Pre-training (CLIP) has become a foundation model\nand has been applied to various vision and multimodal tasks. However, recent\nworks indicate that CLIP falls short in distinguishing detailed differences in\nimages and shows suboptimal performance on dense-prediction and vision-centric\nmultimodal tasks. Therefore, this work focuses on improving existing CLIP\nmodels, aiming to capture as many visual details in images as possible. We find\nthat a specific type of generative models, unCLIP, provides a suitable\nframework for achieving our goal. Specifically, unCLIP trains an image\ngenerator conditioned on the CLIP image embedding. In other words, it inverts\nthe CLIP image encoder. Compared to discriminative models like CLIP, generative\nmodels are better at capturing image details because they are trained to learn\nthe data distribution of images. Additionally, the conditional input space of\nunCLIP aligns with CLIP's original image-text embedding space. Therefore, we\npropose to invert unCLIP (dubbed un^2CLIP) to improve the CLIP model. In this\nway, the improved image encoder can gain unCLIP's visual detail capturing\nability while preserving its alignment with the original text encoder\nsimultaneously. We evaluate our improved CLIP across various tasks to which\nCLIP has been applied, including the challenging MMVP-VLM benchmark, the\ndense-prediction open-vocabulary segmentation task, and multimodal large\nlanguage model tasks. Experiments show that un^2CLIP significantly improves\nthe original CLIP and previous CLIP improvement methods. Code and models will\nbe available at https://github.com/LiYinqi/un2CLIP.",
+  "hf_url": "https://huggingface.co/papers/2505.24517",
+  "arxiv_url": "https://arxiv.org/abs/2505.24517",
+  "published_at": "2025-05-30T12:29:38.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/LiYinqi/un2CLIP",
+  "org": null,
+  "tags": [
+    "Contrastive Language-Image Pre-training",
+    "CLIP",
+    "unCLIP",
+    "image generator",
+    "image encoding",
+    "data distribution",
+    "dense-prediction",
+    "vision-centric",
+    "multimodal",
+    "open-vocabulary segmentation",
+    "multimodal large language model",
+    "MMVP-VLM benchmark"
+  ],
+  "authors": [
+    "Yinqi Li",
+    "Jiahe Zhao",
+    "Hong Chang",
+    "Ruibing Hou",
+    "Shiguang Shan",
+    "Xilin Chen"
+  ]
+}

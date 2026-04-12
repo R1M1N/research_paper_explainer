@@ -1,0 +1,27 @@
+{
+  "id": "2508.13650",
+  "title": "CRISP: Persistent Concept Unlearning via Sparse Autoencoders",
+  "abstract": "As large language models (LLMs) are increasingly deployed in real-world\napplications, the need to selectively remove unwanted knowledge while\npreserving model utility has become paramount. Recent work has explored sparse\nautoencoders (SAEs) to perform precise interventions on monosemantic features.\nHowever, most SAE-based methods operate at inference time, which does not\ncreate persistent changes in the model's parameters. Such interventions can be\nbypassed or reversed by malicious actors with parameter access. We introduce\nCRISP, a parameter-efficient method for persistent concept unlearning using\nSAEs. CRISP automatically identifies salient SAE features across multiple\nlayers and suppresses their activations. We experiment with two LLMs and show\nthat our method outperforms prior approaches on safety-critical unlearning\ntasks from the WMDP benchmark, successfully removing harmful knowledge while\npreserving general and in-domain capabilities. Feature-level analysis reveals\nthat CRISP achieves semantically coherent separation between target and benign\nconcepts, allowing precise suppression of the target features.",
+  "hf_url": "https://huggingface.co/papers/2508.13650",
+  "arxiv_url": "https://arxiv.org/abs/2508.13650",
+  "published_at": "2025-08-19T09:01:22.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/tomerashuach/CRISP",
+  "org": "Technion",
+  "tags": [
+    "sparse autoencoders",
+    "parameter-efficient",
+    "concept unlearning",
+    "salient features",
+    "feature-level analysis",
+    "WMDP benchmark",
+    "semantically coherent separation"
+  ],
+  "authors": [
+    "Tomer Ashuach",
+    "Dana Arad",
+    "Aaron Mueller",
+    "Martin Tutek",
+    "Yonatan Belinkov"
+  ]
+}

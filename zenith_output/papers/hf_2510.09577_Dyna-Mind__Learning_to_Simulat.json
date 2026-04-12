@@ -1,0 +1,36 @@
+{
+  "id": "2510.09577",
+  "title": "Dyna-Mind: Learning to Simulate from Experience for Better AI Agents",
+  "abstract": "Reasoning models have recently shown remarkable progress in domains such as\nmath and coding. However, their expert-level abilities in math and coding\ncontrast sharply with their performance in long-horizon, interactive tasks such\nas web navigation and computer/phone-use. Inspired by literature on human\ncognition, we argue that current AI agents need ''vicarious trial and error'' -\nthe capacity to mentally simulate alternative futures before acting - in order\nto enhance their understanding and performance in complex interactive\nenvironments. We introduce Dyna-Mind, a two-stage training framework that\nexplicitly teaches (V)LM agents to integrate such simulation into their\nreasoning. In stage 1, we introduce Reasoning with Simulations (ReSim), which\ntrains the agent to generate structured reasoning traces from expanded search\ntrees built from real experience gathered through environment interactions.\nReSim thus grounds the agent's reasoning in faithful world dynamics and equips\nit with the ability to anticipate future states in its reasoning. In stage 2,\nwe propose Dyna-GRPO, an online reinforcement learning method to further\nstrengthen the agent's simulation and decision-making ability by using both\noutcome rewards and intermediate states as feedback from real rollouts.\nExperiments on two synthetic benchmarks (Sokoban and ALFWorld) and one\nrealistic benchmark (AndroidWorld) demonstrate that (1) ReSim effectively\ninfuses simulation ability into AI agents, and (2) Dyna-GRPO leverages outcome\nand interaction-level signals to learn better policies for long-horizon,\nplanning-intensive tasks. Together, these results highlight the central role of\nsimulation in enabling AI agents to reason, plan, and act more effectively in\nthe ever more challenging environments.",
+  "hf_url": "https://huggingface.co/papers/2510.09577",
+  "arxiv_url": "https://arxiv.org/abs/2510.09577",
+  "published_at": "2025-10-10T17:30:18.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "vicarious trial and error",
+    "Dyna-Mind",
+    "Reasoning with Simulations",
+    "ReSim",
+    "Dyna-GRPO",
+    "online reinforcement learning",
+    "simulation ability",
+    "reasoning",
+    "planning",
+    "Sokoban",
+    "ALFWorld",
+    "AndroidWorld"
+  ],
+  "authors": [
+    "Xiao Yu",
+    "Baolin Peng",
+    "Michel Galley",
+    "Hao Cheng",
+    "Qianhui Wu",
+    "Janardhan Kulkarni",
+    "Suman Nath",
+    "Zhou Yu",
+    "Jianfeng Gao"
+  ]
+}

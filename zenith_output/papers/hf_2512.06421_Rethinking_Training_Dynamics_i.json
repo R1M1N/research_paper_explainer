@@ -1,0 +1,32 @@
+{
+  "id": "2512.06421",
+  "title": "Rethinking Training Dynamics in Scale-wise Autoregressive Generation",
+  "abstract": "Recent advances in autoregressive (AR) generative models have produced increasingly powerful systems for media synthesis. Among them, next-scale prediction has emerged as a popular paradigm, where models generate images in a coarse-to-fine manner. However, scale-wise AR models suffer from exposure bias, which undermines generation quality. We identify two primary causes of this issue: (1) train-test mismatch, where the model must rely on its own imperfect predictions during inference, and (2) imbalance in scale-wise learning difficulty, where certain scales exhibit disproportionately higher optimization complexity. Through a comprehensive analysis of training dynamics, we propose Self-Autoregressive Refinement (SAR) to address these limitations. SAR introduces a Stagger-Scale Rollout (SSR) mechanism that performs lightweight autoregressive rollouts to expose the model to its own intermediate predictions, thereby aligning train-test patterns, and a complementary Contrastive Student-Forcing Loss (CSFL) that provides adequate supervision for self-generated contexts to ensure stable training. Experimental results show that applying SAR to pretrained AR models consistently improves generation quality with minimal computational overhead. For instance, SAR yields a 5.2% FID reduction on FlexVAR-d16 trained on ImageNet 256 within 10 epochs (5 hours on 32xA100 GPUs). Given its efficiency, scalability, and effectiveness, we expect SAR to serve as a reliable post-training method for visual autoregressive generation.",
+  "hf_url": "https://huggingface.co/papers/2512.06421",
+  "arxiv_url": "https://arxiv.org/abs/2512.06421",
+  "published_at": "2025-12-06T12:41:42.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/GengzeZhou/SAR",
+  "org": "adobe-research",
+  "tags": [
+    "autoregressive generative models",
+    "next-scale prediction",
+    "exposure bias",
+    "train-test mismatch",
+    "scale-wise learning difficulty",
+    "training dynamics",
+    "Self-Autoregressive Refinement",
+    "Stagger-Scale Rollout",
+    "Contrastive Student-Forcing Loss",
+    "FlexVAR-d16",
+    "ImageNet 256",
+    "FID"
+  ],
+  "authors": [
+    "Gengze Zhou",
+    "Chongjian Ge",
+    "Hao Tan",
+    "Feng Liu",
+    "Yicong Hong"
+  ]
+}

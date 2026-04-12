@@ -1,0 +1,31 @@
+{
+  "id": "2509.16944",
+  "title": "Catching the Details: Self-Distilled RoI Predictors for Fine-Grained\n  MLLM Perception",
+  "abstract": "Multimodal Large Language Models (MLLMs) require high-resolution visual\ninformation to perform fine-grained perception, yet processing entire\nhigh-resolution images is computationally prohibitive. While recent methods\nleverage a Region-of-Interest (RoI) mechanism to focus on salient areas, they\ntypically present a difficult trade-off: training-based approaches depend on\nlarge-scale annotated datasets, while training-free methods that utilize the\nmodel's internal attention are computationally inefficient and less accurate,\nrequiring either multi-pass prefill stages or reliance on the slow\nauto-regressive decoding process. In this paper, we propose an efficient,\nannotation-free Self-Distilled Region Proposal Network (SD-RPN) that resolves\nthis trade-off. The SD-RPN is built around a pipeline that transforms the noisy\nattention maps from the MLLM's middle layers into high-quality pseudo-RoI\nlabels by explicitly denoising the signal and resolving ambiguity. We use these\nlabels to train a lightweight Region Proposal Network (RPN) that learns a more\nprecise localization. This RPN is also highly efficient, predicting the RoI in\na single forward pass using features from the MLLM's middle layers, decoupling\nRoI identification from the auto-regressive generation and avoiding costly\nmulti-pass operations.To validate our approach, we integrate the framework into\nthe LLaVA-1.5 architecture. Despite being trained on only a few (e.g. 10K)\nquestion-answer pairs, our method demonstrates exceptional data efficiency and\ngeneralization, achieving over a 10% absolute accuracy improvement on unseen\nbenchmarks, including TextVQA, DocVQA, and V-Star. Our work presents a\npractical and scalable solution for enhancing the fine-grained perception of\nMLLMs without requiring costly supervision or full model fine-tuning. Code is\navailable at https://github.com/YuHengsss/SD-RPN.",
+  "hf_url": "https://huggingface.co/papers/2509.16944",
+  "arxiv_url": "https://arxiv.org/abs/2509.16944",
+  "published_at": "2025-09-21T06:54:04.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/YuHengsss/SD-RPN",
+  "org": "Sydney-Uni",
+  "tags": [
+    "Multimodal Large Language Models",
+    "Region-of-Interest",
+    "RoI",
+    "Region Proposal Network",
+    "RPN",
+    "self-distilled",
+    "denoising",
+    "attention maps",
+    "LLaVA-1.5",
+    "TextVQA",
+    "DocVQA",
+    "V-Star"
+  ],
+  "authors": [
+    "Yuheng Shi",
+    "Xiaohuan Pei",
+    "Minjing Dong",
+    "Chang Xu"
+  ]
+}

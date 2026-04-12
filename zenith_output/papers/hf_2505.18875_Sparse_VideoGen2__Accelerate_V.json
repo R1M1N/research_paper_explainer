@@ -1,0 +1,36 @@
+{
+  "id": "2505.18875",
+  "title": "Sparse VideoGen2: Accelerate Video Generation with Sparse Attention via\n  Semantic-Aware Permutation",
+  "abstract": "Diffusion Transformers (DiTs) are essential for video generation but suffer\nfrom significant latency due to the quadratic complexity of attention. By\ncomputing only critical tokens, sparse attention reduces computational costs\nand offers a promising acceleration approach. However, we identify that\nexisting methods fail to approach optimal generation quality under the same\ncomputation budget for two reasons: (1) Inaccurate critical token\nidentification: current methods cluster tokens based on position rather than\nsemantics, leading to imprecise aggregated representations. (2) Excessive\ncomputation waste: critical tokens are scattered among non-critical ones,\nleading to wasted computation on GPUs, which are optimized for processing\ncontiguous tokens. In this paper, we propose SVG2, a training-free framework\nthat maximizes identification accuracy and minimizes computation waste,\nachieving a Pareto frontier trade-off between generation quality and\nefficiency. The core of SVG2 is semantic-aware permutation, which clusters and\nreorders tokens based on semantic similarity using k-means. This approach\nensures both a precise cluster representation, improving identification\naccuracy, and a densified layout of critical tokens, enabling efficient\ncomputation without padding. Additionally, SVG2 integrates top-p dynamic budget\ncontrol and customized kernel implementations, achieving up to 2.30x and 1.89x\nspeedup while maintaining a PSNR of up to 30 and 26 on HunyuanVideo and Wan\n2.1, respectively.",
+  "hf_url": "https://huggingface.co/papers/2505.18875",
+  "arxiv_url": "https://arxiv.org/abs/2505.18875",
+  "published_at": "2025-05-24T21:30:29.000Z",
+  "upvotes": 42,
+  "github_url": "https://github.com/svg-project/Sparse-VideoGen",
+  "org": null,
+  "tags": [
+    "Diffusion Transformers",
+    "sparse attention",
+    "critical tokens",
+    "semantic similarity",
+    "semantic-aware permutation",
+    "k-means",
+    "top-p dynamic budget control"
+  ],
+  "authors": [
+    "Shuo Yang",
+    "Haocheng Xi",
+    "Yilong Zhao",
+    "Muyang Li",
+    "Jintao Zhang",
+    "Han Cai",
+    "Yujun Lin",
+    "Xiuyu Li",
+    "Chenfeng Xu",
+    "Kelly Peng",
+    "Jianfei Chen",
+    "Song Han",
+    "Kurt Keutzer",
+    "Ion Stoica"
+  ]
+}

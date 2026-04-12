@@ -1,0 +1,30 @@
+{
+  "id": "2507.06804",
+  "title": "Towards Solving More Challenging IMO Problems via Decoupled Reasoning\n  and Proving",
+  "abstract": "Automated Theorem Proving (ATP) in formal languages is a foundational\nchallenge for AI. While Large Language Models (LLMs) have driven remarkable\nprogress, a significant gap remains between their powerful informal reasoning\ncapabilities and their weak formal proving performance. Recent studies show\nthat the informal accuracy exceeds 80% while formal success remains below 8% on\nbenchmarks like PutnamBench. We argue this gap persists because current\nstate-of-the-art provers, by tightly coupling reasoning and proving, are\ntrained with paradigms that inadvertently punish deep reasoning in favor of\nshallow, tactic-based strategies. To bridge this fundamental gap, we propose a\nnovel framework that decouples high-level reasoning from low-level proof\ngeneration. Our approach utilizes two distinct, specialized models: a powerful,\ngeneral-purpose Reasoner to generate diverse, strategic subgoal lemmas, and an\nefficient Prover to rigorously verify them. This modular design liberates the\nmodel's full reasoning potential and bypasses the pitfalls of end-to-end\ntraining. We evaluate our method on a challenging set of post-2000 IMO\nproblems, a problem set on which no prior open-source prover has reported\nsuccess. Our decoupled framework successfully solves 5 of these problems,\ndemonstrating a significant step towards automated reasoning on exceptionally\ndifficult mathematical challenges. To foster future research, we release our\nfull dataset of generated and verified lemmas for a wide range of IMO problems,\navailable at https://tencent-imo.github.io/ .",
+  "hf_url": "https://huggingface.co/papers/2507.06804",
+  "arxiv_url": "https://arxiv.org/abs/2507.06804",
+  "published_at": "2025-07-07T22:38:49.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Automated Theorem Proving",
+    "Large Language Models",
+    "formal proving",
+    "PutnamBench",
+    "subgoal lemmas",
+    "Reasoner",
+    "Prover",
+    "IMO problems"
+  ],
+  "authors": [
+    "Zhenwen Liang",
+    "Linfeng Song",
+    "Yang Li",
+    "Tao Yang",
+    "Feng Zhang",
+    "Haitao Mi",
+    "Dong Yu"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2504.09228",
+  "title": "Learning Occlusion-Robust Vision Transformers for Real-Time UAV Tracking",
+  "abstract": "Single-stream architectures using Vision Transformer (ViT) backbones show\ngreat potential for real-time UAV tracking recently. However, frequent\nocclusions from obstacles like buildings and trees expose a major drawback:\nthese models often lack strategies to handle occlusions effectively. New\nmethods are needed to enhance the occlusion resilience of single-stream ViT\nmodels in aerial tracking. In this work, we propose to learn Occlusion-Robust\nRepresentations (ORR) based on ViTs for UAV tracking by enforcing an invariance\nof the feature representation of a target with respect to random masking\noperations modeled by a spatial Cox process. Hopefully, this random masking\napproximately simulates target occlusions, thereby enabling us to learn ViTs\nthat are robust to target occlusion for UAV tracking. This framework is termed\nORTrack. Additionally, to facilitate real-time applications, we propose an\nAdaptive Feature-Based Knowledge Distillation (AFKD) method to create a more\ncompact tracker, which adaptively mimics the behavior of the teacher model\nORTrack according to the task's difficulty. This student model, dubbed\nORTrack-D, retains much of ORTrack's performance while offering higher\nefficiency. Extensive experiments on multiple benchmarks validate the\neffectiveness of our method, demonstrating its state-of-the-art performance.\nCodes is available at https://github.com/wuyou3474/ORTrack.",
+  "hf_url": "https://huggingface.co/papers/2504.09228",
+  "arxiv_url": "https://arxiv.org/abs/2504.09228",
+  "published_at": "2025-04-12T14:06:50.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/wuyou3474/ORTrack",
+  "org": null,
+  "tags": [
+    "Vision Transformer",
+    "ViT",
+    "occlusion resilience",
+    "random masking",
+    "spatial Cox process",
+    "occlusion-robust representations",
+    "ORR",
+    "feature-based knowledge distillation",
+    "AFKD",
+    "ORTrack",
+    "ORTrack-D"
+  ],
+  "authors": [
+    "You Wu",
+    "Xucheng Wang",
+    "Xiangyang Yang",
+    "Mengyuan Liu",
+    "Dan Zeng",
+    "Hengzhou Ye",
+    "Shuiwang Li"
+  ]
+}

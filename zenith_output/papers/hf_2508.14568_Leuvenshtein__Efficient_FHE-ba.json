@@ -1,0 +1,25 @@
+{
+  "id": "2508.14568",
+  "title": "Leuvenshtein: Efficient FHE-based Edit Distance Computation with Single\n  Bootstrap per Cell",
+  "abstract": "This paper presents a novel approach to calculating the Levenshtein (edit)\ndistance within the framework of Fully Homomorphic Encryption (FHE),\nspecifically targeting third-generation schemes like TFHE. Edit distance\ncomputations are essential in applications across finance and genomics, such as\nDNA sequence alignment. We introduce an optimised algorithm that significantly\nreduces the cost of edit distance calculations called Leuvenshtein. This\nalgorithm specifically reduces the number of programmable bootstraps (PBS)\nneeded per cell of the calculation, lowering it from approximately 94\noperations -- required by the conventional Wagner-Fisher algorithm -- to just\n1. Additionally, we propose an efficient method for performing equality checks\non characters, reducing ASCII character comparisons to only 2 PBS operations.\nFinally, we explore the potential for further performance improvements by\nutilising preprocessing when one of the input strings is unencrypted. Our\nLeuvenshtein achieves up to 278times faster performance compared to the best\navailable TFHE implementation and up to 39times faster than an optimised\nimplementation of the Wagner-Fisher algorithm. Moreover, when offline\npreprocessing is possible due to the presence of one unencrypted input on the\nserver side, an additional 3times speedup can be achieved.",
+  "hf_url": "https://huggingface.co/papers/2508.14568",
+  "arxiv_url": "https://arxiv.org/abs/2508.14568",
+  "published_at": "2025-08-20T09:40:06.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/KULeuven-COSIC/leuvenshtein",
+  "org": null,
+  "tags": [
+    "Fully Homomorphic Encryption",
+    "TFHE",
+    "Wagner-Fisher algorithm",
+    "programmable bootstraps",
+    "ASCII character comparisons"
+  ],
+  "authors": [
+    "Wouter Legiest",
+    "Jan-Pieter D'Anvers",
+    "Bojan Spasic",
+    "Nam-Luc Tran",
+    "Ingrid Verbauwhede"
+  ]
+}

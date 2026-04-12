@@ -1,0 +1,31 @@
+{
+  "id": "2506.14824",
+  "title": "FedNano: Toward Lightweight Federated Tuning for Pretrained Multimodal\n  Large Language Models",
+  "abstract": "Multimodal Large Language Models (MLLMs) excel in tasks like multimodal\nreasoning and cross-modal retrieval but face deployment challenges in\nreal-world scenarios due to distributed multimodal data and strict privacy\nrequirements. Federated Learning (FL) offers a solution by enabling\ncollaborative model training without centralizing data. However, realizing FL\nfor MLLMs presents significant challenges, including high computational\ndemands, limited client capacity, substantial communication costs, and\nheterogeneous client data. Existing FL methods assume client-side deployment of\nfull models, an assumption that breaks down for large-scale MLLMs due to their\nmassive size and communication demands. To address these limitations, we\npropose FedNano, the first FL framework that centralizes the LLM on the server\nwhile introducing NanoEdge, a lightweight module for client-specific\nadaptation. NanoEdge employs modality-specific encoders, connectors, and\ntrainable NanoAdapters with low-rank adaptation. This design eliminates the\nneed to deploy LLM on clients, reducing client-side storage by 95%, and\nlimiting communication overhead to only 0.01% of the model parameters. By\ntransmitting only compact NanoAdapter updates, FedNano handles heterogeneous\nclient data and resource constraints while preserving privacy. Experiments\ndemonstrate that FedNano outperforms prior FL baselines, bridging the gap\nbetween MLLM scale and FL feasibility, and enabling scalable, decentralized\nmultimodal AI systems.",
+  "hf_url": "https://huggingface.co/papers/2506.14824",
+  "arxiv_url": "https://arxiv.org/abs/2506.14824",
+  "published_at": "2025-06-12T17:50:50.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "Federated Learning",
+    "NanoEdge",
+    "modality-specific encoders",
+    "connectors",
+    "NanoAdapters",
+    "low-rank adaptation",
+    "client-specific adaptation",
+    "compact NanoAdapter updates",
+    "decentralized multimodal AI systems"
+  ],
+  "authors": [
+    "Yao Zhang",
+    "Hewei Gao",
+    "Haokun Chen",
+    "Weiguo Li",
+    "Yunpu Ma",
+    "Volker Tresp"
+  ]
+}

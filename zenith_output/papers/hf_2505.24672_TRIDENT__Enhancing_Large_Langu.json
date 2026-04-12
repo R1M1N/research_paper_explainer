@@ -1,0 +1,35 @@
+{
+  "id": "2505.24672",
+  "title": "TRIDENT: Enhancing Large Language Model Safety with Tri-Dimensional\n  Diversified Red-Teaming Data Synthesis",
+  "abstract": "Large Language Models (LLMs) excel in various natural language processing\ntasks but remain vulnerable to generating harmful content or being exploited\nfor malicious purposes. Although safety alignment datasets have been introduced\nto mitigate such risks through supervised fine-tuning (SFT), these datasets\noften lack comprehensive risk coverage. Most existing datasets focus primarily\non lexical diversity while neglecting other critical dimensions. To address\nthis limitation, we propose a novel analysis framework to systematically\nmeasure the risk coverage of alignment datasets across three essential\ndimensions: Lexical Diversity, Malicious Intent, and Jailbreak Tactics. We\nfurther introduce TRIDENT, an automated pipeline that leverages persona-based,\nzero-shot LLM generation to produce diverse and comprehensive instructions\nspanning these dimensions. Each harmful instruction is paired with an ethically\naligned response, resulting in two datasets: TRIDENT-Core, comprising 26,311\nexamples, and TRIDENT-Edge, with 18,773 examples. Fine-tuning Llama 3.1-8B on\nTRIDENT-Edge demonstrates substantial improvements, achieving an average 14.29%\nreduction in Harm Score, and a 20% decrease in Attack Success Rate compared to\nthe best-performing baseline model fine-tuned on the WildBreak dataset.",
+  "hf_url": "https://huggingface.co/papers/2505.24672",
+  "arxiv_url": "https://arxiv.org/abs/2505.24672",
+  "published_at": "2025-05-30T15:02:21.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/fisht0ucher/trident",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "supervised fine-tuning",
+    "safety alignment datasets",
+    "lexical diversity",
+    "malicious intent",
+    "jailbreak tactics",
+    "persona-based generation",
+    "zero-shot LLM generation",
+    "Harm Score",
+    "Attack Success Rate",
+    "TRIDENT-Core",
+    "TRIDENT-Edge"
+  ],
+  "authors": [
+    "Xiaorui Wu",
+    "Xiaofeng Mao",
+    "Fei Li",
+    "Xin Zhang",
+    "Xuanhong Li",
+    "Chong Teng",
+    "Donghong Ji",
+    "Zhuang Li"
+  ]
+}

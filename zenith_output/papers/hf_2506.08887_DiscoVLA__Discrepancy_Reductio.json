@@ -1,0 +1,36 @@
+{
+  "id": "2506.08887",
+  "title": "DiscoVLA: Discrepancy Reduction in Vision, Language, and Alignment for\n  Parameter-Efficient Video-Text Retrieval",
+  "abstract": "The parameter-efficient adaptation of the image-text pretraining model CLIP\nfor video-text retrieval is a prominent area of research. While CLIP is focused\non image-level vision-language matching, video-text retrieval demands\ncomprehensive understanding at the video level. Three key discrepancies emerge\nin the transfer from image-level to video-level: vision, language, and\nalignment. However, existing methods mainly focus on vision while neglecting\nlanguage and alignment. In this paper, we propose Discrepancy Reduction in\nVision, Language, and Alignment (DiscoVLA), which simultaneously mitigates all\nthree discrepancies. Specifically, we introduce Image-Video Features Fusion to\nintegrate image-level and video-level features, effectively tackling both\nvision and language discrepancies. Additionally, we generate pseudo image\ncaptions to learn fine-grained image-level alignment. To mitigate alignment\ndiscrepancies, we propose Image-to-Video Alignment Distillation, which\nleverages image-level alignment knowledge to enhance video-level alignment.\nExtensive experiments demonstrate the superiority of our DiscoVLA. In\nparticular, on MSRVTT with CLIP (ViT-B/16), DiscoVLA outperforms previous\nmethods by 1.5% in R@1, reaching a final score of 50.5% R@1. The code is\navailable at https://github.com/LunarShen/DsicoVLA.",
+  "hf_url": "https://huggingface.co/papers/2506.08887",
+  "arxiv_url": "https://arxiv.org/abs/2506.08887",
+  "published_at": "2025-06-10T15:16:40.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/LunarShen/DsicoVLA",
+  "org": null,
+  "tags": [
+    "parameter-efficient adaptation",
+    "image-text pretraining model",
+    "CLIP",
+    "video-text retrieval",
+    "vision",
+    "language",
+    "alignment",
+    "Image-Video Features Fusion",
+    "pseudo image captions",
+    "Image-to-Video Alignment Distillation",
+    "MSRVTT",
+    "R@1"
+  ],
+  "authors": [
+    "Leqi Shen",
+    "Guoqiang Gong",
+    "Tianxiang Hao",
+    "Tao He",
+    "Yifeng Zhang",
+    "Pengzhang Liu",
+    "Sicheng Zhao",
+    "Jungong Han",
+    "Guiguang Ding"
+  ]
+}

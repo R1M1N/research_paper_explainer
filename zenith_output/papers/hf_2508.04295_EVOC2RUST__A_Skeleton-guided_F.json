@@ -1,0 +1,34 @@
+{
+  "id": "2508.04295",
+  "title": "EVOC2RUST: A Skeleton-guided Framework for Project-Level C-to-Rust\n  Translation",
+  "abstract": "Rust's compile-time safety guarantees make it ideal for safety-critical\nsystems, creating demand for translating legacy C codebases to Rust. While\nvarious approaches have emerged for this task, they face inherent trade-offs:\nrule-based solutions face challenges in meeting code safety and idiomaticity\nrequirements, while LLM-based solutions often fail to generate semantically\nequivalent Rust code, due to the heavy dependencies of modules across the\nentire codebase. Recent studies have revealed that both solutions are limited\nto small-scale programs. In this paper, we propose EvoC2Rust, an automated\nframework for converting entire C projects to equivalent Rust ones. EvoC2Rust\nemploys a skeleton-guided translation strategy for project-level translation.\nThe pipeline consists of three evolutionary stages: 1) it first decomposes the\nC project into functional modules, employs a feature-mapping-enhanced LLM to\ntransform definitions and macros and generates type-checked function stubs,\nwhich form a compilable Rust skeleton; 2) it then incrementally translates the\nfunction, replacing the corresponding stub placeholder; 3) finally, it repairs\ncompilation errors by integrating LLM and static analysis. Through evolutionary\naugmentation, EvoC2Rust combines the advantages of both rule-based and\nLLM-based solutions. Our evaluation on open-source benchmarks and six\nindustrial projects demonstrates EvoC2Rust's superior performance in\nproject-level C-to-Rust translation. On average, it achieves 17.24% and 14.32%\nimprovements in syntax and semantic accuracy over the LLM-based approaches,\nalong with a 96.79% higher code safety rate than the rule-based tools. At the\nmodule level, EvoC2Rust reaches 92.25% compilation and 89.53% test pass rates\non industrial projects, even for complex codebases and long functions.",
+  "hf_url": "https://huggingface.co/papers/2508.04295",
+  "arxiv_url": "https://arxiv.org/abs/2508.04295",
+  "published_at": "2025-08-06T10:31:23.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLM",
+    "feature-mapping-enhanced LLM",
+    "static analysis",
+    "evolutionary stages",
+    "functional modules",
+    "type-checked function stubs",
+    "syntax accuracy",
+    "semantic accuracy",
+    "code safety",
+    "compilation",
+    "test pass rates"
+  ],
+  "authors": [
+    "Chaofan Wang",
+    "Tingrui Yu",
+    "Jie Wang",
+    "Dong Chen",
+    "Wenrui Zhang",
+    "Yuling Shi",
+    "Xiaodong Gu",
+    "Beijun Shen"
+  ]
+}

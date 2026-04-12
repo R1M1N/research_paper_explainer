@@ -1,0 +1,35 @@
+{
+  "id": "2602.05367",
+  "title": "RaBiT: Residual-Aware Binarization Training for Accurate and Efficient LLMs",
+  "abstract": "Efficient deployment of large language models (LLMs) requires extreme quantization, forcing a critical trade-off between low-bit efficiency and performance. Residual binarization enables hardware-friendly, matmul-free inference by stacking binary (pm1) layers, but is plagued by pathological feature co-adaptation. We identify a key failure mode, which we term inter-path adaptation: during quantization-aware training (QAT), parallel residual binary paths learn redundant features, degrading the error-compensation structure and limiting the expressive capacity of the model. While prior work relies on heuristic workarounds (e.g., path freezing) that constrain the solution space, we propose RaBiT, a novel quantization framework that resolves co-adaptation by algorithmically enforcing a residual hierarchy. Its core mechanism sequentially derives each binary path from a single shared full-precision weight, which ensures that every path corrects the error of the preceding one. This process is stabilized by a robust initialization that prioritizes functional preservation over mere weight approximation. RaBiT redefines the 2-bit accuracy-efficiency frontier: it achieves state-of-the-art performance, rivals even hardware-intensive Vector Quantization (VQ) methods, and delivers a 4.49times inference speed-up over full-precision models on an RTX 4090.",
+  "hf_url": "https://huggingface.co/papers/2602.05367",
+  "arxiv_url": "https://arxiv.org/abs/2602.05367",
+  "published_at": "2026-02-05T06:41:11.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": "SamsungResearch",
+  "tags": [
+    "residual binarization",
+    "quantization-aware training",
+    "QAT",
+    "inter-path adaptation",
+    "residual hierarchy",
+    "binary layers",
+    "error-compensation structure",
+    "RaBiT",
+    "Vector Quantization",
+    "VQ",
+    "inference speed-up",
+    "RTX 4090"
+  ],
+  "authors": [
+    "Youngcheon You",
+    "Banseok Lee",
+    "Minseop Choi",
+    "Seonyoung Kim",
+    "Hyochan Chong",
+    "Changdong Kim",
+    "Youngmin Kim",
+    "Dongkyu Kim"
+  ]
+}

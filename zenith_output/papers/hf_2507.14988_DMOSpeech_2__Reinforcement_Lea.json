@@ -1,0 +1,32 @@
+{
+  "id": "2507.14988",
+  "title": "DMOSpeech 2: Reinforcement Learning for Duration Prediction in\n  Metric-Optimized Speech Synthesis",
+  "abstract": "Diffusion-based text-to-speech (TTS) systems have made remarkable progress in\nzero-shot speech synthesis, yet optimizing all components for perceptual\nmetrics remains challenging. Prior work with DMOSpeech demonstrated direct\nmetric optimization for speech generation components, but duration prediction\nremained unoptimized. This paper presents DMOSpeech 2, which extends metric\noptimization to the duration predictor through a reinforcement learning\napproach. The proposed system implements a novel duration policy framework\nusing group relative preference optimization (GRPO) with speaker similarity and\nword error rate as reward signals. By optimizing this previously unoptimized\ncomponent, DMOSpeech 2 creates a more complete metric-optimized synthesis\npipeline. Additionally, this paper introduces teacher-guided sampling, a hybrid\napproach leveraging a teacher model for initial denoising steps before\ntransitioning to the student model, significantly improving output diversity\nwhile maintaining efficiency. Comprehensive evaluations demonstrate superior\nperformance across all metrics compared to previous systems, while reducing\nsampling steps by half without quality degradation. These advances represent a\nsignificant step toward speech synthesis systems with metric optimization\nacross multiple components. The audio samples, code and pre-trained models are\navailable at https://dmospeech2.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2507.14988",
+  "arxiv_url": "https://arxiv.org/abs/2507.14988",
+  "published_at": "2025-07-20T14:48:48.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/yl4579/DMOSpeech2",
+  "org": null,
+  "tags": [
+    "diffusion-based text-to-speech",
+    "DMOSpeech",
+    "duration prediction",
+    "reinforcement learning",
+    "group relative preference optimization",
+    "speaker similarity",
+    "word error rate",
+    "teacher-guided sampling",
+    "speech synthesis",
+    "metric optimization"
+  ],
+  "authors": [
+    "Yinghao Aaron Li",
+    "Xilin Jiang",
+    "Fei Tao",
+    "Cheng Niu",
+    "Kaifeng Xu",
+    "Juntong Song",
+    "Nima Mesgarani"
+  ]
+}

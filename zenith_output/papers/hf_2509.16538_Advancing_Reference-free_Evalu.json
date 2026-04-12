@@ -1,0 +1,26 @@
+{
+  "id": "2509.16538",
+  "title": "Advancing Reference-free Evaluation of Video Captions with Factual\n  Analysis",
+  "abstract": "Video captions offer concise snapshots of actors, objects, and actions within\na video, serving as valuable assets for applications such as question answering\nand event localization. However, acquiring human annotations for video captions\nis costly or even impractical, especially when dealing with diverse video\ndomains. Existing models trained on supervised datasets face challenges in\nevaluating performance across different domains due to the reliance on\nreference-based evaluation protocols, which necessitate ground truth captions.\nThis assumption is unrealistic for evaluating videos in the wild. To address\nthese limitations, we propose a reference-free evaluation framework that does\nnot require ground truth captions, focusing on factual grounding to ensure\naccurate assessment of caption quality. We introduce VC-Inspector, a novel\ncaption quality evaluator that is both reference-free and factually grounded.\nUtilizing large language models, we generate pseudo captions of varying quality\nbased on supervised data, which are subsequently used to train a multimodal\nmodel (i.e., Qwen2.5-VL) as the evaluator. Our approach demonstrates superior\nalignment with human judgments on the VATEX-Eval dataset, outperforming\nexisting methods. The performance also generalizes to image caption datasets,\nFlickr8K-Expert and Flickr8K-CF, when viewing images as 1-frame videos.\nOverall, VC-Inspector offers a scalable and generalizable solution for\nevaluating the factual accuracy of video captions, paving the way for more\neffective and objective assessment methodologies in diverse video domains.",
+  "hf_url": "https://huggingface.co/papers/2509.16538",
+  "arxiv_url": "https://arxiv.org/abs/2509.16538",
+  "published_at": "2025-09-20T05:04:41.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reference-free evaluation",
+    "factually grounded",
+    "caption quality evaluator",
+    "large language models",
+    "multimodal model",
+    "VATEX-Eval dataset",
+    "Flickr8K-Expert",
+    "Flickr8K-CF"
+  ],
+  "authors": [
+    "Shubhashis Roy Dipta",
+    "Tz-Ying Wu",
+    "Subarna Tripathi"
+  ]
+}

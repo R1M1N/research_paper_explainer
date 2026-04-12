@@ -1,0 +1,31 @@
+{
+  "id": "2507.02754",
+  "title": "Fast and Simplex: 2-Simplicial Attention in Triton",
+  "abstract": "Recent work has shown that training loss scales as a power law with both\nmodel size and the number of tokens, and that achieving compute-optimal models\nrequires scaling model size and token count together. However, these scaling\nlaws assume an infinite supply of data and apply primarily in compute-bound\nsettings. As modern large language models increasingly rely on massive\ninternet-scale datasets, the assumption that they are compute-bound is becoming\nless valid. This shift highlights the need for architectures that prioritize\ntoken efficiency.\n  In this work, we investigate the use of the 2-simplicial Transformer, an\narchitecture that generalizes standard dot-product attention to trilinear\nfunctions through an efficient Triton kernel implementation. We demonstrate\nthat the 2-simplicial Transformer achieves better token efficiency than\nstandard Transformers: for a fixed token budget, similarly sized models\noutperform their dot-product counterparts on tasks involving mathematics,\ncoding, reasoning, and logic. We quantify these gains by demonstrating that\n2-simplicial attention changes the exponent in the scaling laws for knowledge\nand reasoning tasks compared to dot product attention.",
+  "hf_url": "https://huggingface.co/papers/2507.02754",
+  "arxiv_url": "https://arxiv.org/abs/2507.02754",
+  "published_at": "2025-07-03T16:16:34.000Z",
+  "upvotes": 25,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "2-simplicial Transformer",
+    "trilinear functions",
+    "Triton kernel",
+    "dot-product attention",
+    "token efficiency",
+    "scaling laws",
+    "knowledge tasks",
+    "reasoning tasks"
+  ],
+  "authors": [
+    "Aurko Roy",
+    "Timothy Chou",
+    "Sai Surya Duvvuri",
+    "Sijia Chen",
+    "Jiecao Yu",
+    "Xiaodong Wang",
+    "Manzil Zaheer",
+    "Rohan Anil"
+  ]
+}

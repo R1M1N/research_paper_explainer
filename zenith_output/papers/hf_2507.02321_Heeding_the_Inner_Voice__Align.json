@@ -1,0 +1,30 @@
+{
+  "id": "2507.02321",
+  "title": "Heeding the Inner Voice: Aligning ControlNet Training via Intermediate\n  Features Feedback",
+  "abstract": "Despite significant progress in text-to-image diffusion models, achieving\nprecise spatial control over generated outputs remains challenging. ControlNet\naddresses this by introducing an auxiliary conditioning module, while\nControlNet++ further refines alignment through a cycle consistency loss applied\nonly to the final denoising steps. However, this approach neglects intermediate\ngeneration stages, limiting its effectiveness. We propose InnerControl, a\ntraining strategy that enforces spatial consistency across all diffusion steps.\nOur method trains lightweight convolutional probes to reconstruct input control\nsignals (e.g., edges, depth) from intermediate UNet features at every denoising\nstep. These probes efficiently extract signals even from highly noisy latents,\nenabling pseudo ground truth controls for training. By minimizing the\ndiscrepancy between predicted and target conditions throughout the entire\ndiffusion process, our alignment loss improves both control fidelity and\ngeneration quality. Combined with established techniques like ControlNet++,\nInnerControl achieves state-of-the-art performance across diverse conditioning\nmethods (e.g., edges, depth).",
+  "hf_url": "https://huggingface.co/papers/2507.02321",
+  "arxiv_url": "https://arxiv.org/abs/2507.02321",
+  "published_at": "2025-07-03T05:25:53.000Z",
+  "upvotes": 39,
+  "github_url": "https://github.com/ControlGenAI/InnerControl",
+  "org": null,
+  "tags": [
+    "ControlNet",
+    "ControlNet++",
+    "diffusion models",
+    "spatial control",
+    "auxiliary conditioning module",
+    "cycle consistency loss",
+    "denoising steps",
+    "UNet",
+    "convolutional probes",
+    "pseudo ground truth controls",
+    "alignment loss"
+  ],
+  "authors": [
+    "Nina Konovalova",
+    "Maxim Nikolaev",
+    "Andrey Kuznetsov",
+    "Aibek Alanov"
+  ]
+}

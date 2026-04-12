@@ -1,0 +1,34 @@
+{
+  "id": "2510.18250",
+  "title": "ssToken: Self-modulated and Semantic-aware Token Selection for LLM\n  Fine-tuning",
+  "abstract": "Data quality plays a critical role in enhancing supervised fine-tuning (SFT)\nfor large language models (LLMs), and token-level data selection has emerged as\na promising direction for its fine-grained nature. Despite their strong\nempirical performance, existing token-level selection methods share two key\nlimitations: (1) requiring training or accessing an additional reference model,\nand (2) relying solely on loss information for token selection, which cannot\nwell preserve semantically important tokens that are not favored by loss-based\nmetrics. To address these challenges, we propose ssToken, a Self-modulated and\nSemantic-aware Token Selection approach. ssToken leverages readily accessible\nhistory models to compute the per-token loss difference with the current model,\nwhich serves as a self-modulated signal that enables the model to adaptively\nselect tokens along its optimization trajectory, rather than relying on excess\nloss from an offline-trained reference model as in prior works. We further\nintroduce a semantic-aware, attention-based token importance estimation metric,\northogonal to loss-based selection and providing complementary semantic\ninformation for more effective filtering. Extensive experiments across\ndifferent model families and scales demonstrate that both self-modulated\nselection and semantic-aware selection alone outperform full-data fine-tuning,\nwhile their integration--ssToken--achieves synergistic gains and further\nsurpasses prior token-level selection methods, delivering performance\nimprovements while maintaining training efficiency.",
+  "hf_url": "https://huggingface.co/papers/2510.18250",
+  "arxiv_url": "https://arxiv.org/abs/2510.18250",
+  "published_at": "2025-10-21T03:21:04.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/jianke0604/ssToken",
+  "org": null,
+  "tags": [
+    "supervised fine-tuning",
+    "large language models",
+    "token-level selection",
+    "history models",
+    "per-token loss difference",
+    "self-modulated signal",
+    "semantic-aware",
+    "attention-based",
+    "token importance estimation",
+    "full-data fine-tuning",
+    "synergistic gains"
+  ],
+  "authors": [
+    "Xiaohan Qin",
+    "Xiaoxing Wang",
+    "Ning Liao",
+    "Cancheng Zhang",
+    "Xiangdong Zhang",
+    "Mingquan Feng",
+    "Jingzhi Wang",
+    "Junchi Yan"
+  ]
+}

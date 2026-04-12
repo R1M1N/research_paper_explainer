@@ -1,0 +1,34 @@
+{
+  "id": "2512.19673",
+  "title": "Bottom-up Policy Optimization: Your Language Model Policy Secretly Contains Internal Policies",
+  "abstract": "Existing reinforcement learning (RL) approaches treat large language models (LLMs) as a single unified policy, overlooking their internal mechanisms. Understanding how policy evolves across layers and modules is therefore crucial for enabling more targeted optimization and raveling out complex reasoning mechanisms. In this paper, we decompose the language model policy by leveraging the intrinsic split of the Transformer residual stream and the equivalence between the composition of hidden states with the unembedding matrix and the resulting samplable policy. This decomposition reveals Internal Layer Policies, corresponding to contributions from individual layers, and Internal Modular Policies, which align with the self-attention and feed-forward network (FFN) components within each layer. By analyzing the entropy of internal policy, we find that: (a) Early layers keep high entropy for exploration, top layers converge to near-zero entropy for refinement, with convergence patterns varying across model series. (b) LLama's prediction space rapidly converges in the final layer, whereas Qwen-series models, especially Qwen3, exhibit a more human-like, progressively structured reasoning pattern. Motivated by these findings, we propose Bottom-up Policy Optimization (BuPO), a novel RL paradigm that directly optimizes the internal layer policy during early training. By aligning training objective at lower layer, BuPO reconstructs foundational reasoning capabilities and achieves superior performance. Extensive experiments on complex reasoning benchmarks demonstrates the effectiveness of our method. Our code is available at https://github.com/Trae1ounG/BuPO.",
+  "hf_url": "https://huggingface.co/papers/2512.19673",
+  "arxiv_url": "https://arxiv.org/abs/2512.19673",
+  "published_at": "2025-12-22T18:51:48.000Z",
+  "upvotes": 64,
+  "github_url": "https://github.com/Trae1ounG/BuPO",
+  "org": "CASIA",
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "Transformer residual stream",
+    "unembedding matrix",
+    "Internal Layer Policies",
+    "Internal Modular Policies",
+    "self-attention",
+    "feed-forward network",
+    "entropy",
+    "Bottom-up Policy Optimization"
+  ],
+  "authors": [
+    "Yuqiao Tan",
+    "Minzheng Wang",
+    "Shizhu He",
+    "Huanxuan Liao",
+    "Chengfeng Zhao",
+    "Qiunan Lu",
+    "Tian Liang",
+    "Jun Zhao",
+    "Kang Liu"
+  ]
+}

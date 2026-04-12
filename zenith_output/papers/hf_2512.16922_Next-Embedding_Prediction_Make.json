@@ -1,0 +1,35 @@
+{
+  "id": "2512.16922",
+  "title": "Next-Embedding Prediction Makes Strong Vision Learners",
+  "abstract": "Inspired by the success of generative pretraining in natural language, we ask whether the same principles can yield strong self-supervised visual learners. Instead of training models to output features for downstream use, we train them to generate embeddings to perform predictive tasks directly. This work explores such a shift from learning representations to learning models. Specifically, models learn to predict future patch embeddings conditioned on past ones, using causal masking and stop gradient, which we refer to as Next-Embedding Predictive Autoregression (NEPA). We demonstrate that a simple Transformer pretrained on ImageNet-1k with next embedding prediction as its sole learning objective is effective - no pixel reconstruction, discrete tokens, contrastive loss, or task-specific heads. This formulation retains architectural simplicity and scalability, without requiring additional design complexity. NEPA achieves strong results across tasks, attaining 83.8% and 85.3% top-1 accuracy on ImageNet-1K with ViT-B and ViT-L backbones after fine-tuning, and transferring effectively to semantic segmentation on ADE20K. We believe generative pretraining from embeddings provides a simple, scalable, and potentially modality-agnostic alternative to visual self-supervised learning.",
+  "hf_url": "https://huggingface.co/papers/2512.16922",
+  "arxiv_url": "https://arxiv.org/abs/2512.16922",
+  "published_at": "2025-12-18T18:59:58.000Z",
+  "upvotes": 87,
+  "github_url": "https://github.com/SihanXU/nepa",
+  "org": "SixAILab",
+  "tags": [
+    "generative pretraining",
+    "predictive tasks",
+    "Next-Embedding Predictive Autoregression (NEPA)",
+    "causal masking",
+    "stop gradient",
+    "Transformer",
+    "ImageNet-1k",
+    "top-1 accuracy",
+    "ViT-B",
+    "ViT-L",
+    "semantic segmentation",
+    "ADE20K"
+  ],
+  "authors": [
+    "Sihan Xu",
+    "Ziqiao Ma",
+    "Wenhao Chai",
+    "Xuweiyi Chen",
+    "Weiyang Jin",
+    "Joyce Chai",
+    "Saining Xie",
+    "Stella X. Yu"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2502.15589",
+  "title": "LightThinker: Thinking Step-by-Step Compression",
+  "abstract": "Large language models (LLMs) have shown remarkable performance in complex\nreasoning tasks, but their efficiency is hindered by the substantial memory and\ncomputational costs associated with generating lengthy tokens. In this paper,\nwe propose LightThinker, a novel method that enables LLMs to dynamically\ncompress intermediate thoughts during reasoning. Inspired by human cognitive\nprocesses, LightThinker compresses verbose thought steps into compact\nrepresentations and discards the original reasoning chains, thereby\nsignificantly reducing the number of tokens stored in the context window. This\nis achieved by training the model on when and how to perform compression\nthrough data construction, mapping hidden states to condensed gist tokens, and\ncreating specialized attention masks. Additionally, we introduce the Dependency\n(Dep) metric to quantify the degree of compression by measuring the reliance on\nhistorical tokens during generation. Extensive experiments on four datasets and\ntwo models show that LightThinker reduces peak memory usage and inference time,\nwhile maintaining competitive accuracy. Our work provides a new direction for\nimproving the efficiency of LLMs in complex reasoning tasks without sacrificing\nperformance. Code will be released at https://github.com/zjunlp/LightThinker.",
+  "hf_url": "https://huggingface.co/papers/2502.15589",
+  "arxiv_url": "https://arxiv.org/abs/2502.15589",
+  "published_at": "2025-02-21T16:57:22.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/zjunlp/LightThinker",
+  "org": null,
+  "tags": [
+    "Large language models",
+    "LightThinker",
+    "intermediate thoughts",
+    "memory costs",
+    "computational costs",
+    "token compression",
+    "context window",
+    "data construction",
+    "hidden states",
+    "gist tokens",
+    "attention masks",
+    "Dependency metric",
+    "complex reasoning tasks"
+  ],
+  "authors": [
+    "Jintian Zhang",
+    "Yuqi Zhu",
+    "Mengshu Sun",
+    "Yujie Luo",
+    "Shuofei Qiao",
+    "Lun Du",
+    "Da Zheng",
+    "Huajun Chen",
+    "Ningyu Zhang"
+  ]
+}

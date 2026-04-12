@@ -1,0 +1,30 @@
+{
+  "id": "2505.06027",
+  "title": "Unilogit: Robust Machine Unlearning for LLMs Using Uniform-Target\n  Self-Distillation",
+  "abstract": "This paper introduces Unilogit, a novel self-distillation method for machine\nunlearning in Large Language Models. Unilogit addresses the challenge of\nselectively forgetting specific information while maintaining overall model\nutility, a critical task in compliance with data privacy regulations like GDPR.\nUnlike prior methods that rely on static hyperparameters or starting model\noutputs, Unilogit dynamically adjusts target logits to achieve a uniform\nprobability for the target token, leveraging the current model's outputs for\nmore accurate self-distillation targets. This approach not only eliminates the\nneed for additional hyperparameters but also enhances the model's ability to\napproximate the golden targets. Extensive experiments on public benchmarks and\nan in-house e-commerce dataset demonstrate Unilogit's superior performance in\nbalancing forget and retain objectives, outperforming state-of-the-art methods\nsuch as NPO and UnDIAL. Our analysis further reveals Unilogit's robustness\nacross various scenarios, highlighting its practical applicability and\neffectiveness in achieving efficacious machine unlearning.",
+  "hf_url": "https://huggingface.co/papers/2505.06027",
+  "arxiv_url": "https://arxiv.org/abs/2505.06027",
+  "published_at": "2025-05-09T13:19:09.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/eBay/unilogit-acl-2025",
+  "org": null,
+  "tags": [
+    "self-distillation",
+    "machine unlearning",
+    "Large Language Models",
+    "GDPR",
+    "hyperparameters",
+    "target logits",
+    "golden targets",
+    "NPO",
+    "UnDIAL"
+  ],
+  "authors": [
+    "Stefan Vasilev",
+    "Christian Herold",
+    "Baohao Liao",
+    "Seyyed Hadi Hashemi",
+    "Shahram Khadivi",
+    "Christof Monz"
+  ]
+}

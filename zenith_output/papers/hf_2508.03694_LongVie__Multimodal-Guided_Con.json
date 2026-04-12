@@ -1,0 +1,31 @@
+{
+  "id": "2508.03694",
+  "title": "LongVie: Multimodal-Guided Controllable Ultra-Long Video Generation",
+  "abstract": "Controllable ultra-long video generation is a fundamental yet challenging\ntask. Although existing methods are effective for short clips, they struggle to\nscale due to issues such as temporal inconsistency and visual degradation. In\nthis paper, we initially investigate and identify three key factors: separate\nnoise initialization, independent control signal normalization, and the\nlimitations of single-modality guidance. To address these issues, we propose\nLongVie, an end-to-end autoregressive framework for controllable long video\ngeneration. LongVie introduces two core designs to ensure temporal consistency:\n1) a unified noise initialization strategy that maintains consistent generation\nacross clips, and 2) global control signal normalization that enforces\nalignment in the control space throughout the entire video. To mitigate visual\ndegradation, LongVie employs 3) a multi-modal control framework that integrates\nboth dense (e.g., depth maps) and sparse (e.g., keypoints) control signals,\ncomplemented by 4) a degradation-aware training strategy that adaptively\nbalances modality contributions over time to preserve visual quality. We also\nintroduce LongVGenBench, a comprehensive benchmark consisting of 100\nhigh-resolution videos spanning diverse real-world and synthetic environments,\neach lasting over one minute. Extensive experiments show that LongVie achieves\nstate-of-the-art performance in long-range controllability, consistency, and\nquality.",
+  "hf_url": "https://huggingface.co/papers/2508.03694",
+  "arxiv_url": "https://arxiv.org/abs/2508.03694",
+  "published_at": "2025-08-05T17:59:58.000Z",
+  "upvotes": 52,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "autoregressive framework",
+    "temporal consistency",
+    "visual degradation",
+    "unified noise initialization",
+    "global control signal normalization",
+    "multi-modal control",
+    "degradation-aware training",
+    "LongVGenBench"
+  ],
+  "authors": [
+    "Jianxiong Gao",
+    "Zhaoxi Chen",
+    "Xian Liu",
+    "Jianfeng Feng",
+    "Chenyang Si",
+    "Yanwei Fu",
+    "Yu Qiao",
+    "Ziwei Liu"
+  ]
+}

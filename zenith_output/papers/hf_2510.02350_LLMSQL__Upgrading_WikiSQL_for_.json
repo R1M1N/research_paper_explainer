@@ -1,0 +1,32 @@
+{
+  "id": "2510.02350",
+  "title": "LLMSQL: Upgrading WikiSQL for the LLM Era of Text-to-SQL",
+  "abstract": "Converting natural language questions into SQL queries (Text-to-SQL) enables\nnon-expert users to interact with relational databases and has long been a\ncentral task for natural language interfaces to data. While the WikiSQL dataset\nplayed a key role in early NL2SQL research, its usage has declined due to\nstructural and annotation issues, including case sensitivity inconsistencies,\ndata type mismatches, syntax errors, and unanswered questions. We present\nLLMSQL, a systematic revision and transformation of WikiSQL designed for the\nLLM era. We classify these errors and implement automated methods for cleaning\nand re-annotation. To assess the impact of these improvements, we evaluated\nmultiple large language models (LLMs), including Gemma 3, LLaMA 3.2, Mistral\n7B, gpt-oss 20B, Phi-3.5 Mini, Qwen 2.5, OpenAI o4-mini, DeepSeek R1 and\nothers. Rather than serving as an update, LLMSQL is introduced as an LLM-ready\nbenchmark: unlike the original WikiSQL, tailored for pointer-network models\nselecting tokens from input, LLMSQL provides clean natural language questions\nand full SQL queries as plain text, enabling straightforward generation and\nevaluation for modern natural language-to-SQL models.",
+  "hf_url": "https://huggingface.co/papers/2510.02350",
+  "arxiv_url": "https://arxiv.org/abs/2510.02350",
+  "published_at": "2025-09-27T15:08:43.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/LLMSQL/llmsql-benchmark",
+  "org": "llmsql-bench",
+  "tags": [
+    "Text-to-SQL",
+    "NL2SQL",
+    "WikiSQL",
+    "LLM",
+    "Gemma 3",
+    "LLaMA 3.2",
+    "Mistral 7B",
+    "gpt-oss 20B",
+    "Phi-3.5 Mini",
+    "Qwen 2.5",
+    "OpenAI o4-mini",
+    "DeepSeek R1",
+    "pointer-network models"
+  ],
+  "authors": [
+    "Dzmitry Pihulski",
+    "Karol Charchut",
+    "Viktoria Novogrodskaia",
+    "Jan Koco\u0144"
+  ]
+}

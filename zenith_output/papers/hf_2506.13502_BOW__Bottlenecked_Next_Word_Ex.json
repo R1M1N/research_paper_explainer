@@ -1,0 +1,33 @@
+{
+  "id": "2506.13502",
+  "title": "BOW: Bottlenecked Next Word Exploration",
+  "abstract": "Large language models (LLMs) are typically trained via next-word prediction\n(NWP), which provides strong surface-level fluency but often lacks support for\nrobust reasoning. We propose BOttlenecked next Word exploration (BOW), a novel\nRL framework that rethinks NWP by introducing a reasoning bottleneck where a\npolicy model first generates a reasoning path rather than predicting the next\ntoken directly, after which a frozen judge model predicts the next token\ndistribution based solely on this reasoning path. We train the policy model\nusing GRPO with rewards that quantify how effectively the reasoning path\nfacilitates next-word recovery. Compared with other continual pretraining\nbaselines, we show that BOW improves both the general and next-word reasoning\ncapabilities of the base model, evaluated on various benchmarks. Our findings\nshow that BOW can serve as an effective and scalable alternative to vanilla\nNWP.",
+  "hf_url": "https://huggingface.co/papers/2506.13502",
+  "arxiv_url": "https://arxiv.org/abs/2506.13502",
+  "published_at": "2025-06-16T13:58:54.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLMs",
+    "next-word prediction",
+    "NWP",
+    "BOttlenecked next Word exploration",
+    "BOW",
+    "RL",
+    "policy model",
+    "frozen judge model",
+    "reasoning path",
+    "GRPO",
+    "continual pretraining",
+    "general reasoning",
+    "next-word reasoning"
+  ],
+  "authors": [
+    "Ming Shen",
+    "Zhikun Xu",
+    "Xiao Ye",
+    "Jacob Dineen",
+    "Ben Zhou"
+  ]
+}

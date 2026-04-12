@@ -1,0 +1,32 @@
+{
+  "id": "2509.19803",
+  "title": "VCRL: Variance-based Curriculum Reinforcement Learning for Large\n  Language Models",
+  "abstract": "Policy-based reinforcement learning currently plays an important role in\nimproving LLMs on mathematical reasoning tasks. However, existing rollout-based\nreinforcement learning methods (GRPO, DAPO, GSPO, etc.) fail to explicitly\nconsider LLMs' learning ability for samples of different difficulty levels,\nwhich is contrary to the human cognitive process of mathematical reasoning\ntasks from easy to difficult. Intuitively, we find that the variance of the\nrollout group's reward in RLVR partly reflects the difficulty of the current\nsample for LLMs. Samples that are too easy or too difficult have a lower\nvariance, while samples with moderate difficulty have a higher variance. Based\non this, we propose VCRL, a curriculum reinforcement learning framework that\ndynamically controls the difficulty of training samples based on the variance\nof group rewards. Experiments on five mathematical benchmarks and two models\nreveal the advantages of VCRL over the current LLM RL baselines.",
+  "hf_url": "https://huggingface.co/papers/2509.19803",
+  "arxiv_url": "https://arxiv.org/abs/2509.19803",
+  "published_at": "2025-09-24T06:38:58.000Z",
+  "upvotes": 120,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "policy-based reinforcement learning",
+    "rollout-based reinforcement learning",
+    "GRPO",
+    "DAPO",
+    "GSPO",
+    "RLVR",
+    "curriculum reinforcement learning",
+    "VCRL",
+    "mathematical reasoning tasks",
+    "reward variance"
+  ],
+  "authors": [
+    "Guochao Jiang",
+    "Wenfeng Feng",
+    "Guofeng Quan",
+    "Chuzhan Hao",
+    "Yuewei Zhang",
+    "Guohua Liu",
+    "Hao Wang"
+  ]
+}

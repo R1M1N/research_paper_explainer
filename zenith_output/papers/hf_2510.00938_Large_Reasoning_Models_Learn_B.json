@@ -1,0 +1,34 @@
+{
+  "id": "2510.00938",
+  "title": "Large Reasoning Models Learn Better Alignment from Flawed Thinking",
+  "abstract": "Large reasoning models (LRMs) \"think\" by generating structured\nchain-of-thought (CoT) before producing a final answer, yet they still lack the\nability to reason critically about safety alignment and are easily biased when\na flawed premise is injected into their thought process. We propose RECAP\n(Robust Safety Alignment via Counter-Aligned Prefilling), a principled\nreinforcement learning (RL) method for post-training that explicitly teaches\nmodels to override flawed reasoning trajectories and reroute to safe and\nhelpful responses. RECAP trains on a mixture of synthetically generated\ncounter-aligned CoT prefills and standard prompts, requires no additional\ntraining cost or modifications beyond vanilla reinforcement learning from human\nfeedback (RLHF), and substantially improves safety and jailbreak robustness,\nreduces overrefusal, and preserves core reasoning capability -- all while\nmaintaining inference token budget. Extensive analysis shows that RECAP-trained\nmodels engage in self-reflection more frequently and remain robust under\nadaptive attacks, preserving safety even after repeated attempts to override\ntheir reasoning.",
+  "hf_url": "https://huggingface.co/papers/2510.00938",
+  "arxiv_url": "https://arxiv.org/abs/2510.00938",
+  "published_at": "2025-10-01T14:15:43.000Z",
+  "upvotes": 59,
+  "github_url": null,
+  "org": "MetaSuperintelligenceLab",
+  "tags": [
+    "chain-of-thought",
+    "reinforcement learning",
+    "counter-aligned prefills",
+    "standard prompts",
+    "reinforcement learning from human feedback",
+    "jailbreak robustness",
+    "overrefusal",
+    "self-reflection",
+    "adaptive attacks"
+  ],
+  "authors": [
+    "ShengYun Peng",
+    "Eric Smith",
+    "Ivan Evtimov",
+    "Song Jiang",
+    "Pin-Yu Chen",
+    "Hongyuan Zhan",
+    "Haozhu Wang",
+    "Duen Horng Chau",
+    "Mahesh Pasupuleti",
+    "Jianfeng Chi"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2507.11539",
+  "title": "Streaming 4D Visual Geometry Transformer",
+  "abstract": "Perceiving and reconstructing 4D spatial-temporal geometry from videos is a\nfundamental yet challenging computer vision task. To facilitate interactive and\nreal-time applications, we propose a streaming 4D visual geometry transformer\nthat shares a similar philosophy with autoregressive large language models. We\nexplore a simple and efficient design and employ a causal transformer\narchitecture to process the input sequence in an online manner. We use temporal\ncausal attention and cache the historical keys and values as implicit memory to\nenable efficient streaming long-term 4D reconstruction. This design can handle\nreal-time 4D reconstruction by incrementally integrating historical information\nwhile maintaining high-quality spatial consistency. For efficient training, we\npropose to distill knowledge from the dense bidirectional visual geometry\ngrounded transformer (VGGT) to our causal model. For inference, our model\nsupports the migration of optimized efficient attention operator (e.g.,\nFlashAttention) from the field of large language models. Extensive experiments\non various 4D geometry perception benchmarks demonstrate that our model\nincreases the inference speed in online scenarios while maintaining competitive\nperformance, paving the way for scalable and interactive 4D vision systems.\nCode is available at: https://github.com/wzzheng/StreamVGGT.",
+  "hf_url": "https://huggingface.co/papers/2507.11539",
+  "arxiv_url": "https://arxiv.org/abs/2507.11539",
+  "published_at": "2025-07-15T17:59:57.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/wzzheng/StreamVGGT",
+  "org": null,
+  "tags": [
+    "4D spatial-temporal geometry",
+    "streaming 4D visual geometry transformer",
+    "causal transformer architecture",
+    "temporal causal attention",
+    "implicit memory",
+    "real-time 4D reconstruction",
+    "spatial consistency",
+    "knowledge distillation",
+    "dense bidirectional visual geometry grounded transformer (VGGT)",
+    "FlashAttention",
+    "4D geometry perception benchmarks"
+  ],
+  "authors": [
+    "Dong Zhuo",
+    "Wenzhao Zheng",
+    "Jiahe Guo",
+    "Yuqi Wu",
+    "Jie Zhou",
+    "Jiwen Lu"
+  ]
+}

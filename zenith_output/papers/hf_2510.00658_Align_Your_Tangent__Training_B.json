@@ -1,0 +1,33 @@
+{
+  "id": "2510.00658",
+  "title": "Align Your Tangent: Training Better Consistency Models via\n  Manifold-Aligned Tangents",
+  "abstract": "With diffusion and flow matching models achieving state-of-the-art generating\nperformance, the interest of the community now turned to reducing the inference\ntime without sacrificing sample quality. Consistency Models (CMs), which are\ntrained to be consistent on diffusion or probability flow ordinary differential\nequation (PF-ODE) trajectories, enable one or two-step flow or diffusion\nsampling. However, CMs typically require prolonged training with large batch\nsizes to obtain competitive sample quality. In this paper, we examine the\ntraining dynamics of CMs near convergence and discover that CM tangents -- CM\noutput update directions -- are quite oscillatory, in the sense that they move\nparallel to the data manifold, not towards the manifold. To mitigate\noscillatory tangents, we propose a new loss function, called the manifold\nfeature distance (MFD), which provides manifold-aligned tangents that point\ntoward the data manifold. Consequently, our method -- dubbed Align Your Tangent\n(AYT) -- can accelerate CM training by orders of magnitude and even out-perform\nthe learned perceptual image patch similarity metric (LPIPS). Furthermore, we\nfind that our loss enables training with extremely small batch sizes without\ncompromising sample quality. Code: https://github.com/1202kbs/AYT",
+  "hf_url": "https://huggingface.co/papers/2510.00658",
+  "arxiv_url": "https://arxiv.org/abs/2510.00658",
+  "published_at": "2025-10-01T08:35:18.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/1202kbs/AYT",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "flow matching models",
+    "Consistency Models",
+    "CMs",
+    "diffusion sampling",
+    "probability flow ordinary differential equation",
+    "PF-ODE",
+    "training dynamics",
+    "CM tangents",
+    "manifold feature distance",
+    "MFD",
+    "Align Your Tangent",
+    "AYT",
+    "learned perceptual image patch similarity metric",
+    "LPIPS"
+  ],
+  "authors": [
+    "Beomsu Kim",
+    "Byunghee Cha",
+    "Jong Chul Ye"
+  ]
+}

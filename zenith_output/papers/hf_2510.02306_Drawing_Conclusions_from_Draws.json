@@ -1,0 +1,27 @@
+{
+  "id": "2510.02306",
+  "title": "Drawing Conclusions from Draws: Rethinking Preference Semantics in\n  Arena-Style LLM Evaluation",
+  "abstract": "In arena-style evaluation of large language models (LLMs), two LLMs respond\nto a user query, and the user chooses the winning response or deems the\n\"battle\" a draw, resulting in an adjustment to the ratings of both models. The\nprevailing approach for modeling these rating dynamics is to view battles as\ntwo-player game matches, as in chess, and apply the Elo rating system and its\nderivatives. In this paper, we critically examine this paradigm. Specifically,\nwe question whether a draw genuinely means that the two models are equal and\nhence whether their ratings should be equalized. Instead, we conjecture that\ndraws are more indicative of query difficulty: if the query is too easy, then\nboth models are more likely to succeed equally. On three real-world arena\ndatasets, we show that ignoring rating updates for draws yields a 1-3% relative\nincrease in battle outcome prediction accuracy (which includes draws) for all\nfour rating systems studied. Further analyses suggest that draws occur more for\nqueries rated as very easy and those as highly objective, with risk ratios of\n1.37 and 1.35, respectively. We recommend future rating systems to reconsider\nexisting draw semantics and to account for query properties in rating updates.",
+  "hf_url": "https://huggingface.co/papers/2510.02306",
+  "arxiv_url": "https://arxiv.org/abs/2510.02306",
+  "published_at": "2025-10-02T17:59:41.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/daemon/lmarena-draws",
+  "org": "UniversityCollegeLondon",
+  "tags": [
+    "arena-style evaluation",
+    "large language models",
+    "Elo rating system",
+    "battle outcome prediction",
+    "query difficulty",
+    "query properties"
+  ],
+  "authors": [
+    "Raphael Tang",
+    "Crystina Zhang",
+    "Wenyan Li",
+    "Carmen Lai",
+    "Pontus Stenetorp",
+    "Yao Lu"
+  ]
+}

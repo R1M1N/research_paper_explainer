@@ -1,0 +1,36 @@
+{
+  "id": "2507.16038",
+  "title": "Discovering and using Spelke segments",
+  "abstract": "Segments in computer vision are often defined by semantic considerations and\nare highly dependent on category-specific conventions. In contrast,\ndevelopmental psychology suggests that humans perceive the world in terms of\nSpelke objects--groupings of physical things that reliably move together when\nacted on by physical forces. Spelke objects thus operate on category-agnostic\ncausal motion relationships which potentially better support tasks like\nmanipulation and planning. In this paper, we first benchmark the Spelke object\nconcept, introducing the SpelkeBench dataset that contains a wide variety of\nwell-defined Spelke segments in natural images. Next, to extract Spelke\nsegments from images algorithmically, we build SpelkeNet, a class of visual\nworld models trained to predict distributions over future motions. SpelkeNet\nsupports estimation of two key concepts for Spelke object discovery: (1) the\nmotion affordance map, identifying regions likely to move under a poke, and (2)\nthe expected-displacement map, capturing how the rest of the scene will move.\nThese concepts are used for \"statistical counterfactual probing\", where diverse\n\"virtual pokes\" are applied on regions of high motion-affordance, and the\nresultant expected displacement maps are used define Spelke segments as\nstatistical aggregates of correlated motion statistics. We find that SpelkeNet\noutperforms supervised baselines like SegmentAnything (SAM) on SpelkeBench.\nFinally, we show that the Spelke concept is practically useful for downstream\napplications, yielding superior performance on the 3DEditBench benchmark for\nphysical object manipulation when used in a variety of off-the-shelf object\nmanipulation models.",
+  "hf_url": "https://huggingface.co/papers/2507.16038",
+  "arxiv_url": "https://arxiv.org/abs/2507.16038",
+  "published_at": "2025-07-21T20:11:57.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/neuroailab/SpelkeNet",
+  "org": null,
+  "tags": [
+    "Spelke objects",
+    "SpelkeBench",
+    "SpelkeNet",
+    "visual world models",
+    "motion affordance map",
+    "expected-displacement map",
+    "statistical counterfactual probing",
+    "3DEditBench"
+  ],
+  "authors": [
+    "Rahul Venkatesh",
+    "Klemen Kotar",
+    "Lilian Naing Chen",
+    "Seungwoo Kim",
+    "Luca Thomas Wheeler",
+    "Jared Watrous",
+    "Ashley Xu",
+    "Gia Ancone",
+    "Wanhee Lee",
+    "Honglin Chen",
+    "Daniel Bear",
+    "Stefan Stojanov",
+    "Daniel Yamins"
+  ]
+}

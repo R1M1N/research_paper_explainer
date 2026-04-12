@@ -1,0 +1,37 @@
+{
+  "id": "2502.04728",
+  "title": "Generating Symbolic World Models via Test-time Scaling of Large Language\n  Models",
+  "abstract": "Solving complex planning problems requires Large Language Models (LLMs) to\nexplicitly model the state transition to avoid rule violations, comply with\nconstraints, and ensure optimality-a task hindered by the inherent ambiguity of\nnatural language. To overcome such ambiguity, Planning Domain Definition\nLanguage (PDDL) is leveraged as a planning abstraction that enables precise and\nformal state descriptions. With PDDL, we can generate a symbolic world model\nwhere classic searching algorithms, such as A*, can be seamlessly applied to\nfind optimal plans. However, directly generating PDDL domains with current LLMs\nremains an open challenge due to the lack of PDDL training data. To address\nthis challenge, we propose to scale up the test-time computation of LLMs to\nenhance their PDDL reasoning capabilities, thereby enabling the generation of\nhigh-quality PDDL domains. Specifically, we introduce a simple yet effective\nalgorithm, which first employs a Best-of-N sampling approach to improve the\nquality of the initial solution and then refines the solution in a fine-grained\nmanner with verbalized machine learning. Our method outperforms o1-mini by a\nconsiderable margin in the generation of PDDL domain, achieving over 50%\nsuccess rate on two tasks (i.e., generating PDDL domains from natural language\ndescription or PDDL problems). This is done without requiring additional\ntraining. By taking advantage of PDDL as state abstraction, our method is able\nto outperform current state-of-the-art methods on almost all competition-level\nplanning tasks.",
+  "hf_url": "https://huggingface.co/papers/2502.04728",
+  "arxiv_url": "https://arxiv.org/abs/2502.04728",
+  "published_at": "2025-02-07T07:52:25.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/VMLPDDL/VML_PDDL",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "Planning Domain Definition Language",
+    "PDDL",
+    "state transition",
+    "rule violations",
+    "constraints",
+    "ambiguity",
+    "symbolic world model",
+    "A*",
+    "Best-of-N sampling",
+    "verbalized machine learning",
+    "success rate",
+    "competition-level planning tasks"
+  ],
+  "authors": [
+    "Zhouliang Yu",
+    "Yuhuan Yuan",
+    "Tim Z. Xiao",
+    "Fuxiang Frank Xia",
+    "Jie Fu",
+    "Ge Zhang",
+    "Ge Lin",
+    "Weiyang Liu"
+  ]
+}

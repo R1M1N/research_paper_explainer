@@ -1,0 +1,29 @@
+{
+  "id": "2511.02243",
+  "title": "When Modalities Conflict: How Unimodal Reasoning Uncertainty Governs\n  Preference Dynamics in MLLMs",
+  "abstract": "Multimodal large language models (MLLMs) must resolve conflicts when\ndifferent modalities provide contradictory information, a process we term\nmodality following. Prior work measured this behavior only with coarse\ndataset-level statistics, overlooking the influence of model's confidence in\nunimodal reasoning. In this paper, we introduce a new framework that decomposes\nmodality following into two fundamental factors: relative reasoning uncertainty\n(the case-specific confidence gap between unimodal predictions) and inherent\nmodality preference( a model's stable bias when uncertainties are balanced). To\nvalidate this framework, we construct a controllable dataset that\nsystematically varies the reasoning difficulty of visual and textual inputs.\nUsing entropy as a fine-grained uncertainty metric, we uncover a universal law:\nthe probability of following a modality decreases monotonically as its relative\nuncertainty increases. At the relative difficulty level where the model tends\nto follow both modalities with comparable probability what we call the balance\npoint, a practical indicator of the model's inherent preference. Unlike\ntraditional macro-level ratios, this measure offers a more principled and less\nconfounded way to characterize modality bias, disentangling it from unimodal\ncapabilities and dataset artifacts. Further, by probing layer-wise predictions,\nwe reveal the internal mechanism of oscillation: in ambiguous regions near the\nbalance point, models vacillate between modalities across layers, explaining\nexternally observed indecision. Together, these findings establish relative\nuncertainty and inherent preference as the two governing principles of modality\nfollowing, offering both a quantitative framework and mechanistic insight into\nhow MLLMs resolve conflicting information.",
+  "hf_url": "https://huggingface.co/papers/2511.02243",
+  "arxiv_url": "https://arxiv.org/abs/2511.02243",
+  "published_at": "2025-11-04T04:11:31.000Z",
+  "upvotes": 25,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "modality following",
+    "relative reasoning uncertainty",
+    "inherent modality preference",
+    "entropy",
+    "balance point",
+    "layer-wise predictions"
+  ],
+  "authors": [
+    "Zhuoran Zhang",
+    "Tengyue Wang",
+    "Xilin Gong",
+    "Yang Shi",
+    "Haotian Wang",
+    "Di Wang",
+    "Lijie Hu"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2510.00225",
+  "title": "TGPO: Temporal Grounded Policy Optimization for Signal Temporal Logic\n  Tasks",
+  "abstract": "Learning control policies for complex, long-horizon tasks is a central\nchallenge in robotics and autonomous systems. Signal Temporal Logic (STL)\noffers a powerful and expressive language for specifying such tasks, but its\nnon-Markovian nature and inherent sparse reward make it difficult to be solved\nvia standard Reinforcement Learning (RL) algorithms. Prior RL approaches focus\nonly on limited STL fragments or use STL robustness scores as sparse terminal\nrewards. In this paper, we propose TGPO, Temporal Grounded Policy Optimization,\nto solve general STL tasks. TGPO decomposes STL into timed subgoals and\ninvariant constraints and provides a hierarchical framework to tackle the\nproblem. The high-level component of TGPO proposes concrete time allocations\nfor these subgoals, and the low-level time-conditioned policy learns to achieve\nthe sequenced subgoals using a dense, stage-wise reward signal. During\ninference, we sample various time allocations and select the most promising\nassignment for the policy network to rollout the solution trajectory. To foster\nefficient policy learning for complex STL with multiple subgoals, we leverage\nthe learned critic to guide the high-level temporal search via\nMetropolis-Hastings sampling, focusing exploration on temporally feasible\nsolutions. We conduct experiments on five environments, ranging from\nlow-dimensional navigation to manipulation, drone, and quadrupedal locomotion.\nUnder a wide range of STL tasks, TGPO significantly outperforms\nstate-of-the-art baselines (especially for high-dimensional and long-horizon\ncases), with an average of 31.6% improvement in task success rate compared to\nthe best baseline. The code will be available at\nhttps://github.com/mengyuest/TGPO",
+  "hf_url": "https://huggingface.co/papers/2510.00225",
+  "arxiv_url": "https://arxiv.org/abs/2510.00225",
+  "published_at": "2025-09-30T19:51:05.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/mengyuest/TGPO",
+  "org": "MIT",
+  "tags": [
+    "Signal Temporal Logic (STL)",
+    "Reinforcement Learning (RL)",
+    "timed subgoals",
+    "invariant constraints",
+    "hierarchical framework",
+    "time-conditioned policy",
+    "dense",
+    "stage-wise reward signal",
+    "Metropolis-Hastings sampling",
+    "temporal search",
+    "task success rate"
+  ],
+  "authors": [
+    "Yue Meng",
+    "Fei Chen",
+    "Chuchu Fan"
+  ]
+}

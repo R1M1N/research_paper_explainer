@@ -1,0 +1,38 @@
+{
+  "id": "2505.02735",
+  "title": "FormalMATH: Benchmarking Formal Mathematical Reasoning of Large Language\n  Models",
+  "abstract": "Formal mathematical reasoning remains a critical challenge for artificial\nintelligence, hindered by limitations of existing benchmarks in scope and\nscale. To address this, we present FormalMATH, a large-scale Lean4 benchmark\ncomprising 5,560 formally verified problems spanning from high-school Olympiad\nchallenges to undergraduate-level theorems across diverse domains (e.g.,\nalgebra, applied mathematics, calculus, number theory, and discrete\nmathematics). To mitigate the inefficiency of manual formalization, we\nintroduce a novel human-in-the-loop autoformalization pipeline that integrates:\n(1) specialized large language models (LLMs) for statement autoformalization,\n(2) multi-LLM semantic verification, and (3) negation-based disproof filtering\nstrategies using off-the-shelf LLM-based provers. This approach reduces expert\nannotation costs by retaining 72.09% of statements before manual verification\nwhile ensuring fidelity to the original natural-language problems. Our\nevaluation of state-of-the-art LLM-based theorem provers reveals significant\nlimitations: even the strongest models achieve only 16.46% success rate under\npractical sampling budgets, exhibiting pronounced domain bias (e.g., excelling\nin algebra but failing in calculus) and over-reliance on simplified automation\ntactics. Notably, we identify a counterintuitive inverse relationship between\nnatural-language solution guidance and proof success in chain-of-thought\nreasoning scenarios, suggesting that human-written informal reasoning\nintroduces noise rather than clarity in the formal reasoning settings. We\nbelieve that FormalMATH provides a robust benchmark for benchmarking formal\nmathematical reasoning.",
+  "hf_url": "https://huggingface.co/papers/2505.02735",
+  "arxiv_url": "https://arxiv.org/abs/2505.02735",
+  "published_at": "2025-05-05T15:37:00.000Z",
+  "upvotes": 33,
+  "github_url": "https://github.com/Sphere-AI-Lab/FormalMATH-Bench",
+  "org": null,
+  "tags": [
+    "Lean4",
+    "autoformalization",
+    "large language models",
+    "multi-LLM",
+    "semantic verification",
+    "negation-based disproof filtering",
+    "formal mathematical reasoning",
+    "theorem provers",
+    "domain bias",
+    "chain-of-thought reasoning"
+  ],
+  "authors": [
+    "Zhouliang Yu",
+    "Ruotian Peng",
+    "Keyi Ding",
+    "Yizhe Li",
+    "Zhongyuan Peng",
+    "Minghao Liu",
+    "Yifan Zhang",
+    "Zheng Yuan",
+    "Huajian Xin",
+    "Wenhao Huang",
+    "Yandong Wen",
+    "Ge Zhang",
+    "Weiyang Liu"
+  ]
+}

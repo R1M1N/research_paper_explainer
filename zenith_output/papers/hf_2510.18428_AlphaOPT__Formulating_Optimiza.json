@@ -1,0 +1,42 @@
+{
+  "id": "2510.18428",
+  "title": "AlphaOPT: Formulating Optimization Programs with Self-Improving LLM\n  Experience Library",
+  "abstract": "Optimization modeling enables critical decisions across industries but\nremains difficult to automate: informal language must be mapped to precise\nmathematical formulations and executable solver code. Prior LLM approaches\neither rely on brittle prompting or costly retraining with limited\ngeneralization. We present AlphaOPT, a self-improving experience library that\nenables an LLM to learn from limited demonstrations (even answers alone,\nwithout gold-standard programs) and solver feedback - without annotated\nreasoning traces or parameter updates. AlphaOPT operates in a continual\ntwo-phase cycle: (i) a Library Learning phase that reflects on failed attempts,\nextracting solver-verified, structured insights as {taxonomy, condition,\nexplanation, example}; and (ii) a Library Evolution phase that diagnoses\nretrieval misalignments and refines the applicability conditions of stored\ninsights, improving transfer across tasks. This design (1) learns efficiently\nfrom limited demonstrations without curated rationales, (2) expands continually\nwithout costly retraining by updating the library rather than model weights,\nand (3) makes knowledge explicit and interpretable for human inspection and\nintervention. Experiments show that AlphaOPT steadily improves with more data\n(65% to 72% from 100 to 300 training items) and surpasses the strongest\nbaseline by 7.7% on the out-of-distribution OptiBench dataset when trained only\non answers. Code and data are available at:\nhttps://github.com/Minw913/AlphaOPT.",
+  "hf_url": "https://huggingface.co/papers/2510.18428",
+  "arxiv_url": "https://arxiv.org/abs/2510.18428",
+  "published_at": "2025-10-21T09:03:26.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/Minw913/AlphaOPT",
+  "org": null,
+  "tags": [
+    "LLM",
+    "AlphaOPT",
+    "Library Learning",
+    "Library Evolution",
+    "solver-verified",
+    "structured insights",
+    "taxonomy",
+    "condition",
+    "explanation",
+    "example",
+    "retrieval misalignments",
+    "applicability conditions",
+    "transfer across tasks",
+    "OptiBench dataset"
+  ],
+  "authors": [
+    "Minwei Kong",
+    "Ao Qu",
+    "Xiaotong Guo",
+    "Wenbin Ouyang",
+    "Chonghe Jiang",
+    "Han Zheng",
+    "Yining Ma",
+    "Dingyi Zhuang",
+    "Yuhan Tang",
+    "Junyi Li",
+    "Hai Wang",
+    "Cathy Wu",
+    "Jinhua Zhao"
+  ]
+}

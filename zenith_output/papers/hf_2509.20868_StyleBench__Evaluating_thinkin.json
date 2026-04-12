@@ -1,0 +1,36 @@
+{
+  "id": "2509.20868",
+  "title": "StyleBench: Evaluating thinking styles in Large Language Models",
+  "abstract": "The effectiveness of Large Language Models (LLMs) is heavily influenced by\nthe reasoning strategies, or styles of thought, employed in their prompts.\nHowever, the interplay between these reasoning styles, model architecture, and\ntask type remains poorly understood. To address this, we introduce StyleBench,\na comprehensive benchmark for systematically evaluating reasoning styles across\ndiverse tasks and models. We assess five representative reasoning styles,\nincluding Chain of Thought (CoT), Tree of Thought (ToT), Algorithm of Thought\n(AoT), Sketch of Thought (SoT), and Chain-of-Draft (CoD) on five reasoning\ntasks, using 15 open-source models from major families (LLaMA, Qwen, Mistral,\nGemma, GPT-OSS, Phi, and DeepSeek) ranging from 270M to 120B parameters. Our\nlarge-scale analysis reveals that no single style is universally optimal. We\ndemonstrate that strategy efficacy is highly contingent on both model scale and\ntask type: search-based methods (AoT, ToT) excel in open-ended problems but\nrequire large-scale models, while concise styles (SoT, CoD) achieve radical\nefficiency gains on well-defined tasks. Furthermore, we identify key behavioral\npatterns: smaller models frequently fail to follow output instructions and\ndefault to guessing, while reasoning robustness emerges as a function of scale.\nOur findings offer a crucial roadmap for selecting optimal reasoning strategies\nbased on specific constraints, we open source the benchmark in\nhttps://github.com/JamesJunyuGuo/Style_Bench.",
+  "hf_url": "https://huggingface.co/papers/2509.20868",
+  "arxiv_url": "https://arxiv.org/abs/2509.20868",
+  "published_at": "2025-09-25T08:00:39.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/JamesJunyuGuo/Style_Bench",
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "Chain of Thought (CoT)",
+    "Tree of Thought (ToT)",
+    "Algorithm of Thought (AoT)",
+    "Sketch of Thought (SoT)",
+    "Chain-of-Draft (CoD)",
+    "StyleBench",
+    "open-source models",
+    "LLaMA",
+    "Qwen",
+    "Mistral",
+    "Gemma",
+    "GPT-OSS",
+    "Phi",
+    "DeepSeek",
+    "reasoning robustness"
+  ],
+  "authors": [
+    "Junyu Guo",
+    "Shangding Gu",
+    "Ming Jin",
+    "Costas Spanos",
+    "Javad Lavaei"
+  ]
+}

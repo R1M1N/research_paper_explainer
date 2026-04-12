@@ -1,0 +1,33 @@
+{
+  "id": "2505.20914",
+  "title": "Geometry-Editable and Appearance-Preserving Object Compositon",
+  "abstract": "General object composition (GOC) aims to seamlessly integrate a target object\ninto a background scene with desired geometric properties, while simultaneously\npreserving its fine-grained appearance details. Recent approaches derive\nsemantic embeddings and integrate them into advanced diffusion models to enable\ngeometry-editable generation. However, these highly compact embeddings encode\nonly high-level semantic cues and inevitably discard fine-grained appearance\ndetails. We introduce a Disentangled Geometry-editable and\nAppearance-preserving Diffusion (DGAD) model that first leverages semantic\nembeddings to implicitly capture the desired geometric transformations and then\nemploys a cross-attention retrieval mechanism to align fine-grained appearance\nfeatures with the geometry-edited representation, facilitating both precise\ngeometry editing and faithful appearance preservation in object composition.\nSpecifically, DGAD builds on CLIP/DINO-derived and reference networks to\nextract semantic embeddings and appearance-preserving representations, which\nare then seamlessly integrated into the encoding and decoding pipelines in a\ndisentangled manner. We first integrate the semantic embeddings into\npre-trained diffusion models that exhibit strong spatial reasoning capabilities\nto implicitly capture object geometry, thereby facilitating flexible object\nmanipulation and ensuring effective editability. Then, we design a dense\ncross-attention mechanism that leverages the implicitly learned object geometry\nto retrieve and spatially align appearance features with their corresponding\nregions, ensuring faithful appearance consistency. Extensive experiments on\npublic benchmarks demonstrate the effectiveness of the proposed DGAD framework.",
+  "hf_url": "https://huggingface.co/papers/2505.20914",
+  "arxiv_url": "https://arxiv.org/abs/2505.20914",
+  "published_at": "2025-05-27T09:05:28.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/jianmanlincjx/DGAD",
+  "org": null,
+  "tags": [
+    "disentangled geometry-editable",
+    "appearance-preserving diffusion",
+    "diffusion models",
+    "cross-attention retrieval",
+    "CLIP/DINO",
+    "reference networks",
+    "semantic embeddings",
+    "appearance-preserving representations",
+    "flexible object manipulation",
+    "spatial reasoning capabilities",
+    "dense cross-attention mechanism",
+    "public benchmarks"
+  ],
+  "authors": [
+    "Jianman Lin",
+    "Haojie Li",
+    "Chunmei Qing",
+    "Zhijing Yang",
+    "Liang Lin",
+    "Tianshui Chen"
+  ]
+}

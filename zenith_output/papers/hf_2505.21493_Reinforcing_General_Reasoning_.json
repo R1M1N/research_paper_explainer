@@ -1,0 +1,33 @@
+{
+  "id": "2505.21493",
+  "title": "Reinforcing General Reasoning without Verifiers",
+  "abstract": "The recent paradigm shift towards training large language models (LLMs) using\nDeepSeek-R1-Zero-style reinforcement learning (RL) on verifiable rewards has\nled to impressive advancements in code and mathematical reasoning. However,\nthis methodology is limited to tasks where rule-based answer verification is\npossible and does not naturally extend to real-world domains such as chemistry,\nhealthcare, engineering, law, biology, business, and economics. Current\npractical workarounds use an additional LLM as a model-based verifier; however,\nthis introduces issues such as reliance on a strong verifier LLM,\nsusceptibility to reward hacking, and the practical burden of maintaining the\nverifier model in memory during training. To address this and extend\nDeepSeek-R1-Zero-style training to general reasoning domains, we propose a\nverifier-free method (VeriFree) that bypasses answer verification and instead\nuses RL to directly maximize the probability of generating the reference\nanswer. We compare VeriFree with verifier-based methods and demonstrate that,\nin addition to its significant practical benefits and reduced compute\nrequirements, VeriFree matches and even surpasses verifier-based methods on\nextensive evaluations across MMLU-Pro, GPQA, SuperGPQA, and math-related\nbenchmarks. Moreover, we provide insights into this method from multiple\nperspectives: as an elegant integration of training both the policy and\nimplicit verifier in a unified model, and as a variational optimization\napproach. Code is available at https://github.com/sail-sg/VeriFree.",
+  "hf_url": "https://huggingface.co/papers/2505.21493",
+  "arxiv_url": "https://arxiv.org/abs/2505.21493",
+  "published_at": "2025-05-27T17:56:27.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/sail-sg/VeriFree",
+  "org": null,
+  "tags": [
+    "DeepSeek-R1-Zero",
+    "reinforcement learning",
+    "RL",
+    "large language models",
+    "LLMs",
+    "VeriFree",
+    "MMLU-Pro",
+    "GPQA",
+    "SuperGPQA"
+  ],
+  "authors": [
+    "Xiangxin Zhou",
+    "Zichen Liu",
+    "Anya Sims",
+    "Haonan Wang",
+    "Tianyu Pang",
+    "Chongxuan Li",
+    "Liang Wang",
+    "Min Lin",
+    "Chao Du"
+  ]
+}

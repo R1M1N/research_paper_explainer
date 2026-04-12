@@ -1,0 +1,32 @@
+{
+  "id": "2510.16333",
+  "title": "RL makes MLLMs see better than SFT",
+  "abstract": "A dominant assumption in Multimodal Language Model (MLLM) research is that\nits performance is largely inherited from the LLM backbone, given its immense\nparameter scale and remarkable capabilities. This has created a void in the\nunderstanding of the vision encoder, which determines how MLLMs perceive\nimages. The recent shift in MLLM training paradigms, from Supervised Finetuning\n(SFT) to Reinforcement Learning (RL), magnifies this oversight-namely, the\nsignificant lack of analysis on how such training reshapes the vision encoder\nas well as the MLLM. To address this, we first investigate the impact of\ntraining strategies on MLLMs, where RL shows a clear advantage over SFT in\nstrongly vision-related VQA benchmarks. Motivated by this, we conduct a\ncritical yet under-explored analysis of the vision encoder of MLLMs through\ndiverse and in-depth experiments, ranging from ImageNet classification and\nsegmentation to gradient visualization. Our results demonstrate that MLLM's\npost-training strategy (i.e., SFT or RL) not only leads to distinct outcomes on\nMLLM downstream tasks, but also fundamentally reshapes MLLM's underlying visual\nrepresentations. Specifically, the key finding of our study is that RL produces\nstronger and precisely localized visual representations compared to SFT,\nboosting the ability of the vision encoder for MLLM. We then reframe our\nfindings into a simple recipe for building strong vision encoders for MLLMs,\nPreference-Instructed Vision OpTimization (PIVOT). When integrated into MLLMs,\na PIVOT-trained vision encoder outperforms even larger and more heavily-trained\ncounterparts, despite requiring less than 1% of the computational cost of\nstandard vision pretraining. This result opens an effective and efficient path\nfor advancing the vision backbones of MLLMs. Project page available at\nhttps://june-page.github.io/pivot/",
+  "hf_url": "https://huggingface.co/papers/2510.16333",
+  "arxiv_url": "https://arxiv.org/abs/2510.16333",
+  "published_at": "2025-10-18T03:37:17.000Z",
+  "upvotes": 49,
+  "github_url": "https://github.com/june-page/pivot",
+  "org": "naver-ai",
+  "tags": [
+    "Multimodal Language Model",
+    "LLM backbone",
+    "vision encoder",
+    "Supervised Finetuning",
+    "Reinforcement Learning",
+    "VQA benchmarks",
+    "ImageNet classification",
+    "segmentation",
+    "gradient visualization",
+    "visual representations",
+    "Preference-Instructed Vision OpTimization",
+    "PIVOT"
+  ],
+  "authors": [
+    "Junha Song",
+    "Sangdoo Yun",
+    "Dongyoon Han",
+    "Jaegul Choo",
+    "Byeongho Heo"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2509.22075",
+  "title": "COSPADI: Compressing LLMs via Calibration-Guided Sparse Dictionary\n  Learning",
+  "abstract": "Post-training compression of large language models (LLMs) largely relies on\nlow-rank weight approximation, which represents each column of a weight matrix\nin a shared low-dimensional subspace. While this is a computationally efficient\nstrategy, the imposed structural constraint is rigid and can lead to a\nnoticeable model accuracy drop. In this work, we propose CoSpaDi (Compression\nvia Sparse Dictionary Learning), a novel training-free compression framework\nthat replaces low-rank decomposition with a more flexible structured sparse\nfactorization in which each weight matrix is represented with a dense\ndictionary and a column-sparse coefficient matrix. This formulation enables a\nunion-of-subspaces representation: different columns of the original weight\nmatrix are approximated in distinct subspaces spanned by adaptively selected\ndictionary atoms, offering greater expressiveness than a single invariant\nbasis. Crucially, CoSpaDi leverages a small calibration dataset to optimize the\nfactorization such that the output activations of compressed projection layers\nclosely match those of the original ones, thereby minimizing functional\nreconstruction error rather than mere weight approximation. This data-aware\nstrategy preserves better model fidelity without any fine-tuning under\nreasonable compression ratios. Moreover, the resulting structured sparsity\nallows efficient sparse-dense matrix multiplication and is compatible with\npost-training quantization for further memory and latency gains. We evaluate\nCoSpaDi across multiple Llama and Qwen models under per-layer and per-group\nsettings at 20-50\\% compression ratios, demonstrating consistent superiority\nover state-of-the-art data-aware low-rank methods both in accuracy and\nperplexity. Our results establish structured sparse dictionary learning as a\npowerful alternative to conventional low-rank approaches for efficient LLM\ndeployment.",
+  "hf_url": "https://huggingface.co/papers/2509.22075",
+  "arxiv_url": "https://arxiv.org/abs/2509.22075",
+  "published_at": "2025-09-26T08:55:09.000Z",
+  "upvotes": 23,
+  "github_url": null,
+  "org": "MTSAIR",
+  "tags": [
+    "low-rank weight approximation",
+    "CoSpaDi",
+    "structured sparse factorization",
+    "dense dictionary",
+    "column-sparse coefficient matrix",
+    "union-of-subspaces representation",
+    "dictionary atoms",
+    "calibration dataset",
+    "functional reconstruction error",
+    "sparse-dense matrix multiplication",
+    "post-training quantization",
+    "per-layer compression",
+    "per-group compression",
+    "accuracy",
+    "perplexity"
+  ],
+  "authors": [
+    "Dmitriy Shopkhoev",
+    "Denis Makhov",
+    "Magauiya Zhussip",
+    "Ammar Ali",
+    "Stamatios Lefkimmiatis"
+  ]
+}

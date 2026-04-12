@@ -1,0 +1,29 @@
+{
+  "id": "2505.15963",
+  "title": "OViP: Online Vision-Language Preference Learning",
+  "abstract": "Large vision-language models (LVLMs) remain vulnerable to hallucination,\noften generating content misaligned with visual inputs. While recent approaches\nadvance multi-modal Direct Preference Optimization (DPO) to mitigate\nhallucination, they typically rely on predefined or randomly edited negative\nsamples that fail to reflect actual model errors, limiting training efficacy.\nIn this work, we propose an Online Vision-language Preference Learning (OViP)\nframework that dynamically constructs contrastive training data based on the\nmodel's own hallucinated outputs. By identifying semantic differences between\nsampled response pairs and synthesizing negative images using a diffusion\nmodel, OViP generates more relevant supervision signals in real time. This\nfailure-driven training enables adaptive alignment of both textual and visual\npreferences. Moreover, we refine existing evaluation protocols to better\ncapture the trade-off between hallucination suppression and expressiveness.\nExperiments on hallucination and general benchmarks demonstrate that OViP\neffectively reduces hallucinations while preserving core multi-modal\ncapabilities.",
+  "hf_url": "https://huggingface.co/papers/2505.15963",
+  "arxiv_url": "https://arxiv.org/abs/2505.15963",
+  "published_at": "2025-05-21T19:26:09.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/lsjlsj35/Online-Vision-Language-Preference-Learning-for-VLM-Hallucination",
+  "org": null,
+  "tags": [
+    "large vision-language models",
+    "hallucination",
+    "multi-modal Direct Preference Optimization",
+    "OViP",
+    "diffusion model",
+    "contrastive training",
+    "semantic differences",
+    "failure-driven training"
+  ],
+  "authors": [
+    "Shujun Liu",
+    "Siyuan Wang",
+    "Zejun Li",
+    "Jianxiang Wang",
+    "Cheng Zeng",
+    "Zhongyu Wei"
+  ]
+}

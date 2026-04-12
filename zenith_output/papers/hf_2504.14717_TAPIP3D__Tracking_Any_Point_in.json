@@ -1,0 +1,31 @@
+{
+  "id": "2504.14717",
+  "title": "TAPIP3D: Tracking Any Point in Persistent 3D Geometry",
+  "abstract": "We introduce TAPIP3D, a novel approach for long-term 3D point tracking in\nmonocular RGB and RGB-D videos. TAPIP3D represents videos as camera-stabilized\nspatio-temporal feature clouds, leveraging depth and camera motion information\nto lift 2D video features into a 3D world space where camera motion is\neffectively canceled. TAPIP3D iteratively refines multi-frame 3D motion\nestimates within this stabilized representation, enabling robust tracking over\nextended periods. To manage the inherent irregularities of 3D point\ndistributions, we propose a Local Pair Attention mechanism. This 3D\ncontextualization strategy effectively exploits spatial relationships in 3D,\nforming informative feature neighborhoods for precise 3D trajectory estimation.\nOur 3D-centric approach significantly outperforms existing 3D point tracking\nmethods and even enhances 2D tracking accuracy compared to conventional 2D\npixel trackers when accurate depth is available. It supports inference in both\ncamera coordinates (i.e., unstabilized) and world coordinates, and our results\ndemonstrate that compensating for camera motion improves tracking performance.\nOur approach replaces the conventional 2D square correlation neighborhoods used\nin prior 2D and 3D trackers, leading to more robust and accurate results across\nvarious 3D point tracking benchmarks. Project Page: https://tapip3d.github.io",
+  "hf_url": "https://huggingface.co/papers/2504.14717",
+  "arxiv_url": "https://arxiv.org/abs/2504.14717",
+  "published_at": "2025-04-20T19:09:43.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/zbw001/TAPIP3D",
+  "org": null,
+  "tags": [
+    "camera-stabilized",
+    "spatio-temporal feature clouds",
+    "depth information",
+    "3D world space",
+    "camera motion",
+    "multi-frame 3D motion estimates",
+    "Local Pair Attention",
+    "3D contextualization",
+    "3D trajectory estimation",
+    "3D-centric approach",
+    "2D pixel trackers",
+    "correlation neighborhoods"
+  ],
+  "authors": [
+    "Bowei Zhang",
+    "Lei Ke",
+    "Adam W. Harley",
+    "Katerina Fragkiadaki"
+  ]
+}

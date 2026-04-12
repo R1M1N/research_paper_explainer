@@ -1,0 +1,30 @@
+{
+  "id": "2509.02460",
+  "title": "GenCompositor: Generative Video Compositing with Diffusion Transformer",
+  "abstract": "Video compositing combines live-action footage to create video production,\nserving as a crucial technique in video creation and film production.\nTraditional pipelines require intensive labor efforts and expert collaboration,\nresulting in lengthy production cycles and high manpower costs. To address this\nissue, we automate this process with generative models, called generative video\ncompositing. This new task strives to adaptively inject identity and motion\ninformation of foreground video to the target video in an interactive manner,\nallowing users to customize the size, motion trajectory, and other attributes\nof the dynamic elements added in final video. Specifically, we designed a novel\nDiffusion Transformer (DiT) pipeline based on its intrinsic properties. To\nmaintain consistency of the target video before and after editing, we revised a\nlight-weight DiT-based background preservation branch with masked token\ninjection. As to inherit dynamic elements from other sources, a DiT fusion\nblock is proposed using full self-attention, along with a simple yet effective\nforeground augmentation for training. Besides, for fusing background and\nforeground videos with different layouts based on user control, we developed a\nnovel position embedding, named Extended Rotary Position Embedding (ERoPE).\nFinally, we curated a dataset comprising 61K sets of videos for our new task,\ncalled VideoComp. This data includes complete dynamic elements and high-quality\ntarget videos. Experiments demonstrate that our method effectively realizes\ngenerative video compositing, outperforming existing possible solutions in\nfidelity and consistency.",
+  "hf_url": "https://huggingface.co/papers/2509.02460",
+  "arxiv_url": "https://arxiv.org/abs/2509.02460",
+  "published_at": "2025-09-02T16:10:13.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/TencentARC/GenCompositor",
+  "org": null,
+  "tags": [
+    "Diffusion Transformer",
+    "DiT",
+    "masked token injection",
+    "full self-attention",
+    "foreground augmentation",
+    "Extended Rotary Position Embedding",
+    "ERoPE",
+    "generative video compositing"
+  ],
+  "authors": [
+    "Shuzhou Yang",
+    "Xiaoyu Li",
+    "Xiaodong Cun",
+    "Guangzhi Wang",
+    "Lingen Li",
+    "Ying Shan",
+    "Jian Zhang"
+  ]
+}

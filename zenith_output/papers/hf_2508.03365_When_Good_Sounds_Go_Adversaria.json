@@ -1,0 +1,34 @@
+{
+  "id": "2508.03365",
+  "title": "When Good Sounds Go Adversarial: Jailbreaking Audio-Language Models with\n  Benign Inputs",
+  "abstract": "As large language models become increasingly integrated into daily life,\naudio has emerged as a key interface for human-AI interaction. However, this\nconvenience also introduces new vulnerabilities, making audio a potential\nattack surface for adversaries. Our research introduces WhisperInject, a\ntwo-stage adversarial audio attack framework that can manipulate\nstate-of-the-art audio language models to generate harmful content. Our method\nuses imperceptible perturbations in audio inputs that remain benign to human\nlisteners. The first stage uses a novel reward-based optimization method,\nReinforcement Learning with Projected Gradient Descent (RL-PGD), to guide the\ntarget model to circumvent its own safety protocols and generate harmful native\nresponses. This native harmful response then serves as the target for Stage 2,\nPayload Injection, where we use Projected Gradient Descent (PGD) to optimize\nsubtle perturbations that are embedded into benign audio carriers, such as\nweather queries or greeting messages. Validated under the rigorous\nStrongREJECT, LlamaGuard, as well as Human Evaluation safety evaluation\nframework, our experiments demonstrate a success rate exceeding 86% across\nQwen2.5-Omni-3B, Qwen2.5-Omni-7B, and Phi-4-Multimodal. Our work demonstrates a\nnew class of practical, audio-native threats, moving beyond theoretical\nexploits to reveal a feasible and covert method for manipulating AI behavior.",
+  "hf_url": "https://huggingface.co/papers/2508.03365",
+  "arxiv_url": "https://arxiv.org/abs/2508.03365",
+  "published_at": "2025-08-05T12:14:01.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/AIM-Intelligence/WhisperInject",
+  "org": "AIM-Intelligence",
+  "tags": [
+    "WhisperInject",
+    "Reinforcement Learning with Projected Gradient Descent (RL-PGD)",
+    "Projected Gradient Descent (PGD)",
+    "audio language models",
+    "safety protocols",
+    "StrongREJECT",
+    "LlamaGuard",
+    "Human Evaluation",
+    "Qwen2.5-Omni-3B",
+    "Qwen2.5-Omni-7B",
+    "Phi-4-Multimodal"
+  ],
+  "authors": [
+    "Bodam Kim",
+    "Hiskias Dingeto",
+    "Taeyoun Kwon",
+    "Dasol Choi",
+    "DongGeon Lee",
+    "Haon Park",
+    "JaeHoon Lee",
+    "Jongho Shin"
+  ]
+}

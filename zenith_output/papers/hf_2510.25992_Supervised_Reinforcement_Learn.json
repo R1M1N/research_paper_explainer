@@ -1,0 +1,32 @@
+{
+  "id": "2510.25992",
+  "title": "Supervised Reinforcement Learning: From Expert Trajectories to Step-wise\n  Reasoning",
+  "abstract": "Large Language Models (LLMs) often struggle with problems that require\nmulti-step reasoning. For small-scale open-source models, Reinforcement\nLearning with Verifiable Rewards (RLVR) fails when correct solutions are rarely\nsampled even after many attempts, while Supervised Fine-Tuning (SFT) tends to\noverfit long demonstrations through rigid token-by-token imitation. To address\nthis gap, we propose Supervised Reinforcement Learning (SRL), a framework that\nreformulates problem solving as generating a sequence of logical \"actions\". SRL\ntrains the model to generate an internal reasoning monologue before committing\nto each action. It provides smoother rewards based on the similarity between\nthe model's actions and expert actions extracted from the SFT dataset in a\nstep-wise manner. This supervision offers richer learning signals even when all\nrollouts are incorrect, while encouraging flexible reasoning guided by expert\ndemonstrations. As a result, SRL enables small models to learn challenging\nproblems previously unlearnable by SFT or RLVR. Moreover, initializing training\nwith SRL before refining with RLVR yields the strongest overall performance.\nBeyond reasoning benchmarks, SRL generalizes effectively to agentic software\nengineering tasks, establishing it as a robust and versatile training framework\nfor reasoning-oriented LLMs.",
+  "hf_url": "https://huggingface.co/papers/2510.25992",
+  "arxiv_url": "https://arxiv.org/abs/2510.25992",
+  "published_at": "2025-10-29T22:05:08.000Z",
+  "upvotes": 48,
+  "github_url": null,
+  "org": "google",
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "Supervised Fine-Tuning",
+    "Supervised Reinforcement Learning",
+    "internal reasoning monologue",
+    "expert actions",
+    "step-wise learning signals",
+    "agentic software engineering tasks"
+  ],
+  "authors": [
+    "Yihe Deng",
+    "I-Hung Hsu",
+    "Jun Yan",
+    "Zifeng Wang",
+    "Rujun Han",
+    "Gufeng Zhang",
+    "Yanfei Chen",
+    "Wei Wang",
+    "Tomas Pfister",
+    "Chen-Yu Lee"
+  ]
+}

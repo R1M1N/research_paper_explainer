@@ -1,0 +1,25 @@
+{
+  "id": "2505.10518",
+  "title": "Multi-Token Prediction Needs Registers",
+  "abstract": "Multi-token prediction has emerged as a promising objective for improving\nlanguage model pretraining, but its benefits have not consistently generalized\nto other settings such as fine-tuning. In this paper, we propose MuToR, a\nsimple and effective approach to multi-token prediction that interleaves\nlearnable register tokens into the input sequence, each tasked with predicting\nfuture targets. Compared to existing methods, MuToR offers several key\nadvantages: it introduces only a negligible number of additional parameters,\nrequires no architectural changes--ensuring compatibility with off-the-shelf\npretrained language models--and remains aligned with the next-token pretraining\nobjective, making it especially well-suited for supervised fine-tuning.\nMoreover, it naturally supports scalable prediction horizons. We demonstrate\nthe effectiveness and versatility of MuToR across a range of use cases,\nincluding supervised fine-tuning, parameter-efficient fine-tuning (PEFT), and\npretraining, on challenging generative tasks in both language and vision\ndomains. Our code will be available at: https://github.com/nasosger/MuToR.",
+  "hf_url": "https://huggingface.co/papers/2505.10518",
+  "arxiv_url": "https://arxiv.org/abs/2505.10518",
+  "published_at": "2025-05-15T17:25:03.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/nasosger/MuToR",
+  "org": null,
+  "tags": [
+    "multi-token prediction",
+    "learnable register tokens",
+    "fine-tuning",
+    "parameter-efficient fine-tuning",
+    "pretraining",
+    "next-token pretraining objective",
+    "generative tasks"
+  ],
+  "authors": [
+    "Anastasios Gerontopoulos",
+    "Spyros Gidaris",
+    "Nikos Komodakis"
+  ]
+}

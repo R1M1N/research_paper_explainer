@@ -1,0 +1,27 @@
+{
+  "id": "2511.20649",
+  "title": "Infinity-RoPE: Action-Controllable Infinite Video Generation Emerges From Autoregressive Self-Rollout",
+  "abstract": "Current autoregressive video diffusion models are constrained by three core bottlenecks: (i) the finite temporal horizon imposed by the base model's 3D Rotary Positional Embedding (3D-RoPE), (ii) slow prompt responsiveness in maintaining fine-grained action control during long-form rollouts, and (iii) the inability to realize discontinuous cinematic transitions within a single generation stream. We introduce infty-RoPE, a unified inference-time framework that addresses all three limitations through three interconnected components: Block-Relativistic RoPE, KV Flush, and RoPE Cut. Block-Relativistic RoPE reformulates temporal encoding as a moving local reference frame, where each newly generated latent block is rotated relative to the base model's maximum frame horizon while earlier blocks are rotated backward to preserve relative temporal geometry. This relativistic formulation eliminates fixed temporal positions, enabling continuous video generation far beyond the base positional limits. To obtain fine-grained action control without re-encoding, KV Flush renews the KV cache by retaining only two latent frames, the global sink and the last generated latent frame, thereby ensuring immediate prompt responsiveness. Finally, RoPE Cut introduces controlled discontinuities in temporal RoPE coordinates, enabling multi-cut scene transitions within a single continuous rollout. Together, these components establish infty-RoPE as a training-free foundation for infinite-horizon, controllable, and cinematic video diffusion. Comprehensive experiments show that infty-RoPE consistently surpasses previous autoregressive models in overall VBench scores.",
+  "hf_url": "https://huggingface.co/papers/2511.20649",
+  "arxiv_url": "https://arxiv.org/abs/2511.20649",
+  "published_at": "2025-11-25T18:59:46.000Z",
+  "upvotes": 48,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "autoregressive video diffusion models",
+    "3D Rotary Positional Embedding",
+    "3D-RoPE",
+    "Block-Relativistic RoPE",
+    "KV Flush",
+    "RoPE Cut",
+    "VBench scores"
+  ],
+  "authors": [
+    "Hidir Yesiltepe",
+    "Tuna Han Salih Meral",
+    "Adil Kaan Akan",
+    "Kaan Oktay",
+    "Pinar Yanardag"
+  ]
+}

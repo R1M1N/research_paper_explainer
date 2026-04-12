@@ -1,0 +1,30 @@
+{
+  "id": "2504.05520",
+  "title": "Efficient Reinforcement Finetuning via Adaptive Curriculum Learning",
+  "abstract": "Reinforcement finetuning (RFT) has shown great potential for enhancing the\nmathematical reasoning capabilities of large language models (LLMs), but it is\noften sample- and compute-inefficient, requiring extensive training. In this\nwork, we introduce AdaRFT (Adaptive Curriculum Reinforcement Finetuning), a\nmethod that significantly improves both the efficiency and final accuracy of\nRFT through adaptive curriculum learning. AdaRFT dynamically adjusts the\ndifficulty of training problems based on the model's recent reward signals,\nensuring that the model consistently trains on tasks that are challenging but\nsolvable. This adaptive sampling strategy accelerates learning by maintaining\nan optimal difficulty range, avoiding wasted computation on problems that are\ntoo easy or too hard. AdaRFT requires only a lightweight extension to standard\nRFT algorithms like Proximal Policy Optimization (PPO), without modifying the\nreward function or model architecture. Experiments on competition-level math\ndatasets-including AMC, AIME, and IMO-style problems-demonstrate that AdaRFT\nsignificantly improves both training efficiency and reasoning performance. We\nevaluate AdaRFT across multiple data distributions and model sizes, showing\nthat it reduces the number of training steps by up to 2x and improves accuracy\nby a considerable margin, offering a more scalable and effective RFT framework.",
+  "hf_url": "https://huggingface.co/papers/2504.05520",
+  "arxiv_url": "https://arxiv.org/abs/2504.05520",
+  "published_at": "2025-04-07T21:31:31.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/uscnlp-lime/verl",
+  "org": null,
+  "tags": [
+    "Reinforcement finetuning (RFT)",
+    "AdaRFT",
+    "adaptive curriculum learning",
+    "reward signals",
+    "Proximal Policy Optimization (PPO)",
+    "AMC",
+    "AIME",
+    "IMO",
+    "training efficiency",
+    "reasoning performance"
+  ],
+  "authors": [
+    "Taiwei Shi",
+    "Yiyang Wu",
+    "Linxin Song",
+    "Tianyi Zhou",
+    "Jieyu Zhao"
+  ]
+}

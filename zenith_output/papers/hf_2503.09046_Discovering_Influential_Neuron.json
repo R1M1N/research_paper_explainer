@@ -1,0 +1,33 @@
+{
+  "id": "2503.09046",
+  "title": "Discovering Influential Neuron Path in Vision Transformers",
+  "abstract": "Vision Transformer models exhibit immense power yet remain opaque to human\nunderstanding, posing challenges and risks for practical applications. While\nprior research has attempted to demystify these models through input\nattribution and neuron role analysis, there's been a notable gap in considering\nlayer-level information and the holistic path of information flow across\nlayers. In this paper, we investigate the significance of influential neuron\npaths within vision Transformers, which is a path of neurons from the model\ninput to output that impacts the model inference most significantly. We first\npropose a joint influence measure to assess the contribution of a set of\nneurons to the model outcome. And we further provide a layer-progressive neuron\nlocating approach that efficiently selects the most influential neuron at each\nlayer trying to discover the crucial neuron path from input to output within\nthe target model. Our experiments demonstrate the superiority of our method\nfinding the most influential neuron path along which the information flows,\nover the existing baseline solutions. Additionally, the neuron paths have\nillustrated that vision Transformers exhibit some specific inner working\nmechanism for processing the visual information within the same image category.\nWe further analyze the key effects of these neurons on the image classification\ntask, showcasing that the found neuron paths have already preserved the model\ncapability on downstream tasks, which may also shed some lights on real-world\napplications like model pruning. The project website including implementation\ncode is available at https://foundation-model-research.github.io/NeuronPath/.",
+  "hf_url": "https://huggingface.co/papers/2503.09046",
+  "arxiv_url": "https://arxiv.org/abs/2503.09046",
+  "published_at": "2025-03-12T04:10:46.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/foundation-model-research/NeuronPath",
+  "org": null,
+  "tags": [
+    "Vision Transformer",
+    "input attribution",
+    "neuron role analysis",
+    "layer-level information",
+    "neuron paths",
+    "joint influence measure",
+    "layer-progressive neuron locating",
+    "information flow",
+    "image classification",
+    "model pruning"
+  ],
+  "authors": [
+    "Yifan Wang",
+    "Yifei Liu",
+    "Yingdong Shi",
+    "Changming Li",
+    "Anqi Pang",
+    "Sibei Yang",
+    "Jingyi Yu",
+    "Kan Ren"
+  ]
+}

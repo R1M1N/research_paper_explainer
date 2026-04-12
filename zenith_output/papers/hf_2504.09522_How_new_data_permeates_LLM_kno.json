@@ -1,0 +1,33 @@
+{
+  "id": "2504.09522",
+  "title": "How new data permeates LLM knowledge and how to dilute it",
+  "abstract": "Large language models learn and continually learn through the accumulation of\ngradient-based updates, but how individual pieces of new information affect\nexisting knowledge, leading to both beneficial generalization and problematic\nhallucination, remains poorly understood. We demonstrate that when learning new\ninformation, LLMs exhibit a \"priming\" effect: learning a new fact can cause the\nmodel to inappropriately apply that knowledge in unrelated contexts. To\nsystematically study this phenomenon, we introduce \"Outlandish,\" a carefully\ncurated dataset of 1320 diverse text samples designed to probe how new\nknowledge permeates through an LLM's existing knowledge base. Using this\ndataset, we show that the degree of priming after learning new information can\nbe predicted by measuring the token probability of key words before learning.\nThis relationship holds robustly across different model architectures (PALM-2,\nGemma, Llama), sizes, and training stages. Finally, we develop two novel\ntechniques to modulate how new knowledge affects existing model behavior: (1) a\n``stepping-stone'' text augmentation strategy and (2) an ``ignore-k'' update\npruning method. These approaches reduce undesirable priming effects by 50-95\\%\nwhile preserving the model's ability to learn new information. Our findings\nprovide both empirical insights into how LLMs learn and practical tools for\nimproving the specificity of knowledge insertion in language models. Further\nmaterials: https://sunchipsster1.github.io/projects/outlandish/",
+  "hf_url": "https://huggingface.co/papers/2504.09522",
+  "arxiv_url": "https://arxiv.org/abs/2504.09522",
+  "published_at": "2025-04-13T11:25:04.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "gradient-based updates",
+    "large language models",
+    "priming effect",
+    "Outlandish dataset",
+    "token probability",
+    "PALM-2",
+    "Gemma",
+    "Llama",
+    "stepping-stone text augmentation",
+    "ignore-k update pruning"
+  ],
+  "authors": [
+    "Chen Sun",
+    "Renat Aksitov",
+    "Andrey Zhmoginov",
+    "Nolan Andrew Miller",
+    "Max Vladymyrov",
+    "Ulrich Rueckert",
+    "Been Kim",
+    "Mark Sandler"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2509.23050",
+  "title": "Understanding Language Prior of LVLMs by Contrasting Chain-of-Embedding",
+  "abstract": "Large vision-language models (LVLMs) achieve strong performance on multimodal\ntasks, yet they often default to their language prior (LP) -- memorized textual\npatterns from pre-training while under-utilizing visual evidence. Prior\nanalyses of LP mostly rely on input-output probing, which fails to reveal the\ninternal mechanisms governing when and how vision influences model behavior. To\naddress this gap, we present the first systematic analysis of language prior\nthrough the lens of chain-of-embedding, which examines the layer-wise\nrepresentation dynamics within LVLMs. Our analysis reveals a universal\nphenomenon: each model exhibits a Visual Integration Point (VIP), a critical\nlayer at which visual information begins to meaningfully reshape hidden\nrepresentations and influence decoding. Building on this observation, we\nintroduce the Total Visual Integration (TVI) estimator, which aggregates\nrepresentation distance beyond the VIP to quantify how strongly visual query\ninfluences response generation. Across 54 model-dataset combinations spanning 9\ncontemporary LVLMs and 6 benchmarks, we demonstrate that VIP consistently\nemerges, and that TVI reliably predicts the strength of language prior. This\noffers a principled toolkit for diagnosing and understanding language prior in\nLVLMs.",
+  "hf_url": "https://huggingface.co/papers/2509.23050",
+  "arxiv_url": "https://arxiv.org/abs/2509.23050",
+  "published_at": "2025-09-27T02:12:05.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/deeplearning-wisc/understanding_lp",
+  "org": "huggingface-wisc",
+  "tags": [
+    "Large vision-language models",
+    "language prior",
+    "chain-of-embedding",
+    "layer-wise representation dynamics",
+    "Visual Integration Point",
+    "Total Visual Integration estimator"
+  ],
+  "authors": [
+    "Lin Long",
+    "Changdae Oh",
+    "Seongheon Park",
+    "Yixuan Li"
+  ]
+}

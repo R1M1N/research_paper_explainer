@@ -1,0 +1,33 @@
+{
+  "id": "2602.06040",
+  "title": "SwimBird: Eliciting Switchable Reasoning Mode in Hybrid Autoregressive MLLMs",
+  "abstract": "Multimodal Large Language Models (MLLMs) have made remarkable progress in multimodal perception and reasoning by bridging vision and language. However, most existing MLLMs perform reasoning primarily with textual CoT, which limits their effectiveness on vision-intensive tasks. Recent approaches inject a fixed number of continuous hidden states as \"visual thoughts\" into the reasoning process and improve visual performance, but often at the cost of degraded text-based logical reasoning. We argue that the core limitation lies in a rigid, pre-defined reasoning pattern that cannot adaptively choose the most suitable thinking modality for different user queries. We introduce SwimBird, a reasoning-switchable MLLM that dynamically switches among three reasoning modes conditioned on the input: (1) text-only reasoning, (2) vision-only reasoning (continuous hidden states as visual thoughts), and (3) interleaved vision-text reasoning. To enable this capability, we adopt a hybrid autoregressive formulation that unifies next-token prediction for textual thoughts with next-embedding prediction for visual thoughts, and design a systematic reasoning-mode curation strategy to construct SwimBird-SFT-92K, a diverse supervised fine-tuning dataset covering all three reasoning patterns. By enabling flexible, query-adaptive mode selection, SwimBird preserves strong textual logic while substantially improving performance on vision-dense tasks. Experiments across diverse benchmarks covering textual reasoning and challenging visual understanding demonstrate that SwimBird achieves state-of-the-art results and robust gains over prior fixed-pattern multimodal reasoning methods.",
+  "hf_url": "https://huggingface.co/papers/2602.06040",
+  "arxiv_url": "https://arxiv.org/abs/2602.06040",
+  "published_at": "2026-02-05T18:59:51.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/Accio-Lab/SwimBird",
+  "org": "Accio-Lab",
+  "tags": [
+    "Multimodal Large Language Models",
+    "visual thoughts",
+    "continuous hidden states",
+    "reasoning-switchable",
+    "autoregressive formulation",
+    "next-token prediction",
+    "next-embedding prediction",
+    "supervised fine-tuning",
+    "vision-dense tasks",
+    "query-adaptive mode selection"
+  ],
+  "authors": [
+    "Jintao Tong",
+    "Shilin Yan",
+    "Hongwei Xue",
+    "Xiaojun Tang",
+    "Kunyu Shi",
+    "Guannan Zhang",
+    "Ruixuan Li",
+    "Yixiong Zou"
+  ]
+}

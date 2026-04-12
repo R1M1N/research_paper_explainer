@@ -1,0 +1,28 @@
+{
+  "id": "2505.06176",
+  "title": "MonetGPT: Solving Puzzles Enhances MLLMs' Image Retouching Skills",
+  "abstract": "Retouching is an essential task in post-manipulation of raw photographs.\nGenerative editing, guided by text or strokes, provides a new tool accessible\nto users but can easily change the identity of the original objects in\nunacceptable and unpredictable ways. In contrast, although traditional\nprocedural edits, as commonly supported by photoediting tools (e.g., Gimp,\nLightroom), are conservative, they are still preferred by professionals.\nUnfortunately, professional quality retouching involves many individual\nprocedural editing operations that is challenging to plan for most novices. In\nthis paper, we ask if a multimodal large language model (MLLM) can be taught to\ncritique raw photographs, suggest suitable remedies, and finally realize them\nwith a given set of pre-authored procedural image operations. We demonstrate\nthat MLLMs can be first made aware of the underlying image processing\noperations, by training them to solve specially designed visual puzzles.\nSubsequently, such an operation-aware MLLM can both plan and propose edit\nsequences. To facilitate training, given a set of expert-edited photos, we\nsynthesize a reasoning dataset by procedurally manipulating the expert edits\nand then grounding a pretrained LLM on the visual adjustments, to synthesize\nreasoning for finetuning. The proposed retouching operations are, by\nconstruction, understandable by the users, preserve object details and\nresolution, and can be optionally overridden. We evaluate our setup on a\nvariety of test examples and show advantages, in terms of explainability and\nidentity preservation, over existing generative and other procedural\nalternatives. Code, data, models, and supplementary results can be found via\nour project website at https://monetgpt.github.io.",
+  "hf_url": "https://huggingface.co/papers/2505.06176",
+  "arxiv_url": "https://arxiv.org/abs/2505.06176",
+  "published_at": "2025-05-09T16:38:27.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/niladridutt/monetGPT",
+  "org": null,
+  "tags": [
+    "multimodal large language model",
+    "MLLM",
+    "procedural editing",
+    "operation-aware",
+    "visual puzzles",
+    "reasoning dataset",
+    "pretrained LLM",
+    "image processing operations",
+    "explainability",
+    "identity preservation"
+  ],
+  "authors": [
+    "Niladri Shekhar Dutt",
+    "Duygu Ceylan",
+    "Niloy J. Mitra"
+  ]
+}

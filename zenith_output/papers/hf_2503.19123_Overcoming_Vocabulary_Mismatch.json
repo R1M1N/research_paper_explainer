@@ -1,0 +1,28 @@
+{
+  "id": "2503.19123",
+  "title": "Overcoming Vocabulary Mismatch: Vocabulary-agnostic Teacher Guided\n  Language Modeling",
+  "abstract": "Using large teacher models to guide the training of smaller student models\nhas become the prevailing paradigm for efficient and effective learning.\nHowever, vocabulary mismatches between teacher and student language models pose\nsignificant challenges in language modeling, resulting in divergent token\nsequences and output distributions. To overcome these limitations, we propose\nVocabulary-agnostic Teacher Guided Language Modeling (VocAgnoLM), a novel\napproach that bridges the gap caused by vocabulary mismatch through two key\nmethods: (1) Token-level Lexical Alignment, which aligns token sequences across\nmismatched vocabularies, and (2) Teacher Guided Loss, which leverages the loss\nof teacher model to guide effective student training. We demonstrate its\neffectiveness in language modeling with 1B student model using various 7B\nteacher models with different vocabularies. Notably, with\nQwen2.5-Math-Instruct, a teacher model sharing only about 6% of its vocabulary\nwith TinyLlama, VocAgnoLM achieves a 46% performance improvement compared to\nnaive continual pretraining. Furthermore, we demonstrate that VocAgnoLM\nconsistently benefits from stronger teacher models, providing a robust solution\nto vocabulary mismatches in language modeling.",
+  "hf_url": "https://huggingface.co/papers/2503.19123",
+  "arxiv_url": "https://arxiv.org/abs/2503.19123",
+  "published_at": "2025-03-24T20:19:31.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Token-level Lexical Alignment",
+    "Teacher Guided Loss",
+    "VocAgnoLM",
+    "language modeling",
+    "student model",
+    "teacher model",
+    "vocabulary mismatches",
+    "Qwen2.5-Math-Instruct",
+    "TinyLlama"
+  ],
+  "authors": [
+    "Haebin Shin",
+    "Lei Ji",
+    "Xiao Liu",
+    "Yeyun Gong"
+  ]
+}

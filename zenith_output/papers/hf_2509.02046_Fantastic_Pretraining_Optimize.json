@@ -1,0 +1,29 @@
+{
+  "id": "2509.02046",
+  "title": "Fantastic Pretraining Optimizers and Where to Find Them",
+  "abstract": "AdamW has long been the dominant optimizer in language model pretraining,\ndespite numerous claims that alternative optimizers offer 1.4 to 2x speedup. We\nposit that two methodological shortcomings have obscured fair comparisons and\nhindered practical adoption: (i) unequal hyperparameter tuning and (ii) limited\nor misleading evaluation setups. To address these two issues, we conduct a\nsystematic study of ten deep learning optimizers across four model scales\n(0.1B-1.2B parameters) and data-to-model ratios (1-8x the Chinchilla optimum).\nWe find that fair and informative comparisons require rigorous hyperparameter\ntuning and evaluations across a range of model scales and data-to-model ratios,\nperformed at the end of training. First, optimal hyperparameters for one\noptimizer may be suboptimal for another, making blind hyperparameter transfer\nunfair. Second, the actual speedup of many proposed optimizers over well-tuned\nbaselines is lower than claimed and decreases with model size to only 1.1x for\n1.2B parameter models. Thirdly, comparing intermediate checkpoints before\nreaching the target training budgets can be misleading, as rankings between two\noptimizers can flip during training due to learning rate decay. Through our\nthorough investigation, we find that all the fastest optimizers such as Muon\nand Soap, use matrices as preconditioners -- multiplying gradients with\nmatrices rather than entry-wise scalars. However, the speedup of matrix-based\noptimizers is inversely proportional to model scale, decreasing from 1.4x over\nAdamW for 0.1B parameter models to merely 1.1x for 1.2B parameter models.",
+  "hf_url": "https://huggingface.co/papers/2509.02046",
+  "arxiv_url": "https://arxiv.org/abs/2509.02046",
+  "published_at": "2025-09-02T07:43:22.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "AdamW",
+    "deep learning optimizers",
+    "hyperparameter tuning",
+    "evaluation setups",
+    "model scales",
+    "data-to-model ratios",
+    "Muon",
+    "Soap",
+    "preconditioners",
+    "learning rate decay"
+  ],
+  "authors": [
+    "Kaiyue Wen",
+    "David Hall",
+    "Tengyu Ma",
+    "Percy Liang"
+  ]
+}

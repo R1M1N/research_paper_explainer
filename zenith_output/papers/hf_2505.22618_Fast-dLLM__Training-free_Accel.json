@@ -1,0 +1,34 @@
+{
+  "id": "2505.22618",
+  "title": "Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV\n  Cache and Parallel Decoding",
+  "abstract": "Diffusion-based large language models (Diffusion LLMs) have shown promise for\nnon-autoregressive text generation with parallel decoding capabilities.\nHowever, the practical inference speed of open-sourced Diffusion LLMs often\nlags behind autoregressive models due to the lack of Key-Value (KV) Cache and\nquality degradation when decoding multiple tokens simultaneously. To bridge\nthis gap, we introduce a novel block-wise approximate KV Cache mechanism\ntailored for bidirectional diffusion models, enabling cache reuse with\nnegligible performance drop. Additionally, we identify the root cause of\ngeneration quality degradation in parallel decoding as the disruption of token\ndependencies under the conditional independence assumption. To address this, we\npropose a confidence-aware parallel decoding strategy that selectively decodes\ntokens exceeding a confidence threshold, mitigating dependency violations and\nmaintaining generation quality. Experimental results on LLaDA and Dream models\nacross multiple LLM benchmarks demonstrate up to 27.6times\nthroughput improvement with minimal accuracy loss, closing the performance gap\nwith autoregressive models and paving the way for practical deployment of\nDiffusion LLMs.",
+  "hf_url": "https://huggingface.co/papers/2505.22618",
+  "arxiv_url": "https://arxiv.org/abs/2505.22618",
+  "published_at": "2025-05-28T17:39:15.000Z",
+  "upvotes": 45,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion-based large language models (Diffusion LLMs)",
+    "non-autoregressive text generation",
+    "parallel decoding",
+    "Key-Value (KV) Cache",
+    "bidirectional diffusion models",
+    "token dependencies",
+    "confidence-aware parallel decoding",
+    "LLaDA",
+    "Dream models",
+    "LLM benchmarks"
+  ],
+  "authors": [
+    "Chengyue Wu",
+    "Hao Zhang",
+    "Shuchen Xue",
+    "Zhijian Liu",
+    "Shizhe Diao",
+    "Ligeng Zhu",
+    "Ping Luo",
+    "Song Han",
+    "Enze Xie"
+  ]
+}

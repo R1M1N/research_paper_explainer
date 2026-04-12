@@ -1,0 +1,36 @@
+{
+  "id": "2508.15881",
+  "title": "TPLA: Tensor Parallel Latent Attention for Efficient Disaggregated\n  Prefill \\& Decode Inference",
+  "abstract": "Multi-Head Latent Attention (MLA), introduced in DeepSeek-V2, compresses\nkey-value states into a low-rank latent vector, caching only this vector to\nreduce memory. In tensor parallelism (TP), however, attention heads are\ncomputed across multiple devices, and each device must load the full cache,\neroding the advantage of MLA over Grouped Query Attention (GQA). We propose\nTensor-Parallel Latent Attention (TPLA): a scheme that partitions both the\nlatent representation and each head's input dimension across devices, performs\nattention independently per shard, and then combines results with an\nall-reduce. TPLA preserves the benefits of a compressed KV cache while\nunlocking TP efficiency. Unlike Grouped Latent Attention (GLA), every head in\nTPLA still leverages the full latent representation, maintaining stronger\nrepresentational capacity. TPLA is drop-in compatible with models pre-trained\nusing MLA: it supports MLA-style prefilling and enables efficient\ntensor-parallel decoding without retraining. Applying simple orthogonal\ntransforms -- e.g., the Hadamard transform or PCA -- before TP slicing further\nmitigates cross-shard interference, yielding minimal accuracy degradation. By\nreducing the per-device KV cache for DeepSeek-V3 and Kimi-K2, we achieve 1.79x\nand 1.93x speedups, respectively, at a 32K-token context length while\nmaintaining performance on commonsense and LongBench benchmarks. TPLA can be\nimplemented with FlashAttention-3, enabling practical end-to-end acceleration.",
+  "hf_url": "https://huggingface.co/papers/2508.15881",
+  "arxiv_url": "https://arxiv.org/abs/2508.15881",
+  "published_at": "2025-08-21T15:25:40.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Multi-Head Latent Attention (MLA)",
+    "tensor parallelism (TP)",
+    "latent representation",
+    "attention heads",
+    "Grouped Query Attention (GQA)",
+    "Tensor-Parallel Latent Attention (TPLA)",
+    "Grouped Latent Attention (GLA)",
+    "prefilling",
+    "tensor-parallel decoding",
+    "Hadamard transform",
+    "PCA",
+    "FlashAttention-3",
+    "commonsense",
+    "LongBench benchmarks"
+  ],
+  "authors": [
+    "Xiaojuan Tang",
+    "Fanxu Meng",
+    "Pingzhi Tang",
+    "Yuxuan Wang",
+    "Di Yin",
+    "Xing Sun",
+    "Muhan Zhang"
+  ]
+}

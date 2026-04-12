@@ -1,0 +1,34 @@
+{
+  "id": "2502.06329",
+  "title": "Expect the Unexpected: FailSafe Long Context QA for Finance",
+  "abstract": "We propose a new long-context financial benchmark, FailSafeQA, designed to\ntest the robustness and context-awareness of LLMs against six variations in\nhuman-interface interactions in LLM-based query-answer systems within finance.\nWe concentrate on two case studies: Query Failure and Context Failure. In the\nQuery Failure scenario, we perturb the original query to vary in domain\nexpertise, completeness, and linguistic accuracy. In the Context Failure case,\nwe simulate the uploads of degraded, irrelevant, and empty documents. We employ\nthe LLM-as-a-Judge methodology with Qwen2.5-72B-Instruct and use fine-grained\nrating criteria to define and calculate Robustness, Context Grounding, and\nCompliance scores for 24 off-the-shelf models. The results suggest that\nalthough some models excel at mitigating input perturbations, they must balance\nrobust answering with the ability to refrain from hallucinating. Notably,\nPalmyra-Fin-128k-Instruct, recognized as the most compliant model, maintained\nstrong baseline performance but encountered challenges in sustaining robust\npredictions in 17% of test cases. On the other hand, the most robust model,\nOpenAI o3-mini, fabricated information in 41% of tested cases. The results\ndemonstrate that even high-performing models have significant room for\nimprovement and highlight the role of FailSafeQA as a tool for developing LLMs\noptimized for dependability in financial applications. The dataset is available\nat: https://huggingface.co/datasets/Writer/FailSafeQA",
+  "hf_url": "https://huggingface.co/papers/2502.06329",
+  "arxiv_url": "https://arxiv.org/abs/2502.06329",
+  "published_at": "2025-02-10T10:29:28.000Z",
+  "upvotes": 133,
+  "github_url": "https://github.com/fengbinzhu/fintech-nlp",
+  "org": null,
+  "tags": [
+    "LLM",
+    "long-context financial benchmark",
+    "FailSafeQA",
+    "Query Failure",
+    "Context Failure",
+    "LLM-as-a-Judge",
+    "Qwen2.5-72B-Instruct",
+    "Robustness",
+    "Context Grounding",
+    "Compliance",
+    "Palmyra-Fin-128k-Instruct",
+    "OpenAI o3-mini",
+    "hallucination"
+  ],
+  "authors": [
+    "Kiran Kamble",
+    "Melisa Russak",
+    "Dmytro Mozolevskyi",
+    "Muayad Ali",
+    "Mateusz Russak",
+    "Waseem AlShikh"
+  ]
+}

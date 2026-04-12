@@ -1,0 +1,41 @@
+{
+  "id": "2510.25602",
+  "title": "INT v.s. FP: A Comprehensive Study of Fine-Grained Low-bit Quantization\n  Formats",
+  "abstract": "Modern AI hardware, such as Nvidia's Blackwell architecture, is increasingly\nembracing low-precision floating-point (FP) formats to handle the pervasive\nactivation outliers in Large Language Models (LLMs). Despite this industry\ntrend, a unified comparison of FP and integer (INT) quantization across varying\ngranularities has been missing, leaving algorithm and hardware co-design\nwithout clear guidance. This paper fills that gap by systematically\ninvestigating the trade-offs between FP and INT formats. We reveal a critical\nperformance crossover: while FP excels in coarse-grained quantization, the\ncomparison at fine-grained (block-wise) levels is more nuanced. Our\ncomprehensive comparison demonstrates that for popular 8-bit fine-grained\nformats (e.g., MX with block size 32), MXINT8 is superior to its FP counterpart\nin both algorithmic accuracy and hardware efficiency. However, for 4-bit\nformats, FP (e.g., MXFP4, NVFP4) often holds an accuracy advantage , though we\nshow that NVINT4 can surpass NVFP4 when outlier-mitigation techniques like\nHadamard rotation are applied. We also introduce a symmetric clipping method\nthat resolves gradient bias in fine-grained low-bit INT training, enabling\nnearly lossless performance for MXINT8 training. These findings challenge the\ncurrent hardware trajectory, demonstrating that a one-size-fits-all FP approach\nis suboptimal and advocating that fine-grained INT formats, particularly\nMXINT8, offer a better balance of accuracy, power, and efficiency for future AI\naccelerators.",
+  "hf_url": "https://huggingface.co/papers/2510.25602",
+  "arxiv_url": "https://arxiv.org/abs/2510.25602",
+  "published_at": "2025-10-29T15:11:53.000Z",
+  "upvotes": 78,
+  "github_url": "https://github.com/ChenMnZ/INT_vs_FP",
+  "org": "ByteDance-Seed",
+  "tags": [
+    "low-precision floating-point",
+    "integer quantization",
+    "coarse-grained quantization",
+    "fine-grained quantization",
+    "block-wise quantization",
+    "MXINT8",
+    "MXFP4",
+    "NVFP4",
+    "NVINT4",
+    "Hadamard rotation",
+    "symmetric clipping",
+    "gradient bias",
+    "large language models"
+  ],
+  "authors": [
+    "Mengzhao Chen",
+    "Meng Wu",
+    "Hui Jin",
+    "Zhihang Yuan",
+    "Jing Liu",
+    "Chaoyi Zhang",
+    "Yunshui Li",
+    "Jie Huang",
+    "Jin Ma",
+    "Zeyue Xue",
+    "Zhiheng Liu",
+    "Xingyan Bin",
+    "Ping Luo"
+  ]
+}

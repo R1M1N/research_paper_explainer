@@ -1,0 +1,29 @@
+{
+  "id": "2505.24782",
+  "title": "Context is Gold to find the Gold Passage: Evaluating and Training\n  Contextual Document Embeddings",
+  "abstract": "A limitation of modern document retrieval embedding methods is that they\ntypically encode passages (chunks) from the same documents independently, often\noverlooking crucial contextual information from the rest of the document that\ncould greatly improve individual chunk representations.\n  In this work, we introduce ConTEB (Context-aware Text Embedding Benchmark), a\nbenchmark designed to evaluate retrieval models on their ability to leverage\ndocument-wide context. Our results show that state-of-the-art embedding models\nstruggle in retrieval scenarios where context is required. To address this\nlimitation, we propose InSeNT (In-sequence Negative Training), a novel\ncontrastive post-training approach which combined with late chunking pooling\nenhances contextual representation learning while preserving computational\nefficiency. Our method significantly improves retrieval quality on ConTEB\nwithout sacrificing base model performance. We further find chunks embedded\nwith our method are more robust to suboptimal chunking strategies and larger\nretrieval corpus sizes. We open-source all artifacts at\nhttps://github.com/illuin-tech/contextual-embeddings.",
+  "hf_url": "https://huggingface.co/papers/2505.24782",
+  "arxiv_url": "https://arxiv.org/abs/2505.24782",
+  "published_at": "2025-05-30T16:43:28.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/illuin-tech/contextual-embeddings",
+  "org": null,
+  "tags": [
+    "ConTEB",
+    "Context-aware Text Embedding Benchmark",
+    "InSeNT",
+    "In-sequence Negative Training",
+    "contrastive post-training",
+    "contextual representation learning",
+    "chunking strategies",
+    "retrieval corpus size"
+  ],
+  "authors": [
+    "Max Conti",
+    "Manuel Faysse",
+    "Gautier Viaud",
+    "Antoine Bosselut",
+    "C\u00e9line Hudelot",
+    "Pierre Colombo"
+  ]
+}

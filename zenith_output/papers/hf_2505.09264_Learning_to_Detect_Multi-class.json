@@ -1,0 +1,26 @@
+{
+  "id": "2505.09264",
+  "title": "Learning to Detect Multi-class Anomalies with Just One Normal Image\n  Prompt",
+  "abstract": "Unsupervised reconstruction networks using self-attention transformers have\nachieved state-of-the-art performance for multi-class (unified) anomaly\ndetection with a single model. However, these self-attention reconstruction\nmodels primarily operate on target features, which may result in perfect\nreconstruction for both normal and anomaly features due to high consistency\nwith context, leading to failure in detecting anomalies. Additionally, these\nmodels often produce inaccurate anomaly segmentation due to performing\nreconstruction in a low spatial resolution latent space. To enable\nreconstruction models enjoying high efficiency while enhancing their\ngeneralization for unified anomaly detection, we propose a simple yet effective\nmethod that reconstructs normal features and restores anomaly features with\njust One Normal Image Prompt (OneNIP). In contrast to previous work, OneNIP\nallows for the first time to reconstruct or restore anomalies with just one\nnormal image prompt, effectively boosting unified anomaly detection\nperformance. Furthermore, we propose a supervised refiner that regresses\nreconstruction errors by using both real normal and synthesized anomalous\nimages, which significantly improves pixel-level anomaly segmentation. OneNIP\noutperforms previous methods on three industry anomaly detection benchmarks:\nMVTec, BTAD, and VisA. The code and pre-trained models are available at\nhttps://github.com/gaobb/OneNIP.",
+  "hf_url": "https://huggingface.co/papers/2505.09264",
+  "arxiv_url": "https://arxiv.org/abs/2505.09264",
+  "published_at": "2025-05-14T10:25:14.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/gaobb/OneNIP",
+  "org": null,
+  "tags": [
+    "self-attention transformers",
+    "anomaly detection",
+    "feature reconstruction",
+    "anomaly segmentation",
+    "latent space",
+    "One Normal Image Prompt (OneNIP)",
+    "supervised refiner",
+    "MVTec",
+    "BTAD",
+    "VisA"
+  ],
+  "authors": [
+    "Bin-Bin Gao"
+  ]
+}

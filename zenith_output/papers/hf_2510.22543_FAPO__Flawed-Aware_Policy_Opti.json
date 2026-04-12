@@ -1,0 +1,31 @@
+{
+  "id": "2510.22543",
+  "title": "FAPO: Flawed-Aware Policy Optimization for Efficient and Reliable\n  Reasoning",
+  "abstract": "Reinforcement learning with verifiable rewards (RLVR) has emerged as a\npromising paradigm for enhancing the reasoning capabilities of large language\nmodels (LLMs). In this context, models explore reasoning trajectories and\nexploit rollouts with correct answers as positive signals for policy\noptimization. However, these rollouts might involve flawed patterns such as\nanswer-guessing and jump-in-reasoning. Such flawed-positive rollouts are\nrewarded identically to fully correct ones, causing policy models to\ninternalize these unreliable reasoning patterns. In this work, we first conduct\na systematic study of flawed-positive rollouts in RL and find that they enable\nrapid capability gains during the early optimization stage, while constraining\nreasoning capability later by reinforcing unreliable patterns. Building on\nthese insights, we propose Flawed-Aware Policy Optimization (FAPO), which\npresents a parameter-free reward penalty for flawed-positive rollouts, enabling\nthe policy to leverage them as useful shortcuts in the warm-up stage, securing\nstable early gains, while gradually shifting optimization toward reliable\nreasoning in the later refinement stage. To accurately and comprehensively\ndetect flawed-positive rollouts, we introduce a generative reward model (GenRM)\nwith a process-level reward that precisely localizes reasoning errors.\nExperiments show that FAPO is effective in broad domains, improving outcome\ncorrectness, process reliability, and training stability without increasing the\ntoken budget.",
+  "hf_url": "https://huggingface.co/papers/2510.22543",
+  "arxiv_url": "https://arxiv.org/abs/2510.22543",
+  "published_at": "2025-10-26T05:49:38.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "verifiable rewards",
+    "large language models",
+    "reasoning trajectories",
+    "policy optimization",
+    "flawed-positive rollouts",
+    "parameter-free reward penalty",
+    "generative reward model",
+    "process-level reward",
+    "reasoning errors"
+  ],
+  "authors": [
+    "Yuyang Ding",
+    "Chi Zhang",
+    "Juntao Li",
+    "Haibin Lin",
+    "Xin Liu",
+    "Min Zhang"
+  ]
+}

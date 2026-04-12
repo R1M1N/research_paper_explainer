@@ -1,0 +1,31 @@
+{
+  "id": "2602.00168",
+  "title": "YOLOE-26: Integrating YOLO26 with YOLOE for Real-Time Open-Vocabulary Instance Segmentation",
+  "abstract": "This paper presents YOLOE-26, a unified framework that integrates the deployment-optimized YOLO26(or YOLOv26) architecture with the open-vocabulary learning paradigm of YOLOE for real-time open-vocabulary instance segmentation. Building on the NMS-free, end-to-end design of YOLOv26, the proposed approach preserves the hallmark efficiency and determinism of the YOLO family while extending its capabilities beyond closed-set recognition. YOLOE-26 employs a convolutional backbone with PAN/FPN-style multi-scale feature aggregation, followed by end-to-end regression and instance segmentation heads. A key architectural contribution is the replacement of fixed class logits with an object embedding head, which formulates classification as similarity matching against prompt embeddings derived from text descriptions, visual examples, or a built-in vocabulary. To enable efficient open-vocabulary reasoning, the framework incorporates Re-Parameterizable Region-Text Alignment (RepRTA) for zero-overhead text prompting, a Semantic-Activated Visual Prompt Encoder (SAVPE) for example-guided segmentation, and Lazy Region Prompt Contrast for prompt-free inference. All prompting modalities operate within a unified object embedding space, allowing seamless switching between text-prompted, visual-prompted, and fully autonomous segmentation. Extensive experiments demonstrate consistent scaling behavior and favorable accuracy-efficiency trade-offs across model sizes in both prompted and prompt-free settings. The training strategy leverages large-scale detection and grounding datasets with multi-task optimization and remains fully compatible with the Ultralytics ecosystem for training, validation, and deployment. Overall, YOLOE-26 provides a practical and scalable solution for real-time open-vocabulary instance segmentation in dynamic, real-world environments.",
+  "hf_url": "https://huggingface.co/papers/2602.00168",
+  "arxiv_url": "https://arxiv.org/abs/2602.00168",
+  "published_at": "2026-01-29T23:35:48.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": "cornell",
+  "tags": [
+    "YOLO26",
+    "YOLOE",
+    "open-vocabulary learning",
+    "NMS-free",
+    "end-to-end design",
+    "convolutional backbone",
+    "PAN/FPN-style multi-scale feature aggregation",
+    "object embedding head",
+    "prompt embeddings",
+    "Re-Parameterizable Region-Text Alignment",
+    "Semantic-Activated Visual Prompt Encoder",
+    "Lazy Region Prompt Contrast",
+    "multi-task optimization",
+    "Ultralytics ecosystem"
+  ],
+  "authors": [
+    "Ranjan Sapkota",
+    "Manoj Karkee"
+  ]
+}

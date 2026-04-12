@@ -1,0 +1,39 @@
+{
+  "id": "2509.21842",
+  "title": "DeepTravel: An End-to-End Agentic Reinforcement Learning Framework for\n  Autonomous Travel Planning Agents",
+  "abstract": "Travel planning (TP) agent has recently worked as an emerging building block\nto interact with external tools and resources for travel itinerary generation,\nensuring enjoyable user experience. Despite its benefits, existing studies rely\non hand craft prompt and fixed agent workflow, hindering more flexible and\nautonomous TP agent. This paper proposes DeepTravel, an end to end agentic\nreinforcement learning framework for building autonomous travel planning agent,\ncapable of autonomously planning, executing tools, and reflecting on tool\nresponses to explore, verify, and refine intermediate actions in multi step\nreasoning. To achieve this, we first construct a robust sandbox environment by\ncaching transportation, accommodation and POI data, facilitating TP agent\ntraining without being constrained by real world APIs limitations (e.g.,\ninconsistent outputs). Moreover, we develop a hierarchical reward modeling\nsystem, where a trajectory level verifier first checks spatiotemporal\nfeasibility and filters unsatisfied travel itinerary, and then the turn level\nverifier further validate itinerary detail consistency with tool responses,\nenabling efficient and precise reward service. Finally, we propose the reply\naugmented reinforcement learning method that enables TP agent to periodically\nreplay from a failures experience buffer, emerging notable agentic capacity. We\ndeploy trained TP agent on DiDi Enterprise Solutions App and conduct\ncomprehensive online and offline evaluations, demonstrating that DeepTravel\nenables small size LLMs (e.g., Qwen3 32B) to significantly outperform existing\nfrontier LLMs such as OpenAI o1, o3 and DeepSeek R1 in travel planning tasks.",
+  "hf_url": "https://huggingface.co/papers/2509.21842",
+  "arxiv_url": "https://arxiv.org/abs/2509.21842",
+  "published_at": "2025-09-26T04:03:52.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": "Didichuxing",
+  "tags": [
+    "reinforcement learning",
+    "agentic reinforcement learning",
+    "hierarchical reward modeling",
+    "trajectory level verifier",
+    "turn level verifier",
+    "reply augmented reinforcement learning",
+    "travel planning agent",
+    "sandbox environment",
+    "spatiotemporal feasibility",
+    "itinerary detail consistency",
+    "LLMs",
+    "Qwen3 32B",
+    "OpenAI o1",
+    "o3",
+    "DeepSeek R1"
+  ],
+  "authors": [
+    "Yansong Ning",
+    "Rui Liu",
+    "Jun Wang",
+    "Kai Chen",
+    "Wei Li",
+    "Jun Fang",
+    "Kan Zheng",
+    "Naiqiang Tan",
+    "Hao Liu"
+  ]
+}

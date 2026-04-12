@@ -1,0 +1,32 @@
+{
+  "id": "2509.20712",
+  "title": "CE-GPPO: Controlling Entropy via Gradient-Preserving Clipping Policy\n  Optimization in Reinforcement Learning",
+  "abstract": "Reinforcement learning (RL) has become a powerful paradigm for optimizing\nlarge language models (LLMs) to handle complex reasoning tasks. A core\nchallenge in this process lies in managing policy entropy, which reflects the\nbalance between exploration and exploitation during training. Existing methods,\nsuch as proximal policy optimization (PPO) and its variants, discard valuable\ngradient signals from low-probability tokens due to the clipping mechanism. We\nsystematically analyze the entropy dynamics and reveal that these clipped\ntokens play a critical yet overlooked role in regulating entropy evolution. We\npropose Controlling Entropy via\nGradient-Preserving Policy Optimization\n(CE-GPPO), a novel algorithm that reintroduces gradients from clipped tokens in\nnative PPO in a gentle and bounded manner. By controlling the magnitude of\ngradients from tokens outside the clipping interval, CE-GPPO is able to achieve\nan exploration-exploitation trade-off. We provide theoretical justification and\nempirical evidence showing that CE-GPPO effectively mitigates entropy\ninstability. Extensive experiments on mathematical reasoning benchmarks show\nthat CE-GPPO consistently outperforms strong baselines across different model\nscales.",
+  "hf_url": "https://huggingface.co/papers/2509.20712",
+  "arxiv_url": "https://arxiv.org/abs/2509.20712",
+  "published_at": "2025-09-25T03:22:04.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/Kwai-Klear/CE-GPPO",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "policy entropy",
+    "proximal policy optimization",
+    "gradient signals",
+    "entropy dynamics",
+    "exploration-exploitation trade-off",
+    "entropy instability",
+    "mathematical reasoning benchmarks"
+  ],
+  "authors": [
+    "Zhenpeng Su",
+    "Leiyu Pan",
+    "Minxuan Lv",
+    "Yuntao Li",
+    "Wenping Hu",
+    "Fuzheng Zhang",
+    "Kun Gai",
+    "Guorui Zhou"
+  ]
+}

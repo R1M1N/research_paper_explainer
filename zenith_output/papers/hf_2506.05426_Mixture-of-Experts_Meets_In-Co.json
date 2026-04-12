@@ -1,0 +1,28 @@
+{
+  "id": "2506.05426",
+  "title": "Mixture-of-Experts Meets In-Context Reinforcement Learning",
+  "abstract": "In-context reinforcement learning (ICRL) has emerged as a promising paradigm\nfor adapting RL agents to downstream tasks through prompt conditioning.\nHowever, two notable challenges remain in fully harnessing in-context learning\nwithin RL domains: the intrinsic multi-modality of the state-action-reward data\nand the diverse, heterogeneous nature of decision tasks. To tackle these\nchallenges, we propose T2MIR (Token- and Task-wise\nMoE for In-context RL), an innovative framework that\nintroduces architectural advances of mixture-of-experts (MoE) into\ntransformer-based decision models. T2MIR substitutes the feedforward layer with\ntwo parallel layers: a token-wise MoE that captures distinct semantics of input\ntokens across multiple modalities, and a task-wise MoE that routes diverse\ntasks to specialized experts for managing a broad task distribution with\nalleviated gradient conflicts. To enhance task-wise routing, we introduce a\ncontrastive learning method that maximizes the mutual information between the\ntask and its router representation, enabling more precise capture of\ntask-relevant information. The outputs of two MoE components are concatenated\nand fed into the next layer. Comprehensive experiments show that T2MIR\nsignificantly facilitates in-context learning capacity and outperforms various\ntypes of baselines. We bring the potential and promise of MoE to ICRL, offering\na simple and scalable architectural enhancement to advance ICRL one step closer\ntoward achievements in language and vision communities. Our code is available\nat https://github.com/NJU-RL/T2MIR.",
+  "hf_url": "https://huggingface.co/papers/2506.05426",
+  "arxiv_url": "https://arxiv.org/abs/2506.05426",
+  "published_at": "2025-06-05T06:29:14.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/NJU-RL/T2MIR",
+  "org": null,
+  "tags": [
+    "Mixture-of-experts (MoE)",
+    "transformer-based decision models",
+    "token-wise MoE",
+    "task-wise MoE",
+    "contrastive learning",
+    "mutual information"
+  ],
+  "authors": [
+    "Wenhao Wu",
+    "Fuhong Liu",
+    "Haoru Li",
+    "Zican Hu",
+    "Daoyi Dong",
+    "Chunlin Chen",
+    "Zhi Wang"
+  ]
+}

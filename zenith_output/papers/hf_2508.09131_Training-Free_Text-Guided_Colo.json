@@ -1,0 +1,36 @@
+{
+  "id": "2508.09131",
+  "title": "Training-Free Text-Guided Color Editing with Multi-Modal Diffusion\n  Transformer",
+  "abstract": "Text-guided color editing in images and videos is a fundamental yet unsolved\nproblem, requiring fine-grained manipulation of color attributes, including\nalbedo, light source color, and ambient lighting, while preserving physical\nconsistency in geometry, material properties, and light-matter interactions.\nExisting training-free methods offer broad applicability across editing tasks\nbut struggle with precise color control and often introduce visual\ninconsistency in both edited and non-edited regions. In this work, we present\nColorCtrl, a training-free color editing method that leverages the attention\nmechanisms of modern Multi-Modal Diffusion Transformers (MM-DiT). By\ndisentangling structure and color through targeted manipulation of attention\nmaps and value tokens, our method enables accurate and consistent color\nediting, along with word-level control of attribute intensity. Our method\nmodifies only the intended regions specified by the prompt, leaving unrelated\nareas untouched. Extensive experiments on both SD3 and FLUX.1-dev demonstrate\nthat ColorCtrl outperforms existing training-free approaches and achieves\nstate-of-the-art performances in both edit quality and consistency.\nFurthermore, our method surpasses strong commercial models such as FLUX.1\nKontext Max and GPT-4o Image Generation in terms of consistency. When extended\nto video models like CogVideoX, our approach exhibits greater advantages,\nparticularly in maintaining temporal coherence and editing stability. Finally,\nour method also generalizes to instruction-based editing diffusion models such\nas Step1X-Edit and FLUX.1 Kontext dev, further demonstrating its versatility.",
+  "hf_url": "https://huggingface.co/papers/2508.09131",
+  "arxiv_url": "https://arxiv.org/abs/2508.09131",
+  "published_at": "2025-08-12T17:57:04.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Multi-Modal Diffusion Transformers",
+    "MM-DiT",
+    "attention mechanisms",
+    "attention maps",
+    "value tokens",
+    "color editing",
+    "edit quality",
+    "consistency",
+    "temporal coherence",
+    "editing stability",
+    "instruction-based editing diffusion models"
+  ],
+  "authors": [
+    "Zixin Yin",
+    "Xili Dai",
+    "Ling-Hao Chen",
+    "Deyu Zhou",
+    "Jianan Wang",
+    "Duomin Wang",
+    "Gang Yu",
+    "Lionel M. Ni",
+    "Lei Zhang",
+    "Heung-Yeung Shum"
+  ]
+}

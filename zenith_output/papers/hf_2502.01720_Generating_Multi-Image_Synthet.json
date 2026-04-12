@@ -1,0 +1,26 @@
+{
+  "id": "2502.01720",
+  "title": "Generating Multi-Image Synthetic Data for Text-to-Image Customization",
+  "abstract": "Customization of text-to-image models enables users to insert custom concepts\nand generate the concepts in unseen settings. Existing methods either rely on\ncostly test-time optimization or train encoders on single-image training\ndatasets without multi-image supervision, leading to worse image quality. We\npropose a simple approach that addresses both limitations. We first leverage\nexisting text-to-image models and 3D datasets to create a high-quality\nSynthetic Customization Dataset (SynCD) consisting of multiple images of the\nsame object in different lighting, backgrounds, and poses. We then propose a\nnew encoder architecture based on shared attention mechanisms that better\nincorporate fine-grained visual details from input images. Finally, we propose\na new inference technique that mitigates overexposure issues during inference\nby normalizing the text and image guidance vectors. Through extensive\nexperiments, we show that our model, trained on the synthetic dataset with the\nproposed encoder and inference algorithm, outperforms existing tuning-free\nmethods on standard customization benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2502.01720",
+  "arxiv_url": "https://arxiv.org/abs/2502.01720",
+  "published_at": "2025-02-03T18:59:41.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Synthetic Customization Dataset (SynCD)",
+    "shared attention mechanisms",
+    "text-to-image models",
+    "overexposure issues",
+    "normalization",
+    "text and image guidance vectors"
+  ],
+  "authors": [
+    "Nupur Kumari",
+    "Xi Yin",
+    "Jun-Yan Zhu",
+    "Ishan Misra",
+    "Samaneh Azadi"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2601.05239",
+  "title": "Plenoptic Video Generation",
+  "abstract": "Camera-controlled generative video re-rendering methods, such as ReCamMaster, have achieved remarkable progress. However, despite their success in single-view setting, these works often struggle to maintain consistency across multi-view scenarios. Ensuring spatio-temporal coherence in hallucinated regions remains challenging due to the inherent stochasticity of generative models. To address it, we introduce PlenopticDreamer, a framework that synchronizes generative hallucinations to maintain spatio-temporal memory. The core idea is to train a multi-in-single-out video-conditioned model in an autoregressive manner, aided by a camera-guided video retrieval strategy that adaptively selects salient videos from previous generations as conditional inputs. In addition, Our training incorporates progressive context-scaling to improve convergence, self-conditioning to enhance robustness against long-range visual degradation caused by error accumulation, and a long-video conditioning mechanism to support extended video generation. Extensive experiments on the Basic and Agibot benchmarks demonstrate that PlenopticDreamer achieves state-of-the-art video re-rendering, delivering superior view synchronization, high-fidelity visuals, accurate camera control, and diverse view transformations (e.g., third-person to third-person, and head-view to gripper-view in robotic manipulation). Project page: https://research.nvidia.com/labs/dir/plenopticdreamer/",
+  "hf_url": "https://huggingface.co/papers/2601.05239",
+  "arxiv_url": "https://arxiv.org/abs/2601.05239",
+  "published_at": "2026-01-08T18:58:32.000Z",
+  "upvotes": 13,
+  "github_url": null,
+  "org": "nvidia",
+  "tags": [
+    "generative video re-rendering",
+    "spatio-temporal coherence",
+    "autoregressive training",
+    "camera-guided video retrieval",
+    "progressive context-scaling",
+    "self-conditioning",
+    "long-video conditioning",
+    "multi-in-single-out model",
+    "video-conditioned model"
+  ],
+  "authors": [
+    "Xiao Fu",
+    "Shitao Tang",
+    "Min Shi",
+    "Xian Liu",
+    "Jinwei Gu",
+    "Ming-Yu Liu",
+    "Dahua Lin",
+    "Chen-Hsuan Lin"
+  ]
+}

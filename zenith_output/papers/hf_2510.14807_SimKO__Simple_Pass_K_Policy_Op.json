@@ -1,0 +1,31 @@
+{
+  "id": "2510.14807",
+  "title": "SimKO: Simple Pass@K Policy Optimization",
+  "abstract": "Reinforcement learning with verifiable rewards (RLVR) has advanced the\nreasoning capabilities of large language models (LLMs). However, prevailing\nRLVR methods exhibit a systematic bias toward exploitation over exploration, as\nevidenced by improved pass@1 but reduced pass@K (K>1) performance. To\nunderstand this issue, we analyze training dynamics of RLVR methods by tracking\nthe token-level probability distributions over vocabulary candidates. Our\nanalysis reveals a consistent probability concentration effect where the top-1\ncandidate increasingly accumulates probability mass and suppresses that of\nother candidates. More importantly, stronger over-concentration correlates with\nworse pass@K performance. Inspired by this finding, we propose Simple Pass@K\nOptimization (SimKO), a method designed to mitigate the over-concentration\nissue, thereby encouraging exploration. SimKO operates in an asymmetrical\nmanner. For verified-correct responses, it boosts the probabilities of the\ntop-K candidates. For verified-incorrect responses, it applies stronger\npenalties to the top-1 candidate. We observe that this asymmetric design is\nparticularly effective at mitigating over-concentration when applied at tokens\nwith high entropy. Across various math and logical-reasoning benchmarks, SimKO\nconsistently yields higher pass@K for a wide range of K, providing a simple way\nto improve RLVR's exploration.",
+  "hf_url": "https://huggingface.co/papers/2510.14807",
+  "arxiv_url": "https://arxiv.org/abs/2510.14807",
+  "published_at": "2025-10-16T15:40:49.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/CLR-Lab/SimKO",
+  "org": null,
+  "tags": [
+    "reinforcement learning with verifiable rewards",
+    "RLVR",
+    "large language models",
+    "LLMs",
+    "pass@1",
+    "pass@K",
+    "token-level probability distributions",
+    "probability concentration effect",
+    "Simple Pass@K Optimization",
+    "SimKO",
+    "entropy"
+  ],
+  "authors": [
+    "Ruotian Peng",
+    "Yi Ren",
+    "Zhouliang Yu",
+    "Weiyang Liu",
+    "Yandong Wen"
+  ]
+}

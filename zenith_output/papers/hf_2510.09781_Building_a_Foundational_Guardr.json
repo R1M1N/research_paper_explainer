@@ -1,0 +1,39 @@
+{
+  "id": "2510.09781",
+  "title": "Building a Foundational Guardrail for General Agentic Systems via\n  Synthetic Data",
+  "abstract": "While LLM agents can plan multi-step tasks, intervening at the planning\nstage-before any action is executed-is often the safest way to prevent harm,\nsince certain risks can lead to severe consequences once carried out. However,\nexisting guardrails mostly operate post-execution, which is difficult to scale\nand leaves little room for controllable supervision at the plan level. To\naddress this challenge, we highlight three critical gaps in current research:\ndata gap, model gap, and evaluation gap. To close the data gap, we introduce\nAuraGen, a controllable engine that (i) synthesizes benign trajectories, (ii)\ninjects category-labeled risks with calibrated difficulty, and (iii) filters\noutputs via an automated reward model, producing large and reliable corpora for\npre-execution safety. To close the guardian model gap, we propose a\nfoundational guardrail Safiron, combining a cross-planner adapter with a\ncompact guardian model. The adapter unifies different input formats, while\nSafiron flags risky cases, assigns risk types, and generates rationales;\ntrained in two stages with a broadly explored data recipe, Safiron achieves\nrobust transfer across settings. To close the evaluation gap, we release\nPre-Exec Bench, a realistic benchmark covering diverse tools and branching\ntrajectories, which measures detection, fine-grained categorization,\nexplanation, and cross-planner generalization in human-verified scenarios.\nExtensive experiments demonstrate consistent gains of the proposed guardrail\nover strong baselines on Pre-Exec Bench, and ablations further distill\nactionable practices, providing a practical template for safer agentic systems.",
+  "hf_url": "https://huggingface.co/papers/2510.09781",
+  "arxiv_url": "https://arxiv.org/abs/2510.09781",
+  "published_at": "2025-10-10T18:42:32.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/HowieHwong/Agentic-Guardian",
+  "org": null,
+  "tags": [
+    "AuraGen",
+    "Safiron",
+    "cross-planner adapter",
+    "compact guardian model",
+    "automated reward model",
+    "Pre-Exec Bench",
+    "risk detection",
+    "risk categorization",
+    "explanation",
+    "cross-planner generalization"
+  ],
+  "authors": [
+    "Yue Huang",
+    "Hang Hua",
+    "Yujun Zhou",
+    "Pengcheng Jing",
+    "Manish Nagireddy",
+    "Inkit Padhi",
+    "Greta Dolcetti",
+    "Zhangchen Xu",
+    "Subhajit Chaudhury",
+    "Ambrish Rawat",
+    "Liubov Nedoshivina",
+    "Pin-Yu Chen",
+    "Prasanna Sattigeri",
+    "Xiangliang Zhang"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2510.08457",
+  "title": "ARES: Multimodal Adaptive Reasoning via Difficulty-Aware Token-Level\n  Entropy Shaping",
+  "abstract": "Recent advances in multimodal large reasoning models (MLRMs) have\nsubstantially improved their ability to solve complex textual and visual tasks.\nHowever, these models tend to overthink on simple problems, producing\nunnecessarily lengthy reasoning traces, while under-exploring on challenging\nones, leading to missed solutions. To address this imbalance, we propose ARES,\na unified open-source framework for adaptive reasoning that dynamically\nallocates exploration effort based on task difficulty. Our approach is\nmotivated by two key empirical findings: (i) while single-token entropy is\nnoisy, high window-entropy (HWE) tokens (token-level entropies averaged under a\nsliding window) can reliably capture reasoning-critical moments; and (ii)\nreducing HWE usage benefits easy problems, while increasing it is essential for\nsolving hard ones. Building on these insights, ARES introduces a two-stage\ntraining pipeline. In the Adaptive Cold-Start stage, we curate multimodal and\ntextual data paired with reasoning traces of length proportional to problem\ndifficulty, equipping the model with initial difficulty awareness. In the\nsecond stage, we develop Adaptive Entropy Policy Optimization (AEPO), which\nuses HWE tokens as exploration triggers to decide when to explore, and a\nhierarchical entropy reward with dynamic KL control to decide how much to\nexplore. Extensive experiments demonstrate that ARES achieves superior\nperformance and reasoning efficiency across diverse mathematical, logical, and\nmultimodal benchmarks, while closing the gap to leading commercial systems\nunder significantly lower inference costs.",
+  "hf_url": "https://huggingface.co/papers/2510.08457",
+  "arxiv_url": "https://arxiv.org/abs/2510.08457",
+  "published_at": "2025-10-09T17:03:28.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/shawn0728/ARES",
+  "org": null,
+  "tags": [
+    "multimodal large reasoning models",
+    "MLRMs",
+    "adaptive reasoning",
+    "high window-entropy",
+    "HWE",
+    "Adaptive Cold-Start",
+    "Adaptive Entropy Policy Optimization",
+    "AEPO",
+    "entropy reward",
+    "dynamic KL control"
+  ],
+  "authors": [
+    "Shuang Chen",
+    "Yue Guo",
+    "Yimeng Ye",
+    "Shijue Huang",
+    "Wenbo Hu",
+    "Haoxi Li",
+    "Manyuan Zhang",
+    "Jiayu Chen",
+    "Song Guo",
+    "Nanyun Peng"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2505.21205",
+  "title": "Sci-Fi: Symmetric Constraint for Frame Inbetweening",
+  "abstract": "Frame inbetweening aims to synthesize intermediate video sequences\nconditioned on the given start and end frames. Current state-of-the-art methods\nmainly extend large-scale pre-trained Image-to-Video Diffusion models (I2V-DMs)\nby incorporating end-frame constraints via directly fine-tuning or omitting\ntraining. We identify a critical limitation in their design: Their injections\nof the end-frame constraint usually utilize the same mechanism that originally\nimposed the start-frame (single image) constraint. However, since the original\nI2V-DMs are adequately trained for the start-frame condition in advance,\nnaively introducing the end-frame constraint by the same mechanism with much\nless (even zero) specialized training probably can't make the end frame have a\nstrong enough impact on the intermediate content like the start frame. This\nasymmetric control strength of the two frames over the intermediate content\nlikely leads to inconsistent motion or appearance collapse in generated frames.\nTo efficiently achieve symmetric constraints of start and end frames, we\npropose a novel framework, termed Sci-Fi, which applies a stronger injection\nfor the constraint of a smaller training scale. Specifically, it deals with the\nstart-frame constraint as before, while introducing the end-frame constraint by\nan improved mechanism. The new mechanism is based on a well-designed\nlightweight module, named EF-Net, which encodes only the end frame and expands\nit into temporally adaptive frame-wise features injected into the I2V-DM. This\nmakes the end-frame constraint as strong as the start-frame constraint,\nenabling our Sci-Fi to produce more harmonious transitions in various\nscenarios. Extensive experiments prove the superiority of our Sci-Fi compared\nwith other baselines.",
+  "hf_url": "https://huggingface.co/papers/2505.21205",
+  "arxiv_url": "https://arxiv.org/abs/2505.21205",
+  "published_at": "2025-05-27T13:53:50.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/GVCLab/Sci-Fi",
+  "org": null,
+  "tags": [
+    "frame inbetweening",
+    "Image-to-Video Diffusion models",
+    "I2V-DMs",
+    "end-frame constraints",
+    "start-frame constraint",
+    "asymmetric control strength",
+    "consistent motion",
+    "appearance collapse",
+    "EF-Net",
+    "temporally adaptive frame-wise features"
+  ],
+  "authors": [
+    "Liuhan Chen",
+    "Xiaodong Cun",
+    "Xiaoyu Li",
+    "Xianyi He",
+    "Shenghai Yuan",
+    "Jie Chen",
+    "Ying Shan",
+    "Li Yuan"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2503.08478",
+  "title": "NullFace: Training-Free Localized Face Anonymization",
+  "abstract": "Privacy concerns around ever increasing number of cameras are increasing in\ntoday's digital age. Although existing anonymization methods are able to\nobscure identity information, they often struggle to preserve the utility of\nthe images. In this work, we introduce a training-free method for face\nanonymization that preserves key non-identity-related attributes. Our approach\nutilizes a pre-trained text-to-image diffusion model without requiring\noptimization or training. It begins by inverting the input image to recover its\ninitial noise. The noise is then denoised through an identity-conditioned\ndiffusion process, where modified identity embeddings ensure the anonymized\nface is distinct from the original identity. Our approach also supports\nlocalized anonymization, giving users control over which facial regions are\nanonymized or kept intact. Comprehensive evaluations against state-of-the-art\nmethods show our approach excels in anonymization, attribute preservation, and\nimage quality. Its flexibility, robustness, and practicality make it\nwell-suited for real-world applications. Code and data can be found at\nhttps://github.com/hanweikung/nullface .",
+  "hf_url": "https://huggingface.co/papers/2503.08478",
+  "arxiv_url": "https://arxiv.org/abs/2503.08478",
+  "published_at": "2025-03-11T14:29:37.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/hanweikung/nullface",
+  "org": null,
+  "tags": [
+    "diffusion model",
+    "text-to-image",
+    "face anonymization",
+    "identity embedding",
+    "denoising",
+    "identity-conditioned"
+  ],
+  "authors": [
+    "Han-Wei Kung",
+    "Tuomas Varanka",
+    "Terence Sim",
+    "Nicu Sebe"
+  ]
+}

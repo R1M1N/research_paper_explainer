@@ -1,0 +1,31 @@
+{
+  "id": "2502.10458",
+  "title": "I Think, Therefore I Diffuse: Enabling Multimodal In-Context Reasoning\n  in Diffusion Models",
+  "abstract": "This paper presents ThinkDiff, a novel alignment paradigm that empowers\ntext-to-image diffusion models with multimodal in-context understanding and\nreasoning capabilities by integrating the strengths of vision-language models\n(VLMs). Existing multimodal diffusion finetuning methods largely focus on\npixel-level reconstruction rather than in-context reasoning, and are\nconstrained by the complexity and limited availability of reasoning-based\ndatasets. ThinkDiff addresses these challenges by leveraging vision-language\ntraining as a proxy task, aligning VLMs with the decoder of an encoder-decoder\nlarge language model (LLM) instead of a diffusion decoder. This proxy task\nbuilds on the observation that the LLM decoder shares the same input\nfeature space with diffusion decoders that use the corresponding\nLLM encoder for prompt embedding. As a result, aligning VLMs with\ndiffusion decoders can be simplified through alignment with the LLM decoder.\nWithout complex training and datasets, ThinkDiff effectively unleashes\nunderstanding, reasoning, and composing capabilities in diffusion models.\nExperiments demonstrate that ThinkDiff significantly improves accuracy from\n19.2% to 46.3% on the challenging CoBSAT benchmark for multimodal in-context\nreasoning generation, with only 5 hours of training on 4 A100 GPUs.\nAdditionally, ThinkDiff demonstrates exceptional performance in composing\nmultiple images and texts into logically coherent images. Project page:\nhttps://mizhenxing.github.io/ThinkDiff.",
+  "hf_url": "https://huggingface.co/papers/2502.10458",
+  "arxiv_url": "https://arxiv.org/abs/2502.10458",
+  "published_at": "2025-02-12T05:30:08.000Z",
+  "upvotes": 38,
+  "github_url": "https://github.com/MiZhenxing/ThinkDiff",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "multimodal diffusion",
+    "in-context reasoning",
+    "encoder-decoder.large language model",
+    "diffusion decoders",
+    "LLM decoder",
+    "CoBSAT benchmark",
+    "logically coherent images"
+  ],
+  "authors": [
+    "Zhenxing Mi",
+    "Kuan-Chieh Wang",
+    "Guocheng Qian",
+    "Hanrong Ye",
+    "Runtao Liu",
+    "Sergey Tulyakov",
+    "Kfir Aberman",
+    "Dan Xu"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2509.25911",
+  "title": "Mem-\u03b1: Learning Memory Construction via Reinforcement Learning",
+  "abstract": "Large language model (LLM) agents are constrained by limited context windows,\nnecessitating external memory systems for long-term information understanding.\nCurrent memory-augmented agents typically depend on pre-defined instructions\nand tools for memory updates. However, language models may lack the ability to\ndetermine which information to store, how to structure it, and when to update\nit, especially as memory systems become more complex. This results in\nsuboptimal memory construction and information loss. To this end, we propose\nMem-alpha, a reinforcement learning framework that trains agents to effectively\nmanage complex memory systems through interaction and feedback. We also\nconstruct a specialized training dataset spanning diverse multi-turn\ninteraction patterns paired with comprehensive evaluation questions designed to\nteach effective memory management. During training, agents process sequential\ninformation chunks, learn to extract and store relevant content, then update\nthe memory system. The reward signal derives from downstream question-answering\naccuracy over the full interaction history, directly optimizing for memory\nconstruction. To illustrate the effectiveness of our training framework, we\ndesign a memory architecture comprising core, episodic, and semantic\ncomponents, equipped with multiple tools for memory operations. Empirical\nevaluation demonstrates that Mem-alpha achieves significant improvements over\nexisting memory-augmented agent baselines. Despite being trained exclusively on\ninstances with a maximum length of 30k tokens, our agents exhibit remarkable\ngeneralization to sequences exceeding 400k tokens, over 13x the training\nlength, highlighting the robustness of Mem-alpha.",
+  "hf_url": "https://huggingface.co/papers/2509.25911",
+  "arxiv_url": "https://arxiv.org/abs/2509.25911",
+  "published_at": "2025-09-30T08:02:34.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/wangyu-ustc/Mem-alpha",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "memory-augmented agents",
+    "memory management",
+    "interaction patterns",
+    "episodic memory",
+    "semantic memory",
+    "memory operations",
+    "question-answering accuracy",
+    "generalization"
+  ],
+  "authors": [
+    "Yu Wang",
+    "Ryuichi Takanobu",
+    "Zhiqi Liang",
+    "Yuzhen Mao",
+    "Yuanzhe Hu",
+    "Julian McAuley",
+    "Xiaojian Wu"
+  ]
+}

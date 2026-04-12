@@ -1,0 +1,30 @@
+{
+  "id": "2506.12860",
+  "title": "QFFT, Question-Free Fine-Tuning for Adaptive Reasoning",
+  "abstract": "Recent advancements in Long Chain-of-Thought (CoT) reasoning models have\nimproved performance on complex tasks, but they suffer from overthinking, which\ngenerates redundant reasoning steps, especially for simple questions. This\npaper revisits the reasoning patterns of Long and Short CoT models, observing\nthat the Short CoT patterns offer concise reasoning efficiently, while the Long\nCoT patterns excel in challenging scenarios where the Short CoT patterns\nstruggle. To enable models to leverage both patterns, we propose Question-Free\nFine-Tuning (QFFT), a fine-tuning approach that removes the input question\nduring training and learns exclusively from Long CoT responses. This approach\nenables the model to adaptively employ both reasoning patterns: it prioritizes\nthe Short CoT patterns and activates the Long CoT patterns only when necessary.\nExperiments on various mathematical datasets demonstrate that QFFT reduces\naverage response length by more than 50\\%, while achieving performance\ncomparable to Supervised Fine-Tuning (SFT). Additionally, QFFT exhibits\nsuperior performance compared to SFT in noisy, out-of-domain, and low-resource\nscenarios.",
+  "hf_url": "https://huggingface.co/papers/2506.12860",
+  "arxiv_url": "https://arxiv.org/abs/2506.12860",
+  "published_at": "2025-06-15T14:21:28.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/LWL-cpu/Question-Free-Fine-Tuning",
+  "org": null,
+  "tags": [
+    "Long Chain-of-Thought",
+    "Short Chain-of-Thought",
+    "Question-Free Fine-Tuning",
+    "fine-tuning",
+    "Supervised Fine-Tuning"
+  ],
+  "authors": [
+    "Wanlong Liu",
+    "Junxiao Xu",
+    "Fei Yu",
+    "Yukang Lin",
+    "Ke Ji",
+    "Wenyu Chen",
+    "Yan Xu",
+    "Yasheng Wang",
+    "Lifeng Shang",
+    "Benyou Wang"
+  ]
+}

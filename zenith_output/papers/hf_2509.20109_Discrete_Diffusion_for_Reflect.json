@@ -1,0 +1,39 @@
+{
+  "id": "2509.20109",
+  "title": "Discrete Diffusion for Reflective Vision-Language-Action Models in\n  Autonomous Driving",
+  "abstract": "End-to-End (E2E) solutions have emerged as a mainstream approach for\nautonomous driving systems, with Vision-Language-Action (VLA) models\nrepresenting a new paradigm that leverages pre-trained multimodal knowledge\nfrom Vision-Language Models (VLMs) to interpret and interact with complex\nreal-world environments. However, these methods remain constrained by the\nlimitations of imitation learning, which struggles to inherently encode\nphysical rules during training. Existing approaches often rely on complex\nrule-based post-refinement, employ reinforcement learning that remains largely\nlimited to simulation, or utilize diffusion guidance that requires\ncomputationally expensive gradient calculations. To address these challenges,\nwe introduce ReflectDrive, a novel learning-based framework that integrates a\nreflection mechanism for safe trajectory generation via discrete diffusion. We\nfirst discretize the two-dimensional driving space to construct an action\ncodebook, enabling the use of pre-trained Diffusion Language Models for\nplanning tasks through fine-tuning. Central to our approach is a safety-aware\nreflection mechanism that performs iterative self-correction without gradient\ncomputation. Our method begins with goal-conditioned trajectory generation to\nmodel multi-modal driving behaviors. Based on this, we apply local search\nmethods to identify unsafe tokens and determine feasible solutions, which then\nserve as safe anchors for inpainting-based regeneration. Evaluated on the\nNAVSIM benchmark, ReflectDrive demonstrates significant advantages in\nsafety-critical trajectory generation, offering a scalable and reliable\nsolution for autonomous driving systems.",
+  "hf_url": "https://huggingface.co/papers/2509.20109",
+  "arxiv_url": "https://arxiv.org/abs/2509.20109",
+  "published_at": "2025-09-24T13:35:15.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/pixeli99/ReflectDrive",
+  "org": null,
+  "tags": [
+    "Vision-Language-Action (VLA) models",
+    "Vision-Language Models (VLMs)",
+    "imitation learning",
+    "reinforcement learning",
+    "diffusion guidance",
+    "ReflectDrive",
+    "reflection mechanism",
+    "discrete diffusion",
+    "action codebook",
+    "Diffusion Language Models",
+    "goal-conditioned trajectory generation",
+    "local search methods",
+    "unsafe tokens",
+    "inpainting-based regeneration",
+    "NAVSIM benchmark"
+  ],
+  "authors": [
+    "Pengxiang Li",
+    "Yinan Zheng",
+    "Yue Wang",
+    "Huimin Wang",
+    "Hang Zhao",
+    "Jingjing Liu",
+    "Xianyuan Zhan",
+    "Kun Zhan",
+    "Xianpeng Lang"
+  ]
+}

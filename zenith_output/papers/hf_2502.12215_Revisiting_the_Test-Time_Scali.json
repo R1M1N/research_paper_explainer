@@ -1,0 +1,30 @@
+{
+  "id": "2502.12215",
+  "title": "Revisiting the Test-Time Scaling of o1-like Models: Do they Truly\n  Possess Test-Time Scaling Capabilities?",
+  "abstract": "The advent of test-time scaling in large language models (LLMs), exemplified\nby OpenAI's o1 series, has advanced reasoning capabilities by scaling\ncomputational resource allocation during inference. While successors like QwQ,\nDeepseek-R1 (R1) and LIMO replicate these advancements, whether these models\ntruly possess test-time scaling capabilities remains underexplored. This study\nfound that longer CoTs of these o1-like models do not consistently enhance\naccuracy; in fact, correct solutions are often shorter than incorrect ones for\nthe same questions. Further investigation shows this phenomenon is closely\nrelated to models' self-revision capabilities - longer CoTs contain more\nself-revisions, which often lead to performance degradation. We then compare\nsequential and parallel scaling strategies on QwQ, R1 and LIMO, finding that\nparallel scaling achieves better coverage and scalability. Based on these\ninsights, we propose Shortest Majority Vote, a method that combines parallel\nscaling strategies with CoT length characteristics, significantly improving\nmodels' test-time scalability compared to conventional majority voting\napproaches.",
+  "hf_url": "https://huggingface.co/papers/2502.12215",
+  "arxiv_url": "https://arxiv.org/abs/2502.12215",
+  "published_at": "2025-02-17T07:21:11.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/ZhiYuanZeng/test-time-scaling-eval",
+  "org": null,
+  "tags": [
+    "test-time scaling",
+    "large language models (LLMs)",
+    "O1 series",
+    "QwQ",
+    "Deepseek-R1 (R1)",
+    "LIMO",
+    "CoTs",
+    "self-revision capabilities",
+    "sequential scaling",
+    "parallel scaling"
+  ],
+  "authors": [
+    "Zhiyuan Zeng",
+    "Qinyuan Cheng",
+    "Zhangyue Yin",
+    "Yunhua Zhou",
+    "Xipeng Qiu"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2505.11107",
+  "title": "Group Think: Multiple Concurrent Reasoning Agents Collaborating at Token\n  Level Granularity",
+  "abstract": "Recent advances in large language models (LLMs) have demonstrated the power\nof reasoning through self-generated chains of thought. Multiple reasoning\nagents can collaborate to raise joint reasoning quality above individual\noutcomes. However, such agents typically interact in a turn-based manner,\ntrading increased latency for improved quality. In this paper, we propose Group\nThink--a single LLM that acts as multiple concurrent reasoning agents, or\nthinkers. With shared visibility into each other's partial generation progress,\nGroup Think introduces a new concurrent-reasoning paradigm in which multiple\nreasoning trajectories adapt dynamically to one another at the token level. For\nexample, a reasoning thread may shift its generation mid-sentence upon\ndetecting that another thread is better positioned to continue. This\nfine-grained, token-level collaboration enables Group Think to reduce redundant\nreasoning and improve quality while achieving significantly lower latency.\nMoreover, its concurrent nature allows for efficient utilization of idle\ncomputational resources, making it especially suitable for edge inference,\nwhere very small batch size often underutilizes local~GPUs. We give a simple\nand generalizable modification that enables any existing LLM to perform Group\nThink on a local GPU. We also present an evaluation strategy to benchmark\nreasoning latency and empirically demonstrate latency improvements using\nopen-source LLMs that were not explicitly trained for Group Think. We hope this\nwork paves the way for future LLMs to exhibit more sophisticated and more\nefficient collaborative behavior for higher quality generation.",
+  "hf_url": "https://huggingface.co/papers/2505.11107",
+  "arxiv_url": "https://arxiv.org/abs/2505.11107",
+  "published_at": "2025-05-16T10:40:35.000Z",
+  "upvotes": 29,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models (LLMs)",
+    "reasoning through self-generated chains of thought",
+    "reasoning agents",
+    "concurrent-reasoning paradigm",
+    "token-level collaboration"
+  ],
+  "authors": [
+    "Chan-Jan Hsu",
+    "Davide Buffelli",
+    "Jamie McGowan",
+    "Feng-Ting Liao",
+    "Yi-Chang Chen",
+    "Sattar Vakili",
+    "Da-shan Shiu"
+  ]
+}

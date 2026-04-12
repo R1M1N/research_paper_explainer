@@ -1,0 +1,29 @@
+{
+  "id": "2510.17793",
+  "title": "Foundational Automatic Evaluators: Scaling Multi-Task Generative\n  Evaluator Training for Reasoning-Centric Domains",
+  "abstract": "Finetuning specialized generative evaluators has emerged as a popular\nparadigm to meet the increasing demand for scalable evaluation during both\ntraining and test-time. However, recent work has largely focused on applying\nnew methodology, such as reinforcement learning (RL), to training evaluators,\nshying away from large-scale, data-driven development. In this work, we focus\non data scaling, curating a set of 2.5M samples spanning five unique evaluation\ntasks (pairwise, step-level, reference-free and reference-based verification,\nand single rating) and multiple domains focused on reasoning evaluation. With\nour data, we train Foundational Automatic Reasoning Evaluators (FARE), a family\nof 8B and 20B (with 3.6B active) parameter evaluators, with a simple iterative\nrejection-sampling supervised finetuning (SFT) approach. FARE-8B challenges\nlarger specialized RL-trained evaluators and FARE-20B sets the new standard for\nopen-source evaluators, surpassing specialized 70B+ evaluators. Beyond static\nbenchmarks, we evaluate FARE in real-world tasks: As inference-time rerankers,\nFARE-20B achieves near-oracle performance on MATH. As verifiers in RL training,\nFARE improves the downstream RL-trained model performance by up to 14.1% vs.\nstring-matching verifiers. When initialized from FARE, a continually-finetuned\nFARE-Code outperforms gpt-oss-20B by 65% on evaluating test-case quality.",
+  "hf_url": "https://huggingface.co/papers/2510.17793",
+  "arxiv_url": "https://arxiv.org/abs/2510.17793",
+  "published_at": "2025-10-20T17:52:06.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": "Salesforce",
+  "tags": [
+    "generative evaluators",
+    "reinforcement learning",
+    "Foundational Automatic Reasoning Evaluators",
+    "parameter evaluators",
+    "iterative rejection-sampling supervised finetuning",
+    "MATH",
+    "continually-finetuned",
+    "gpt-oss-20B"
+  ],
+  "authors": [
+    "Austin Xu",
+    "Xuan-Phi Nguyen",
+    "Yilun Zhou",
+    "Chien-Sheng Wu",
+    "Caiming Xiong",
+    "Shafiq Joty"
+  ]
+}

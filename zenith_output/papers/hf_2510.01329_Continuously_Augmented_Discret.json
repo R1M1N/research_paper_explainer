@@ -1,0 +1,36 @@
+{
+  "id": "2510.01329",
+  "title": "Continuously Augmented Discrete Diffusion model for Categorical\n  Generative Modeling",
+  "abstract": "Standard discrete diffusion models treat all unobserved states identically by\nmapping them to an absorbing [MASK] token. This creates an 'information void'\nwhere semantic information that could be inferred from unmasked tokens is lost\nbetween denoising steps. We introduce Continuously Augmented Discrete Diffusion\n(CADD), a framework that augments the discrete state space with a paired\ndiffusion in a continuous latent space. This yields graded, gradually corrupted\nstates in which masked tokens are represented by noisy yet informative latent\nvectors rather than collapsed 'information voids'. At each reverse step, CADD\nmay leverage the continuous latent as a semantic hint to guide discrete\ndenoising. The design is clean and compatible with existing discrete diffusion\ntraining. At sampling time, the strength and choice of estimator for the\ncontinuous latent vector enables a controlled trade-off between mode-coverage\n(generating diverse outputs) and mode-seeking (generating contextually precise\noutputs) behaviors. Empirically, we demonstrate CADD improves generative\nquality over mask-based diffusion across text generation, image synthesis, and\ncode modeling, with consistent gains on both qualitative and quantitative\nmetrics against strong discrete baselines.",
+  "hf_url": "https://huggingface.co/papers/2510.01329",
+  "arxiv_url": "https://arxiv.org/abs/2510.01329",
+  "published_at": "2025-10-01T18:00:56.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "apple",
+  "tags": [
+    "discrete diffusion models",
+    "absorbing token",
+    "information void",
+    "continuous latent space",
+    "graded",
+    "gradually corrupted states",
+    "discrete denoising",
+    "semantic hint",
+    "mode-coverage",
+    "mode-seeking",
+    "text generation",
+    "image synthesis",
+    "code modeling"
+  ],
+  "authors": [
+    "Huangjie Zheng",
+    "Shansan Gong",
+    "Ruixiang Zhang",
+    "Tianrong Chen",
+    "Jiatao Gu",
+    "Mingyuan Zhou",
+    "Navdeep Jaitly",
+    "Yizhe Zhang"
+  ]
+}

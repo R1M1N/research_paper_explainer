@@ -1,0 +1,25 @@
+{
+  "id": "2509.00605",
+  "title": "Gated Associative Memory: A Parallel O(N) Architecture for Efficient\n  Sequence Modeling",
+  "abstract": "The Transformer architecture, underpinned by the self-attention mechanism,\nhas become the de facto standard for sequence modeling tasks. However, its core\ncomputational primitive scales quadratically with sequence length (O(N^2)),\ncreating a significant bottleneck for processing long contexts. In this paper,\nwe propose the Gated Associative Memory (GAM) network, a novel, fully parallel\narchitecture for sequence modeling that exhibits linear complexity (O(N)) with\nrespect to sequence length. The GAM block replaces the self-attention layer\nwith two parallel pathways: a causal convolution to efficiently capture local,\nposition-dependent context, and a parallel associative memory retrieval\nmechanism to model global, content-based patterns. These pathways are\ndynamically fused using a gating mechanism, allowing the model to flexibly\ncombine local and global information for each token. We implement GAM from\nscratch and conduct a rigorous comparative analysis against a standard\nTransformer model and a modern linear-time baseline (Mamba) on the WikiText-2\nbenchmark, as well as against the Transformer on the TinyStories dataset. Our\nexperiments demonstrate that GAM is consistently faster, outperforming both\nbaselines on training speed, and achieves a superior or competitive final\nvalidation perplexity across all datasets, establishing it as a promising and\nefficient alternative for sequence modeling.",
+  "hf_url": "https://huggingface.co/papers/2509.00605",
+  "arxiv_url": "https://arxiv.org/abs/2509.00605",
+  "published_at": "2025-08-30T20:59:46.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/rishiraj/gam",
+  "org": null,
+  "tags": [
+    "Transformer architecture",
+    "self-attention mechanism",
+    "Gated Associative Memory (GAM)",
+    "causal convolution",
+    "associative memory retrieval",
+    "gating mechanism",
+    "WikiText-2",
+    "TinyStories",
+    "validation perplexity"
+  ],
+  "authors": [
+    "Rishiraj Acharya"
+  ]
+}

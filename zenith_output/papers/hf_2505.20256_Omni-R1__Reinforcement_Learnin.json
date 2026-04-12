@@ -1,0 +1,32 @@
+{
+  "id": "2505.20256",
+  "title": "Omni-R1: Reinforcement Learning for Omnimodal Reasoning via Two-System\n  Collaboration",
+  "abstract": "Long-horizon video-audio reasoning and fine-grained pixel understanding\nimpose conflicting requirements on omnimodal models: dense temporal coverage\ndemands many low-resolution frames, whereas precise grounding calls for\nhigh-resolution inputs. We tackle this trade-off with a two-system\narchitecture: a Global Reasoning System selects informative keyframes and\nrewrites the task at low spatial cost, while a Detail Understanding System\nperforms pixel-level grounding on the selected high-resolution snippets.\nBecause ``optimal'' keyframe selection and reformulation are ambiguous and hard\nto supervise, we formulate them as a reinforcement learning (RL) problem and\npresent Omni-R1, an end-to-end RL framework built on Group Relative Policy\nOptimization. Omni-R1 trains the Global Reasoning System through hierarchical\nrewards obtained via online collaboration with the Detail Understanding System,\nrequiring only one epoch of RL on small task splits.\n  Experiments on two challenging benchmarks, namely Referring Audio-Visual\nSegmentation (RefAVS) and Reasoning Video Object Segmentation (REVOS), show\nthat Omni-R1 not only surpasses strong supervised baselines but also\noutperforms specialized state-of-the-art models, while substantially improving\nout-of-domain generalization and mitigating multimodal hallucination. Our\nresults demonstrate the first successful application of RL to large-scale\nomnimodal reasoning and highlight a scalable path toward universally foundation\nmodels.",
+  "hf_url": "https://huggingface.co/papers/2505.20256",
+  "arxiv_url": "https://arxiv.org/abs/2505.20256",
+  "published_at": "2025-05-26T17:34:06.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/aim-uofa/Omni-R1",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "Group Relative Policy Optimization",
+    "hierarchical rewards",
+    "Referring Audio-Visual Segmentation",
+    "Reasoning Video Object Segmentation",
+    "out-of-domain generalization",
+    "multimodal hallucination",
+    "universally foundation models"
+  ],
+  "authors": [
+    "Hao Zhong",
+    "Muzhi Zhu",
+    "Zongze Du",
+    "Zheng Huang",
+    "Canyu Zhao",
+    "Mingyu Liu",
+    "Wen Wang",
+    "Hao Chen",
+    "Chunhua Shen"
+  ]
+}

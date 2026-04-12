@@ -1,0 +1,39 @@
+{
+  "id": "2510.11391",
+  "title": "DocReward: A Document Reward Model for Structuring and Stylizing",
+  "abstract": "Recent advances in agentic workflows have enabled the automation of tasks\nsuch as professional document generation. However, they primarily focus on\ntextual quality, neglecting visual structure and style, which are crucial for\nreadability and engagement. This gap arises mainly from the absence of suitable\nreward models to guide agentic workflows toward producing documents with\nstronger structural and stylistic quality. To address this, we propose\nDocReward, a document reward model that evaluates documents based on their\nstructure and style. We construct a multi-domain dataset DocPair of 117K paired\ndocuments, covering 32 domains and 267 document types, each including a high-\nand low-professionalism document with identical content but different structure\nand style. This enables the model to evaluate professionalism comprehensively,\nand in a textual-quality-agnostic way. DocReward is trained using the\nBradley-Terry loss to score documents, penalizing predictions that contradict\nthe annotated ranking. To assess the performance of reward models, we create a\ntest dataset containing document bundles ranked by well-educated human\nevaluators. Notably, DocReward outperforms GPT-4o and GPT-5 in accuracy by 30.6\nand 19.4 percentage points, respectively, demonstrating its superiority over\nbaselines. In an extrinsic evaluation of document generation, DocReward\nachieves a significantly higher win rate of 60.8%, compared to GPT-5's 37.7%\nwin rate, demonstrating its utility in guiding generation agents toward\nproducing human-preferred documents.",
+  "hf_url": "https://huggingface.co/papers/2510.11391",
+  "arxiv_url": "https://arxiv.org/abs/2510.11391",
+  "published_at": "2025-10-13T13:36:32.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/Junpliu/DocReward",
+  "org": "MicrosoftResearch",
+  "tags": [
+    "DocReward",
+    "Bradley-Terry loss",
+    "document reward model",
+    "document generation",
+    "extrinsic evaluation"
+  ],
+  "authors": [
+    "Junpeng Liu",
+    "Yuzhong Zhao",
+    "Bowen Cao",
+    "Jiayu Ding",
+    "Yilin Jia",
+    "Tengchao Lv",
+    "Yupan Huang",
+    "Shaohan Huang",
+    "Nan Yang",
+    "Li Dong",
+    "Lei Cui",
+    "Tao Ge",
+    "Xun Wang",
+    "Huitian Jiao",
+    "Sun Mao",
+    "FNU Kartik",
+    "Si-Qing Chen",
+    "Wai Lam",
+    "Furu Wei"
+  ]
+}

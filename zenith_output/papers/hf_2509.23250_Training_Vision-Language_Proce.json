@@ -1,0 +1,31 @@
+{
+  "id": "2509.23250",
+  "title": "Training Vision-Language Process Reward Models for Test-Time Scaling in\n  Multimodal Reasoning: Key Insights and Lessons Learned",
+  "abstract": "Process Reward Models (PRMs) provide step-level supervision that improves the\nreliability of reasoning in large language models. While PRMs have been\nextensively studied in text-based domains, their extension to Vision Language\nModels (VLMs) remains limited. Existing Vision-Language PRMs (VL-PRMs) rely on\nMonte Carlo Tree Search (MCTS) for data construction, which can often produce\nnoisy supervision signals and limit generalization across tasks. In this work,\nwe aim to elucidate the design space of VL-PRMs by exploring diverse strategies\nfor dataset construction, training, and test-time scaling. First, we introduce\na hybrid data synthesis framework that combines MCTS with judgments from a\nstrong VLM, producing more accurate step-level labels. Second, we propose\nperception-focused supervision, enabling our PRM to explicitly detect errors at\nthe visual grounding stage of reasoning. Third, we systematically evaluate\nmultiple test-time scaling strategies, showing that our PRMs can reliably guide\nVLMs toward more accurate solutions. Our experiments covering five diverse\nmultimodal benchmarks (MMMU, PuzzleVQA, AlgoPuzzleVQA, MathVista, and\nMathVision) reveal several key insights: (i) VL-PRMs when used as Outcome\nReward Models (ORMs) during test-time scaling (TTS) can outperform VL-PRM\nguided process step selection, (ii) smaller VL-PRMs can match or even surpass\nlarger ones in detecting process errors, (iii) VL-PRMs uncover latent reasoning\nabilities in stronger VLM backbones, (iv) perception-level supervision leads to\nsignificant gains in test-time scaling, and (v) TTS performance of different\npolicies improve on advanced math reasoning datasets despite not training\nVL-PRMs on such datasets. We hope our work will motivate further research and\nsupport the advancement of VLMs.",
+  "hf_url": "https://huggingface.co/papers/2509.23250",
+  "arxiv_url": "https://arxiv.org/abs/2509.23250",
+  "published_at": "2025-09-27T10:56:58.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/theogbrand/vlprm",
+  "org": "declare-lab",
+  "tags": [
+    "Process Reward Models",
+    "Vision Language Models",
+    "Monte Carlo Tree Search",
+    "hybrid data synthesis",
+    "perception-focused supervision",
+    "Outcome Reward Models",
+    "test-time scaling",
+    "multimodal benchmarks",
+    "visual grounding",
+    "process errors",
+    "latent reasoning abilities"
+  ],
+  "authors": [
+    "Brandon Ong",
+    "Tej Deep Pala",
+    "Vernon Toh",
+    "William Chandra Tjhi",
+    "Soujanya Poria"
+  ]
+}

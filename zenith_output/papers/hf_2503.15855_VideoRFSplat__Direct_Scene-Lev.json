@@ -1,0 +1,27 @@
+{
+  "id": "2503.15855",
+  "title": "VideoRFSplat: Direct Scene-Level Text-to-3D Gaussian Splatting\n  Generation with Flexible Pose and Multi-View Joint Modeling",
+  "abstract": "We propose VideoRFSplat, a direct text-to-3D model leveraging a video\ngeneration model to generate realistic 3D Gaussian Splatting (3DGS) for\nunbounded real-world scenes. To generate diverse camera poses and unbounded\nspatial extent of real-world scenes, while ensuring generalization to arbitrary\ntext prompts, previous methods fine-tune 2D generative models to jointly model\ncamera poses and multi-view images. However, these methods suffer from\ninstability when extending 2D generative models to joint modeling due to the\nmodality gap, which necessitates additional models to stabilize training and\ninference. In this work, we propose an architecture and a sampling strategy to\njointly model multi-view images and camera poses when fine-tuning a video\ngeneration model. Our core idea is a dual-stream architecture that attaches a\ndedicated pose generation model alongside a pre-trained video generation model\nvia communication blocks, generating multi-view images and camera poses through\nseparate streams. This design reduces interference between the pose and image\nmodalities. Additionally, we propose an asynchronous sampling strategy that\ndenoises camera poses faster than multi-view images, allowing rapidly denoised\nposes to condition multi-view generation, reducing mutual ambiguity and\nenhancing cross-modal consistency. Trained on multiple large-scale real-world\ndatasets (RealEstate10K, MVImgNet, DL3DV-10K, ACID), VideoRFSplat outperforms\nexisting text-to-3D direct generation methods that heavily depend on post-hoc\nrefinement via score distillation sampling, achieving superior results without\nsuch refinement.",
+  "hf_url": "https://huggingface.co/papers/2503.15855",
+  "arxiv_url": "https://arxiv.org/abs/2503.15855",
+  "published_at": "2025-03-20T05:26:09.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/gohyojun15/VideoRFSplat",
+  "org": "everex",
+  "tags": [
+    "3D Gaussian Splatting",
+    "dual-stream architecture",
+    "camera poses",
+    "multi-view images",
+    "asynchronous sampling strategy",
+    "score distillation sampling"
+  ],
+  "authors": [
+    "Hyojun Go",
+    "Byeongjun Park",
+    "Hyelin Nam",
+    "Byung-Hoon Kim",
+    "Hyungjin Chung",
+    "Changick Kim"
+  ]
+}

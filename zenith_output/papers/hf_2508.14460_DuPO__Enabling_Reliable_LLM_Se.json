@@ -1,0 +1,34 @@
+{
+  "id": "2508.14460",
+  "title": "DuPO: Enabling Reliable LLM Self-Verification via Dual Preference\n  Optimization",
+  "abstract": "We present DuPO, a dual learning-based preference optimization framework that\ngenerates annotation-free feedback via a generalized duality. DuPO addresses\ntwo key limitations: Reinforcement Learning with Verifiable Rewards (RLVR)'s\nreliance on costly labels and applicability restricted to verifiable tasks, and\ntraditional dual learning's restriction to strictly dual task pairs (e.g.,\ntranslation and back-translation). Specifically, DuPO decomposes a primal\ntask's input into known and unknown components, then constructs its dual task\nto reconstruct the unknown part using the primal output and known information\n(e.g., reversing math solutions to recover hidden variables), broadening\napplicability to non-invertible tasks. The quality of this reconstruction\nserves as a self-supervised reward to optimize the primal task, synergizing\nwith LLMs' ability to instantiate both tasks via a single model. Empirically,\nDuPO achieves substantial gains across diverse tasks: it enhances the average\ntranslation quality by 2.13 COMET over 756 directions, boosts the mathematical\nreasoning accuracy by an average of 6.4 points on three challenge benchmarks,\nand enhances performance by 9.3 points as an inference-time reranker (trading\ncomputation for accuracy). These results position DuPO as a scalable, general,\nand annotation-free paradigm for LLM optimization.",
+  "hf_url": "https://huggingface.co/papers/2508.14460",
+  "arxiv_url": "https://arxiv.org/abs/2508.14460",
+  "published_at": "2025-08-20T06:31:18.000Z",
+  "upvotes": 85,
+  "github_url": null,
+  "org": "ByteDance-Seed",
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "dual learning",
+    "primal task",
+    "dual task",
+    "self-supervised reward",
+    "LLMs",
+    "translation quality",
+    "mathematical reasoning accuracy",
+    "inference-time reranker"
+  ],
+  "authors": [
+    "Shuaijie She",
+    "Yu Bao",
+    "Yu Lu",
+    "Lu Xu",
+    "Tao Li",
+    "Wenhao Zhu",
+    "Shujian Huang",
+    "Shanbo Cheng",
+    "Lu Lu",
+    "Yuxuan Wang"
+  ]
+}

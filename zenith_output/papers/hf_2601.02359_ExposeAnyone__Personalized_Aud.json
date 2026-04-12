@@ -1,0 +1,27 @@
+{
+  "id": "2601.02359",
+  "title": "ExposeAnyone: Personalized Audio-to-Expression Diffusion Models Are Robust Zero-Shot Face Forgery Detectors",
+  "abstract": "Detecting unknown deepfake manipulations remains one of the most challenging problems in face forgery detection. Current state-of-the-art approaches fail to generalize to unseen manipulations, as they primarily rely on supervised training with existing deepfakes or pseudo-fakes, which leads to overfitting to specific forgery patterns. In contrast, self-supervised methods offer greater potential for generalization, but existing work struggles to learn discriminative representations only from self-supervision. In this paper, we propose ExposeAnyone, a fully self-supervised approach based on a diffusion model that generates expression sequences from audio. The key idea is, once the model is personalized to specific subjects using reference sets, it can compute the identity distances between suspected videos and personalized subjects via diffusion reconstruction errors, enabling person-of-interest face forgery detection. Extensive experiments demonstrate that 1) our method outperforms the previous state-of-the-art method by 4.22 percentage points in the average AUC on DF-TIMIT, DFDCP, KoDF, and IDForge datasets, 2) our model is also capable of detecting Sora2-generated videos, where the previous approaches perform poorly, and 3) our method is highly robust to corruptions such as blur and compression, highlighting the applicability in real-world face forgery detection.",
+  "hf_url": "https://huggingface.co/papers/2601.02359",
+  "arxiv_url": "https://arxiv.org/abs/2601.02359",
+  "published_at": "2026-01-05T18:59:54.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion model",
+    "self-supervised learning",
+    "face forgery detection",
+    "identity distances",
+    "diffusion reconstruction errors",
+    "pseudo-fakes",
+    "overfitting",
+    "expression sequences",
+    "audio-to-video generation"
+  ],
+  "authors": [
+    "Kaede Shiohara",
+    "Toshihiko Yamasaki",
+    "Vladislav Golyanik"
+  ]
+}

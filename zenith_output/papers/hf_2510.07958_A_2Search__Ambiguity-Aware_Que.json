@@ -1,0 +1,35 @@
+{
+  "id": "2510.07958",
+  "title": "A^2Search: Ambiguity-Aware Question Answering with Reinforcement\n  Learning",
+  "abstract": "Recent advances in Large Language Models (LLMs) and Reinforcement Learning\n(RL) have led to strong performance in open-domain question answering (QA).\nHowever, existing models still struggle with questions that admit multiple\nvalid answers. Standard QA benchmarks, which typically assume a single gold\nanswer, overlook this reality and thus produce inappropriate training signals.\nExisting attempts to handle ambiguity often rely on costly manual annotation,\nwhich is difficult to scale to multi-hop datasets such as HotpotQA and MuSiQue.\nIn this paper, we present A^2Search, an annotation-free, end-to-end training\nframework to recognize and handle ambiguity. At its core is an automated\npipeline that detects ambiguous questions and gathers alternative answers via\ntrajectory sampling and evidence verification. The model is then optimized with\nRL using a carefully designed AnsF1 reward, which naturally\naccommodates multiple answers. Experiments on eight open-domain QA benchmarks\ndemonstrate that A^2Search achieves new state-of-the-art performance. With\nonly a single rollout, A^2Search-7B yields an average AnsF1@1\nscore of 48.4% across four multi-hop benchmarks, outperforming all strong\nbaselines, including the substantially larger ReSearch-32B (46.2%).\nExtensive analyses further show that A^2Search resolves ambiguity and\ngeneralizes across benchmarks, highlighting that embracing ambiguity is\nessential for building more reliable QA systems. Our code, data, and model\nweights can be found at https://github.com/zfj1998/A2Search",
+  "hf_url": "https://huggingface.co/papers/2510.07958",
+  "arxiv_url": "https://arxiv.org/abs/2510.07958",
+  "published_at": "2025-10-09T08:53:31.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/zfj1998/A2Search",
+  "org": "CityUniversityofHongKong",
+  "tags": [
+    "Large Language Models",
+    "Reinforcement Learning",
+    "open-domain question answering",
+    "ambiguity",
+    "standard QA benchmarks",
+    "trajectory sampling",
+    "evidence verification",
+    "AnsF1 reward",
+    "multi-hop benchmarks",
+    "ReSearch-32B"
+  ],
+  "authors": [
+    "Fengji Zhang",
+    "Xinyao Niu",
+    "Chengyang Ying",
+    "Guancheng Lin",
+    "Zhongkai Hao",
+    "Zhou Fan",
+    "Chengen Huang",
+    "Jacky Keung",
+    "Bei Chen",
+    "Junyang Lin"
+  ]
+}

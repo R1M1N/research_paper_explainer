@@ -1,0 +1,30 @@
+{
+  "id": "2511.20426",
+  "title": "Block Cascading: Training Free Acceleration of Block-Causal Video Models",
+  "abstract": "Block-causal video generation faces a stark speed-quality trade-off: small 1.3B models manage only 16 FPS while large 14B models crawl at 4.5 FPS, forcing users to choose between responsiveness and quality. Block Cascading significantly mitigates this trade-off through training-free parallelization. Our key insight: future video blocks do not need fully denoised current blocks to begin generation. By starting block generation with partially denoised context from predecessors, we transform sequential pipelines into parallel cascades where multiple blocks denoise simultaneously. With 5 GPUs exploiting temporal parallelism, we achieve ~2x acceleration across all model scales: 1.3B models accelerate from 16 to 30 FPS, 14B models from 4.5 to 12.5 FPS. Beyond inference speed, Block Cascading eliminates overhead from KV-recaching (of ~200ms) during context switches for interactive generation. Extensive evaluations validated against multiple block-causal pipelines demonstrate no significant loss in generation quality when switching from block-causal to Block Cascading pipelines for inference. Project Page: https://hmrishavbandy.github.io/block_cascading_page/",
+  "hf_url": "https://huggingface.co/papers/2511.20426",
+  "arxiv_url": "https://arxiv.org/abs/2511.20426",
+  "published_at": "2025-11-25T15:52:58.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": "stabilityai",
+  "tags": [
+    "block-causal video generation",
+    "parallelization",
+    "denoised current blocks",
+    "sequential pipelines",
+    "parallel cascades",
+    "temporal parallelism",
+    "KV-recaching",
+    "context switches",
+    "interactive generation"
+  ],
+  "authors": [
+    "Hmrishav Bandyopadhyay",
+    "Nikhil Pinnaparaju",
+    "Rahim Entezari",
+    "Jim Scott",
+    "Yi-Zhe Song",
+    "Varun Jampani"
+  ]
+}

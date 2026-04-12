@@ -1,0 +1,35 @@
+{
+  "id": "2503.07860",
+  "title": "Video Action Differencing",
+  "abstract": "How do two individuals differ when performing the same action? In this work,\nwe introduce Video Action Differencing (VidDiff), the novel task of identifying\nsubtle differences between videos of the same action, which has many\napplications, such as coaching and skill learning. To enable development on\nthis new task, we first create VidDiffBench, a benchmark dataset containing 549\nvideo pairs, with human annotations of 4,469 fine-grained action differences\nand 2,075 localization timestamps indicating where these differences occur. Our\nexperiments demonstrate that VidDiffBench poses a significant challenge for\nstate-of-the-art large multimodal models (LMMs), such as GPT-4o and Qwen2-VL.\nBy analyzing failure cases of LMMs on VidDiffBench, we highlight two key\nchallenges for this task: localizing relevant sub-actions over two videos and\nfine-grained frame comparison. To overcome these, we propose the VidDiff\nmethod, an agentic workflow that breaks the task into three stages: action\ndifference proposal, keyframe localization, and frame differencing, each stage\nutilizing specialized foundation models. To encourage future research in this\nnew task, we release the benchmark at\nhttps://huggingface.co/datasets/jmhb/VidDiffBench and code at\nhttp://jmhb0.github.io/viddiff.",
+  "hf_url": "https://huggingface.co/papers/2503.07860",
+  "arxiv_url": "https://arxiv.org/abs/2503.07860",
+  "published_at": "2025-03-10T21:18:32.000Z",
+  "upvotes": 33,
+  "github_url": "https://github.com/jmhb0/viddiff",
+  "org": null,
+  "tags": [
+    "Video Action Differencing",
+    "VidDiff",
+    "VidDiffBench",
+    "benchmark dataset",
+    "GPT-4o",
+    "Qwen2-VL",
+    "fine-grained action differences",
+    "localization timestamps",
+    "action difference proposal",
+    "keyframe localization",
+    "frame differencing",
+    "foundation models"
+  ],
+  "authors": [
+    "James Burgess",
+    "Xiaohan Wang",
+    "Yuhui Zhang",
+    "Anita Rau",
+    "Alejandro Lozano",
+    "Lisa Dunlap",
+    "Trevor Darrell",
+    "Serena Yeung-Levy"
+  ]
+}

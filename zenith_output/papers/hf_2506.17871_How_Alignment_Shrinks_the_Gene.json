@@ -1,0 +1,26 @@
+{
+  "id": "2506.17871",
+  "title": "How Alignment Shrinks the Generative Horizon",
+  "abstract": "Despite their impressive capabilities, aligned large language models (LLMs)\noften generate outputs that lack diversity. What drives this stability in the\ngeneration? We investigate this phenomenon through the lens of probability\nconcentration in the model's output distribution. To quantify this\nconcentration, we introduce the Branching Factor (BF) -- a token-invariant\nmeasure of the effective number of plausible next steps during generation. Our\nempirical analysis reveals two key findings: (1) BF often decreases as\ngeneration progresses, suggesting that LLMs become more predictable as they\ngenerate. (2) alignment tuning substantially sharpens the model's output\ndistribution from the outset, reducing BF by nearly an order of magnitude\n(e.g., from 12 to 1.2) relative to base models. This stark reduction helps\nexplain why aligned models often appear less sensitive to decoding strategies.\nBuilding on this insight, we find this stability has surprising implications\nfor complex reasoning. Aligned Chain-of-Thought (CoT) models (e.g.,\nDeepSeek-distilled models), for instance, leverage this effect; by generating\nlonger reasoning chains, they push generation into later, more deterministic\n(lower BF) stages, resulting in more stable outputs. We hypothesize that\nalignment tuning does not fundamentally change a model's behavior, but instead\nsteers it toward stylistic tokens (e.g., \"Sure\") that unlock low-entropy\ntrajectories already present in the base model. This view is supported by\nnudging experiments, which show that prompting base models with such tokens can\nsimilarly reduce BF. Together, our findings establish BF as a powerful\ndiagnostic for understanding and controlling LLM outputs - clarifying how\nalignment reduces variability, how CoT promotes stable generations, and how\nbase models can be steered away from diversity.",
+  "hf_url": "https://huggingface.co/papers/2506.17871",
+  "arxiv_url": "https://arxiv.org/abs/2506.17871",
+  "published_at": "2025-06-22T02:00:37.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/yangalan123/LLMBranchingFactor",
+  "org": null,
+  "tags": [
+    "Branching Factor (BF)",
+    "token-invariant",
+    "aligned large language models (LLMs)",
+    "probability concentration",
+    "output distribution",
+    "aligned Chain-of-Thought (CoT)",
+    "DeepSeek-distilled models",
+    "stylistic tokens",
+    "low-entropy trajectories"
+  ],
+  "authors": [
+    "Chenghao Yang",
+    "Ari Holtzman"
+  ]
+}

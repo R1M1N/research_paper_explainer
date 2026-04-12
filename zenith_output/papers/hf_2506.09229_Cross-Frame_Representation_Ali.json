@@ -1,0 +1,32 @@
+{
+  "id": "2506.09229",
+  "title": "Cross-Frame Representation Alignment for Fine-Tuning Video Diffusion\n  Models",
+  "abstract": "Fine-tuning Video Diffusion Models (VDMs) at the user level to generate\nvideos that reflect specific attributes of training data presents notable\nchallenges, yet remains underexplored despite its practical importance.\nMeanwhile, recent work such as Representation Alignment (REPA) has shown\npromise in improving the convergence and quality of DiT-based image diffusion\nmodels by aligning, or assimilating, its internal hidden states with external\npretrained visual features, suggesting its potential for VDM fine-tuning. In\nthis work, we first propose a straightforward adaptation of REPA for VDMs and\nempirically show that, while effective for convergence, it is suboptimal in\npreserving semantic consistency across frames. To address this limitation, we\nintroduce Cross-frame Representation Alignment (CREPA), a novel regularization\ntechnique that aligns hidden states of a frame with external features from\nneighboring frames. Empirical evaluations on large-scale VDMs, including\nCogVideoX-5B and Hunyuan Video, demonstrate that CREPA improves both visual\nfidelity and cross-frame semantic coherence when fine-tuned with\nparameter-efficient methods such as LoRA. We further validate CREPA across\ndiverse datasets with varying attributes, confirming its broad applicability.\nProject page: https://crepavideo.github.io",
+  "hf_url": "https://huggingface.co/papers/2506.09229",
+  "arxiv_url": "https://arxiv.org/abs/2506.09229",
+  "published_at": "2025-06-10T20:34:47.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/deepshwang/crepa",
+  "org": null,
+  "tags": [
+    "fine-tuning",
+    "Video Diffusion Models (VDMs)",
+    "Representation Alignment (REPA)",
+    "DiT-based image diffusion models",
+    "Cross-frame Representation Alignment (CREPA)",
+    "hidden states",
+    "external features",
+    "CogVideoX-5B",
+    "Hunyuan Video",
+    "visual fidelity",
+    "cross-frame semantic coherence",
+    "LoRA"
+  ],
+  "authors": [
+    "Sungwon Hwang",
+    "Hyojin Jang",
+    "Kinam Kim",
+    "Minho Park",
+    "Jaegul choo"
+  ]
+}

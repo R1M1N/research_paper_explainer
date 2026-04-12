@@ -1,0 +1,37 @@
+{
+  "id": "2508.07629",
+  "title": "Klear-Reasoner: Advancing Reasoning Capability via Gradient-Preserving\n  Clipping Policy Optimization",
+  "abstract": "We present Klear-Reasoner, a model with long reasoning capabilities that\ndemonstrates careful deliberation during problem solving, achieving outstanding\nperformance across multiple benchmarks. Although there are already many\nexcellent works related to inference models in the current community, there are\nstill many problems with reproducing high-performance inference models due to\nincomplete disclosure of training details. This report provides an in-depth\nanalysis of the reasoning model, covering the entire post-training workflow\nfrom data preparation and long Chain-of-Thought supervised fine-tuning (long\nCoT SFT) to reinforcement learning (RL), along with detailed ablation studies\nfor each experimental component. For SFT data, our experiments show that a\nsmall number of high-quality data sources are more effective than a large\nnumber of diverse data sources, and that difficult samples can achieve better\nresults without accuracy filtering. In addition, we investigate two key issues\nwith current clipping mechanisms in RL: Clipping suppresses critical\nexploration signals and ignores suboptimal trajectories. To address these\nchallenges, we propose Gradient-Preserving clipping Policy Optimization (GPPO)\nthat gently backpropagates gradients from clipped tokens. GPPO not only\nenhances the model's exploration capacity but also improves its efficiency in\nlearning from negative samples. Klear-Reasoner exhibits exceptional reasoning\nabilities in mathematics and programming, scoring 90.5\\% on AIME 2024, 83.2\\%\non AIME 2025, 66.0\\% on LiveCodeBench V5 and 58.1\\% on LiveCodeBench V6.",
+  "hf_url": "https://huggingface.co/papers/2508.07629",
+  "arxiv_url": "https://arxiv.org/abs/2508.07629",
+  "published_at": "2025-08-11T05:17:51.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/suu990901/KlearReasoner",
+  "org": null,
+  "tags": [
+    "long reasoning",
+    "Chain-of-Thought supervised fine-tuning",
+    "long CoT SFT",
+    "reinforcement learning",
+    "RL",
+    "Gradient-Preserving clipping Policy Optimization",
+    "GPPO",
+    "exploration signals",
+    "suboptimal trajectories",
+    "backpropagation",
+    "gradients",
+    "clipped tokens",
+    "AIME",
+    "LiveCodeBench"
+  ],
+  "authors": [
+    "Zhenpeng Su",
+    "Leiyu Pan",
+    "Xue Bai",
+    "Dening Liu",
+    "Guanting Dong",
+    "Jiaming Huang",
+    "Wenping Hu",
+    "Guorui Zhou"
+  ]
+}

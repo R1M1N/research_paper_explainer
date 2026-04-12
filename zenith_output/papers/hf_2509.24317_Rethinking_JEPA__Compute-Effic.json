@@ -1,0 +1,34 @@
+{
+  "id": "2509.24317",
+  "title": "Rethinking JEPA: Compute-Efficient Video SSL with Frozen Teachers",
+  "abstract": "Video Joint Embedding Predictive Architectures (V-JEPA) learn generalizable\noff-the-shelf video representation by predicting masked regions in latent space\nwith an exponential moving average (EMA)-updated teacher. While EMA prevents\nrepresentation collapse, it complicates scalable model selection and couples\nteacher and student architectures. We revisit masked-latent prediction and show\nthat a frozen teacher suffices. Concretely, we (i) train a target encoder with\na simple pixel-reconstruction objective under V-JEPA masking, then (ii) freeze\nit and train a student to predict the teacher's latents on masked regions. This\nleads to a two-stage, unregularized scheme that we refer to as SALT\n(Static-teacher Asymmetric Latent Training). SALT decouples optimization into\npixel reconstruction (teacher) and masked latent prediction (student),\nincreasing transparency, efficiency, and scalability while preserving the\nability of representation to generalize under frozen evaluation. Empirically,\nour student models outperform recently proposed V-JEPA 2 encoders under frozen\nbackbone evaluation across diverse benchmarks. They are also more\ncompute-optimal: at matched pretraining FLOPs, our method achieves higher\nprobing accuracy, and its scaling curves dominate V-JEPA's accuracy-FLOPs\nPareto frontier. Finally, we find that student quality is remarkably robust to\nteacher quality: high-performing students emerge even with small, sub-optimal\nteachers. This points to a compute budget allocation that should overwhelmingly\nfavor the student. These results position SALT as a simple, scalable, and\ncompute-efficient alternative to EMA-based self-distillation for video\nrepresentation learning.",
+  "hf_url": "https://huggingface.co/papers/2509.24317",
+  "arxiv_url": "https://arxiv.org/abs/2509.24317",
+  "published_at": "2025-09-29T05:55:17.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": "apple",
+  "tags": [
+    "Video Joint Embedding Predictive Architectures",
+    "V-JEPA",
+    "masked regions",
+    "latent space",
+    "exponential moving average",
+    "EMA",
+    "representation collapse",
+    "pixel-reconstruction objective",
+    "SALT",
+    "Static-teacher Asymmetric Latent Training",
+    "probing accuracy",
+    "Pareto frontier"
+  ],
+  "authors": [
+    "Xianhang Li",
+    "Chen Huang",
+    "Chun-Liang Li",
+    "Eran Malach",
+    "Josh Susskind",
+    "Vimal Thilak",
+    "Etai Littwin"
+  ]
+}

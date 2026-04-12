@@ -1,0 +1,38 @@
+{
+  "id": "2502.15920",
+  "title": "Self-Taught Agentic Long Context Understanding",
+  "abstract": "Answering complex, long-context questions remains a major challenge for large\nlanguage models (LLMs) as it requires effective question clarifications and\ncontext retrieval. We propose Agentic Long-Context Understanding (AgenticLU), a\nframework designed to enhance an LLM's understanding of such queries by\nintegrating targeted self-clarification with contextual grounding within an\nagentic workflow. At the core of AgenticLU is Chain-of-Clarifications (CoC),\nwhere models refine their understanding through self-generated clarification\nquestions and corresponding contextual groundings. By scaling inference as a\ntree search where each node represents a CoC step, we achieve 97.8% answer\nrecall on NarrativeQA with a search depth of up to three and a branching factor\nof eight. To amortize the high cost of this search process to training, we\nleverage the preference pairs for each step obtained by the CoC workflow and\nperform two-stage model finetuning: (1) supervised finetuning to learn\neffective decomposition strategies, and (2) direct preference optimization to\nenhance reasoning quality. This enables AgenticLU models to generate\nclarifications and retrieve relevant context effectively and efficiently in a\nsingle inference pass. Extensive experiments across seven long-context tasks\ndemonstrate that AgenticLU significantly outperforms state-of-the-art prompting\nmethods and specialized long-context LLMs, achieving robust multi-hop reasoning\nwhile sustaining consistent performance as context length grows.",
+  "hf_url": "https://huggingface.co/papers/2502.15920",
+  "arxiv_url": "https://arxiv.org/abs/2502.15920",
+  "published_at": "2025-02-21T20:29:36.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/EvanZhuang/AgenticLU",
+  "org": null,
+  "tags": [
+    "AgenticLU",
+    "Chain-of-Clarifications",
+    "CoC",
+    "self-clarification",
+    "contextual grounding",
+    "tree search",
+    "NarrativeQA",
+    "answer recall",
+    "preference pairs",
+    "supervised finetuning",
+    "direct preference optimization",
+    "long-context tasks",
+    "multi-hop reasoning"
+  ],
+  "authors": [
+    "Yufan Zhuang",
+    "Xiaodong Yu",
+    "Jialian Wu",
+    "Ximeng Sun",
+    "Ze Wang",
+    "Jiang Liu",
+    "Yusheng Su",
+    "Jingbo Shang",
+    "Zicheng Liu",
+    "Emad Barsoum"
+  ]
+}

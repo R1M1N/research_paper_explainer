@@ -1,0 +1,31 @@
+{
+  "id": "2507.07955",
+  "title": "Dynamic Chunking for End-to-End Hierarchical Sequence Modeling",
+  "abstract": "Despite incredible progress in language models (LMs) in recent years, largely\nresulting from moving away from specialized models designed for specific tasks\nto general models based on powerful architectures (e.g. the Transformer) that\nlearn everything from raw data, pre-processing steps such as tokenization\nremain a barrier to true end-to-end foundation models. We introduce a\ncollection of new techniques that enable a dynamic chunking mechanism which\nautomatically learns content -- and context -- dependent segmentation\nstrategies learned jointly with the rest of the model. Incorporating this into\nan explicit hierarchical network (H-Net) allows replacing the (implicitly\nhierarchical) tokenization-LM-detokenization pipeline with a single model\nlearned fully end-to-end. When compute- and data- matched, an H-Net with one\nstage of hierarchy operating at the byte level outperforms a strong Transformer\nlanguage model operating over BPE tokens. Iterating the hierarchy to multiple\nstages further increases its performance by modeling multiple levels of\nabstraction, demonstrating significantly better scaling with data and matching\na token-based Transformer of twice its size. H-Nets pretrained on English show\nsignificantly increased character-level robustness, and qualitatively learn\nmeaningful data-dependent chunking strategies without any heuristics or\nexplicit supervision. Finally, the H-Net's improvement over tokenized pipelines\nis further increased in languages and modalities with weaker tokenization\nheuristics, such as Chinese and code, or DNA sequences (nearly 4x improvement\nin data efficiency over baselines), showing the potential of true end-to-end\nmodels that learn and scale better from unprocessed data.",
+  "hf_url": "https://huggingface.co/papers/2507.07955",
+  "arxiv_url": "https://arxiv.org/abs/2507.07955",
+  "published_at": "2025-07-10T17:39:37.000Z",
+  "upvotes": 27,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "language models",
+    "Transformer",
+    "dynamic chunking",
+    "content-dependent segmentation",
+    "context-dependent segmentation",
+    "hierarchical network",
+    "H-Net",
+    "tokenization",
+    "detokenization",
+    "byte level",
+    "character-level robustness",
+    "data-dependent chunking strategies",
+    "data efficiency"
+  ],
+  "authors": [
+    "Sukjun Hwang",
+    "Brandon Wang",
+    "Albert Gu"
+  ]
+}

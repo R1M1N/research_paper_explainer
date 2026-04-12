@@ -1,0 +1,31 @@
+{
+  "id": "2505.24086",
+  "title": "ComposeAnything: Composite Object Priors for Text-to-Image Generation",
+  "abstract": "Generating images from text involving complex and novel object arrangements\nremains a significant challenge for current text-to-image (T2I) models.\nAlthough prior layout-based methods improve object arrangements using spatial\nconstraints with 2D layouts, they often struggle to capture 3D positioning and\nsacrifice quality and coherence. In this work, we introduce ComposeAnything, a\nnovel framework for improving compositional image generation without retraining\nexisting T2I models. Our approach first leverages the chain-of-thought\nreasoning abilities of LLMs to produce 2.5D semantic layouts from text,\nconsisting of 2D object bounding boxes enriched with depth information and\ndetailed captions. Based on this layout, we generate a spatial and depth aware\ncoarse composite of objects that captures the intended composition, serving as\na strong and interpretable prior that replaces stochastic noise initialization\nin diffusion-based T2I models. This prior guides the denoising process through\nobject prior reinforcement and spatial-controlled denoising, enabling seamless\ngeneration of compositional objects and coherent backgrounds, while allowing\nrefinement of inaccurate priors. ComposeAnything outperforms state-of-the-art\nmethods on the T2I-CompBench and NSR-1K benchmarks for prompts with 2D/3D\nspatial arrangements, high object counts, and surreal compositions. Human\nevaluations further demonstrate that our model generates high-quality images\nwith compositions that faithfully reflect the text.",
+  "hf_url": "https://huggingface.co/papers/2505.24086",
+  "arxiv_url": "https://arxiv.org/abs/2505.24086",
+  "published_at": "2025-05-30T00:13:36.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLMs",
+    "chain-of-thought reasoning",
+    "2.5D semantic layouts",
+    "object bounding boxes",
+    "depth information",
+    "spatial and depth aware",
+    "coarse composite",
+    "denoising process",
+    "object prior reinforcement",
+    "spatial-controlled denoising",
+    "diffusion-based T2I models",
+    "T2I-CompBench",
+    "NSR-1K benchmarks"
+  ],
+  "authors": [
+    "Zeeshan Khan",
+    "Shizhe Chen",
+    "Cordelia Schmid"
+  ]
+}

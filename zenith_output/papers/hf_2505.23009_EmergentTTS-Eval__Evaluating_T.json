@@ -1,0 +1,29 @@
+{
+  "id": "2505.23009",
+  "title": "EmergentTTS-Eval: Evaluating TTS Models on Complex Prosodic,\n  Expressiveness, and Linguistic Challenges Using Model-as-a-Judge",
+  "abstract": "Text-to-Speech (TTS) benchmarks often fail to capture how well models handle\nnuanced and semantically complex text. Building on EmergentTTS, we\nintroduce EmergentTTS-Eval, a comprehensive benchmark covering six\nchallenging TTS scenarios: emotions, paralinguistics, foreign words, syntactic\ncomplexity, complex pronunciation (e.g. URLs, formulas), and questions.\nCrucially, our framework automates both test-case generation and evaluation,\nmaking the benchmark easily extensible. Starting from a small set of\nhuman-written seed prompts, we iteratively extend them using LLMs to target\nspecific structural, phonetic and prosodic challenges, resulting in 1,645\ndiverse test cases. Moreover, we employ a model-as-a-judge approach, using a\nLarge Audio Language Model (LALM) to assess the speech across multiple\ndimensions such as expressed emotion, prosodic, intonational, and pronunciation\naccuracy. We evaluate state-of-the-art open-source and proprietary TTS systems,\nsuch as 11Labs, Deepgram, and OpenAI's 4o-mini-TTS, on EmergentTTS-Eval,\ndemonstrating its ability to reveal fine-grained performance differences.\nResults show that the model-as-a-judge approach offers robust TTS assessment\nand a high correlation with human preferences. We open source the evaluation\nhttps://github.com/boson-ai/EmergentTTS-Eval-public{code} and the\nhttps://huggingface.co/datasets/bosonai/EmergentTTS-Eval{dataset}.",
+  "hf_url": "https://huggingface.co/papers/2505.23009",
+  "arxiv_url": "https://arxiv.org/abs/2505.23009",
+  "published_at": "2025-05-29T02:36:24.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/boson-ai/emergenttts-eval-public",
+  "org": null,
+  "tags": [
+    "EmergentTTS-Eval",
+    "LLMs",
+    "Large Audio Language Model (LALM)",
+    "expressed emotion",
+    "prosodic",
+    "intonational",
+    "pronunciation accuracy",
+    "TTS systems",
+    "model-as-a-judge"
+  ],
+  "authors": [
+    "Ruskin Raj Manku",
+    "Yuzhi Tang",
+    "Xingjian Shi",
+    "Mu Li",
+    "Alex Smola"
+  ]
+}

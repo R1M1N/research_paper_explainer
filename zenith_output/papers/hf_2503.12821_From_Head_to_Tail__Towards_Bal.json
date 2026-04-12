@@ -1,0 +1,31 @@
+{
+  "id": "2503.12821",
+  "title": "From Head to Tail: Towards Balanced Representation in Large\n  Vision-Language Models through Adaptive Data Calibration",
+  "abstract": "Large Vision-Language Models (LVLMs) have achieved significant progress in\ncombining visual comprehension with language generation. Despite this success,\nthe training data of LVLMs still suffers from Long-Tail (LT) problems, where\nthe data distribution is highly imbalanced. Previous works have mainly focused\non traditional VLM architectures, i.e., CLIP or ViT, and specific tasks such as\nrecognition and classification. Nevertheless, the exploration of LVLM (e.g.\nLLaVA) and more general tasks (e.g. Visual Question Answering and Visual\nReasoning) remains under-explored. In this paper, we first conduct an in-depth\nanalysis of the LT issues in LVLMs and identify two core causes: the\noverrepresentation of head concepts and the underrepresentation of tail\nconcepts. Based on the above observation, we propose an Adaptive\nData Refinement Framework (ADR), which\nconsists of two stages: Data Rebalancing (DR)\nand Data Synthesis (DS). In the DR stage, we\nadaptively rebalance the redundant data based on entity distributions, while in\nthe DS stage, we leverage Denoising Diffusion Probabilistic Models (DDPMs) and\nscarce images to supplement underrepresented portions. Through comprehensive\nevaluations across eleven benchmarks, our proposed ADR effectively mitigates\nthe long-tail problem in the training data, improving the average performance\nof LLaVA 1.5 relatively by 4.36%, without increasing the training data volume.",
+  "hf_url": "https://huggingface.co/papers/2503.12821",
+  "arxiv_url": "https://arxiv.org/abs/2503.12821",
+  "published_at": "2025-03-17T05:01:09.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Vision-Language Models (LVLMs)",
+    "Long-Tail (LT) problems",
+    "VLM architectures",
+    "CLIP",
+    "ViT",
+    "LLaVA",
+    "Visual Question Answering",
+    "Visual Reasoning",
+    "Adaptive Data Refinement Framework (ADR)",
+    "Data Rebalancing (DR)",
+    "Data Synthesis (DS)",
+    "Denoising Diffusion Probabilistic Models (DDPMs)"
+  ],
+  "authors": [
+    "Mingyang Song",
+    "Xiaoye Qu",
+    "Jiawei Zhou",
+    "Yu Cheng"
+  ]
+}

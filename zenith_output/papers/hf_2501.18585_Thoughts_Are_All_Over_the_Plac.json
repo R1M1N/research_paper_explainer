@@ -1,0 +1,39 @@
+{
+  "id": "2501.18585",
+  "title": "Thoughts Are All Over the Place: On the Underthinking of o1-Like LLMs",
+  "abstract": "Large language models (LLMs) such as OpenAI's o1 have demonstrated remarkable\nabilities in complex reasoning tasks by scaling test-time compute and\nexhibiting human-like deep thinking. However, we identify a phenomenon we term\nunderthinking, where o1-like LLMs frequently switch between different reasoning\nthoughts without sufficiently exploring promising paths to reach a correct\nsolution. This behavior leads to inadequate depth of reasoning and decreased\nperformance, particularly on challenging mathematical problems. To\nsystematically analyze this issue, we conduct experiments on three challenging\ntest sets and two representative open-source o1-like models, revealing that\nfrequent thought switching correlates with incorrect responses. We introduce a\nnovel metric to quantify underthinking by measuring token efficiency in\nincorrect answers. To address underthinking, we propose a decoding strategy\nwith thought switching penalty TIP that discourages premature transitions\nbetween thoughts, encouraging deeper exploration of each reasoning path.\nExperimental results demonstrate that our approach improves accuracy across\nchallenging datasets without requiring model fine-tuning. Our findings\ncontribute to understanding reasoning inefficiencies in o1-like LLMs and offer\na practical solution to enhance their problem-solving capabilities.",
+  "hf_url": "https://huggingface.co/papers/2501.18585",
+  "arxiv_url": "https://arxiv.org/abs/2501.18585",
+  "published_at": "2025-01-30T18:58:18.000Z",
+  "upvotes": 61,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "OpenAI",
+    "o1",
+    "reasoning tasks",
+    "underthinking",
+    "thought switching",
+    "token efficiency",
+    "decoding strategy",
+    "thought switching penalty",
+    "problem-solving capabilities"
+  ],
+  "authors": [
+    "Yue Wang",
+    "Qiuzhi Liu",
+    "Jiahao Xu",
+    "Tian Liang",
+    "Xingyu Chen",
+    "Zhiwei He",
+    "Linfeng Song",
+    "Dian Yu",
+    "Juntao Li",
+    "Zhuosheng Zhang",
+    "Rui Wang",
+    "Zhaopeng Tu",
+    "Haitao Mi",
+    "Dong Yu"
+  ]
+}

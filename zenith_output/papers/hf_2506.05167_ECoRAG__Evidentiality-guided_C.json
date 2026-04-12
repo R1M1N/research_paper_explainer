@@ -1,0 +1,24 @@
+{
+  "id": "2506.05167",
+  "title": "ECoRAG: Evidentiality-guided Compression for Long Context RAG",
+  "abstract": "Large Language Models (LLMs) have shown remarkable performance in Open-Domain\nQuestion Answering (ODQA) by leveraging external documents through\nRetrieval-Augmented Generation (RAG). To reduce RAG overhead, from longer\ncontext, context compression is necessary. However, prior compression methods\ndo not focus on filtering out non-evidential information, which limit the\nperformance in LLM-based RAG. We thus propose Evidentiality-guided RAG, or\nECoRAG framework. ECoRAG improves LLM performance by compressing retrieved\ndocuments based on evidentiality, ensuring whether answer generation is\nsupported by the correct evidence. As an additional step, ECoRAG reflects\nwhether the compressed content provides sufficient evidence, and if not,\nretrieves more until sufficient. Experiments show that ECoRAG improves LLM\nperformance on ODQA tasks, outperforming existing compression methods.\nFurthermore, ECoRAG is highly cost-efficient, as it not only reduces latency\nbut also minimizes token usage by retaining only the necessary information to\ngenerate the correct answer. Code is available at\nhttps://github.com/ldilab/ECoRAG.",
+  "hf_url": "https://huggingface.co/papers/2506.05167",
+  "arxiv_url": "https://arxiv.org/abs/2506.05167",
+  "published_at": "2025-06-05T15:43:49.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/ldilab/ECoRAG",
+  "org": null,
+  "tags": [
+    "Retrieval-Augmented Generation (RAG)",
+    "context compression",
+    "evidentiality",
+    "LLM",
+    "Open-Domain Question Answering (ODQA)"
+  ],
+  "authors": [
+    "Yeonseok Jeong",
+    "Jinsu Kim",
+    "Dohyeon Lee",
+    "Seung-won Hwang"
+  ]
+}

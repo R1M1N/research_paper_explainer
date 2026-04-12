@@ -1,0 +1,29 @@
+{
+  "id": "2502.06703",
+  "title": "Can 1B LLM Surpass 405B LLM? Rethinking Compute-Optimal Test-Time\n  Scaling",
+  "abstract": "Test-Time Scaling (TTS) is an important method for improving the performance\nof Large Language Models (LLMs) by using additional computation during the\ninference phase. However, current studies do not systematically analyze how\npolicy models, Process Reward Models (PRMs), and problem difficulty influence\nTTS. This lack of analysis limits the understanding and practical use of TTS\nmethods. In this paper, we focus on two core questions: (1) What is the optimal\napproach to scale test-time computation across different policy models, PRMs,\nand problem difficulty levels? (2) To what extent can extended computation\nimprove the performance of LLMs on complex tasks, and can smaller language\nmodels outperform larger ones through this approach? Through comprehensive\nexperiments on MATH-500 and challenging AIME24 tasks, we have the following\nobservations: (1) The compute-optimal TTS strategy is highly dependent on the\nchoice of policy model, PRM, and problem difficulty. (2) With our\ncompute-optimal TTS strategy, extremely small policy models can outperform\nlarger models. For example, a 1B LLM can exceed a 405B LLM on MATH-500.\nMoreover, on both MATH-500 and AIME24, a 0.5B LLM outperforms GPT-4o, a 3B LLM\nsurpasses a 405B LLM, and a 7B LLM beats o1 and DeepSeek-R1, while with higher\ninference efficiency. These findings show the significance of adapting TTS\nstrategies to the specific characteristics of each task and model and indicate\nthat TTS is a promising approach for enhancing the reasoning abilities of LLMs.",
+  "hf_url": "https://huggingface.co/papers/2502.06703",
+  "arxiv_url": "https://arxiv.org/abs/2502.06703",
+  "published_at": "2025-02-10T17:30:23.000Z",
+  "upvotes": 152,
+  "github_url": "https://github.com/RyanLiu112/compute-optimal-tts",
+  "org": null,
+  "tags": [
+    "Test-Time Scaling",
+    "Large Language Models",
+    "process reward models",
+    "MATH-500",
+    "AIME24",
+    "compute-optimal strategy"
+  ],
+  "authors": [
+    "Runze Liu",
+    "Junqi Gao",
+    "Jian Zhao",
+    "Kaiyan Zhang",
+    "Xiu Li",
+    "Biqing Qi",
+    "Wanli Ouyang",
+    "Bowen Zhou"
+  ]
+}

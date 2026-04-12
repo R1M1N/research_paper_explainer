@@ -1,0 +1,36 @@
+{
+  "id": "2602.09856",
+  "title": "Code2World: A GUI World Model via Renderable Code Generation",
+  "abstract": "Autonomous GUI agents interact with environments by perceiving interfaces and executing actions. As a virtual sandbox, the GUI World model empowers agents with human-like foresight by enabling action-conditioned prediction. However, existing text- and pixel-based approaches struggle to simultaneously achieve high visual fidelity and fine-grained structural controllability. To this end, we propose Code2World, a vision-language coder that simulates the next visual state via renderable code generation. Specifically, to address the data scarcity problem, we construct AndroidCode by translating GUI trajectories into high-fidelity HTML and refining synthesized code through a visual-feedback revision mechanism, yielding a corpus of over 80K high-quality screen-action pairs. To adapt existing VLMs into code prediction, we first perform SFT as a cold start for format layout following, then further apply Render-Aware Reinforcement Learning which uses rendered outcome as the reward signal by enforcing visual semantic fidelity and action consistency. Extensive experiments demonstrate that Code2World-8B achieves the top-performing next UI prediction, rivaling the competitive GPT-5 and Gemini-3-Pro-Image. Notably, Code2World significantly enhances downstream navigation success rates in a flexible manner, boosting Gemini-2.5-Flash by +9.5% on AndroidWorld navigation. The code is available at https://github.com/AMAP-ML/Code2World.",
+  "hf_url": "https://huggingface.co/papers/2602.09856",
+  "arxiv_url": "https://arxiv.org/abs/2602.09856",
+  "published_at": "2026-02-10T14:56:19.000Z",
+  "upvotes": 188,
+  "github_url": "https://github.com/AMAP-ML/Code2World",
+  "org": "GD-ML",
+  "tags": [
+    "vision-language coder",
+    "GUI World model",
+    "action-conditioned prediction",
+    "AndroidCode",
+    "HTML generation",
+    "visual-feedback revision mechanism",
+    "SFT",
+    "Render-Aware Reinforcement Learning",
+    "visual semantic fidelity",
+    "action consistency",
+    "next UI prediction",
+    "AndroidWorld navigation"
+  ],
+  "authors": [
+    "Yuhao Zheng",
+    "Li'an Zhong",
+    "Yi Wang",
+    "Rui Dai",
+    "Kaikui Liu",
+    "Xiangxiang Chu",
+    "Linyuan Lv",
+    "Philip Torr",
+    "Kevin Qinghong Lin"
+  ]
+}

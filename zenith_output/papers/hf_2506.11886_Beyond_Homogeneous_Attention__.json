@@ -1,0 +1,34 @@
+{
+  "id": "2506.11886",
+  "title": "Beyond Homogeneous Attention: Memory-Efficient LLMs via\n  Fourier-Approximated KV Cache",
+  "abstract": "Large Language Models struggle with memory demands from the growing Key-Value\n(KV) cache as context lengths increase. Existing compression methods homogenize\nhead dimensions or rely on attention-guided token pruning, often sacrificing\naccuracy or introducing computational overhead. We propose FourierAttention, a\ntraining-free framework that exploits the heterogeneous roles of transformer\nhead dimensions: lower dimensions prioritize local context, while upper ones\ncapture long-range dependencies. By projecting the long-context-insensitive\ndimensions onto orthogonal Fourier bases, FourierAttention approximates their\ntemporal evolution with fixed-length spectral coefficients. Evaluations on\nLLaMA models show that FourierAttention achieves the best long-context accuracy\non LongBench and Needle-In-A-Haystack (NIAH). Besides, a custom Triton kernel,\nFlashFourierAttention, is designed to optimize memory via streamlined\nread-write operations, enabling efficient deployment without performance\ncompromise.",
+  "hf_url": "https://huggingface.co/papers/2506.11886",
+  "arxiv_url": "https://arxiv.org/abs/2506.11886",
+  "published_at": "2025-06-13T15:35:54.000Z",
+  "upvotes": 20,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "FourierAttention",
+    "transformer head dimensions",
+    "LongBench",
+    "Needle-In-A-Haystack",
+    "FlashFourierAttention",
+    "orthogonal Fourier bases",
+    "long-context accuracy"
+  ],
+  "authors": [
+    "Xiaoran Liu",
+    "Siyang He",
+    "Qiqi Wang",
+    "Ruixiao Li",
+    "Yuerong Song",
+    "Zhigeng Liu",
+    "Linlin Li",
+    "Qun Liu",
+    "Zengfeng Huang",
+    "Qipeng Guo",
+    "Ziwei He",
+    "Xipeng Qiu"
+  ]
+}

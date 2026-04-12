@@ -1,0 +1,31 @@
+{
+  "id": "2602.02863",
+  "title": "\"I May Not Have Articulated Myself Clearly\": Diagnosing Dynamic Instability in LLM Reasoning at Inference Time",
+  "abstract": "Reasoning failures in large language models (LLMs) are typically measured only at the end of a generation, yet many failures manifest as a process-level breakdown: the model \"loses the thread\" mid-reasoning. We study whether such breakdowns are detectable from inference-time observables available in standard APIs (token log probabilities), without any training or fine-tuning. We define a simple instability signal that combines consecutive-step distributional shift (JSD) and uncertainty (entropy), summarize each trace by its peak instability strength, and show that this signal reliably predicts failure. Across GSM8K and HotpotQA, instability strength predicts wrong answers with above-chance AUC and yields monotonic bucket-level accuracy decline at scale across model sizes. Crucially, we show that instability is not uniformly harmful: early instability can reflect subsequent stabilization and a correct final answer (corrective instability), whereas late instability is more often followed by failure (destructive instability), even at comparable peak magnitudes, indicating that recoverability depends not only on how strongly the distribution changes but also on when such changes occur relative to the remaining decoding horizon. The method is model-agnostic, training-free, and reproducible, and is presented as a diagnostic lens rather than a corrective or control mechanism.",
+  "hf_url": "https://huggingface.co/papers/2602.02863",
+  "arxiv_url": "https://arxiv.org/abs/2602.02863",
+  "published_at": "2026-02-02T22:11:25.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "reasoning failures",
+    "inference-time observables",
+    "token log probabilities",
+    "distributional shift",
+    "Jensen-Shannon divergence",
+    "entropy",
+    "GSM8K",
+    "HotpotQA",
+    "instability signal",
+    "corrective instability",
+    "destructive instability"
+  ],
+  "authors": [
+    "Jinkun Chen",
+    "Fengxiang Cheng",
+    "Sijia Han",
+    "Vlado Keselj"
+  ]
+}

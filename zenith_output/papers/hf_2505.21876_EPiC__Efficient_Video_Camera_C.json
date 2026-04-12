@@ -1,0 +1,33 @@
+{
+  "id": "2505.21876",
+  "title": "EPiC: Efficient Video Camera Control Learning with Precise Anchor-Video\n  Guidance",
+  "abstract": "Recent approaches on 3D camera control in video diffusion models (VDMs) often\ncreate anchor videos to guide diffusion models as a structured prior by\nrendering from estimated point clouds following annotated camera trajectories.\nHowever, errors inherent in point cloud estimation often lead to inaccurate\nanchor videos. Moreover, the requirement for extensive camera trajectory\nannotations further increases resource demands. To address these limitations,\nwe introduce EPiC, an efficient and precise camera control learning framework\nthat automatically constructs high-quality anchor videos without expensive\ncamera trajectory annotations. Concretely, we create highly precise anchor\nvideos for training by masking source videos based on first-frame visibility.\nThis approach ensures high alignment, eliminates the need for camera trajectory\nannotations, and thus can be readily applied to any in-the-wild video to\ngenerate image-to-video (I2V) training pairs. Furthermore, we introduce\nAnchor-ControlNet, a lightweight conditioning module that integrates anchor\nvideo guidance in visible regions to pretrained VDMs, with less than 1% of\nbackbone model parameters. By combining the proposed anchor video data and\nControlNet module, EPiC achieves efficient training with substantially fewer\nparameters, training steps, and less data, without requiring modifications to\nthe diffusion model backbone typically needed to mitigate rendering\nmisalignments. Although being trained on masking-based anchor videos, our\nmethod generalizes robustly to anchor videos made with point clouds during\ninference, enabling precise 3D-informed camera control. EPiC achieves SOTA\nperformance on RealEstate10K and MiraData for I2V camera control task,\ndemonstrating precise and robust camera control ability both quantitatively and\nqualitatively. Notably, EPiC also exhibits strong zero-shot generalization to\nvideo-to-video scenarios.",
+  "hf_url": "https://huggingface.co/papers/2505.21876",
+  "arxiv_url": "https://arxiv.org/abs/2505.21876",
+  "published_at": "2025-05-28T01:45:26.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/wz0919/EPiC",
+  "org": null,
+  "tags": [
+    "anchor videos",
+    "point cloud estimation",
+    "camera trajectories",
+    "diffusion models",
+    "first-frame visibility",
+    "EPiC",
+    "ControlNet",
+    "I2V training pairs",
+    "rendering misalignments",
+    "RealEstate10K",
+    "MiraData"
+  ],
+  "authors": [
+    "Zun Wang",
+    "Jaemin Cho",
+    "Jialu Li",
+    "Han Lin",
+    "Jaehong Yoon",
+    "Yue Zhang",
+    "Mohit Bansal"
+  ]
+}

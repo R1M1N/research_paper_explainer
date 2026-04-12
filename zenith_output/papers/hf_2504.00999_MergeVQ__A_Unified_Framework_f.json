@@ -1,0 +1,39 @@
+{
+  "id": "2504.00999",
+  "title": "MergeVQ: A Unified Framework for Visual Generation and Representation\n  with Disentangled Token Merging and Quantization",
+  "abstract": "Masked Image Modeling (MIM) with Vector Quantization (VQ) has achieved great\nsuccess in both self-supervised pre-training and image generation. However,\nmost existing methods struggle to address the trade-off in shared latent space\nfor generation quality vs. representation learning and efficiency. To push the\nlimits of this paradigm, we propose MergeVQ, which incorporates token merging\ntechniques into VQ-based generative models to bridge the gap between image\ngeneration and visual representation learning in a unified architecture. During\npre-training, MergeVQ decouples top-k semantics from latent space with the\ntoken merge module after self-attention blocks in the encoder for subsequent\nLook-up Free Quantization (LFQ) and global alignment and recovers their\nfine-grained details through cross-attention in the decoder for reconstruction.\nAs for the second-stage generation, we introduce MergeAR, which performs KV\nCache compression for efficient raster-order prediction. Extensive experiments\non ImageNet verify that MergeVQ as an AR generative model achieves competitive\nperformance in both visual representation learning and image generation tasks\nwhile maintaining favorable token efficiency and inference speed. The code and\nmodel will be available at https://apexgen-x.github.io/MergeVQ.",
+  "hf_url": "https://huggingface.co/papers/2504.00999",
+  "arxiv_url": "https://arxiv.org/abs/2504.00999",
+  "published_at": "2025-04-01T17:39:19.000Z",
+  "upvotes": 95,
+  "github_url": "https://github.com/ApexGen-X/MergeVQ",
+  "org": "zju",
+  "tags": [
+    "MIM",
+    "Vector Quantization",
+    "MergeVQ",
+    "token merging",
+    "Look-up Free Quantization",
+    "self-attention",
+    "cross-attention",
+    "decoder",
+    "MergeAR",
+    "KV Cache compression",
+    "AR generative model",
+    "visual representation learning",
+    "image generation"
+  ],
+  "authors": [
+    "Siyuan Li",
+    "Luyuan Zhang",
+    "Zedong Wang",
+    "Juanxi Tian",
+    "Cheng Tan",
+    "Zicheng Liu",
+    "Chang Yu",
+    "Qingsong Xie",
+    "Haonan Lu",
+    "Haoqian Wang",
+    "Zhen Lei"
+  ]
+}

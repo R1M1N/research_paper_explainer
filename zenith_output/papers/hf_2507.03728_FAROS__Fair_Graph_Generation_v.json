@@ -1,0 +1,27 @@
+{
+  "id": "2507.03728",
+  "title": "FAROS: Fair Graph Generation via Attribute Switching Mechanisms",
+  "abstract": "Recent advancements in graph diffusion models (GDMs) have enabled the\nsynthesis of realistic network structures, yet ensuring fairness in the\ngenerated data remains a critical challenge. Existing solutions attempt to\nmitigate bias by re-training the GDMs with ad-hoc fairness constraints.\nConversely, with this work, we propose FAROS, a novel FAir graph geneRatiOn\nframework leveraging attribute Switching mechanisms and directly running in the\ngeneration process of the pre-trained GDM. Technically, our approach works by\naltering nodes' sensitive attributes during the generation. To this end, FAROS\ncalculates the optimal fraction of switching nodes, and selects the diffusion\nstep to perform the switch by setting tailored multi-criteria constraints to\npreserve the node-topology profile from the original distribution (a proxy for\naccuracy) while ensuring the edge independence on the sensitive attributes for\nthe generated graph (a proxy for fairness). Our experiments on benchmark\ndatasets for link prediction demonstrate that the proposed approach effectively\nreduces fairness discrepancies while maintaining comparable (or even higher)\naccuracy performance to other similar baselines. Noteworthy, FAROS is also able\nto strike a better accuracy-fairness trade-off than other competitors in some\nof the tested settings under the Pareto optimality concept, demonstrating the\neffectiveness of the imposed multi-criteria constraints.",
+  "hf_url": "https://huggingface.co/papers/2507.03728",
+  "arxiv_url": "https://arxiv.org/abs/2507.03728",
+  "published_at": "2025-07-04T17:31:41.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "graph diffusion models",
+    "FAROS",
+    "attribute Switching mechanisms",
+    "node-topology profile",
+    "edge independence",
+    "link prediction",
+    "Pareto optimality"
+  ],
+  "authors": [
+    "Abdennacer Badaoui",
+    "Oussama Kharouiche",
+    "Hatim Mrabet",
+    "Daniele Malitesta",
+    "Fragkiskos D. Malliaros"
+  ]
+}

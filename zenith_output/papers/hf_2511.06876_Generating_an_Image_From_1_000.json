@@ -1,0 +1,37 @@
+{
+  "id": "2511.06876",
+  "title": "Generating an Image From 1,000 Words: Enhancing Text-to-Image With\n  Structured Captions",
+  "abstract": "Text-to-image models have rapidly evolved from casual creative tools to\nprofessional-grade systems, achieving unprecedented levels of image quality and\nrealism. Yet, most models are trained to map short prompts into detailed\nimages, creating a gap between sparse textual input and rich visual outputs.\nThis mismatch reduces controllability, as models often fill in missing details\narbitrarily, biasing toward average user preferences and limiting precision for\nprofessional use. We address this limitation by training the first open-source\ntext-to-image model on long structured captions, where every training sample is\nannotated with the same set of fine-grained attributes. This design maximizes\nexpressive coverage and enables disentangled control over visual factors. To\nprocess long captions efficiently, we propose DimFusion, a fusion mechanism\nthat integrates intermediate tokens from a lightweight LLM without increasing\ntoken length. We also introduce the Text-as-a-Bottleneck Reconstruction (TaBR)\nevaluation protocol. By assessing how well real images can be reconstructed\nthrough a captioning-generation loop, TaBR directly measures controllability\nand expressiveness, even for very long captions where existing evaluation\nmethods fail. Finally, we demonstrate our contributions by training the\nlarge-scale model FIBO, achieving state-of-the-art prompt alignment among\nopen-source models. Model weights are publicly available at\nhttps://huggingface.co/briaai/FIBO",
+  "hf_url": "https://huggingface.co/papers/2511.06876",
+  "arxiv_url": "https://arxiv.org/abs/2511.06876",
+  "published_at": "2025-11-10T09:25:25.000Z",
+  "upvotes": 28,
+  "github_url": "https://github.com/Bria-AI/FIBO",
+  "org": "briaai",
+  "tags": [
+    "text-to-image models",
+    "long structured captions",
+    "fine-grained attributes",
+    "disentangled control",
+    "DimFusion",
+    "fusion mechanism",
+    "lightweight LLM",
+    "Text-as-a-Bottleneck Reconstruction",
+    "TaBR evaluation protocol",
+    "prompt alignment",
+    "FIBO"
+  ],
+  "authors": [
+    "Eyal Gutflaish",
+    "Eliran Kachlon",
+    "Hezi Zisman",
+    "Tal Hacham",
+    "Nimrod Sarid",
+    "Alexander Visheratin",
+    "Saar Huberman",
+    "Gal Davidi",
+    "Guy Bukchin",
+    "Kfir Goldberg",
+    "Ron Mokady"
+  ]
+}

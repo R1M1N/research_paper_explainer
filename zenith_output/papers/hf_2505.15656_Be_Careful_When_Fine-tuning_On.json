@@ -1,0 +1,28 @@
+{
+  "id": "2505.15656",
+  "title": "Be Careful When Fine-tuning On Open-Source LLMs: Your Fine-tuning Data\n  Could Be Secretly Stolen!",
+  "abstract": "Fine-tuning on open-source Large Language Models (LLMs) with proprietary data\nis now a standard practice for downstream developers to obtain task-specific\nLLMs. Surprisingly, we reveal a new and concerning risk along with the\npractice: the creator of the open-source LLMs can later extract the private\ndownstream fine-tuning data through simple backdoor training, only requiring\nblack-box access to the fine-tuned downstream model. Our comprehensive\nexperiments, across 4 popularly used open-source models with 3B to 32B\nparameters and 2 downstream datasets, suggest that the extraction performance\ncan be strikingly high: in practical settings, as much as 76.3% downstream\nfine-tuning data (queries) out of a total 5,000 samples can be perfectly\nextracted, and the success rate can increase to 94.9% in more ideal settings.\nWe also explore a detection-based defense strategy but find it can be bypassed\nwith improved attack. Overall, we highlight the emergency of this newly\nidentified data breaching risk in fine-tuning, and we hope that more follow-up\nresearch could push the progress of addressing this concerning risk. The code\nand data used in our experiments are released at\nhttps://github.com/thu-coai/Backdoor-Data-Extraction.",
+  "hf_url": "https://huggingface.co/papers/2505.15656",
+  "arxiv_url": "https://arxiv.org/abs/2505.15656",
+  "published_at": "2025-05-21T15:32:14.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/thu-coai/backdoor-data-extraction",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "fine-tuning",
+    "open-source",
+    "black-box access",
+    "backdoor training",
+    "data extraction",
+    "data breach"
+  ],
+  "authors": [
+    "Zhexin Zhang",
+    "Yuhao Sun",
+    "Junxiao Yang",
+    "Shiyao Cui",
+    "Hongning Wang",
+    "Minlie Huang"
+  ]
+}

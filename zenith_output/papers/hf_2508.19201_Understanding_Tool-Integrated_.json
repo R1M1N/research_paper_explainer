@@ -1,0 +1,30 @@
+{
+  "id": "2508.19201",
+  "title": "Understanding Tool-Integrated Reasoning",
+  "abstract": "We study why Tool-Integrated Reasoning (TIR) makes Large Language Models\n(LLMs) more capable. While LLMs integrated with tools like Python code\ninterpreters show great promise, a principled theory explaining why this\nparadigm is effective has been missing. This work provides the first formal\nproof that TIR fundamentally expands an LLM's capabilities. We demonstrate that\ntools enable a strict expansion of the model's empirical and feasible support,\nbreaking the capability ceiling of pure-text models by unlocking\nproblem-solving strategies that are otherwise impossible or intractably\nverbose. To guide model behavior without compromising training stability and\nperformance, we also introduce Advantage Shaping Policy Optimization (ASPO), a\nnovel algorithm that directly modifies the advantage function to guide the\npolicy behavior. We conduct comprehensive experiments on challenging\nmathematical benchmarks, leveraging a Python interpreter as the external tool.\nOur results show that the TIR model decisively outperforms its pure-text\ncounterpart on the pass@k metric. Crucially, this advantage is not confined to\ncomputationally-intensive problems but extends to those requiring significant\nabstract insight. We further identify the emergent cognitive patterns that\nillustrate how models learn to think with tools. Finally, we report improved\ntool usage behavior with early code invocation and much more interactive turns\nwith ASPO. Overall, our work provides the first principled explanation for\nTIR's success, shifting the focus from the mere fact that tools work to why and\nhow they enable more powerful reasoning.",
+  "hf_url": "https://huggingface.co/papers/2508.19201",
+  "arxiv_url": "https://arxiv.org/abs/2508.19201",
+  "published_at": "2025-08-26T17:03:46.000Z",
+  "upvotes": 32,
+  "github_url": null,
+  "org": "tencent",
+  "tags": [
+    "Tool-Integrated Reasoning",
+    "Large Language Models",
+    "LLMs",
+    "Advantage Shaping Policy Optimization",
+    "ASPO",
+    "empirical support",
+    "feasible support",
+    "capability ceiling",
+    "problem-solving strategies",
+    "pass@k metric",
+    "cognitive patterns",
+    "code invocation",
+    "interactive turns"
+  ],
+  "authors": [
+    "Heng Lin",
+    "Zhongwen Xu"
+  ]
+}

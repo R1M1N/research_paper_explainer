@@ -1,0 +1,37 @@
+{
+  "id": "2508.08896",
+  "title": "Towards Affordance-Aware Robotic Dexterous Grasping with Human-like\n  Priors",
+  "abstract": "A dexterous hand capable of generalizable grasping objects is fundamental for\nthe development of general-purpose embodied AI. However, previous methods focus\nnarrowly on low-level grasp stability metrics, neglecting affordance-aware\npositioning and human-like poses which are crucial for downstream manipulation.\nTo address these limitations, we propose AffordDex, a novel framework with\ntwo-stage training that learns a universal grasping policy with an inherent\nunderstanding of both motion priors and object affordances. In the first stage,\na trajectory imitator is pre-trained on a large corpus of human hand motions to\ninstill a strong prior for natural movement. In the second stage, a residual\nmodule is trained to adapt these general human-like motions to specific object\ninstances. This refinement is critically guided by two components: our Negative\nAffordance-aware Segmentation (NAA) module, which identifies functionally\ninappropriate contact regions, and a privileged teacher-student distillation\nprocess that ensures the final vision-based policy is highly successful.\nExtensive experiments demonstrate that AffordDex not only achieves universal\ndexterous grasping but also remains remarkably human-like in posture and\nfunctionally appropriate in contact location. As a result, AffordDex\nsignificantly outperforms state-of-the-art baselines across seen objects,\nunseen instances, and even entirely novel categories.",
+  "hf_url": "https://huggingface.co/papers/2508.08896",
+  "arxiv_url": "https://arxiv.org/abs/2508.08896",
+  "published_at": "2025-08-12T12:36:01.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/Maxwell-Zhao/AffordDex",
+  "org": "Alibaba-DAMO-Academy",
+  "tags": [
+    "trajectory imitator",
+    "residual module",
+    "Negative Affordance-aware Segmentation (NAA)",
+    "privileged teacher-student distillation",
+    "vision-based policy",
+    "universal grasping",
+    "human-like postures",
+    "object affordances",
+    "motion priors"
+  ],
+  "authors": [
+    "Haoyu Zhao",
+    "Linghao Zhuang",
+    "Xingyue Zhao",
+    "Cheng Zeng",
+    "Haoran Xu",
+    "Yuming Jiang",
+    "Jun Cen",
+    "Kexiang Wang",
+    "Jiayan Guo",
+    "Siteng Huang",
+    "Xin Li",
+    "Deli Zhao",
+    "Hua Zou"
+  ]
+}

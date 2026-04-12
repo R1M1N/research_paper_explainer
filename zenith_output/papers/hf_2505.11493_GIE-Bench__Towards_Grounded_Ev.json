@@ -1,0 +1,28 @@
+{
+  "id": "2505.11493",
+  "title": "GIE-Bench: Towards Grounded Evaluation for Text-Guided Image Editing",
+  "abstract": "Editing images using natural language instructions has become a natural and\nexpressive way to modify visual content; yet, evaluating the performance of\nsuch models remains challenging. Existing evaluation approaches often rely on\nimage-text similarity metrics like CLIP, which lack precision. In this work, we\nintroduce a new benchmark designed to evaluate text-guided image editing models\nin a more grounded manner, along two critical dimensions: (i) functional\ncorrectness, assessed via automatically generated multiple-choice questions\nthat verify whether the intended change was successfully applied; and (ii)\nimage content preservation, which ensures that non-targeted regions of the\nimage remain visually consistent using an object-aware masking technique and\npreservation scoring. The benchmark includes over 1000 high-quality editing\nexamples across 20 diverse content categories, each annotated with detailed\nediting instructions, evaluation questions, and spatial object masks. We\nconduct a large-scale study comparing GPT-Image-1, the latest flagship in the\ntext-guided image editing space, against several state-of-the-art editing\nmodels, and validate our automatic metrics against human ratings. Results show\nthat GPT-Image-1 leads in instruction-following accuracy, but often\nover-modifies irrelevant image regions, highlighting a key trade-off in the\ncurrent model behavior. GIE-Bench provides a scalable, reproducible framework\nfor advancing more accurate evaluation of text-guided image editing.",
+  "hf_url": "https://huggingface.co/papers/2505.11493",
+  "arxiv_url": "https://arxiv.org/abs/2505.11493",
+  "published_at": "2025-05-16T17:55:54.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/apple/ml-gie-bench",
+  "org": null,
+  "tags": [
+    "Multiple-choice questions",
+    "object-aware masking",
+    "preservation scoring",
+    "GPT-Image-1",
+    "instruction-following accuracy"
+  ],
+  "authors": [
+    "Yusu Qian",
+    "Jiasen Lu",
+    "Tsu-Jui Fu",
+    "Xinze Wang",
+    "Chen Chen",
+    "Yinfei Yang",
+    "Wenze Hu",
+    "Zhe Gan"
+  ]
+}

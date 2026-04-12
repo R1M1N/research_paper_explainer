@@ -1,0 +1,39 @@
+{
+  "id": "2508.02276",
+  "title": "CellForge: Agentic Design of Virtual Cell Models",
+  "abstract": "Virtual cell modeling represents an emerging frontier at the intersection of\nartificial intelligence and biology, aiming to predict quantities such as\nresponses to diverse perturbations quantitatively. However, autonomously\nbuilding computational models for virtual cells is challenging due to the\ncomplexity of biological systems, the heterogeneity of data modalities, and the\nneed for domain-specific expertise across multiple disciplines. Here, we\nintroduce CellForge, an agentic system that leverages a multi-agent framework\nthat transforms presented biological datasets and research objectives directly\ninto optimized computational models for virtual cells. More specifically, given\nonly raw single-cell multi-omics data and task descriptions as input, CellForge\noutputs both an optimized model architecture and executable code for training\nvirtual cell models and inference. The framework integrates three core modules:\nTask Analysis for presented dataset characterization and relevant literature\nretrieval, Method Design, where specialized agents collaboratively develop\noptimized modeling strategies, and Experiment Execution for automated\ngeneration of code. The agents in the Design module are separated into experts\nwith differing perspectives and a central moderator, and have to\ncollaboratively exchange solutions until they achieve a reasonable consensus.\nWe demonstrate CellForge's capabilities in single-cell perturbation prediction,\nusing six diverse datasets that encompass gene knockouts, drug treatments, and\ncytokine stimulations across multiple modalities. CellForge consistently\noutperforms task-specific state-of-the-art methods. Overall, CellForge\ndemonstrates how iterative interaction between LLM agents with differing\nperspectives provides better solutions than directly addressing a modeling\nchallenge. Our code is publicly available at\nhttps://github.com/gersteinlab/CellForge.",
+  "hf_url": "https://huggingface.co/papers/2508.02276",
+  "arxiv_url": "https://arxiv.org/abs/2508.02276",
+  "published_at": "2025-08-04T10:43:31.000Z",
+  "upvotes": 39,
+  "github_url": "https://github.com/gersteinlab/CellForge",
+  "org": null,
+  "tags": [
+    "multi-agent framework",
+    "single-cell multi-omics data",
+    "task analysis",
+    "method design",
+    "experiment execution",
+    "LLM agents",
+    "gene knockouts",
+    "drug treatments",
+    "cytokine stimulations"
+  ],
+  "authors": [
+    "Xiangru Tang",
+    "Zhuoyun Yu",
+    "Jiapeng Chen",
+    "Yan Cui",
+    "Daniel Shao",
+    "Weixu Wang",
+    "Fang Wu",
+    "Yuchen Zhuang",
+    "Wenqi Shi",
+    "Zhi Huang",
+    "Arman Cohan",
+    "Xihong Lin",
+    "Fabian Theis",
+    "Smita Krishnaswamy",
+    "Mark Gerstein"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2505.19377",
+  "title": "Absolute Coordinates Make Motion Generation Easy",
+  "abstract": "State-of-the-art text-to-motion generation models rely on the\nkinematic-aware, local-relative motion representation popularized by HumanML3D,\nwhich encodes motion relative to the pelvis and to the previous frame with\nbuilt-in redundancy. While this design simplifies training for earlier\ngeneration models, it introduces critical limitations for diffusion models and\nhinders applicability to downstream tasks. In this work, we revisit the motion\nrepresentation and propose a radically simplified and long-abandoned\nalternative for text-to-motion generation: absolute joint coordinates in global\nspace. Through systematic analysis of design choices, we show that this\nformulation achieves significantly higher motion fidelity, improved text\nalignment, and strong scalability, even with a simple Transformer backbone and\nno auxiliary kinematic-aware losses. Moreover, our formulation naturally\nsupports downstream tasks such as text-driven motion control and\ntemporal/spatial editing without additional task-specific reengineering and\ncostly classifier guidance generation from control signals. Finally, we\ndemonstrate promising generalization to directly generate SMPL-H mesh vertices\nin motion from text, laying a strong foundation for future research and\nmotion-related applications.",
+  "hf_url": "https://huggingface.co/papers/2505.19377",
+  "arxiv_url": "https://arxiv.org/abs/2505.19377",
+  "published_at": "2025-05-26T00:36:00.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/neu-vi/ACMDM",
+  "org": null,
+  "tags": [
+    "kinematic-aware",
+    "local-relative motion representation",
+    "HumanML3D",
+    "absolute joint coordinates",
+    "global space",
+    "diffusion models",
+    "text-to-motion generation",
+    "motion fidelity",
+    "text alignment",
+    "Transformer backbone",
+    "downstream tasks",
+    "text-driven motion control",
+    "temporal editing",
+    "spatial editing",
+    "SMPL-H mesh vertices"
+  ],
+  "authors": [
+    "Zichong Meng",
+    "Zeyu Han",
+    "Xiaogang Peng",
+    "Yiming Xie",
+    "Huaizu Jiang"
+  ]
+}

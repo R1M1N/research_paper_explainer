@@ -1,0 +1,27 @@
+{
+  "id": "2506.19713",
+  "title": "Guidance in the Frequency Domain Enables High-Fidelity Sampling at Low\n  CFG Scales",
+  "abstract": "Classifier-free guidance (CFG) has become an essential component of modern\nconditional diffusion models. Although highly effective in practice, the\nunderlying mechanisms by which CFG enhances quality, detail, and prompt\nalignment are not fully understood. We present a novel perspective on CFG by\nanalyzing its effects in the frequency domain, showing that low and high\nfrequencies have distinct impacts on generation quality. Specifically,\nlow-frequency guidance governs global structure and condition alignment, while\nhigh-frequency guidance mainly enhances visual fidelity. However, applying a\nuniform scale across all frequencies -- as is done in standard CFG -- leads to\noversaturation and reduced diversity at high scales and degraded visual quality\nat low scales. Based on these insights, we propose frequency-decoupled guidance\n(FDG), an effective approach that decomposes CFG into low- and high-frequency\ncomponents and applies separate guidance strengths to each component. FDG\nimproves image quality at low guidance scales and avoids the drawbacks of high\nCFG scales by design. Through extensive experiments across multiple datasets\nand models, we demonstrate that FDG consistently enhances sample fidelity while\npreserving diversity, leading to improved FID and recall compared to CFG,\nestablishing our method as a plug-and-play alternative to standard\nclassifier-free guidance.",
+  "hf_url": "https://huggingface.co/papers/2506.19713",
+  "arxiv_url": "https://arxiv.org/abs/2506.19713",
+  "published_at": "2025-06-24T15:19:42.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "classifier-free guidance",
+    "conditional diffusion models",
+    "frequency domain",
+    "low-frequency guidance",
+    "high-frequency guidance",
+    "frequency-decoupled guidance",
+    "FID",
+    "recall"
+  ],
+  "authors": [
+    "Seyedmorteza Sadat",
+    "Tobias Vontobel",
+    "Farnood Salehi",
+    "Romann M. Weber"
+  ]
+}

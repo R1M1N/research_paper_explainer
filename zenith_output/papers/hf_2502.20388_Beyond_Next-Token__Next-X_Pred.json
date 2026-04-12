@@ -1,0 +1,39 @@
+{
+  "id": "2502.20388",
+  "title": "Beyond Next-Token: Next-X Prediction for Autoregressive Visual\n  Generation",
+  "abstract": "Autoregressive (AR) modeling, known for its next-token prediction paradigm,\nunderpins state-of-the-art language and visual generative models.\nTraditionally, a ``token'' is treated as the smallest prediction unit, often a\ndiscrete symbol in language or a quantized patch in vision. However, the\noptimal token definition for 2D image structures remains an open question.\nMoreover, AR models suffer from exposure bias, where teacher forcing during\ntraining leads to error accumulation at inference. In this paper, we propose\nxAR, a generalized AR framework that extends the notion of a token to an entity\nX, which can represent an individual patch token, a cell (a ktimes k\ngrouping of neighboring patches), a subsample (a non-local grouping of distant\npatches), a scale (coarse-to-fine resolution), or even a whole image.\nAdditionally, we reformulate discrete token classification as\ncontinuous entity regression, leveraging flow-matching methods at each\nAR step. This approach conditions training on noisy entities instead of ground\ntruth tokens, leading to Noisy Context Learning, which effectively alleviates\nexposure bias. As a result, xAR offers two key advantages: (1) it enables\nflexible prediction units that capture different contextual granularity and\nspatial structures, and (2) it mitigates exposure bias by avoiding reliance on\nteacher forcing. On ImageNet-256 generation benchmark, our base model, xAR-B\n(172M), outperforms DiT-XL/SiT-XL (675M) while achieving 20times faster\ninference. Meanwhile, xAR-H sets a new state-of-the-art with an FID of 1.24,\nrunning 2.2times faster than the previous best-performing model without\nrelying on vision foundation modules (\\eg, DINOv2) or advanced guidance\ninterval sampling.",
+  "hf_url": "https://huggingface.co/papers/2502.20388",
+  "arxiv_url": "https://arxiv.org/abs/2502.20388",
+  "published_at": "2025-02-27T18:59:08.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/OliverRensu/xAR",
+  "org": null,
+  "tags": [
+    "autoregressive models",
+    "next-token prediction",
+    "token",
+    "patch",
+    "cell",
+    "subsample",
+    "scale",
+    "continuous entity regression",
+    "flow-matching",
+    "noisy context learning",
+    "exposure bias",
+    "ImageNet-256",
+    "FID",
+    "inference speed",
+    "DiT-XL",
+    "SiT-XL",
+    "DINOv2",
+    "guidance interval sampling"
+  ],
+  "authors": [
+    "Sucheng Ren",
+    "Qihang Yu",
+    "Ju He",
+    "Xiaohui Shen",
+    "Alan Yuille",
+    "Liang-Chieh Chen"
+  ]
+}

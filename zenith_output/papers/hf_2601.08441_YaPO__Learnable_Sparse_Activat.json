@@ -1,0 +1,39 @@
+{
+  "id": "2601.08441",
+  "title": "YaPO: Learnable Sparse Activation Steering Vectors for Domain Adaptation",
+  "abstract": "Steering Large Language Models (LLMs) through activation interventions has emerged as a lightweight alternative to fine-tuning for alignment and personalization. Recent work on Bi-directional Preference Optimization (BiPO) shows that dense steering vectors can be learned directly from preference data in a Direct Preference Optimization (DPO) fashion, enabling control over truthfulness, hallucinations, and safety behaviors. However, dense steering vectors often entangle multiple latent factors due to neuron multi-semanticity, limiting their effectiveness and stability in fine-grained settings such as cultural alignment, where closely related values and behaviors (e.g., among Middle Eastern cultures) must be distinguished. In this paper, we propose Yet another Policy Optimization (YaPO), a reference-free method that learns sparse steering vectors in the latent space of a Sparse Autoencoder (SAE). By optimizing sparse codes, YaPO produces disentangled, interpretable, and efficient steering directions. Empirically, we show that YaPO converges faster, achieves stronger performance, and exhibits improved training stability compared to dense steering baselines. Beyond cultural alignment, YaPO generalizes to a range of alignment-related behaviors, including hallucination, wealth-seeking, jailbreak, and power-seeking. Importantly, YaPO preserves general knowledge, with no measurable degradation on MMLU. Overall, our results show that YaPO provides a general recipe for efficient, stable, and fine-grained alignment of LLMs, with broad applications to controllability and domain adaptation. The associated code and data are publicly availablehttps://github.com/MBZUAI-Paris/YaPO.",
+  "hf_url": "https://huggingface.co/papers/2601.08441",
+  "arxiv_url": "https://arxiv.org/abs/2601.08441",
+  "published_at": "2026-01-13T11:10:13.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/MBZUAI-Paris/YaPO",
+  "org": "MBZUAI-Paris",
+  "tags": [
+    "Large Language Models",
+    "activation interventions",
+    "fine-tuning",
+    "Bi-directional Preference Optimization",
+    "Direct Preference Optimization",
+    "dense steering vectors",
+    "sparse steering vectors",
+    "latent space",
+    "Sparse Autoencoder",
+    "sparse codes",
+    "reference-free method",
+    "cultural alignment",
+    "hallucination",
+    "jailbreak",
+    "power-seeking",
+    "MMLU",
+    "convergence",
+    "training stability"
+  ],
+  "authors": [
+    "Abdelaziz Bounhar",
+    "Rania Hossam Elmohamady Elbadry",
+    "Hadi Abdine",
+    "Preslav Nakov",
+    "Michalis Vazirgiannis",
+    "Guokan Shang"
+  ]
+}

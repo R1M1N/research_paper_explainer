@@ -1,0 +1,37 @@
+{
+  "id": "2510.00184",
+  "title": "Why Can't Transformers Learn Multiplication? Reverse-Engineering Reveals\n  Long-Range Dependency Pitfalls",
+  "abstract": "Language models are increasingly capable, yet still fail at a seemingly\nsimple task of multi-digit multiplication. In this work, we study why, by\nreverse-engineering a model that successfully learns multiplication via\nimplicit chain-of-thought, and report three findings: (1) Evidence of\nlong-range structure: Logit attributions and linear probes indicate that the\nmodel encodes the necessary long-range dependencies for multi-digit\nmultiplication. (2) Mechanism: the model encodes long-range dependencies using\nattention to construct a directed acyclic graph to ``cache'' and ``retrieve''\npairwise partial products. (3) Geometry: the model implements partial products\nin attention heads by forming Minkowski sums between pairs of digits, and\ndigits are represented using a Fourier basis, both of which are intuitive and\nefficient representations that the standard fine-tuning model lacks. With these\ninsights, we revisit the learning dynamics of standard fine-tuning and find\nthat the model converges to a local optimum that lacks the required long-range\ndependencies. We further validate this understanding by introducing an\nauxiliary loss that predicts the ``running sum'' via a linear regression probe,\nwhich provides an inductive bias that enables the model to successfully learn\nmulti-digit multiplication. In summary, by reverse-engineering the mechanisms\nof an implicit chain-of-thought model we uncover a pitfall for learning\nlong-range dependencies in Transformers and provide an example of how the\ncorrect inductive bias can address this issue.",
+  "hf_url": "https://huggingface.co/papers/2510.00184",
+  "arxiv_url": "https://arxiv.org/abs/2510.00184",
+  "published_at": "2025-09-30T19:03:26.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/ajyl/icot",
+  "org": null,
+  "tags": [
+    "implicit chain-of-thought",
+    "logit attributions",
+    "linear probes",
+    "long-range dependencies",
+    "attention",
+    "directed acyclic graph",
+    "Minkowski sums",
+    "Fourier basis",
+    "learning dynamics",
+    "standard fine-tuning",
+    "local optimum",
+    "auxiliary loss",
+    "linear regression probe",
+    "inductive bias"
+  ],
+  "authors": [
+    "Xiaoyan Bai",
+    "Itamar Pres",
+    "Yuntian Deng",
+    "Chenhao Tan",
+    "Stuart Shieber",
+    "Fernanda Vi\u00e9gas",
+    "Martin Wattenberg",
+    "Andrew Lee"
+  ]
+}

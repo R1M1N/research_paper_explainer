@@ -1,0 +1,26 @@
+{
+  "id": "2504.01019",
+  "title": "MixerMDM: Learnable Composition of Human Motion Diffusion Models",
+  "abstract": "Generating human motion guided by conditions such as textual descriptions is\nchallenging due to the need for datasets with pairs of high-quality motion and\ntheir corresponding conditions. The difficulty increases when aiming for finer\ncontrol in the generation. To that end, prior works have proposed to combine\nseveral motion diffusion models pre-trained on datasets with different types of\nconditions, thus allowing control with multiple conditions. However, the\nproposed merging strategies overlook that the optimal way to combine the\ngeneration processes might depend on the particularities of each pre-trained\ngenerative model and also the specific textual descriptions. In this context,\nwe introduce MixerMDM, the first learnable model composition technique for\ncombining pre-trained text-conditioned human motion diffusion models. Unlike\nprevious approaches, MixerMDM provides a dynamic mixing strategy that is\ntrained in an adversarial fashion to learn to combine the denoising process of\neach model depending on the set of conditions driving the generation. By using\nMixerMDM to combine single- and multi-person motion diffusion models, we\nachieve fine-grained control on the dynamics of every person individually, and\nalso on the overall interaction. Furthermore, we propose a new evaluation\ntechnique that, for the first time in this task, measures the interaction and\nindividual quality by computing the alignment between the mixed generated\nmotions and their conditions as well as the capabilities of MixerMDM to adapt\nthe mixing throughout the denoising process depending on the motions to mix.",
+  "hf_url": "https://huggingface.co/papers/2504.01019",
+  "arxiv_url": "https://arxiv.org/abs/2504.01019",
+  "published_at": "2025-04-01T17:59:44.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/pabloruizponce/MixerMDM",
+  "org": null,
+  "tags": [
+    "motion diffusion models",
+    "text-conditioned",
+    "learnable model composition",
+    "dynamic mixing",
+    "adversarial fashion",
+    "denoising process"
+  ],
+  "authors": [
+    "Pablo Ruiz-Ponce",
+    "German Barquero",
+    "Cristina Palmero",
+    "Sergio Escalera",
+    "Jos\u00e9 Garc\u00eda-Rodr\u00edguez"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2505.21497",
+  "title": "Paper2Poster: Towards Multimodal Poster Automation from Scientific\n  Papers",
+  "abstract": "Academic poster generation is a crucial yet challenging task in scientific\ncommunication, requiring the compression of long-context interleaved documents\ninto a single, visually coherent page. To address this challenge, we introduce\nthe first benchmark and metric suite for poster generation, which pairs recent\nconference papers with author-designed posters and evaluates outputs on\n(i)Visual Quality-semantic alignment with human posters, (ii)Textual\nCoherence-language fluency, (iii)Holistic Assessment-six fine-grained aesthetic\nand informational criteria scored by a VLM-as-judge, and notably\n(iv)PaperQuiz-the poster's ability to convey core paper content as measured by\nVLMs answering generated quizzes. Building on this benchmark, we propose\nPosterAgent, a top-down, visual-in-the-loop multi-agent pipeline: the (a)Parser\ndistills the paper into a structured asset library; the (b)Planner aligns\ntext-visual pairs into a binary-tree layout that preserves reading order and\nspatial balance; and the (c)Painter-Commenter loop refines each panel by\nexecuting rendering code and using VLM feedback to eliminate overflow and\nensure alignment. In our comprehensive evaluation, we find that GPT-4o\noutputs-though visually appealing at first glance-often exhibit noisy text and\npoor PaperQuiz scores, and we find that reader engagement is the primary\naesthetic bottleneck, as human-designed posters rely largely on visual\nsemantics to convey meaning. Our fully open-source variants (e.g. based on the\nQwen-2.5 series) outperform existing 4o-driven multi-agent systems across\nnearly all metrics, while using 87% fewer tokens. It transforms a 22-page paper\ninto a finalized yet editable .pptx poster - all for just $0.005. These\nfindings chart clear directions for the next generation of fully automated\nposter-generation models. The code and datasets are available at\nhttps://github.com/Paper2Poster/Paper2Poster.",
+  "hf_url": "https://huggingface.co/papers/2505.21497",
+  "arxiv_url": "https://arxiv.org/abs/2505.21497",
+  "published_at": "2025-05-27T17:58:49.000Z",
+  "upvotes": 109,
+  "github_url": "https://github.com/Paper2Poster/Paper2Poster",
+  "org": null,
+  "tags": [
+    "top-down pipeline",
+    "multi-agent pipeline",
+    "VLM-as-judge",
+    "binary-tree layout",
+    "rendering code",
+    "VLM feedback",
+    "parser",
+    "planner",
+    "painter-commenter loop",
+    "GPT-4",
+    "Qwen-2.5",
+    "automated poster-generation models"
+  ],
+  "authors": [
+    "Wei Pang",
+    "Kevin Qinghong Lin",
+    "Xiangru Jian",
+    "Xi He",
+    "Philip Torr"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2504.08716",
+  "title": "ModernBERT or DeBERTaV3? Examining Architecture and Data Influence on\n  Transformer Encoder Models Performance",
+  "abstract": "Pretrained transformer-encoder models like DeBERTaV3 and ModernBERT introduce\narchitectural advancements aimed at improving efficiency and performance.\nAlthough the authors of ModernBERT report improved performance over DeBERTaV3\non several benchmarks, the lack of disclosed training data and the absence of\ncomparisons using a shared dataset make it difficult to determine whether these\ngains are due to architectural improvements or differences in training data. In\nthis work, we conduct a controlled study by pretraining ModernBERT on the same\ndataset as CamemBERTaV2, a DeBERTaV3 French model, isolating the effect of\nmodel design. Our results show that the previous model generation remains\nsuperior in sample efficiency and overall benchmark performance, with\nModernBERT's primary advantage being faster training and inference speed.\nHowever, the new proposed model still provides meaningful architectural\nimprovements compared to earlier models such as BERT and RoBERTa. Additionally,\nwe observe that high-quality pre-training data accelerates convergence but does\nnot significantly improve final performance, suggesting potential benchmark\nsaturation. These findings show the importance of disentangling pretraining\ndata from architectural innovations when evaluating transformer models.",
+  "hf_url": "https://huggingface.co/papers/2504.08716",
+  "arxiv_url": "https://arxiv.org/abs/2504.08716",
+  "published_at": "2025-04-11T17:29:35.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "transformer-encoder models",
+    "DeBERTaV3",
+    "ModernBERT",
+    "CamemBERTaV2",
+    "sample efficiency",
+    "benchmark performance",
+    "pretraining data",
+    "architectural innovations",
+    "transformer models",
+    "BERT",
+    "RoBERTa",
+    "high-quality pre-training data",
+    "convergence",
+    "benchmark saturation"
+  ],
+  "authors": [
+    "Wissam Antoun",
+    "Beno\u00eet Sagot",
+    "Djam\u00e9 Seddah"
+  ]
+}

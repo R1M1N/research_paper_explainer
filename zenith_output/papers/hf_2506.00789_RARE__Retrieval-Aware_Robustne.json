@@ -1,0 +1,37 @@
+{
+  "id": "2506.00789",
+  "title": "RARE: Retrieval-Aware Robustness Evaluation for Retrieval-Augmented\n  Generation Systems",
+  "abstract": "Retrieval-Augmented Generation (RAG) enhances recency and factuality in\nanswers. However, existing evaluations rarely test how well these systems cope\nwith real-world noise, conflicting between internal and external retrieved\ncontexts, or fast-changing facts. We introduce Retrieval-Aware Robustness\nEvaluation (RARE), a unified framework and large-scale benchmark that jointly\nstress-tests query and document perturbations over dynamic, time-sensitive\ncorpora. One of the central features of RARE is a knowledge-graph-driven\nsynthesis pipeline (RARE-Get) that automatically extracts single and multi-hop\nrelations from the customized corpus and generates multi-level question sets\nwithout manual intervention. Leveraging this pipeline, we construct a dataset\n(RARE-Set) spanning 400 expert-level time-sensitive finance, economics, and\npolicy documents and 48,322 questions whose distribution evolves as the\nunderlying sources change. To quantify resilience, we formalize\nretrieval-conditioned robustness metrics (RARE-Met) that capture a model's\nability to remain correct or recover when queries, documents, or real-world\nretrieval results are systematically altered. Our results show that RAG systems\nexhibit surprising vulnerability to perturbations, with document robustness\nconsistently being the weakest point regardless of generator size or\narchitecture. RAG systems consistently show lower robustness on multi-hop\nqueries than single-hop queries across all domains.",
+  "hf_url": "https://huggingface.co/papers/2506.00789",
+  "arxiv_url": "https://arxiv.org/abs/2506.00789",
+  "published_at": "2025-06-01T02:42:36.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/LeiLiLab/RARE",
+  "org": null,
+  "tags": [
+    "Retrieval-Augmented Generation",
+    "RAG",
+    "Retrieval-Aware Robustness Evaluation",
+    "RARE",
+    "query perturbations",
+    "document perturbations",
+    "dynamic corpora",
+    "knowledge-graph-driven synthesis pipeline",
+    "RARE-Get",
+    "RARE-Set",
+    "retrieval-conditioned robustness metrics",
+    "RARE-Met",
+    "multi-hop queries",
+    "single-hop queries"
+  ],
+  "authors": [
+    "Yixiao Zeng",
+    "Tianyu Cao",
+    "Danqing Wang",
+    "Xinran Zhao",
+    "Zimeng Qiu",
+    "Morteza Ziyadi",
+    "Tongshuang Wu",
+    "Lei Li"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2510.14975",
+  "title": "WithAnyone: Towards Controllable and ID Consistent Image Generation",
+  "abstract": "Identity-consistent generation has become an important focus in text-to-image\nresearch, with recent models achieving notable success in producing images\naligned with a reference identity. Yet, the scarcity of large-scale paired\ndatasets containing multiple images of the same individual forces most\napproaches to adopt reconstruction-based training. This reliance often leads to\na failure mode we term copy-paste, where the model directly replicates the\nreference face rather than preserving identity across natural variations in\npose, expression, or lighting. Such over-similarity undermines controllability\nand limits the expressive power of generation. To address these limitations, we\n(1) construct a large-scale paired dataset MultiID-2M, tailored for\nmulti-person scenarios, providing diverse references for each identity; (2)\nintroduce a benchmark that quantifies both copy-paste artifacts and the\ntrade-off between identity fidelity and variation; and (3) propose a novel\ntraining paradigm with a contrastive identity loss that leverages paired data\nto balance fidelity with diversity. These contributions culminate in\nWithAnyone, a diffusion-based model that effectively mitigates copy-paste while\npreserving high identity similarity. Extensive qualitative and quantitative\nexperiments demonstrate that WithAnyone significantly reduces copy-paste\nartifacts, improves controllability over pose and expression, and maintains\nstrong perceptual quality. User studies further validate that our method\nachieves high identity fidelity while enabling expressive controllable\ngeneration.",
+  "hf_url": "https://huggingface.co/papers/2510.14975",
+  "arxiv_url": "https://arxiv.org/abs/2510.14975",
+  "published_at": "2025-10-16T17:59:54.000Z",
+  "upvotes": 85,
+  "github_url": "https://github.com/Doby-Xu/WithAnyone",
+  "org": "stepfun-ai",
+  "tags": [
+    "identity-consistent generation",
+    "text-to-image",
+    "reconstruction-based training",
+    "copy-paste",
+    "MultiID-2M",
+    "contrastive identity loss",
+    "diffusion-based model",
+    "identity fidelity",
+    "variation",
+    "perceptual quality"
+  ],
+  "authors": [
+    "Hengyuan Xu",
+    "Wei Cheng",
+    "Peng Xing",
+    "Yixiao Fang",
+    "Shuhan Wu",
+    "Rui Wang",
+    "Xianfang Zeng",
+    "Daxin Jiang",
+    "Gang Yu",
+    "Xingjun Ma",
+    "Yu-Gang Jiang"
+  ]
+}

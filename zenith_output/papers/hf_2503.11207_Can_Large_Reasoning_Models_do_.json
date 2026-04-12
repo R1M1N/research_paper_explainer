@@ -1,0 +1,33 @@
+{
+  "id": "2503.11207",
+  "title": "Can Large Reasoning Models do Analogical Reasoning under Perceptual\n  Uncertainty?",
+  "abstract": "This work presents a first evaluation of two state-of-the-art Large Reasoning\nModels (LRMs), OpenAI's o3-mini and DeepSeek R1, on analogical reasoning,\nfocusing on well-established nonverbal human IQ tests based on Raven's\nprogressive matrices. We benchmark with the I-RAVEN dataset and its more\ndifficult extension, I-RAVEN-X, which tests the ability to generalize to longer\nreasoning rules and ranges of the attribute values. To assess the influence of\nvisual uncertainties on these nonverbal analogical reasoning tests, we extend\nthe I-RAVEN-X dataset, which otherwise assumes an oracle perception. We adopt a\ntwo-fold strategy to simulate this imperfect visual perception: 1) we introduce\nconfounding attributes which, being sampled at random, do not contribute to the\nprediction of the correct answer of the puzzles and 2) smoothen the\ndistributions of the input attributes' values. We observe a sharp decline in\nOpenAI's o3-mini task accuracy, dropping from 86.6% on the original I-RAVEN to\njust 17.0% -- approaching random chance -- on the more challenging I-RAVEN-X,\nwhich increases input length and range and emulates perceptual uncertainty.\nThis drop occurred despite spending 3.4x more reasoning tokens. A similar trend\nis also observed for DeepSeek R1: from 80.6% to 23.2%. On the other hand, a\nneuro-symbolic probabilistic abductive model, ARLC, that achieves\nstate-of-the-art performances on I-RAVEN, can robustly reason under all these\nout-of-distribution tests, maintaining strong accuracy with only a modest\nreduction from 98.6% to 88.0%. Our code is available at\nhttps://github.com/IBM/raven-large-language-models.",
+  "hf_url": "https://huggingface.co/papers/2503.11207",
+  "arxiv_url": "https://arxiv.org/abs/2503.11207",
+  "published_at": "2025-03-14T08:52:25.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/IBM/raven-large-language-models",
+  "org": null,
+  "tags": [
+    "Large Reasoning Models",
+    "LRMs",
+    "OpenAI's o3-mini",
+    "DeepSeek R1",
+    "analogical reasoning",
+    "Raven's progressive matrices",
+    "I-RAVEN dataset",
+    "I-RAVEN-X",
+    "visual uncertainties",
+    "confounding attributes",
+    "neuro-symbolic probabilistic abductive model",
+    "ARLC",
+    "perceptual uncertainty"
+  ],
+  "authors": [
+    "Giacomo Camposampiero",
+    "Michael Hersche",
+    "Roger Wattenhofer",
+    "Abu Sebastian",
+    "Abbas Rahimi"
+  ]
+}

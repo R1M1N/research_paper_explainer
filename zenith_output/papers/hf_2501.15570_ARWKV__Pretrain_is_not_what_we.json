@@ -1,0 +1,37 @@
+{
+  "id": "2501.15570",
+  "title": "ARWKV: Pretrain is not what we need, an RNN-Attention-Based Language\n  Model Born from Transformer",
+  "abstract": "As is known, hybrid quadratic and subquadratic attention models in multi-head\narchitectures have surpassed both Transformer and Linear RNN models , with\nthese works primarily focusing on reducing KV complexity and improving\nefficiency. For further research on expressiveness, we introduce our series of\nmodels distilled from Qwen 2.5, based on pure native RWKV-7 attention, which\naims to make RNN more expressive and demonstrates state tracking ability beyond\ntransformers. We work with QRWK 32B based on RWKV-6 architecture, another\napproach that reduces the entire knowledge processing time to just 8 hours\nusing 16 AMD MI300X GPUs while maintaining Qwen 2.5's performance. In fact, the\ndistillation process can utilize any LLM, not just Qwen, and enables knowledge\ntransfer from larger LLMs to smaller ones with more fewer tokens. We will\nexplain the detailed process and share our insights on building more powerful\nfoundation models. Please note that this is an ongoing work that will be\nupdated continuously. The model checkpoints and source code are available at\nhttps://github.com/yynil/RWKVInside{https://github.com/yynil/RWKVInside},\nhttps://huggingface.co/RWKV-Red-Team/ARWKV-7B-Preview-0.1{https://huggingface.co/RWKV-Red-Team/ARWKV-7B-Preview-0.1}.",
+  "hf_url": "https://huggingface.co/papers/2501.15570",
+  "arxiv_url": "https://arxiv.org/abs/2501.15570",
+  "published_at": "2025-01-26T15:56:56.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/yynil/rwkvinside",
+  "org": null,
+  "tags": [
+    "hybrid quadratic",
+    "subquadratic attention models",
+    "multi-head architectures",
+    "Transformer",
+    "Linear RNN",
+    "KV complexity",
+    "RWKV-7 attention",
+    "RNN expressiveness",
+    "state tracking",
+    "QRWK 32B",
+    "RWKV-6 architecture",
+    "knowledge processing time",
+    "GPU",
+    "knowledge transfer",
+    "LLM",
+    "smaller models",
+    "fewer tokens",
+    "foundation models"
+  ],
+  "authors": [
+    "Lin Yueyu",
+    "Li Zhiyuan",
+    "Peter Yue",
+    "Liu Xiao"
+  ]
+}

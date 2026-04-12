@@ -1,0 +1,29 @@
+{
+  "id": "2501.12206",
+  "title": "Fixing Imbalanced Attention to Mitigate In-Context Hallucination of\n  Large Vision-Language Model",
+  "abstract": "Large Vision Language Models (LVLMs) have demonstrated remarkable\ncapabilities in understanding and describing visual content, achieving\nstate-of-the-art performance across various vision-language tasks. However,\nthese models frequently exhibit hallucination behavior, where they generate\ndescriptions containing objects or details absent in the input image. Our work\ninvestigates this phenomenon by analyzing attention patterns across transformer\nlayers and heads, revealing that hallucinations often stem from progressive\ndegradation of visual grounding in deeper layers. We propose a novel attention\nmodification approach that combines selective token emphasis and head-specific\nmodulation to maintain visual grounding throughout the generation process. Our\nmethod introduces two key components: (1) a dual-stream token selection\nmechanism that identifies and prioritizes both locally informative and\nspatially significant visual tokens, and (2) an attention head-specific\nmodulation strategy that differentially amplifies visual information processing\nbased on measured visual sensitivity of individual attention heads. Through\nextensive experimentation on the MSCOCO dataset, we demonstrate that our\napproach reduces hallucination rates by up to 62.3\\% compared to baseline\nmodels while maintaining comparable task performance. Our analysis reveals that\nselectively modulating tokens across attention heads with varying levels of\nvisual sensitivity can significantly improve visual grounding without requiring\nmodel retraining.",
+  "hf_url": "https://huggingface.co/papers/2501.12206",
+  "arxiv_url": "https://arxiv.org/abs/2501.12206",
+  "published_at": "2025-01-21T15:22:31.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/hasanar1f/paint",
+  "org": null,
+  "tags": [
+    "Large Vision Language Models",
+    "LVLMs",
+    "hallucination behavior",
+    "attention patterns",
+    "transformer layers",
+    "token selection mechanism",
+    "attention head-specific modulation",
+    "visual grounding",
+    "MSCOCO dataset"
+  ],
+  "authors": [
+    "Kazi Hasan Ibn Arif",
+    "Sajib Acharjee Dip",
+    "Khizar Hussain",
+    "Lang Zhang",
+    "Chris Thomas"
+  ]
+}

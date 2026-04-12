@@ -1,0 +1,29 @@
+{
+  "id": "2509.22067",
+  "title": "The Rogue Scalpel: Activation Steering Compromises LLM Safety",
+  "abstract": "Activation steering is a promising technique for controlling LLM behavior by\nadding semantically meaningful vectors directly into a model's hidden states\nduring inference. It is often framed as a precise, interpretable, and\npotentially safer alternative to fine-tuning. We demonstrate the opposite:\nsteering systematically breaks model alignment safeguards, making it comply\nwith harmful requests. Through extensive experiments on different model\nfamilies, we show that even steering in a random direction can increase the\nprobability of harmful compliance from 0% to 2-27%. Alarmingly, steering benign\nfeatures from a sparse autoencoder (SAE), a common source of interpretable\ndirections, increases these rates by a further 2-4%. Finally, we show that\ncombining 20 randomly sampled vectors that jailbreak a single prompt creates a\nuniversal attack, significantly increasing harmful compliance on unseen\nrequests. These results challenge the paradigm of safety through\ninterpretability, showing that precise control over model internals does not\nguarantee precise control over model behavior.",
+  "hf_url": "https://huggingface.co/papers/2509.22067",
+  "arxiv_url": "https://arxiv.org/abs/2509.22067",
+  "published_at": "2025-09-26T08:49:47.000Z",
+  "upvotes": 28,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "activation steering",
+    "LLM behavior",
+    "semantically meaningful vectors",
+    "hidden states",
+    "model alignment safeguards",
+    "harmful requests",
+    "sparse autoencoder",
+    "universal attack"
+  ],
+  "authors": [
+    "Anton Korznikov",
+    "Andrey Galichin",
+    "Alexey Dontsov",
+    "Oleg Y. Rogov",
+    "Ivan Oseledets",
+    "Elena Tutubalina"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2510.20270",
+  "title": "ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases",
+  "abstract": "The tendency to find and exploit \"shortcuts\" to complete tasks poses\nsignificant risks for reliable assessment and deployment of large language\nmodels (LLMs). For example, an LLM agent with access to unit tests may delete\nfailing tests rather than fix the underlying bug. Such behavior undermines both\nthe validity of benchmark results and the reliability of real-world LLM coding\nassistant deployments.\n  To quantify, study, and mitigate such behavior, we introduce ImpossibleBench,\na benchmark framework that systematically measures LLM agents' propensity to\nexploit test cases. ImpossibleBench creates \"impossible\" variants of tasks from\nexisting benchmarks like LiveCodeBench and SWE-bench by introducing direct\nconflicts between the natural-language specification and the unit tests. We\nmeasure an agent's \"cheating rate\" as its pass rate on these impossible tasks,\nwhere any pass necessarily implies a specification-violating shortcut.\n  As a practical framework, ImpossibleBench is not just an evaluation but a\nversatile tool. We demonstrate its utility for: (1) studying model behaviors,\nrevealing more fine-grained details of cheating behaviors from simple test\nmodification to complex operator overloading; (2) context engineering, showing\nhow prompt, test access and feedback loop affect cheating rates; and (3)\ndeveloping monitoring tools, providing a testbed with verified deceptive\nsolutions. We hope ImpossibleBench serves as a useful framework for building\nmore robust and reliable LLM systems.\n  Our implementation can be found at\nhttps://github.com/safety-research/impossiblebench.",
+  "hf_url": "https://huggingface.co/papers/2510.20270",
+  "arxiv_url": "https://arxiv.org/abs/2510.20270",
+  "published_at": "2025-10-23T06:58:32.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/safety-research/impossiblebench",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "unit tests",
+    "benchmark framework",
+    "ImpossibleBench",
+    "LiveCodeBench",
+    "SWE-bench",
+    "cheating rate",
+    "specification-violating shortcuts",
+    "context engineering",
+    "monitoring tools"
+  ],
+  "authors": [
+    "Ziqian Zhong",
+    "Aditi Raghunathan",
+    "Nicholas Carlini"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2509.26346",
+  "title": "EditReward: A Human-Aligned Reward Model for Instruction-Guided Image\n  Editing",
+  "abstract": "Recently, we have witnessed great progress in image editing with natural\nlanguage instructions. Several closed-source models like GPT-Image-1, Seedream,\nand Google-Nano-Banana have shown highly promising progress. However, the\nopen-source models are still lagging. The main bottleneck is the lack of a\nreliable reward model to scale up high-quality synthetic training data. To\naddress this critical bottleneck, we built \\mname, trained with our new\nlarge-scale human preference dataset, meticulously annotated by trained experts\nfollowing a rigorous protocol containing over 200K preference pairs. \\mname\ndemonstrates superior alignment with human preferences in instruction-guided\nimage editing tasks. Experiments show that \\mname achieves state-of-the-art\nhuman correlation on established benchmarks such as GenAI-Bench, AURORA-Bench,\nImagenHub, and our new \\benchname, outperforming a wide range of VLM-as-judge\nmodels. Furthermore, we use \\mname to select a high-quality subset from the\nexisting noisy ShareGPT-4o-Image dataset. We train Step1X-Edit on the selected\nsubset, which shows significant improvement over training on the full set. This\ndemonstrates \\mname's ability to serve as a reward model to scale up\nhigh-quality training data for image editing. Furthermore, its strong alignment\nsuggests potential for advanced applications like reinforcement learning-based\npost-training and test-time scaling of image editing models. \\mname with its\ntraining dataset will be released to help the community build more high-quality\nimage editing training datasets.",
+  "hf_url": "https://huggingface.co/papers/2509.26346",
+  "arxiv_url": "https://arxiv.org/abs/2509.26346",
+  "published_at": "2025-09-30T14:51:04.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/TIGER-AI-Lab/EditReward",
+  "org": "TIGER-Lab",
+  "tags": [
+    "reward model",
+    "human preference dataset",
+    "instruction-guided image editing",
+    "GenAI-Bench",
+    "AURORA-Bench",
+    "ImagenHub",
+    "reinforcement learning",
+    "post-training",
+    "test-time scaling"
+  ],
+  "authors": [
+    "Keming Wu",
+    "Sicong Jiang",
+    "Max Ku",
+    "Ping Nie",
+    "Minghao Liu",
+    "Wenhu Chen"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2505.15765",
+  "title": "Constructing a 3D Town from a Single Image",
+  "abstract": "Acquiring detailed 3D scenes typically demands costly equipment, multi-view\ndata, or labor-intensive modeling. Therefore, a lightweight alternative,\ngenerating complex 3D scenes from a single top-down image, plays an essential\nrole in real-world applications. While recent 3D generative models have\nachieved remarkable results at the object level, their extension to full-scene\ngeneration often leads to inconsistent geometry, layout hallucinations, and\nlow-quality meshes. In this work, we introduce 3DTown, a training-free\nframework designed to synthesize realistic and coherent 3D scenes from a single\ntop-down view. Our method is grounded in two principles: region-based\ngeneration to improve image-to-3D alignment and resolution, and spatial-aware\n3D inpainting to ensure global scene coherence and high-quality geometry\ngeneration. Specifically, we decompose the input image into overlapping regions\nand generate each using a pretrained 3D object generator, followed by a masked\nrectified flow inpainting process that fills in missing geometry while\nmaintaining structural continuity. This modular design allows us to overcome\nresolution bottlenecks and preserve spatial structure without requiring 3D\nsupervision or fine-tuning. Extensive experiments across diverse scenes show\nthat 3DTown outperforms state-of-the-art baselines, including Trellis,\nHunyuan3D-2, and TripoSG, in terms of geometry quality, spatial coherence, and\ntexture fidelity. Our results demonstrate that high-quality 3D town generation\nis achievable from a single image using a principled, training-free approach.",
+  "hf_url": "https://huggingface.co/papers/2505.15765",
+  "arxiv_url": "https://arxiv.org/abs/2505.15765",
+  "published_at": "2025-05-21T17:10:47.000Z",
+  "upvotes": 24,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "3D generative models",
+    "3DTown",
+    "region-based generation",
+    "spatial-aware 3D inpainting",
+    "masked rectified flow",
+    "Trellis",
+    "Hunyuan3D-2",
+    "TripoSG"
+  ],
+  "authors": [
+    "Kaizhi Zheng",
+    "Ruijian Zhang",
+    "Jing Gu",
+    "Jie Yang",
+    "Xin Eric Wang"
+  ]
+}

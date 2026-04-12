@@ -1,0 +1,32 @@
+{
+  "id": "2505.17063",
+  "title": "Synthetic Data RL: Task Definition Is All You Need",
+  "abstract": "Reinforcement learning (RL) is a powerful way to adapt foundation models to\nspecialized tasks, but its reliance on large-scale human-labeled data limits\nbroad adoption. We introduce Synthetic Data RL, a simple and general framework\nthat reinforcement fine-tunes models using only synthetic data generated from a\ntask definition. Our method first generates question and answer pairs from the\ntask definition and retrieved documents, then adapts the difficulty of the\nquestion based on model solvability, and selects questions using the average\npass rate of the model across samples for RL training. On Qwen-2.5-7B, our\nmethod achieves a 29.2% absolute improvement over the base model on GSM8K (+2.9\npp vs. instruction-tuned, +6.6 pp vs. Self-Instruct), 8.7% on MATH, 13.1% on\nGPQA (+7.0 pp vs. SynthLLM), 8.9% on MedQA, 17.7% on CQA (law) and 13.7% on CFA\n(finance). It surpasses supervised fine-tuning under the same data budget and\nnearly matches RL with full human data across datasets (e.g., +17.2 pp on\nGSM8K). Adding 100 human demonstrations improves the performance of GSM8K only\nby 0.4 pp, showing a limited added value. By reducing human data annotation,\nSynthetic Data RL enables scalable and efficient RL-based model adaptation.\nCode and demos are available at https://github.com/gydpku/Data_Synthesis_RL/.",
+  "hf_url": "https://huggingface.co/papers/2505.17063",
+  "arxiv_url": "https://arxiv.org/abs/2505.17063",
+  "published_at": "2025-05-18T05:35:13.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/gydpku/Data_Synthesis_RL",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "RL",
+    "synthetic data",
+    "reinforcement fine-tuning",
+    "question and answer pairs",
+    "model solvability",
+    "average pass rate",
+    "data budget",
+    "supervised fine-tuning"
+  ],
+  "authors": [
+    "Yiduo Guo",
+    "Zhen Guo",
+    "Chuanwei Huang",
+    "Zi-Ang Wang",
+    "Zekai Zhang",
+    "Haofei Yu",
+    "Huishuai Zhang",
+    "Yikang Shen"
+  ]
+}

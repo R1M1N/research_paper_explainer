@@ -1,0 +1,42 @@
+{
+  "id": "2510.17790",
+  "title": "UltraCUA: A Foundation Model for Computer Use Agents with Hybrid Action",
+  "abstract": "Multimodal agents for computer use rely exclusively on primitive actions\n(click, type, scroll) that require accurate visual grounding and lengthy\nexecution chains, leading to cascading failures and performance bottlenecks.\nWhile other agents leverage rich programmatic interfaces (APIs, MCP servers,\ntools), computer-use agents (CUAs) remain isolated from these capabilities. We\npresent UltraCUA, a foundation model that bridges this gap through hybrid\naction -- seamlessly integrating GUI primitives with high-level programmatic\ntool calls. To achieve this, our approach comprises four key components: (1) an\nautomated pipeline that scales programmatic tools from software documentation,\nopen-source repositories, and code generation; (2) a synthetic data engine\nproducing over 17,000 verifiable tasks spanning real-world computer-use\nscenarios; (3) a large-scale high-quality hybrid action trajectory collection\nwith both low-level GUI actions and high-level programmatic tool calls; and (4)\na two-stage training pipeline combining supervised fine-tuning with online\nreinforcement learning, enabling strategic alternation between low-level and\nhigh-level actions. Experiments with our 7B and 32B models demonstrate\nsubstantial improvements over state-of-the-art agents. On OSWorld, UltraCUA\nmodels achieve an average 22% relative improvement over base models, while\nbeing 11% faster in terms of steps. Out-of-domain evaluation on\nWindowsAgentArena shows our model reaches 21.7% success rate, outperforming\nbaselines trained on Windows data. The hybrid action mechanism proves critical,\nreducing error propagation while maintaining execution efficiency.",
+  "hf_url": "https://huggingface.co/papers/2510.17790",
+  "arxiv_url": "https://arxiv.org/abs/2510.17790",
+  "published_at": "2025-10-20T17:48:26.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "apple",
+  "tags": [
+    "GUI primitives",
+    "programmatic interfaces",
+    "APIs",
+    "MCP servers",
+    "tools",
+    "foundation model",
+    "hybrid action",
+    "automated pipeline",
+    "synthetic data engine",
+    "high-quality hybrid action trajectory",
+    "supervised fine-tuning",
+    "online reinforcement learning",
+    "OSWorld",
+    "WindowsAgentArena"
+  ],
+  "authors": [
+    "Yuhao Yang",
+    "Zhen Yang",
+    "Zi-Yi Dou",
+    "Anh Nguyen",
+    "Keen You",
+    "Omar Attia",
+    "Andrew Szot",
+    "Michael Feng",
+    "Ram Ramrakhya",
+    "Alexander Toshev",
+    "Chao Huang",
+    "Yinfei Yang",
+    "Zhe Gan"
+  ]
+}

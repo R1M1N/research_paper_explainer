@@ -1,0 +1,36 @@
+{
+  "id": "2509.06155",
+  "title": "UniVerse-1: Unified Audio-Video Generation via Stitching of Experts",
+  "abstract": "We introduce UniVerse-1, a unified, Veo-3-like model capable of\nsimultaneously generating coordinated audio and video. To enhance training\nefficiency, we bypass training from scratch and instead employ a stitching of\nexperts (SoE) technique. This approach deeply fuses the corresponding blocks of\npre-trained video and music generation experts models, thereby fully leveraging\ntheir foundational capabilities. To ensure accurate annotations and temporal\nalignment for both ambient sounds and speech with video content, we developed\nan online annotation pipeline that processes the required training data and\ngenerates labels during training process. This strategy circumvents the\nperformance degradation often caused by misalignment text-based annotations.\nThrough the synergy of these techniques, our model, after being finetuned on\napproximately 7,600 hours of audio-video data, produces results with\nwell-coordinated audio-visuals for ambient sounds generation and strong\nalignment for speech generation. To systematically evaluate our proposed\nmethod, we introduce Verse-Bench, a new benchmark dataset. In an effort to\nadvance research in audio-video generation and to close the performance gap\nwith state-of-the-art models such as Veo3, we make our model and code publicly\navailable. We hope this contribution will benefit the broader research\ncommunity. Project page: https://dorniwang.github.io/UniVerse-1/.",
+  "hf_url": "https://huggingface.co/papers/2509.06155",
+  "arxiv_url": "https://arxiv.org/abs/2509.06155",
+  "published_at": "2025-09-07T17:55:03.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/Dorniwang/UniVerse-1-code",
+  "org": null,
+  "tags": [
+    "unified model",
+    "Veo-3-like model",
+    "stitching of experts (SoE)",
+    "pre-trained video generation",
+    "pre-trained music generation",
+    "online annotation pipeline",
+    "temporal alignment",
+    "ambient sounds",
+    "speech generation",
+    "Verse-Bench",
+    "audio-video generation"
+  ],
+  "authors": [
+    "Duomin Wang",
+    "Wei Zuo",
+    "Aojie Li",
+    "Ling-Hao Chen",
+    "Xinyao Liao",
+    "Deyu Zhou",
+    "Zixin Yin",
+    "Xili Dai",
+    "Daxin Jiang",
+    "Gang Yu"
+  ]
+}

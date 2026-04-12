@@ -1,0 +1,29 @@
+{
+  "id": "2502.09935",
+  "title": "Precise Parameter Localization for Textual Generation in Diffusion\n  Models",
+  "abstract": "Novel diffusion models can synthesize photo-realistic images with integrated\nhigh-quality text. Surprisingly, we demonstrate through attention activation\npatching that only less than 1% of diffusion models' parameters, all contained\nin attention layers, influence the generation of textual content within the\nimages. Building on this observation, we improve textual generation efficiency\nand performance by targeting cross and joint attention layers of diffusion\nmodels. We introduce several applications that benefit from localizing the\nlayers responsible for textual content generation. We first show that a\nLoRA-based fine-tuning solely of the localized layers enhances, even more, the\ngeneral text-generation capabilities of large diffusion models while preserving\nthe quality and diversity of the diffusion models' generations. Then, we\ndemonstrate how we can use the localized layers to edit textual content in\ngenerated images. Finally, we extend this idea to the practical use case of\npreventing the generation of toxic text in a cost-free manner. In contrast to\nprior work, our localization approach is broadly applicable across various\ndiffusion model architectures, including U-Net (e.g., LDM and SDXL) and\ntransformer-based (e.g., DeepFloyd IF and Stable Diffusion 3), utilizing\ndiverse text encoders (e.g., from CLIP to the large language models like T5).\nProject page available at https://t2i-text-loc.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2502.09935",
+  "arxiv_url": "https://arxiv.org/abs/2502.09935",
+  "published_at": "2025-02-14T06:11:23.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "photo-realistic images",
+    "attention layers",
+    "LoRA-based fine-tuning",
+    "U-Net",
+    "DeepFloyd IF",
+    "Stable Diffusion 3",
+    "CLIP",
+    "T5"
+  ],
+  "authors": [
+    "\u0141ukasz Staniszewski",
+    "Bartosz Cywi\u0144ski",
+    "Franziska Boenisch",
+    "Kamil Deja",
+    "Adam Dziedzic"
+  ]
+}

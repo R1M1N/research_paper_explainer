@@ -1,0 +1,28 @@
+{
+  "id": "2510.24718",
+  "title": "Generative View Stitching",
+  "abstract": "Autoregressive video diffusion models are capable of long rollouts that are\nstable and consistent with history, but they are unable to guide the current\ngeneration with conditioning from the future. In camera-guided video generation\nwith a predefined camera trajectory, this limitation leads to collisions with\nthe generated scene, after which autoregression quickly collapses. To address\nthis, we propose Generative View Stitching (GVS), which samples the entire\nsequence in parallel such that the generated scene is faithful to every part of\nthe predefined camera trajectory. Our main contribution is a sampling algorithm\nthat extends prior work on diffusion stitching for robot planning to video\ngeneration. While such stitching methods usually require a specially trained\nmodel, GVS is compatible with any off-the-shelf video model trained with\nDiffusion Forcing, a prevalent sequence diffusion framework that we show\nalready provides the affordances necessary for stitching. We then introduce\nOmni Guidance, a technique that enhances the temporal consistency in stitching\nby conditioning on both the past and future, and that enables our proposed\nloop-closing mechanism for delivering long-range coherence. Overall, GVS\nachieves camera-guided video generation that is stable, collision-free,\nframe-to-frame consistent, and closes loops for a variety of predefined camera\npaths, including Oscar Reutersv\\\"ard's Impossible Staircase. Results are best\nviewed as videos at https://andrewsonga.github.io/gvs.",
+  "hf_url": "https://huggingface.co/papers/2510.24718",
+  "arxiv_url": "https://arxiv.org/abs/2510.24718",
+  "published_at": "2025-10-28T17:59:58.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/andrewsonga/generative_view_stitching",
+  "org": "MIT",
+  "tags": [
+    "autoregressive video diffusion models",
+    "diffusion stitching",
+    "Diffusion Forcing",
+    "Omni Guidance",
+    "loop-closing mechanism",
+    "camera-guided video generation",
+    "frame-to-frame consistency",
+    "Impossible Staircase"
+  ],
+  "authors": [
+    "Chonghyuk Song",
+    "Michal Stary",
+    "Boyuan Chen",
+    "George Kopanas",
+    "Vincent Sitzmann"
+  ]
+}

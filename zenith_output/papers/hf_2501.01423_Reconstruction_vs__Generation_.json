@@ -1,0 +1,27 @@
+{
+  "id": "2501.01423",
+  "title": "Reconstruction vs. Generation: Taming Optimization Dilemma in Latent\n  Diffusion Models",
+  "abstract": "Latent diffusion models with Transformer architectures excel at generating\nhigh-fidelity images. However, recent studies reveal an optimization dilemma in\nthis two-stage design: while increasing the per-token feature dimension in\nvisual tokenizers improves reconstruction quality, it requires substantially\nlarger diffusion models and more training iterations to achieve comparable\ngeneration performance. Consequently, existing systems often settle for\nsub-optimal solutions, either producing visual artifacts due to information\nloss within tokenizers or failing to converge fully due to expensive\ncomputation costs. We argue that this dilemma stems from the inherent\ndifficulty in learning unconstrained high-dimensional latent spaces. To address\nthis, we propose aligning the latent space with pre-trained vision foundation\nmodels when training the visual tokenizers. Our proposed VA-VAE (Vision\nfoundation model Aligned Variational AutoEncoder) significantly expands the\nreconstruction-generation frontier of latent diffusion models, enabling faster\nconvergence of Diffusion Transformers (DiT) in high-dimensional latent spaces.\nTo exploit the full potential of VA-VAE, we build an enhanced DiT baseline with\nimproved training strategies and architecture designs, termed LightningDiT. The\nintegrated system achieves state-of-the-art (SOTA) performance on ImageNet\n256x256 generation with an FID score of 1.35 while demonstrating remarkable\ntraining efficiency by reaching an FID score of 2.11 in just 64\nepochs--representing an over 21 times convergence speedup compared to the\noriginal DiT. Models and codes are available at:\nhttps://github.com/hustvl/LightningDiT.",
+  "hf_url": "https://huggingface.co/papers/2501.01423",
+  "arxiv_url": "https://arxiv.org/abs/2501.01423",
+  "published_at": "2025-01-02T18:59:40.000Z",
+  "upvotes": 44,
+  "github_url": "https://github.com/hustvl/LightningDiT",
+  "org": null,
+  "tags": [
+    "latent diffusion models",
+    "Transformer architectures",
+    "visual tokenizers",
+    "diffusion models",
+    "pre-trained vision foundation models",
+    "Variational AutoEncoder",
+    "DiT",
+    "ImageNet",
+    "FID score",
+    "LightningDiT"
+  ],
+  "authors": [
+    "Jingfeng Yao",
+    "Xinggang Wang"
+  ]
+}

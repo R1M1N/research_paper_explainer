@@ -1,0 +1,37 @@
+{
+  "id": "2510.08431",
+  "title": "Large Scale Diffusion Distillation via Score-Regularized Continuous-Time\n  Consistency",
+  "abstract": "This work represents the first effort to scale up continuous-time consistency\ndistillation to general application-level image and video diffusion models.\nAlthough continuous-time consistency model (sCM) is theoretically principled\nand empirically powerful for accelerating academic-scale diffusion, its\napplicability to large-scale text-to-image and video tasks remains unclear due\nto infrastructure challenges in Jacobian-vector product (JVP) computation and\nthe limitations of standard evaluation benchmarks. We first develop a\nparallelism-compatible FlashAttention-2 JVP kernel, enabling sCM training on\nmodels with over 10 billion parameters and high-dimensional video tasks. Our\ninvestigation reveals fundamental quality limitations of sCM in fine-detail\ngeneration, which we attribute to error accumulation and the \"mode-covering\"\nnature of its forward-divergence objective. To remedy this, we propose the\nscore-regularized continuous-time consistency model (rCM), which incorporates\nscore distillation as a long-skip regularizer. This integration complements sCM\nwith the \"mode-seeking\" reverse divergence, effectively improving visual\nquality while maintaining high generation diversity. Validated on large-scale\nmodels (Cosmos-Predict2, Wan2.1) up to 14B parameters and 5-second videos, rCM\nmatches or surpasses the state-of-the-art distillation method DMD2 on quality\nmetrics while offering notable advantages in diversity, all without GAN tuning\nor extensive hyperparameter searches. The distilled models generate\nhigh-fidelity samples in only 1sim4 steps, accelerating diffusion sampling\nby 15timessim50times. These results position rCM as a practical and\ntheoretically grounded framework for advancing large-scale diffusion\ndistillation.",
+  "hf_url": "https://huggingface.co/papers/2510.08431",
+  "arxiv_url": "https://arxiv.org/abs/2510.08431",
+  "published_at": "2025-10-09T16:45:30.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/NVlabs/rcm",
+  "org": null,
+  "tags": [
+    "continuous-time consistency model",
+    "sCM",
+    "Jacobian-vector product",
+    "FlashAttention-2",
+    "score-regularized continuous-time consistency model",
+    "rCM",
+    "score distillation",
+    "mode-seeking",
+    "mode-covering",
+    "diffusion distillation",
+    "DMD2",
+    "diffusion sampling"
+  ],
+  "authors": [
+    "Kaiwen Zheng",
+    "Yuji Wang",
+    "Qianli Ma",
+    "Huayu Chen",
+    "Jintao Zhang",
+    "Yogesh Balaji",
+    "Jianfei Chen",
+    "Ming-Yu Liu",
+    "Jun Zhu",
+    "Qinsheng Zhang"
+  ]
+}

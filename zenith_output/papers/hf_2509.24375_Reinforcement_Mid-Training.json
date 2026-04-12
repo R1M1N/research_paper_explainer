@@ -1,0 +1,30 @@
+{
+  "id": "2509.24375",
+  "title": "Reinforcement Mid-Training",
+  "abstract": "The development of state-of-the-art large language models is commonly\nunderstood as a two-stage process involving pre-training and post-training. We\npoint out the need for an additional intermediate stage called reinforcement\nmid-training with potential for strong performance gains. In this paper, we\nformally define the problem and identify three key challenges: (1) inefficient\ntraining due to excessive reasoning steps, (2) disregard of the imbalanced\ntoken entropy distribution, and (3) underutilization of token information. To\naddress these challenges, we propose RMT, a framework for efficient, adaptive,\nand unified reinforcement mid-training with various innovative components. In\nparticular, we first introduce a dynamic token budget mechanism that constrains\nunnecessary reasoning steps and mitigates model overthinking. Next, we design a\ncurriculum-based adaptive sampling method that fosters a progressive learning\ntrajectory from easy to hard tokens. Finally, we present a dual training\nstrategy that combines reinforcement learning with next-token prediction,\nensuring targeted learning on key tokens and full exploitation of all token\ninformation. Extensive experiments demonstrate the superiority of RMT over\nstate-of-the-art methods, achieving up to +64.91% performance improvement with\nonly 21% of the reasoning length in language modeling. We also show that\ncheckpoints obtained after reinforcement mid-training can benefit the\nsubsequent post-training, yielding up to +18.76% improvement in the\nmathematical domain.",
+  "hf_url": "https://huggingface.co/papers/2509.24375",
+  "arxiv_url": "https://arxiv.org/abs/2509.24375",
+  "published_at": "2025-09-29T07:21:24.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/Mid-Training/RMT",
+  "org": null,
+  "tags": [
+    "reinforcement mid-training",
+    "dynamic token budget mechanism",
+    "curriculum-based adaptive sampling",
+    "dual training strategy",
+    "reinforcement learning",
+    "next-token prediction",
+    "language modeling",
+    "mathematical domain"
+  ],
+  "authors": [
+    "Yijun Tian",
+    "Shaoyu Chen",
+    "Zhichao Xu",
+    "Yawei Wang",
+    "Jinhe Bi",
+    "Peng Han",
+    "Wei Wang"
+  ]
+}

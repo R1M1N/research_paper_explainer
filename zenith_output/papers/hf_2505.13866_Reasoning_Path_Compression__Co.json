@@ -1,0 +1,28 @@
+{
+  "id": "2505.13866",
+  "title": "Reasoning Path Compression: Compressing Generation Trajectories for\n  Efficient LLM Reasoning",
+  "abstract": "Recent reasoning-focused language models achieve high accuracy by generating\nlengthy intermediate reasoning paths before producing final answers. While this\napproach is effective in solving problems that require logical thinking, long\nreasoning paths significantly increase memory usage and throughput of token\ngeneration, limiting the practical deployment of such models. We propose\nReasoning Path Compression (RPC), a training-free method that accelerates\ninference by leveraging the semantic sparsity of reasoning paths. RPC\nperiodically compresses the KV cache by retaining KV cache that receive high\nimportance score, which are computed using a selector window composed of\nrecently generated queries. Experiments show that RPC improves generation\nthroughput of QwQ-32B by up to 1.60times compared to the inference with full\nKV cache, with an accuracy drop of 1.2% on the AIME 2024 benchmark. Our\nfindings demonstrate that semantic sparsity in reasoning traces can be\neffectively exploited for compression, offering a practical path toward\nefficient deployment of reasoning LLMs. Our code is available at\nhttps://github.com/jiwonsong-dev/ReasoningPathCompression.",
+  "hf_url": "https://huggingface.co/papers/2505.13866",
+  "arxiv_url": "https://arxiv.org/abs/2505.13866",
+  "published_at": "2025-05-20T03:21:52.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/jiwonsong-dev/ReasoningPathCompression",
+  "org": "SNU-VLSI",
+  "tags": [
+    "reasoning-focused language models",
+    "intermediate reasoning paths",
+    "memory usage",
+    "token generation",
+    "KV cache",
+    "semantic sparsity",
+    "selector window",
+    "QwQ-32B",
+    "AIME 2024 benchmark"
+  ],
+  "authors": [
+    "Jiwon Song",
+    "Dongwon Jo",
+    "Yulhwa Kim",
+    "Jae-Joon Kim"
+  ]
+}

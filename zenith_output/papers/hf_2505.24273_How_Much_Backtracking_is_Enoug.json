@@ -1,0 +1,33 @@
+{
+  "id": "2505.24273",
+  "title": "How Much Backtracking is Enough? Exploring the Interplay of SFT and RL\n  in Enhancing LLM Reasoning",
+  "abstract": "Recent breakthroughs in large language models (LLMs) have effectively\nimproved their reasoning abilities, particularly on mathematical and logical\nproblems that have verifiable answers, through techniques such as supervised\nfinetuning (SFT) and reinforcement learning (RL). Prior research indicates that\nRL effectively internalizes search strategies, enabling long chain-of-thought\n(CoT) reasoning, with backtracking emerging naturally as a learned capability.\nHowever, the precise benefits of backtracking, specifically, how significantly\nit contributes to reasoning improvements and the optimal extent of its use,\nremain poorly understood. In this work, we systematically investigate the\ndynamics between SFT and RL on eight reasoning tasks: Countdown, Sudoku, Arc\n1D, Geometry, Color Cube Rotation, List Functions, Zebra Puzzles, and Self\nReference. Our findings highlight that short CoT sequences used in SFT as a\nwarm-up do have moderate contribution to RL training, compared with cold-start\nRL; however such contribution diminishes when tasks become increasingly\ndifficult. Motivated by this observation, we construct synthetic datasets\nvarying systematically in the number of backtracking steps and conduct\ncontrolled experiments to isolate the influence of either the correctness\n(content) or the structure (i.e., backtrack frequency). We find that (1) longer\nCoT with backtracks generally induce better and more stable RL training, (2)\nmore challenging problems with larger search space tend to need higher numbers\nof backtracks during the SFT stage. Additionally, we demonstrate through\nexperiments on distilled data that RL training is largely unaffected by the\ncorrectness of long CoT sequences, suggesting that RL prioritizes structural\npatterns over content correctness. Collectively, our results offer practical\ninsights into designing optimal training strategies to effectively scale\nreasoning in LLMs.",
+  "hf_url": "https://huggingface.co/papers/2505.24273",
+  "arxiv_url": "https://arxiv.org/abs/2505.24273",
+  "published_at": "2025-05-30T06:49:00.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/jchy20/how-much-backtrack",
+  "org": null,
+  "tags": [
+    "supervised finetuning",
+    "reinforcement learning",
+    "chain-of-thought",
+    "backtracking",
+    "countdown",
+    "sudoku",
+    "arc 1d",
+    "geometry",
+    "color cube rotation",
+    "list functions",
+    "zebra puzzles",
+    "self reference",
+    "synthetic datasets",
+    "distilled data"
+  ],
+  "authors": [
+    "Hongyi James Cai",
+    "Junlin Wang",
+    "Xiaoyin Chen",
+    "Bhuwan Dhingra"
+  ]
+}

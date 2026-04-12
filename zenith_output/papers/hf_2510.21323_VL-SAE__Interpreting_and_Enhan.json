@@ -1,0 +1,28 @@
+{
+  "id": "2510.21323",
+  "title": "VL-SAE: Interpreting and Enhancing Vision-Language Alignment with a\n  Unified Concept Set",
+  "abstract": "The alignment of vision-language representations endows current\nVision-Language Models (VLMs) with strong multi-modal reasoning capabilities.\nHowever, the interpretability of the alignment component remains uninvestigated\ndue to the difficulty in mapping the semantics of multi-modal representations\ninto a unified concept set. To address this problem, we propose VL-SAE, a\nsparse autoencoder that encodes vision-language representations into its hidden\nactivations. Each neuron in its hidden layer correlates to a concept\nrepresented by semantically similar images and texts, thereby interpreting\nthese representations with a unified concept set. To establish the\nneuron-concept correlation, we encourage semantically similar representations\nto exhibit consistent neuron activations during self-supervised training.\nFirst, to measure the semantic similarity of multi-modal representations, we\nperform their alignment in an explicit form based on cosine similarity. Second,\nwe construct the VL-SAE with a distance-based encoder and two modality-specific\ndecoders to ensure the activation consistency of semantically similar\nrepresentations. Experiments across multiple VLMs (e.g., CLIP, LLaVA)\ndemonstrate the superior capability of VL-SAE in interpreting and enhancing the\nvision-language alignment. For interpretation, the alignment between vision and\nlanguage representations can be understood by comparing their semantics with\nconcepts. For enhancement, the alignment can be strengthened by aligning\nvision-language representations at the concept level, contributing to\nperformance improvements in downstream tasks, including zero-shot image\nclassification and hallucination elimination. Codes are available at\nhttps://github.com/ssfgunner/VL-SAE.",
+  "hf_url": "https://huggingface.co/papers/2510.21323",
+  "arxiv_url": "https://arxiv.org/abs/2510.21323",
+  "published_at": "2025-10-24T10:29:31.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/ssfgunner/VL-SAE",
+  "org": "UCAS",
+  "tags": [
+    "sparse autoencoder",
+    "vision-language representations",
+    "multi-modal reasoning",
+    "neuron-concept correlation",
+    "cosine similarity",
+    "distance-based encoder",
+    "modality-specific decoders",
+    "zero-shot image classification",
+    "hallucination elimination"
+  ],
+  "authors": [
+    "Shufan Shen",
+    "Junshu Sun",
+    "Qingming Huang",
+    "Shuhui Wang"
+  ]
+}

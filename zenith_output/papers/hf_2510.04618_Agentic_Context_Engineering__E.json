@@ -1,0 +1,41 @@
+{
+  "id": "2510.04618",
+  "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving\n  Language Models",
+  "abstract": "Large language model (LLM) applications such as agents and domain-specific\nreasoning increasingly rely on context adaptation -- modifying inputs with\ninstructions, strategies, or evidence, rather than weight updates. Prior\napproaches improve usability but often suffer from brevity bias, which drops\ndomain insights for concise summaries, and from context collapse, where\niterative rewriting erodes details over time. Building on the adaptive memory\nintroduced by Dynamic Cheatsheet, we introduce ACE (Agentic Context\nEngineering), a framework that treats contexts as evolving playbooks that\naccumulate, refine, and organize strategies through a modular process of\ngeneration, reflection, and curation. ACE prevents collapse with structured,\nincremental updates that preserve detailed knowledge and scale with\nlong-context models. Across agent and domain-specific benchmarks, ACE optimizes\ncontexts both offline (e.g., system prompts) and online (e.g., agent memory),\nconsistently outperforming strong baselines: +10.6% on agents and +8.6% on\nfinance, while significantly reducing adaptation latency and rollout cost.\nNotably, ACE could adapt effectively without labeled supervision and instead by\nleveraging natural execution feedback. On the AppWorld leaderboard, ACE matches\nthe top-ranked production-level agent on the overall average and surpasses it\non the harder test-challenge split, despite using a smaller open-source model.\nThese results show that comprehensive, evolving contexts enable scalable,\nefficient, and self-improving LLM systems with low overhead.",
+  "hf_url": "https://huggingface.co/papers/2510.04618",
+  "arxiv_url": "https://arxiv.org/abs/2510.04618",
+  "published_at": "2025-10-06T09:30:18.000Z",
+  "upvotes": 129,
+  "github_url": "https://github.com/ace-agent/ace",
+  "org": null,
+  "tags": [
+    "Large language model",
+    "context adaptation",
+    "Dynamic Cheatsheet",
+    "ACE",
+    "Agentic Context Engineering",
+    "generation",
+    "reflection",
+    "curation",
+    "context collapse",
+    "adaptation latency",
+    "rollout cost",
+    "natural execution feedback",
+    "AppWorld leaderboard"
+  ],
+  "authors": [
+    "Qizheng Zhang",
+    "Changran Hu",
+    "Shubhangi Upasani",
+    "Boyuan Ma",
+    "Fenglu Hong",
+    "Vamsidhar Kamanuru",
+    "Jay Rainton",
+    "Chen Wu",
+    "Mengmeng Ji",
+    "Hanchen Li",
+    "Urmish Thakker",
+    "James Zou",
+    "Kunle Olukotun"
+  ]
+}

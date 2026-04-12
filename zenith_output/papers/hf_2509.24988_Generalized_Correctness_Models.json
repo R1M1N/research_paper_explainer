@@ -1,0 +1,33 @@
+{
+  "id": "2509.24988",
+  "title": "Generalized Correctness Models: Learning Calibrated and Model-Agnostic\n  Correctness Predictors from Historical Patterns",
+  "abstract": "Generating accurate and calibrated confidence estimates is critical for\ndeploying LLMs in high-stakes or user-facing applications, and remains an open\nchallenge. Prior research has often framed confidence as a problem of eliciting\na model's \"self-knowledge\", i.e., the ability of an LLM to judge whether its\nown answers are correct; this approach implicitly assumes that there is some\nprivileged information about the answer's correctness that is accessible to the\nmodel itself. However, our experiments reveal that an LLM attempting to predict\nthe correctness of its own outputs generally performs no better than an\nunrelated LLM. Moreover, we hypothesize that a key factor in building a\n\"Correctness Model\" (CM) is exposure to a target model's historical\npredictions. We propose multiple methods to inject this historical correctness\ninformation, creating a Generalized Correctness Model (GCM). We first show that\nGCMs can be trained on the correctness data from many LLMs and learn patterns\nfor correctness prediction applicable across datasets and models. We then use\nCMs as a lens for studying the source of correctness prediction ability and its\ngeneralization, systematically controlling their training data and finding that\nanswer phrasing is a strong predictor for correctness. We further explore\nalternative methods of injecting history without training an LLM, finding that\nincluding history as in-context examples can help improve correctness\nprediction, and post-hoc calibration can provide complementary reductions in\ncalibration error. We evaluate GCMs based on Qwen3-8B across 5 model families\nand the MMLU and TriviaQA datasets, as well as on a downstream selective\nprediction task, finding that reliable LLM confidence estimation is a\ngeneralizable and model-agnostic skill learned by systematically encoding\ncorrectness history rather than a model-specific skill reliant on\nself-introspection.",
+  "hf_url": "https://huggingface.co/papers/2509.24988",
+  "arxiv_url": "https://arxiv.org/abs/2509.24988",
+  "published_at": "2025-09-29T16:19:01.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLMs",
+    "confidence estimates",
+    "self-knowledge",
+    "Correctness Model (CM)",
+    "Generalized Correctness Model (GCM)",
+    "historical predictions",
+    "answer phrasing",
+    "in-context examples",
+    "post-hoc calibration",
+    "Qwen3-8B",
+    "MMLU",
+    "TriviaQA",
+    "selective prediction task"
+  ],
+  "authors": [
+    "Hanqi Xiao",
+    "Vaidehi Patil",
+    "Hyunji Lee",
+    "Elias Stengel-Eskin",
+    "Mohit Bansal"
+  ]
+}

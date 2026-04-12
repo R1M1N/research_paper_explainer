@@ -1,0 +1,32 @@
+{
+  "id": "2505.23751",
+  "title": "REOrdering Patches Improves Vision Models",
+  "abstract": "Sequence models such as transformers require inputs to be represented as\none-dimensional sequences. In vision, this typically involves flattening images\nusing a fixed row-major (raster-scan) order. While full self-attention is\npermutation-equivariant, modern long-sequence transformers increasingly rely on\narchitectural approximations that break this invariance and introduce\nsensitivity to patch ordering. We show that patch order significantly affects\nmodel performance in such settings, with simple alternatives like column-major\nor Hilbert curves yielding notable accuracy shifts. Motivated by this, we\npropose REOrder, a two-stage framework for discovering task-optimal patch\norderings. First, we derive an information-theoretic prior by evaluating the\ncompressibility of various patch sequences. Then, we learn a policy over\npermutations by optimizing a Plackett-Luce policy using REINFORCE. This\napproach enables efficient learning in a combinatorial permutation space.\nREOrder improves top-1 accuracy over row-major ordering on ImageNet-1K by up to\n3.01% and Functional Map of the World by 13.35%.",
+  "hf_url": "https://huggingface.co/papers/2505.23751",
+  "arxiv_url": "https://arxiv.org/abs/2505.23751",
+  "published_at": "2025-05-29T17:59:30.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/d3tk/REOrder",
+  "org": null,
+  "tags": [
+    "sequence models",
+    "transformers",
+    "self-attention",
+    "permutation-equivariant",
+    "patch ordering",
+    "column-major",
+    "Hilbert curves",
+    "information-theoretic prior",
+    "Plackett-Luce policy",
+    "REINFORCE",
+    "ImageNet-1K",
+    "Functional Map of the World"
+  ],
+  "authors": [
+    "Declan Kutscher",
+    "David M. Chan",
+    "Yutong Bai",
+    "Trevor Darrell",
+    "Ritwik Gupta"
+  ]
+}

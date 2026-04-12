@@ -1,0 +1,27 @@
+{
+  "id": "2509.16506",
+  "title": "CommonForms: A Large, Diverse Dataset for Form Field Detection",
+  "abstract": "This paper introduces CommonForms, a web-scale dataset for form field\ndetection. It casts the problem of form field detection as object detection:\ngiven an image of a page, predict the location and type (Text Input, Choice\nButton, Signature) of form fields. The dataset is constructed by filtering\nCommon Crawl to find PDFs that have fillable elements. Starting with 8 million\ndocuments, the filtering process is used to arrive at a final dataset of\nroughly 55k documents that have over 450k pages. Analysis shows that the\ndataset contains a diverse mixture of languages and domains; one third of the\npages are non-English, and among the 14 classified domains, no domain makes up\nmore than 25% of the dataset.\n  In addition, this paper presents a family of form field detectors,\nFFDNet-Small and FFDNet-Large, which attain a very high average precision on\nthe CommonForms test set. Each model cost less than $500 to train. Ablation\nresults show that high-resolution inputs are crucial for high-quality form\nfield detection, and that the cleaning process improves data efficiency over\nusing all PDFs that have fillable fields in Common Crawl. A qualitative\nanalysis shows that they outperform a popular, commercially available PDF\nreader that can prepare forms. Unlike the most popular commercially available\nsolutions, FFDNet can predict checkboxes in addition to text and signature\nfields. This is, to our knowledge, the first large scale dataset released for\nform field detection, as well as the first open source models. The dataset,\nmodels, and code will be released at https://github.com/jbarrow/commonforms",
+  "hf_url": "https://huggingface.co/papers/2509.16506",
+  "arxiv_url": "https://arxiv.org/abs/2509.16506",
+  "published_at": "2025-09-20T02:55:40.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/jbarrow/commonforms",
+  "org": null,
+  "tags": [
+    "object detection",
+    "form field detection",
+    "CommonForms",
+    "FFDNet-Small",
+    "FFDNet-Large",
+    "high-resolution inputs",
+    "data efficiency",
+    "qualitative analysis",
+    "checkboxes",
+    "text fields",
+    "signature fields"
+  ],
+  "authors": [
+    "Joe Barrow"
+  ]
+}

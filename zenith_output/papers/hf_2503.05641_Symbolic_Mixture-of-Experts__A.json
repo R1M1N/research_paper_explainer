@@ -1,0 +1,31 @@
+{
+  "id": "2503.05641",
+  "title": "Symbolic Mixture-of-Experts: Adaptive Skill-based Routing for\n  Heterogeneous Reasoning",
+  "abstract": "Combining existing pre-trained expert LLMs is a promising avenue for scalably\ntackling large-scale and diverse tasks. However, selecting experts at the task\nlevel is often too coarse-grained, as heterogeneous tasks may require different\nexpertise for each instance. To enable adaptive instance-level mixing of\npre-trained LLM experts, we propose Symbolic-MoE, a symbolic, text-based, and\ngradient-free Mixture-of-Experts framework. Symbolic-MoE takes a fine-grained\napproach to selection by emphasizing skills, e.g., algebra in math or molecular\nbiology in biomedical reasoning. We propose a skill-based recruiting strategy\nthat dynamically selects the most relevant set of expert LLMs for diverse\nreasoning tasks based on their strengths. Each selected expert then generates\nits own reasoning, resulting in k outputs from k experts, which are then\nsynthesized into a final high-quality response by an aggregator chosen based on\nits ability to integrate diverse reasoning outputs. We show that Symbolic-MoE's\ninstance-level expert selection improves performance by a large margin but --\nwhen implemented naively -- can introduce a high computational overhead due to\nthe need for constant model loading and offloading. To address this, we\nimplement a batch inference strategy that groups instances based on their\nassigned experts, loading each model only once. This allows us to integrate 16\nexpert models on 1 GPU with a time cost comparable to or better than prior\nmulti-agent baselines using 4 GPUs. Through extensive evaluations on diverse\nbenchmarks (MMLU-Pro, GPQA, AIME, and MedMCQA), we demonstrate that\nSymbolic-MoE outperforms strong LLMs like GPT4o-mini, as well as multi-agent\napproaches, with an absolute average improvement of 8.15% over the best\nmulti-agent baseline. Moreover, Symbolic-MoE removes the need for expensive\nmulti-round discussions, outperforming discussion baselines with less\ncomputation.",
+  "hf_url": "https://huggingface.co/papers/2503.05641",
+  "arxiv_url": "https://arxiv.org/abs/2503.05641",
+  "published_at": "2025-03-07T18:03:13.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/dinobby/Symbolic-MoE",
+  "org": null,
+  "tags": [
+    "Symbolic-MoE",
+    "Mixture-of-Experts",
+    "skill-based recruiting strategy",
+    "instance-level expert selection",
+    "aggregator",
+    "batch inference strategy",
+    "MMLU-Pro",
+    "GPQA",
+    "AIME",
+    "MedMCQA",
+    "GPT4o-mini"
+  ],
+  "authors": [
+    "Justin Chih-Yao Chen",
+    "Sukwon Yun",
+    "Elias Stengel-Eskin",
+    "Tianlong Chen",
+    "Mohit Bansal"
+  ]
+}

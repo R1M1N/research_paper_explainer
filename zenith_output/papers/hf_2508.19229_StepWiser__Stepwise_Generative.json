@@ -1,0 +1,38 @@
+{
+  "id": "2508.19229",
+  "title": "StepWiser: Stepwise Generative Judges for Wiser Reasoning",
+  "abstract": "As models increasingly leverage multi-step reasoning strategies to solve\ncomplex problems, supervising the logical validity of these intermediate steps\nhas become a critical research challenge. Process reward models address this by\nproviding step-by-step feedback, but current approaches have two major\ndrawbacks: they typically function as classifiers without providing\nexplanations, and their reliance on supervised fine-tuning with static datasets\nlimits generalization. Inspired by recent advances, we reframe stepwise reward\nmodeling from a classification task to a reasoning task itself. We thus propose\na generative judge that reasons about the policy model's reasoning steps (i.e.,\nmeta-reasons), outputting thinking tokens before delivering a final verdict.\nOur model, StepWiser, is trained by reinforcement learning using relative\noutcomes of rollouts. We show it provides (i) better judgment accuracy on\nintermediate steps than existing methods; (ii) can be used to improve the\npolicy model at training time; and (iii) improves inference-time search.",
+  "hf_url": "https://huggingface.co/papers/2508.19229",
+  "arxiv_url": "https://arxiv.org/abs/2508.19229",
+  "published_at": "2025-08-26T17:45:05.000Z",
+  "upvotes": 20,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "multi-step reasoning",
+    "supervising",
+    "logical validity",
+    "process reward models",
+    "step-by-step feedback",
+    "classifiers",
+    "explanations",
+    "supervised fine-tuning",
+    "static datasets",
+    "generative judge",
+    "meta-reasoning",
+    "thinking tokens",
+    "reinforcement learning",
+    "rollouts",
+    "judgment accuracy",
+    "inference-time search"
+  ],
+  "authors": [
+    "Wei Xiong",
+    "Wenting Zhao",
+    "Weizhe Yuan",
+    "Olga Golovneva",
+    "Tong Zhang",
+    "Jason Weston",
+    "Sainbayar Sukhbaatar"
+  ]
+}

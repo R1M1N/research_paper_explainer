@@ -1,0 +1,41 @@
+{
+  "id": "2506.19852",
+  "title": "Radial Attention: O(nlog n) Sparse Attention with Energy Decay for\n  Long Video Generation",
+  "abstract": "Recent advances in diffusion models have enabled high-quality video\ngeneration, but the additional temporal dimension significantly increases\ncomputational costs, making training and inference on long videos prohibitively\nexpensive. In this paper, we identify a phenomenon we term Spatiotemporal\nEnergy Decay in video diffusion models: post-softmax attention scores diminish\nas spatial and temporal distance between tokens increase, akin to the physical\ndecay of signal or waves over space and time in nature. Motivated by this, we\npropose Radial Attention, a scalable sparse attention mechanism with O(n log\nn) complexity that translates energy decay into exponentially decaying compute\ndensity, which is significantly more efficient than standard O(n^2) dense\nattention and more expressive than linear attention. Specifically, Radial\nAttention employs a simple, static attention mask where each token attends to\nspatially nearby tokens, with the attention window size shrinking with temporal\ndistance. Moreover, it allows pre-trained video diffusion models to extend\ntheir generation length with efficient LoRA-based fine-tuning. Extensive\nexperiments show that Radial Attention maintains video quality across\nWan2.1-14B, HunyuanVideo, and Mochi 1, achieving up to a 1.9times speedup\nover the original dense attention. With minimal tuning, it enables video\ngeneration up to 4times longer while reducing training costs by up to\n4.4times compared to direct fine-tuning and accelerating inference by up to\n3.7times compared to dense attention inference.",
+  "hf_url": "https://huggingface.co/papers/2506.19852",
+  "arxiv_url": "https://arxiv.org/abs/2506.19852",
+  "published_at": "2025-06-24T17:59:59.000Z",
+  "upvotes": 42,
+  "github_url": "https://github.com/mit-han-lab/radial-attention",
+  "org": null,
+  "tags": [
+    "Spatiotemporal Energy Decay",
+    "diffusion models",
+    "radial attention",
+    "attention scores",
+    "dense attention",
+    "linear attention",
+    "attention mask",
+    "LoRA-based fine-tuning",
+    "video quality",
+    "Wan2.1-14B",
+    "HunyuanVideo",
+    "Mochi 1"
+  ],
+  "authors": [
+    "Xingyang Li",
+    "Muyang Li",
+    "Tianle Cai",
+    "Haocheng Xi",
+    "Shuo Yang",
+    "Yujun Lin",
+    "Lvmin Zhang",
+    "Songlin Yang",
+    "Jinbo Hu",
+    "Kelly Peng",
+    "Maneesh Agrawala",
+    "Ion Stoica",
+    "Kurt Keutzer",
+    "Song Han"
+  ]
+}

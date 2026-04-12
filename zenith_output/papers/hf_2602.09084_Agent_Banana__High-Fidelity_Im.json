@@ -1,0 +1,40 @@
+{
+  "id": "2602.09084",
+  "title": "Agent Banana: High-Fidelity Image Editing with Agentic Thinking and Tooling",
+  "abstract": "We study instruction-based image editing under professional workflows and identify three persistent challenges: (i) editors often over-edit, modifying content beyond the user's intent; (ii) existing models are largely single-turn, while multi-turn edits can alter object faithfulness; and (iii) evaluation at around 1K resolution is misaligned with real workflows that often operate on ultra high-definition images (e.g., 4K). We propose Agent Banana, a hierarchical agentic planner-executor framework for high-fidelity, object-aware, deliberative editing. Agent Banana introduces two key mechanisms: (1) Context Folding, which compresses long interaction histories into structured memory for stable long-horizon control; and (2) Image Layer Decomposition, which performs localized layer-based edits to preserve non-target regions while enabling native-resolution outputs. To support rigorous evaluation, we build HDD-Bench, a high-definition, dialogue-based benchmark featuring verifiable stepwise targets and native 4K images (11.8M pixels) for diagnosing long-horizon failures. On HDD-Bench, Agent Banana achieves the best multi-turn consistency and background fidelity (e.g., IC 0.871, SSIM-OM 0.84, LPIPS-OM 0.12) while remaining competitive on instruction following, and also attains strong performance on standard single-turn editing benchmarks. We hope this work advances reliable, professional-grade agentic image editing and its integration into real workflows.",
+  "hf_url": "https://huggingface.co/papers/2602.09084",
+  "arxiv_url": "https://arxiv.org/abs/2602.09084",
+  "published_at": "2026-02-09T18:59:18.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/taco-group/agent-banana",
+  "org": "TexasAMUniversity",
+  "tags": [
+    "agentic planner-executor framework",
+    "context folding",
+    "image layer decomposition",
+    "multi-turn editing",
+    "high-fidelity editing",
+    "object-aware editing",
+    "deliberative editing",
+    "HDD-Bench",
+    "dialogue-based benchmark",
+    "native-resolution outputs",
+    "long-horizon control",
+    "stepwise targets"
+  ],
+  "authors": [
+    "Ruijie Ye",
+    "Jiayi Zhang",
+    "Zhuoxin Liu",
+    "Zihao Zhu",
+    "Siyuan Yang",
+    "Li Li",
+    "Tianfu Fu",
+    "Franck Dernoncourt",
+    "Yue Zhao",
+    "Jiacheng Zhu",
+    "Ryan Rossi",
+    "Wenhao Chai",
+    "Zhengzhong Tu"
+  ]
+}

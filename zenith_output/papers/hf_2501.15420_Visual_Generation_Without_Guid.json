@@ -1,0 +1,28 @@
+{
+  "id": "2501.15420",
+  "title": "Visual Generation Without Guidance",
+  "abstract": "Classifier-Free Guidance (CFG) has been a default technique in various visual\ngenerative models, yet it requires inference from both conditional and\nunconditional models during sampling. We propose to build visual models that\nare free from guided sampling. The resulting algorithm, Guidance-Free Training\n(GFT), matches the performance of CFG while reducing sampling to a single\nmodel, halving the computational cost. Unlike previous distillation-based\napproaches that rely on pretrained CFG networks, GFT enables training directly\nfrom scratch. GFT is simple to implement. It retains the same maximum\nlikelihood objective as CFG and differs mainly in the parameterization of\nconditional models. Implementing GFT requires only minimal modifications to\nexisting codebases, as most design choices and hyperparameters are directly\ninherited from CFG. Our extensive experiments across five distinct visual\nmodels demonstrate the effectiveness and versatility of GFT. Across domains of\ndiffusion, autoregressive, and masked-prediction modeling, GFT consistently\nachieves comparable or even lower FID scores, with similar diversity-fidelity\ntrade-offs compared with CFG baselines, all while being guidance-free. Code\nwill be available at https://github.com/thu-ml/GFT.",
+  "hf_url": "https://huggingface.co/papers/2501.15420",
+  "arxiv_url": "https://arxiv.org/abs/2501.15420",
+  "published_at": "2025-01-26T06:48:05.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/thu-ml/gft",
+  "org": null,
+  "tags": [
+    "Classifier-Free Guidance",
+    "Guidance-Free Training",
+    "diffusion",
+    "autoregressive",
+    "masked-prediction",
+    "FID scores",
+    "diversity-fidelity trade-offs"
+  ],
+  "authors": [
+    "Huayu Chen",
+    "Kai Jiang",
+    "Kaiwen Zheng",
+    "Jianfei Chen",
+    "Hang Su",
+    "Jun Zhu"
+  ]
+}

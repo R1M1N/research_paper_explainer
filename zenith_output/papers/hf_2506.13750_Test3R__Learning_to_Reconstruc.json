@@ -1,0 +1,28 @@
+{
+  "id": "2506.13750",
+  "title": "Test3R: Learning to Reconstruct 3D at Test Time",
+  "abstract": "Dense matching methods like DUSt3R regress pairwise pointmaps for 3D\nreconstruction. However, the reliance on pairwise prediction and the limited\ngeneralization capability inherently restrict the global geometric consistency.\nIn this work, we introduce Test3R, a surprisingly simple test-time learning\ntechnique that significantly boosts geometric accuracy. Using image triplets\n(I_1,I_2,I_3), Test3R generates reconstructions from pairs (I_1,I_2) and\n(I_1,I_3). The core idea is to optimize the network at test time via a\nself-supervised objective: maximizing the geometric consistency between these\ntwo reconstructions relative to the common image I_1. This ensures the model\nproduces cross-pair consistent outputs, regardless of the inputs. Extensive\nexperiments demonstrate that our technique significantly outperforms previous\nstate-of-the-art methods on the 3D reconstruction and multi-view depth\nestimation tasks. Moreover, it is universally applicable and nearly cost-free,\nmaking it easily applied to other models and implemented with minimal test-time\ntraining overhead and parameter footprint. Code is available at\nhttps://github.com/nopQAQ/Test3R.",
+  "hf_url": "https://huggingface.co/papers/2506.13750",
+  "arxiv_url": "https://arxiv.org/abs/2506.13750",
+  "published_at": "2025-06-16T17:56:22.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/nopqaq/test3r",
+  "org": null,
+  "tags": [
+    "DUSt3R",
+    "dense matching",
+    "3D reconstruction",
+    "geometric accuracy",
+    "test-time learning",
+    "image triplets",
+    "self-supervised objective",
+    "cross-pair consistency"
+  ],
+  "authors": [
+    "Yuheng Yuan",
+    "Qiuhong Shen",
+    "Shizun Wang",
+    "Xingyi Yang",
+    "Xinchao Wang"
+  ]
+}

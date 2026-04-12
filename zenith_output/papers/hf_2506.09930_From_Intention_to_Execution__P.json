@@ -1,0 +1,31 @@
+{
+  "id": "2506.09930",
+  "title": "From Intention to Execution: Probing the Generalization Boundaries of\n  Vision-Language-Action Models",
+  "abstract": "One promise that Vision-Language-Action (VLA) models hold over traditional\nimitation learning for robotics is to leverage the broad generalization\ncapabilities of large Vision-Language Models (VLMs) to produce versatile,\n\"generalist\" robot policies. However, current evaluations of VLAs remain\ninsufficient. Traditional imitation learning benchmarks are unsuitable due to\nthe lack of language instructions. Emerging benchmarks for VLAs that\nincorporate language often come with limited evaluation tasks and do not intend\nto investigate how much VLM pretraining truly contributes to the generalization\ncapabilities of the downstream robotic policy. Meanwhile, much research relies\non real-world robot setups designed in isolation by different institutions,\nwhich creates a barrier for reproducibility and accessibility. To address this\ngap, we introduce a unified probing suite of 50 simulation-based tasks across\n10 subcategories spanning language instruction, vision, and objects. We\nsystematically evaluate several state-of-the-art VLA architectures on this\nsuite to understand their generalization capability. Our results show that\nwhile VLM backbones endow VLAs with robust perceptual understanding and high\nlevel planning, which we refer to as good intentions, this does not reliably\ntranslate into precise motor execution: when faced with out-of-distribution\nobservations, policies often exhibit coherent intentions, but falter in action\nexecution. Moreover, finetuning on action data can erode the original VLM's\ngeneralist reasoning abilities. We release our task suite and evaluation code\nto serve as a standardized benchmark for future VLAs and to drive research on\nclosing the perception-to-action gap. More information, including the source\ncode, can be found at https://ai4ce.github.io/INT-ACT/",
+  "hf_url": "https://huggingface.co/papers/2506.09930",
+  "arxiv_url": "https://arxiv.org/abs/2506.09930",
+  "published_at": "2025-06-11T16:52:18.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/ai4ce/INT-ACT",
+  "org": null,
+  "tags": [
+    "Vision-Language-Action (VLA) models",
+    "Vision-Language Models (VLMs)",
+    "imitation learning",
+    "language instruction",
+    "generalization capabilities",
+    "simulation-based tasks",
+    "perceptual understanding",
+    "high level planning",
+    "motor execution",
+    "out-of-distribution observations",
+    "finetuning",
+    "generalist reasoning abilities"
+  ],
+  "authors": [
+    "Irving Fang",
+    "Juexiao Zhang",
+    "Shengbang Tong",
+    "Chen Feng"
+  ]
+}

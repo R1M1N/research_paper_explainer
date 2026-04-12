@@ -1,0 +1,32 @@
+{
+  "id": "2505.19386",
+  "title": "Force Prompting: Video Generation Models Can Learn and Generalize\n  Physics-based Control Signals",
+  "abstract": "Recent advances in video generation models have sparked interest in world\nmodels capable of simulating realistic environments. While navigation has been\nwell-explored, physically meaningful interactions that mimic real-world forces\nremain largely understudied. In this work, we investigate using physical forces\nas a control signal for video generation and propose force prompts which enable\nusers to interact with images through both localized point forces, such as\npoking a plant, and global wind force fields, such as wind blowing on fabric.\nWe demonstrate that these force prompts can enable videos to respond\nrealistically to physical control signals by leveraging the visual and motion\nprior in the original pretrained model, without using any 3D asset or physics\nsimulator at inference. The primary challenge of force prompting is the\ndifficulty in obtaining high quality paired force-video training data, both in\nthe real world due to the difficulty of obtaining force signals, and in\nsynthetic data due to limitations in the visual quality and domain diversity of\nphysics simulators. Our key finding is that video generation models can\ngeneralize remarkably well when adapted to follow physical force conditioning\nfrom videos synthesized by Blender, even with limited demonstrations of few\nobjects. Our method can generate videos which simulate forces across diverse\ngeometries, settings, and materials. We also try to understand the source of\nthis generalization and perform ablations that reveal two key elements: visual\ndiversity and the use of specific text keywords during training. Our approach\nis trained on only around 15k training examples for a single day on four A100\nGPUs, and outperforms existing methods on force adherence and physics realism,\nbringing world models closer to real-world physics interactions. We release all\ndatasets, code, weights, and interactive video demos at our project page.",
+  "hf_url": "https://huggingface.co/papers/2505.19386",
+  "arxiv_url": "https://arxiv.org/abs/2505.19386",
+  "published_at": "2025-05-26T01:04:02.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/brown-palm/force-prompting",
+  "org": null,
+  "tags": [
+    "force prompts",
+    "video generation models",
+    "physical forces",
+    "control signal",
+    "visual and motion prior",
+    "force adherence",
+    "physics realism",
+    "Blender-generated videos",
+    "visual diversity",
+    "text keywords"
+  ],
+  "authors": [
+    "Nate Gillman",
+    "Charles Herrmann",
+    "Michael Freeman",
+    "Daksh Aggarwal",
+    "Evan Luo",
+    "Deqing Sun",
+    "Chen Sun"
+  ]
+}

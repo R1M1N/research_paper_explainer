@@ -1,0 +1,38 @@
+{
+  "id": "2510.06036",
+  "title": "Refusal Falls off a Cliff: How Safety Alignment Fails in Reasoning?",
+  "abstract": "Large reasoning models (LRMs) with multi-step reasoning capabilities have\nshown remarkable problem-solving abilities, yet they exhibit concerning safety\nvulnerabilities that remain poorly understood. In this work, we investigate why\nsafety alignment fails in reasoning models through a mechanistic\ninterpretability lens. Using a linear probing approach to trace refusal\nintentions across token positions, we discover a striking phenomenon termed as\nrefusal cliff: many poorly-aligned reasoning models correctly identify\nharmful prompts and maintain strong refusal intentions during their thinking\nprocess, but experience a sharp drop in refusal scores at the final tokens\nbefore output generation. This suggests that these models are not inherently\nunsafe; rather, their refusal intentions are systematically suppressed. Through\ncausal intervention analysis, we identify a sparse set of attention heads that\nnegatively contribute to refusal behavior. Ablating just 3\\% of these heads can\nreduce attack success rates below 10\\%. Building on these mechanistic insights,\nwe propose Cliff-as-a-Judge, a novel data selection method that\nidentifies training examples exhibiting the largest refusal cliff to\nefficiently repair reasoning models' safety alignment. This approach achieves\ncomparable safety improvements using only 1.7\\% of the vanilla safety training\ndata, demonstrating a less-is-more effect in safety alignment.",
+  "hf_url": "https://huggingface.co/papers/2510.06036",
+  "arxiv_url": "https://arxiv.org/abs/2510.06036",
+  "published_at": "2025-10-07T15:32:59.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/MikaStars39/RefusalCliff",
+  "org": "rednote-hilab",
+  "tags": [
+    "large reasoning models",
+    "multi-step reasoning",
+    "safety vulnerabilities",
+    "mechanistic interpretability",
+    "linear probing",
+    "refusal cliff",
+    "token positions",
+    "refusal intentions",
+    "causal intervention analysis",
+    "attention heads",
+    "Cliff-as-a-Judge",
+    "data selection method",
+    "safety alignment"
+  ],
+  "authors": [
+    "Qingyu Yin",
+    "Chak Tou Leong",
+    "Linyi Yang",
+    "Wenxuan Huang",
+    "Wenjie Li",
+    "Xiting Wang",
+    "Jaehong Yoon",
+    "YunXing",
+    "XingYu",
+    "Jinjin Gu"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2503.15354",
+  "title": "Optimizing Decomposition for Optimal Claim Verification",
+  "abstract": "Current research on the Decompose-Then-Verify paradigm for\nevaluating the factuality of long-form text typically treats decomposition and\nverification in isolation, overlooking their interactions and potential\nmisalignment. We find that existing decomposition policies, typically\nhand-crafted demonstrations, do not align well with downstream verifiers in\nterms of atomicity -- a novel metric quantifying information density -- leading\nto suboptimal verification results. We formulate finding the optimal\ndecomposition policy for optimal verification as a bilevel optimization\nproblem. To approximate a solution for this strongly NP-hard problem, we\npropose dynamic decomposition, a reinforcement learning framework that\nleverages verifier feedback to learn a policy for dynamically decomposing\nclaims to verifier-preferred atomicity. Experimental results show that dynamic\ndecomposition outperforms existing decomposition policies, improving\nverification confidence by 0.07 and accuracy by 0.12 (on a 0-1 scale) on\naverage across varying verifiers, datasets, and atomcities of input claims.",
+  "hf_url": "https://huggingface.co/papers/2503.15354",
+  "arxiv_url": "https://arxiv.org/abs/2503.15354",
+  "published_at": "2025-03-19T15:56:21.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/yining610/dynamic-decomposition",
+  "org": null,
+  "tags": [
+    "decomposition",
+    "verification",
+    "atomicity",
+    "bilevel optimization",
+    "reinforcement learning",
+    "dynamic decomposition"
+  ],
+  "authors": [
+    "Yining Lu",
+    "Noah Ziems",
+    "Hy Dang",
+    "Meng Jiang"
+  ]
+}

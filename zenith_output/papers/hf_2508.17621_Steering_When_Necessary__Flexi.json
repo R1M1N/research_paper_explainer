@@ -1,0 +1,30 @@
+{
+  "id": "2508.17621",
+  "title": "Steering When Necessary: Flexible Steering Large Language Models with\n  Backtracking",
+  "abstract": "Large language models (LLMs) have achieved remarkable performance across many\ngeneration tasks. Nevertheless, effectively aligning them with desired\nbehaviors remains a significant challenge. Activation steering is an effective\nand cost-efficient approach that directly modifies the activations of LLMs\nduring the inference stage, aligning their responses with the desired behaviors\nand avoiding the high cost of fine-tuning. Existing methods typically\nindiscriminately intervene to all generations or rely solely on the question to\ndetermine intervention, which limits the accurate assessment of the\nintervention strength. To this end, we propose the Flexible Activation Steering\nwith Backtracking (FASB) framework, which dynamically determines both the\nnecessity and strength of intervention by tracking the internal states of the\nLLMs during generation, considering both the question and the generated\ncontent. Since intervening after detecting a deviation from the desired\nbehavior is often too late, we further propose the backtracking mechanism to\ncorrect the deviated tokens and steer the LLMs toward the desired behavior.\nExtensive experiments on the TruthfulQA dataset and six multiple-choice\ndatasets demonstrate that our method outperforms baselines. Our code will be\nreleased at https://github.com/gjw185/FASB.",
+  "hf_url": "https://huggingface.co/papers/2508.17621",
+  "arxiv_url": "https://arxiv.org/abs/2508.17621",
+  "published_at": "2025-08-25T03:01:30.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/gjw185/FASB",
+  "org": null,
+  "tags": [
+    "large language models",
+    "activation steering",
+    "inference stage",
+    "internal states",
+    "backtracking mechanism",
+    "TruthfulQA dataset",
+    "multiple-choice datasets"
+  ],
+  "authors": [
+    "Jinwei Gan",
+    "Zifeng Cheng",
+    "Zhiwei Jiang",
+    "Cong Wang",
+    "Yafeng Yin",
+    "Xiang Luo",
+    "Yuchen Fu",
+    "Qing Gu"
+  ]
+}

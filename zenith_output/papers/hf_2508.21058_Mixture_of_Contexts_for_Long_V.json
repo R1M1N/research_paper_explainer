@@ -1,0 +1,38 @@
+{
+  "id": "2508.21058",
+  "title": "Mixture of Contexts for Long Video Generation",
+  "abstract": "Long video generation is fundamentally a long context memory problem: models\nmust retain and retrieve salient events across a long range without collapsing\nor drifting. However, scaling diffusion transformers to generate long-context\nvideos is fundamentally limited by the quadratic cost of self-attention, which\nmakes memory and computation intractable and difficult to optimize for long\nsequences. We recast long-context video generation as an internal information\nretrieval task and propose a simple, learnable sparse attention routing module,\nMixture of Contexts (MoC), as an effective long-term memory retrieval engine.\nIn MoC, each query dynamically selects a few informative chunks plus mandatory\nanchors (caption, local windows) to attend to, with causal routing that\nprevents loop closures. As we scale the data and gradually sparsify the\nrouting, the model allocates compute to salient history, preserving identities,\nactions, and scenes over minutes of content. Efficiency follows as a byproduct\nof retrieval (near-linear scaling), which enables practical training and\nsynthesis, and the emergence of memory and consistency at the scale of minutes.",
+  "hf_url": "https://huggingface.co/papers/2508.21058",
+  "arxiv_url": "https://arxiv.org/abs/2508.21058",
+  "published_at": "2025-08-28T17:57:55.000Z",
+  "upvotes": 35,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion transformers",
+    "self-attention",
+    "long-context video generation",
+    "internal information retrieval",
+    "Mixture of Contexts",
+    "sparse attention routing",
+    "causal routing",
+    "salient history",
+    "memory",
+    "consistency"
+  ],
+  "authors": [
+    "Shengqu Cai",
+    "Ceyuan Yang",
+    "Lvmin Zhang",
+    "Yuwei Guo",
+    "Junfei Xiao",
+    "Ziyan Yang",
+    "Yinghao Xu",
+    "Zhenheng Yang",
+    "Alan Yuille",
+    "Leonidas Guibas",
+    "Maneesh Agrawala",
+    "Lu Jiang",
+    "Gordon Wetzstein"
+  ]
+}

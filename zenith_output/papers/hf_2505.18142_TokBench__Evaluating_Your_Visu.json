@@ -1,0 +1,38 @@
+{
+  "id": "2505.18142",
+  "title": "TokBench: Evaluating Your Visual Tokenizer before Visual Generation",
+  "abstract": "In this work, we reveal the limitations of visual tokenizers and VAEs in\npreserving fine-grained features, and propose a benchmark to evaluate\nreconstruction performance for two challenging visual contents: text and face.\nVisual tokenizers and VAEs have significantly advanced visual generation and\nmultimodal modeling by providing more efficient compressed or quantized image\nrepresentations. However, while helping production models reduce computational\nburdens, the information loss from image compression fundamentally limits the\nupper bound of visual generation quality. To evaluate this upper bound, we\nfocus on assessing reconstructed text and facial features since they typically:\n1) exist at smaller scales, 2) contain dense and rich textures, 3) are prone to\ncollapse, and 4) are highly sensitive to human vision. We first collect and\ncurate a diverse set of clear text and face images from existing datasets.\nUnlike approaches using VLM models, we employ established OCR and face\nrecognition models for evaluation, ensuring accuracy while maintaining an\nexceptionally lightweight assessment process <span style=\"font-weight: bold;\ncolor: rgb(214, 21, 21);\">requiring just 2GB memory and 4 minutes</span> to\ncomplete. Using our benchmark, we analyze text and face reconstruction quality\nacross various scales for different image tokenizers and VAEs. Our results show\nmodern visual tokenizers still struggle to preserve fine-grained features,\nespecially at smaller scales. We further extend this evaluation framework to\nvideo, conducting comprehensive analysis of video tokenizers. Additionally, we\ndemonstrate that traditional metrics fail to accurately reflect reconstruction\nperformance for faces and text, while our proposed metrics serve as an\neffective complement.",
+  "hf_url": "https://huggingface.co/papers/2505.18142",
+  "arxiv_url": "https://arxiv.org/abs/2505.18142",
+  "published_at": "2025-05-23T17:52:16.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/wjf5203/TokBench",
+  "org": null,
+  "tags": [
+    "visual tokenizers",
+    "VAEs",
+    "fine-grained features",
+    "benchmarking",
+    "text reconstruction",
+    "facial feature reconstruction",
+    "image compression",
+    "information loss",
+    "visual generation quality",
+    "multimodal modeling",
+    "OCR",
+    "face recognition",
+    "video tokenizers",
+    "reconstruction metrics"
+  ],
+  "authors": [
+    "Junfeng Wu",
+    "Dongliang Luo",
+    "Weizhi Zhao",
+    "Zhihao Xie",
+    "Yuanhao Wang",
+    "Junyi Li",
+    "Xudong Xie",
+    "Yuliang Liu",
+    "Xiang Bai"
+  ]
+}

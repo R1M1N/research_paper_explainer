@@ -1,0 +1,30 @@
+{
+  "id": "2503.18942",
+  "title": "Video-T1: Test-Time Scaling for Video Generation",
+  "abstract": "With the scale capability of increasing training data, model size, and\ncomputational cost, video generation has achieved impressive results in digital\ncreation, enabling users to express creativity across various domains.\nRecently, researchers in Large Language Models (LLMs) have expanded the scaling\nto test-time, which can significantly improve LLM performance by using more\ninference-time computation. Instead of scaling up video foundation models\nthrough expensive training costs, we explore the power of Test-Time Scaling\n(TTS) in video generation, aiming to answer the question: if a video generation\nmodel is allowed to use non-trivial amount of inference-time compute, how much\ncan it improve generation quality given a challenging text prompt. In this\nwork, we reinterpret the test-time scaling of video generation as a searching\nproblem to sample better trajectories from Gaussian noise space to the target\nvideo distribution. Specifically, we build the search space with test-time\nverifiers to provide feedback and heuristic algorithms to guide searching\nprocess. Given a text prompt, we first explore an intuitive linear search\nstrategy by increasing noise candidates at inference time. As full-step\ndenoising all frames simultaneously requires heavy test-time computation costs,\nwe further design a more efficient TTS method for video generation called\nTree-of-Frames (ToF) that adaptively expands and prunes video branches in an\nautoregressive manner. Extensive experiments on text-conditioned video\ngeneration benchmarks demonstrate that increasing test-time compute\nconsistently leads to significant improvements in the quality of videos.\nProject page: https://liuff19.github.io/Video-T1",
+  "hf_url": "https://huggingface.co/papers/2503.18942",
+  "arxiv_url": "https://arxiv.org/abs/2503.18942",
+  "published_at": "2025-03-24T17:59:04.000Z",
+  "upvotes": 90,
+  "github_url": "https://github.com/liuff19/Video-T1",
+  "org": null,
+  "tags": [
+    "Test-Time Scaling (TTS)",
+    "video generation",
+    "test-time verifiers",
+    "Gaussian noise space",
+    "target video distribution",
+    "linear search",
+    "Tree-of-Frames (ToF)",
+    "autoregressive",
+    "text-conditioned video generation benchmarks"
+  ],
+  "authors": [
+    "Fangfu Liu",
+    "Hanyang Wang",
+    "Yimo Cai",
+    "Kaiyan Zhang",
+    "Xiaohang Zhan",
+    "Yueqi Duan"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2507.20976",
+  "title": "Adapting Vehicle Detectors for Aerial Imagery to Unseen Domains with\n  Weak Supervision",
+  "abstract": "Detecting vehicles in aerial imagery is a critical task with applications in\ntraffic monitoring, urban planning, and defense intelligence. Deep learning\nmethods have provided state-of-the-art (SOTA) results for this application.\nHowever, a significant challenge arises when models trained on data from one\ngeographic region fail to generalize effectively to other areas. Variability in\nfactors such as environmental conditions, urban layouts, road networks, vehicle\ntypes, and image acquisition parameters (e.g., resolution, lighting, and angle)\nleads to domain shifts that degrade model performance. This paper proposes a\nnovel method that uses generative AI to synthesize high-quality aerial images\nand their labels, improving detector training through data augmentation. Our\nkey contribution is the development of a multi-stage, multi-modal knowledge\ntransfer framework utilizing fine-tuned latent diffusion models (LDMs) to\nmitigate the distribution gap between the source and target environments.\nExtensive experiments across diverse aerial imagery domains show consistent\nperformance improvements in AP50 over supervised learning on source domain\ndata, weakly supervised adaptation methods, unsupervised domain adaptation\nmethods, and open-set object detectors by 4-23%, 6-10%, 7-40%, and more than\n50%, respectively. Furthermore, we introduce two newly annotated aerial\ndatasets from New Zealand and Utah to support further research in this field.\nProject page is available at: https://humansensinglab.github.io/AGenDA",
+  "hf_url": "https://huggingface.co/papers/2507.20976",
+  "arxiv_url": "https://arxiv.org/abs/2507.20976",
+  "published_at": "2025-07-28T16:38:06.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/humansensinglab/AGenDA",
+  "org": null,
+  "tags": [
+    "latent diffusion models",
+    "data augmentation",
+    "domain adaptation",
+    "aerial imagery",
+    "vehicle detection",
+    "distribution gap",
+    "AP50",
+    "weakly supervised adaptation",
+    "unsupervised domain adaptation",
+    "open-set object detectors"
+  ],
+  "authors": [
+    "Xiao Fang",
+    "Minhyek Jeon",
+    "Zheyang Qin",
+    "Stanislav Panev",
+    "Celso de Melo",
+    "Shuowen Hu",
+    "Shayok Chakraborty",
+    "Fernando De la Torre"
+  ]
+}

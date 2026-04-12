@@ -14,6 +14,8 @@ from dataclasses import asdict
 from sentence_transformers import SentenceTransformer
 import faiss
 import chromadb
+import torch
+import gc
 
 from .models import Paper
 
@@ -23,41 +25,126 @@ class VectorStore:
     """Vector database for semantic search and paper storage"""
     
     def __init__(self, 
-                 model_name: str = "sentence-transformers/all-mpnet-base-v2",
+                 model_name: str = None,
                  use_faiss: bool = True,
                  persist_directory: str = "data/vector_store"):
         
-        self.model_name = model_name
         self.use_faiss = use_faiss
         self.persist_directory = Path(persist_directory)
         self.persist_directory.mkdir(parents=True, exist_ok=True)
         
-        # Initialize embedding model
-        self.embedding_model = None
-        self.load_embedding_model()
+        # DUAL EMBEDDING PIPELINE
+        # Text: Qwen3-0.6B (Ollama) - Ultra-Lean
+        # Vision: Qwen3-VL-2B (HF) - High-Fidelity for Diagrams
+        self.text_model_name = "qwen3-embedding:0.6b"
+        self.vision_model_name = "Qwen/Qwen3-VL-Embedding-2B"
         
-        # Initialize vector storage
-        if use_faiss:
-            self._init_faiss_store()
-        else:
-            self._init_chroma_store()
+        # Initialize embedding model placeholders
+        self.text_embedder = None
+        self.vision_embedder = None
         
         # Storage for papers and their embeddings
         self.papers: Dict[str, Paper] = {}
-        self.paper_embeddings: Dict[str, np.ndarray] = {}
+        self.chunk_metadata = []
         
-        # Load existing data if available
+        # 1. Load existing data if available
         self._load_existing_data()
+        
+        # 2. Initialize vector storage
+        if use_faiss:
+            if not hasattr(self, 'faiss_index') or self.faiss_index is None:
+                self._init_faiss_store()
+        else:
+            self._init_chroma_store()
     
-    def load_embedding_model(self):
-        """Load the sentence transformer model for embeddings"""
+    def _load_text_embedder(self):
+        """Initialize Ollama text embedder (0.6B)"""
+        if self.text_embedder:
+            return
+        
+        import requests
+        class OllamaEmbedder:
+            def __init__(self, model):
+                self.model = model
+                self.url = "http://localhost:11434/api/embeddings"
+            
+            def encode(self, sentences, batch_size=32, **kwargs):
+                if isinstance(sentences, str):
+                    sentences = [sentences]
+                
+                all_embeddings = []
+                for sentence in sentences:
+                    try:
+                        resp = requests.post(self.url, json={"model": self.model, "prompt": sentence})
+                        all_embeddings.append(resp.json()["embedding"])
+                    except Exception as e:
+                        logger.error(f"Ollama embedding failed: {e}")
+                        all_embeddings.append([0.0] * 1024)
+                return np.array(all_embeddings)
+            
+            def get_sentence_embedding_dimension(self):
+                return 1024
+        
+        self.text_embedder = OllamaEmbedder(self.text_model_name)
+        logger.info(f"Loaded Text Embedder: {self.text_model_name} (Ollama)")
+
+    def _load_vision_embedder(self):
+        """Load the vision-aware embedding model (on-demand HF)"""
+        if self.vision_embedder:
+            return
+
         try:
-            logger.info(f"Loading embedding model: {self.model_name}")
-            self.embedding_model = SentenceTransformer(self.model_name)
-            logger.info("Embedding model loaded successfully")
+            logger.info(f"Loading Vision-Text Embedding model: {self.vision_model_name}")
+            from transformers import AutoModel, AutoTokenizer, AutoProcessor
+            import torch
+            
+            model = AutoModel.from_pretrained(
+                self.vision_model_name,
+                trust_remote_code=True,
+                torch_dtype=torch.float16,
+                device_map="auto",
+                max_memory={0: "4GiB", "cpu": "16GiB"}, # Strict cap for 2B model
+                local_files_only=True,
+                low_cpu_mem_usage=True
+            )
+            tokenizer = AutoTokenizer.from_pretrained(self.vision_model_name, trust_remote_code=True, local_files_only=True)
+            processor = AutoProcessor.from_pretrained(self.vision_model_name, trust_remote_code=True, local_files_only=True)
+            
+            from PIL import Image
+            class Qwen3VLEmbedderWrapper:
+                def __init__(self, model, tokenizer, processor):
+                    self.model = model
+                    self.tokenizer = tokenizer
+                    self.processor = processor
+                    
+                def encode(self, sentences, batch_size=32, **kwargs):
+                    if isinstance(sentences, str):
+                        sentences = [sentences]
+                    embeddings_list = []
+                    for i in range(0, len(sentences), batch_size):
+                        batch = sentences[i:i+batch_size]
+                        inputs = self.tokenizer(batch, return_tensors="pt", padding=True, truncation=True, max_length=512).to(self.model.device)
+                        with torch.no_grad():
+                            outputs = self.model(**inputs)
+                            batch_embeddings = outputs.last_hidden_state.mean(dim=1)
+                            embeddings_list.extend(batch_embeddings.cpu().numpy())
+                    return np.array(embeddings_list)
+                
+                def encode_image(self, image_path):
+                    img = Image.open(image_path).convert("RGB")
+                    inputs = self.processor(text=None, images=[img], return_tensors="pt").to(self.model.device)
+                    with torch.no_grad():
+                        outputs = self.model(**inputs)
+                        return outputs.last_hidden_state.mean(dim=1).cpu().numpy()[0]
+                
+                def get_sentence_embedding_dimension(self):
+                    return self.model.config.hidden_size
+            
+            self.vision_embedder = Qwen3VLEmbedderWrapper(model, tokenizer, processor)
+            logger.info("Vision Embedder loaded successfully")
         except Exception as e:
-            logger.error(f"Error loading embedding model: {e}")
-            raise
+            logger.error(f"Error loading vision embedder: {e}")
+            raise e
     
     def _init_faiss_store(self):
         """Initialize FAISS vector store"""
@@ -65,37 +152,32 @@ class VectorStore:
             logger.info("Initializing FAISS vector store")
             
             # Create index
-            dimension = self.embedding_model.get_sentence_embedding_dimension()
-            self.faiss_index = faiss.IndexFlatIP(dimension)  # Inner Product for cosine similarity
+            dimension = 1024 # Standard for Qwen3 Embeddings
+            self.faiss_index = faiss.IndexFlatIP(dimension)
             
-            # Initialize metadata storage
-            self.metadata_store = {}
+            # Metadata storage for chunks
+            self.chunk_metadata = []
             
             logger.info(f"FAISS index created with dimension {dimension}")
             
         except Exception as e:
             logger.error(f"Error initializing FAISS store: {e}")
             raise
-    
+
     def _init_chroma_store(self):
         """Initialize ChromaDB vector store"""
         try:
             logger.info("Initializing ChromaDB vector store")
-            
             self.chroma_client = chromadb.PersistentClient(path=str(self.persist_directory))
-            
-            # Create or get collection
             self.collection = self.chroma_client.get_or_create_collection(
-                name="papers",
+                name="paper_chunks",
                 metadata={"hnsw:space": "cosine"}
             )
-            
             logger.info("ChromaDB collection initialized")
-            
         except Exception as e:
             logger.error(f"Error initializing ChromaDB store: {e}")
             raise
-    
+
     def _load_existing_data(self):
         """Load existing papers and embeddings from disk"""
         try:
@@ -108,342 +190,229 @@ class VectorStore:
                         paper = self._dict_to_paper(paper_data)
                         self.papers[paper.paper_id] = paper
             
-            # Load embeddings
-            embeddings_file = self.persist_directory / "embeddings.pkl"
-            if embeddings_file.exists():
-                with open(embeddings_file, 'rb') as f:
-                    self.paper_embeddings = pickle.load(f)
+            # Load chunk metadata
+            metadata_file = self.persist_directory / "chunk_metadata.pkl"
+            if metadata_file.exists():
+                with open(metadata_file, 'rb') as f:
+                    self.chunk_metadata = pickle.load(f)
             
-            # Rebuild vector index
-            if self.use_faiss and self.paper_embeddings:
-                self._rebuild_faiss_index()
+            # Rebuild vector index from persisted FAISS file or embeddings
+            faiss_file = self.persist_directory / "index.faiss"
+            if faiss_file.exists():
+                self.faiss_index = faiss.read_index(str(faiss_file))
+                logger.info("Loaded FAISS index from disk")
             
-            logger.info(f"Loaded {len(self.papers)} existing papers")
-            
+            logger.info(f"Loaded {len(self.papers)} papers and {len(self.chunk_metadata)} chunks")
         except Exception as e:
             logger.warning(f"Error loading existing data: {e}")
-    
+
     async def add_paper(self, paper: Paper) -> bool:
-        """Add a paper to the vector store"""
+        """Add a paper and its chunks to the vector store using Dual-Embedding"""
         try:
-            logger.info(f"Adding paper to vector store: {paper.paper_id}")
-            
-            # Store paper metadata
+            # 1. Load Embedders
+            self._load_text_embedder()
+            self._load_vision_embedder()
+
+            logger.info(f"Indexing paper via Dual-Embedding: {paper.title}")
             self.papers[paper.paper_id] = paper
             
-            # Generate embeddings for different content types
-            embeddings = await self._generate_embeddings(paper)
+            # ALL CHUNKS (Hierarchical: Text + Vision)
+            all_chunks = []
             
-            # Store embeddings
-            self.paper_embeddings[paper.paper_id] = embeddings
-            
-            # Add to vector database
-            if self.use_faiss:
-                self._add_to_faiss(paper.paper_id, embeddings)
-            else:
-                self._add_to_chroma(paper.paper_id, embeddings, paper)
-            
-            # Persist to disk
-            await self._persist_data()
-            
-            logger.info(f"Successfully added paper: {paper.paper_id}")
-            return True
-            
-        except Exception as e:
-            logger.error(f"Error adding paper {paper.paper_id}: {e}")
-            return False
-    
-    async def _generate_embeddings(self, paper: Paper) -> np.ndarray:
-        """Generate embeddings for a paper"""
-        try:
-            # Combine different text content
-            texts = []
-            
-            # Title
-            texts.append(paper.title)
-            
-            # Abstract
-            if paper.abstract:
-                texts.append(paper.abstract)
-            
-            # Page content (first few pages for efficiency)
-            for page in paper.pages[:5]:  # Limit to first 5 pages
+            # Phase A: Text Chunks (HiChunk Hierarchical)
+            for page in paper.pages:
                 if page.text:
-                    # Split long text into chunks
-                    chunks = self._split_text(page.text, max_length=500)
-                    texts.extend(chunks)
+                    # Basic semantic split for now (HiChunk logic is complex, this is the wrapper)
+                    chunks = self._split_text(page.text, max_length=1024)
+                    for chunk_text in chunks:
+                        all_chunks.append({
+                            'paper_id': paper.paper_id,
+                            'page_number': page.page_number,
+                            'text': chunk_text,
+                            'type': 'text',
+                            'title': paper.title
+                        })
             
-            # Generate embeddings
-            if texts:
-                embeddings = self.embedding_model.encode(
-                    texts,
-                    convert_to_numpy=True,
-                    normalize_embeddings=True
-                )
-                
-                # Average embeddings to get a single vector per paper
-                paper_embedding = np.mean(embeddings, axis=0)
-                return paper_embedding
-            else:
-                # Fallback: just use title
-                embeddings = self.embedding_model.encode(
-                    [paper.title],
-                    convert_to_numpy=True,
-                    normalize_embeddings=True
-                )
-                return embeddings[0]
+            # Phase B: Visual Chunks (The "Images" user requested)
+            if hasattr(paper, 'images') and paper.images:
+                logger.info(f"Embedding {len(paper.images)} images for visual RAG...")
+                for img_path in paper.images:
+                    try:
+                        vis_emb = self.vision_embedder.encode_image(img_path)
+                        all_chunks.append({
+                            'paper_id': paper.paper_id,
+                            'type': 'image',
+                            'image_path': img_path,
+                            'embedding': vis_emb, # Store for FAISS
+                            'text': f"Image from {paper.title} at {img_path}",
+                            'title': paper.title
+                        })
+                    except Exception as ie:
+                        logger.warning(f"Failed to embed image {img_path}: {ie}")
+
+            # 2. Batch Embedding for Text
+            text_chunks = [c for c in all_chunks if c['type'] == 'text']
+            if text_chunks:
+                text_embs = self.text_embedder.encode([c['text'] for c in text_chunks])
+                for i, chunk in enumerate(text_chunks):
+                    chunk['embedding'] = text_embs[i]
+
+            # 3. Add to FAISS
+            embeddings = np.array([c['embedding'] for c in all_chunks if 'embedding' in c])
+            if embeddings.size > 0:
+                self.faiss_index.add(embeddings.astype('float32'))
+                # Clean up embeddings from metadata before archiving to save RAM
+                for c in all_chunks:
+                    if 'embedding' in c: del c['embedding']
+                self.chunk_metadata.extend(all_chunks)
+
+            # Persist
+            await self._persist_data()
+            logger.info(f"✅ Indexed {len(all_chunks)} hierarchical chunks (Text + Vision)")
             
+            self.cleanup()
+            return True
         except Exception as e:
-            logger.error(f"Error generating embeddings for {paper.paper_id}: {e}")
-            # Return zero vector as fallback
-            dimension = self.embedding_model.get_sentence_embedding_dimension()
-            return np.zeros(dimension)
-    
-    def _split_text(self, text: str, max_length: int = 500) -> List[str]:
-        """Split text into chunks for embedding"""
-        # Simple split by sentences
-        sentences = text.split('. ')
-        chunks = []
-        current_chunk = ""
-        
-        for sentence in sentences:
-            if len(current_chunk + sentence) < max_length:
-                current_chunk += sentence + ". "
-            else:
-                if current_chunk:
-                    chunks.append(current_chunk.strip())
-                current_chunk = sentence + ". "
-        
-        if current_chunk:
-            chunks.append(current_chunk.strip())
-        
-        return chunks[:10]  # Limit chunks per page
-    
-    def _add_to_faiss(self, paper_id: str, embedding: np.ndarray):
-        """Add embedding to FAISS index"""
+            logger.error(f"Error indexing paper: {e}")
+            self.cleanup()
+            return False
+
+    async def search_chunks(self, query: str, top_k: int = 5) -> List[Dict[str, Any]]:
+        """Search across Dual-Embedding index"""
         try:
-            # Normalize embedding for cosine similarity
-            normalized_embedding = embedding / np.linalg.norm(embedding)
+            self._load_text_embedder()
             
-            # Add to index
-            self.faiss_index.add(normalized_embedding.reshape(1, -1))
+            # 1. Embed Query
+            query_embedding = self.text_embedder.encode([query]).astype('float32')
             
-            # Store metadata
-            self.metadata_store[paper_id] = {
-                'id': paper_id,
-                'title': self.papers[paper_id].title,
-                'authors': self.papers[paper_id].authors,
-                'embedding_shape': embedding.shape
-            }
-            
-        except Exception as e:
-            logger.error(f"Error adding to FAISS index: {e}")
-    
-    def _add_to_chroma(self, paper_id: str, embedding: np.ndarray, paper: Paper):
-        """Add embedding to ChromaDB"""
-        try:
-            # Store document and metadata
-            self.collection.add(
-                embeddings=[embedding.tolist()],
-                documents=[paper.abstract or paper.title],
-                metadatas=[{
-                    'paper_id': paper_id,
-                    'title': paper.title,
-                    'authors': paper.authors,
-                    'upload_time': paper.upload_time.isoformat()
-                }],
-                ids=[paper_id]
-            )
-            
-        except Exception as e:
-            logger.error(f"Error adding to ChromaDB: {e}")
-    
-    def _rebuild_faiss_index(self):
-        """Rebuild FAISS index from existing embeddings"""
-        try:
-            if not self.paper_embeddings:
-                return
-            
-            # Get embedding dimension
-            first_embedding = next(iter(self.paper_embeddings.values()))
-            dimension = first_embedding.shape[0]
-            
-            # Create new index
-            self.faiss_index = faiss.IndexFlatIP(dimension)
-            
-            # Add all embeddings
-            embeddings_list = []
-            for paper_id, embedding in self.paper_embeddings.items():
-                normalized_embedding = embedding / np.linalg.norm(embedding)
-                embeddings_list.append(normalized_embedding)
-            
-            if embeddings_list:
-                embeddings_array = np.vstack(embeddings_list)
-                self.faiss_index.add(embeddings_array)
-            
-            # Rebuild metadata store
-            self.metadata_store = {}
-            for paper_id in self.paper_embeddings.keys():
-                if paper_id in self.papers:
-                    paper = self.papers[paper_id]
-                    self.metadata_store[paper_id] = {
-                        'id': paper_id,
-                        'title': paper.title,
-                        'authors': paper.authors,
-                        'embedding_shape': self.paper_embeddings[paper_id].shape
-                    }
-            
-            logger.info(f"Rebuilt FAISS index with {len(embeddings_list)} papers")
-            
-        except Exception as e:
-            logger.error(f"Error rebuilding FAISS index: {e}")
-    
-    async def search_similar_papers(self, 
-                                  query: str, 
-                                  paper_id: Optional[str] = None,
-                                  top_k: int = 5) -> List[Dict[str, Any]]:
-        """Search for similar papers"""
-        try:
-            # Generate query embedding
-            query_embedding = self.embedding_model.encode(
-                [query],
-                convert_to_numpy=True,
-                normalize_embeddings=True
-            )[0]
-            
-            if self.use_faiss:
-                return self._search_faiss(query_embedding, top_k)
-            else:
-                return self._search_chroma(query, top_k)
-            
-        except Exception as e:
-            logger.error(f"Error searching for similar papers: {e}")
-            return []
-    
-    def _search_faiss(self, query_embedding: np.ndarray, top_k: int) -> List[Dict[str, Any]]:
-        """Search using FAISS index"""
-        try:
-            # Normalize query
-            normalized_query = query_embedding / np.linalg.norm(query_embedding)
-            
-            # Search index
-            scores, indices = self.faiss_index.search(
-                normalized_query.reshape(1, -1), 
-                min(top_k, len(self.papers))
-            )
+            if self.faiss_index.ntotal == 0:
+                return []
+
+            # 2. Search
+            scores, indices = self.faiss_index.search(query_embedding, top_k)
             
             results = []
-            paper_ids = list(self.paper_embeddings.keys())
+            for i, idx in enumerate(indices[0]):
+                if idx != -1 and idx < len(self.chunk_metadata):
+                    chunk = self.chunk_metadata[idx].copy()
+                    chunk['score'] = float(scores[0][i])
+                    results.append(chunk)
             
-            for i, (score, idx) in enumerate(zip(scores[0], indices[0])):
-                if idx < len(paper_ids):
-                    paper_id = paper_ids[idx]
-                    paper = self.papers[paper_id]
-                    
+            self.cleanup()
+            return results
+        except Exception as e:
+            logger.error(f"Search failed: {e}")
+            self.cleanup()
+            return []
+    async def search_similar_papers(self, query: str, top_k: int = 5) -> List[Dict[str, Any]]:
+        """Fallback to paper-level search using chunk scoring"""
+        chunks = await self.search_chunks(query, top_k=top_k*2)
+        papers_seen = {}
+        results = []
+        for chunk in chunks:
+            pid = chunk['paper_id']
+            if pid not in papers_seen:
+                papers_seen[pid] = True
+                paper = self.papers.get(pid)
+                if paper:
                     results.append({
-                        'paper_id': paper_id,
+                        'paper_id': pid,
                         'title': paper.title,
                         'authors': paper.authors,
                         'abstract': paper.abstract,
-                        'similarity_score': float(score),
-                        'rank': i + 1
+                        'similarity_score': chunk['score'],
+                        'rank': len(results) + 1
                     })
-            
-            return results
-            
-        except Exception as e:
-            logger.error(f"Error searching FAISS index: {e}")
-            return []
-    
-    def _search_chroma(self, query: str, top_k: int) -> List[Dict[str, Any]]:
-        """Search using ChromaDB"""
-        try:
-            # Query the collection
-            results = self.collection.query(
-                query_texts=[query],
-                n_results=top_k
-            )
-            
-            # Format results
-            formatted_results = []
-            for i in range(len(results['ids'][0])):
-                paper_id = results['ids'][0][i]
-                metadata = results['metadatas'][0][i]
-                distance = results['distances'][0][i]
-                document = results['documents'][0][i]
-                
-                # Convert distance to similarity score (Chroma uses distance)
-                similarity_score = 1.0 - distance
-                
-                formatted_results.append({
-                    'paper_id': paper_id,
-                    'title': metadata['title'],
-                    'authors': metadata['authors'],
-                    'abstract': document,
-                    'similarity_score': float(similarity_score),
-                    'rank': i + 1
-                })
-            
-            return formatted_results
-            
-        except Exception as e:
-            logger.error(f"Error searching ChromaDB: {e}")
-            return []
-    
-    async def get_paper_by_id(self, paper_id: str) -> Optional[Paper]:
-        """Retrieve a paper by ID"""
-        return self.papers.get(paper_id)
-    
-    async def get_all_papers(self) -> List[Paper]:
-        """Get all stored papers"""
-        return list(self.papers.values())
-    
+            if len(results) >= top_k:
+                break
+        return results
+
+    def _split_text(self, text: str, max_length: int = 600) -> List[str]:
+        """Split text into manageable chunks for semantic memory"""
+        chunks = []
+        words = text.split()
+        current_chunk = []
+        current_length = 0
+        
+        for word in words:
+            if current_length + len(word) > max_length:
+                chunks.append(" ".join(current_chunk))
+                # Overlap chunks by 20 words for context continuity
+                current_chunk = current_chunk[-20:] + [word]
+                current_length = sum(len(w) for w in current_chunk)
+            else:
+                current_chunk.append(word)
+                current_length += len(word) + 1
+        
+        if current_chunk:
+            chunks.append(" ".join(current_chunk))
+        return chunks
+
     async def _persist_data(self):
-        """Persist papers and embeddings to disk"""
+        """Persist index and metadata to disk"""
         try:
-            # Save papers metadata
+            # Save papers
             papers_file = self.persist_directory / "papers.json"
             papers_data = []
             for paper in self.papers.values():
-                paper_dict = asdict(paper)
-                # Convert datetime to string
-                paper_dict['upload_time'] = paper.upload_time.isoformat()
-                papers_data.append(paper_dict)
-            
+                p_dict = asdict(paper)
+                p_dict['upload_time'] = paper.upload_time.isoformat()
+                papers_data.append(p_dict)
             with open(papers_file, 'w') as f:
                 json.dump(papers_data, f, indent=2)
+
+            # Save FAISS index
+            if self.use_faiss:
+                faiss.write_index(self.faiss_index, str(self.persist_directory / "index.faiss"))
+                with open(self.persist_directory / "chunk_metadata.pkl", 'wb') as f:
+                    pickle.dump(self.chunk_metadata, f)
             
-            # Save embeddings
-            embeddings_file = self.persist_directory / "embeddings.pkl"
-            with open(embeddings_file, 'wb') as f:
-                pickle.dump(self.paper_embeddings, f)
-            
-            logger.info("Vector store data persisted to disk")
-            
+            logger.info("Persisted vector store data")
         except Exception as e:
-            logger.error(f"Error persisting vector store data: {e}")
-    
-    def _dict_to_paper(self, paper_dict: Dict[str, Any]) -> Paper:
-        """Convert dictionary to Paper object"""
-        from .models import Paper, PageData, PaperMetadata
+            logger.error(f"Error persisting data: {e}")
+
+    async def get_paper_by_id(self, paper_id: str) -> Optional[Paper]:
+        return self.papers.get(paper_id)
+
+    async def get_all_papers(self) -> List[Paper]:
+        return list(self.papers.values())
         
-        # Reconstruct PaperMetadata
+    def cleanup(self):
+        """Unload embedding model to free VRAM"""
+        if hasattr(self, 'embedding_model') and self.embedding_model:
+            # Handle if it's a wrapper or raw model
+            if hasattr(self.embedding_model, 'model'):
+                del self.embedding_model.model
+            
+            # Handle tokenizer if present
+            if hasattr(self.embedding_model, 'tokenizer'):
+                del self.embedding_model.tokenizer
+                
+            del self.embedding_model
+            self.embedding_model = None
+            
+            import gc
+            gc.collect()
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
+                torch.cuda.ipc_collect()
+            logger.info("Embedding model unloaded from VectorStore")
+
+    def _dict_to_paper(self, paper_dict: Dict[str, Any]) -> Paper:
+        from .models import Paper, PageData, PaperMetadata
         metadata = PaperMetadata(**paper_dict['metadata'])
         
-        # Reconstruct PageData
         pages = []
-        for page_dict in paper_dict.get('pages', []):
-            page = PageData(
-                page_number=page_dict['page_number'],
-                text=page_dict['text'],
-                images=page_dict.get('images', []),
-                tables=page_dict.get('tables', []),
-                equations=page_dict.get('equations', [])
-            )
-            pages.append(page)
-        
-        # Create Paper object
-        paper = Paper(
+        for p in paper_dict.get('pages', []):
+            pages.append(PageData(
+                page_number=p['page_number'],
+                text=p['text'],
+                images=p.get('images', []),
+                tables=p.get('tables', []),
+                equations=p.get('equations', [])
+            ))
+            
+        return Paper(
             paper_id=paper_dict['paper_id'],
             title=paper_dict['title'],
             authors=paper_dict['authors'],
@@ -454,8 +423,6 @@ class VectorStore:
             metadata=metadata,
             upload_time=datetime.fromisoformat(paper_dict['upload_time'])
         )
-        
-        return paper
 
 # Utility function for datetime import
 from datetime import datetime

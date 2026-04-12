@@ -1,0 +1,33 @@
+{
+  "id": "2510.10197",
+  "title": "Don't Just Fine-tune the Agent, Tune the Environment",
+  "abstract": "Large Language Model (LLM) agents show great promise for complex, multi-turn\ntool-use tasks, but their development is often hampered by the extreme scarcity\nof high-quality training data. Supervised fine-tuning (SFT) on synthetic data\nleads to overfitting, whereas standard reinforcement learning (RL) struggles\nwith a critical cold-start problem and training instability. To address these\nchallenges, we introduce Environment Tuning, a novel training\nparadigm that enables agents to learn complex behaviors directly from problem\ninstances without relying on pre-collected expert trajectories.\nEnvironment Tuning orchestrates this learning process through a\nstructured curriculum, actionable environment augmentation that provides\ncorrective feedback, and fine-grained progress rewards to ensure stable and\nefficient exploration. Using only 400 problem instances from Berkeley\nFunction-Calling Leaderboard (BFCL) benchmark, our method not only achieves\ncompetitive in-distribution performance against strong baselines but also\ndemonstrates superior out-of-distribution generalization, overcoming the\nperformance collapse common to SFT-based approaches. Our work presents a\nparadigm shift from supervised fine-tuning on static trajectories to dynamic,\nenvironment-based exploration, paving the way for training more robust and\ndata-efficient agents.",
+  "hf_url": "https://huggingface.co/papers/2510.10197",
+  "arxiv_url": "https://arxiv.org/abs/2510.10197",
+  "published_at": "2025-10-11T12:35:15.000Z",
+  "upvotes": 30,
+  "github_url": null,
+  "org": "inclusionAI",
+  "tags": [
+    "Environment Tuning",
+    "structured curriculum",
+    "environment augmentation",
+    "progress rewards",
+    "reinforcement learning",
+    "supervised fine-tuning",
+    "LLM agents",
+    "Berkeley Function-Calling Leaderboard",
+    "in-distribution performance",
+    "out-of-distribution generalization"
+  ],
+  "authors": [
+    "Siyuan Lu",
+    "Zechuan Wang",
+    "Hongxuan Zhang",
+    "Qintong Wu",
+    "Leilei Gan",
+    "Chenyi Zhuang",
+    "Jinjie Gu",
+    "Tao Lin"
+  ]
+}

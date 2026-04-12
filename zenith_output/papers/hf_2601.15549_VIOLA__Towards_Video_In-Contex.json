@@ -1,0 +1,28 @@
+{
+  "id": "2601.15549",
+  "title": "VIOLA: Towards Video In-Context Learning with Minimal Annotations",
+  "abstract": "Generalizing Multimodal Large Language Models (MLLMs) to novel video domains is essential for real-world deployment but remains challenging due to the scarcity of labeled data. While In-Context Learning (ICL) offers a training-free adaptation path, standard methods rely on large annotated pools, which are often impractical in specialized environments like industrial or surgical settings since they require the experts' annotations. To bridge this gap, we introduce VIOLA (Video In-cOntext Learning with minimal Annotation), a label-efficient framework that synergizes minimal expert supervision with abundant unlabeled data. First, to maximize the efficiency of a strict annotation budget, we propose density-uncertainty-weighted sampling. Unlike standard diversity or uncertainty strategies that risk selecting visual outliers, our method leverages density estimation to identify samples that are simultaneously diverse, representative, and informative. Second, to utilize the remaining unlabeled data without noise propagation, we construct a hybrid pool and introduce confidence-aware retrieval and confidence-aware prompting. These mechanisms explicitly model label reliability, retrieving demonstrations based on a composite score of similarity and confidence while enabling the MLLM to adaptively distinguish between verified ground truths and noisy pseudo-labels. Extensive experiments across nine diverse benchmarks using four MLLMs demonstrate that our framework significantly outperforms various baselines in low-resource settings, achieving robust adaptation with minimal annotation costs.",
+  "hf_url": "https://huggingface.co/papers/2601.15549",
+  "arxiv_url": "https://arxiv.org/abs/2601.15549",
+  "published_at": "2026-01-22T00:35:30.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "In-Context Learning",
+    "multimodal large language models",
+    "label-efficient framework",
+    "density-uncertainty-weighted sampling",
+    "confidence-aware retrieval",
+    "confidence-aware prompting",
+    "pseudo-labels",
+    "hybrid pool",
+    "video domains",
+    "low-resource settings"
+  ],
+  "authors": [
+    "Ryo Fujii",
+    "Hideo Saito",
+    "Ryo Hachiuma"
+  ]
+}

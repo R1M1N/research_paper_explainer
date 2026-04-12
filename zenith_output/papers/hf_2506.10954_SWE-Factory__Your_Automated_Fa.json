@@ -1,0 +1,36 @@
+{
+  "id": "2506.10954",
+  "title": "SWE-Factory: Your Automated Factory for Issue Resolution Training Data\n  and Evaluation Benchmarks",
+  "abstract": "Constructing large-scale datasets for the GitHub issue resolution task is\ncrucial for both training and evaluating the software engineering capabilities\nof Large Language Models (LLMs). However, the traditional process for creating\nsuch benchmarks is notoriously challenging and labor-intensive, particularly in\nthe stages of setting up evaluation environments, grading test outcomes, and\nvalidating task instances. In this paper, we propose SWE-Factory, an automated\npipeline designed to address these challenges. To tackle these issues, our\npipeline integrates three core automated components. First, we introduce\nSWE-Builder, a multi-agent system that automates evaluation environment\nconstruction, which employs four specialized agents that work in a\ncollaborative, iterative loop and leverages an environment memory pool to\nenhance efficiency. Second, we introduce a standardized, exit-code-based\ngrading method that eliminates the need for manually writing custom parsers.\nFinally, we automate the fail2pass validation process using these reliable exit\ncode signals. Experiments on 671 issues across four programming languages show\nthat our pipeline can effectively construct valid task instances; for example,\nwith GPT-4.1-mini, our SWE-Builder constructs 269 valid instances at 0.045 per\ninstance, while with Gemini-2.5-flash, it achieves comparable performance at\nthe lowest cost of 0.024 per instance. We also demonstrate that our\nexit-code-based grading achieves 100% accuracy compared to manual inspection,\nand our automated fail2pass validation reaches a precision of 0.92 and a recall\nof 1.00. We hope our automated pipeline will accelerate the collection of\nlarge-scale, high-quality GitHub issue resolution datasets for both training\nand evaluation. Our code and datasets are released at\nhttps://github.com/DeepSoftwareAnalytics/swe-factory.",
+  "hf_url": "https://huggingface.co/papers/2506.10954",
+  "arxiv_url": "https://arxiv.org/abs/2506.10954",
+  "published_at": "2025-06-12T17:54:17.000Z",
+  "upvotes": 52,
+  "github_url": "https://github.com/DeepSoftwareAnalytics/swe-factory",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "SWE-Factory",
+    "SWE-Builder",
+    "multi-agent system",
+    "environment memory pool",
+    "exit-code-based grading",
+    "automated fail2pass validation",
+    "GPT-4.1-mini",
+    "Gemini-2.5-flash",
+    "precision",
+    "recall"
+  ],
+  "authors": [
+    "Lianghong Guo",
+    "Yanlin Wang",
+    "Caihua Li",
+    "Pengyu Yang",
+    "Jiachi Chen",
+    "Wei Tao",
+    "Yingtian Zou",
+    "Duyu Tang",
+    "Zibin Zheng"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2506.07160",
+  "title": "GeometryZero: Improving Geometry Solving for LLM with Group Contrastive\n  Policy Optimization",
+  "abstract": "Recent advances in large language models (LLMs) have demonstrated remarkable\ncapabilities across diverse domains, particularly in mathematical reasoning,\namid which geometry problem solving remains a challenging area where auxiliary\nconstruction plays a enssential role. Existing approaches either achieve\nsuboptimal performance or rely on massive LLMs (e.g., GPT-4o), incurring\nmassive computational costs. We posit that reinforcement learning with\nverifiable reward (e.g., GRPO) offers a promising direction for training\nsmaller models that effectively combine auxiliary construction with robust\ngeometric reasoning. However, directly applying GRPO to geometric reasoning\npresents fundamental limitations due to its dependence on unconditional\nrewards, which leads to indiscriminate and counterproductive auxiliary\nconstructions. To address these challenges, we propose Group Contrastive Policy\nOptimization (GCPO), a novel reinforcement learning framework featuring two key\ninnovations: (1) Group Contrastive Masking, which adaptively provides positive\nor negative reward signals for auxiliary construction based on contextual\nutility, and a (2) length reward that promotes longer reasoning chains.\nBuilding on GCPO, we develop GeometryZero, a family of affordable-size\ngeometric reasoning models that judiciously determine when to employ auxiliary\nconstruction. Our extensive empirical evaluation across popular geometric\nbenchmarks (Geometry3K, MathVista) demonstrates that GeometryZero models\nconsistently outperform baselines (e.g. GRPO), achieving an average improvement\nof 4.29% across all benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2506.07160",
+  "arxiv_url": "https://arxiv.org/abs/2506.07160",
+  "published_at": "2025-06-08T14:18:15.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "mathematical reasoning",
+    "geometry problem solving",
+    "reinforcement learning",
+    "verifiable reward",
+    "GRPO",
+    "Group Contrastive Policy Optimization (GCPO)",
+    "Group Contrastive Masking",
+    "length reward",
+    "GeometryZero",
+    "Geometry3K",
+    "MathVista"
+  ],
+  "authors": [
+    "Yikun Wang",
+    "Yibin Wang",
+    "Dianyi Wang",
+    "Zimian Peng",
+    "Qipeng Guo",
+    "Dacheng Tao",
+    "Jiaqi Wang"
+  ]
+}

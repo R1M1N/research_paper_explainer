@@ -1,0 +1,43 @@
+{
+  "id": "2509.25131",
+  "title": "MGM-Omni: Scaling Omni LLMs to Personalized Long-Horizon Speech",
+  "abstract": "We present MGM-Omni, a unified Omni LLM for omni-modal understanding and\nexpressive, long-horizon speech generation. Unlike cascaded pipelines that\nisolate speech synthesis, MGM-Omni adopts a \"brain-mouth\" design with a\ndual-track, token-based architecture that cleanly decouples multimodal\nreasoning from real-time speech generation. This design enables efficient\ncross-modal interaction and low-latency, streaming speech generation. For\nunderstanding, a unified training strategy coupled with a dual audio encoder\ndesign enables long-form audio perception across diverse acoustic conditions.\nFor generation, a chunk-based parallel decoding scheme narrows the text speech\ntoken-rate gap, accelerating inference and supporting streaming zero-shot voice\ncloning with stable timbre over extended durations. Compared to concurrent\nwork, MGM-Omni achieves these capabilities with markedly data-efficient\ntraining. Extensive experiments demonstrate that MGM-Omni outperforms existing\nopen source models in preserving timbre identity across extended sequences,\nproducing natural and context-aware speech, and achieving superior long-form\naudio and omnimodal understanding. MGM-Omni establishes an efficient,\nend-to-end paradigm for omnimodal understanding and controllable, personalised\nlong-horizon speech generation.",
+  "hf_url": "https://huggingface.co/papers/2509.25131",
+  "arxiv_url": "https://arxiv.org/abs/2509.25131",
+  "published_at": "2025-09-29T17:48:28.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/dvlab-research/MGM-Omni",
+  "org": "CUHK-CSE",
+  "tags": [
+    "Omni LLM",
+    "brain-mouth design",
+    "dual-track architecture",
+    "token-based architecture",
+    "multimodal reasoning",
+    "real-time speech generation",
+    "unified training strategy",
+    "dual audio encoder",
+    "chunk-based parallel decoding",
+    "text-speech token-rate gap",
+    "streaming zero-shot voice cloning",
+    "timbre identity",
+    "natural speech",
+    "context-aware speech",
+    "long-form audio",
+    "omnimodal understanding",
+    "end-to-end paradigm",
+    "controllable speech generation"
+  ],
+  "authors": [
+    "Chengyao Wang",
+    "Zhisheng Zhong",
+    "Bohao Peng",
+    "Senqiao Yang",
+    "Yuqi Liu",
+    "Haokun Gui",
+    "Bin Xia",
+    "Jingyao Li",
+    "Bei Yu",
+    "Jiaya Jia"
+  ]
+}

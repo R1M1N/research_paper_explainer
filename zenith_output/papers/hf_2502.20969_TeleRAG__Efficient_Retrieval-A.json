@@ -1,0 +1,38 @@
+{
+  "id": "2502.20969",
+  "title": "TeleRAG: Efficient Retrieval-Augmented Generation Inference with\n  Lookahead Retrieval",
+  "abstract": "Retrieval-augmented generation (RAG) extends large language models (LLMs)\nwith external data sources to enhance factual correctness and domain coverage.\nModern RAG pipelines rely on large datastores, leading to system challenges in\nlatency-sensitive deployments, especially when limited GPU memory is available.\nTo address these challenges, we propose TeleRAG, an efficient inference system\nthat reduces RAG latency with minimal GPU memory requirements. The core\ninnovation of TeleRAG is lookahead retrieval, a prefetching mechanism that\nanticipates required data and transfers it from CPU to GPU in parallel with LLM\ngeneration. By leveraging the modularity of RAG pipelines, the inverted file\nindex (IVF) search algorithm and similarities between queries, TeleRAG\noptimally overlaps data movement and computation. Experimental results show\nthat TeleRAG reduces end-to-end RAG inference latency by up to 1.72x on average\ncompared to state-of-the-art systems, enabling faster, more memory-efficient\ndeployments of advanced RAG applications.",
+  "hf_url": "https://huggingface.co/papers/2502.20969",
+  "arxiv_url": "https://arxiv.org/abs/2502.20969",
+  "published_at": "2025-02-28T11:32:22.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Retrieval-augmented generation",
+    "large language models",
+    "external data sources",
+    "prefetching mechanism",
+    "lookahead retrieval",
+    "inverted file index",
+    "data movement",
+    "computation",
+    "LLM generation"
+  ],
+  "authors": [
+    "Chien-Yu Lin",
+    "Keisuke Kamahori",
+    "Yiyu Liu",
+    "Xiaoxiang Shi",
+    "Madhav Kashyap",
+    "Yile Gu",
+    "Rulin Shao",
+    "Zihao Ye",
+    "Kan Zhu",
+    "Stephanie Wang",
+    "Arvind Krishnamurthy",
+    "Rohan Kadekodi",
+    "Luis Ceze",
+    "Baris Kasikci"
+  ]
+}

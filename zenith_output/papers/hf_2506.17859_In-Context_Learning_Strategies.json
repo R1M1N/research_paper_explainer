@@ -1,0 +1,34 @@
+{
+  "id": "2506.17859",
+  "title": "In-Context Learning Strategies Emerge Rationally",
+  "abstract": "Recent work analyzing in-context learning (ICL) has identified a broad set of\nstrategies that describe model behavior in different experimental conditions.\nWe aim to unify these findings by asking why a model learns these disparate\nstrategies in the first place. Specifically, we start with the observation that\nwhen trained to learn a mixture of tasks, as is popular in the literature, the\nstrategies learned by a model for performing ICL can be captured by a family of\nBayesian predictors: a memorizing predictor, which assumes a discrete prior on\nthe set of seen tasks, and a generalizing predictor, where the prior matches\nthe underlying task distribution. Adopting the normative lens of rational\nanalysis, where a learner's behavior is explained as an optimal adaptation to\ndata given computational constraints, we develop a hierarchical Bayesian\nframework that almost perfectly predicts Transformer next-token predictions\nthroughout training -- without assuming access to its weights. Under this\nframework, pretraining is viewed as a process of updating the posterior\nprobability of different strategies, and inference-time behavior as a\nposterior-weighted average over these strategies' predictions. Our framework\ndraws on common assumptions about neural network learning dynamics, which make\nexplicit a tradeoff between loss and complexity among candidate strategies:\nbeyond how well it explains the data, a model's preference towards implementing\na strategy is dictated by its complexity. This helps explain well-known ICL\nphenomena, while offering novel predictions: e.g., we show a superlinear trend\nin the timescale for transitioning from generalization to memorization as task\ndiversity increases. Overall, our work advances an explanatory and predictive\naccount of ICL grounded in tradeoffs between strategy loss and complexity.",
+  "hf_url": "https://huggingface.co/papers/2506.17859",
+  "arxiv_url": "https://arxiv.org/abs/2506.17859",
+  "published_at": "2025-06-21T23:49:08.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Bayesian predictors",
+    "memorizing predictor",
+    "generalizing predictor",
+    "rational analysis",
+    "hierarchical Bayesian framework",
+    "next-token predictions",
+    "pretraining",
+    "posterior probability",
+    "inference-time behavior",
+    "posterior-weighted average",
+    "loss and complexity",
+    "strategy loss",
+    "strategy complexity"
+  ],
+  "authors": [
+    "Daniel Wurgaft",
+    "Ekdeep Singh Lubana",
+    "Core Francisco Park",
+    "Hidenori Tanaka",
+    "Gautam Reddy",
+    "Noah D. Goodman"
+  ]
+}

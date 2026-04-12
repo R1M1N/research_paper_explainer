@@ -1,0 +1,35 @@
+{
+  "id": "2510.01265",
+  "title": "RLP: Reinforcement as a Pretraining Objective",
+  "abstract": "The dominant paradigm for training large reasoning models starts with\npre-training using next-token prediction loss on vast amounts of data.\nReinforcement learning, while powerful in scaling reasoning, is introduced only\nas the very last phase of post-training, preceded by supervised fine-tuning.\nWhile dominant, is this an optimal way of training? In this paper, we present\nRLP, an information-driven reinforcement pretraining objective, that brings the\ncore spirit of reinforcement learning -- exploration -- to the last phase of\npretraining. The key idea is to treat chain-of-thought as an exploratory\naction, with rewards computed based on the information gain it provides for\npredicting future tokens. This training objective essentially encourages the\nmodel to think for itself before predicting what comes next, thus teaching an\nindependent thinking behavior earlier in the pretraining. More concretely, the\nreward signal measures the increase in log-likelihood of the next token when\nconditioning on both context and a sampled reasoning chain, compared to\nconditioning on context alone. This approach yields a verifier-free dense\nreward signal, allowing for efficient training for the full document stream\nduring pretraining. Specifically, RLP reframes reinforcement learning for\nreasoning as a pretraining objective on ordinary text, bridging the gap between\nnext-token prediction and the emergence of useful chain-of-thought reasoning.\nPretraining with RLP on Qwen3-1.7B-Base lifts the overall average across an\neight-benchmark math-and-science suite by 19%. With identical post-training,\nthe gains compound, with the largest improvements on reasoning-heavy tasks such\nas AIME25 and MMLU-Pro. Applying RLP to the hybrid Nemotron-Nano-12B-v2\nincreases the overall average from 42.81% to 61.32% and raises the average on\nscientific reasoning by 23%, demonstrating scalability across architectures and\nmodel sizes.",
+  "hf_url": "https://huggingface.co/papers/2510.01265",
+  "arxiv_url": "https://arxiv.org/abs/2510.01265",
+  "published_at": "2025-09-26T17:53:54.000Z",
+  "upvotes": 44,
+  "github_url": "https://github.com/NVlabs/RLP",
+  "org": "nvidia",
+  "tags": [
+    "reinforcement learning",
+    "pre-training",
+    "next-token prediction",
+    "chain-of-thought",
+    "information gain",
+    "log-likelihood",
+    "dense reward signal",
+    "Qwen3-1.7B-Base",
+    "AIME25",
+    "MMLU-Pro",
+    "Nemotron-Nano-12B-v2",
+    "scientific reasoning"
+  ],
+  "authors": [
+    "Ali Hatamizadeh",
+    "Syeda Nahida Akter",
+    "Shrimai Prabhumoye",
+    "Jan Kautz",
+    "Mostofa Patwary",
+    "Mohammad Shoeybi",
+    "Bryan Catanzaro",
+    "Yejin Choi"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2503.09516",
+  "title": "Search-R1: Training LLMs to Reason and Leverage Search Engines with\n  Reinforcement Learning",
+  "abstract": "Efficiently acquiring external knowledge and up-to-date information is\nessential for effective reasoning and text generation in large language models\n(LLMs). Retrieval augmentation and tool-use training approaches where a search\nengine is treated as a tool lack complex multi-turn retrieval flexibility or\nrequire large-scale supervised data. Prompting advanced LLMs with reasoning\ncapabilities during inference to use search engines is not optimal, since the\nLLM does not learn how to optimally interact with the search engine. This paper\nintroduces Search-R1, an extension of the DeepSeek-R1 model where the LLM\nlearns -- solely through reinforcement learning (RL) -- to autonomously\ngenerate (multiple) search queries during step-by-step reasoning with real-time\nretrieval. Search-R1 optimizes LLM rollouts with multi-turn search\ninteractions, leveraging retrieved token masking for stable RL training and a\nsimple outcome-based reward function. Experiments on seven question-answering\ndatasets show that Search-R1 improves performance by 26% (Qwen2.5-7B), 21%\n(Qwen2.5-3B), and 10% (LLaMA3.2-3B) over SOTA baselines. This paper further\nprovides empirical insights into RL optimization methods, LLM choices, and\nresponse length dynamics in retrieval-augmented reasoning. The code and model\ncheckpoints are available at https://github.com/PeterGriffinJin/Search-R1.",
+  "hf_url": "https://huggingface.co/papers/2503.09516",
+  "arxiv_url": "https://arxiv.org/abs/2503.09516",
+  "published_at": "2025-03-12T16:26:39.000Z",
+  "upvotes": 38,
+  "github_url": "https://github.com/PeterGriffinJin/Search-R1",
+  "org": null,
+  "tags": [
+    "retrieval augmentation",
+    "reinforcement learning",
+    "search queries",
+    "step-by-step reasoning",
+    "real-time retrieval",
+    "outcome-based reward function",
+    "multi-turn search interactions",
+    "token masking"
+  ],
+  "authors": [
+    "Bowen Jin",
+    "Hansi Zeng",
+    "Zhenrui Yue",
+    "Dong Wang",
+    "Hamed Zamani",
+    "Jiawei Han"
+  ]
+}

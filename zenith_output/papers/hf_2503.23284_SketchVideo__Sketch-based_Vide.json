@@ -1,0 +1,31 @@
+{
+  "id": "2503.23284",
+  "title": "SketchVideo: Sketch-based Video Generation and Editing",
+  "abstract": "Video generation and editing conditioned on text prompts or images have\nundergone significant advancements. However, challenges remain in accurately\ncontrolling global layout and geometry details solely by texts, and supporting\nmotion control and local modification through images. In this paper, we aim to\nachieve sketch-based spatial and motion control for video generation and\nsupport fine-grained editing of real or synthetic videos. Based on the DiT\nvideo generation model, we propose a memory-efficient control structure with\nsketch control blocks that predict residual features of skipped DiT blocks.\nSketches are drawn on one or two keyframes (at arbitrary time points) for easy\ninteraction. To propagate such temporally sparse sketch conditions across all\nframes, we propose an inter-frame attention mechanism to analyze the\nrelationship between the keyframes and each video frame. For sketch-based video\nediting, we design an additional video insertion module that maintains\nconsistency between the newly edited content and the original video's spatial\nfeature and dynamic motion. During inference, we use latent fusion for the\naccurate preservation of unedited regions. Extensive experiments demonstrate\nthat our SketchVideo achieves superior performance in controllable video\ngeneration and editing.",
+  "hf_url": "https://huggingface.co/papers/2503.23284",
+  "arxiv_url": "https://arxiv.org/abs/2503.23284",
+  "published_at": "2025-03-30T02:44:09.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/IGLICT/SketchVideo",
+  "org": null,
+  "tags": [
+    "DiT",
+    "memory-efficient control structure",
+    "sketch control blocks",
+    "keyframes",
+    "inter-frame attention",
+    "video insertion module",
+    "latent fusion",
+    "controllable video generation",
+    "video editing"
+  ],
+  "authors": [
+    "Feng-Lin Liu",
+    "Hongbo Fu",
+    "Xintao Wang",
+    "Weicai Ye",
+    "Pengfei Wan",
+    "Di Zhang",
+    "Lin Gao"
+  ]
+}

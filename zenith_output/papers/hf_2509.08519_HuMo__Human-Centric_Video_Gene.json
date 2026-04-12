@@ -1,0 +1,37 @@
+{
+  "id": "2509.08519",
+  "title": "HuMo: Human-Centric Video Generation via Collaborative Multi-Modal\n  Conditioning",
+  "abstract": "Human-Centric Video Generation (HCVG) methods seek to synthesize human videos\nfrom multimodal inputs, including text, image, and audio. Existing methods\nstruggle to effectively coordinate these heterogeneous modalities due to two\nchallenges: the scarcity of training data with paired triplet conditions and\nthe difficulty of collaborating the sub-tasks of subject preservation and\naudio-visual sync with multimodal inputs. In this work, we present HuMo, a\nunified HCVG framework for collaborative multimodal control. For the first\nchallenge, we construct a high-quality dataset with diverse and paired text,\nreference images, and audio. For the second challenge, we propose a two-stage\nprogressive multimodal training paradigm with task-specific strategies. For the\nsubject preservation task, to maintain the prompt following and visual\ngeneration abilities of the foundation model, we adopt the minimal-invasive\nimage injection strategy. For the audio-visual sync task, besides the commonly\nadopted audio cross-attention layer, we propose a focus-by-predicting strategy\nthat implicitly guides the model to associate audio with facial regions. For\njoint learning of controllabilities across multimodal inputs, building on\npreviously acquired capabilities, we progressively incorporate the audio-visual\nsync task. During inference, for flexible and fine-grained multimodal control,\nwe design a time-adaptive Classifier-Free Guidance strategy that dynamically\nadjusts guidance weights across denoising steps. Extensive experimental results\ndemonstrate that HuMo surpasses specialized state-of-the-art methods in\nsub-tasks, establishing a unified framework for collaborative\nmultimodal-conditioned HCVG. Project Page:\nhttps://phantom-video.github.io/HuMo.",
+  "hf_url": "https://huggingface.co/papers/2509.08519",
+  "arxiv_url": "https://arxiv.org/abs/2509.08519",
+  "published_at": "2025-09-10T11:54:29.000Z",
+  "upvotes": 128,
+  "github_url": "https://github.com/Phantom-video/HuMo",
+  "org": null,
+  "tags": [
+    "human-centric video generation",
+    "multimodal inputs",
+    "text",
+    "image",
+    "audio",
+    "high-quality dataset",
+    "two-stage progressive multimodal training",
+    "minimal-invasive image injection",
+    "audio cross-attention layer",
+    "focus-by-predicting strategy",
+    "time-adaptive Classifier-Free Guidance",
+    "denoising steps"
+  ],
+  "authors": [
+    "Liyang Chen",
+    "Tianxiang Ma",
+    "Jiawei Liu",
+    "Bingchuan Li",
+    "Zhuowei Chen",
+    "Lijie Liu",
+    "Xu He",
+    "Gen Li",
+    "Qian He",
+    "Zhiyong Wu"
+  ]
+}

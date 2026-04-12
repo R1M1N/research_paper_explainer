@@ -1,0 +1,26 @@
+{
+  "id": "2510.15015",
+  "title": "DeLeaker: Dynamic Inference-Time Reweighting For Semantic Leakage\n  Mitigation in Text-to-Image Models",
+  "abstract": "Text-to-Image (T2I) models have advanced rapidly, yet they remain vulnerable\nto semantic leakage, the unintended transfer of semantically related features\nbetween distinct entities. Existing mitigation strategies are often\noptimization-based or dependent on external inputs. We introduce DeLeaker, a\nlightweight, optimization-free inference-time approach that mitigates leakage\nby directly intervening on the model's attention maps. Throughout the diffusion\nprocess, DeLeaker dynamically reweights attention maps to suppress excessive\ncross-entity interactions while strengthening the identity of each entity. To\nsupport systematic evaluation, we introduce SLIM (Semantic Leakage in IMages),\nthe first dataset dedicated to semantic leakage, comprising 1,130\nhuman-verified samples spanning diverse scenarios, together with a novel\nautomatic evaluation framework. Experiments demonstrate that DeLeaker\nconsistently outperforms all baselines, even when they are provided with\nexternal information, achieving effective leakage mitigation without\ncompromising fidelity or quality. These results underscore the value of\nattention control and pave the way for more semantically precise T2I models.",
+  "hf_url": "https://huggingface.co/papers/2510.15015",
+  "arxiv_url": "https://arxiv.org/abs/2510.15015",
+  "published_at": "2025-10-16T17:39:21.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "text-to-image models",
+    "semantic leakage",
+    "attention maps",
+    "diffusion process",
+    "SLIM",
+    "automatic evaluation framework"
+  ],
+  "authors": [
+    "Mor Ventura",
+    "Michael Toker",
+    "Or Patashnik",
+    "Yonatan Belinkov",
+    "Roi Reichart"
+  ]
+}

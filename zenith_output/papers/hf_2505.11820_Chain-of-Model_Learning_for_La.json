@@ -1,0 +1,43 @@
+{
+  "id": "2505.11820",
+  "title": "Chain-of-Model Learning for Language Model",
+  "abstract": "In this paper, we propose a novel learning paradigm, termed Chain-of-Model\n(CoM), which incorporates the causal relationship into the hidden states of\neach layer as a chain style, thereby introducing great scaling efficiency in\nmodel training and inference flexibility in deployment. We introduce the\nconcept of Chain-of-Representation (CoR), which formulates the hidden states at\neach layer as a combination of multiple sub-representations (i.e., chains) at\nthe hidden dimension level. In each layer, each chain from the output\nrepresentations can only view all of its preceding chains in the input\nrepresentations. Consequently, the model built upon CoM framework can\nprogressively scale up the model size by increasing the chains based on the\nprevious models (i.e., chains), and offer multiple sub-models at varying sizes\nfor elastic inference by using different chain numbers. Based on this\nprinciple, we devise Chain-of-Language-Model (CoLM), which incorporates the\nidea of CoM into each layer of Transformer architecture. Based on CoLM, we\nfurther introduce CoLM-Air by introducing a KV sharing mechanism, that computes\nall keys and values within the first chain and then shares across all chains.\nThis design demonstrates additional extensibility, such as enabling seamless LM\nswitching, prefilling acceleration and so on. Experimental results demonstrate\nour CoLM family can achieve comparable performance to the standard Transformer,\nwhile simultaneously enabling greater flexiblity, such as progressive scaling\nto improve training efficiency and offer multiple varying model sizes for\nelastic inference, paving a a new way toward building language models. Our code\nwill be released in the future at: https://github.com/microsoft/CoLM.",
+  "hf_url": "https://huggingface.co/papers/2505.11820",
+  "arxiv_url": "https://arxiv.org/abs/2505.11820",
+  "published_at": "2025-05-17T04:06:12.000Z",
+  "upvotes": 121,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Chain-of-Model (CoM)",
+    "Chain-of-Representation (CoR)",
+    "sub-representations",
+    "input representations",
+    "output representations",
+    "Chain-of-Language-Model (CoLM)",
+    "KV sharing mechanism",
+    "prefilling acceleration",
+    "Transformer architecture",
+    "elastic inference",
+    "progressive scaling"
+  ],
+  "authors": [
+    "Kaitao Song",
+    "Xiaohua Wang",
+    "Xu Tan",
+    "Huiqiang Jiang",
+    "Chengruidong Zhang",
+    "Yongliang Shen",
+    "Cen LU",
+    "Zihao Li",
+    "Zifan Song",
+    "Caihua Shan",
+    "Yansen Wang",
+    "Kan Ren",
+    "Xiaoqing Zheng",
+    "Tao Qin",
+    "Yuqing Yang",
+    "Dongsheng Li",
+    "Lili Qiu"
+  ]
+}

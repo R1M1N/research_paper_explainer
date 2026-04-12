@@ -1,0 +1,26 @@
+{
+  "id": "2601.09001",
+  "title": "Entropy Sentinel: Continuous LLM Accuracy Monitoring from Decoding Entropy Traces in STEM",
+  "abstract": "Deploying LLMs raises two coupled challenges: (1) monitoring - estimating where a model underperforms as traffic and domains drift - and (2) improvement - prioritizing data acquisition to close the largest performance gaps. We test whether an inference-time signal can estimate slice-level accuracy under domain shift. For each response, we compute an output-entropy profile from final-layer next-token probabilities (from top-k logprobs) and summarize it with eleven statistics. A lightweight classifier predicts instance correctness, and averaging predicted probabilities yields a domain-level accuracy estimate. We evaluate on ten STEM reasoning benchmarks with exhaustive train/test compositions (k in {1,2,3,4}; all \"10 choose k\" combinations), across nine LLMs from six families (3B-20B). Estimates often track held-out benchmark accuracy, and several models show near-monotonic ordering of domains. Output-entropy profiles are thus an accessible signal for scalable monitoring and for targeting data acquisition.",
+  "hf_url": "https://huggingface.co/papers/2601.09001",
+  "arxiv_url": "https://arxiv.org/abs/2601.09001",
+  "published_at": "2026-01-13T21:54:38.000Z",
+  "upvotes": 17,
+  "github_url": null,
+  "org": "UdeSA",
+  "tags": [
+    "output-entropy profile",
+    "next-token probabilities",
+    "final-layer",
+    "top-k logprobs",
+    "instance correctness",
+    "domain-level accuracy estimate",
+    "STEM reasoning benchmarks",
+    "domain shift",
+    "data acquisition"
+  ],
+  "authors": [
+    "Pedro Memoli Buffa",
+    "Luciano Del Corro"
+  ]
+}

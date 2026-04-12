@@ -1,0 +1,37 @@
+{
+  "id": "2505.18116",
+  "title": "Bridging Supervised Learning and Reinforcement Learning in Math\n  Reasoning",
+  "abstract": "Reinforcement Learning (RL) has played a central role in the recent surge of\nLLMs' math abilities by enabling self-improvement through binary verifier\nsignals. In contrast, Supervised Learning (SL) is rarely considered for such\nverification-driven training, largely due to its heavy reliance on reference\nanswers and inability to reflect on mistakes. In this work, we challenge the\nprevailing notion that self-improvement is exclusive to RL and propose\nNegative-aware Fine-Tuning (NFT) -- a supervised approach that enables LLMs to\nreflect on their failures and improve autonomously with no external teachers.\nIn online training, instead of throwing away self-generated negative answers,\nNFT constructs an implicit negative policy to model them. This implicit policy\nis parameterized with the same positive LLM we target to optimize on positive\ndata, enabling direct policy optimization on all LLMs' generations. We conduct\nexperiments on 7B and 32B models in math reasoning tasks. Results consistently\nshow that through the additional leverage of negative feedback, NFT\nsignificantly improves over SL baselines like Rejection sampling Fine-Tuning,\nmatching or even surpassing leading RL algorithms like GRPO and DAPO.\nFurthermore, we demonstrate that NFT and GRPO are actually equivalent in\nstrict-on-policy training, even though they originate from entirely different\ntheoretical foundations. Our experiments and theoretical findings bridge the\ngap between SL and RL methods in binary-feedback learning systems.",
+  "hf_url": "https://huggingface.co/papers/2505.18116",
+  "arxiv_url": "https://arxiv.org/abs/2505.18116",
+  "published_at": "2025-05-23T17:17:40.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement Learning (RL)",
+    "Supervised Learning (SL)",
+    "Negative-aware Fine-Tuning (NFT)",
+    "binary verifier signals",
+    "negative answers",
+    "implicit negative policy",
+    "policy optimization",
+    "math reasoning tasks",
+    "Rejection sampling Fine-Tuning",
+    "GRPO",
+    "DAPO",
+    "strict-on-policy training"
+  ],
+  "authors": [
+    "Huayu Chen",
+    "Kaiwen Zheng",
+    "Qinsheng Zhang",
+    "Ganqu Cui",
+    "Yin Cui",
+    "Haotian Ye",
+    "Tsung-Yi Lin",
+    "Ming-Yu Liu",
+    "Jun Zhu",
+    "Haoxiang Wang"
+  ]
+}

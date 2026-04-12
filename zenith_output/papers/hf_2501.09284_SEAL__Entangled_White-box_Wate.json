@@ -1,0 +1,33 @@
+{
+  "id": "2501.09284",
+  "title": "SEAL: Entangled White-box Watermarks on Low-Rank Adaptation",
+  "abstract": "Recently, LoRA and its variants have become the de facto strategy for\ntraining and sharing task-specific versions of large pretrained models, thanks\nto their efficiency and simplicity. However, the issue of copyright protection\nfor LoRA weights, especially through watermark-based techniques, remains\nunderexplored. To address this gap, we propose SEAL (SEcure wAtermarking on\nLoRA weights), the universal whitebox watermarking for LoRA. SEAL embeds a\nsecret, non-trainable matrix between trainable LoRA weights, serving as a\npassport to claim ownership. SEAL then entangles the passport with the LoRA\nweights through training, without extra loss for entanglement, and distributes\nthe finetuned weights after hiding the passport. When applying SEAL, we\nobserved no performance degradation across commonsense reasoning,\ntextual/visual instruction tuning, and text-to-image synthesis tasks. We\ndemonstrate that SEAL is robust against a variety of known attacks: removal,\nobfuscation, and ambiguity attacks.",
+  "hf_url": "https://huggingface.co/papers/2501.09284",
+  "arxiv_url": "https://arxiv.org/abs/2501.09284",
+  "published_at": "2025-01-16T04:17:56.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LoRA",
+    "SEAL",
+    "whitebox watermarking",
+    "non-trainable matrix",
+    "entanglement",
+    "commonsense reasoning",
+    "textual/visual instruction tuning",
+    "text-to-image synthesis",
+    "removal attacks",
+    "obfuscation attacks",
+    "ambiguity attacks"
+  ],
+  "authors": [
+    "Giyeong Oh",
+    "Saejin Kim",
+    "Woohyun Cho",
+    "Sangkyu Lee",
+    "Jiwan Chung",
+    "Dokyung Song",
+    "Youngjae Yu"
+  ]
+}

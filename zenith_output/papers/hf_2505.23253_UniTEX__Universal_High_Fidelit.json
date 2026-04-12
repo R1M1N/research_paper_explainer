@@ -1,0 +1,27 @@
+{
+  "id": "2505.23253",
+  "title": "UniTEX: Universal High Fidelity Generative Texturing for 3D Shapes",
+  "abstract": "We present UniTEX, a novel two-stage 3D texture generation framework to\ncreate high-quality, consistent textures for 3D assets. Existing approaches\npredominantly rely on UV-based inpainting to refine textures after reprojecting\nthe generated multi-view images onto the 3D shapes, which introduces challenges\nrelated to topological ambiguity. To address this, we propose to bypass the\nlimitations of UV mapping by operating directly in a unified 3D functional\nspace. Specifically, we first propose that lifts texture generation into 3D\nspace via Texture Functions (TFs)--a continuous, volumetric representation that\nmaps any 3D point to a texture value based solely on surface proximity,\nindependent of mesh topology. Then, we propose to predict these TFs directly\nfrom images and geometry inputs using a transformer-based Large Texturing Model\n(LTM). To further enhance texture quality and leverage powerful 2D priors, we\ndevelop an advanced LoRA-based strategy for efficiently adapting large-scale\nDiffusion Transformers (DiTs) for high-quality multi-view texture synthesis as\nour first stage. Extensive experiments demonstrate that UniTEX achieves\nsuperior visual quality and texture integrity compared to existing approaches,\noffering a generalizable and scalable solution for automated 3D texture\ngeneration. Code will available in: https://github.com/YixunLiang/UniTEX.",
+  "hf_url": "https://huggingface.co/papers/2505.23253",
+  "arxiv_url": "https://arxiv.org/abs/2505.23253",
+  "published_at": "2025-05-29T08:58:41.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/YixunLiang/UniTEX",
+  "org": null,
+  "tags": [
+    "Texture Functions",
+    "transformer-based Large Texturing Model",
+    "LoRA",
+    "Diffusion Transformers"
+  ],
+  "authors": [
+    "Yixun Liang",
+    "Kunming Luo",
+    "Xiao Chen",
+    "Rui Chen",
+    "Hongyu Yan",
+    "Weiyu Li",
+    "Jiarui Liu",
+    "Ping Tan"
+  ]
+}

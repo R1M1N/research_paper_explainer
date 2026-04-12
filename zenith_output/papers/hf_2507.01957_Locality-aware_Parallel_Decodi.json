@@ -1,0 +1,31 @@
+{
+  "id": "2507.01957",
+  "title": "Locality-aware Parallel Decoding for Efficient Autoregressive Image\n  Generation",
+  "abstract": "We present Locality-aware Parallel Decoding (LPD) to accelerate\nautoregressive image generation. Traditional autoregressive image generation\nrelies on next-patch prediction, a memory-bound process that leads to high\nlatency. Existing works have tried to parallelize next-patch prediction by\nshifting to multi-patch prediction to accelerate the process, but only achieved\nlimited parallelization. To achieve high parallelization while maintaining\ngeneration quality, we introduce two key techniques: (1) Flexible Parallelized\nAutoregressive Modeling, a novel architecture that enables arbitrary generation\nordering and degrees of parallelization. It uses learnable position query\ntokens to guide generation at target positions while ensuring mutual visibility\namong concurrently generated tokens for consistent parallel decoding. (2)\nLocality-aware Generation Ordering, a novel schedule that forms groups to\nminimize intra-group dependencies and maximize contextual support, enhancing\ngeneration quality. With these designs, we reduce the generation steps from 256\nto 20 (256times256 res.) and 1024 to 48 (512times512 res.) without\ncompromising quality on the ImageNet class-conditional generation, and\nachieving at least 3.4times lower latency than previous parallelized\nautoregressive models.",
+  "hf_url": "https://huggingface.co/papers/2507.01957",
+  "arxiv_url": "https://arxiv.org/abs/2507.01957",
+  "published_at": "2025-07-02T17:59:23.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/mit-han-lab/lpd",
+  "org": null,
+  "tags": [
+    "Locality-aware Parallel Decoding",
+    "Flexible Parallelized Autoregressive Modeling",
+    "learnable position query tokens",
+    "Locality-aware Generation Ordering",
+    "autoregressive image generation",
+    "next-patch prediction",
+    "multi-patch prediction",
+    "generation quality",
+    "ImageNet class-conditional generation"
+  ],
+  "authors": [
+    "Zhuoyang Zhang",
+    "Luke J. Huang",
+    "Chengyue Wu",
+    "Shang Yang",
+    "Kelly Peng",
+    "Yao Lu",
+    "Song Han"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2510.15050",
+  "title": "Directional Reasoning Injection for Fine-Tuning MLLMs",
+  "abstract": "Multimodal large language models (MLLMs) are rapidly advancing, yet their\nreasoning ability often lags behind that of strong text-only counterparts.\nExisting methods to bridge this gap rely on supervised fine-tuning over\nlarge-scale multimodal reasoning data or reinforcement learning, both of which\nare resource-intensive. A promising alternative is model merging, which\ninterpolates parameters between reasoning-enhanced LLMs and multimodal\nvariants. However, our analysis shows that naive merging is not always a \"free\nlunch\": its effectiveness varies drastically across model families, with some\n(e.g., LLaVA, Idefics) benefiting while others (e.g., Qwen) suffer performance\ndegradation. To address this, we propose Directional Reasoning Injection for\nFine-Tuning (DRIFT) MLLMs, a lightweight method that transfers reasoning\nknowledge in the gradient space, without destabilizing multimodal alignment.\nDRIFT precomputes a reasoning prior as the parameter-space difference between\nreasoning and multimodal variants, then uses it to bias gradients during\nmultimodal fine-tuning. This approach preserves the simplicity of standard\nsupervised fine-tuning pipelines while enabling efficient reasoning transfer.\nExtensive experiments on multimodal reasoning benchmarks, including MathVista\nand MathVerse, demonstrate that DRIFT consistently improves reasoning\nperformance over naive merging and supervised fine-tuning, while matching or\nsurpassing training-heavy methods at a fraction of the cost.",
+  "hf_url": "https://huggingface.co/papers/2510.15050",
+  "arxiv_url": "https://arxiv.org/abs/2510.15050",
+  "published_at": "2025-10-16T18:06:46.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/WikiChao/DRIFT",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "reasoning ability",
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "model merging",
+    "parameter-space",
+    "reasoning-enhanced LLMs",
+    "multimodal variants",
+    "directional reasoning injection",
+    "gradient space",
+    "reasoning prior",
+    "multimodal alignment",
+    "MathVista",
+    "MathVerse"
+  ],
+  "authors": [
+    "Chao Huang",
+    "Zeliang Zhang",
+    "Jiang Liu",
+    "Ximeng Sun",
+    "Jialian Wu",
+    "Xiaodong Yu",
+    "Ze Wang",
+    "Chenliang Xu",
+    "Emad Barsoum",
+    "Zicheng Liu"
+  ]
+}

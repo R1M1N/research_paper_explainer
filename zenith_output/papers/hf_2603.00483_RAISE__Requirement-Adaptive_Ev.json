@@ -1,0 +1,28 @@
+{
+  "id": "2603.00483",
+  "title": "RAISE: Requirement-Adaptive Evolutionary Refinement for Training-Free Text-to-Image Alignment",
+  "abstract": "Recent text-to-image (T2I) diffusion models achieve remarkable realism, yet faithful prompt-image alignment remains challenging, particularly for complex prompts with multiple objects, relations, and fine-grained attributes. Existing training-free inference-time scaling methods rely on fixed iteration budgets that cannot adapt to prompt difficulty, while reflection-tuned models require carefully curated reflection datasets and extensive joint fine-tuning of diffusion and vision-language models, often overfitting to reflection paths data and lacking transferability across models. We introduce RAISE (Requirement-Adaptive Self-Improving Evolution), a training-free, requirement-driven evolutionary framework for adaptive T2I generation. RAISE formulates image generation as a requirement-driven adaptive scaling process, evolving a population of candidates at inference time through a diverse set of refinement actions-including prompt rewriting, noise resampling, and instructional editing. Each generation is verified against a structured checklist of requirements, enabling the system to dynamically identify unsatisfied items and allocate further computation only where needed. This achieves adaptive test-time scaling that aligns computational effort with semantic query complexity. On GenEval and DrawBench, RAISE attains state-of-the-art alignment (0.94 overall GenEval) while incurring fewer generated samples (reduced by 30-40%) and VLM calls (reduced by 80%) than prior scaling and reflection-tuned baselines, demonstrating efficient, generalizable, and model-agnostic multi-round self-improvement. Code is available at https://github.com/LiyaoJiang1998/RAISE.",
+  "hf_url": "https://huggingface.co/papers/2603.00483",
+  "arxiv_url": "https://arxiv.org/abs/2603.00483",
+  "published_at": "2026-02-28T05:53:01.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/LiyaoJiang1998/RAISE",
+  "org": "UAlberta",
+  "tags": [
+    "text-to-image diffusion models",
+    "inference-time scaling",
+    "prompt rewriting",
+    "noise resampling",
+    "instructional editing",
+    "requirement-driven adaptive scaling",
+    "evolutionary framework",
+    "test-time scaling",
+    "multi-round self-improvement"
+  ],
+  "authors": [
+    "Liyao Jiang",
+    "Ruichen Chen",
+    "Chao Gao",
+    "Di Niu"
+  ]
+}

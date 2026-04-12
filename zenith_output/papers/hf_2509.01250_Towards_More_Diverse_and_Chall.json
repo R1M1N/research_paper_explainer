@@ -1,0 +1,28 @@
+{
+  "id": "2509.01250",
+  "title": "Towards More Diverse and Challenging Pre-training for Point Cloud\n  Learning: Self-Supervised Cross Reconstruction with Decoupled Views",
+  "abstract": "Point cloud learning, especially in a self-supervised way without manual\nlabels, has gained growing attention in both vision and learning communities\ndue to its potential utility in a wide range of applications. Most existing\ngenerative approaches for point cloud self-supervised learning focus on\nrecovering masked points from visible ones within a single view. Recognizing\nthat a two-view pre-training paradigm inherently introduces greater diversity\nand variance, it may thus enable more challenging and informative pre-training.\nInspired by this, we explore the potential of two-view learning in this domain.\nIn this paper, we propose Point-PQAE, a cross-reconstruction generative\nparadigm that first generates two decoupled point clouds/views and then\nreconstructs one from the other. To achieve this goal, we develop a crop\nmechanism for point cloud view generation for the first time and further\npropose a novel positional encoding to represent the 3D relative position\nbetween the two decoupled views. The cross-reconstruction significantly\nincreases the difficulty of pre-training compared to self-reconstruction, which\nenables our method to surpass previous single-modal self-reconstruction methods\nin 3D self-supervised learning. Specifically, it outperforms the\nself-reconstruction baseline (Point-MAE) by 6.5%, 7.0%, and 6.7% in three\nvariants of ScanObjectNN with the Mlp-Linear evaluation protocol. The code is\navailable at https://github.com/aHapBean/Point-PQAE.",
+  "hf_url": "https://huggingface.co/papers/2509.01250",
+  "arxiv_url": "https://arxiv.org/abs/2509.01250",
+  "published_at": "2025-09-01T08:42:17.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/aHapBean/Point-PQAE",
+  "org": null,
+  "tags": [
+    "point cloud learning",
+    "self-supervised learning",
+    "generative approaches",
+    "two-view pre-training",
+    "cross-reconstruction",
+    "crop mechanism",
+    "positional encoding",
+    "3D relative position",
+    "ScanObjectNN",
+    "Mlp-Linear evaluation protocol"
+  ],
+  "authors": [
+    "Xiangdong Zhang",
+    "Shaofeng Zhang",
+    "Junchi Yan"
+  ]
+}

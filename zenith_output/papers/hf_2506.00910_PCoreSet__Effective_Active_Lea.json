@@ -1,0 +1,33 @@
+{
+  "id": "2506.00910",
+  "title": "PCoreSet: Effective Active Learning through Knowledge Distillation from\n  Vision-Language Models",
+  "abstract": "Knowledge distillation (KD) is a widely used framework for training compact,\ntask-specific models by leveraging the knowledge of teacher models. However,\nits application to active learning (AL), which aims to minimize annotation\ncosts through iterative sample selection, remains underexplored. This gap stems\nfrom the fact that KD typically assumes access to sufficient labeled data,\nwhereas AL operates in data-scarce scenarios where task-specific teacher models\nare often unavailable. In this paper, we introduce ActiveKD, a framework that\nintegrates AL with KD by leveraging the zero- and few-shot capabilities of\nlarge vision-language models (VLMs). A key aspect of ActiveKD is the structured\nprediction bias of VLMs -- i.e., their predictions form clusters in the\nprobability space. We regard this structure as an inductive bias of the teacher\nmodel, capturing generalizable output patterns beneficial to student learning.\nTo exploit this bias, we propose Probabilistic CoreSet (PCoreSet), a selection\nstrategy that maximizes coverage in the probability space rather than the\nfeature space. PCoreSet strategically selects categorically diverse unlabeled\nsamples, facilitating more efficient transfer of teacher knowledge under\nlimited annotation budgets. Evaluations on 11 datasets show that PCoreSet\nconsistently outperforms existing selection methods within the ActiveKD\nframework, advancing research at the intersection of AL and KD.",
+  "hf_url": "https://huggingface.co/papers/2506.00910",
+  "arxiv_url": "https://arxiv.org/abs/2506.00910",
+  "published_at": "2025-06-01T08:54:37.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/erjui/PCoreSet",
+  "org": null,
+  "tags": [
+    "knowledge distillation",
+    "active learning",
+    "task-specific models",
+    "teacher models",
+    "zero-shot",
+    "few-shot",
+    "large vision-language models",
+    "structured prediction bias",
+    "inductive bias",
+    "Probabilistic CoreSet",
+    "PCoreSet",
+    "probability space",
+    "categorically diverse samples"
+  ],
+  "authors": [
+    "Seongjae Kang",
+    "Dong Bok Lee",
+    "Hyungjoon Jang",
+    "Dongseop Kim",
+    "Sung Ju Hwang"
+  ]
+}

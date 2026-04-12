@@ -1,0 +1,35 @@
+{
+  "id": "2509.25771",
+  "title": "Free Lunch Alignment of Text-to-Image Diffusion Models without\n  Preference Image Pairs",
+  "abstract": "Recent advances in diffusion-based text-to-image (T2I) models have led to\nremarkable success in generating high-quality images from textual prompts.\nHowever, ensuring accurate alignment between the text and the generated image\nremains a significant challenge for state-of-the-art diffusion models. To\naddress this, existing studies employ reinforcement learning with human\nfeedback (RLHF) to align T2I outputs with human preferences. These methods,\nhowever, either rely directly on paired image preference data or require a\nlearned reward function, both of which depend heavily on costly, high-quality\nhuman annotations and thus face scalability limitations. In this work, we\nintroduce Text Preference Optimization (TPO), a framework that enables\n\"free-lunch\" alignment of T2I models, achieving alignment without the need for\npaired image preference data. TPO works by training the model to prefer matched\nprompts over mismatched prompts, which are constructed by perturbing original\ncaptions using a large language model. Our framework is general and compatible\nwith existing preference-based algorithms. We extend both DPO and KTO to our\nsetting, resulting in TDPO and TKTO. Quantitative and qualitative evaluations\nacross multiple benchmarks show that our methods consistently outperform their\noriginal counterparts, delivering better human preference scores and improved\ntext-to-image alignment. Our Open-source code is available at\nhttps://github.com/DSL-Lab/T2I-Free-Lunch-Alignment.",
+  "hf_url": "https://huggingface.co/papers/2509.25771",
+  "arxiv_url": "https://arxiv.org/abs/2509.25771",
+  "published_at": "2025-09-30T04:32:34.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/DSL-Lab/T2I-Free-Lunch-Alignment",
+  "org": "UBC-V",
+  "tags": [
+    "diffusion-based text-to-image",
+    "T2I models",
+    "reinforcement learning with human feedback",
+    "RLHF",
+    "Text Preference Optimization",
+    "TPO",
+    "matched prompts",
+    "mismatched prompts",
+    "large language model",
+    "DPO",
+    "KTO",
+    "TDPO",
+    "TKTO"
+  ],
+  "authors": [
+    "Jia Jun Cheng Xian",
+    "Muchen Li",
+    "Haotian Yang",
+    "Xin Tao",
+    "Pengfei Wan",
+    "Leonid Sigal",
+    "Renjie Liao"
+  ]
+}

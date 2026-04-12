@@ -1,0 +1,31 @@
+{
+  "id": "2506.09937",
+  "title": "SAFE: Multitask Failure Detection for Vision-Language-Action Models",
+  "abstract": "While vision-language-action models (VLAs) have shown promising robotic\nbehaviors across a diverse set of manipulation tasks, they achieve limited\nsuccess rates when deployed on novel tasks out-of-the-box. To allow these\npolicies to safely interact with their environments, we need a failure detector\nthat gives a timely alert such that the robot can stop, backtrack, or ask for\nhelp. However, existing failure detectors are trained and tested only on one or\na few specific tasks, while VLAs require the detector to generalize and detect\nfailures also in unseen tasks and novel environments. In this paper, we\nintroduce the multitask failure detection problem and propose SAFE, a failure\ndetector for generalist robot policies such as VLAs. We analyze the VLA feature\nspace and find that VLAs have sufficient high-level knowledge about task\nsuccess and failure, which is generic across different tasks. Based on this\ninsight, we design SAFE to learn from VLA internal features and predict a\nsingle scalar indicating the likelihood of task failure. SAFE is trained on\nboth successful and failed rollouts, and is evaluated on unseen tasks. SAFE is\ncompatible with different policy architectures. We test it on OpenVLA, pi_0,\nand pi_0-FAST in both simulated and real-world environments extensively. We\ncompare SAFE with diverse baselines and show that SAFE achieves\nstate-of-the-art failure detection performance and the best trade-off between\naccuracy and detection time using conformal prediction. More qualitative\nresults can be found at https://vla-safe.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2506.09937",
+  "arxiv_url": "https://arxiv.org/abs/2506.09937",
+  "published_at": "2025-06-11T16:59:13.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/vla-safe/SAFE",
+  "org": null,
+  "tags": [
+    "vision-language-action models",
+    "VLAs",
+    "multitask failure detection",
+    "failure detector",
+    "feature space",
+    "high-level knowledge",
+    "scalar prediction",
+    "rollout",
+    "conformal prediction"
+  ],
+  "authors": [
+    "Qiao Gu",
+    "Yuanliang Ju",
+    "Shengxiang Sun",
+    "Igor Gilitschenski",
+    "Haruki Nishimura",
+    "Masha Itkina",
+    "Florian Shkurti"
+  ]
+}

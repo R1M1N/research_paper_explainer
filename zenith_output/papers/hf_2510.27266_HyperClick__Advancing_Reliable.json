@@ -1,0 +1,36 @@
+{
+  "id": "2510.27266",
+  "title": "HyperClick: Advancing Reliable GUI Grounding via Uncertainty Calibration",
+  "abstract": "Autonomous Graphical User Interface (GUI) agents rely on accurate GUI\ngrounding, which maps language instructions to on-screen coordinates, to\nexecute user commands. However, current models, whether trained via supervised\nfine-tuning (SFT) or reinforcement fine-tuning (RFT), lack self-awareness of\ntheir capability boundaries, leading to overconfidence and unreliable\npredictions. We first systematically evaluate probabilistic and verbalized\nconfidence in general and GUI-specific models, revealing a misalignment between\nconfidence and actual accuracy, which is particularly critical in dynamic GUI\nautomation tasks, where single errors can cause task failure. To address this,\nwe propose HyperClick, a novel framework that enhances reliable GUI grounding\nthrough uncertainty calibration. HyperClick introduces a dual reward mechanism,\ncombining a binary reward for correct actions with a truncated Gaussian-based\nspatial confidence modeling, calibrated using the Brier score. This approach\njointly optimizes grounding accuracy and confidence reliability, fostering\nintrospective self-criticism. Extensive experiments on seven challenge\nbenchmarks show that HyperClick achieves state-of-the-art performance while\nproviding well-calibrated confidence. By enabling explicit confidence\ncalibration and introspective self-criticism, HyperClick reduces overconfidence\nand supports more reliable GUI automation.",
+  "hf_url": "https://huggingface.co/papers/2510.27266",
+  "arxiv_url": "https://arxiv.org/abs/2510.27266",
+  "published_at": "2025-10-31T08:07:02.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/xiaomi-research/hyperclick",
+  "org": null,
+  "tags": [
+    "GUI grounding",
+    "supervised fine-tuning",
+    "reinforcement fine-tuning",
+    "probabilistic confidence",
+    "verbalized confidence",
+    "uncertainty calibration",
+    "dual reward mechanism",
+    "truncated Gaussian",
+    "Brier score",
+    "introspective self-criticism"
+  ],
+  "authors": [
+    "Shaojie Zhang",
+    "Pei Fu",
+    "Ruoceng Zhang",
+    "Jiahui Yang",
+    "Anan Du",
+    "Xiuwen Xi",
+    "Shaokang Wang",
+    "Ying Huang",
+    "Bin Qin",
+    "Zhenbo Luo",
+    "Jian Luan"
+  ]
+}

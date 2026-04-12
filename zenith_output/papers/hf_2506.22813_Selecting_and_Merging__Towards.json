@@ -1,0 +1,28 @@
+{
+  "id": "2506.22813",
+  "title": "Selecting and Merging: Towards Adaptable and Scalable Named Entity\n  Recognition with Large Language Models",
+  "abstract": "Supervised fine-tuning (SFT) is widely used to align large language models\n(LLMs) with information extraction (IE) tasks, such as named entity recognition\n(NER). However, annotating such fine-grained labels and training\ndomain-specific models is costly. Existing works typically train a unified\nmodel across multiple domains, but such approaches lack adaptation and\nscalability since not all training data benefits target domains and scaling\ntrained models remains challenging. We propose the SaM framework, which\ndynamically Selects and Merges expert models at inference time. Specifically,\nfor a target domain, we select domain-specific experts pre-trained on existing\ndomains based on (i) domain similarity to the target domain and (ii)\nperformance on sampled instances, respectively. The experts are then merged to\ncreate task-specific models optimized for the target domain. By dynamically\nmerging experts beneficial to target domains, we improve generalization across\nvarious domains without extra training. Additionally, experts can be added or\nremoved conveniently, leading to great scalability. Extensive experiments on\nmultiple benchmarks demonstrate our framework's effectiveness, which\noutperforms the unified model by an average of 10%. We further provide insights\ninto potential improvements, practical experience, and extensions of our\nframework.",
+  "hf_url": "https://huggingface.co/papers/2506.22813",
+  "arxiv_url": "https://arxiv.org/abs/2506.22813",
+  "published_at": "2025-06-28T08:28:52.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/Ding-ZJ/SaM",
+  "org": null,
+  "tags": [
+    "supervised fine-tuning",
+    "large language models",
+    "information extraction",
+    "named entity recognition",
+    "domain-specific models",
+    "unified model",
+    "domain similarity",
+    "task-specific models",
+    "generalization",
+    "scalability"
+  ],
+  "authors": [
+    "Zhuojun Ding",
+    "Wei Wei",
+    "Chenghao Fan"
+  ]
+}

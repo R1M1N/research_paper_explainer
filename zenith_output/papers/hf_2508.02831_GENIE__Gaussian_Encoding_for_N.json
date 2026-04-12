@@ -1,0 +1,40 @@
+{
+  "id": "2508.02831",
+  "title": "GENIE: Gaussian Encoding for Neural Radiance Fields Interactive Editing",
+  "abstract": "Neural Radiance Fields (NeRF) and Gaussian Splatting (GS) have recently\ntransformed 3D scene representation and rendering. NeRF achieves high-fidelity\nnovel view synthesis by learning volumetric representations through neural\nnetworks, but its implicit encoding makes editing and physical interaction\nchallenging. In contrast, GS represents scenes as explicit collections of\nGaussian primitives, enabling real-time rendering, faster training, and more\nintuitive manipulation. This explicit structure has made GS particularly\nwell-suited for interactive editing and integration with physics-based\nsimulation. In this paper, we introduce GENIE (Gaussian Encoding for Neural\nRadiance Fields Interactive Editing), a hybrid model that combines the\nphotorealistic rendering quality of NeRF with the editable and structured\nrepresentation of GS. Instead of using spherical harmonics for appearance\nmodeling, we assign each Gaussian a trainable feature embedding. These\nembeddings are used to condition a NeRF network based on the k nearest\nGaussians to each query point. To make this conditioning efficient, we\nintroduce Ray-Traced Gaussian Proximity Search (RT-GPS), a fast nearest\nGaussian search based on a modified ray-tracing pipeline. We also integrate a\nmulti-resolution hash grid to initialize and update Gaussian features.\nTogether, these components enable real-time, locality-aware editing: as\nGaussian primitives are repositioned or modified, their interpolated influence\nis immediately reflected in the rendered output. By combining the strengths of\nimplicit and explicit representations, GENIE supports intuitive scene\nmanipulation, dynamic interaction, and compatibility with physical simulation,\nbridging the gap between geometry-based editing and neural rendering. The code\ncan be found under (https://github.com/MikolajZielinski/genie)",
+  "hf_url": "https://huggingface.co/papers/2508.02831",
+  "arxiv_url": "https://arxiv.org/abs/2508.02831",
+  "published_at": "2025-08-04T18:59:23.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/MikolajZielinski/genie",
+  "org": null,
+  "tags": [
+    "Neural Radiance Fields",
+    "Gaussian Splatting",
+    "volumetric representations",
+    "neural networks",
+    "implicit encoding",
+    "explicit collections",
+    "Gaussian primitives",
+    "real-time rendering",
+    "faster training",
+    "intuitive manipulation",
+    "interactive editing",
+    "physics-based simulation",
+    "Gaussian Encoding for Neural Radiance Fields Interactive Editing",
+    "feature embedding",
+    "NeRF network",
+    "Ray-Traced Gaussian Proximity Search",
+    "RT-GPS",
+    "multi-resolution hash grid",
+    "locality-aware editing",
+    "scene manipulation",
+    "dynamic interaction"
+  ],
+  "authors": [
+    "Miko\u0142aj Zieli\u0144ski",
+    "Krzysztof Byrski",
+    "Tomasz Szczepanik",
+    "Przemys\u0142aw Spurek"
+  ]
+}

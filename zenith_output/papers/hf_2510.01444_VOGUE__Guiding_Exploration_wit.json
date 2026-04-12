@@ -1,0 +1,38 @@
+{
+  "id": "2510.01444",
+  "title": "VOGUE: Guiding Exploration with Visual Uncertainty Improves Multimodal\n  Reasoning",
+  "abstract": "Reinforcement learning with verifiable rewards (RLVR) improves reasoning in\nlarge language models (LLMs) but struggles with exploration, an issue that\nstill persists for multimodal LLMs (MLLMs). Current methods treat the visual\ninput as a fixed, deterministic condition, overlooking a critical source of\nambiguity and struggling to build policies robust to plausible visual\nvariations. We introduce VOGUE (Visual Uncertainty Guided\nExploration), a novel method that shifts exploration from the output (text)\nto the input (visual) space. By treating the image as a stochastic context,\nVOGUE quantifies the policy's sensitivity to visual perturbations using the\nsymmetric KL divergence between a \"raw\" and \"noisy\" branch, creating a direct\nsignal for uncertainty-aware exploration. This signal shapes the learning\nobjective via an uncertainty-proportional bonus, which, combined with a\ntoken-entropy bonus and an annealed sampling schedule, effectively balances\nexploration and exploitation. Implemented within GRPO on two model scales\n(Qwen2.5-VL-3B/7B), VOGUE boosts pass@1 accuracy by an average of 2.6% on three\nvisual math benchmarks and 3.7% on three general-domain reasoning benchmarks,\nwhile simultaneously increasing pass@4 performance and mitigating the\nexploration decay commonly observed in RL fine-tuning. Our work shows that\ngrounding exploration in the inherent uncertainty of visual inputs is an\neffective strategy for improving multimodal reasoning.",
+  "hf_url": "https://huggingface.co/papers/2510.01444",
+  "arxiv_url": "https://arxiv.org/abs/2510.01444",
+  "published_at": "2025-10-01T20:32:08.000Z",
+  "upvotes": 20,
+  "github_url": null,
+  "org": "tencent",
+  "tags": [
+    "reinforcement learning with verifiable rewards",
+    "multimodal LLMs",
+    "visual uncertainty",
+    "stochastic context",
+    "symmetric KL divergence",
+    "uncertainty-aware exploration",
+    "token-entropy bonus",
+    "annealed sampling schedule",
+    "GRPO",
+    "pass@1 accuracy",
+    "pass@4 performance",
+    "exploration decay"
+  ],
+  "authors": [
+    "Rui Liu",
+    "Dian Yu",
+    "Tong Zheng",
+    "Runpeng Dai",
+    "Zongxia Li",
+    "Wenhao Yu",
+    "Zhenwen Liang",
+    "Linfeng Song",
+    "Haitao Mi",
+    "Pratap Tokekar",
+    "Dong Yu"
+  ]
+}

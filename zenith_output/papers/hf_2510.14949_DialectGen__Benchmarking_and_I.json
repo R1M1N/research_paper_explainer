@@ -1,0 +1,33 @@
+{
+  "id": "2510.14949",
+  "title": "DialectGen: Benchmarking and Improving Dialect Robustness in Multimodal\n  Generation",
+  "abstract": "Contact languages like English exhibit rich regional variations in the form\nof dialects, which are often used by dialect speakers interacting with\ngenerative models. However, can multimodal generative models effectively\nproduce content given dialectal textual input? In this work, we study this\nquestion by constructing a new large-scale benchmark spanning six common\nEnglish dialects. We work with dialect speakers to collect and verify over 4200\nunique prompts and evaluate on 17 image and video generative models. Our\nautomatic and human evaluation results show that current state-of-the-art\nmultimodal generative models exhibit 32.26% to 48.17% performance degradation\nwhen a single dialect word is used in the prompt. Common mitigation methods\nsuch as fine-tuning and prompt rewriting can only improve dialect performance\nby small margins (< 7%), while potentially incurring significant performance\ndegradation in Standard American English (SAE). To this end, we design a\ngeneral encoder-based mitigation strategy for multimodal generative models. Our\nmethod teaches the model to recognize new dialect features while preserving SAE\nperformance. Experiments on models such as Stable Diffusion 1.5 show that our\nmethod is able to simultaneously raise performance on five dialects to be on\npar with SAE (+34.4%), while incurring near zero cost to SAE performance.",
+  "hf_url": "https://huggingface.co/papers/2510.14949",
+  "arxiv_url": "https://arxiv.org/abs/2510.14949",
+  "published_at": "2025-10-16T17:56:55.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/DialectGen/DialectGen",
+  "org": "uclanlp",
+  "tags": [
+    "multimodal generative models",
+    "dialectal textual input",
+    "large-scale benchmark",
+    "dialect speakers",
+    "image and video generative models",
+    "performance degradation",
+    "fine-tuning",
+    "prompt rewriting",
+    "encoder-based mitigation strategy",
+    "Stable Diffusion 1.5"
+  ],
+  "authors": [
+    "Yu Zhou",
+    "Sohyun An",
+    "Haikang Deng",
+    "Da Yin",
+    "Clark Peng",
+    "Cho-Jui Hsieh",
+    "Kai-Wei Chang",
+    "Nanyun Peng"
+  ]
+}

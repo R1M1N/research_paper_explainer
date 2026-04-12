@@ -1,0 +1,34 @@
+{
+  "id": "2503.06273",
+  "title": "Zero-AVSR: Zero-Shot Audio-Visual Speech Recognition with LLMs by\n  Learning Language-Agnostic Speech Representations",
+  "abstract": "We explore a novel zero-shot Audio-Visual Speech Recognition (AVSR)\nframework, dubbed Zero-AVSR, which enables speech recognition in target\nlanguages without requiring any audio-visual speech data in those languages.\nSpecifically, we introduce the Audio-Visual Speech Romanizer (AV-Romanizer),\nwhich learns language-agnostic speech representations by predicting Roman text.\nThen, by leveraging the strong multilingual modeling capabilities of Large\nLanguage Models (LLMs), we propose converting the predicted Roman text into\nlanguage-specific graphemes, forming the proposed Cascaded Zero-AVSR. Taking it\na step further, we explore a unified Zero-AVSR approach by directly integrating\nthe audio-visual speech representations encoded by the AV-Romanizer into the\nLLM. This is achieved through finetuning the adapter and the LLM using our\nproposed multi-task learning scheme. To capture the wide spectrum of phonetic\nand linguistic diversity, we also introduce a Multilingual Audio-Visual\nRomanized Corpus (MARC) consisting of 2,916 hours of audio-visual speech data\nacross 82 languages, along with transcriptions in both language-specific\ngraphemes and Roman text. Extensive analysis and experiments confirm that the\nproposed Zero-AVSR framework has the potential to expand language support\nbeyond the languages seen during the training of the AV-Romanizer.",
+  "hf_url": "https://huggingface.co/papers/2503.06273",
+  "arxiv_url": "https://arxiv.org/abs/2503.06273",
+  "published_at": "2025-03-08T16:40:13.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/JeongHun0716/zero-avsr",
+  "org": null,
+  "tags": [
+    "Audio-Visual Speech Recognition",
+    "AVSR",
+    "Audio-Visual Speech Romanizer",
+    "AV-Romanizer",
+    "language-agnostic speech representations",
+    "Large Language Models",
+    "LLMs",
+    "Cascaded Zero-AVSR",
+    "unified Zero-AVSR",
+    "adapter",
+    "multi-task learning",
+    "Multilingual Audio-Visual Romanized Corpus",
+    "MARC",
+    "multilingual dataset"
+  ],
+  "authors": [
+    "Jeong Hun Yeo",
+    "Minsu Kim",
+    "Chae Won Kim",
+    "Stavros Petridis",
+    "Yong Man Ro"
+  ]
+}

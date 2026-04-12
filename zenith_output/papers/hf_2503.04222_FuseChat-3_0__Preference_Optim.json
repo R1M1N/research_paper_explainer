@@ -1,0 +1,36 @@
+{
+  "id": "2503.04222",
+  "title": "FuseChat-3.0: Preference Optimization Meets Heterogeneous Model Fusion",
+  "abstract": "We introduce FuseChat-3.0, a suite of large language models (LLMs) developed\nby integrating the strengths of heterogeneous source LLMs into more compact\ntarget LLMs. Our source models include the powerful Gemma-2-27B-it,\nMistral-Large-Instruct-2407, Qwen-2.5-72B-Instruct, and Llama-3.1-70B-Instruct.\nFor target models, we focus on three widely-used smaller\nvariants-Llama-3.1-8B-Instruct, Gemma-2-9B-it, and Qwen-2.5-7B-Instruct-along\nwith two ultra-compact options, Llama-3.2-3B-Instruct and\nLlama-3.2-1B-Instruct. To leverage the diverse capabilities of these source\nmodels, we develop a specialized data construction protocol tailored to various\ntasks and domains. The FuseChat-3.0 training pipeline consists of two key\nstages: (1) supervised fine-tuning (SFT) to align the target and source model\ndistributions, and (2) Direct Preference Optimization (DPO) to apply\npreferences from multiple source LLMs to fine-tune the target model. The\nresulting FuseChat-3.0 models exhibit significant performance gains across\ntasks such as instruction following, general knowledge, mathematics, and\ncoding. As illustrated in Figure 1, using Llama-3.1-8B-Instruct as the target\nmodel, our fusion approach achieves an average improvement of 6.8 points across\n14 benchmarks. Moreover, it demonstrates remarkable gains of 37.1 points and\n30.1 points on the instruction-following benchmarks AlpacaEval-2 and\nArena-Hard, respectively. Our code, models, and datasets are available at\nhttps://github.com/SLIT-AI/FuseChat-3.0.",
+  "hf_url": "https://huggingface.co/papers/2503.04222",
+  "arxiv_url": "https://arxiv.org/abs/2503.04222",
+  "published_at": "2025-03-06T09:03:36.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/SLIT-AI/FuseChat-3.0",
+  "org": null,
+  "tags": [
+    "large language models",
+    "heterogeneous source LLMs",
+    "compact target LLMs",
+    "Gemma-2-27B-it",
+    "Mistral-Large-Instruct-2407",
+    "Qwen-2.5-72B-Instruct",
+    "Llama-3.1-70B-Instruct",
+    "supervised fine-tuning",
+    "Direct Preference Optimization",
+    "instruction following",
+    "general knowledge",
+    "mathematics",
+    "coding",
+    "AlpacaEval-2",
+    "Arena-Hard"
+  ],
+  "authors": [
+    "Ziyi Yang",
+    "Fanqi Wan",
+    "Longguang Zhong",
+    "Canbin Huang",
+    "Guosheng Liang",
+    "Xiaojun Quan"
+  ]
+}

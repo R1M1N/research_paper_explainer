@@ -1,0 +1,37 @@
+{
+  "id": "2511.01678",
+  "title": "UniLumos: Fast and Unified Image and Video Relighting with\n  Physics-Plausible Feedback",
+  "abstract": "Relighting is a crucial task with both practical demand and artistic value,\nand recent diffusion models have shown strong potential by enabling rich and\ncontrollable lighting effects. However, as they are typically optimized in\nsemantic latent space, where proximity does not guarantee physical correctness\nin visual space, they often produce unrealistic results, such as overexposed\nhighlights, misaligned shadows, and incorrect occlusions. We address this with\nUniLumos, a unified relighting framework for both images and videos that brings\nRGB-space geometry feedback into a flow matching backbone. By supervising the\nmodel with depth and normal maps extracted from its outputs, we explicitly\nalign lighting effects with the scene structure, enhancing physical\nplausibility. Nevertheless, this feedback requires high-quality outputs for\nsupervision in visual space, making standard multi-step denoising\ncomputationally expensive. To mitigate this, we employ path consistency\nlearning, allowing supervision to remain effective even under few-step training\nregimes. To enable fine-grained relighting control and supervision, we design a\nstructured six-dimensional annotation protocol capturing core illumination\nattributes. Building upon this, we propose LumosBench, a disentangled\nattribute-level benchmark that evaluates lighting controllability via large\nvision-language models, enabling automatic and interpretable assessment of\nrelighting precision across individual dimensions. Extensive experiments\ndemonstrate that UniLumos achieves state-of-the-art relighting quality with\nsignificantly improved physical consistency, while delivering a 20x speedup for\nboth image and video relighting. Code is available at\nhttps://github.com/alibaba-damo-academy/Lumos-Custom.",
+  "hf_url": "https://huggingface.co/papers/2511.01678",
+  "arxiv_url": "https://arxiv.org/abs/2511.01678",
+  "published_at": "2025-11-03T15:41:41.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/alibaba-damo-academy/Lumos-Custom",
+  "org": "Alibaba-DAMO-Academy",
+  "tags": [
+    "diffusion models",
+    "semantic latent space",
+    "RGB-space",
+    "flow matching",
+    "depth maps",
+    "normal maps",
+    "path consistency learning",
+    "six-dimensional annotation protocol",
+    "disentangled attribute-level benchmark",
+    "LumosBench",
+    "large vision-language models",
+    "relighting quality",
+    "physical consistency"
+  ],
+  "authors": [
+    "Ropeway Liu",
+    "Hangjie Yuan",
+    "Bo Dong",
+    "Jiazheng Xing",
+    "Jinwang Wang",
+    "Rui Zhao",
+    "Yan Xing",
+    "Weihua Chen",
+    "Fan Wang"
+  ]
+}

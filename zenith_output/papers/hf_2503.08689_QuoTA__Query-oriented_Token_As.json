@@ -1,0 +1,36 @@
+{
+  "id": "2503.08689",
+  "title": "QuoTA: Query-oriented Token Assignment via CoT Query Decouple for Long\n  Video Comprehension",
+  "abstract": "Recent advances in long video understanding typically mitigate visual\nredundancy through visual token pruning based on attention distribution.\nHowever, while existing methods employ post-hoc low-response token pruning in\ndecoder layers, they overlook the input-level semantic correlation between\nvisual tokens and instructions (query). In this paper, we propose QuoTA, an\nante-hoc training-free modular that extends existing large video-language\nmodels (LVLMs) for visual token assignment based on query-oriented frame-level\nimportance assessment. The query-oriented token selection is crucial as it\naligns visual processing with task-specific requirements, optimizing token\nbudget utilization while preserving semantically relevant content.\nSpecifically, (i) QuoTA strategically allocates frame-level importance scores\nbased on query relevance, enabling one-time visual token assignment before\ncross-modal interactions in decoder layers, (ii) we decouple the query through\nChain-of-Thoughts reasoning to facilitate more precise LVLM-based frame\nimportance scoring, and (iii) QuoTA offers a plug-and-play functionality that\nextends to existing LVLMs. Extensive experimental results demonstrate that\nimplementing QuoTA with LLaVA-Video-7B yields an average performance\nimprovement of 3.2% across six benchmarks (including Video-MME and MLVU) while\noperating within an identical visual token budget as the baseline. Codes are\nopen-sourced at https://github.com/MAC-AutoML/QuoTA.",
+  "hf_url": "https://huggingface.co/papers/2503.08689",
+  "arxiv_url": "https://arxiv.org/abs/2503.08689",
+  "published_at": "2025-03-11T17:59:57.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/MAC-AutoML/QuoTA",
+  "org": null,
+  "tags": [
+    "visual token pruning",
+    "attention distribution",
+    "decoder layers",
+    "visual token assignment",
+    "query-oriented frame-level importance assessment",
+    "Chain-of-Thoughts reasoning",
+    "video-language models",
+    "LLaVA-Video-7B",
+    "Video-MME",
+    "MLVU"
+  ],
+  "authors": [
+    "Yongdong Luo",
+    "Wang Chen",
+    "Xiawu Zheng",
+    "Weizhong Huang",
+    "Shukang Yin",
+    "Haojia Lin",
+    "Chaoyou Fu",
+    "Jinfa Huang",
+    "Jiayi Ji",
+    "Jiebo Luo",
+    "Rongrong Ji"
+  ]
+}

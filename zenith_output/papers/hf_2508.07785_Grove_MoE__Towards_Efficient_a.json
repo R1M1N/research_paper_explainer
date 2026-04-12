@@ -1,0 +1,40 @@
+{
+  "id": "2508.07785",
+  "title": "Grove MoE: Towards Efficient and Superior MoE LLMs with Adjugate Experts",
+  "abstract": "The Mixture of Experts (MoE) architecture is a cornerstone of modern\nstate-of-the-art (SOTA) large language models (LLMs). MoE models facilitate\nscalability by enabling sparse parameter activation. However, traditional MoE\narchitecture uses homogeneous experts of a uniform size, activating a fixed\nnumber of parameters irrespective of input complexity and thus limiting\ncomputational efficiency. To overcome this limitation, we introduce Grove MoE,\na novel architecture incorporating experts of varying sizes, inspired by the\nheterogeneous big.LITTLE CPU architecture. This architecture features novel\nadjugate experts with a dynamic activation mechanism, enabling model capacity\nexpansion while maintaining manageable computational overhead. Building on this\narchitecture, we present GroveMoE-Base and GroveMoE-Inst, 33B-parameter LLMs\ndeveloped by applying an upcycling strategy to the Qwen3-30B-A3B-Base model\nduring mid-training and post-training. GroveMoE models dynamically activate\n3.14-3.28B parameters based on token complexity and achieve performance\ncomparable to SOTA open-source models of similar or even larger size.",
+  "hf_url": "https://huggingface.co/papers/2508.07785",
+  "arxiv_url": "https://arxiv.org/abs/2508.07785",
+  "published_at": "2025-08-11T09:15:36.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/inclusionAI/GroveMoE",
+  "org": null,
+  "tags": [
+    "Mixture of Experts",
+    "MoE",
+    "sparse parameter activation",
+    "heterogeneous experts",
+    "adjugate experts",
+    "dynamic activation mechanism",
+    "model capacity expansion",
+    "computational overhead",
+    "upcycling strategy",
+    "token complexity",
+    "large language models",
+    "LLMs"
+  ],
+  "authors": [
+    "Haoyuan Wu",
+    "Haoxing Chen",
+    "Xiaodong Chen",
+    "Zhanchao Zhou",
+    "Tieyuan Chen",
+    "Yihong Zhuang",
+    "Guoshan Lu",
+    "Zenan Huang",
+    "Junbo Zhao",
+    "Lin Liu",
+    "Zhenzhong Lan",
+    "Bei Yu",
+    "Jianguo Li"
+  ]
+}

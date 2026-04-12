@@ -1,0 +1,27 @@
+{
+  "id": "2602.06869",
+  "title": "Uncovering Cross-Objective Interference in Multi-Objective Alignment",
+  "abstract": "We study a persistent failure mode in multi-objective alignment for large language models (LLMs): training improves performance on only a subset of objectives while causing others to degrade. We formalize this phenomenon as cross-objective interference and conduct the first systematic study across classic scalarization algorithms, showing that interference is pervasive and exhibits strong model dependence.\n  To explain this phenomenon, we derive a local covariance law showing that an objective improves at first order when its reward exhibits positive covariance with the scalarized score. We extend this analysis to clipped surrogate objectives used in modern alignment, demonstrating that the covariance law remains valid under mild conditions despite clipping. Building on this analysis, we propose Covariance Targeted Weight Adaptation (CTWA), a plug-and-play method that maintains positive covariance between objective rewards and the training signal to effectively mitigate cross-objective interference. Finally, we complement these local improvement conditions with a global convergence analysis under the Polyak--\u0141ojasiewicz condition, establishing when non-convex scalarized optimization achieves global convergence and how cross-objective interference depends on specific model geometric properties.",
+  "hf_url": "https://huggingface.co/papers/2602.06869",
+  "arxiv_url": "https://arxiv.org/abs/2602.06869",
+  "published_at": "2026-02-06T16:55:27.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/yining610/ctwa",
+  "org": "DM2-ND",
+  "tags": [
+    "multi-objective alignment",
+    "large language models",
+    "cross-objective interference",
+    "scalarization algorithms",
+    "local covariance law",
+    "clipped surrogate objectives",
+    "covariance targeted weight adaptation",
+    "Polyak--\u0141ojasiewicz condition",
+    "non-convex optimization",
+    "global convergence"
+  ],
+  "authors": [
+    "Yining Lu",
+    "Meng Jiang"
+  ]
+}

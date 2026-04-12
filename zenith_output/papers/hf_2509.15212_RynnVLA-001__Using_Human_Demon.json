@@ -1,0 +1,36 @@
+{
+  "id": "2509.15212",
+  "title": "RynnVLA-001: Using Human Demonstrations to Improve Robot Manipulation",
+  "abstract": "This paper presents RynnVLA-001, a vision-language-action(VLA) model built\nupon large-scale video generative pretraining from human demonstrations. We\npropose a novel two-stage pretraining methodology. The first stage, Ego-Centric\nVideo Generative Pretraining, trains an Image-to-Video model on 12M ego-centric\nmanipulation videos to predict future frames conditioned on an initial frame\nand a language instruction. The second stage, Human-Centric Trajectory-Aware\nModeling, extends this by jointly predicting future keypoint trajectories,\nthereby effectively bridging visual frame prediction with action prediction.\nFurthermore, to enhance action representation, we propose ActionVAE, a\nvariational autoencoder that compresses sequences of actions into compact\nlatent embeddings, reducing the complexity of the VLA output space. When\nfinetuned on the same downstream robotics datasets, RynnVLA-001 achieves\nsuperior performance over state-of-the-art baselines, demonstrating that the\nproposed pretraining strategy provides a more effective initialization for VLA\nmodels.",
+  "hf_url": "https://huggingface.co/papers/2509.15212",
+  "arxiv_url": "https://arxiv.org/abs/2509.15212",
+  "published_at": "2025-09-18T17:58:02.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/alibaba-damo-academy/RynnVLA-001",
+  "org": null,
+  "tags": [
+    "Ego-Centric Video Generative Pretraining",
+    "Human-Centric Trajectory-Aware Modeling",
+    "Image-to-Video model",
+    "keypoint trajectories",
+    "ActionVAE",
+    "variational autoencoder",
+    "latent embeddings",
+    "VLA model"
+  ],
+  "authors": [
+    "Yuming Jiang",
+    "Siteng Huang",
+    "Shengke Xue",
+    "Yaxi Zhao",
+    "Jun Cen",
+    "Sicong Leng",
+    "Kehan Li",
+    "Jiayan Guo",
+    "Kexiang Wang",
+    "Mingxiu Chen",
+    "Fan Wang",
+    "Deli Zhao",
+    "Xin Li"
+  ]
+}

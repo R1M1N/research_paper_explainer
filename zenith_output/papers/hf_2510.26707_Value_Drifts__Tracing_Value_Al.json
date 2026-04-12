@@ -1,0 +1,29 @@
+{
+  "id": "2510.26707",
+  "title": "Value Drifts: Tracing Value Alignment During LLM Post-Training",
+  "abstract": "As LLMs occupy an increasingly important role in society, they are more and\nmore confronted with questions that require them not only to draw on their\ngeneral knowledge but also to align with certain human value systems.\nTherefore, studying the alignment of LLMs with human values has become a\ncrucial field of inquiry. Prior work, however, mostly focuses on evaluating the\nalignment of fully trained models, overlooking the training dynamics by which\nmodels learn to express human values. In this work, we investigate how and at\nwhich stage value alignment arises during the course of a model's\npost-training. Our analysis disentangles the effects of post-training\nalgorithms and datasets, measuring both the magnitude and time of value drifts\nduring training. Experimenting with Llama-3 and Qwen-3 models of different\nsizes and popular supervised fine-tuning (SFT) and preference optimization\ndatasets and algorithms, we find that the SFT phase generally establishes a\nmodel's values, and subsequent preference optimization rarely re-aligns these\nvalues. Furthermore, using a synthetic preference dataset that enables\ncontrolled manipulation of values, we find that different preference\noptimization algorithms lead to different value alignment outcomes, even when\npreference data is held constant. Our findings provide actionable insights into\nhow values are learned during post-training and help to inform data curation,\nas well as the selection of models and algorithms for preference optimization\nto improve model alignment to human values.",
+  "hf_url": "https://huggingface.co/papers/2510.26707",
+  "arxiv_url": "https://arxiv.org/abs/2510.26707",
+  "published_at": "2025-10-30T17:09:09.000Z",
+  "upvotes": 13,
+  "github_url": null,
+  "org": "McGill-NLP",
+  "tags": [
+    "LLMs",
+    "value alignment",
+    "post-training",
+    "supervised fine-tuning",
+    "preference optimization",
+    "value drifts",
+    "preference datasets"
+  ],
+  "authors": [
+    "Mehar Bhatia",
+    "Shravan Nayak",
+    "Gaurav Kamath",
+    "Marius Mosbach",
+    "Karolina Sta\u0144czak",
+    "Vered Shwartz",
+    "Siva Reddy"
+  ]
+}

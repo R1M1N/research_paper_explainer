@@ -1,0 +1,36 @@
+{
+  "id": "2501.06425",
+  "title": "Tensor Product Attention Is All You Need",
+  "abstract": "Scaling language models to handle longer input sequences typically\nnecessitates large key-value (KV) caches, resulting in substantial memory\noverhead during inference. In this paper, we propose Tensor Product Attention\n(TPA), a novel attention mechanism that uses tensor decompositions to represent\nqueries, keys, and values compactly, significantly shrinking KV cache size at\ninference time. By factorizing these representations into contextual low-rank\ncomponents (contextual factorization) and seamlessly integrating with RoPE, TPA\nachieves improved model quality alongside memory efficiency. Based on TPA, we\nintroduce the Tensor ProducT ATTenTion Transformer (T6), a new model\narchitecture for sequence modeling. Through extensive empirical evaluation of\nlanguage modeling tasks, we demonstrate that T6 exceeds the performance of\nstandard Transformer baselines including MHA, MQA, GQA, and MLA across various\nmetrics, including perplexity and a range of renowned evaluation benchmarks.\nNotably, TPAs memory efficiency enables the processing of significantly longer\nsequences under fixed resource constraints, addressing a critical scalability\nchallenge in modern language models. The code is available at\nhttps://github.com/tensorgi/T6.",
+  "hf_url": "https://huggingface.co/papers/2501.06425",
+  "arxiv_url": "https://arxiv.org/abs/2501.06425",
+  "published_at": "2025-01-11T03:37:10.000Z",
+  "upvotes": 90,
+  "github_url": "https://github.com/tensorgi/TPA",
+  "org": "math-ai",
+  "tags": [
+    "Tensor Product Attention",
+    "TPA",
+    "tensor decompositions",
+    "contextual factorization",
+    "RoPE",
+    "memory efficiency",
+    "sequence modeling",
+    "T6",
+    "MHA",
+    "MQA",
+    "GQA",
+    "MLA",
+    "perplexity",
+    "evaluation benchmarks"
+  ],
+  "authors": [
+    "Yifan Zhang",
+    "Yifeng Liu",
+    "Huizhuo Yuan",
+    "Zhen Qin",
+    "Yang Yuan",
+    "Quanquan Gu",
+    "Andrew Chi-Chih Yao"
+  ]
+}

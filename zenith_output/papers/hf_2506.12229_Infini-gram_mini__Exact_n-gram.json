@@ -1,0 +1,19 @@
+{
+  "id": "2506.12229",
+  "title": "Infini-gram mini: Exact n-gram Search at the Internet Scale with\n  FM-Index",
+  "abstract": "Language models are trained mainly on massive text data from the Internet,\nand it becomes increasingly important to understand this data source.\nExact-match search engines enable searching in large text corpora -- counting\nstring appearances and retrieving the enclosing documents -- yet the high\nstorage overhead hinders their application on Internet-scale data. We present\nInfini-gram mini, an efficient and scalable system that can make petabyte-level\ntext corpora searchable. Based on the FM-index data structure (Ferragina and\nManzini, 2000), which simultaneously indexes and compresses text, our system\ncreates indexes with size only 44% of the corpus. Infini-gram mini greatly\nimproves upon the best existing implementation of FM-index in terms of indexing\nspeed (18times) and memory use during both indexing (3.2times reduction)\nand querying (down to a negligible amount). We index 46TB of Internet text in\n50 days with a single 128-core CPU node (or 19 hours if using 75 such nodes).\nWe show one important use case of Infini-gram mini in a large-scale analysis of\nbenchmark contamination. We find several core LM evaluation benchmarks to be\nheavily contaminated in Internet crawls (up to 40% in SQuAD), which could lead\nto overestimating the capabilities of language models if trained on such data.\nWe host a benchmark contamination bulletin to share the contamination rate of\nmany core and community-contributed benchmarks. We also release a web interface\nand an API endpoint to serve general search queries on Infini-gram mini\nindexes.",
+  "hf_url": "https://huggingface.co/papers/2506.12229",
+  "arxiv_url": "https://arxiv.org/abs/2506.12229",
+  "published_at": "2025-06-13T21:13:57.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/xuhaoxh/infini-gram-mini",
+  "org": null,
+  "tags": [],
+  "authors": [
+    "Hao Xu",
+    "Jiacheng Liu",
+    "Yejin Choi",
+    "Noah A. Smith",
+    "Hannaneh Hajishirzi"
+  ]
+}

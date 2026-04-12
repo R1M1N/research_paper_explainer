@@ -1,0 +1,35 @@
+{
+  "id": "2505.15270",
+  "title": "Scaling Diffusion Transformers Efficiently via \u03bcP",
+  "abstract": "Diffusion Transformers have emerged as the foundation for vision generative\nmodels, but their scalability is limited by the high cost of hyperparameter\n(HP) tuning at large scales. Recently, Maximal Update Parametrization (muP)\nwas proposed for vanilla Transformers, which enables stable HP transfer from\nsmall to large language models, and dramatically reduces tuning costs. However,\nit remains unclear whether muP of vanilla Transformers extends to diffusion\nTransformers, which differ architecturally and objectively. In this work, we\ngeneralize standard muP to diffusion Transformers and validate its\neffectiveness through large-scale experiments. First, we rigorously prove that\nmuP of mainstream diffusion Transformers, including DiT, U-ViT,\nPixArt-alpha, and MMDiT, aligns with that of the vanilla Transformer,\nenabling the direct application of existing muP methodologies. Leveraging\nthis result, we systematically demonstrate that DiT-muP enjoys robust HP\ntransferability. Notably, DiT-XL-2-muP with transferred learning rate\nachieves 2.9 times faster convergence than the original DiT-XL-2. Finally, we\nvalidate the effectiveness of muP on text-to-image generation by scaling\nPixArt-alpha from 0.04B to 0.61B and MMDiT from 0.18B to 18B. In both cases,\nmodels under muP outperform their respective baselines while requiring small\ntuning cost, only 5.5% of one training run for PixArt-alpha and 3% of\nconsumption by human experts for MMDiT-18B. These results establish muP as a\nprincipled and efficient framework for scaling diffusion Transformers.",
+  "hf_url": "https://huggingface.co/papers/2505.15270",
+  "arxiv_url": "https://arxiv.org/abs/2505.15270",
+  "published_at": "2025-05-21T08:49:03.000Z",
+  "upvotes": 35,
+  "github_url": "https://github.com/ML-GSAI/Scaling-Diffusion-Transformers-muP",
+  "org": null,
+  "tags": [
+    "Diffusion Transformers",
+    "Maximal Update Parametrization",
+    "\u03bcP",
+    "hyperparameter tuning",
+    "DiT",
+    "U-ViT",
+    "PixArt-\u03b1",
+    "MMDiT",
+    "text-to-image generation",
+    "transfer learning",
+    "convergence",
+    "training run"
+  ],
+  "authors": [
+    "Chenyu Zheng",
+    "Xinyu Zhang",
+    "Rongzhen Wang",
+    "Wei Huang",
+    "Zhi Tian",
+    "Weilin Huang",
+    "Jun Zhu",
+    "Chongxuan Li"
+  ]
+}

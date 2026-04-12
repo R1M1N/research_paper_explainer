@@ -1,0 +1,27 @@
+{
+  "id": "2503.16055",
+  "title": "SALT: Singular Value Adaptation with Low-Rank Transformation",
+  "abstract": "The complex nature of medical image segmentation calls for models that are\nspecifically designed to capture detailed, domain-specific features. Large\nfoundation models offer considerable flexibility, yet the cost of fine-tuning\nthese models remains a significant barrier. Parameter-Efficient Fine-Tuning\n(PEFT) methods, such as Low-Rank Adaptation (LoRA), efficiently update model\nweights with low-rank matrices but may suffer from underfitting when the chosen\nrank is insufficient to capture domain-specific nuances. Conversely, full-rank\nSingular Value Decomposition (SVD) based methods provide comprehensive updates\nby modifying all singular values, yet they often lack flexibility and exhibit\nvariable performance across datasets. We propose SALT (Singular Value\nAdaptation with Low-Rank Transformation), a method that selectively adapts the\nmost influential singular values using trainable scale and shift parameters\nwhile complementing this with a low-rank update for the remaining subspace.\nThis hybrid approach harnesses the advantages of both LoRA and SVD, enabling\neffective adaptation without relying on increasing model size or depth.\nEvaluated on 5 challenging medical datasets, ranging from as few as 20 samples\nto 1000, SALT outperforms state-of-the-art PEFT (LoRA and SVD) by 2% to 5% in\nDice with only 3.9% trainable parameters, demonstrating robust adaptation even\nin low-resource settings. The code for SALT is available at:\nhttps://github.com/BioMedIA-MBZUAI/SALT",
+  "hf_url": "https://huggingface.co/papers/2503.16055",
+  "arxiv_url": "https://arxiv.org/abs/2503.16055",
+  "published_at": "2025-03-20T11:42:41.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/BioMedIA-MBZUAI/SALT",
+  "org": null,
+  "tags": [
+    "Parameter-Efficient Fine-Tuning (PEFT)",
+    "Low-Rank Adaptation (LoRA)",
+    "Singular Value Decomposition (SVD)",
+    "SALT (Singular Value Adaptation with Low-Rank Transformation)",
+    "Dice",
+    "medical datasets"
+  ],
+  "authors": [
+    "Abdelrahman Elsayed",
+    "Sarim Hashmi",
+    "Mohammed Elseiagy",
+    "Hu Wang",
+    "Mohammad Yaqub",
+    "Ibrahim Almakky"
+  ]
+}

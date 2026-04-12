@@ -1,0 +1,28 @@
+{
+  "id": "2503.16870",
+  "title": "Sparse Logit Sampling: Accelerating Knowledge Distillation in LLMs",
+  "abstract": "Knowledge distillation can be a cost-effective technique to distill knowledge\nin Large Language Models, if the teacher output logits can be pre-computed and\ncached. However, successfully applying this to pre-training remains largely\nunexplored. In this work, we prove that naive approaches for sparse knowledge\ndistillation such as caching Top-K probabilities, while intuitive, provide\nbiased estimates of teacher probability distribution to the student, resulting\nin suboptimal performance and calibration. We propose an\nimportance-sampling-based method `Random Sampling Knowledge Distillation',\nwhich provides unbiased estimates, preserves the gradient in expectation, and\nrequires storing significantly sparser logits. Our method enables faster\ntraining of student models with marginal overhead (<10%) compared to\ncross-entropy based training, while maintaining competitive performance\ncompared to full distillation, across a range of model sizes from 300M to 3B.",
+  "hf_url": "https://huggingface.co/papers/2503.16870",
+  "arxiv_url": "https://arxiv.org/abs/2503.16870",
+  "published_at": "2025-03-21T05:58:18.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "sparse knowledge distillation",
+    "knowledge distillation",
+    "teacher output logits",
+    "student model",
+    "cross-entropy based training"
+  ],
+  "authors": [
+    "Anshumann",
+    "Mohd Abbas Zaidi",
+    "Akhil Kedia",
+    "Jinwoo Ahn",
+    "Taehwak Kwon",
+    "Kangwook Lee",
+    "Haejun Lee",
+    "Joohyung Lee"
+  ]
+}

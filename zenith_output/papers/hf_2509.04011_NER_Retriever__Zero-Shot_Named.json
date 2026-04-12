@@ -1,0 +1,29 @@
+{
+  "id": "2509.04011",
+  "title": "NER Retriever: Zero-Shot Named Entity Retrieval with Type-Aware\n  Embeddings",
+  "abstract": "We present NER Retriever, a zero-shot retrieval framework for ad-hoc Named\nEntity Retrieval, a variant of Named Entity Recognition (NER), where the types\nof interest are not provided in advance, and a user-defined type description is\nused to retrieve documents mentioning entities of that type. Instead of relying\non fixed schemas or fine-tuned models, our method builds on internal\nrepresentations of large language models (LLMs) to embed both entity mentions\nand user-provided open-ended type descriptions into a shared semantic space. We\nshow that internal representations, specifically the value vectors from\nmid-layer transformer blocks, encode fine-grained type information more\neffectively than commonly used top-layer embeddings. To refine these\nrepresentations, we train a lightweight contrastive projection network that\naligns type-compatible entities while separating unrelated types. The resulting\nentity embeddings are compact, type-aware, and well-suited for nearest-neighbor\nsearch. Evaluated on three benchmarks, NER Retriever significantly outperforms\nboth lexical and dense sentence-level retrieval baselines. Our findings provide\nempirical support for representation selection within LLMs and demonstrate a\npractical solution for scalable, schema-free entity retrieval. The NER\nRetriever Codebase is publicly available at\nhttps://github.com/ShacharOr100/ner_retriever",
+  "hf_url": "https://huggingface.co/papers/2509.04011",
+  "arxiv_url": "https://arxiv.org/abs/2509.04011",
+  "published_at": "2025-09-04T08:42:23.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/ShacharOr100/ner_retriever",
+  "org": null,
+  "tags": [
+    "NER Retriever",
+    "zero-shot retrieval",
+    "Named Entity Retrieval",
+    "Named Entity Recognition",
+    "large language models",
+    "internal representations",
+    "value vectors",
+    "mid-layer transformer blocks",
+    "contrastive projection network",
+    "nearest-neighbor search"
+  ],
+  "authors": [
+    "Or Shachar",
+    "Uri Katz",
+    "Yoav Goldberg",
+    "Oren Glickman"
+  ]
+}

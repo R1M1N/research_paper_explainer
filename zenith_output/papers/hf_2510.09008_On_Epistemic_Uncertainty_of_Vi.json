@@ -1,0 +1,28 @@
+{
+  "id": "2510.09008",
+  "title": "On Epistemic Uncertainty of Visual Tokens for Object Hallucinations in\n  Large Vision-Language Models",
+  "abstract": "Large vision-language models (LVLMs), which integrate a vision encoder (VE)\nwith a large language model, have achieved remarkable success across various\ntasks. However, there are still crucial challenges in LVLMs such as object\nhallucination, generating descriptions of objects that are not in the input\nimage. Here, we argue that uncertain visual tokens within the VE is a key\nfactor that contributes to object hallucination. Our statistical analysis found\nthat there are positive correlations between visual tokens with high epistemic\nuncertainty and the occurrence of hallucinations. Furthermore, we show\ntheoretically and empirically that visual tokens in early VE layers that\nexhibit large representation deviations under small adversarial perturbations\nindicate high epistemic uncertainty. Based on these findings, we propose a\nsimple yet effective strategy to mitigate object hallucination by modifying the\nVE only. Our method comprises a proxy method with adversarial perturbations for\nidentifying uncertain visual tokens efficiently and a method to mask these\nuncertain visual tokens during the self-attention process in the middle layers\nof the VE, suppressing their influence on visual encoding and thus alleviating\nhallucinations. Extensive experiments show that our method significantly\nreduces object hallucinations in LVLMs and can synergistically work with other\nprior arts.",
+  "hf_url": "https://huggingface.co/papers/2510.09008",
+  "arxiv_url": "https://arxiv.org/abs/2510.09008",
+  "published_at": "2025-10-10T05:12:52.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/joohoonlee/Epistemic",
+  "org": "SeoulNatlUniv",
+  "tags": [
+    "vision-language models",
+    "vision encoder",
+    "object hallucination",
+    "visual tokens",
+    "epistemic uncertainty",
+    "adversarial perturbations",
+    "self-attention",
+    "visual encoding"
+  ],
+  "authors": [
+    "Hoigi Seo",
+    "Dong Un Kang",
+    "Hyunjin Cho",
+    "Joohoon Lee",
+    "Se Young Chun"
+  ]
+}

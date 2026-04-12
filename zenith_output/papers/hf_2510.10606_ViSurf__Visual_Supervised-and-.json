@@ -1,0 +1,28 @@
+{
+  "id": "2510.10606",
+  "title": "ViSurf: Visual Supervised-and-Reinforcement Fine-Tuning for Large\n  Vision-and-Language Models",
+  "abstract": "Typical post-training paradigms for Large Vision-and-Language Models (LVLMs)\ninclude Supervised Fine-Tuning (SFT) and Reinforcement Learning with Verifiable\nRewards (RLVR). SFT leverages external guidance to inject new knowledge,\nwhereas RLVR utilizes internal reinforcement to enhance reasoning capabilities\nand overall performance. However, our analysis reveals that SFT often leads to\nsub-optimal performance, while RLVR struggles with tasks that exceed the\nmodel's internal knowledge base. To address these limitations, we propose\nViSurf (Visual Supervised-and-Reinforcement\nFine-Tuning), a unified post-training paradigm that integrates the\nstrengths of both SFT and RLVR within a single stage. We analyze the derivation\nof the SFT and RLVR objectives to establish the ViSurf objective, providing a\nunified perspective on these two paradigms. The core of ViSurf involves\ninjecting ground-truth labels into the RLVR rollouts, thereby providing\nsimultaneous external supervision and internal reinforcement. Furthermore, we\nintroduce three novel reward control strategies to stabilize and optimize the\ntraining process. Extensive experiments across several diverse benchmarks\ndemonstrate the effectiveness of ViSurf, outperforming both individual SFT,\nRLVR, and two-stage SFT \\textrightarrow RLVR. In-depth analysis corroborates\nthese findings, validating the derivation and design principles of ViSurf.",
+  "hf_url": "https://huggingface.co/papers/2510.10606",
+  "arxiv_url": "https://arxiv.org/abs/2510.10606",
+  "published_at": "2025-10-12T13:42:55.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Supervised Fine-Tuning",
+    "Reinforcement Learning with Verifiable Rewards",
+    "Large Vision-and-Language Models",
+    "ground-truth labels",
+    "RLVR rollouts",
+    "reward control strategies"
+  ],
+  "authors": [
+    "Yuqi Liu",
+    "Liangyu Chen",
+    "Jiazhen Liu",
+    "Mingkang Zhu",
+    "Zhisheng Zhong",
+    "Bei Yu",
+    "Jiaya Jia"
+  ]
+}

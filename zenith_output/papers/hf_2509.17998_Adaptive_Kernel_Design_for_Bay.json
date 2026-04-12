@@ -1,0 +1,32 @@
+{
+  "id": "2509.17998",
+  "title": "Adaptive Kernel Design for Bayesian Optimization Is a Piece of CAKE with\n  LLMs",
+  "abstract": "The efficiency of Bayesian optimization (BO) relies heavily on the choice of\nthe Gaussian process (GP) kernel, which plays a central role in balancing\nexploration and exploitation under limited evaluation budgets. Traditional BO\nmethods often rely on fixed or heuristic kernel selection strategies, which can\nresult in slow convergence or suboptimal solutions when the chosen kernel is\npoorly suited to the underlying objective function. To address this limitation,\nwe propose a freshly-baked Context-Aware Kernel Evolution (CAKE) to enhance BO\nwith large language models (LLMs). Concretely, CAKE leverages LLMs as the\ncrossover and mutation operators to adaptively generate and refine GP kernels\nbased on the observed data throughout the optimization process. To maximize the\npower of CAKE, we further propose BIC-Acquisition Kernel Ranking (BAKER) to\nselect the most effective kernel through balancing the model fit measured by\nthe Bayesian information criterion (BIC) with the expected improvement at each\niteration of BO. Extensive experiments demonstrate that our fresh CAKE-based BO\nmethod consistently outperforms established baselines across a range of\nreal-world tasks, including hyperparameter optimization, controller tuning, and\nphotonic chip design. Our code is publicly available at\nhttps://github.com/cake4bo/cake.",
+  "hf_url": "https://huggingface.co/papers/2509.17998",
+  "arxiv_url": "https://arxiv.org/abs/2509.17998",
+  "published_at": "2025-09-22T16:39:12.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/richardcsuwandi/cake",
+  "org": null,
+  "tags": [
+    "Gaussian process",
+    "Bayesian optimization",
+    "kernel",
+    "exploration",
+    "exploitation",
+    "Bayesian information criterion",
+    "expected improvement",
+    "BIC-Acquisition Kernel Ranking",
+    "hyperparameter optimization",
+    "controller tuning",
+    "photonic chip design"
+  ],
+  "authors": [
+    "Richard Cornelius Suwandi",
+    "Feng Yin",
+    "Juntao Wang",
+    "Renjie Li",
+    "Tsung-Hui Chang",
+    "Sergios Theodoridis"
+  ]
+}

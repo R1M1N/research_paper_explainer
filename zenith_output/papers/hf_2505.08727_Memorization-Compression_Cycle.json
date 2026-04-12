@@ -1,0 +1,28 @@
+{
+  "id": "2505.08727",
+  "title": "Memorization-Compression Cycles Improve Generalization",
+  "abstract": "We prove theoretically that generalization improves not only through data\nscaling but also by compressing internal representations. To operationalize\nthis insight, we introduce the Information Bottleneck Language Modeling (IBLM)\nobjective, which reframes language modeling as a constrained optimization\nproblem: minimizing representation entropy subject to optimal prediction\nperformance. Empirically, we observe an emergent memorization-compression cycle\nduring LLM pretraining, evidenced by oscillation positive/negative gradient\nalignment between cross-entropy and Matrix-Based Entropy (MBE), a measure of\nrepresentation entropy. This pattern closely mirrors the predictive-compressive\ntrade-off prescribed by IBLM and also parallels the biological alternation\nbetween awake learning and sleep consolidation. Motivated by this observation,\nwe propose Gated Phase Transition (GAPT), a training algorithm that adaptively\nswitches between memorization and compression phases. When applied to GPT-2\npretraining on FineWeb dataset, GAPT reduces MBE by 50% and improves\ncross-entropy by 4.8%. GAPT improves OOD generalizatino by 35% in a pretraining\ntask on arithmetic multiplication. In a setting designed to simulate\ncatastrophic forgetting, GAPT reduces interference by compressing and\nseparating representations, achieving a 97% improvement in separation -\nparalleling the functional role of sleep consolidation.",
+  "hf_url": "https://huggingface.co/papers/2505.08727",
+  "arxiv_url": "https://arxiv.org/abs/2505.08727",
+  "published_at": "2025-05-13T16:37:54.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Information Bottleneck Language Modeling",
+    "IBLM",
+    "constrained optimization",
+    "representation entropy",
+    "Matrix-Based Entropy",
+    "MBE",
+    "Gated Phase Transition",
+    "GAPT",
+    "FineWeb dataset",
+    "OOD generalization",
+    "catastrophic forgetting",
+    "sleep consolidation"
+  ],
+  "authors": [
+    "Fangyuan Yu"
+  ]
+}

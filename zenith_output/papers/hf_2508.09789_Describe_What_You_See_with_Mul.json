@@ -1,0 +1,28 @@
+{
+  "id": "2508.09789",
+  "title": "Describe What You See with Multimodal Large Language Models to Enhance\n  Video Recommendations",
+  "abstract": "Existing video recommender systems rely primarily on user-defined metadata or\non low-level visual and acoustic signals extracted by specialised encoders.\nThese low-level features describe what appears on the screen but miss deeper\nsemantics such as intent, humour, and world knowledge that make clips resonate\nwith viewers. For example, is a 30-second clip simply a singer on a rooftop, or\nan ironic parody filmed amid the fairy chimneys of Cappadocia, Turkey? Such\ndistinctions are critical to personalised recommendations yet remain invisible\nto traditional encoding pipelines. In this paper, we introduce a simple,\nrecommendation system-agnostic zero-finetuning framework that injects\nhigh-level semantics into the recommendation pipeline by prompting an\noff-the-shelf Multimodal Large Language Model (MLLM) to summarise each clip\ninto a rich natural-language description (e.g. \"a superhero parody with\nslapstick fights and orchestral stabs\"), bridging the gap between raw content\nand user intent. We use MLLM output with a state-of-the-art text encoder and\nfeed it into standard collaborative, content-based, and generative\nrecommenders. On the MicroLens-100K dataset, which emulates user interactions\nwith TikTok-style videos, our framework consistently surpasses conventional\nvideo, audio, and metadata features in five representative models. Our findings\nhighlight the promise of leveraging MLLMs as on-the-fly knowledge extractors to\nbuild more intent-aware video recommenders.",
+  "hf_url": "https://huggingface.co/papers/2508.09789",
+  "arxiv_url": "https://arxiv.org/abs/2508.09789",
+  "published_at": "2025-08-13T13:19:31.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Model",
+    "MLLM",
+    "natural-language description",
+    "text encoder",
+    "collaborative recommenders",
+    "content-based recommenders",
+    "generative recommenders",
+    "MicroLens-100K dataset",
+    "TikTok-style videos",
+    "intent-aware video recommenders"
+  ],
+  "authors": [
+    "Marco De Nadai",
+    "Andreas Damianou",
+    "Mounia Lalmas"
+  ]
+}

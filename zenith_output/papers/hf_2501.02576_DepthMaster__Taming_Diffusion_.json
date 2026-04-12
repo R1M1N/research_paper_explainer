@@ -1,0 +1,34 @@
+{
+  "id": "2501.02576",
+  "title": "DepthMaster: Taming Diffusion Models for Monocular Depth Estimation",
+  "abstract": "Monocular depth estimation within the diffusion-denoising paradigm\ndemonstrates impressive generalization ability but suffers from low inference\nspeed. Recent methods adopt a single-step deterministic paradigm to improve\ninference efficiency while maintaining comparable performance. However, they\noverlook the gap between generative and discriminative features, leading to\nsuboptimal results. In this work, we propose DepthMaster, a single-step\ndiffusion model designed to adapt generative features for the discriminative\ndepth estimation task. First, to mitigate overfitting to texture details\nintroduced by generative features, we propose a Feature Alignment module, which\nincorporates high-quality semantic features to enhance the denoising network's\nrepresentation capability. Second, to address the lack of fine-grained details\nin the single-step deterministic framework, we propose a Fourier Enhancement\nmodule to adaptively balance low-frequency structure and high-frequency\ndetails. We adopt a two-stage training strategy to fully leverage the potential\nof the two modules. In the first stage, we focus on learning the global scene\nstructure with the Feature Alignment module, while in the second stage, we\nexploit the Fourier Enhancement module to improve the visual quality. Through\nthese efforts, our model achieves state-of-the-art performance in terms of\ngeneralization and detail preservation, outperforming other diffusion-based\nmethods across various datasets. Our project page can be found at\nhttps://indu1ge.github.io/DepthMaster_page.",
+  "hf_url": "https://huggingface.co/papers/2501.02576",
+  "arxiv_url": "https://arxiv.org/abs/2501.02576",
+  "published_at": "2025-01-05T15:18:32.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/indu1ge/DepthMaster",
+  "org": null,
+  "tags": [
+    "diffusion-denoising paradigm",
+    "monocular depth estimation",
+    "deterministic paradigm",
+    "generative features",
+    "discriminative features",
+    "DepthMaster",
+    "Feature Alignment module",
+    "Fourier Enhancement module",
+    "two-stage training strategy",
+    "global scene structure",
+    "visual quality"
+  ],
+  "authors": [
+    "Ziyang Song",
+    "Zerong Wang",
+    "Bo Li",
+    "Hao Zhang",
+    "Ruijie Zhu",
+    "Li Liu",
+    "Peng-Tao Jiang",
+    "Tianzhu Zhang"
+  ]
+}

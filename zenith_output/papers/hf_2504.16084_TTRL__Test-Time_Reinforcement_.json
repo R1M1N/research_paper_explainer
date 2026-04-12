@@ -1,0 +1,34 @@
+{
+  "id": "2504.16084",
+  "title": "TTRL: Test-Time Reinforcement Learning",
+  "abstract": "This paper investigates Reinforcement Learning (RL) on data without explicit\nlabels for reasoning tasks in Large Language Models (LLMs). The core challenge\nof the problem is reward estimation during inference while not having access to\nground-truth information. While this setting appears elusive, we find that\ncommon practices in Test-Time Scaling (TTS), such as majority voting, yield\nsurprisingly effective rewards suitable for driving RL training. In this work,\nwe introduce Test-Time Reinforcement Learning (TTRL), a novel method for\ntraining LLMs using RL on unlabeled data. TTRL enables self-evolution of LLMs\nby utilizing the priors in the pre-trained models. Our experiments demonstrate\nthat TTRL consistently improves performance across a variety of tasks and\nmodels. Notably, TTRL boosts the pass@1 performance of Qwen-2.5-Math-7B by\napproximately 159% on the AIME 2024 with only unlabeled test data. Furthermore,\nalthough TTRL is only supervised by the Maj@N metric, TTRL has demonstrated\nperformance to consistently surpass the upper limit of the initial model, and\napproach the performance of models trained directly on test data with\nground-truth labels. Our experimental findings validate the general\neffectiveness of TTRL across various tasks, and highlight TTRL's potential for\nbroader tasks and domains. GitHub: https://github.com/PRIME-RL/TTRL",
+  "hf_url": "https://huggingface.co/papers/2504.16084",
+  "arxiv_url": "https://arxiv.org/abs/2504.16084",
+  "published_at": "2025-04-22T17:59:56.000Z",
+  "upvotes": 120,
+  "github_url": "https://github.com/PRIME-RL/TTRL",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning (RL)",
+    "Large Language Models (LLMs)",
+    "reward estimation",
+    "Test-Time Scaling (TTS)",
+    "Test-Time Reinforcement Learning (TTRL)",
+    "pre-trained models",
+    "Qwen-2.5-Math-7B",
+    "AIME 2024",
+    "Maj@N metric"
+  ],
+  "authors": [
+    "Yuxin Zuo",
+    "Kaiyan Zhang",
+    "Shang Qu",
+    "Li Sheng",
+    "Xuekai Zhu",
+    "Biqing Qi",
+    "Youbang Sun",
+    "Ganqu Cui",
+    "Ning Ding",
+    "Bowen Zhou"
+  ]
+}

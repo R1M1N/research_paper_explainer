@@ -1,0 +1,43 @@
+{
+  "id": "2505.02387",
+  "title": "RM-R1: Reward Modeling as Reasoning",
+  "abstract": "Reward modeling is essential for aligning large language models (LLMs) with\nhuman preferences, especially through reinforcement learning from human\nfeedback (RLHF). To provide accurate reward signals, a reward model (RM) should\nstimulate deep thinking and conduct interpretable reasoning before assigning a\nscore or a judgment. However, existing RMs either produce opaque scalar scores\nor directly generate the prediction of a preferred answer, making them struggle\nto integrate natural language critiques, thus lacking interpretability.\nInspired by recent advances of long chain-of-thought (CoT) on\nreasoning-intensive tasks, we hypothesize and validate that integrating\nreasoning capabilities into reward modeling significantly enhances RM's\ninterpretability and performance. In this work, we introduce a new class of\ngenerative reward models -- Reasoning Reward Models (ReasRMs) -- which\nformulate reward modeling as a reasoning task. We propose a reasoning-oriented\ntraining pipeline and train a family of ReasRMs, RM-R1. The training consists\nof two key stages: (1) distillation of high-quality reasoning chains and (2)\nreinforcement learning with verifiable rewards. RM-R1 improves LLM rollouts by\nself-generating reasoning traces or chat-specific rubrics and evaluating\ncandidate responses against them. Empirically, our models achieve\nstate-of-the-art or near state-of-the-art performance of generative RMs across\nmultiple comprehensive reward model benchmarks, outperforming much larger\nopen-weight models (e.g., Llama3.1-405B) and proprietary ones (e.g., GPT-4o) by\nup to 13.8%. Beyond final performance, we perform thorough empirical analysis\nto understand the key ingredients of successful ReasRM training. To facilitate\nfuture research, we release six ReasRM models along with code and data at\nhttps://github.com/RM-R1-UIUC/RM-R1.",
+  "hf_url": "https://huggingface.co/papers/2505.02387",
+  "arxiv_url": "https://arxiv.org/abs/2505.02387",
+  "published_at": "2025-05-05T06:11:12.000Z",
+  "upvotes": 81,
+  "github_url": "https://github.com/RM-R1-UIUC/RM-R1",
+  "org": null,
+  "tags": [
+    "reward modeling",
+    "reinforcement learning from human feedback (RLHF)",
+    "reward model (RM)",
+    "long chain-of-thought (CoT)",
+    "reasoning capabilities",
+    "Reasoning Reward Models (ReasRMs)",
+    "reasoning-oriented training pipeline",
+    "high-quality reasoning chains",
+    "reinforcement learning with verifiable rewards",
+    "LLM rollouts",
+    "reasoning traces",
+    "chat-specific rubrics",
+    "state-of-the-art performance",
+    "reward model benchmarks",
+    "Llama3.1-405B",
+    "GPT-4o"
+  ],
+  "authors": [
+    "Xiusi Chen",
+    "Gaotang Li",
+    "Ziqi Wang",
+    "Bowen Jin",
+    "Cheng Qian",
+    "Yu Wang",
+    "Hongru Wang",
+    "Yu Zhang",
+    "Denghui Zhang",
+    "Tong Zhang",
+    "Hanghang Tong",
+    "Heng Ji"
+  ]
+}

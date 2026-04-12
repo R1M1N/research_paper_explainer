@@ -1,0 +1,39 @@
+{
+  "id": "2505.17667",
+  "title": "QwenLong-L1: Towards Long-Context Large Reasoning Models with\n  Reinforcement Learning",
+  "abstract": "Recent large reasoning models (LRMs) have demonstrated strong reasoning\ncapabilities through reinforcement learning (RL). These improvements have\nprimarily been observed within the short-context reasoning tasks. In contrast,\nextending LRMs to effectively process and reason on long-context inputs via RL\nremains a critical unsolved challenge. To bridge this gap, we first formalize\nthe paradigm of long-context reasoning RL, and identify key challenges in\nsuboptimal training efficiency and unstable optimization process. To address\nthese issues, we propose QwenLong-L1, a framework that adapts short-context\nLRMs to long-context scenarios via progressive context scaling. Specifically,\nwe utilize a warm-up supervised fine-tuning (SFT) stage to establish a robust\ninitial policy, followed by a curriculum-guided phased RL technique to\nstabilize the policy evolution, and enhanced with a difficulty-aware\nretrospective sampling strategy to incentivize the policy exploration.\nExperiments on seven long-context document question-answering benchmarks\ndemonstrate that QwenLong-L1-32B outperforms flagship LRMs like OpenAI-o3-mini\nand Qwen3-235B-A22B, achieving performance on par with\nClaude-3.7-Sonnet-Thinking, demonstrating leading performance among\nstate-of-the-art LRMs. This work advances the development of practical\nlong-context LRMs capable of robust reasoning across information-intensive\nenvironments.",
+  "hf_url": "https://huggingface.co/papers/2505.17667",
+  "arxiv_url": "https://arxiv.org/abs/2505.17667",
+  "published_at": "2025-05-23T09:31:55.000Z",
+  "upvotes": 88,
+  "github_url": "https://github.com/Tongyi-Zhiwen/QwenLong-L1",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "long-context reasoning",
+    "short-context reasoning",
+    "training efficiency",
+    "optimization process",
+    "QwenLong-L1",
+    "progressive context scaling",
+    "supervised fine-tuning",
+    "curriculum-guided phased RL",
+    "difficulty-aware retrospective sampling",
+    "document question-answering benchmarks",
+    "OpenAI-o3-mini",
+    "Qwen3-235B-A22B",
+    "Claude-3.7-Sonnet-Thinking"
+  ],
+  "authors": [
+    "Fanqi Wan",
+    "Weizhou Shen",
+    "Shengyi Liao",
+    "Yingcheng Shi",
+    "Chenliang Li",
+    "Ziyi Yang",
+    "Ji Zhang",
+    "Fei Huang",
+    "Jingren Zhou",
+    "Ming Yan"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2510.07790",
+  "title": "GCPO: When Contrast Fails, Go Gold",
+  "abstract": "Reinforcement learning has been widely applied to enhance the reasoning\ncapabilities of large language models. Extending the inference limits of\nsmaller models has become a prominent research focus. However, algorithms such\nas Group Relative Policy Optimization (GRPO) suffer from a clear drawback: the\nupper bound of a model's rollout responses is entirely determined by the model\nitself, preventing the acquisition of knowledge from samples that are either\nall incorrect or all correct. In this paper, we introduce Group Contrastive\nPolicy Optimization (GCPO), a method that incorporates external standard\nreference answers. When the model cannot solve a problem, the reference answer\nsupplies the correct response, steering the model toward an unequivocally\naccurate update direction. This approach offers two main advantages: (1) it\nimproves training efficiency by fully utilizing every sample; (2) it enables\nthe model to emulate the problem solving strategy of the reference answer\nduring training, thereby enhancing generalization in reasoning. GCPO achieves\noutstanding results across multiple benchmark datasets, yielding substantial\nimprovements over the baseline model. Our code is available at:\nhttps://github.com/AchoWu/GCPO.",
+  "hf_url": "https://huggingface.co/papers/2510.07790",
+  "arxiv_url": "https://arxiv.org/abs/2510.07790",
+  "published_at": "2025-10-09T05:09:06.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/AchoWu/GCPO",
+  "org": "tencent",
+  "tags": [
+    "Group Relative Policy Optimization (GRPO)",
+    "Group Contrastive Policy Optimization (GCPO)",
+    "reinforcement learning",
+    "large language models",
+    "rollout responses",
+    "reference answers",
+    "training efficiency",
+    "generalization"
+  ],
+  "authors": [
+    "Hao Wu",
+    "Wei Liu"
+  ]
+}

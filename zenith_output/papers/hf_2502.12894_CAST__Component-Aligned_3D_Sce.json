@@ -1,0 +1,32 @@
+{
+  "id": "2502.12894",
+  "title": "CAST: Component-Aligned 3D Scene Reconstruction from an RGB Image",
+  "abstract": "Recovering high-quality 3D scenes from a single RGB image is a challenging\ntask in computer graphics. Current methods often struggle with domain-specific\nlimitations or low-quality object generation. To address these, we propose CAST\n(Component-Aligned 3D Scene Reconstruction from a Single RGB Image), a novel\nmethod for 3D scene reconstruction and recovery. CAST starts by extracting\nobject-level 2D segmentation and relative depth information from the input\nimage, followed by using a GPT-based model to analyze inter-object spatial\nrelationships. This enables the understanding of how objects relate to each\nother within the scene, ensuring more coherent reconstruction. CAST then\nemploys an occlusion-aware large-scale 3D generation model to independently\ngenerate each object's full geometry, using MAE and point cloud conditioning to\nmitigate the effects of occlusions and partial object information, ensuring\naccurate alignment with the source image's geometry and texture. To align each\nobject with the scene, the alignment generation model computes the necessary\ntransformations, allowing the generated meshes to be accurately placed and\nintegrated into the scene's point cloud. Finally, CAST incorporates a\nphysics-aware correction step that leverages a fine-grained relation graph to\ngenerate a constraint graph. This graph guides the optimization of object\nposes, ensuring physical consistency and spatial coherence. By utilizing Signed\nDistance Fields (SDF), the model effectively addresses issues such as\nocclusions, object penetration, and floating objects, ensuring that the\ngenerated scene accurately reflects real-world physical interactions. CAST can\nbe leveraged in robotics, enabling efficient real-to-simulation workflows and\nproviding realistic, scalable simulation environments for robotic systems.",
+  "hf_url": "https://huggingface.co/papers/2502.12894",
+  "arxiv_url": "https://arxiv.org/abs/2502.12894",
+  "published_at": "2025-02-18T14:29:52.000Z",
+  "upvotes": 18,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "CAPT",
+    "GPT-based model",
+    "occlusion-aware large-scale 3D generation model",
+    "MAE",
+    "point cloud conditioning",
+    "alignment generation model",
+    "constraint graph",
+    "Signed Distance Fields (SDF)"
+  ],
+  "authors": [
+    "Kaixin Yao",
+    "Longwen Zhang",
+    "Xinhao Yan",
+    "Yan Zeng",
+    "Qixuan Zhang",
+    "Lan Xu",
+    "Wei Yang",
+    "Jiayuan Gu",
+    "Jingyi Yu"
+  ]
+}

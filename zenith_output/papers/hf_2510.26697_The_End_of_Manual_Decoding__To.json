@@ -1,0 +1,40 @@
+{
+  "id": "2510.26697",
+  "title": "The End of Manual Decoding: Towards Truly End-to-End Language Models",
+  "abstract": "The \"end-to-end\" label for LLMs is a misnomer. In practice, they depend on a\nnon-differentiable decoding process that requires laborious, hand-tuning of\nhyperparameters like temperature and top-p. This paper introduces AutoDeco, a\nnovel architecture that enables truly \"end-to-end\" generation by learning to\ncontrol its own decoding strategy. We augment the standard transformer with\nlightweight heads that, at each step, dynamically predict context-specific\ntemperature and top-p values alongside the next-token logits. This approach\ntransforms decoding into a parametric, token-level process, allowing the model\nto self-regulate its sampling strategy within a single forward pass.\n  Through extensive experiments on eight benchmarks, we demonstrate that\nAutoDeco not only significantly outperforms default decoding strategies but\nalso achieves performance comparable to an oracle-tuned baseline derived from\n\"hacking the test set\"-a practical upper bound for any static method.\nCrucially, we uncover an emergent capability for instruction-based decoding\ncontrol: the model learns to interpret natural language commands (e.g.,\n\"generate with low randomness\") and adjusts its predicted temperature and top-p\non a token-by-token basis, opening a new paradigm for steerable and interactive\nLLM decoding.",
+  "hf_url": "https://huggingface.co/papers/2510.26697",
+  "arxiv_url": "https://arxiv.org/abs/2510.26697",
+  "published_at": "2025-10-30T17:01:43.000Z",
+  "upvotes": 117,
+  "github_url": "https://github.com/Zacks917/AutoDeco",
+  "org": "tencent",
+  "tags": [
+    "LLMs",
+    "end-to-end",
+    "decoding process",
+    "hyperparameters",
+    "temperature",
+    "top-p",
+    "AutoDeco",
+    "transformer",
+    "lightweight heads",
+    "next-token logits",
+    "parametric",
+    "token-level process",
+    "self-regulation",
+    "sampling strategy",
+    "instruction-based decoding control",
+    "natural language commands"
+  ],
+  "authors": [
+    "Zhichao Wang",
+    "Dongyang Ma",
+    "Xinting Huang",
+    "Deng Cai",
+    "Tian Lan",
+    "Jiahao Xu",
+    "Haitao Mi",
+    "Xiaoying Tang",
+    "Yan Wang"
+  ]
+}

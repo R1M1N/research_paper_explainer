@@ -1,0 +1,20 @@
+{
+  "id": "2512.21734",
+  "title": "Knot Forcing: Taming Autoregressive Video Diffusion Models for Real-time Infinite Interactive Portrait Animation",
+  "abstract": "Real-time portrait animation is essential for interactive applications such as virtual assistants and live avatars, requiring high visual fidelity, temporal coherence, ultra-low latency, and responsive control from dynamic inputs like reference images and driving signals. While diffusion-based models achieve strong quality, their non-causal nature hinders streaming deployment. Causal autoregressive video generation approaches enable efficient frame-by-frame generation but suffer from error accumulation, motion discontinuities at chunk boundaries, and degraded long-term consistency. In this work, we present a novel streaming framework named Knot Forcing for real-time portrait animation that addresses these challenges through three key designs: (1) a chunk-wise generation strategy with global identity preservation via cached KV states of the reference image and local temporal modeling using sliding window attention; (2) a temporal knot module that overlaps adjacent chunks and propagates spatio-temporal cues via image-to-video conditioning to smooth inter-chunk motion transitions; and (3) A \"running ahead\" mechanism that dynamically updates the reference frame's temporal coordinate during inference, keeping its semantic context ahead of the current rollout frame to support long-term coherence. Knot Forcing enables high-fidelity, temporally consistent, and interactive portrait animation over infinite sequences, achieving real-time performance with strong visual stability on consumer-grade GPUs.",
+  "hf_url": "https://huggingface.co/papers/2512.21734",
+  "arxiv_url": "https://arxiv.org/abs/2512.21734",
+  "published_at": "2025-12-25T16:34:56.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": "AlibabaTongyiLab",
+  "tags": [],
+  "authors": [
+    "Steven Xiao",
+    "Xindi Zhang",
+    "Dechao Meng",
+    "Qi Wang",
+    "Peng Zhang",
+    "Bang Zhang"
+  ]
+}

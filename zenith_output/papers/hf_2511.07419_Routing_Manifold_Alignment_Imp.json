@@ -1,0 +1,27 @@
+{
+  "id": "2511.07419",
+  "title": "Routing Manifold Alignment Improves Generalization of Mixture-of-Experts\n  LLMs",
+  "abstract": "Sparse Mixture-of-Experts (MoE) have been widely adopted in recent large\nlanguage models since it can efficiently scale up the model capability without\nincreasing the inference cost. However, evaluations on broad downstream tasks\nreveal a consistent suboptimality of the routers in existing MoE LLMs, which\nresults in a severe performance gap (e.g., 10-20% in accuracy) to the optimal\nrouting. In this paper, we show that aligning the manifold of routing weights\nwith that of task embedding can effectively reduce the gap and improve MoE\nLLMs' generalization performance. Our method, \"Routing Manifold Alignment\n(RoMA)\", introduces an additional manifold regularization term in the\npost-training objective and only requires lightweight finetuning of routers\n(with other parameters frozen). Specifically, the regularization encourages the\nrouting weights of each sample to be close to those of its successful neighbors\n(whose routing weights lead to correct answers) in a task embedding space.\nConsequently, samples targeting similar tasks will share similar expert choices\nacross layers. Building such bindings between tasks and experts over different\nsamples is essential to achieve better generalization. Moreover, RoMA\ndemonstrates the advantage of unifying the task understanding (by embedding\nmodels) with solution generation (by MoE LLMs). In experiments, we finetune\nrouters in OLMoE, DeepSeekMoE, and Qwen3-MoE using RoMA. Evaluations on diverse\nbenchmarks and extensive comparisons with baselines show the substantial\nimprovement brought by RoMA.",
+  "hf_url": "https://huggingface.co/papers/2511.07419",
+  "arxiv_url": "https://arxiv.org/abs/2511.07419",
+  "published_at": "2025-11-10T18:59:53.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/tianyi-lab/RoMA",
+  "org": null,
+  "tags": [
+    "Sparse Mixture-of-Experts",
+    "MoE",
+    "routing weights",
+    "task embedding",
+    "manifold regularization",
+    "RoMA",
+    "OLMoE",
+    "DeepSeekMoE",
+    "Qwen3-MoE"
+  ],
+  "authors": [
+    "Zhongyang Li",
+    "Ziyue Li",
+    "Tianyi Zhou"
+  ]
+}

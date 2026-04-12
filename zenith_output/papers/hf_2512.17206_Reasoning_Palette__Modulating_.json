@@ -1,0 +1,38 @@
+{
+  "id": "2512.17206",
+  "title": "Reasoning Palette: Modulating Reasoning via Latent Contextualization for Controllable Exploration for (V)LMs",
+  "abstract": "Exploration capacity shapes both inference-time performance and reinforcement learning (RL) training for large (vision-) language models, as stochastic sampling often yields redundant reasoning paths with little high-level diversity. This paper proposes Reasoning Palette, a novel latent-modulation framework that endows the model with a stochastic latent variable for strategic contextualization, guiding its internal planning prior to token generation. This latent context is inferred from the mean-pooled embedding of a question-answer pair via a variational autoencoder (VAE), where each sampled latent potentially encodes a distinct reasoning context. During inference, a sampled latent is decoded into learnable token prefixes and prepended to the input prompt, modulating the model's internal reasoning trajectory. In this way, the model performs internal sampling over reasoning strategies prior to output generation, which shapes the style and structure of the entire response sequence. A brief supervised fine-tuning (SFT) warm-up phase allows the model to adapt to this latent conditioning. Within RL optimization, Reasoning Palette facilitates structured exploration by enabling on-demand injection for diverse reasoning modes, significantly enhancing exploration efficiency and sustained learning capability. Experiments across multiple reasoning benchmarks demonstrate that our method enables interpretable and controllable control over the (vision-) language model's strategic behavior, thereby achieving consistent performance gains over standard RL methods.",
+  "hf_url": "https://huggingface.co/papers/2512.17206",
+  "arxiv_url": "https://arxiv.org/abs/2512.17206",
+  "published_at": "2025-12-19T03:32:53.000Z",
+  "upvotes": 20,
+  "github_url": null,
+  "org": "alibaba-inc",
+  "tags": [
+    "latent-modulation framework",
+    "stochastic latent variable",
+    "strategic contextualization",
+    "variational autoencoder (VAE)",
+    "latent context",
+    "mean-pooled embedding",
+    "token prefixes",
+    "internal reasoning trajectory",
+    "supervised fine-tuning (SFT)",
+    "structured exploration",
+    "diverse reasoning modes",
+    "reinforcement learning (RL)",
+    "strategic behavior"
+  ],
+  "authors": [
+    "Rujiao Long",
+    "Yang Li",
+    "Xingyao Zhang",
+    "Weixun Wang",
+    "Tianqianjin Lin",
+    "Xi Zhao",
+    "Yuchi Xu",
+    "Wenbo Su",
+    "Junchi Yan",
+    "Bo Zheng"
+  ]
+}

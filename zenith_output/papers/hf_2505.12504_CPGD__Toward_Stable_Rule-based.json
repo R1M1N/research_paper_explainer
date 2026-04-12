@@ -1,0 +1,34 @@
+{
+  "id": "2505.12504",
+  "title": "CPGD: Toward Stable Rule-based Reinforcement Learning for Language\n  Models",
+  "abstract": "Recent advances in rule-based reinforcement learning (RL) have significantly\nimproved the reasoning capability of language models (LMs) with rule-based\nrewards. However, existing RL methods -- such as GRPO, REINFORCE++, and RLOO --\noften suffer from training instability, where large policy updates and improper\nclipping can lead to training collapse. To address this issue, we propose\nClipped Policy Gradient Optimization with Policy Drift (CPGD), a novel\nalgorithm designed to stabilize policy learning in LMs. CPGD introduces a\npolicy drift constraint based on KL divergence to dynamically regularize policy\nupdates, and leverages a clip mechanism on the logarithm of the ratio to\nprevent excessive policy updates. We provide theoretical justification for CPGD\nand demonstrate through empirical analysis that it mitigates the instability\nobserved in prior approaches. Furthermore, we show that CPGD significantly\nimproves performance while maintaining training stability. Our implementation\nbalances theoretical rigor with practical usability, offering a robust\nalternative for RL in the post-training of LMs. We release our code at\nhttps://github.com/ModalMinds/MM-EUREKA.",
+  "hf_url": "https://huggingface.co/papers/2505.12504",
+  "arxiv_url": "https://arxiv.org/abs/2505.12504",
+  "published_at": "2025-05-18T17:44:53.000Z",
+  "upvotes": 24,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "rule-based reinforcement learning",
+    "reinforcement learning",
+    "language models",
+    "GRPO",
+    "REINFORCE++",
+    "RLOO",
+    "Clipped Policy Gradient Optimization with Policy Drift",
+    "CPGD",
+    "policy drift constraint",
+    "KL divergence",
+    "policy updates",
+    "training instability"
+  ],
+  "authors": [
+    "Zongkai Liu",
+    "Fanqing Meng",
+    "Lingxiao Du",
+    "Zhixiang Zhou",
+    "Chao Yu",
+    "Wenqi Shao",
+    "Qiaosheng Zhang"
+  ]
+}

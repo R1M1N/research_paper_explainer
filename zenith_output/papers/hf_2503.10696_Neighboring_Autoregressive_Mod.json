@@ -1,0 +1,38 @@
+{
+  "id": "2503.10696",
+  "title": "Neighboring Autoregressive Modeling for Efficient Visual Generation",
+  "abstract": "Visual autoregressive models typically adhere to a raster-order ``next-token\nprediction\" paradigm, which overlooks the spatial and temporal locality\ninherent in visual content. Specifically, visual tokens exhibit significantly\nstronger correlations with their spatially or temporally adjacent tokens\ncompared to those that are distant. In this paper, we propose Neighboring\nAutoregressive Modeling (NAR), a novel paradigm that formulates autoregressive\nvisual generation as a progressive outpainting procedure, following a\nnear-to-far ``next-neighbor prediction\" mechanism. Starting from an initial\ntoken, the remaining tokens are decoded in ascending order of their Manhattan\ndistance from the initial token in the spatial-temporal space, progressively\nexpanding the boundary of the decoded region. To enable parallel prediction of\nmultiple adjacent tokens in the spatial-temporal space, we introduce a set of\ndimension-oriented decoding heads, each predicting the next token along a\nmutually orthogonal dimension. During inference, all tokens adjacent to the\ndecoded tokens are processed in parallel, substantially reducing the model\nforward steps for generation. Experiments on ImageNet256times 256 and UCF101\ndemonstrate that NAR achieves 2.4times and 8.6times higher throughput\nrespectively, while obtaining superior FID/FVD scores for both image and video\ngeneration tasks compared to the PAR-4X approach. When evaluating on\ntext-to-image generation benchmark GenEval, NAR with 0.8B parameters\noutperforms Chameleon-7B while using merely 0.4 of the training data. Code is\navailable at https://github.com/ThisisBillhe/NAR.",
+  "hf_url": "https://huggingface.co/papers/2503.10696",
+  "arxiv_url": "https://arxiv.org/abs/2503.10696",
+  "published_at": "2025-03-12T05:52:27.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/ThisisBillhe/NAR",
+  "org": null,
+  "tags": [
+    "visual autoregressive models",
+    "next-token prediction",
+    "spatial locality",
+    "temporal locality",
+    "visual tokens",
+    "Neighboring Autoregressive Modeling",
+    "NAR",
+    "progressive outpainting",
+    "Manhattan distance",
+    "spatial-temporal space",
+    "dimension-oriented decoding heads",
+    "FID scores",
+    "FVD scores",
+    "text-to-image generation",
+    "GenEval",
+    "Chameleon-7B"
+  ],
+  "authors": [
+    "Yefei He",
+    "Yuanyu He",
+    "Shaoxuan He",
+    "Feng Chen",
+    "Hong Zhou",
+    "Kaipeng Zhang",
+    "Bohan Zhuang"
+  ]
+}

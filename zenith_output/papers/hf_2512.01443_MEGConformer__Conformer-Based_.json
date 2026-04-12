@@ -1,0 +1,25 @@
+{
+  "id": "2512.01443",
+  "title": "MEGConformer: Conformer-Based MEG Decoder for Robust Speech and Phoneme Classification",
+  "abstract": "We present Conformer-based decoders for the LibriBrain 2025 PNPL competition, targeting two foundational MEG tasks: Speech Detection and Phoneme Classification. Our approach adapts a compact Conformer to raw 306-channel MEG signals, with a lightweight convolutional projection layer and task-specific heads. For Speech Detection, a MEG-oriented SpecAugment provided a first exploration of MEG-specific augmentation. For Phoneme Classification, we used inverse-square-root class weighting and a dynamic grouping loader to handle 100-sample averaged examples. In addition, a simple instance-level normalization proved critical to mitigate distribution shifts on the holdout split. Using the official Standard track splits and F1-macro for model selection, our best systems achieved 88.9% (Speech) and 65.8% (Phoneme) on the leaderboard, surpassing the competition baselines and ranking within the top-10 in both tasks. For further implementation details, the technical documentation, source code, and checkpoints are available at https://github.com/neural2speech/libribrain-experiments.",
+  "hf_url": "https://huggingface.co/papers/2512.01443",
+  "arxiv_url": "https://arxiv.org/abs/2512.01443",
+  "published_at": "2025-12-01T09:25:22.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/neural2speech/libribrain-experiments",
+  "org": "HiTZ",
+  "tags": [
+    "Conformer",
+    "MEG",
+    "SpecAugment",
+    "inverse-square-root class weighting",
+    "dynamic grouping loader",
+    "instance-level normalization",
+    "F1-macro"
+  ],
+  "authors": [
+    "Xabier de Zuazo",
+    "Ibon Saratxaga",
+    "Eva Navas"
+  ]
+}

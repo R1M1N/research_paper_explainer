@@ -1,0 +1,32 @@
+{
+  "id": "2502.08690",
+  "title": "Skrr: Skip and Re-use Text Encoder Layers for Memory Efficient\n  Text-to-Image Generation",
+  "abstract": "Large-scale text encoders in text-to-image (T2I) diffusion models have\ndemonstrated exceptional performance in generating high-quality images from\ntextual prompts. Unlike denoising modules that rely on multiple iterative\nsteps, text encoders require only a single forward pass to produce text\nembeddings. However, despite their minimal contribution to total inference time\nand floating-point operations (FLOPs), text encoders demand significantly\nhigher memory usage, up to eight times more than denoising modules. To address\nthis inefficiency, we propose Skip and Re-use layers (Skrr), a simple yet\neffective pruning strategy specifically designed for text encoders in T2I\ndiffusion models. Skrr exploits the inherent redundancy in transformer blocks\nby selectively skipping or reusing certain layers in a manner tailored for T2I\ntasks, thereby reducing memory consumption without compromising performance.\nExtensive experiments demonstrate that Skrr maintains image quality comparable\nto the original model even under high sparsity levels, outperforming existing\nblockwise pruning methods. Furthermore, Skrr achieves state-of-the-art memory\nefficiency while preserving performance across multiple evaluation metrics,\nincluding the FID, CLIP, DreamSim, and GenEval scores.",
+  "hf_url": "https://huggingface.co/papers/2502.08690",
+  "arxiv_url": "https://arxiv.org/abs/2502.08690",
+  "published_at": "2025-02-12T15:03:26.000Z",
+  "upvotes": 43,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large-scale text encoders",
+    "text-to-image (T2I) diffusion models",
+    "denoising modules",
+    "text embeddings",
+    "floating-point operations (FLOPs)",
+    "Skip and Re-use layers (Skrr)",
+    "transformer blocks",
+    "pruning strategy",
+    "sparsity levels",
+    "FID",
+    "CLIP",
+    "DreamSim",
+    "GenEval scores"
+  ],
+  "authors": [
+    "Hoigi Seo",
+    "Wongi Jeong",
+    "Jae-sun Seo",
+    "Se Young Chun"
+  ]
+}

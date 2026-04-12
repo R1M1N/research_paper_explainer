@@ -1,0 +1,28 @@
+{
+  "id": "2504.20752",
+  "title": "Grokking in the Wild: Data Augmentation for Real-World Multi-Hop\n  Reasoning with Transformers",
+  "abstract": "Transformers have achieved great success in numerous NLP tasks but continue\nto exhibit notable gaps in multi-step factual reasoning, especially when\nreal-world knowledge is sparse. Recent advances in grokking have demonstrated\nthat neural networks can transition from memorizing to perfectly generalizing\nonce they detect underlying logical patterns - yet these studies have primarily\nused small, synthetic tasks. In this paper, for the first time, we extend\ngrokking to real-world factual data and address the challenge of dataset\nsparsity by augmenting existing knowledge graphs with carefully designed\nsynthetic data to raise the ratio phi_r of inferred facts to atomic facts\nabove the threshold required for grokking. Surprisingly, we find that even\nfactually incorrect synthetic data can strengthen emergent reasoning circuits\nrather than degrade accuracy, as it forces the model to rely on relational\nstructure rather than memorization. When evaluated on multi-hop reasoning\nbenchmarks, our approach achieves up to 95-100% accuracy on 2WikiMultiHopQA -\nsubstantially improving over strong baselines and matching or exceeding current\nstate-of-the-art results. We further provide an in-depth analysis of how\nincreasing phi_r drives the formation of generalizing circuits inside\nTransformers. Our findings suggest that grokking-based data augmentation can\nunlock implicit multi-hop reasoning capabilities, opening the door to more\nrobust and interpretable factual reasoning in large-scale language models.",
+  "hf_url": "https://huggingface.co/papers/2504.20752",
+  "arxiv_url": "https://arxiv.org/abs/2504.20752",
+  "published_at": "2025-04-29T13:33:29.000Z",
+  "upvotes": 94,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Transformers",
+    "NLP",
+    "factual reasoning",
+    "grokking",
+    "knowledge graphs",
+    "synthetic data",
+    "multi-hop reasoning",
+    "2WikiMultiHopQA",
+    "generalizing circuits",
+    "reasoning capabilities"
+  ],
+  "authors": [
+    "Roman Abramov",
+    "Felix Steinbauer",
+    "Gjergji Kasneci"
+  ]
+}

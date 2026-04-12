@@ -1,0 +1,28 @@
+{
+  "id": "2601.22146",
+  "title": "FineInstructions: Scaling Synthetic Instructions to Pre-Training Scale",
+  "abstract": "Due to limited supervised training data, large language models (LLMs) are typically pre-trained via a self-supervised \"predict the next word\" objective on a vast amount of unstructured text data. To make the resulting model useful to users, it is further trained on a far smaller amount of \"instruction-tuning\" data comprised of supervised training examples of instructions and responses. To overcome the limited amount of supervised data, we propose a procedure that can transform the knowledge in internet-scale pre-training documents into billions of synthetic instruction and answer training pairs. The resulting dataset, called FineInstructions, uses ~18M instruction templates created from real user-written queries and prompts. These instruction templates are matched to and instantiated with human-written source documents from unstructured pre-training corpora. With \"supervised\" synthetic training data generated at this scale, an LLM can be pre-trained from scratch solely with the instruction-tuning objective, which is far more in-distribution with the expected downstream usage of LLMs (responding to user prompts). We conduct controlled token-for-token training experiments and find pre-training on FineInstructions outperforms standard pre-training and other proposed synthetic pre-training techniques on standard benchmarks measuring free-form response quality. Our resources can be found at https://huggingface.co/fineinstructions .",
+  "hf_url": "https://huggingface.co/papers/2601.22146",
+  "arxiv_url": "https://arxiv.org/abs/2601.22146",
+  "published_at": "2026-01-29T18:58:47.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": "fineinstructions",
+  "tags": [
+    "large language models",
+    "self-supervised learning",
+    "predict the next word",
+    "instruction-tuning",
+    "synthetic training data",
+    "instruction templates",
+    "unstructured text data",
+    "pre-training",
+    "downstream usage",
+    "response quality"
+  ],
+  "authors": [
+    "Ajay Patel",
+    "Colin Raffel",
+    "Chris Callison-Burch"
+  ]
+}

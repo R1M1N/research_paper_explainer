@@ -1,0 +1,24 @@
+{
+  "id": "2507.08267",
+  "title": "A Practical Two-Stage Recipe for Mathematical LLMs: Maximizing Accuracy\n  with SFT and Efficiency with Reinforcement Learning",
+  "abstract": "Enhancing the mathematical reasoning of Large Language Models (LLMs) is a\npivotal challenge in advancing AI capabilities. While Supervised Fine-Tuning\n(SFT) and Reinforcement Learning (RL) are the dominant training paradigms, a\nsystematic methodology for combining them to maximize both accuracy and\nefficiency remains largely unexplored. This paper introduces a practical and\neffective training recipe that strategically integrates extended SFT with RL\nfrom online inference (GRPO). We posit that these methods play complementary,\nnot competing, roles: a prolonged SFT phase first pushes the model's accuracy\nto its limits, after which a GRPO phase dramatically improves token efficiency\nwhile preserving this peak performance. Our experiments reveal that extending\nSFT for as many as 10 epochs is crucial for performance breakthroughs, and that\nthe primary role of GRPO in this framework is to optimize solution length. The\nefficacy of our recipe is rigorously validated through top-tier performance on\nchallenging benchmarks, including a high rank among over 2,200 teams in the\nstrictly leak-free AI Mathematical Olympiad (AIMO). This work provides the\ncommunity with a battle-tested blueprint for developing state-of-the-art\nmathematical reasoners that are both exceptionally accurate and practically\nefficient. To ensure full reproducibility and empower future research, we will\nopen-source our entire framework, including all code, model checkpoints, and\ntraining configurations at\nhttps://github.com/analokmaus/kaggle-aimo2-fast-math-r1.",
+  "hf_url": "https://huggingface.co/papers/2507.08267",
+  "arxiv_url": "https://arxiv.org/abs/2507.08267",
+  "published_at": "2025-07-11T02:26:01.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/analokmaus/kaggle-aimo2-fast-math-r1",
+  "org": null,
+  "tags": [
+    "Supervised Fine-Tuning",
+    "Reinforcement Learning",
+    "GRPO",
+    "token efficiency",
+    "mathematical reasoners",
+    "AI Mathematical Olympiad"
+  ],
+  "authors": [
+    "Hiroshi Yoshihara",
+    "Taiki Yamaguchi",
+    "Yuichi Inoue"
+  ]
+}

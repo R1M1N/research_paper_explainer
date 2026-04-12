@@ -1,0 +1,28 @@
+{
+  "id": "2509.21875",
+  "title": "LUMINA: Detecting Hallucinations in RAG System with Context-Knowledge\n  Signals",
+  "abstract": "Retrieval-Augmented Generation (RAG) aims to mitigate hallucinations in large\nlanguage models (LLMs) by grounding responses in retrieved documents. Yet,\nRAG-based LLMs still hallucinate even when provided with correct and sufficient\ncontext. A growing line of work suggests that this stems from an imbalance\nbetween how models use external context and their internal knowledge, and\nseveral approaches have attempted to quantify these signals for hallucination\ndetection. However, existing methods require extensive hyperparameter tuning,\nlimiting their generalizability. We propose LUMINA, a novel framework that\ndetects hallucinations in RAG systems through context-knowledge signals:\nexternal context utilization is quantified via distributional distance, while\ninternal knowledge utilization is measured by tracking how predicted tokens\nevolve across transformer layers. We further introduce a framework for\nstatistically validating these measurements. Experiments on common RAG\nhallucination benchmarks and four open-source LLMs show that LUMINA achieves\nconsistently high AUROC and AUPRC scores, outperforming prior utilization-based\nmethods by up to +13% AUROC on HalluRAG. Moreover, LUMINA remains robust under\nrelaxed assumptions about retrieval quality and model matching, offering both\neffectiveness and practicality.",
+  "hf_url": "https://huggingface.co/papers/2509.21875",
+  "arxiv_url": "https://arxiv.org/abs/2509.21875",
+  "published_at": "2025-09-26T04:57:46.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Retrieval-Augmented Generation",
+    "RAG",
+    "large language models",
+    "LLMs",
+    "hallucinations",
+    "distributional distance",
+    "transformer layers",
+    "AUROC",
+    "AUPRC",
+    "HalluRAG"
+  ],
+  "authors": [
+    "Min-Hsuan Yeh",
+    "Yixuan Li",
+    "Tanwi Mallick"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2502.04153",
+  "title": "UltraIF: Advancing Instruction Following from the Wild",
+  "abstract": "Instruction-following made modern large language models (LLMs) helpful\nassistants. However, the key to taming LLMs on complex instructions remains\nmysterious, for that there are huge gaps between models trained by open-source\ncommunity and those trained by leading companies. To bridge the gap, we propose\na simple and scalable approach UltraIF for building LLMs that can follow\ncomplex instructions with open-source data. UltraIF first decomposes real-world\nuser prompts into simpler queries, constraints, and corresponding evaluation\nquestions for the constraints. Then, we train an UltraComposer to compose\nconstraint-associated prompts with evaluation questions. This prompt composer\nallows us to synthesize complicated instructions as well as filter responses\nwith evaluation questions. In our experiment, for the first time, we\nsuccessfully align LLaMA-3.1-8B-Base to catch up with its instruct version on 5\ninstruction-following benchmarks without any benchmark information, using only\n8B model as response generator and evaluator. The aligned model also achieved\ncompetitive scores on other benchmarks. Moreover, we also show that UltraIF\ncould further improve LLaMA-3.1-8B-Instruct through self-alignment, motivating\nbroader use cases for the method. Our code will be available at\nhttps://github.com/kkk-an/UltraIF.",
+  "hf_url": "https://huggingface.co/papers/2502.04153",
+  "arxiv_url": "https://arxiv.org/abs/2502.04153",
+  "published_at": "2025-02-06T15:39:16.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/kkk-an/UltraIF",
+  "org": null,
+  "tags": [
+    "UltraIF",
+    "UltraComposer",
+    "instruction-following",
+    "prompts",
+    "constraints",
+    "evaluation questions",
+    "LLaMA-3.1-8B-Base",
+    "LLaMA-3.1-8B-Instruct",
+    "self-alignment"
+  ],
+  "authors": [
+    "Kaikai An",
+    "Li Sheng",
+    "Ganqu Cui",
+    "Shuzheng Si",
+    "Ning Ding",
+    "Yu Cheng",
+    "Baobao Chang"
+  ]
+}

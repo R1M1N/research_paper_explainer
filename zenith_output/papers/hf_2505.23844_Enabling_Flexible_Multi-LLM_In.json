@@ -1,0 +1,36 @@
+{
+  "id": "2505.23844",
+  "title": "Enabling Flexible Multi-LLM Integration for Scalable Knowledge\n  Aggregation",
+  "abstract": "Large language models (LLMs) have shown remarkable promise but remain\nchallenging to continually improve through traditional finetuning, particularly\nwhen integrating capabilities from other specialized LLMs. Popular methods like\nensemble and weight merging require substantial memory and struggle to adapt to\nchanging data environments. Recent efforts have transferred knowledge from\nmultiple LLMs into a single target model; however, they suffer from\ninterference and degraded performance among tasks, largely due to limited\nflexibility in candidate selection and training pipelines. To address these\nissues, we propose a framework that adaptively selects and aggregates knowledge\nfrom diverse LLMs to build a single, stronger model, avoiding the high memory\noverhead of ensemble and inflexible weight merging. Specifically, we design an\nadaptive selection network that identifies the most relevant source LLMs based\non their scores, thereby reducing knowledge interference. We further propose a\ndynamic weighted fusion strategy that accounts for the inherent strengths of\ncandidate LLMs, along with a feedback-driven loss function that prevents the\nselector from converging on a single subset of sources. Experimental results\ndemonstrate that our method can enable a more stable and scalable knowledge\naggregation process while reducing knowledge interference by up to 50% compared\nto existing approaches. Code is avaliable at\nhttps://github.com/ZLKong/LLM_Integration",
+  "hf_url": "https://huggingface.co/papers/2505.23844",
+  "arxiv_url": "https://arxiv.org/abs/2505.23844",
+  "published_at": "2025-05-28T16:24:50.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/ZLKong/LLM_Integration",
+  "org": null,
+  "tags": [
+    "large language models",
+    "fine-tuning",
+    "ensemble",
+    "weight merging",
+    "adaptive selection network",
+    "dynamic weighted fusion",
+    "feedback-driven loss function",
+    "knowledge interference"
+  ],
+  "authors": [
+    "Zhenglun Kong",
+    "Zheng Zhan",
+    "Shiyue Hou",
+    "Yifan Gong",
+    "Xin Meng",
+    "Pengwei Sui",
+    "Peiyan Dong",
+    "Xuan Shen",
+    "Zifeng Wang",
+    "Pu Zhao",
+    "Hao Tang",
+    "Stratis Ioannidis",
+    "Yanzhi Wang"
+  ]
+}

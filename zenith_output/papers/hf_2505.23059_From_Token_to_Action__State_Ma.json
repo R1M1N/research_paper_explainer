@@ -1,0 +1,25 @@
+{
+  "id": "2505.23059",
+  "title": "From Token to Action: State Machine Reasoning to Mitigate Overthinking\n  in Information Retrieval",
+  "abstract": "Chain-of-Thought (CoT) prompting enables complex reasoning in large language\nmodels (LLMs), including applications in information retrieval (IR). However,\nit often leads to overthinking, where models produce excessively long and\nsemantically redundant traces with little or no benefit. We identify two key\nchallenges in IR: redundant trajectories that revisit similar states and\nmisguided reasoning that diverges from user intent. To address these, we\npropose State Machine Reasoning (SMR), a transition-based reasoning framework\ncomposed of discrete actions (Refine, Rerank, Stop) that support early stopping\nand fine-grained control. Experiments on the BEIR and BRIGHT benchmarks show\nthat SMR improves retrieval performance (nDCG@10) by 3.4% while reducing token\nusage by 74.4%. It generalizes across LLMs and retrievers without requiring\ntask-specific tuning, offering a practical alternative to conventional CoT\nreasoning. The code and details are available at https://github.com/ldilab/SMR.",
+  "hf_url": "https://huggingface.co/papers/2505.23059",
+  "arxiv_url": "https://arxiv.org/abs/2505.23059",
+  "published_at": "2025-05-29T04:04:25.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/ldilab/SMR",
+  "org": null,
+  "tags": [
+    "Chain-of-Thought",
+    "State Machine Reasoning",
+    "IR",
+    "redundant trajectories",
+    "misguided reasoning",
+    "early stopping",
+    "nDCG@10"
+  ],
+  "authors": [
+    "Dohyeon Lee",
+    "Yeonseok Jeong",
+    "Seung-won Hwang"
+  ]
+}

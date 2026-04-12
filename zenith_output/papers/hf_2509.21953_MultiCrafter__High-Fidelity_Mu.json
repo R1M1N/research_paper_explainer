@@ -1,0 +1,28 @@
+{
+  "id": "2509.21953",
+  "title": "MultiCrafter: High-Fidelity Multi-Subject Generation via Spatially\n  Disentangled Attention and Identity-Aware Reinforcement Learning",
+  "abstract": "Multi-subject image generation aims to synthesize user-provided subjects in a\nsingle image while preserving subject fidelity, ensuring prompt consistency,\nand aligning with human aesthetic preferences. However, existing methods,\nparticularly those built on the In-Context-Learning paradigm, are limited by\ntheir reliance on simple reconstruction-based objectives, leading to both\nsevere attribute leakage that compromises subject fidelity and failing to align\nwith nuanced human preferences. To address this, we propose MultiCrafter, a\nframework that ensures high-fidelity, preference-aligned generation. First, we\nfind that the root cause of attribute leakage is a significant entanglement of\nattention between different subjects during the generation process. Therefore,\nwe introduce explicit positional supervision to explicitly separate attention\nregions for each subject, effectively mitigating attribute leakage. To enable\nthe model to accurately plan the attention region of different subjects in\ndiverse scenarios, we employ a Mixture-of-Experts architecture to enhance the\nmodel's capacity, allowing different experts to focus on different scenarios.\nFinally, we design a novel online reinforcement learning framework to align the\nmodel with human preferences, featuring a scoring mechanism to accurately\nassess multi-subject fidelity and a more stable training strategy tailored for\nthe MoE architecture. Experiments validate that our framework significantly\nimproves subject fidelity while aligning with human preferences better.",
+  "hf_url": "https://huggingface.co/papers/2509.21953",
+  "arxiv_url": "https://arxiv.org/abs/2509.21953",
+  "published_at": "2025-09-26T06:41:43.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/WuTao-CS/MultiCrafter",
+  "org": null,
+  "tags": [
+    "multi-subject image generation",
+    "attribute leakage",
+    "explicit positional supervision",
+    "Mixture-of-Experts architecture",
+    "online reinforcement learning",
+    "scoring mechanism"
+  ],
+  "authors": [
+    "Tao Wu",
+    "Yibo Jiang",
+    "Yehao Lu",
+    "Zhizhong Wang",
+    "Zeyi Huang",
+    "Zequn Qin",
+    "Xi Li"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2503.16430",
+  "title": "Bridging Continuous and Discrete Tokens for Autoregressive Visual\n  Generation",
+  "abstract": "Autoregressive visual generation models typically rely on tokenizers to\ncompress images into tokens that can be predicted sequentially. A fundamental\ndilemma exists in token representation: discrete tokens enable straightforward\nmodeling with standard cross-entropy loss, but suffer from information loss and\ntokenizer training instability; continuous tokens better preserve visual\ndetails, but require complex distribution modeling, complicating the generation\npipeline. In this paper, we propose TokenBridge, which bridges this gap by\nmaintaining the strong representation capacity of continuous tokens while\npreserving the modeling simplicity of discrete tokens. To achieve this, we\ndecouple discretization from the tokenizer training process through\npost-training quantization that directly obtains discrete tokens from\ncontinuous representations. Specifically, we introduce a dimension-wise\nquantization strategy that independently discretizes each feature dimension,\npaired with a lightweight autoregressive prediction mechanism that efficiently\nmodel the resulting large token space. Extensive experiments show that our\napproach achieves reconstruction and generation quality on par with continuous\nmethods while using standard categorical prediction. This work demonstrates\nthat bridging discrete and continuous paradigms can effectively harness the\nstrengths of both approaches, providing a promising direction for high-quality\nvisual generation with simple autoregressive modeling. Project page:\nhttps://yuqingwang1029.github.io/TokenBridge.",
+  "hf_url": "https://huggingface.co/papers/2503.16430",
+  "arxiv_url": "https://arxiv.org/abs/2503.16430",
+  "published_at": "2025-03-20T17:59:59.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/YuqingWang1029/TokenBridge",
+  "org": null,
+  "tags": [
+    "autoregressive visual generation models",
+    "tokenizers",
+    "discrete tokens",
+    "continuous tokens",
+    "cross-entropy loss",
+    "distribution modeling",
+    "TokenBridge",
+    "dimension-wise quantization",
+    "lightweight autoregressive prediction mechanism"
+  ],
+  "authors": [
+    "Yuqing Wang",
+    "Zhijie Lin",
+    "Yao Teng",
+    "Yuanzhi Zhu",
+    "Shuhuai Ren",
+    "Jiashi Feng",
+    "Xihui Liu"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2510.11570",
+  "title": "Bag of Tricks for Subverting Reasoning-based Safety Guardrails",
+  "abstract": "Recent reasoning-based safety guardrails for Large Reasoning Models (LRMs),\nsuch as deliberative alignment, have shown strong defense against jailbreak\nattacks. By leveraging LRMs' reasoning ability, these guardrails help the\nmodels to assess the safety of user inputs before generating final responses.\nThe powerful reasoning ability can analyze the intention of the input query and\nwill refuse to assist once it detects the harmful intent hidden by the\njailbreak methods. Such guardrails have shown a significant boost in defense,\nsuch as the near-perfect refusal rates on the open-source gpt-oss series.\nUnfortunately, we find that these powerful reasoning-based guardrails can be\nextremely vulnerable to subtle manipulation of the input prompts, and once\nhijacked, can lead to even more harmful results. Specifically, we first uncover\na surprisingly fragile aspect of these guardrails: simply adding a few template\ntokens to the input prompt can successfully bypass the seemingly powerful\nguardrails and lead to explicit and harmful responses. To explore further, we\nintroduce a bag of jailbreak methods that subvert the reasoning-based\nguardrails. Our attacks span white-, gray-, and black-box settings and range\nfrom effortless template manipulations to fully automated optimization. Along\nwith the potential for scalable implementation, these methods also achieve\nalarmingly high attack success rates (e.g., exceeding 90% across 5 different\nbenchmarks on gpt-oss series on both local host models and online API\nservices). Evaluations across various leading open-source LRMs confirm that\nthese vulnerabilities are systemic, underscoring the urgent need for stronger\nalignment techniques for open-sourced LRMs to prevent malicious misuse. Code is\nopen-sourced at https://chenxshuo.github.io/bag-of-tricks.",
+  "hf_url": "https://huggingface.co/papers/2510.11570",
+  "arxiv_url": "https://arxiv.org/abs/2510.11570",
+  "published_at": "2025-10-13T16:16:44.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/chenxshuo/breakoss",
+  "org": null,
+  "tags": [
+    "deliberative alignment",
+    "jailbreak attacks",
+    "reasoning ability",
+    "input prompts",
+    "template tokens",
+    "white-box",
+    "gray-box",
+    "black-box",
+    "automated optimization",
+    "alignment techniques"
+  ],
+  "authors": [
+    "Shuo Chen",
+    "Zhen Han",
+    "Haokun Chen",
+    "Bailan He",
+    "Shengyun Si",
+    "Jingpei Wu",
+    "Philip Torr",
+    "Volker Tresp",
+    "Jindong Gu"
+  ]
+}

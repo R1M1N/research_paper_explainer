@@ -1,0 +1,33 @@
+{
+  "id": "2503.05037",
+  "title": "Collapse of Dense Retrievers: Short, Early, and Literal Biases\n  Outranking Factual Evidence",
+  "abstract": "Dense retrieval models are commonly used in Information Retrieval (IR)\napplications, such as Retrieval-Augmented Generation (RAG). Since they often\nserve as the first step in these systems, their robustness is critical to avoid\nfailures. In this work, by repurposing a relation extraction dataset (e.g.\nRe-DocRED), we design controlled experiments to quantify the impact of\nheuristic biases, such as favoring shorter documents, in retrievers like\nDragon+ and Contriever. Our findings reveal significant vulnerabilities:\nretrievers often rely on superficial patterns like over-prioritizing document\nbeginnings, shorter documents, repeated entities, and literal matches.\nAdditionally, they tend to overlook whether the document contains the query's\nanswer, lacking deep semantic understanding. Notably, when multiple biases\ncombine, models exhibit catastrophic performance degradation, selecting the\nanswer-containing document in less than 3% of cases over a biased document\nwithout the answer. Furthermore, we show that these biases have direct\nconsequences for downstream applications like RAG, where retrieval-preferred\ndocuments can mislead LLMs, resulting in a 34% performance drop than not\nproviding any documents at all.",
+  "hf_url": "https://huggingface.co/papers/2503.05037",
+  "arxiv_url": "https://arxiv.org/abs/2503.05037",
+  "published_at": "2025-03-06T23:23:13.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/mohsenfayyaz/ColDeR",
+  "org": null,
+  "tags": [
+    "dense retrieval models",
+    "Retrieval-Augmented Generation",
+    "RAG",
+    "relation extraction",
+    "Dragon+",
+    "Contriever",
+    "heuristic biases",
+    "document beginnings",
+    "shorter documents",
+    "repeated entities",
+    "literal matches",
+    "deep semantic understanding",
+    "performance degradation",
+    "LLMs"
+  ],
+  "authors": [
+    "Mohsen Fayyaz",
+    "Ali Modarressi",
+    "Hinrich Schuetze",
+    "Nanyun Peng"
+  ]
+}

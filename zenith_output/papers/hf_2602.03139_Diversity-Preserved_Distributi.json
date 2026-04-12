@@ -1,0 +1,26 @@
+{
+  "id": "2602.03139",
+  "title": "Diversity-Preserved Distribution Matching Distillation for Fast Visual Synthesis",
+  "abstract": "Distribution matching distillation (DMD) aligns a multi-step generator with its few-step counterpart to enable high-quality generation under low inference cost. However, DMD tends to suffer from mode collapse, as its reverse-KL formulation inherently encourages mode-seeking behavior, for which existing remedies typically rely on perceptual or adversarial regularization, thereby incurring substantial computational overhead and training instability. In this work, we propose a role-separated distillation framework that explicitly disentangles the roles of distilled steps: the first step is dedicated to preserving sample diversity via a target-prediction (e.g., v-prediction) objective, while subsequent steps focus on quality refinement under the standard DMD loss, with gradients from the DMD objective blocked at the first step. We term this approach Diversity-Preserved DMD (DP-DMD), which, despite its simplicity -- no perceptual backbone, no discriminator, no auxiliary networks, and no additional ground-truth images -- preserves sample diversity while maintaining visual quality on par with state-of-the-art methods in extensive text-to-image experiments.",
+  "hf_url": "https://huggingface.co/papers/2602.03139",
+  "arxiv_url": "https://arxiv.org/abs/2602.03139",
+  "published_at": "2026-02-03T05:45:25.000Z",
+  "upvotes": 41,
+  "github_url": "https://github.com/Multimedia-Analytics-Laboratory/dpdmd",
+  "org": "CityU-HongKong",
+  "tags": [
+    "distribution matching distillation",
+    "mode collapse",
+    "reverse-KL formulation",
+    "v-prediction",
+    "text-to-image generation",
+    "sample diversity",
+    "quality refinement"
+  ],
+  "authors": [
+    "Tianhe Wu",
+    "Ruibin Li",
+    "Lei Zhang",
+    "Kede Ma"
+  ]
+}

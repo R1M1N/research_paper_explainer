@@ -1,0 +1,38 @@
+{
+  "id": "2510.19316",
+  "title": "KORE: Enhancing Knowledge Injection for Large Multimodal Models via\n  Knowledge-Oriented Augmentations and Constraints",
+  "abstract": "Large Multimodal Models encode extensive factual knowledge in their\npre-trained weights. However, its knowledge remains static and limited, unable\nto keep pace with real-world developments, which hinders continuous knowledge\nacquisition. Effective knowledge injection thus becomes critical, involving two\ngoals: knowledge adaptation (injecting new knowledge) and knowledge retention\n(preserving old knowledge). Existing methods often struggle to learn new\nknowledge and suffer from catastrophic forgetting. To address this, we propose\nKORE, a synergistic method of KnOwledge-oRientEd augmentations and constraints\nfor injecting new knowledge into large multimodal models while preserving old\nknowledge. Unlike general text or image data augmentation, KORE automatically\nconverts individual knowledge items into structured and comprehensive knowledge\nto ensure that the model accurately learns new knowledge, enabling accurate\nadaptation. Meanwhile, KORE stores previous knowledge in the covariance matrix\nof LMM's linear layer activations and initializes the adapter by projecting the\noriginal weights into the matrix's null space, defining a fine-tuning direction\nthat minimizes interference with previous knowledge, enabling powerful\nretention. Extensive experiments on various LMMs, including LLaVA-v1.5-7B,\nLLaVA-v1.5-13B, and Qwen2.5-VL-7B, show that KORE achieves superior new\nknowledge injection performance and effectively mitigates catastrophic\nforgetting.",
+  "hf_url": "https://huggingface.co/papers/2510.19316",
+  "arxiv_url": "https://arxiv.org/abs/2510.19316",
+  "published_at": "2025-10-22T07:26:55.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/KORE-LMM/KORE",
+  "org": null,
+  "tags": [
+    "knowledge adaptation",
+    "knowledge retention",
+    "catastrophic forgetting",
+    "KORE",
+    "KnOwledge-oRientEd augmentations",
+    "covariance matrix",
+    "linear layer activations",
+    "adapter",
+    "fine-tuning direction",
+    "LMMs",
+    "LLaVA-v1.5-7B",
+    "LLaVA-v1.5-13B",
+    "Qwen2.5-VL-7B"
+  ],
+  "authors": [
+    "Kailin Jiang",
+    "Hongbo Jiang",
+    "Ning Jiang",
+    "Zhi Gao",
+    "Jinhe Bi",
+    "Yuchen Ren",
+    "Bin Li",
+    "Yuntao Du",
+    "Lei Liu",
+    "Qing Li"
+  ]
+}

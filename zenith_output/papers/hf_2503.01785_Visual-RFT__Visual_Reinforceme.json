@@ -1,0 +1,35 @@
+{
+  "id": "2503.01785",
+  "title": "Visual-RFT: Visual Reinforcement Fine-Tuning",
+  "abstract": "Reinforcement Fine-Tuning (RFT) in Large Reasoning Models like OpenAI o1\nlearns from feedback on its answers, which is especially useful in applications\nwhen fine-tuning data is scarce. Recent open-source work like DeepSeek-R1\ndemonstrates that reinforcement learning with verifiable reward is one key\ndirection in reproducing o1. While the R1-style model has demonstrated success\nin language models, its application in multi-modal domains remains\nunder-explored. This work introduces Visual Reinforcement Fine-Tuning\n(Visual-RFT), which further extends the application areas of RFT on visual\ntasks. Specifically, Visual-RFT first uses Large Vision-Language Models (LVLMs)\nto generate multiple responses containing reasoning tokens and final answers\nfor each input, and then uses our proposed visual perception verifiable reward\nfunctions to update the model via the policy optimization algorithm such as\nGroup Relative Policy Optimization (GRPO). We design different verifiable\nreward functions for different perception tasks, such as the Intersection over\nUnion (IoU) reward for object detection. Experimental results on fine-grained\nimage classification, few-shot object detection, reasoning grounding, as well\nas open-vocabulary object detection benchmarks show the competitive performance\nand advanced generalization ability of Visual-RFT compared with Supervised\nFine-tuning (SFT). For example, Visual-RFT improves accuracy by 24.3% over\nthe baseline in one-shot fine-grained image classification with around 100\nsamples. In few-shot object detection, Visual-RFT also exceeds the baseline by\n21.9 on COCO's two-shot setting and 15.4 on LVIS. Our Visual-RFT represents\na paradigm shift in fine-tuning LVLMs, offering a data-efficient, reward-driven\napproach that enhances reasoning and adaptability for domain-specific tasks.",
+  "hf_url": "https://huggingface.co/papers/2503.01785",
+  "arxiv_url": "https://arxiv.org/abs/2503.01785",
+  "published_at": "2025-03-03T18:16:32.000Z",
+  "upvotes": 86,
+  "github_url": "https://github.com/Liuziyu77/Visual-RFT",
+  "org": null,
+  "tags": [
+    "Reinforcement Fine-Tuning (RFT)",
+    "Visual Reinforcement Fine-Tuning (Visual-RFT)",
+    "Large Vision-Language Models (LVLMs)",
+    "reasoning tokens",
+    "policy optimization algorithm",
+    "Group Relative Policy Optimization (GRPO)",
+    "Intersection over Union (IoU)",
+    "fine-grained image classification",
+    "few-shot object detection",
+    "reasoning grounding",
+    "open-vocabulary object detection",
+    "Supervised Fine-tuning (SFT)"
+  ],
+  "authors": [
+    "Ziyu Liu",
+    "Zeyi Sun",
+    "Yuhang Zang",
+    "Xiaoyi Dong",
+    "Yuhang Cao",
+    "Haodong Duan",
+    "Dahua Lin",
+    "Jiaqi Wang"
+  ]
+}

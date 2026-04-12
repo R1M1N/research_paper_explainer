@@ -1,0 +1,25 @@
+{
+  "id": "2505.20225",
+  "title": "FLAME-MoE: A Transparent End-to-End Research Platform for\n  Mixture-of-Experts Language Models",
+  "abstract": "Recent large language models such as Gemini-1.5, DeepSeek-V3, and Llama-4\nincreasingly adopt Mixture-of-Experts (MoE) architectures, which offer strong\nefficiency-performance trade-offs by activating only a fraction of the model\nper token. Yet academic researchers still lack a fully open, end-to-end MoE\nplatform for investigating scaling, routing, and expert behavior. We release\nFLAME-MoE, a completely open-source research suite composed of seven\ndecoder-only models, ranging from 38M to 1.7B active parameters, whose\narchitecture--64 experts with top-8 gating and 2 shared experts--closely\nreflects modern production LLMs. All training data pipelines, scripts, logs,\nand checkpoints are publicly available to enable reproducible experimentation.\nAcross six evaluation tasks, FLAME-MoE improves average accuracy by up to 3.4\npoints over dense baselines trained with identical FLOPs. Leveraging full\ntraining trace transparency, we present initial analyses showing that (i)\nexperts increasingly specialize on distinct token subsets, (ii) co-activation\nmatrices remain sparse, reflecting diverse expert usage, and (iii) routing\nbehavior stabilizes early in training. All code, training logs, and model\ncheckpoints are available at https://github.com/cmu-flame/FLAME-MoE.",
+  "hf_url": "https://huggingface.co/papers/2505.20225",
+  "arxiv_url": "https://arxiv.org/abs/2505.20225",
+  "published_at": "2025-05-26T17:06:25.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/cmu-flame/flame-moe",
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts (MoE)",
+    "decoder-only models",
+    "top-8 gating",
+    "shared experts",
+    "training trace transparency",
+    "co-activation matrices",
+    "routing behavior"
+  ],
+  "authors": [
+    "Hao Kang",
+    "Zichun Yu",
+    "Chenyan Xiong"
+  ]
+}

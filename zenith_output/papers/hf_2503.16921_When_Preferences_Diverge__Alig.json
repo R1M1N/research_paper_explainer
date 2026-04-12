@@ -1,0 +1,32 @@
+{
+  "id": "2503.16921",
+  "title": "When Preferences Diverge: Aligning Diffusion Models with Minority-Aware\n  Adaptive DPO",
+  "abstract": "In recent years, the field of image generation has witnessed significant\nadvancements, particularly in fine-tuning methods that align models with\nuniversal human preferences. This paper explores the critical role of\npreference data in the training process of diffusion models, particularly in\nthe context of Diffusion-DPO and its subsequent adaptations. We investigate the\ncomplexities surrounding universal human preferences in image generation,\nhighlighting the subjective nature of these preferences and the challenges\nposed by minority samples in preference datasets. Through pilot experiments, we\ndemonstrate the existence of minority samples and their detrimental effects on\nmodel performance. We propose Adaptive-DPO -- a novel approach that\nincorporates a minority-instance-aware metric into the DPO objective. This\nmetric, which includes intra-annotator confidence and inter-annotator\nstability, distinguishes between majority and minority samples. We introduce an\nAdaptive-DPO loss function which improves the DPO loss in two ways: enhancing\nthe model's learning of majority labels while mitigating the negative impact of\nminority samples. Our experiments demonstrate that this method effectively\nhandles both synthetic minority data and real-world preference data, paving the\nway for more effective training methodologies in image generation tasks.",
+  "hf_url": "https://huggingface.co/papers/2503.16921",
+  "arxiv_url": "https://arxiv.org/abs/2503.16921",
+  "published_at": "2025-03-21T07:33:44.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "Diffusion-DPO",
+    "universal human preferences",
+    "preference data",
+    "minority samples",
+    "intra-annotator confidence",
+    "inter-annotator stability",
+    "Adaptive-DPO",
+    "synthetic minority data"
+  ],
+  "authors": [
+    "Lingfan Zhang",
+    "Chen Liu",
+    "Chengming Xu",
+    "Kai Hu",
+    "Donghao Luo",
+    "Chengjie Wang",
+    "Yanwei Fu",
+    "Yuan Yao"
+  ]
+}

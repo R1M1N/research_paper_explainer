@@ -1,0 +1,38 @@
+{
+  "id": "2504.15376",
+  "title": "Towards Understanding Camera Motions in Any Video",
+  "abstract": "We introduce CameraBench, a large-scale dataset and benchmark designed to\nassess and improve camera motion understanding. CameraBench consists of ~3,000\ndiverse internet videos, annotated by experts through a rigorous multi-stage\nquality control process. One of our contributions is a taxonomy of camera\nmotion primitives, designed in collaboration with cinematographers. We find,\nfor example, that some motions like \"follow\" (or tracking) require\nunderstanding scene content like moving subjects. We conduct a large-scale\nhuman study to quantify human annotation performance, revealing that domain\nexpertise and tutorial-based training can significantly enhance accuracy. For\nexample, a novice may confuse zoom-in (a change of intrinsics) with translating\nforward (a change of extrinsics), but can be trained to differentiate the two.\nUsing CameraBench, we evaluate Structure-from-Motion (SfM) and Video-Language\nModels (VLMs), finding that SfM models struggle to capture semantic primitives\nthat depend on scene content, while VLMs struggle to capture geometric\nprimitives that require precise estimation of trajectories. We then fine-tune a\ngenerative VLM on CameraBench to achieve the best of both worlds and showcase\nits applications, including motion-augmented captioning, video question\nanswering, and video-text retrieval. We hope our taxonomy, benchmark, and\ntutorials will drive future efforts towards the ultimate goal of understanding\ncamera motions in any video.",
+  "hf_url": "https://huggingface.co/papers/2504.15376",
+  "arxiv_url": "https://arxiv.org/abs/2504.15376",
+  "published_at": "2025-04-21T18:34:57.000Z",
+  "upvotes": 155,
+  "github_url": "https://github.com/sy77777en/CameraBench",
+  "org": null,
+  "tags": [
+    "Structure-from-Motion (SfM)",
+    "Video-Language Models (VLMs)",
+    "semantic primitives",
+    "geometric primitives",
+    "trajectory estimation",
+    "motion-augmented captioning",
+    "video question answering",
+    "video-text retrieval"
+  ],
+  "authors": [
+    "Zhiqiu Lin",
+    "Siyuan Cen",
+    "Daniel Jiang",
+    "Jay Karhade",
+    "Hewei Wang",
+    "Chancharik Mitra",
+    "Tiffany Ling",
+    "Yuhan Huang",
+    "Sifan Liu",
+    "Mingyu Chen",
+    "Rushikesh Zawar",
+    "Xue Bai",
+    "Yilun Du",
+    "Chuang Gan",
+    "Deva Ramanan"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2503.19777",
+  "title": "LPOSS: Label Propagation Over Patches and Pixels for Open-vocabulary\n  Semantic Segmentation",
+  "abstract": "We propose a training-free method for open-vocabulary semantic segmentation\nusing Vision-and-Language Models (VLMs). Our approach enhances the initial\nper-patch predictions of VLMs through label propagation, which jointly\noptimizes predictions by incorporating patch-to-patch relationships. Since VLMs\nare primarily optimized for cross-modal alignment and not for intra-modal\nsimilarity, we use a Vision Model (VM) that is observed to better capture these\nrelationships. We address resolution limitations inherent to patch-based\nencoders by applying label propagation at the pixel level as a refinement step,\nsignificantly improving segmentation accuracy near class boundaries. Our\nmethod, called LPOSS+, performs inference over the entire image, avoiding\nwindow-based processing and thereby capturing contextual interactions across\nthe full image. LPOSS+ achieves state-of-the-art performance among\ntraining-free methods, across a diverse set of datasets. Code:\nhttps://github.com/vladan-stojnic/LPOSS",
+  "hf_url": "https://huggingface.co/papers/2503.19777",
+  "arxiv_url": "https://arxiv.org/abs/2503.19777",
+  "published_at": "2025-03-25T15:47:13.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/vladan-stojnic/LPOSS",
+  "org": null,
+  "tags": [
+    "Vision-and-Language Models",
+    "label propagation",
+    "per-patch predictions",
+    "patch-to-patch relationships",
+    "Vision Model",
+    "intra-modal similarity",
+    "pixel-level refinement",
+    "cross-modal alignment",
+    "contextual interactions"
+  ],
+  "authors": [
+    "Vladan Stojni\u0107",
+    "Yannis Kalantidis",
+    "Ji\u0159\u00ed Matas",
+    "Giorgos Tolias"
+  ]
+}

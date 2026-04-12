@@ -1,0 +1,36 @@
+{
+  "id": "2512.13592",
+  "title": "Image Diffusion Preview with Consistency Solver",
+  "abstract": "The slow inference process of image diffusion models significantly degrades interactive user experiences. To address this, we introduce Diffusion Preview, a novel paradigm employing rapid, low-step sampling to generate preliminary outputs for user evaluation, deferring full-step refinement until the preview is deemed satisfactory. Existing acceleration methods, including training-free solvers and post-training distillation, struggle to deliver high-quality previews or ensure consistency between previews and final outputs. We propose ConsistencySolver derived from general linear multistep methods, a lightweight, trainable high-order solver optimized via Reinforcement Learning, that enhances preview quality and consistency. Experimental results demonstrate that ConsistencySolver significantly improves generation quality and consistency in low-step scenarios, making it ideal for efficient preview-and-refine workflows. Notably, it achieves FID scores on-par with Multistep DPM-Solver using 47% fewer steps, while outperforming distillation baselines. Furthermore, user studies indicate our approach reduces overall user interaction time by nearly 50% while maintaining generation quality. Code is available at https://github.com/G-U-N/consolver.",
+  "hf_url": "https://huggingface.co/papers/2512.13592",
+  "arxiv_url": "https://arxiv.org/abs/2512.13592",
+  "published_at": "2025-12-15T17:47:49.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/G-U-N/consolver",
+  "org": "deepmind",
+  "tags": [
+    "image diffusion models",
+    "Diffusion Preview",
+    "rapid",
+    "low-step sampling",
+    "general linear multistep methods",
+    "ConsistencySolver",
+    "Reinforcement Learning",
+    "FID scores",
+    "Multistep DPM-Solver",
+    "preview-and-refine workflows"
+  ],
+  "authors": [
+    "Fu-Yun Wang",
+    "Hao Zhou",
+    "Liangzhe Yuan",
+    "Sanghyun Woo",
+    "Boqing Gong",
+    "Bohyung Han",
+    "Ming-Hsuan Yang",
+    "Han Zhang",
+    "Yukun Zhu",
+    "Ting Liu",
+    "Long Zhao"
+  ]
+}

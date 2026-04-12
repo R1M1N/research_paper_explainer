@@ -1,0 +1,43 @@
+{
+  "id": "2509.08826",
+  "title": "RewardDance: Reward Scaling in Visual Generation",
+  "abstract": "Reward Models (RMs) are critical for improving generation models via\nReinforcement Learning (RL), yet the RM scaling paradigm in visual generation\nremains largely unexplored. It primarily due to fundamental limitations in\nexisting approaches: CLIP-based RMs suffer from architectural and input\nmodality constraints, while prevalent Bradley-Terry losses are fundamentally\nmisaligned with the next-token prediction mechanism of Vision-Language Models\n(VLMs), hindering effective scaling. More critically, the RLHF optimization\nprocess is plagued by Reward Hacking issue, where models exploit flaws in the\nreward signal without improving true quality. To address these challenges, we\nintroduce RewardDance, a scalable reward modeling framework that overcomes\nthese barriers through a novel generative reward paradigm. By reformulating the\nreward score as the model's probability of predicting a \"yes\" token, indicating\nthat the generated image outperforms a reference image according to specific\ncriteria, RewardDance intrinsically aligns reward objectives with VLM\narchitectures. This alignment unlocks scaling across two dimensions: (1) Model\nScaling: Systematic scaling of RMs up to 26 billion parameters; (2) Context\nScaling: Integration of task-specific instructions, reference examples, and\nchain-of-thought (CoT) reasoning. Extensive experiments demonstrate that\nRewardDance significantly surpasses state-of-the-art methods in text-to-image,\ntext-to-video, and image-to-video generation. Crucially, we resolve the\npersistent challenge of \"reward hacking\": Our large-scale RMs exhibit and\nmaintain high reward variance during RL fine-tuning, proving their resistance\nto hacking and ability to produce diverse, high-quality outputs. It greatly\nrelieves the mode collapse problem that plagues smaller models.",
+  "hf_url": "https://huggingface.co/papers/2509.08826",
+  "arxiv_url": "https://arxiv.org/abs/2509.08826",
+  "published_at": "2025-09-10T17:59:31.000Z",
+  "upvotes": 73,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "CLIP-based RMs",
+    "Bradley-Terry losses",
+    "Vision-Language Models (VLMs)",
+    "RLHF optimization",
+    "Reward Hacking",
+    "RewardDance",
+    "generative reward paradigm",
+    "model scaling",
+    "context scaling",
+    "task-specific instructions",
+    "reference examples",
+    "chain-of-thought (CoT) reasoning",
+    "text-to-image",
+    "text-to-video",
+    "image-to-video generation",
+    "mode collapse"
+  ],
+  "authors": [
+    "Jie Wu",
+    "Yu Gao",
+    "Zilyu Ye",
+    "Ming Li",
+    "Liang Li",
+    "Hanzhong Guo",
+    "Jie Liu",
+    "Zeyue Xue",
+    "Xiaoxia Hou",
+    "Wei Liu",
+    "Yan Zeng",
+    "Weilin Huang"
+  ]
+}

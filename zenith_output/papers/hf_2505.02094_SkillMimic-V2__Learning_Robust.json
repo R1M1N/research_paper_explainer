@@ -1,0 +1,37 @@
+{
+  "id": "2505.02094",
+  "title": "SkillMimic-V2: Learning Robust and Generalizable Interaction Skills from\n  Sparse and Noisy Demonstrations",
+  "abstract": "We address a fundamental challenge in Reinforcement Learning from Interaction\nDemonstration (RLID): demonstration noise and coverage limitations. While\nexisting data collection approaches provide valuable interaction\ndemonstrations, they often yield sparse, disconnected, and noisy trajectories\nthat fail to capture the full spectrum of possible skill variations and\ntransitions. Our key insight is that despite noisy and sparse demonstrations,\nthere exist infinite physically feasible trajectories that naturally bridge\nbetween demonstrated skills or emerge from their neighboring states, forming a\ncontinuous space of possible skill variations and transitions. Building upon\nthis insight, we present two data augmentation techniques: a Stitched\nTrajectory Graph (STG) that discovers potential transitions between\ndemonstration skills, and a State Transition Field (STF) that establishes\nunique connections for arbitrary states within the demonstration neighborhood.\nTo enable effective RLID with augmented data, we develop an Adaptive Trajectory\nSampling (ATS) strategy for dynamic curriculum generation and a historical\nencoding mechanism for memory-dependent skill learning. Our approach enables\nrobust skill acquisition that significantly generalizes beyond the reference\ndemonstrations. Extensive experiments across diverse interaction tasks\ndemonstrate substantial improvements over state-of-the-art methods in terms of\nconvergence stability, generalization capability, and recovery robustness.",
+  "hf_url": "https://huggingface.co/papers/2505.02094",
+  "arxiv_url": "https://arxiv.org/abs/2505.02094",
+  "published_at": "2025-05-04T13:00:29.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/Ingrid789/SkillMimic-V2",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning from Interaction Demonstration (RLID)",
+    "demonstration noise",
+    "coverage limitations",
+    "sparse trajectories",
+    "skill variations",
+    "transitions",
+    "physically feasible trajectories",
+    "Stitched Trajectory Graph (STG)",
+    "State Transition Field (STF)",
+    "Adaptive Trajectory Sampling (ATS)",
+    "dynamic curriculum generation",
+    "memory-dependent skill learning",
+    "convergence stability",
+    "generalization capability",
+    "recovery robustness"
+  ],
+  "authors": [
+    "Runyi Yu",
+    "Yinhuai Wang",
+    "Qihan Zhao",
+    "Hok Wai Tsui",
+    "Jingbo Wang",
+    "Ping Tan",
+    "Qifeng Chen"
+  ]
+}

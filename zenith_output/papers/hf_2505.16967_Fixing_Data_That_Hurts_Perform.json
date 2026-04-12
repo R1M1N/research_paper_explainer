@@ -1,0 +1,30 @@
+{
+  "id": "2505.16967",
+  "title": "Fixing Data That Hurts Performance: Cascading LLMs to Relabel Hard\n  Negatives for Robust Information Retrieval",
+  "abstract": "Training robust retrieval and reranker models typically relies on large-scale\nretrieval datasets; for example, the BGE collection contains 1.6 million\nquery-passage pairs sourced from various data sources. However, we find that\ncertain datasets can negatively impact model effectiveness -- pruning 8 out of\n15 datasets from the BGE collection reduces the training set size by\n2.35times and increases nDCG@10 on BEIR by 1.0 point. This motivates a\ndeeper examination of training data quality, with a particular focus on \"false\nnegatives\", where relevant passages are incorrectly labeled as irrelevant. We\npropose a simple, cost-effective approach using cascading LLM prompts to\nidentify and relabel hard negatives. Experimental results show that relabeling\nfalse negatives with true positives improves both E5 (base) and Qwen2.5-7B\nretrieval models by 0.7-1.4 nDCG@10 on BEIR and by 1.7-1.8 nDCG@10 on zero-shot\nAIR-Bench evaluation. Similar gains are observed for rerankers fine-tuned on\nthe relabeled data, such as Qwen2.5-3B on BEIR. The reliability of the\ncascading design is further supported by human annotation results, where we\nfind judgment by GPT-4o shows much higher agreement with humans than\nGPT-4o-mini.",
+  "hf_url": "https://huggingface.co/papers/2505.16967",
+  "arxiv_url": "https://arxiv.org/abs/2505.16967",
+  "published_at": "2025-05-22T17:47:57.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/castorini/rlhn",
+  "org": null,
+  "tags": [
+    "retrieval models",
+    "reranker models",
+    "BGE collection",
+    "nDCG@10",
+    "BEIR",
+    "false negatives",
+    "E5 (base)",
+    "Qwen2.5-7B",
+    "zero-shot AIR-Bench",
+    "GPT-4o",
+    "GPT-4o-mini"
+  ],
+  "authors": [
+    "Nandan Thakur",
+    "Crystina Zhang",
+    "Xueguang Ma",
+    "Jimmy Lin"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2512.13427",
+  "title": "MineTheGap: Automatic Mining of Biases in Text-to-Image Models",
+  "abstract": "Text-to-Image (TTI) models generate images based on text prompts, which often leave certain aspects of the desired image ambiguous. When faced with these ambiguities, TTI models have been shown to exhibit biases in their interpretations. These biases can have societal impacts, e.g., when showing only a certain race for a stated occupation. They can also affect user experience when creating redundancy within a set of generated images instead of spanning diverse possibilities. Here, we introduce MineTheGap - a method for automatically mining prompts that cause a TTI model to generate biased outputs. Our method goes beyond merely detecting bias for a given prompt. Rather, it leverages a genetic algorithm to iteratively refine a pool of prompts, seeking for those that expose biases. This optimization process is driven by a novel bias score, which ranks biases according to their severity, as we validate on a dataset with known biases. For a given prompt, this score is obtained by comparing the distribution of generated images to the distribution of LLM-generated texts that constitute variations on the prompt. Code and examples are available on the project's webpage.",
+  "hf_url": "https://huggingface.co/papers/2512.13427",
+  "arxiv_url": "https://arxiv.org/abs/2512.13427",
+  "published_at": "2025-12-15T15:17:02.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Text-to-Image (TTI) models",
+    "genetic algorithm",
+    "bias score",
+    "LLM-generated texts"
+  ],
+  "authors": [
+    "Noa Cohen",
+    "Nurit Spingarn-Eliezer",
+    "Inbar Huberman-Spiegelglas",
+    "Tomer Michaeli"
+  ]
+}

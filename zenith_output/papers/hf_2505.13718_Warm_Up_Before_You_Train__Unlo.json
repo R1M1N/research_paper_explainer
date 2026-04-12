@@ -1,0 +1,30 @@
+{
+  "id": "2505.13718",
+  "title": "Warm Up Before You Train: Unlocking General Reasoning in\n  Resource-Constrained Settings",
+  "abstract": "Designing effective reasoning-capable LLMs typically requires training using\nReinforcement Learning with Verifiable Rewards (RLVR) or distillation with\ncarefully curated Long Chain of Thoughts (CoT), both of which depend heavily on\nextensive training data. This creates a major challenge when the amount of\nquality training data is scarce. We propose a sample-efficient, two-stage\ntraining strategy to develop reasoning LLMs under limited supervision. In the\nfirst stage, we \"warm up\" the model by distilling Long CoTs from a toy domain,\nnamely, Knights \\& Knaves (K\\&K) logic puzzles to acquire general reasoning\nskills. In the second stage, we apply RLVR to the warmed-up model using a\nlimited set of target-domain examples. Our experiments demonstrate that this\ntwo-phase approach offers several benefits: (i) the warmup phase alone\nfacilitates generalized reasoning, leading to performance improvements across a\nrange of tasks, including MATH, HumanEval^{+}, and MMLU-Pro. (ii) When both\nthe base model and the warmed-up model are RLVR trained on the same small\ndataset (leq100 examples), the warmed-up model consistently outperforms the\nbase model; (iii) Warming up before RLVR training allows a model to maintain\ncross-domain generalizability even after training on a specific domain; (iv)\nIntroducing warmup in the pipeline improves not only accuracy but also overall\nsample efficiency during RLVR training. The results in this paper highlight the\npromise of warmup for building robust reasoning LLMs in data-scarce\nenvironments.",
+  "hf_url": "https://huggingface.co/papers/2505.13718",
+  "arxiv_url": "https://arxiv.org/abs/2505.13718",
+  "published_at": "2025-05-19T20:29:15.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/safal312/warmup-before-you-train",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards (RLVR)",
+    "Long Chain of Thoughts (CoT)",
+    "Knights & Knaves (K&K) logic puzzles",
+    "warm-up phase",
+    "generalized reasoning",
+    "MATH",
+    "HumanEval+",
+    "MMLU-Pro",
+    "sample efficiency",
+    "cross-domain generalizability"
+  ],
+  "authors": [
+    "Safal Shrestha",
+    "Minwu Kim",
+    "Aadim Nepal",
+    "Anubhav Shrestha",
+    "Keith Ross"
+  ]
+}

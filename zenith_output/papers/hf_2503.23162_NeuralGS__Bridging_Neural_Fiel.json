@@ -1,0 +1,33 @@
+{
+  "id": "2503.23162",
+  "title": "NeuralGS: Bridging Neural Fields and 3D Gaussian Splatting for Compact\n  3D Representations",
+  "abstract": "3D Gaussian Splatting (3DGS) demonstrates superior quality and rendering\nspeed, but with millions of 3D Gaussians and significant storage and\ntransmission costs. Recent 3DGS compression methods mainly concentrate on\ncompressing Scaffold-GS, achieving impressive performance but with an\nadditional voxel structure and a complex encoding and quantization strategy. In\nthis paper, we aim to develop a simple yet effective method called NeuralGS\nthat explores in another way to compress the original 3DGS into a compact\nrepresentation without the voxel structure and complex quantization strategies.\nOur observation is that neural fields like NeRF can represent complex 3D scenes\nwith Multi-Layer Perceptron (MLP) neural networks using only a few megabytes.\nThus, NeuralGS effectively adopts the neural field representation to encode the\nattributes of 3D Gaussians with MLPs, only requiring a small storage size even\nfor a large-scale scene. To achieve this, we adopt a clustering strategy and\nfit the Gaussians with different tiny MLPs for each cluster, based on\nimportance scores of Gaussians as fitting weights. We experiment on multiple\ndatasets, achieving a 45-times average model size reduction without harming the\nvisual quality. The compression performance of our method on original 3DGS is\ncomparable to the dedicated Scaffold-GS-based compression methods, which\ndemonstrate the huge potential of directly compressing original 3DGS with\nneural fields.",
+  "hf_url": "https://huggingface.co/papers/2503.23162",
+  "arxiv_url": "https://arxiv.org/abs/2503.23162",
+  "published_at": "2025-03-29T17:36:53.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/PKU-YuanGroup/NeuralGS",
+  "org": null,
+  "tags": [
+    "3D Gaussian Splatting",
+    "NeuralGS",
+    "Scaffold-GS",
+    "neural fields",
+    "Multi-Layer Perceptron",
+    "MLP",
+    "clustering strategy",
+    "fitting weights",
+    "compression performance"
+  ],
+  "authors": [
+    "Zhenyu Tang",
+    "Chaoran Feng",
+    "Xinhua Cheng",
+    "Wangbo Yu",
+    "Junwu Zhang",
+    "Yuan Liu",
+    "Xiaoxiao Long",
+    "Wenping Wang",
+    "Li Yuan"
+  ]
+}

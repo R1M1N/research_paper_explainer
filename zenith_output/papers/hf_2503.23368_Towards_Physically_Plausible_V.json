@@ -1,0 +1,36 @@
+{
+  "id": "2503.23368",
+  "title": "Towards Physically Plausible Video Generation via VLM Planning",
+  "abstract": "Video diffusion models (VDMs) have advanced significantly in recent years,\nenabling the generation of highly realistic videos and drawing the attention of\nthe community in their potential as world simulators. However, despite their\ncapabilities, VDMs often fail to produce physically plausible videos due to an\ninherent lack of understanding of physics, resulting in incorrect dynamics and\nevent sequences. To address this limitation, we propose a novel two-stage\nimage-to-video generation framework that explicitly incorporates physics. In\nthe first stage, we employ a Vision Language Model (VLM) as a coarse-grained\nmotion planner, integrating chain-of-thought and physics-aware reasoning to\npredict a rough motion trajectories/changes that approximate real-world\nphysical dynamics while ensuring the inter-frame consistency. In the second\nstage, we use the predicted motion trajectories/changes to guide the video\ngeneration of a VDM. As the predicted motion trajectories/changes are rough,\nnoise is added during inference to provide freedom to the VDM in generating\nmotion with more fine details. Extensive experimental results demonstrate that\nour framework can produce physically plausible motion, and comparative\nevaluations highlight the notable superiority of our approach over existing\nmethods. More video results are available on our Project Page:\nhttps://madaoer.github.io/projects/physically_plausible_video_generation.",
+  "hf_url": "https://huggingface.co/papers/2503.23368",
+  "arxiv_url": "https://arxiv.org/abs/2503.23368",
+  "published_at": "2025-03-30T09:03:09.000Z",
+  "upvotes": 40,
+  "github_url": "https://github.com/Madaoer/VLIPP",
+  "org": null,
+  "tags": [
+    "Video diffusion models",
+    "VDMs",
+    "Vision Language Model",
+    "VLM",
+    "chain-of-thought reasoning",
+    "physics-aware reasoning",
+    "motion trajectories",
+    "inter-frame consistency",
+    "noise addition",
+    "video generation"
+  ],
+  "authors": [
+    "Xindi Yang",
+    "Baolu Li",
+    "Yiming Zhang",
+    "Zhenfei Yin",
+    "Lei Bai",
+    "Liqian Ma",
+    "Zhiyong Wang",
+    "Jianfei Cai",
+    "Tien-Tsin Wong",
+    "Huchuan Lu",
+    "Xu Jia"
+  ]
+}

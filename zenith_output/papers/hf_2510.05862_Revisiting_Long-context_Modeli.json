@@ -1,0 +1,27 @@
+{
+  "id": "2510.05862",
+  "title": "Revisiting Long-context Modeling from Context Denoising Perspective",
+  "abstract": "Long-context models (LCMs) have demonstrated great potential in processing\nlong sequences, facilitating many real-world applications. The success of LCMs\ncan be attributed to their ability to locate implicit critical information\nwithin the context for further prediction. However, recent research reveals\nthat LCMs are often susceptible to contextual noise, i.e., irrelevant tokens,\nthat can mislead model attention. In this paper, we conduct a fine-grained\nanalysis of the context noise and propose an effective metric, the Integrated\nGradient (IG) score, to detect and quantify the noise information within the\ncontext. Our findings reveal that even simple mitigation of detected context\nnoise can substantially boost the model's attention on critical tokens and\nbenefit subsequent predictions. Building on this insight, we propose Context\nDenoising Training (CDT), a straightforward yet effective training strategy\nthat improves attention on critical tokens while reinforcing their influence on\nmodel predictions. Extensive experiments across four tasks, under both context\nwindow scaling and long-context alignment settings, demonstrate the superiority\nof CDT. Notably, when trained with CDT, an open-source 8B model can achieve\nperformance (50.92) comparable to GPT-4o (51.00).",
+  "hf_url": "https://huggingface.co/papers/2510.05862",
+  "arxiv_url": "https://arxiv.org/abs/2510.05862",
+  "published_at": "2025-10-07T12:32:23.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/LCM-Lab/context-denoising-training",
+  "org": "SUDA",
+  "tags": [
+    "long-context models",
+    "contextual noise",
+    "Integrated Gradient (IG) score",
+    "Context Denoising Training (CDT)",
+    "context window scaling",
+    "long-context alignment"
+  ],
+  "authors": [
+    "Zecheng Tang",
+    "Baibei Ji",
+    "Juntao Li",
+    "Lijun Wu",
+    "Haijia Gui",
+    "Min Zhang"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2510.12838",
+  "title": "A^2FM: An Adaptive Agent Foundation Model for Tool-Aware Hybrid\n  Reasoning",
+  "abstract": "Large language models split into two families: reasoning-centric LLMs, which\nstrengthen internal chain-of-thought reasoning but cannot invoke external\ntools, and agentic LLMs, which learn to interact with environments and leverage\ntools but often lag in deep reasoning. This divide arises from fundamentally\ndifferent training objectives, leading to mismatched strengths and inefficiency\non simple queries, where both families tend to overthink or over-call tools. In\nthis work, we present Adaptive Agent Foundation Model (A^2FM), a unified\nframework that follows a route-then-align principle: the model first learns\ntask-aware routing and then aligns mode-specific trajectories under a shared\nbackbone. To address the inefficiency gap, we introduce a third\nmode-instant-that handles simple queries directly, preventing unnecessary\nreasoning or tool calls while complementing the agentic and reasoning modes. To\njointly enhance accuracy and efficiency, we propose Adaptive Policy\nOptimization (APO), which enforces adaptive sampling across modes and applies a\ncost-regularized reward. On the 32B scale, A^2FM achieves 13.4% on\nBrowseComp, 70.4% on AIME25, and 16.7% on HLE, setting new SOTA among\ncomparable models and performing competitively with frontier LLMs across\nagentic, reasoning, and general benchmarks. Notably, the adaptive execution\nachieves a cost of pass of only $0.00487 per correct answer-cutting cost by\n45.2% relative to reasoning and 33.5% relative to agentic, thus delivering\nsubstantially higher cost efficiency while maintaining comparable accuracy.",
+  "hf_url": "https://huggingface.co/papers/2510.12838",
+  "arxiv_url": "https://arxiv.org/abs/2510.12838",
+  "published_at": "2025-10-13T17:08:25.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/OPPO-PersonalAI/Adaptive_Agent_Foundation_Models",
+  "org": "OPPOer",
+  "tags": [
+    "reasoning-centric LLMs",
+    "agentic LLMs",
+    "task-aware routing",
+    "mode-specific trajectories",
+    "shared backbone",
+    "Adaptive Policy Optimization",
+    "APO",
+    "cost-regularized reward",
+    "BrowseComp",
+    "AIME25",
+    "HLE",
+    "SOTA",
+    "adaptive execution"
+  ],
+  "authors": [
+    "Qianben Chen",
+    "Jingyi Cao",
+    "Jiayu Zhang",
+    "Tianrui Qin",
+    "Xiaowan Li",
+    "King Zhu",
+    "Dingfeng Shi",
+    "He Zhu",
+    "Minghao Liu",
+    "Xiaobo Liang",
+    "Xin Gui",
+    "Ge Zhang",
+    "Jian Yang",
+    "Yuchen Eleanor Jiang",
+    "Wangchunshu Zhou"
+  ]
+}

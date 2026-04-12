@@ -1,0 +1,34 @@
+{
+  "id": "2506.17202",
+  "title": "UniFork: Exploring Modality Alignment for Unified Multimodal\n  Understanding and Generation",
+  "abstract": "Unified image understanding and generation has emerged as a promising\nparadigm in multimodal artificial intelligence. Despite recent progress, the\noptimal architectural design for such unified models remains an open challenge.\nIn this work, we start by analyzing the modality alignment behaviors of\ntask-specific expert models for understanding and generation, as well as\ncurrent unified models. Our analysis reveals a crucial observation:\nunderstanding tasks benefit from a progressively increasing modality alignment\nacross network depth, which helps build up semantic information for better\ncomprehension; In contrast, generation tasks follow a different trend: modality\nalignment increases in the early layers but decreases in the deep layers to\nrecover spatial details. These divergent alignment patterns create a\nfundamental conflict in fully shared Transformer backbones, where a uniform\nrepresentational flow often leads to performance compromises across two tasks.\nMotivated by this finding, we introduce UniFork, a novel Y-shaped architecture\nthat shares the shallow layers for cross-task representation learning, while\nemploying task-specific branches in deeper layers to avoid task interference.\nThis design effectively balances shared learning and task specialization.\nThrough extensive ablation experiments, we demonstrate that Unifork\nconsistently outperforms conventional fully shared Transformer architectures,\nand achieves performance on par with or better than task-specific models.",
+  "hf_url": "https://huggingface.co/papers/2506.17202",
+  "arxiv_url": "https://arxiv.org/abs/2506.17202",
+  "published_at": "2025-06-20T17:52:31.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/tliby/unifork",
+  "org": null,
+  "tags": [
+    "modality alignment",
+    "network depth",
+    "semantic information",
+    "spatial details",
+    "Transformer backbones",
+    "Y-shaped architecture",
+    "task-specific branches",
+    "task interference",
+    "ablation experiments",
+    "fully shared Transformer architectures",
+    "task-specific models"
+  ],
+  "authors": [
+    "Teng Li",
+    "Quanfeng Lu",
+    "Lirui Zhao",
+    "Hao Li",
+    "Xizhou Zhu",
+    "Yu Qiao",
+    "Jun Zhang",
+    "Wenqi Shao"
+  ]
+}

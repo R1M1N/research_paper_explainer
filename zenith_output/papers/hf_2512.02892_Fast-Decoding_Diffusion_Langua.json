@@ -1,0 +1,35 @@
+{
+  "id": "2512.02892",
+  "title": "Fast-Decoding Diffusion Language Models via Progress-Aware Confidence Schedules",
+  "abstract": "Diffusion large language models (dLLMs) offer a promising alternative to autoregressive models, but their practical utility is severely hampered by slow, iterative sampling. We present SchED, a training-free, model-agnostic early-exit algorithm that aggregates full-span logit margins and halts decoding once a smooth, progress-dependent confidence threshold is met. We evaluated SchED on two dLLM families (Dream and LLaDA), in base and instruction-tuned variants across ten benchmarks spanning downstream tasks including multiple-choice question answering (MCQ), math, long-form QA/summarization, and translation. SchED delivers large, stable accelerations: on instruction-tuned models, it achieves 3.8-4.0times speedups while retaining 99.8-100% of the baseline score on average. On base models, SchED yields consistent speedup gains with 99.1-100% performance retention, with up to 2.34times under more aggressive settings. Using a conservative speed metric that heavily penalizes quality loss (QPS, \u03b3{=}4), we show that SchED is robust and clearly outperforms prior confidence-based early-exit methods, which break down on long-form generation. An entropy analysis of the model's token predictions reveals that instruction tuning speeds up the decay of predictive entropy. By turning genuine confidence stabilization into computational savings, SchED makes dLLM decoding substantially more efficient.",
+  "hf_url": "https://huggingface.co/papers/2512.02892",
+  "arxiv_url": "https://arxiv.org/abs/2512.02892",
+  "published_at": "2025-12-02T16:01:08.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/amr-mohamedd/SchED",
+  "org": null,
+  "tags": [
+    "diffusion large language models",
+    "dLLMs",
+    "autoregressive models",
+    "SchED",
+    "early-exit algorithm",
+    "full-span logit margins",
+    "confidence threshold",
+    "multiple-choice question answering",
+    "math",
+    "long-form QA/summarization",
+    "translation",
+    "instruction-tuned models",
+    "base models",
+    "QPS",
+    "entropy analysis",
+    "predictive entropy"
+  ],
+  "authors": [
+    "Amr Mohamed",
+    "Yang Zhang",
+    "Michalis Vazirgiannis",
+    "Guokan Shang"
+  ]
+}

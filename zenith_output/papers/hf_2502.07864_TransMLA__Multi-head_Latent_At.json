@@ -1,0 +1,35 @@
+{
+  "id": "2502.07864",
+  "title": "TransMLA: Multi-head Latent Attention Is All You Need",
+  "abstract": "Modern large language models (LLMs) often encounter communication bottlenecks\non current hardware, rather than purely computational constraints. Multi-head\nLatent Attention (MLA) tackles this challenge by using low-rank matrices in the\nkey-value (KV) layers, thereby allowing compressed latent KV states to be\ncached. This approach significantly reduces the KV cache size relative to\ntraditional multi-head attention, leading to faster inference. Moreover, MLA\nemploys an up-projection matrix to increase expressiveness, trading additional\ncomputation for reduced communication overhead. Although MLA has demonstrated\nefficiency and effectiveness in Deepseek V2/V3/R1, many major model providers\nstill rely on Group Query Attention (GQA) and have not announced any plans to\nadopt MLA. In this paper, we show that GQA can always be represented by MLA\nwhile maintaining the same KV cache overhead, but the converse does not hold.\nTo encourage broader use of MLA, we introduce **TransMLA**, a post-training\nmethod that converts widely used GQA-based pre-trained models (e.g., LLaMA,\nQwen, Mixtral) into MLA-based models. After conversion, the model can undergo\nadditional training to boost expressiveness without increasing the KV cache\nsize. Furthermore, we plan to develop MLA-specific inference acceleration\ntechniques to preserve low latency in transformed models, thus enabling more\nefficient distillation of Deepseek R1.",
+  "hf_url": "https://huggingface.co/papers/2502.07864",
+  "arxiv_url": "https://arxiv.org/abs/2502.07864",
+  "published_at": "2025-02-11T18:20:18.000Z",
+  "upvotes": 57,
+  "github_url": "https://github.com/fxmeng/TransMLA",
+  "org": null,
+  "tags": [
+    "Multi-head Latent Attention",
+    "MLA",
+    "low-rank matrices",
+    "KV layers",
+    "latent KV states",
+    "up-projection matrix",
+    "Group Query Attention",
+    "GQA",
+    "TransMLA",
+    "pre-trained models",
+    "LLaMA",
+    "Qwen",
+    "Mixtral",
+    "expressiveness",
+    "KV cache overhead",
+    "inference acceleration",
+    "distillation"
+  ],
+  "authors": [
+    "Fanxu Meng",
+    "Zengwei Yao",
+    "Muhan Zhang"
+  ]
+}

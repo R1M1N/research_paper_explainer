@@ -1,0 +1,37 @@
+{
+  "id": "2602.01984",
+  "title": "Enhancing Multi-Image Understanding through Delimiter Token Scaling",
+  "abstract": "Large Vision-Language Models (LVLMs) achieve strong performance on single-image tasks, but their performance declines when multiple images are provided as input. One major reason is the cross-image information leakage, where the model struggles to distinguish information across different images. Existing LVLMs already employ delimiter tokens to mark the start and end of each image, yet our analysis reveals that these tokens fail to effectively block cross-image information leakage. To enhance their effectiveness, we propose a method that scales the hidden states of delimiter tokens. This enhances the model's ability to preserve image-specific information by reinforcing intra-image interaction and limiting undesired cross-image interactions. Consequently, the model is better able to distinguish between images and reason over them more accurately. Experiments show performance gains on multi-image benchmarks such as Mantis, MuirBench, MIRB, and QBench2. We further evaluate our method on text-only tasks that require clear distinction. The method improves performance on multi-document and multi-table understanding benchmarks, including TQABench, MultiNews, and WCEP-10. Notably, our method requires no additional training or inference cost.",
+  "hf_url": "https://huggingface.co/papers/2602.01984",
+  "arxiv_url": "https://arxiv.org/abs/2602.01984",
+  "published_at": "2026-02-02T11:38:01.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/MYMY-young/DelimScaling",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "cross-image information leakage",
+    "delimiter tokens",
+    "hidden states",
+    "intra-image interaction",
+    "cross-image interactions",
+    "multi-image benchmarks",
+    "Mantis",
+    "MuirBench",
+    "MIRB",
+    "QBench2",
+    "multi-document understanding",
+    "multi-table understanding",
+    "TQABench",
+    "MultiNews",
+    "WCEP-10"
+  ],
+  "authors": [
+    "Minyoung Lee",
+    "Yeji Park",
+    "Dongjun Hwang",
+    "Yejin Kim",
+    "Seong Joon Oh",
+    "Junsuk Choe"
+  ]
+}

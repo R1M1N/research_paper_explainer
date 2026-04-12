@@ -1,0 +1,35 @@
+{
+  "id": "2510.10666",
+  "title": "BrowserAgent: Building Web Agents with Human-Inspired Web Browsing\n  Actions",
+  "abstract": "Efficiently solving real-world problems with LLMs increasingly hinges on\ntheir ability to interact with dynamic web environments and autonomously\nacquire external information. While recent research like Search-R1 and\nWebDancer demonstrates strong performance in solving web tasks, they heavily\nrely on additional tools to convert the interactive web environment into static\ntext content. This is in contrast to human browsing behaviors, which involve\ndiverse interactions with the browser, such as scrolling, clicking, and typing.\nIn this paper, we propose BrowserAgent, a more interactive agent that solves\ncomplex tasks through human-inspired browser actions. BrowserAgent operates\ndirectly on raw web pages via Playwright through a set of predefined browser\nactions. We adopt a two-stage training (Supervised Fine-Tuning (SFT) and\nRejection Fine-Tuning (RFT)) to improve the model's generalization abilities.\nDespite using significantly less training data than Search-R1, BrowserAgent\nachieves more competitive results across different Open-QA tasks. Additionally,\nwe introduce an explicit memory mechanism to store key conclusions across\nsteps, further enhancing the model's reasoning capabilities for long-horizon\ntasks. Notably, BrowserAgent-7B can achieve around 20\\% improvement over\nSearch-R1 on multi-hop QA tasks like HotpotQA, 2Wiki, and Bamboogle. These\nresults indicate that BrowserAgent can serve as a more advanced framework for\nmore interactive and scalable web agents.",
+  "hf_url": "https://huggingface.co/papers/2510.10666",
+  "arxiv_url": "https://arxiv.org/abs/2510.10666",
+  "published_at": "2025-10-12T15:43:37.000Z",
+  "upvotes": 28,
+  "github_url": "https://github.com/TIGER-AI-Lab/BrowserAgent",
+  "org": "TIGER-Lab",
+  "tags": [
+    "LLMs",
+    "BrowserAgent",
+    "Playwright",
+    "Supervised Fine-Tuning",
+    "Rejection Fine-Tuning",
+    "explicit memory mechanism",
+    "multi-hop QA",
+    "HotpotQA",
+    "2Wiki",
+    "Bamboogle"
+  ],
+  "authors": [
+    "Zhengbo Zhang",
+    "Zhiheng Lyu",
+    "Junhao Gong",
+    "Hongzhu Yi",
+    "Xinming Wang",
+    "Yuxuan Zhou",
+    "Jiabing Yang",
+    "Ping Nie",
+    "Yan Huang",
+    "Wenhu Chen"
+  ]
+}

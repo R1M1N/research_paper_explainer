@@ -1,0 +1,30 @@
+{
+  "id": "2502.19328",
+  "title": "Agentic Reward Modeling: Integrating Human Preferences with Verifiable\n  Correctness Signals for Reliable Reward Systems",
+  "abstract": "Reward models (RMs) are crucial for the training and inference-time scaling\nup of large language models (LLMs). However, existing reward models primarily\nfocus on human preferences, neglecting verifiable correctness signals which\nhave shown strong potential in training LLMs. In this paper, we propose agentic\nreward modeling, a reward system that combines reward models with verifiable\ncorrectness signals from different aspects to provide reliable rewards. We\nempirically implement a reward agent, named RewardAgent, that combines human\npreference rewards with two verifiable signals: factuality and instruction\nfollowing, to provide more reliable rewards. We conduct comprehensive\nexperiments on existing reward model benchmarks and inference time best-of-n\nsearches on real-world downstream tasks. RewardAgent significantly outperforms\nvanilla reward models, demonstrating its effectiveness. We further construct\ntraining preference pairs using RewardAgent and train an LLM with the DPO\nobjective, achieving superior performance on various NLP benchmarks compared to\nconventional reward models. Our codes are publicly released to facilitate\nfurther research (https://github.com/THU-KEG/Agentic-Reward-Modeling).",
+  "hf_url": "https://huggingface.co/papers/2502.19328",
+  "arxiv_url": "https://arxiv.org/abs/2502.19328",
+  "published_at": "2025-02-26T17:19:12.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/THU-KEG/Agentic-Reward-Modeling",
+  "org": null,
+  "tags": [
+    "reward models",
+    "large language models",
+    "verifiable correctness signals",
+    "agentic reward modeling",
+    "RewardAgent",
+    "factuality",
+    "instruction following",
+    "DPO objective"
+  ],
+  "authors": [
+    "Hao Peng",
+    "Yunjia Qi",
+    "Xiaozhi Wang",
+    "Zijun Yao",
+    "Bin Xu",
+    "Lei Hou",
+    "Juanzi Li"
+  ]
+}

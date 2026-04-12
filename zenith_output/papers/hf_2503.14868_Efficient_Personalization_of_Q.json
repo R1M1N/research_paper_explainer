@@ -1,0 +1,31 @@
+{
+  "id": "2503.14868",
+  "title": "Efficient Personalization of Quantized Diffusion Model without\n  Backpropagation",
+  "abstract": "Diffusion models have shown remarkable performance in image synthesis, but\nthey demand extensive computational and memory resources for training,\nfine-tuning and inference. Although advanced quantization techniques have\nsuccessfully minimized memory usage for inference, training and fine-tuning\nthese quantized models still require large memory possibly due to\ndequantization for accurate computation of gradients and/or backpropagation for\ngradient-based algorithms. However, memory-efficient fine-tuning is\nparticularly desirable for applications such as personalization that often must\nbe run on edge devices like mobile phones with private data. In this work, we\naddress this challenge by quantizing a diffusion model with personalization via\nTextual Inversion and by leveraging a zeroth-order optimization on\npersonalization tokens without dequantization so that it does not require\ngradient and activation storage for backpropagation that consumes considerable\nmemory. Since a gradient estimation using zeroth-order optimization is quite\nnoisy for a single or a few images in personalization, we propose to denoise\nthe estimated gradient by projecting it onto a subspace that is constructed\nwith the past history of the tokens, dubbed Subspace Gradient. In addition, we\ninvestigated the influence of text embedding in image generation, leading to\nour proposed time steps sampling, dubbed Partial Uniform Timestep Sampling for\nsampling with effective diffusion timesteps. Our method achieves comparable\nperformance to prior methods in image and text alignment scores for\npersonalizing Stable Diffusion with only forward passes while reducing training\nmemory demand up to 8.2times.",
+  "hf_url": "https://huggingface.co/papers/2503.14868",
+  "arxiv_url": "https://arxiv.org/abs/2503.14868",
+  "published_at": "2025-03-19T03:45:37.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/ignoww/ZOODiP",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "Textual Inversion",
+    "zeroth-order optimization",
+    "personalization tokens",
+    "gradient estimation",
+    "Subspace Gradient",
+    "denoising",
+    "diffusion timesteps",
+    "Partial Uniform Timestep Sampling",
+    "Stable Diffusion",
+    "memory-efficient fine-tuning",
+    "image synthesis"
+  ],
+  "authors": [
+    "Hoigi Seo",
+    "Wongi Jeong",
+    "Kyungryeol Lee",
+    "Se Young Chun"
+  ]
+}

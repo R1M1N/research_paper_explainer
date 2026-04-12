@@ -1,0 +1,34 @@
+{
+  "id": "2501.10018",
+  "title": "DiffuEraser: A Diffusion Model for Video Inpainting",
+  "abstract": "Recent video inpainting algorithms integrate flow-based pixel propagation\nwith transformer-based generation to leverage optical flow for restoring\ntextures and objects using information from neighboring frames, while\ncompleting masked regions through visual Transformers. However, these\napproaches often encounter blurring and temporal inconsistencies when dealing\nwith large masks, highlighting the need for models with enhanced generative\ncapabilities. Recently, diffusion models have emerged as a prominent technique\nin image and video generation due to their impressive performance. In this\npaper, we introduce DiffuEraser, a video inpainting model based on stable\ndiffusion, designed to fill masked regions with greater details and more\ncoherent structures. We incorporate prior information to provide initialization\nand weak conditioning,which helps mitigate noisy artifacts and suppress\nhallucinations. Additionally, to improve temporal consistency during\nlong-sequence inference, we expand the temporal receptive fields of both the\nprior model and DiffuEraser, and further enhance consistency by leveraging the\ntemporal smoothing property of Video Diffusion Models. Experimental results\ndemonstrate that our proposed method outperforms state-of-the-art techniques in\nboth content completeness and temporal consistency while maintaining acceptable\nefficiency.",
+  "hf_url": "https://huggingface.co/papers/2501.10018",
+  "arxiv_url": "https://arxiv.org/abs/2501.10018",
+  "published_at": "2025-01-17T08:03:02.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/lixiaowen-xw/diffueraser",
+  "org": null,
+  "tags": [
+    "flow-based pixel propagation",
+    "transformer-based generation",
+    "optical flow",
+    "diffusion models",
+    "stable diffusion",
+    "visual Transformers",
+    "prior information",
+    "weak conditioning",
+    "noisy artifacts",
+    "hallucinations",
+    "temporal consistency",
+    "temporal receptive fields",
+    "Video Diffusion Models",
+    "long-sequence inference",
+    "temporal smoothing property"
+  ],
+  "authors": [
+    "Xiaowen Li",
+    "Haolan Xue",
+    "Peiran Ren",
+    "Liefeng Bo"
+  ]
+}

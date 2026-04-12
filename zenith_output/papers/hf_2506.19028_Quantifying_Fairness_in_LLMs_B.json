@@ -1,0 +1,30 @@
+{
+  "id": "2506.19028",
+  "title": "Quantifying Fairness in LLMs Beyond Tokens: A Semantic and Statistical\n  Perspective",
+  "abstract": "Large Language Models (LLMs) often generate responses with inherent biases,\nundermining their reliability in real-world applications. Existing evaluation\nmethods often overlook biases in long-form responses and the intrinsic\nvariability of LLM outputs. To address these challenges, we propose\nFiSCo(Fine-grained Semantic Computation), a novel statistical framework to\nevaluate group-level fairness in LLMs by detecting subtle semantic differences\nin long-form responses across demographic groups. Unlike prior work focusing on\nsentiment or token-level comparisons, FiSCo goes beyond surface-level analysis\nby operating at the claim level, leveraging entailment checks to assess the\nconsistency of meaning across responses. We decompose model outputs into\nsemantically distinct claims and apply statistical hypothesis testing to\ncompare inter- and intra-group similarities, enabling robust detection of\nsubtle biases. We formalize a new group counterfactual fairness definition and\nvalidate FiSCo on both synthetic and human-annotated datasets spanning gender,\nrace, and age. Experiments show that FiSco more reliably identifies nuanced\nbiases while reducing the impact of stochastic LLM variability, outperforming\nvarious evaluation metrics.",
+  "hf_url": "https://huggingface.co/papers/2506.19028",
+  "arxiv_url": "https://arxiv.org/abs/2506.19028",
+  "published_at": "2025-06-23T18:31:22.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/HuXiangkun/FiSCo",
+  "org": "amazon",
+  "tags": [
+    "Large Language Models",
+    "FiSCo",
+    "Fine-grained Semantic Computation",
+    "group-level fairness",
+    "semantic differences",
+    "entailment checks",
+    "statistical hypothesis testing",
+    "group counterfactual fairness"
+  ],
+  "authors": [
+    "Weijie Xu",
+    "Yiwen Wang",
+    "Chi Xue",
+    "Xiangkun Hu",
+    "Xi Fang",
+    "Guimin Dong",
+    "Chandan K. Reddy"
+  ]
+}

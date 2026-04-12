@@ -1,0 +1,32 @@
+{
+  "id": "2501.01054",
+  "title": "Dynamic Scaling of Unit Tests for Code Reward Modeling",
+  "abstract": "Current large language models (LLMs) often struggle to produce accurate\nresponses on the first attempt for complex reasoning tasks like code\ngeneration. Prior research tackles this challenge by generating multiple\ncandidate solutions and validating them with LLM-generated unit tests. The\nexecution results of unit tests serve as reward signals to identify correct\nsolutions. As LLMs always confidently make mistakes, these unit tests are not\nreliable, thereby diminishing the quality of reward signals. Motivated by the\nobservation that scaling the number of solutions improves LLM performance, we\nexplore the impact of scaling unit tests to enhance reward signal quality. Our\npioneer experiment reveals a positive correlation between the number of unit\ntests and reward signal quality, with greater benefits observed in more\nchallenging problems. Based on these insights, we propose CodeRM-8B, a\nlightweight yet effective unit test generator that enables efficient and\nhigh-quality unit test scaling. Additionally, we implement a dynamic scaling\nmechanism that adapts the number of unit tests based on problem difficulty,\nfurther improving efficiency. Experimental results show that our approach\nsignificantly improves performance across various models on three benchmarks\n(e.g., with gains of 18.43% for Llama3-8B and 3.42% for GPT-4o-mini on\nHumanEval Plus).",
+  "hf_url": "https://huggingface.co/papers/2501.01054",
+  "arxiv_url": "https://arxiv.org/abs/2501.01054",
+  "published_at": "2025-01-02T04:33:31.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/RUCKBReasoning/CodeRM",
+  "org": null,
+  "tags": [
+    "large language models",
+    "complex reasoning tasks",
+    "code generation",
+    "unit tests",
+    "reward signals",
+    "problem difficulty",
+    "CodeRM-8B",
+    "dynamic scaling mechanism",
+    "HumanEval Plus",
+    "Llama3-8B",
+    "GPT-4o-mini"
+  ],
+  "authors": [
+    "Zeyao Ma",
+    "Xiaokang Zhang",
+    "Jing Zhang",
+    "Jifan Yu",
+    "Sijia Luo",
+    "Jie Tang"
+  ]
+}

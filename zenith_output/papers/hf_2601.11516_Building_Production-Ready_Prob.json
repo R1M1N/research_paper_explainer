@@ -1,0 +1,33 @@
+{
+  "id": "2601.11516",
+  "title": "Building Production-Ready Probes For Gemini",
+  "abstract": "Frontier language model capabilities are improving rapidly. We thus need stronger mitigations against bad actors misusing increasingly powerful systems. Prior work has shown that activation probes may be a promising misuse mitigation technique, but we identify a key remaining challenge: probes fail to generalize under important production distribution shifts. In particular, we find that the shift from short-context to long-context inputs is difficult for existing probe architectures. We propose several new probe architecture that handle this long-context distribution shift.\n  We evaluate these probes in the cyber-offensive domain, testing their robustness against various production-relevant shifts, including multi-turn conversations, static jailbreaks, and adaptive red teaming. Our results demonstrate that while multimax addresses context length, a combination of architecture choice and training on diverse distributions is required for broad generalization. Additionally, we show that pairing probes with prompted classifiers achieves optimal accuracy at a low cost due to the computational efficiency of probes.\n  These findings have informed the successful deployment of misuse mitigation probes in user-facing instances of Gemini, Google's frontier language model. Finally, we find early positive results using AlphaEvolve to automate improvements in both probe architecture search and adaptive red teaming, showing that automating some AI safety research is already possible.",
+  "hf_url": "https://huggingface.co/papers/2601.11516",
+  "arxiv_url": "https://arxiv.org/abs/2601.11516",
+  "published_at": "2026-01-16T18:54:29.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "activation probes",
+    "language model",
+    "misuse mitigation",
+    "context length",
+    "probe architecture",
+    "cyber-offensive domain",
+    "multi-turn conversations",
+    "jailbreaks",
+    "red teaming",
+    "AlphaEvolve",
+    "automated AI safety research"
+  ],
+  "authors": [
+    "J\u00e1nos Kram\u00e1r",
+    "Joshua Engels",
+    "Zheng Wang",
+    "Bilal Chughtai",
+    "Rohin Shah",
+    "Neel Nanda",
+    "Arthur Conmy"
+  ]
+}

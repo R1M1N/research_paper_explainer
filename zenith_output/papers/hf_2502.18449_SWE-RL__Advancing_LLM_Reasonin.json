@@ -1,0 +1,37 @@
+{
+  "id": "2502.18449",
+  "title": "SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open\n  Software Evolution",
+  "abstract": "The recent DeepSeek-R1 release has demonstrated the immense potential of\nreinforcement learning (RL) in enhancing the general reasoning capabilities of\nlarge language models (LLMs). While DeepSeek-R1 and other follow-up work\nprimarily focus on applying RL to competitive coding and math problems, this\npaper introduces SWE-RL, the first approach to scale RL-based LLM reasoning for\nreal-world software engineering. Leveraging a lightweight rule-based reward\n(e.g., the similarity score between ground-truth and LLM-generated solutions),\nSWE-RL enables LLMs to autonomously recover a developer's reasoning processes\nand solutions by learning from extensive open-source software evolution data --\nthe record of a software's entire lifecycle, including its code snapshots, code\nchanges, and events such as issues and pull requests. Trained on top of Llama\n3, our resulting reasoning model, Llama3-SWE-RL-70B, achieves a 41.0% solve\nrate on SWE-bench Verified -- a human-verified collection of real-world GitHub\nissues. To our knowledge, this is the best performance reported for\nmedium-sized (<100B) LLMs to date, even comparable to leading proprietary LLMs\nlike GPT-4o. Surprisingly, despite performing RL solely on software evolution\ndata, Llama3-SWE-RL has even emerged with generalized reasoning skills. For\nexample, it shows improved results on five out-of-domain tasks, namely,\nfunction coding, library use, code reasoning, mathematics, and general language\nunderstanding, whereas a supervised-finetuning baseline even leads to\nperformance degradation on average. Overall, SWE-RL opens up a new direction to\nimprove the reasoning capabilities of LLMs through reinforcement learning on\nmassive software engineering data.",
+  "hf_url": "https://huggingface.co/papers/2502.18449",
+  "arxiv_url": "https://arxiv.org/abs/2502.18449",
+  "published_at": "2025-02-25T18:45:04.000Z",
+  "upvotes": 75,
+  "github_url": "https://github.com/facebookresearch/swe-rl",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "RL-based LLM reasoning",
+    "lightweight rule-based reward",
+    "open-source software evolution data",
+    "SWE-bench Verified",
+    "solve rate",
+    "Llama 3",
+    "function coding",
+    "library use",
+    "code reasoning",
+    "mathematics",
+    "general language understanding"
+  ],
+  "authors": [
+    "Yuxiang Wei",
+    "Olivier Duchenne",
+    "Jade Copet",
+    "Quentin Carbonneaux",
+    "Lingming Zhang",
+    "Daniel Fried",
+    "Gabriel Synnaeve",
+    "Rishabh Singh",
+    "Sida I. Wang"
+  ]
+}

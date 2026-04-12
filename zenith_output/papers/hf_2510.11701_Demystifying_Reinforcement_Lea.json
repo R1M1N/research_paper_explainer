@@ -1,0 +1,35 @@
+{
+  "id": "2510.11701",
+  "title": "Demystifying Reinforcement Learning in Agentic Reasoning",
+  "abstract": "Recently, the emergence of agentic RL has showcased that RL could also\neffectively improve the agentic reasoning ability of LLMs, yet the key design\nprinciples and optimal practices remain unclear. In this work, we conduct a\ncomprehensive and systematic investigation to demystify reinforcement learning\nin agentic reasoning from three key perspectives: data, algorithm, and\nreasoning mode. We highlight our key insights: (i) Replacing stitched synthetic\ntrajectories with real end-to-end tool-use trajectories yields a far stronger\nSFT initialization; high-diversity, model-aware datasets sustain exploration\nand markedly improve RL performance. (ii) Exploration-friendly techniques are\ncrucial for agentic RL, such as clip higher, overlong reward shaping, and\nmaintaining adequate policy entropy could improve the training efficiency.\n(iii) A deliberative strategy with fewer tool calls outperforms frequent tool\ncalls or verbose self-reasoning, improving tool efficiency and final accuracy.\nTogether, these simple practices consistently enhance agentic reasoning and\ntraining efficiency, achieving strong results on challenging benchmarks with\nsmaller models, and establishing a practical baseline for future agentic RL\nresearch. Beyond these empirical insights, we further contribute a\nhigh-quality, real end-to-end agentic SFT dataset along with a high-quality RL\ndataset, and demonstrate the effectiveness of our insights in boosting the\nagentic reasoning ability of LLMs across four challenging benchmarks, including\nAIME2024/AIME2025, GPQA-Diamond, and LiveCodeBench-v6. With our recipes,\n4B-sized models could also achieve superior agentic reasoning performance\ncompared to 32B-sized models. Code and models:\nhttps://github.com/Gen-Verse/Open-AgentRL",
+  "hf_url": "https://huggingface.co/papers/2510.11701",
+  "arxiv_url": "https://arxiv.org/abs/2510.11701",
+  "published_at": "2025-10-13T17:57:15.000Z",
+  "upvotes": 32,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "agentic RL",
+    "SFT initialization",
+    "real end-to-end tool-use trajectories",
+    "high-diversity datasets",
+    "model-aware datasets",
+    "exploration-friendly techniques",
+    "clip higher",
+    "overlong reward shaping",
+    "policy entropy",
+    "deliberative strategy",
+    "agentic SFT dataset",
+    "RL dataset",
+    "AIME2024/AIME2025",
+    "GPQA-Diamond",
+    "LiveCodeBench-v6"
+  ],
+  "authors": [
+    "Zhaochen Yu",
+    "Ling Yang",
+    "Jiaru Zou",
+    "Shuicheng Yan",
+    "Mengdi Wang"
+  ]
+}

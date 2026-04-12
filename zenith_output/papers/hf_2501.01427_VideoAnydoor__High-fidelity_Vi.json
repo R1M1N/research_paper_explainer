@@ -1,0 +1,26 @@
+{
+  "id": "2501.01427",
+  "title": "VideoAnydoor: High-fidelity Video Object Insertion with Precise Motion\n  Control",
+  "abstract": "Despite significant advancements in video generation, inserting a given\nobject into videos remains a challenging task. The difficulty lies in\npreserving the appearance details of the reference object and accurately\nmodeling coherent motions at the same time. In this paper, we propose\nVideoAnydoor, a zero-shot video object insertion framework with high-fidelity\ndetail preservation and precise motion control. Starting from a text-to-video\nmodel, we utilize an ID extractor to inject the global identity and leverage a\nbox sequence to control the overall motion. To preserve the detailed appearance\nand meanwhile support fine-grained motion control, we design a pixel warper. It\ntakes the reference image with arbitrary key-points and the corresponding\nkey-point trajectories as inputs. It warps the pixel details according to the\ntrajectories and fuses the warped features with the diffusion U-Net, thus\nimproving detail preservation and supporting users in manipulating the motion\ntrajectories. In addition, we propose a training strategy involving both videos\nand static images with a reweight reconstruction loss to enhance insertion\nquality. VideoAnydoor demonstrates significant superiority over existing\nmethods and naturally supports various downstream applications (e.g., talking\nhead generation, video virtual try-on, multi-region editing) without\ntask-specific fine-tuning.",
+  "hf_url": "https://huggingface.co/papers/2501.01427",
+  "arxiv_url": "https://arxiv.org/abs/2501.01427",
+  "published_at": "2025-01-02T18:59:54.000Z",
+  "upvotes": 53,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "ID extractor",
+    "box sequence",
+    "pixel warper",
+    "diffusion U-Net",
+    "reweight reconstruction loss"
+  ],
+  "authors": [
+    "Yuanpeng Tu",
+    "Hao Luo",
+    "Xi Chen",
+    "Sihui Ji",
+    "Xiang Bai",
+    "Hengshuang Zhao"
+  ]
+}

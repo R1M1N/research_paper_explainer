@@ -1,0 +1,34 @@
+{
+  "id": "2505.19731",
+  "title": "Accelerating Nash Learning from Human Feedback via Mirror Prox",
+  "abstract": "Traditional Reinforcement Learning from Human Feedback (RLHF) often relies on\nreward models, frequently assuming preference structures like the Bradley-Terry\nmodel, which may not accurately capture the complexities of real human\npreferences (e.g., intransitivity). Nash Learning from Human Feedback (NLHF)\noffers a more direct alternative by framing the problem as finding a Nash\nequilibrium of a game defined by these preferences. In this work, we introduce\nNash Mirror Prox (Nash-MP), an online NLHF algorithm that leverages\nthe Mirror Prox optimization scheme to achieve fast and stable convergence to\nthe Nash equilibrium. Our theoretical analysis establishes that Nash-MP\nexhibits last-iterate linear convergence towards the beta-regularized Nash\nequilibrium. Specifically, we prove that the KL-divergence to the optimal\npolicy decreases at a rate of order (1+2beta)^{-N/2}, where N is a number\nof preference queries. We further demonstrate last-iterate linear convergence\nfor the exploitability gap and uniformly for the span semi-norm of\nlog-probabilities, with all these rates being independent of the size of the\naction space. Furthermore, we propose and analyze an approximate version of\nNash-MP where proximal steps are estimated using stochastic policy gradients,\nmaking the algorithm closer to applications. Finally, we detail a practical\nimplementation strategy for fine-tuning large language models and present\nexperiments that demonstrate its competitive performance and compatibility with\nexisting methods.",
+  "hf_url": "https://huggingface.co/papers/2505.19731",
+  "arxiv_url": "https://arxiv.org/abs/2505.19731",
+  "published_at": "2025-05-26T09:17:32.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Nash Learning from Human Feedback",
+    "Nash Mirror Prox",
+    "Mirror Prox",
+    "KL-divergence",
+    "Nash equilibrium",
+    "exploitability gap",
+    "span semi-norm",
+    "log-probabilities",
+    "stochastic policy gradients",
+    "fine-tuning",
+    "large language models"
+  ],
+  "authors": [
+    "Daniil Tiapkin",
+    "Daniele Calandriello",
+    "Denis Belomestny",
+    "Eric Moulines",
+    "Alexey Naumov",
+    "Kashif Rasul",
+    "Michal Valko",
+    "Pierre Menard"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2502.17355",
+  "title": "On Relation-Specific Neurons in Large Language Models",
+  "abstract": "In large language models (LLMs), certain neurons can store distinct pieces of\nknowledge learned during pretraining. While knowledge typically appears as a\ncombination of relations and entities, it remains unclear whether some neurons\nfocus on a relation itself -- independent of any entity. We hypothesize such\nneurons detect a relation in the input text and guide generation involving such\na relation. To investigate this, we study the Llama-2 family on a chosen set of\nrelations with a statistics-based method. Our experiments demonstrate the\nexistence of relation-specific neurons. We measure the effect of selectively\ndeactivating candidate neurons specific to relation r on the LLM's ability to\nhandle (1) facts whose relation is r and (2) facts whose relation is a\ndifferent relation r' neq r. With respect to their capacity for encoding\nrelation information, we give evidence for the following three properties of\nrelation-specific neurons. (i) Neuron cumulativity. The neurons for\nr present a cumulative effect so that deactivating a larger portion of them\nresults in the degradation of more facts in r. (ii) Neuron\nversatility. Neurons can be shared across multiple closely related as well as\nless related relations. Some relation neurons transfer across languages.\n(iii) Neuron interference. Deactivating neurons specific to one\nrelation can improve LLM generation performance for facts of other relations.\nWe will make our code publicly available at\nhttps://github.com/cisnlp/relation-specific-neurons.",
+  "hf_url": "https://huggingface.co/papers/2502.17355",
+  "arxiv_url": "https://arxiv.org/abs/2502.17355",
+  "published_at": "2025-02-24T17:33:18.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/cisnlp/relation-specific-neurons",
+  "org": "cis-lmu",
+  "tags": [
+    "large language models",
+    "LLMs",
+    "relation-specific neurons",
+    "pretraining",
+    "knowledge storage",
+    "relation detection",
+    "neuron cumulativity",
+    "neuron versatility",
+    "neuron interference"
+  ],
+  "authors": [
+    "Yihong Liu",
+    "Runsheng Chen",
+    "Lea Hirlimann",
+    "Ahmad Dawar Hakimi",
+    "Mingyang Wang",
+    "Amir Hossein Kargaran",
+    "Sascha Rothe",
+    "Fran\u00e7ois Yvon",
+    "Hinrich Sch\u00fctze"
+  ]
+}

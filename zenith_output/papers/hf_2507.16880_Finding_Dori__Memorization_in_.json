@@ -1,0 +1,28 @@
+{
+  "id": "2507.16880",
+  "title": "Finding Dori: Memorization in Text-to-Image Diffusion Models Is Less\n  Local Than Assumed",
+  "abstract": "Text-to-image diffusion models (DMs) have achieved remarkable success in\nimage generation. However, concerns about data privacy and intellectual\nproperty remain due to their potential to inadvertently memorize and replicate\ntraining data. Recent mitigation efforts have focused on identifying and\npruning weights responsible for triggering replication, based on the assumption\nthat memorization can be localized. Our research assesses the robustness of\nthese pruning-based approaches. We demonstrate that even after pruning, minor\nadjustments to text embeddings of input prompts are sufficient to re-trigger\ndata replication, highlighting the fragility of these defenses. Furthermore, we\nchallenge the fundamental assumption of memorization locality, by showing that\nreplication can be triggered from diverse locations within the text embedding\nspace, and follows different paths in the model. Our findings indicate that\nexisting mitigation strategies are insufficient and underscore the need for\nmethods that truly remove memorized content, rather than attempting to suppress\nits retrieval. As a first step in this direction, we introduce a novel\nadversarial fine-tuning method that iteratively searches for replication\ntriggers and updates the model to increase robustness. Through our research, we\nprovide fresh insights into the nature of memorization in text-to-image DMs and\na foundation for building more trustworthy and compliant generative AI.",
+  "hf_url": "https://huggingface.co/papers/2507.16880",
+  "arxiv_url": "https://arxiv.org/abs/2507.16880",
+  "published_at": "2025-07-22T15:02:38.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "text-to-image diffusion models",
+    "data privacy",
+    "intellectual property",
+    "memorization",
+    "pruning",
+    "text embeddings",
+    "adversarial fine-tuning"
+  ],
+  "authors": [
+    "Antoni Kowalczuk",
+    "Dominik Hintersdorf",
+    "Lukas Struppek",
+    "Kristian Kersting",
+    "Adam Dziedzic",
+    "Franziska Boenisch"
+  ]
+}

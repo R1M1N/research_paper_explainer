@@ -1,0 +1,34 @@
+{
+  "id": "2501.09747",
+  "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
+  "abstract": "Autoregressive sequence models, such as Transformer-based vision-language\naction (VLA) policies, can be tremendously effective for capturing complex and\ngeneralizable robotic behaviors. However, such models require us to choose a\ntokenization of our continuous action signals, which determines how the\ndiscrete symbols predicted by the model map to continuous robot actions. We\nfind that current approaches for robot action tokenization, based on simple\nper-dimension, per-timestep binning schemes, typically perform poorly when\nlearning dexterous skills from high-frequency robot data. To address this\nchallenge, we propose a new compression-based tokenization scheme for robot\nactions, based on the discrete cosine transform. Our tokenization approach,\nFrequency-space Action Sequence Tokenization (FAST), enables us to train\nautoregressive VLAs for highly dexterous and high-frequency tasks where\nstandard discretization methods fail completely. Based on FAST, we release\nFAST+, a universal robot action tokenizer, trained on 1M real robot action\ntrajectories. It can be used as a black-box tokenizer for a wide range of robot\naction sequences, with diverse action spaces and control frequencies. Finally,\nwe show that, when combined with the pi0 VLA, our method can scale to training\non 10k hours of robot data and match the performance of diffusion VLAs, while\nreducing training time by up to 5x.",
+  "hf_url": "https://huggingface.co/papers/2501.09747",
+  "arxiv_url": "https://arxiv.org/abs/2501.09747",
+  "published_at": "2025-01-16T18:57:04.000Z",
+  "upvotes": 28,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "autoregressive sequence models",
+    "Transformer-based vision-language action policies",
+    "tokenization",
+    "continuous action signals",
+    "discrete cosine transform",
+    "Frequency-space Action Sequence Tokenization",
+    "FAST",
+    "FAST+",
+    "pi0 VLA",
+    "diffusion VLAs"
+  ],
+  "authors": [
+    "Karl Pertsch",
+    "Kyle Stachowicz",
+    "Brian Ichter",
+    "Danny Driess",
+    "Suraj Nair",
+    "Quan Vuong",
+    "Oier Mees",
+    "Chelsea Finn",
+    "Sergey Levine"
+  ]
+}

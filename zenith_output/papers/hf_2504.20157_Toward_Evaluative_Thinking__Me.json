@@ -1,0 +1,27 @@
+{
+  "id": "2504.20157",
+  "title": "Toward Evaluative Thinking: Meta Policy Optimization with Evolving\n  Reward Models",
+  "abstract": "Reward-based alignment methods for large language models (LLMs) face two key\nlimitations: vulnerability to reward hacking, where models exploit flaws in the\nreward signal; and reliance on brittle, labor-intensive prompt engineering when\nLLMs are used as reward models. We introduce Meta Policy Optimization (MPO), a\nframework that addresses these challenges by integrating a meta-reward model\nthat dynamically refines the reward model's prompt throughout training. In MPO,\nthe meta-reward model monitors the evolving training context and continuously\nadjusts the reward model's prompt to maintain high alignment, providing an\nadaptive reward signal that resists exploitation by the policy. This\nmeta-learning approach promotes a more stable policy optimization, and greatly\nreduces the need for manual reward prompt design. It yields performance on par\nwith or better than models guided by extensively hand-crafted reward prompts.\nFurthermore, we show that MPO maintains its effectiveness across diverse tasks,\nsuch as question answering and mathematical reasoning, without requiring\nspecialized reward designs. Beyond standard RLAIF, MPO's meta-learning\nformulation is readily extensible to higher-level alignment frameworks.\nOverall, this method addresses theoretical and practical challenges in\nreward-based RL alignment for LLMs, paving the way for more robust and\nadaptable alignment strategies. The code and models will be publicly shared.",
+  "hf_url": "https://huggingface.co/papers/2504.20157",
+  "arxiv_url": "https://arxiv.org/abs/2504.20157",
+  "published_at": "2025-04-28T18:02:35.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/minnesotanlp/mpo",
+  "org": null,
+  "tags": [
+    "reward-based alignment",
+    "large language models",
+    "reward hacking",
+    "prompt engineering",
+    "Meta Policy Optimization",
+    "meta-reward model",
+    "policy optimization",
+    "reward-based RL alignment"
+  ],
+  "authors": [
+    "Zae Myung Kim",
+    "Chanwoo Park",
+    "Vipul Raheja",
+    "Dongyeop Kang"
+  ]
+}

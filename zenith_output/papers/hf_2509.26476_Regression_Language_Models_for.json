@@ -1,0 +1,26 @@
+{
+  "id": "2509.26476",
+  "title": "Regression Language Models for Code",
+  "abstract": "We study code-to-metric regression: predicting numeric outcomes of code\nexecutions, a challenging task due to the open-ended nature of programming\nlanguages. While prior methods have resorted to heavy and domain-specific\nfeature engineering, we show that a single unified Regression Language Model\n(RLM) can simultaneously predict directly from text, (i) the memory footprint\nof code across multiple high-level languages such as Python and C++, (ii) the\nlatency of Triton GPU kernels, and (iii) the accuracy and speed of trained\nneural networks represented in ONNX. In particular, a relatively small 300M\nparameter RLM initialized from T5Gemma, obtains > 0.9 Spearman-rank on\ncompetitive programming submissions from APPS, and a single unified model\nachieves > 0.5 average Spearman-rank across 17 separate languages from CodeNet.\nFurthermore, the RLM can obtain the highest average Kendall-Tau of 0.46 on five\nclassic NAS design spaces previously dominated by graph neural networks, and\nsimultaneously predict architecture latencies on numerous hardware platforms.",
+  "hf_url": "https://huggingface.co/papers/2509.26476",
+  "arxiv_url": "https://arxiv.org/abs/2509.26476",
+  "published_at": "2025-09-30T16:25:23.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/google-deepmind/regress-lm",
+  "org": "google",
+  "tags": [
+    "Regression Language Model (RLM)",
+    "T5Gemma",
+    "Spearman-rank",
+    "Kendall-Tau",
+    "NAS design spaces",
+    "graph neural networks"
+  ],
+  "authors": [
+    "Yash Akhauri",
+    "Xingyou Song",
+    "Arissa Wongpanich",
+    "Bryan Lewandowski",
+    "Mohamed S. Abdelfattah"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2502.17407",
+  "title": "Linguistic Generalizability of Test-Time Scaling in Mathematical\n  Reasoning",
+  "abstract": "Scaling pre-training compute has proven effective for achieving\nmulitlinguality, but does the same hold for test-time scaling? In this work, we\nintroduce MCLM, a multilingual math benchmark featuring competition-level\nproblems in 55 languages. We test three test-time scaling methods-Outcome\nReward Modeling (ORM), Process Reward Modeling (ORM), and Budget Forcing\n(BF)-on both Qwen2.5-1.5B Math and MR1-1.5B, a multilingual LLM we trained for\nextended reasoning. Our experiments show that using Qwen2.5-1.5B Math with ORM\nachieves a score of 35.8 on MCLM, while BF on MR1-1.5B attains 35.2. Although\n\"thinking LLMs\" have recently garnered significant attention, we find that\ntheir performance is comparable to traditional scaling methods like best-of-N\nonce constrained to similar levels of inference FLOPs. Moreover, while BF\nyields a 20-point improvement on English AIME, it provides only a 1.94-point\naverage gain across other languages-a pattern consistent across the other\ntest-time scaling methods we studied-higlighting that test-time scaling may not\ngeneralize as effectively to multilingual tasks. To foster further research, we\nrelease MCLM, MR1-1.5B, and evaluation results.",
+  "hf_url": "https://huggingface.co/papers/2502.17407",
+  "arxiv_url": "https://arxiv.org/abs/2502.17407",
+  "published_at": "2025-02-24T18:36:15.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/gauss5930/mclm",
+  "org": null,
+  "tags": [
+    "MCLM",
+    "Outcome Reward Modeling",
+    "Process Reward Modeling",
+    "Budget Forcing",
+    "Qwen2.5-1.5B Math",
+    "MR1-1.5B",
+    "multilingual LLM",
+    "inference FLOPs",
+    "AIME"
+  ],
+  "authors": [
+    "Guijin Son",
+    "Jiwoo Hong",
+    "Hyunwoo Ko",
+    "James Thorne"
+  ]
+}

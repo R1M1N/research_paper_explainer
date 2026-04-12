@@ -1,0 +1,28 @@
+{
+  "id": "2510.00137",
+  "title": "Optimizing What Matters: AUC-Driven Learning for Robust Neural Retrieval",
+  "abstract": "Dual-encoder retrievers depend on the principle that relevant documents\nshould score higher than irrelevant ones for a given query. Yet the dominant\nNoise Contrastive Estimation (NCE) objective, which underpins Contrastive Loss,\noptimizes a softened ranking surrogate that we rigorously prove is\nfundamentally oblivious to score separation quality and unrelated to AUC. This\nmismatch leads to poor calibration and suboptimal performance in downstream\ntasks like retrieval-augmented generation (RAG). To address this fundamental\nlimitation, we introduce the MW loss, a new training objective that maximizes\nthe Mann-Whitney U statistic, which is mathematically equivalent to the Area\nunder the ROC Curve (AUC). MW loss encourages each positive-negative pair to be\ncorrectly ranked by minimizing binary cross entropy over score differences. We\nprovide theoretical guarantees that MW loss directly upper-bounds the AoC,\nbetter aligning optimization with retrieval goals. We further promote ROC\ncurves and AUC as natural threshold free diagnostics for evaluating retriever\ncalibration and ranking quality. Empirically, retrievers trained with MW loss\nconsistently outperform contrastive counterparts in AUC and standard retrieval\nmetrics. Our experiments show that MW loss is an empirically superior\nalternative to Contrastive Loss, yielding better-calibrated and more\ndiscriminative retrievers for high-stakes applications like RAG.",
+  "hf_url": "https://huggingface.co/papers/2510.00137",
+  "arxiv_url": "https://arxiv.org/abs/2510.00137",
+  "published_at": "2025-09-30T18:14:01.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": "ServiceNow-AI",
+  "tags": [
+    "Noise Contrastive Estimation",
+    "Contrastive Loss",
+    "Mann-Whitney U statistic",
+    "Area under the ROC Curve",
+    "AUC",
+    "binary cross entropy",
+    "retrieval-augmented generation",
+    "RAG"
+  ],
+  "authors": [
+    "Nima Sheikholeslami",
+    "Erfan Hosseini",
+    "Patrice Bechard",
+    "Srivatsava Daruru",
+    "Sai Rajeswar"
+  ]
+}

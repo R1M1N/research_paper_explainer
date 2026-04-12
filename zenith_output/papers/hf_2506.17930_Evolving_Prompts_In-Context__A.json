@@ -1,0 +1,31 @@
+{
+  "id": "2506.17930",
+  "title": "Evolving Prompts In-Context: An Open-ended, Self-replicating Perspective",
+  "abstract": "We propose a novel prompt design paradigm that challenges conventional wisdom\nin large language model (LLM) prompting. While conventional wisdom prioritizes\nwell-crafted instructions and demonstrations for in-context learning (ICL), we\nshow that pruning random demonstrations into seemingly incoherent \"gibberish\"\ncan remarkably improve performance across diverse tasks. Notably, the\n\"gibberish\" always matches or surpasses state-of-the-art automatic prompt\noptimization techniques, achieving substantial gains regardless of LLM\nalignment. Nevertheless, discovering an effective pruning strategy is\nnon-trivial, as existing attribution methods and prompt compression algorithms\nfail to deliver robust results, let alone human intuition. In terms of this, we\npropose a self-discover prompt optimization framework, PromptQuine, an\nevolutionary search framework that automatically searches for the pruning\nstrategy by itself using only low-data regimes. Much like the emergent\ncomplexity in nature--such as symbiosis and self-organization--arising in\nresponse to resource constraints, our framework evolves and refines\nunconventional yet highly effective prompts by leveraging only the tokens\npresent within the context. We demonstrate its effectiveness across\nclassification, multi-choice question answering, generation and math reasoning\ntasks across LLMs, while achieving decent runtime efficiency. We hope our\nfindings can guide mechanistic studies on in-context learning, and provide a\ncall to action, to pave the way for more open-ended search algorithms for more\neffective LLM prompting.",
+  "hf_url": "https://huggingface.co/papers/2506.17930",
+  "arxiv_url": "https://arxiv.org/abs/2506.17930",
+  "published_at": "2025-06-22T07:53:07.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/jianyu-cs/promptquine",
+  "org": null,
+  "tags": [
+    "prompt design",
+    "large language model (LLM)",
+    "in-context learning (ICL)",
+    "pruning",
+    "gibberish",
+    "prompt optimization",
+    "self-discover framework",
+    "evolutionary search",
+    "tokens",
+    "classification",
+    "multi-choice question answering",
+    "generation",
+    "math reasoning"
+  ],
+  "authors": [
+    "Jianyu Wang",
+    "Zhiqiang Hu",
+    "Lidong Bing"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2510.03279",
+  "title": "MemMamba: Rethinking Memory Patterns in State Space Model",
+  "abstract": "With the explosive growth of data, long-sequence modeling has become\nincreasingly important in tasks such as natural language processing and\nbioinformatics. However, existing methods face inherent trade-offs between\nefficiency and memory. Recurrent neural networks suffer from gradient vanishing\nand explosion, making them hard to scale. Transformers can model global\ndependencies but are constrained by quadratic complexity. Recently, selective\nstate-space models such as Mamba have demonstrated high efficiency with O(n)\ntime and O(1) recurrent inference, yet their long-range memory decays\nexponentially. In this work, we conduct mathematical derivations and\ninformation-theoretic analysis to systematically uncover the memory decay\nmechanism of Mamba, answering a fundamental question: what is the nature of\nMamba's long-range memory and how does it retain information? To quantify key\ninformation loss, we further introduce horizontal-vertical memory fidelity\nmetrics that capture degradation both within and across layers. Inspired by how\nhumans distill and retain salient information when reading long documents, we\npropose MemMamba, a novel architectural framework that integrates state\nsummarization mechanism together with cross-layer and cross-token attention,\nwhich alleviates long-range forgetting while preserving linear complexity.\nMemMamba achieves significant improvements over existing Mamba variants and\nTransformers on long-sequence benchmarks such as PG19 and Passkey Retrieval,\nwhile delivering a 48% speedup in inference efficiency. Both theoretical\nanalysis and empirical results demonstrate that MemMamba achieves a\nbreakthrough in the complexity-memory trade-off, offering a new paradigm for\nultra-long sequence modeling.",
+  "hf_url": "https://huggingface.co/papers/2510.03279",
+  "arxiv_url": "https://arxiv.org/abs/2510.03279",
+  "published_at": "2025-09-28T14:40:58.000Z",
+  "upvotes": 73,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "recurrent neural networks",
+    "gradient vanishing",
+    "gradient explosion",
+    "Transformers",
+    "quadratic complexity",
+    "selective state-space models",
+    "Mamba",
+    "memory decay",
+    "information-theoretic analysis",
+    "horizontal-vertical memory fidelity",
+    "cross-layer attention",
+    "cross-token attention",
+    "PG19",
+    "Passkey Retrieval",
+    "ultra-long sequence modeling"
+  ],
+  "authors": [
+    "Youjin Wang",
+    "Yangjingyi Chen",
+    "Jiahao Yan",
+    "Jiaxuan Lu",
+    "Xiao Sun"
+  ]
+}

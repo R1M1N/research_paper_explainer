@@ -1,0 +1,39 @@
+{
+  "id": "2512.16649",
+  "title": "JustRL: Scaling a 1.5B LLM with a Simple RL Recipe",
+  "abstract": "Recent advances in reinforcement learning for large language models have converged on increasing complexity: multi-stage training pipelines, dynamic hyperparameter schedules, and curriculum learning strategies. This raises a fundamental question: Is this complexity necessary? We present JustRL, a minimal approach using single-stage training with fixed hyperparameters that achieves state-of-the-art performance on two 1.5B reasoning models (54.9\\% and 64.3\\% average accuracy across nine mathematical benchmarks) while using 2times less compute than sophisticated approaches. The same hyperparameters transfer across both models without tuning, and training exhibits smooth, monotonic improvement over 4,000+ steps without the collapses or plateaus that typically motivate interventions. Critically, ablations reveal that adding ``standard tricks'' like explicit length penalties and robust verifiers may degrade performance by collapsing exploration. These results suggest that the field may be adding complexity to solve problems that disappear with a stable, scaled-up baseline. We release our models and code to establish a simple, validated baseline for the community.",
+  "hf_url": "https://huggingface.co/papers/2512.16649",
+  "arxiv_url": "https://arxiv.org/abs/2512.16649",
+  "published_at": "2025-12-18T15:21:25.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/thunlp/JustRL",
+  "org": "Tsinghua",
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "multi-stage training",
+    "dynamic hyperparameter schedules",
+    "curriculum learning",
+    "single-stage training",
+    "fixed hyperparameters",
+    "reasoning models",
+    "mathematical benchmarks",
+    "explicit length penalties",
+    "robust verifiers",
+    "stable baseline"
+  ],
+  "authors": [
+    "Bingxiang He",
+    "Zekai Qu",
+    "Zeyuan Liu",
+    "Yinghao Chen",
+    "Yuxin Zuo",
+    "Cheng Qian",
+    "Kaiyan Zhang",
+    "Weize Chen",
+    "Chaojun Xiao",
+    "Ganqu Cui",
+    "Ning Ding",
+    "Zhiyuan Liu"
+  ]
+}

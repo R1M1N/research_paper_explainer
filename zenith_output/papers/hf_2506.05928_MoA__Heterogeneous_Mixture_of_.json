@@ -1,0 +1,35 @@
+{
+  "id": "2506.05928",
+  "title": "MoA: Heterogeneous Mixture of Adapters for Parameter-Efficient\n  Fine-Tuning of Large Language Models",
+  "abstract": "Recent studies integrate Low-Rank Adaptation (LoRA) and Mixture-of-Experts\n(MoE) to further enhance the performance of parameter-efficient fine-tuning\n(PEFT) methods in Large Language Model (LLM) applications. Existing methods\nemploy homogeneous MoE-LoRA architectures composed of LoRA experts with\neither similar or identical structures and capacities. However, these\napproaches often suffer from representation collapse and expert load imbalance,\nwhich negatively impact the potential of LLMs. To address these challenges, we\npropose a heterogeneous Mixture-of-Adapters (MoA) approach.\nThis method dynamically integrates PEFT adapter experts with diverse\nstructures, leveraging their complementary representational capabilities to\nfoster expert specialization, thereby enhancing the effective transfer of\npre-trained knowledge to downstream tasks. MoA supports two variants:\n(i) Soft MoA achieves fine-grained integration by performing\na weighted fusion of all expert outputs; (ii) Sparse MoA\nactivates adapter experts sparsely based on their contribution, achieving this\nwith negligible performance degradation. Experimental results demonstrate that\nheterogeneous MoA outperforms homogeneous MoE-LoRA methods in both performance\nand parameter efficiency. Our project is available at\nhttps://github.com/DCDmllm/MoA.",
+  "hf_url": "https://huggingface.co/papers/2506.05928",
+  "arxiv_url": "https://arxiv.org/abs/2506.05928",
+  "published_at": "2025-06-06T09:54:19.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/DCDmllm/MoA",
+  "org": null,
+  "tags": [
+    "Low-Rank Adaptation",
+    "Mixture-of-Experts",
+    "parameter-efficient fine-tuning",
+    "Large Language Model",
+    "homogeneous",
+    "representation collapse",
+    "expert load imbalance",
+    "heterogeneous",
+    "Mixture-of-Adapters",
+    "soft MoA",
+    "sparse MoA"
+  ],
+  "authors": [
+    "Jie Cao",
+    "Tianwei Lin",
+    "Hongyang He",
+    "Rolan Yan",
+    "Wenqiao Zhang",
+    "Juncheng Li",
+    "Dongping Zhang",
+    "Siliang Tang",
+    "Yueting Zhuang"
+  ]
+}

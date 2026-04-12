@@ -1,0 +1,29 @@
+{
+  "id": "2501.04652",
+  "title": "Multi-task retriever fine-tuning for domain-specific and efficient RAG",
+  "abstract": "Retrieval-Augmented Generation (RAG) has become ubiquitous when deploying\nLarge Language Models (LLMs), as it can address typical limitations such as\ngenerating hallucinated or outdated information. However, when building\nreal-world RAG applications, practical issues arise. First, the retrieved\ninformation is generally domain-specific. Since it is computationally expensive\nto fine-tune LLMs, it is more feasible to fine-tune the retriever to improve\nthe quality of the data included in the LLM input. Second, as more applications\nare deployed in the same real-world system, one cannot afford to deploy\nseparate retrievers. Moreover, these RAG applications normally retrieve\ndifferent kinds of data. Our solution is to instruction fine-tune a small\nretriever encoder on a variety of domain-specific tasks to allow us to deploy\none encoder that can serve many use cases, thereby achieving low-cost,\nscalability, and speed. We show how this encoder generalizes to out-of-domain\nsettings as well as to an unseen retrieval task on real-world enterprise use\ncases.",
+  "hf_url": "https://huggingface.co/papers/2501.04652",
+  "arxiv_url": "https://arxiv.org/abs/2501.04652",
+  "published_at": "2025-01-08T18:05:30.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": "ServiceNow-AI",
+  "tags": [
+    "Retrieval-Augmented Generation",
+    "Large Language Models",
+    "hallucinated information",
+    "outdated information",
+    "fine-tuning",
+    "retriever",
+    "domain-specific",
+    "separate retrievers",
+    "instruction fine-tune",
+    "generalizes",
+    "out-of-domain",
+    "unseen retrieval task"
+  ],
+  "authors": [
+    "Patrice B\u00e9chard",
+    "Orlando Marquez Ayala"
+  ]
+}

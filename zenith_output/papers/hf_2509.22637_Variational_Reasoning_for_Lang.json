@@ -1,0 +1,36 @@
+{
+  "id": "2509.22637",
+  "title": "Variational Reasoning for Language Models",
+  "abstract": "We introduce a variational reasoning framework for language models that\ntreats thinking traces as latent variables and optimizes them through\nvariational inference. Starting from the evidence lower bound (ELBO), we extend\nit to a multi-trace objective for tighter bounds and propose a forward-KL\nformulation that stabilizes the training of the variational posterior. We\nfurther show that rejection sampling finetuning and binary-reward RL, including\nGRPO, can be interpreted as local forward-KL objectives, where an implicit\nweighting by model accuracy naturally arises from the derivation and reveals a\npreviously unnoticed bias toward easier questions. We empirically validate our\nmethod on the Qwen 2.5 and Qwen 3 model families across a wide range of\nreasoning tasks. Overall, our work provides a principled probabilistic\nperspective that unifies variational inference with RL-style methods and yields\nstable objectives for improving the reasoning ability of language models. Our\ncode is available at https://github.com/sail-sg/variational-reasoning.",
+  "hf_url": "https://huggingface.co/papers/2509.22637",
+  "arxiv_url": "https://arxiv.org/abs/2509.22637",
+  "published_at": "2025-09-26T17:58:10.000Z",
+  "upvotes": 69,
+  "github_url": "https://github.com/sail-sg/variational-reasoning",
+  "org": "sail",
+  "tags": [
+    "variational reasoning framework",
+    "latent variables",
+    "variational inference",
+    "evidence lower bound (ELBO)",
+    "multi-trace objective",
+    "forward-KL formulation",
+    "rejection sampling finetuning",
+    "binary-reward RL",
+    "GRPO",
+    "implicit weighting",
+    "model accuracy",
+    "probabilistic perspective",
+    "RL-style methods"
+  ],
+  "authors": [
+    "Xiangxin Zhou",
+    "Zichen Liu",
+    "Haonan Wang",
+    "Chao Du",
+    "Min Lin",
+    "Chongxuan Li",
+    "Liang Wang",
+    "Tianyu Pang"
+  ]
+}

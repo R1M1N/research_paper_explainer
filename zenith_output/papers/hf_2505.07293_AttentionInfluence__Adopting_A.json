@@ -1,0 +1,38 @@
+{
+  "id": "2505.07293",
+  "title": "AttentionInfluence: Adopting Attention Head Influence for Weak-to-Strong\n  Pretraining Data Selection",
+  "abstract": "Recently, there has been growing interest in collecting reasoning-intensive\npretraining data to improve LLMs' complex reasoning ability. Prior approaches\ntypically rely on supervised classifiers to identify such data, which requires\nlabeling by humans or LLMs, often introducing domain-specific biases. Due to\nthe attention heads being crucial to in-context reasoning, we propose\nAttentionInfluence, a simple yet effective, training-free method without\nsupervision signal. Our approach enables a small pretrained language model to\nact as a strong data selector through a simple attention head masking\noperation. Specifically, we identify retrieval heads and compute the loss\ndifference when masking these heads. We apply AttentionInfluence to a\n1.3B-parameter dense model to conduct data selection on the SmolLM corpus of\n241B tokens, and mix the SmolLM corpus with the selected subset comprising 73B\ntokens to pretrain a 7B-parameter dense model using 1T training tokens and WSD\nlearning rate scheduling. Our experimental results demonstrate substantial\nimprovements, ranging from 1.4pp to 3.5pp, across several knowledge-intensive\nand reasoning-heavy benchmarks (i.e., MMLU, MMLU-Pro, AGIEval-en, GSM8K, and\nHumanEval). This demonstrates an effective weak-to-strong scaling property,\nwith small models improving the final performance of larger models-offering a\npromising and scalable path for reasoning-centric data selection.",
+  "hf_url": "https://huggingface.co/papers/2505.07293",
+  "arxiv_url": "https://arxiv.org/abs/2505.07293",
+  "published_at": "2025-05-12T07:25:51.000Z",
+  "upvotes": 28,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLMs",
+    "complex reasoning ability",
+    "supervised classifiers",
+    "domain-specific biases",
+    "attention heads",
+    "in-context reasoning",
+    "AttentionInfluence",
+    "attention head masking",
+    "retrieval heads",
+    "SmolLM corpus",
+    "pretraining",
+    "7B-parameter dense model",
+    "WSD learning rate scheduling",
+    "MMLU",
+    "MMLU-Pro",
+    "AGIEval-en",
+    "GSM8K",
+    "HumanEval",
+    "weak-to-strong scaling property"
+  ],
+  "authors": [
+    "Kai Hua",
+    "Steven Wu",
+    "Ge Zhang",
+    "Ke Shen"
+  ]
+}

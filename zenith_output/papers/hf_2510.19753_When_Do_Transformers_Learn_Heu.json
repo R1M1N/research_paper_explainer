@@ -1,0 +1,28 @@
+{
+  "id": "2510.19753",
+  "title": "When Do Transformers Learn Heuristics for Graph Connectivity?",
+  "abstract": "Transformers often fail to learn generalizable algorithms, instead relying on\nbrittle heuristics. Using graph connectivity as a testbed, we explain this\nphenomenon both theoretically and empirically. We consider a simplified\nTransformer architecture, the disentangled Transformer, and prove that an\nL-layer model has capacity to solve for graphs with diameters up to exactly\n3^L, implementing an algorithm equivalent to computing powers of the\nadjacency matrix. We analyze the training-dynamics, and show that the learned\nstrategy hinges on whether most training instances are within this model\ncapacity. Within-capacity graphs (diameter leq 3^L) drive the learning of a\ncorrect algorithmic solution while beyond-capacity graphs drive the learning of\na simple heuristic based on node degrees. Finally, we empirically demonstrate\nthat restricting training data within a model's capacity leads to both standard\nand disentangled transformers learning the exact algorithm rather than the\ndegree-based heuristic.",
+  "hf_url": "https://huggingface.co/papers/2510.19753",
+  "arxiv_url": "https://arxiv.org/abs/2510.19753",
+  "published_at": "2025-10-22T16:43:32.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Transformers",
+    "disentangled Transformer",
+    "graph connectivity",
+    "adjacency matrix",
+    "training-dynamics",
+    "model capacity",
+    "graph diameter",
+    "algorithmic solution",
+    "degree-based heuristic"
+  ],
+  "authors": [
+    "Qilin Ye",
+    "Deqing Fu",
+    "Robin Jia",
+    "Vatsal Sharan"
+  ]
+}

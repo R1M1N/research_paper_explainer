@@ -1,0 +1,32 @@
+{
+  "id": "2504.10559",
+  "title": "Efficient Process Reward Model Training via Active Learning",
+  "abstract": "Process Reward Models (PRMs) provide step-level supervision to large language\nmodels (LLMs), but scaling up training data annotation remains challenging for\nboth humans and LLMs. To address this limitation, we propose an active learning\napproach, ActPRM, which proactively selects the most uncertain samples for\ntraining, substantially reducing labeling costs. During training, we use the\nPRM to estimate uncertainty after the forward pass, retaining only highly\nuncertain data. A capable yet costly reasoning model then labels this data.\nThen we compute the loss with respect to the labels and update the PRM's\nweights. We compare ActPRM vs. vanilla fine-tuning, on a pool-based active\nlearning setting, demonstrating that ActPRM reduces 50% annotation, but\nachieving the comparable or even better performance. Beyond annotation\nefficiency, we further advance the actively trained PRM by filtering over 1M+\nmath reasoning trajectories with ActPRM, retaining 60% of the data. A\nsubsequent training on this selected dataset yields a new state-of-the-art\n(SOTA) PRM on ProcessBench (75.0%) and PRMBench (65.5%) compared with same\nsized models.",
+  "hf_url": "https://huggingface.co/papers/2504.10559",
+  "arxiv_url": "https://arxiv.org/abs/2504.10559",
+  "published_at": "2025-04-14T14:53:56.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/sail-sg/ActivePRM",
+  "org": null,
+  "tags": [
+    "active learning",
+    "Process Reward Models",
+    "PRMs",
+    "large language models",
+    "LLMs",
+    "forward pass",
+    "pool-based active learning",
+    "ProcessBench",
+    "PRMBench"
+  ],
+  "authors": [
+    "Keyu Duan",
+    "Zichen Liu",
+    "Xin Mao",
+    "Tianyu Pang",
+    "Changyu Chen",
+    "Qiguang Chen",
+    "Michael Qizhe Shieh",
+    "Longxu Dou"
+  ]
+}

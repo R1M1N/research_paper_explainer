@@ -1,0 +1,32 @@
+{
+  "id": "2512.07168",
+  "title": "JEPA as a Neural Tokenizer: Learning Robust Speech Representations with Density Adaptive Attention",
+  "abstract": "We introduce a two-stage self-supervised framework that combines the Joint-Embedding Predictive Architecture (JEPA) with a Density Adaptive Attention Mechanism (DAAM) for learning robust speech representations. Stage~1 uses JEPA with DAAM to learn semantic audio features via masked prediction in latent space, fully decoupled from waveform reconstruction. Stage~2 leverages these representations for efficient tokenization using Finite Scalar Quantization (FSQ) and a mixed-radix packing scheme, followed by high-fidelity waveform reconstruction with a HiFi-GAN decoder. By integrating Gaussian mixture-based density-adaptive gating into the JEPA encoder, the model performs adaptive temporal feature selection and discovers hierarchical speech structure at a low frame rate of 2.5~Hz. The resulting tokens (47.5 tokens/sec) provide a reversible, highly compressed, and language-model-friendly representation that is competitive with, and often more efficient than, existing neural audio codecs.",
+  "hf_url": "https://huggingface.co/papers/2512.07168",
+  "arxiv_url": "https://arxiv.org/abs/2512.07168",
+  "published_at": "2025-12-08T05:01:51.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Joint-Embedding Predictive Architecture (JEPA)",
+    "Density Adaptive Attention Mechanism (DAAM)",
+    "masked prediction",
+    "latent space",
+    "Finite Scalar Quantization (FSQ)",
+    "mixed-radix packing",
+    "HiFi-GAN",
+    "Gaussian mixture-based density-adaptive gating",
+    "adaptive temporal feature selection",
+    "hierarchical speech structure"
+  ],
+  "authors": [
+    "Georgios Ioannides",
+    "Christos Constantinou",
+    "Aman Chadha",
+    "Aaron Elkins",
+    "Linsey Pang",
+    "Ravid Shwartz-Ziv",
+    "Yann LeCun"
+  ]
+}

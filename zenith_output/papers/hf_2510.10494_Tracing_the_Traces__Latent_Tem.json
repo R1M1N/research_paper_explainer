@@ -1,0 +1,29 @@
+{
+  "id": "2510.10494",
+  "title": "Tracing the Traces: Latent Temporal Signals for Efficient and Accurate\n  Reasoning",
+  "abstract": "Reasoning models improve their problem-solving ability through inference-time\nscaling, allocating more compute via longer token budgets. Identifying which\nreasoning traces are likely to succeed remains a key opportunity: reliably\npredicting productive paths can substantially reduce wasted computation and\nimprove overall efficiency. We introduce Latent-Trajectory signals that\ncharacterize the temporal evolution of a model's internal representations\nduring the generation of intermediate reasoning tokens. By measuring the\noverall change in latent representations between the start and end of\nreasoning, the change accumulated across intermediate steps, and the extent to\nwhich these changes advance toward the final state, we show that these signals\npredict solution accuracy more reliably than both cross-layer metrics and\noutput-based confidence measures. When used to guide answer selection across\nmultiple sampled generations, Latent-Trajectory signals make test-time scaling\nmore effective and efficient than majority voting, reducing token usage by up\nto 70% while preserving and even improving accuracy by 2.6% on average.\nMoreover, these predictive signals often emerge early in the reasoning trace,\nenabling early selection and allocation of compute to the most promising\ncandidates. Our findings contribute not only practical strategies for\ninference-time efficiency, but also a deeper interpretability perspective on\nhow reasoning processes are represented and differentiated in latent space.",
+  "hf_url": "https://huggingface.co/papers/2510.10494",
+  "arxiv_url": "https://arxiv.org/abs/2510.10494",
+  "published_at": "2025-10-12T08:03:56.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": "MicrosoftResearch",
+  "tags": [
+    "Latent-Trajectory signals",
+    "internal representations",
+    "reasoning tokens",
+    "cross-layer metrics",
+    "output-based confidence measures",
+    "test-time scaling",
+    "majority voting",
+    "inference-time efficiency",
+    "latent space"
+  ],
+  "authors": [
+    "Martina G. Vilas",
+    "Safoora Yousefi",
+    "Besmira Nushi",
+    "Eric Horvitz",
+    "Vidhisha Balachandran"
+  ]
+}

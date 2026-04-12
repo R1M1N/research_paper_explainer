@@ -1,0 +1,32 @@
+{
+  "id": "2505.23604",
+  "title": "Satori-SWE: Evolutionary Test-Time Scaling for Sample-Efficient Software\n  Engineering",
+  "abstract": "Language models (LMs) perform well on standardized coding benchmarks but\nstruggle with real-world software engineering tasks such as resolving GitHub\nissues in SWE-Bench, especially when model parameters are less than 100B. While\nsmaller models are preferable in practice due to their lower computational\ncost, improving their performance remains challenging. Existing approaches\nprimarily rely on supervised fine-tuning (SFT) with high-quality data, which is\nexpensive to curate at scale. An alternative is test-time scaling: generating\nmultiple outputs, scoring them using a verifier, and selecting the best one.\nAlthough effective, this strategy often requires excessive sampling and costly\nscoring, limiting its practical application. We propose Evolutionary Test-Time\nScaling (EvoScale), a sample-efficient method that treats generation as an\nevolutionary process. By iteratively refining outputs via selection and\nmutation, EvoScale shifts the output distribution toward higher-scoring\nregions, reducing the number of samples needed to find correct solutions. To\nreduce the overhead from repeatedly sampling and selection, we train the model\nto self-evolve using reinforcement learning (RL). Rather than relying on\nexternal verifiers at inference time, the model learns to self-improve the\nscores of its own generations across iterations. Evaluated on\nSWE-Bench-Verified, EvoScale enables our 32B model, Satori-SWE-32B, to match or\nexceed the performance of models with over 100B parameters while using a few\nsamples. Code, data, and models will be fully open-sourced.",
+  "hf_url": "https://huggingface.co/papers/2505.23604",
+  "arxiv_url": "https://arxiv.org/abs/2505.23604",
+  "published_at": "2025-05-29T16:15:36.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/satori-reasoning/satori-swe",
+  "org": null,
+  "tags": [
+    "supervised fine-tuning",
+    "test-time scaling",
+    "Evolutionary Test-Time Scaling",
+    "EvoScale",
+    "reinforcement learning",
+    "SWE-Bench-Verified"
+  ],
+  "authors": [
+    "Guangtao Zeng",
+    "Maohao Shen",
+    "Delin Chen",
+    "Zhenting Qi",
+    "Subhro Das",
+    "Dan Gutfreund",
+    "David Cox",
+    "Gregory Wornell",
+    "Wei Lu",
+    "Zhang-Wei Hong",
+    "Chuang Gan"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2505.15404",
+  "title": "How Should We Enhance the Safety of Large Reasoning Models: An Empirical\n  Study",
+  "abstract": "Large Reasoning Models (LRMs) have achieved remarkable success on\nreasoning-intensive tasks such as mathematics and programming. However, their\nenhanced reasoning capabilities do not necessarily translate to improved safety\nperformance-and in some cases, may even degrade it. This raises an important\nresearch question: how can we enhance the safety of LRMs? In this paper, we\npresent a comprehensive empirical study on how to enhance the safety of LRMs\nthrough Supervised Fine-Tuning (SFT). Our investigation begins with an\nunexpected observation: directly distilling safe responses from DeepSeek-R1\nfails to significantly enhance safety. We analyze this phenomenon and identify\nthree key failure patterns that contribute to it. We then demonstrate that\nexplicitly addressing these issues during the data distillation process can\nlead to substantial safety improvements. Next, we explore whether a long and\ncomplex reasoning process is necessary for achieving safety. Interestingly, we\nfind that simply using short or template-based reasoning process can attain\ncomparable safety performance-and are significantly easier for models to learn\nthan more intricate reasoning chains. These findings prompt a deeper reflection\non the role of reasoning in ensuring safety. Finally, we find that mixing math\nreasoning data during safety fine-tuning is helpful to balance safety and\nover-refusal. Overall, we hope our empirical study could provide a more\nholistic picture on enhancing the safety of LRMs. The code and data used in our\nexperiments are released in https://github.com/thu-coai/LRM-Safety-Study.",
+  "hf_url": "https://huggingface.co/papers/2505.15404",
+  "arxiv_url": "https://arxiv.org/abs/2505.15404",
+  "published_at": "2025-05-21T11:45:29.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/thu-coai/lrm-safety-study",
+  "org": null,
+  "tags": [
+    "Large Reasoning Models",
+    "LRMs",
+    "Supervised Fine-Tuning",
+    "SFT",
+    "DeepSeek-R1",
+    "data distillation",
+    "reasoning process",
+    "safety improvements",
+    "over-refusal",
+    "math reasoning"
+  ],
+  "authors": [
+    "Zhexin Zhang",
+    "Xian Qi Loye",
+    "Victor Shea-Jay Huang",
+    "Junxiao Yang",
+    "Qi Zhu",
+    "Shiyao Cui",
+    "Fei Mi",
+    "Lifeng Shang",
+    "Yingkang Wang",
+    "Hongning Wang",
+    "Minlie Huang"
+  ]
+}

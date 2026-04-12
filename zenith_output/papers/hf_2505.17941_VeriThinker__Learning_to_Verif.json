@@ -1,0 +1,31 @@
+{
+  "id": "2505.17941",
+  "title": "VeriThinker: Learning to Verify Makes Reasoning Model Efficient",
+  "abstract": "Large Reasoning Models (LRMs) excel at complex tasks using Chain-of-Thought\n(CoT) reasoning. However, their tendency to overthinking leads to unnecessarily\nlengthy reasoning chains, dramatically increasing inference costs. To mitigate\nthis issue, we introduce VeriThinker, a novel approach for CoT compression.\nUnlike conventional methods that fine-tune LRMs directly on the original\nreasoning task using synthetic concise CoT data, we innovatively fine-tune the\nmodel solely through an auxiliary verification task. By training LRMs to\naccurately verify the correctness of CoT solutions, the LRMs inherently become\nmore discerning about the necessity of subsequent self-reflection steps,\nthereby effectively suppressing overthinking. Extensive experiments validate\nthat VeriThinker substantially reduces reasoning chain lengths while\nmaintaining or even slightly improving accuracy. When applied to\nDeepSeek-R1-Distill-Qwen-7B, our approach reduces reasoning tokens on MATH500\nfrom 3790 to 2125 while improving accuracy by 0.8% (94.0% to 94.8%), and on\nAIME25, tokens decrease from 14321 to 10287 with a 2.1% accuracy gain (38.7% to\n40.8%). Additionally, our experiments demonstrate that VeriThinker can also be\nzero-shot generalized to speculative reasoning. Code is available at\nhttps://github.com/czg1225/VeriThinker",
+  "hf_url": "https://huggingface.co/papers/2505.17941",
+  "arxiv_url": "https://arxiv.org/abs/2505.17941",
+  "published_at": "2025-05-23T14:17:56.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/czg1225/VeriThinker",
+  "org": null,
+  "tags": [
+    "Large Reasoning Models (LRMs)",
+    "Chain-of-Thought (CoT) reasoning",
+    "CoT compression",
+    "verification task",
+    "reasoning chain lengths",
+    "reasoning tokens",
+    "accuracy",
+    "DeepSeek-R1-Distill-Qwen-7B",
+    "MATH500",
+    "AIME25",
+    "speculative reasoning"
+  ],
+  "authors": [
+    "Zigeng Chen",
+    "Xinyin Ma",
+    "Gongfan Fang",
+    "Ruonan Yu",
+    "Xinchao Wang"
+  ]
+}

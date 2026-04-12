@@ -1,0 +1,40 @@
+{
+  "id": "2508.17380",
+  "title": "Mimicking the Physicist's Eye:A VLM-centric Approach for Physics Formula\n  Discovery",
+  "abstract": "Automated discovery of physical laws from observational data in the real\nworld is a grand challenge in AI. Current methods, relying on symbolic\nregression or LLMs, are limited to uni-modal data and overlook the rich, visual\nphenomenological representations of motion that are indispensable to\nphysicists. This \"sensory deprivation\" severely weakens their ability to\ninterpret the inherent spatio-temporal patterns within dynamic phenomena. To\naddress this gap, we propose VIPER-R1, a multimodal model that performs Visual\nInduction for Physics-based Equation Reasoning to discover fundamental symbolic\nformulas. It integrates visual perception, trajectory data, and symbolic\nreasoning to emulate the scientific discovery process. The model is trained via\na curriculum of Motion Structure Induction (MSI), using supervised fine-tuning\nto interpret kinematic phase portraits and to construct hypotheses guided by a\nCausal Chain of Thought (C-CoT), followed by Reward-Guided Symbolic Calibration\n(RGSC) to refine the formula structure with reinforcement learning. During\ninference, the trained VIPER-R1 acts as an agent: it first posits a\nhigh-confidence symbolic ansatz, then proactively invokes an external symbolic\nregression tool to perform Symbolic Residual Realignment (SR^2). This final\nstep, analogous to a physicist's perturbation analysis, reconciles the\ntheoretical model with empirical data. To support this research, we introduce\nPhysSymbol, a new 5,000-instance multimodal corpus. Experiments show that\nVIPER-R1 consistently outperforms state-of-the-art VLM baselines in accuracy\nand interpretability, enabling more precise discovery of physical laws. Project\npage: https://jiaaqiliu.github.io/VIPER-R1/",
+  "hf_url": "https://huggingface.co/papers/2508.17380",
+  "arxiv_url": "https://arxiv.org/abs/2508.17380",
+  "published_at": "2025-08-24T14:34:21.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/Jiaaqiliu/VIPER-R1",
+  "org": null,
+  "tags": [
+    "Visual Induction",
+    "Physics-based Equation Reasoning",
+    "Motion Structure Induction",
+    "Causal Chain of Thought",
+    "Reward-Guided Symbolic Calibration",
+    "Symbolic Residual Realignment",
+    "PhysSymbol",
+    "multimodal model",
+    "symbolic regression",
+    "reinforcement learning"
+  ],
+  "authors": [
+    "Jiaqi Liu",
+    "Songning Lai",
+    "Pengze Li",
+    "Di Yu",
+    "Wenjie Zhou",
+    "Yiyang Zhou",
+    "Peng Xia",
+    "Zijun Wang",
+    "Xi Chen",
+    "Shixiang Tang",
+    "Lei Bai",
+    "Wanli Ouyang",
+    "Mingyu Ding",
+    "Huaxiu Yao",
+    "Aoran Wang"
+  ]
+}

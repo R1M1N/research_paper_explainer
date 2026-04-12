@@ -1,0 +1,32 @@
+{
+  "id": "2510.04694",
+  "title": "Multilingual Routing in Mixture-of-Experts",
+  "abstract": "Mixture-of-Experts (MoE) architectures have become the key to scaling modern\nLLMs, yet little is understood about how their sparse routing dynamics respond\nto multilingual data. In this work, we analyze expert routing patterns using\nparallel multilingual datasets and present highly interpretable layer-wise\nphenomena. We find that MoE models route tokens in language-specific ways in\nthe early and late decoder layers but exhibit significant cross-lingual routing\nalignment in middle layers, mirroring parameter-sharing trends observed in\ndense LLMs. In particular, we reveal a clear, strong correlation between a\nmodel's performance in a given language and how similarly its tokens are routed\nto English in these layers. Extending beyond correlation, we explore\ninference-time interventions that induce higher cross-lingual routing\nalignment. We introduce a method that steers the router by promoting\nmiddle-layer task experts frequently activated in English, and it successfully\nincreases multilingual performance. These 1-2% gains are remarkably consistent\nacross two evaluation tasks, three models, and 15+ languages, especially given\nthat these simple interventions override routers of extensively trained,\nstate-of-the-art LLMs. In comparison, interventions outside of the middle\nlayers or targeting multilingual-specialized experts only yield performance\ndegradation. Altogether, we present numerous findings that explain how MoEs\nprocess non-English text and demonstrate that generalization is limited by the\nmodel's ability to leverage language-universal experts in all languages.",
+  "hf_url": "https://huggingface.co/papers/2510.04694",
+  "arxiv_url": "https://arxiv.org/abs/2510.04694",
+  "published_at": "2025-10-06T11:09:20.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "UCLA",
+  "tags": [
+    "Mixture-of-Experts",
+    "MoE",
+    "parallel multilingual datasets",
+    "layer-wise phenomena",
+    "token routing",
+    "language-specific routing",
+    "cross-lingual routing alignment",
+    "parameter-sharing",
+    "middle-layer task experts",
+    "inference-time interventions",
+    "multilingual performance",
+    "language-universal experts"
+  ],
+  "authors": [
+    "Lucas Bandarkar",
+    "Chenyuan Yang",
+    "Mohsen Fayyaz",
+    "Junlin Hu",
+    "Nanyun Peng"
+  ]
+}

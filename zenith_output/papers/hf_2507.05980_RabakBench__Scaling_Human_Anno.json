@@ -1,0 +1,29 @@
+{
+  "id": "2507.05980",
+  "title": "RabakBench: Scaling Human Annotations to Construct Localized\n  Multilingual Safety Benchmarks for Low-Resource Languages",
+  "abstract": "Large language models (LLMs) and their safety classifiers often perform\npoorly on low-resource languages due to limited training data and evaluation\nbenchmarks. This paper introduces RabakBench, a new multilingual safety\nbenchmark localized to Singapore's unique linguistic context, covering\nSinglish, Chinese, Malay, and Tamil. RabakBench is constructed through a\nscalable three-stage pipeline: (i) Generate - adversarial example generation by\naugmenting real Singlish web content with LLM-driven red teaming; (ii) Label -\nsemi-automated multi-label safety annotation using majority-voted LLM labelers\naligned with human judgments; and (iii) Translate - high-fidelity translation\npreserving linguistic nuance and toxicity across languages. The final dataset\ncomprises over 5,000 safety-labeled examples across four languages and six\nfine-grained safety categories with severity levels. Evaluations of 11 popular\nopen-source and closed-source guardrail classifiers reveal significant\nperformance degradation. RabakBench not only enables robust safety evaluation\nin Southeast Asian multilingual settings but also offers a reproducible\nframework for building localized safety datasets in low-resource environments.\nThe benchmark dataset, including the human-verified translations, and\nevaluation code are publicly available.",
+  "hf_url": "https://huggingface.co/papers/2507.05980",
+  "arxiv_url": "https://arxiv.org/abs/2507.05980",
+  "published_at": "2025-07-08T13:37:25.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/govtech-responsibleai/rabakbench",
+  "org": null,
+  "tags": [
+    "adversarial example generation",
+    "LLM-driven red teaming",
+    "semi-automated multi-label safety annotation",
+    "majority-voted LLM labelers",
+    "high-fidelity translation",
+    "safety-labeled examples",
+    "fine-grained safety categories",
+    "guardrail classifiers",
+    "reproducible framework",
+    "localized safety datasets"
+  ],
+  "authors": [
+    "Gabriel Chua",
+    "Leanne Tan",
+    "Ziyu Ge",
+    "Roy Ka-Wei Lee"
+  ]
+}

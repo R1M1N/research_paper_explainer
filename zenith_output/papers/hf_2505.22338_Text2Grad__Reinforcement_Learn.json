@@ -1,0 +1,33 @@
+{
+  "id": "2505.22338",
+  "title": "Text2Grad: Reinforcement Learning from Natural Language Feedback",
+  "abstract": "Traditional RLHF optimizes language models with coarse, scalar rewards that\nmask the fine-grained reasons behind success or failure, leading to slow and\nopaque learning. Recent work augments RL with textual critiques through\nprompting or reflection, improving interpretability but leaving model\nparameters untouched. We introduce Text2Grad, a reinforcement-learning paradigm\nthat turns free-form textual feedback into span-level gradients. Given human\n(or programmatic) critiques, Text2Grad aligns each feedback phrase with the\nrelevant token spans, converts these alignments into differentiable reward\nsignals, and performs gradient updates that directly refine the offending\nportions of the model's policy. This yields precise, feedback-conditioned\nadjustments instead of global nudges. Text2Grad is realized through three\ncomponents: (1) a high-quality feedback-annotation pipeline that pairs\ncritiques with token spans; (2) a fine-grained reward model that predicts\nspan-level reward on answer while generating explanatory critiques; and (3) a\nspan-level policy optimizer that back-propagates natural-language gradients.\nAcross summarization, code generation, and question answering, Text2Grad\nconsistently surpasses scalar-reward RL and prompt-only baselines, providing\nboth higher task metrics and richer interpretability. Our results demonstrate\nthat natural-language feedback, when converted to gradients, is a powerful\nsignal for fine-grained policy optimization. The code for our method is\navailable at https://github.com/microsoft/Text2Grad",
+  "hf_url": "https://huggingface.co/papers/2505.22338",
+  "arxiv_url": "https://arxiv.org/abs/2505.22338",
+  "published_at": "2025-05-28T13:23:49.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/microsoft/Text2Grad",
+  "org": null,
+  "tags": [
+    "RLHF",
+    "reinforcement-learning",
+    "free-form textual feedback",
+    "span-level gradients",
+    "token spans",
+    "differentiable reward signals",
+    "gradient updates",
+    "span-level policy optimizer",
+    "fine-grained reward model",
+    "feedback-annotation pipeline"
+  ],
+  "authors": [
+    "Hanyang Wang",
+    "Lu Wang",
+    "Chaoyun Zhang",
+    "Tianjun Mao",
+    "Si Qin",
+    "Qingwei Lin",
+    "Saravan Rajmohan",
+    "Dongmei Zhang"
+  ]
+}

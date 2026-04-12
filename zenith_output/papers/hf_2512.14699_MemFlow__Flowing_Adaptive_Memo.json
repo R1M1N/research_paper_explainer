@@ -1,0 +1,27 @@
+{
+  "id": "2512.14699",
+  "title": "MemFlow: Flowing Adaptive Memory for Consistent and Efficient Long Video Narratives",
+  "abstract": "The core challenge for streaming video generation is maintaining the content consistency in long context, which poses high requirement for the memory design. Most existing solutions maintain the memory by compressing historical frames with predefined strategies. However, different to-generate video chunks should refer to different historical cues, which is hard to satisfy with fixed strategies. In this work, we propose MemFlow to address this problem. Specifically, before generating the coming chunk, we dynamically update the memory bank by retrieving the most relevant historical frames with the text prompt of this chunk. This design enables narrative coherence even if new event happens or scenario switches in future frames. In addition, during generation, we only activate the most relevant tokens in the memory bank for each query in the attention layers, which effectively guarantees the generation efficiency. In this way, MemFlow achieves outstanding long-context consistency with negligible computation burden (7.9% speed reduction compared with the memory-free baseline) and keeps the compatibility with any streaming video generation model with KV cache.",
+  "hf_url": "https://huggingface.co/papers/2512.14699",
+  "arxiv_url": "https://arxiv.org/abs/2512.14699",
+  "published_at": "2025-12-16T18:59:59.000Z",
+  "upvotes": 28,
+  "github_url": "https://github.com/KlingTeam/MemFlow",
+  "org": null,
+  "tags": [
+    "memory bank",
+    "historical frames",
+    "text prompt",
+    "attention layers",
+    "KV cache",
+    "computational overhead"
+  ],
+  "authors": [
+    "Sihui Ji",
+    "Xi Chen",
+    "Shuai Yang",
+    "Xin Tao",
+    "Pengfei Wan",
+    "Hengshuang Zhao"
+  ]
+}

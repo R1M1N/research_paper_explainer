@@ -1,0 +1,32 @@
+{
+  "id": "2506.09003",
+  "title": "SWE-Flow: Synthesizing Software Engineering Data in a Test-Driven Manner",
+  "abstract": "We introduce **SWE-Flow**, a novel data synthesis framework grounded in\nTest-Driven Development (TDD). Unlike existing software engineering data that\nrely on human-submitted issues, **SWE-Flow** automatically infers incremental\ndevelopment steps directly from unit tests, which inherently encapsulate\nhigh-level requirements. The core of **SWE-Flow** is the construction of a\nRuntime Dependency Graph (RDG), which precisely captures function interactions,\nenabling the generation of a structured, step-by-step *development schedule*.\nAt each step, **SWE-Flow** produces a partial codebase, the corresponding unit\ntests, and the necessary code modifications, resulting in fully verifiable TDD\ntasks. With this approach, we generated 16,061 training instances and 2,020\ntest instances from real-world GitHub projects, creating the **SWE-Flow-Eval**\nbenchmark. Our experiments show that fine-tuning open model on this dataset\nsignificantly improves performance in TDD-based coding. To facilitate further\nresearch, we release all code, datasets, models, and Docker images at\n[Github](https://github.com/Hambaobao/SWE-Flow).",
+  "hf_url": "https://huggingface.co/papers/2506.09003",
+  "arxiv_url": "https://arxiv.org/abs/2506.09003",
+  "published_at": "2025-06-10T17:23:33.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/Hambaobao/SWE-Flow",
+  "org": null,
+  "tags": [
+    "Test-Driven Development (TDD)",
+    "Runtime Dependency Graph (RDG)",
+    "SWE-Flow",
+    "unit tests",
+    "development schedule",
+    "SWE-Flow-Eval",
+    "fine-tuning",
+    "open model"
+  ],
+  "authors": [
+    "Lei Zhang",
+    "Jiaxi Yang",
+    "Min Yang",
+    "Jian Yang",
+    "Mouxiang Chen",
+    "Jiajun Zhang",
+    "Zeyu Cui",
+    "Binyuan Hui",
+    "Junyang Lin"
+  ]
+}

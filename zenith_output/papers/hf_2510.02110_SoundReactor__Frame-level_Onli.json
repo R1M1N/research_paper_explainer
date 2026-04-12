@@ -1,0 +1,35 @@
+{
+  "id": "2510.02110",
+  "title": "SoundReactor: Frame-level Online Video-to-Audio Generation",
+  "abstract": "Prevailing Video-to-Audio (V2A) generation models operate offline, assuming\nan entire video sequence or chunks of frames are available beforehand. This\ncritically limits their use in interactive applications such as live content\ncreation and emerging generative world models. To address this gap, we\nintroduce the novel task of frame-level online V2A generation, where a model\nautoregressively generates audio from video without access to future video\nframes. Furthermore, we propose SoundReactor, which, to the best of our\nknowledge, is the first simple yet effective framework explicitly tailored for\nthis task. Our design enforces end-to-end causality and targets low per-frame\nlatency with audio-visual synchronization. Our model's backbone is a\ndecoder-only causal transformer over continuous audio latents. For vision\nconditioning, it leverages grid (patch) features extracted from the smallest\nvariant of the DINOv2 vision encoder, which are aggregated into a single token\nper frame to maintain end-to-end causality and efficiency. The model is trained\nthrough a diffusion pre-training followed by consistency fine-tuning to\naccelerate the diffusion head decoding. On a benchmark of diverse gameplay\nvideos from AAA titles, our model successfully generates semantically and\ntemporally aligned, high-quality full-band stereo audio, validated by both\nobjective and human evaluations. Furthermore, our model achieves low per-frame\nwaveform-level latency (26.3ms with the head NFE=1, 31.5ms with NFE=4) on\n30FPS, 480p videos using a single H100. Demo samples are available at\nhttps://koichi-saito-sony.github.io/soundreactor/.",
+  "hf_url": "https://huggingface.co/papers/2510.02110",
+  "arxiv_url": "https://arxiv.org/abs/2510.02110",
+  "published_at": "2025-10-02T15:18:00.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": "Sony",
+  "tags": [
+    "frame-level online V2A generation",
+    "autoregressive generation",
+    "causal transformer",
+    "continuous audio latents",
+    "DINOv2 vision encoder",
+    "diffusion pre-training",
+    "consistency fine-tuning",
+    "audio-visual synchronization",
+    "per-frame latency",
+    "waveform-level latency"
+  ],
+  "authors": [
+    "Koichi Saito",
+    "Julian Tanke",
+    "Christian Simon",
+    "Masato Ishii",
+    "Kazuki Shimada",
+    "Zachary Novack",
+    "Zhi Zhong",
+    "Akio Hayakawa",
+    "Takashi Shibuya",
+    "Yuki Mitsufuji"
+  ]
+}

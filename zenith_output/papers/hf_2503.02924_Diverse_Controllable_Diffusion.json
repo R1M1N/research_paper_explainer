@@ -1,0 +1,26 @@
+{
+  "id": "2503.02924",
+  "title": "Diverse Controllable Diffusion Policy with Signal Temporal Logic",
+  "abstract": "Generating realistic simulations is critical for autonomous system\napplications such as self-driving and human-robot interactions. However,\ndriving simulators nowadays still have difficulty in generating controllable,\ndiverse, and rule-compliant behaviors for road participants: Rule-based models\ncannot produce diverse behaviors and require careful tuning, whereas\nlearning-based methods imitate the policy from data but are not designed to\nfollow the rules explicitly. Besides, the real-world datasets are by nature\n\"single-outcome\", making the learning method hard to generate diverse\nbehaviors. In this paper, we leverage Signal Temporal Logic (STL) and Diffusion\nModels to learn controllable, diverse, and rule-aware policy. We first\ncalibrate the STL on the real-world data, then generate diverse synthetic data\nusing trajectory optimization, and finally learn the rectified diffusion policy\non the augmented dataset. We test on the NuScenes dataset and our approach can\nachieve the most diverse rule-compliant trajectories compared to other\nbaselines, with a runtime 1/17X to the second-best approach. In the closed-loop\ntesting, our approach reaches the highest diversity, rule satisfaction rate,\nand the least collision rate. Our method can generate varied characteristics\nconditional on different STL parameters in testing. A case study on human-robot\nencounter scenarios shows our approach can generate diverse and\nclosed-to-oracle trajectories. The annotation tool, augmented dataset, and code\nare available at https://github.com/mengyuest/pSTL-diffusion-policy.",
+  "hf_url": "https://huggingface.co/papers/2503.02924",
+  "arxiv_url": "https://arxiv.org/abs/2503.02924",
+  "published_at": "2025-03-04T18:59:00.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/mengyuest/pstl-diffusion-policy",
+  "org": null,
+  "tags": [
+    "Signal Temporal Logic",
+    "STL",
+    "Diffusion Models",
+    "diffusion policy",
+    "trajectory optimization",
+    "augmentation dataset",
+    "real-world datasets",
+    "closed-loop testing",
+    "rule satisfaction"
+  ],
+  "authors": [
+    "Yue Meng",
+    "Chuchu fan"
+  ]
+}

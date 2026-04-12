@@ -1,0 +1,35 @@
+{
+  "id": "2508.06937",
+  "title": "CannyEdit: Selective Canny Control and Dual-Prompt Guidance for\n  Training-Free Image Editing",
+  "abstract": "Recent advances in text-to-image (T2I) models have enabled training-free\nregional image editing by leveraging the generative priors of foundation\nmodels. However, existing methods struggle to balance text adherence in edited\nregions, context fidelity in unedited areas, and seamless integration of edits.\nWe introduce CannyEdit, a novel training-free framework that addresses these\nchallenges through two key innovations: (1) Selective Canny Control, which\nmasks the structural guidance of Canny ControlNet in user-specified editable\nregions while strictly preserving details of the source images in unedited\nareas via inversion-phase ControlNet information retention. This enables\nprecise, text-driven edits without compromising contextual integrity. (2)\nDual-Prompt Guidance, which combines local prompts for object-specific edits\nwith a global target prompt to maintain coherent scene interactions. On\nreal-world image editing tasks (addition, replacement, removal), CannyEdit\noutperforms prior methods like KV-Edit, achieving a 2.93 to 10.49 percent\nimprovement in the balance of text adherence and context fidelity. In terms of\nediting seamlessness, user studies reveal only 49.2 percent of general users\nand 42.0 percent of AIGC experts identified CannyEdit's results as AI-edited\nwhen paired with real images without edits, versus 76.08 to 89.09 percent for\ncompetitor methods.",
+  "hf_url": "https://huggingface.co/papers/2508.06937",
+  "arxiv_url": "https://arxiv.org/abs/2508.06937",
+  "published_at": "2025-08-09T11:06:58.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/vaynexie/CannyEdit",
+  "org": null,
+  "tags": [
+    "Selective Canny Control",
+    "Canny ControlNet",
+    "inversion-phase ControlNet",
+    "Dual-Prompt Guidance",
+    "text-to-image",
+    "regional image editing",
+    "generative priors",
+    "foundation models",
+    "text adherence",
+    "context fidelity",
+    "editing seamlessness",
+    "user studies",
+    "AIGC experts"
+  ],
+  "authors": [
+    "Weiyan Xie",
+    "Han Gao",
+    "Didan Deng",
+    "Kaican Li",
+    "April Hua Liu",
+    "Yongxiang Huang",
+    "Nevin L. Zhang"
+  ]
+}

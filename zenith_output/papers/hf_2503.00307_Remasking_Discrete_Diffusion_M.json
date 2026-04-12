@@ -1,0 +1,33 @@
+{
+  "id": "2503.00307",
+  "title": "Remasking Discrete Diffusion Models with Inference-Time Scaling",
+  "abstract": "Part of the success of diffusion models stems from their ability to perform\niterative refinement, i.e., repeatedly correcting outputs during generation.\nHowever, modern masked discrete diffusion lacks this capability: when a token\nis generated, it cannot be updated again, even when it introduces an error.\nHere, we address this limitation by introducing the remasking diffusion model\n(ReMDM) sampler, a method that can be applied to pretrained masked diffusion\nmodels in a principled way and that is derived from a discrete diffusion model\nwith a custom remasking backward process. Most interestingly, ReMDM endows\ndiscrete diffusion with a form of inference-time compute scaling. By increasing\nthe number of sampling steps, ReMDM generates natural language outputs that\napproach the quality of autoregressive models, whereas when the computation\nbudget is limited, ReMDM better maintains quality. ReMDM also improves sample\nquality of masked diffusion models for discretized images, and in scientific\ndomains such as molecule design, ReMDM facilitates diffusion guidance and\npushes the Pareto frontier of controllability relative to classical masking and\nuniform noise diffusion. We provide the code along with a blog post on the\nproject page: https://remdm.github.io.",
+  "hf_url": "https://huggingface.co/papers/2503.00307",
+  "arxiv_url": "https://arxiv.org/abs/2503.00307",
+  "published_at": "2025-03-01T02:37:51.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/kuleshov-group/remdm",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "iterative refinement",
+    "remasking diffusion model",
+    "ReMDM",
+    "pretrained masked diffusion models",
+    "discrete diffusion model",
+    "remasking backward process",
+    "inference-time compute scaling",
+    "autoregressive models",
+    "masked diffusion models",
+    "discretized images",
+    "molecule design",
+    "diffusion guidance",
+    "Pareto frontier"
+  ],
+  "authors": [
+    "Guanghan Wang",
+    "Yair Schiff",
+    "Subham Sekhar Sahoo",
+    "Volodymyr Kuleshov"
+  ]
+}

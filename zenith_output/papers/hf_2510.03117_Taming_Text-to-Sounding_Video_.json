@@ -1,0 +1,31 @@
+{
+  "id": "2510.03117",
+  "title": "Taming Text-to-Sounding Video Generation via Advanced Modality Condition\n  and Interaction",
+  "abstract": "This study focuses on a challenging yet promising task,\nText-to-Sounding-Video (T2SV) generation, which aims to generate a video with\nsynchronized audio from text conditions, meanwhile ensuring both modalities are\naligned with text. Despite progress in joint audio-video training, two critical\nchallenges still remain unaddressed: (1) a single, shared text caption where\nthe text for video is equal to the text for audio often creates modal\ninterference, confusing the pretrained backbones, and (2) the optimal mechanism\nfor cross-modal feature interaction remains unclear. To address these\nchallenges, we first propose the Hierarchical Visual-Grounded Captioning (HVGC)\nframework that generates pairs of disentangled captions, a video caption, and\nan audio caption, eliminating interference at the conditioning stage. Based on\nHVGC, we further introduce BridgeDiT, a novel dual-tower diffusion transformer,\nwhich employs a Dual CrossAttention (DCA) mechanism that acts as a robust\n``bridge\" to enable a symmetric, bidirectional exchange of information,\nachieving both semantic and temporal synchronization. Extensive experiments on\nthree benchmark datasets, supported by human evaluations, demonstrate that our\nmethod achieves state-of-the-art results on most metrics. Comprehensive\nablation studies further validate the effectiveness of our contributions,\noffering key insights for the future T2SV task. All the codes and checkpoints\nwill be publicly released.",
+  "hf_url": "https://huggingface.co/papers/2510.03117",
+  "arxiv_url": "https://arxiv.org/abs/2510.03117",
+  "published_at": "2025-10-03T15:43:56.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": "apple",
+  "tags": [
+    "Hierarchical Visual-Grounded Captioning",
+    "HVGC",
+    "BridgeDiT",
+    "dual-tower diffusion transformer",
+    "Dual CrossAttention",
+    "DCA",
+    "semantic synchronization",
+    "temporal synchronization"
+  ],
+  "authors": [
+    "Kaisi Guan",
+    "Xihua Wang",
+    "Zhengfeng Lai",
+    "Xin Cheng",
+    "Peng Zhang",
+    "XiaoJiang Liu",
+    "Ruihua Song",
+    "Meng Cao"
+  ]
+}

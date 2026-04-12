@@ -1,0 +1,32 @@
+{
+  "id": "2505.17639",
+  "title": "PreMoe: Lightening MoEs on Constrained Memory by Expert Pruning and\n  Retrieval",
+  "abstract": "Mixture-of-experts (MoE) architectures enable scaling large language models\n(LLMs) to vast parameter counts without a proportional rise in computational\ncosts. However, the significant memory demands of large MoE models hinder their\ndeployment across various computational environments, from cloud servers to\nconsumer devices. This study first demonstrates pronounced task-specific\nspecialization in expert activation patterns within MoE layers. Building on\nthis, we introduce PreMoe, a novel framework that enables efficient deployment\nof massive MoE models in memory-constrained environments. PreMoe features two\nmain components: probabilistic expert pruning (PEP) and task-adaptive expert\nretrieval (TAER). PEP employs a new metric, the task-conditioned expected\nselection score (TCESS), derived from router logits to quantify expert\nimportance for specific tasks, thereby identifying a minimal set of critical\nexperts. TAER leverages these task-specific expert importance profiles for\nefficient inference. It pre-computes and stores compact expert patterns for\ndiverse tasks. When a user query is received, TAER rapidly identifies the most\nrelevant stored task pattern and reconstructs the model by loading only the\nsmall subset of experts crucial for that task. This approach dramatically\nreduces the memory footprint across all deployment scenarios. DeepSeek-R1 671B\nmaintains 97.2\\% accuracy on MATH500 when pruned to 8/128 configuration (50\\%\nexpert reduction), and still achieves 72.0\\% with aggressive 8/32 pruning\n(87.5\\% expert reduction). Pangu-Ultra-MoE 718B achieves 97.15\\% on MATH500 and\n81.3\\% on AIME24 with 8/128 pruning, while even more aggressive pruning to 4/64\n(390GB memory) preserves 96.95\\% accuracy on MATH500. We make our code publicly\navailable at https://github.com/JarvisPei/PreMoe.",
+  "hf_url": "https://huggingface.co/papers/2505.17639",
+  "arxiv_url": "https://arxiv.org/abs/2505.17639",
+  "published_at": "2025-05-23T08:59:16.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/JarvisPei/PreMoe",
+  "org": null,
+  "tags": [
+    "mixture-of-experts (MoE)",
+    "large language models (LLMs)",
+    "probabilistic expert pruning (PEP)",
+    "task-adaptive expert retrieval (TAER)",
+    "task-conditioned expected selection score (TCESS)",
+    "DeepSeek-R1",
+    "Pangu-Ultra-MoE",
+    "MATH500",
+    "AIME24"
+  ],
+  "authors": [
+    "Zehua Pei",
+    "Ying Zhang",
+    "Hui-Ling Zhen",
+    "Xianzhi Yu",
+    "Wulong Liu",
+    "Sinno Jialin Pan",
+    "Mingxuan Yuan",
+    "Bei Yu"
+  ]
+}

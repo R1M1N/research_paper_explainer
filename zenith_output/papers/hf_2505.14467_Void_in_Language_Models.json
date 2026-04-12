@@ -1,0 +1,25 @@
+{
+  "id": "2505.14467",
+  "title": "Void in Language Models",
+  "abstract": "Despite advances in transformer-based language models (LMs), a fundamental\nquestion remains largely unanswered: Are all layers activated during inference?\nWe investigate this question by detecting unactivated layers (which we refer to\nas Voids) using a non-trainable and parameter-free adaptive computation method\ncalled L2 Adaptive Computation (LAC). We adapt LAC from its original\nefficiency-focused application to trace activated layers during inference. This\nmethod monitors changes in the L2-norm of activations to identify voids. We\nanalyze layer activation in instruction-tuned LMs across two phases: Prompt\nProcessing (PP), where we trace activated layers for each token in the input\nprompts, and Response Generation (RG), where we trace activated layers for each\ngenerated token. We further demonstrate that distinct layers are activated\nduring these two phases. To show the effectiveness of our method, we evaluated\nthree distinct instruction-tuned LMs from the Llama, Mistral, and Qwen families\non three benchmarks: MMLU, GPQA Diamond, and BoolQ. For example, on MMLU with a\nzero-shot setting, skipping voids in Qwen2.5-7B-Instruct resulted in an\nimprovement from 69.24 to 71.29 while the model uses only 30% of the layers.\nSimilarly, Mistral-7B-Instruct-v0.3 on GPQA Diamond improved from 13.88 to\n18.36 when using 70% of the layers during both the PP and RG phases. These\nresults show that not all layers contribute equally during inference, and that\nselectively skipping most of them can improve the performance of models on\ncertain tasks.",
+  "hf_url": "https://huggingface.co/papers/2505.14467",
+  "arxiv_url": "https://arxiv.org/abs/2505.14467",
+  "published_at": "2025-05-20T15:01:56.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/manishemirani/void_in_language_models",
+  "org": null,
+  "tags": [
+    "transformer-based language models",
+    "L2 Adaptive Computation",
+    "Voids",
+    "Prompt Processing",
+    "Response Generation",
+    "MMLU",
+    "GPQA Diamond",
+    "BoolQ",
+    "zero-shot setting"
+  ],
+  "authors": [
+    "Mani Shemiranifar"
+  ]
+}

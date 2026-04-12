@@ -1,0 +1,28 @@
+{
+  "id": "2510.12831",
+  "title": "MTSQL-R1: Towards Long-Horizon Multi-Turn Text-to-SQL via Agentic\n  Training",
+  "abstract": "Multi-turn Text-to-SQL aims to translate a user's conversational utterances\ninto executable SQL while preserving dialogue coherence and grounding to the\ntarget schema. However, most existing systems only regard this task as a simple\ntext translation task and follow a short-horizon paradigm, generating a query\nper turn without execution, explicit verification, and refinement, which leads\nto non-executable or incoherent outputs. We present MTSQL-R1, an agentic\ntraining framework for long-horizon multi-turn Text-to-SQL. We cast the task as\na Markov Decision Process (MDP) in which an agent interacts with (i) a database\nfor execution feedback and (ii) a persistent dialogue memory for coherence\nverification, performing an iterative propose to execute -> verify -> refine\ncycle until all checks pass. Experiments on COSQL and SPARC demonstrate that\nMTSQL-R1 consistently outperforms strong baselines, highlighting the importance\nof environment-driven verification and memory-guided refinement for\nconversational semantic parsing. Full recipes (including code, trained models,\nlogs, reasoning trajectories, etc.) will be released after the internal review\nto contribute to community research.",
+  "hf_url": "https://huggingface.co/papers/2510.12831",
+  "arxiv_url": "https://arxiv.org/abs/2510.12831",
+  "published_at": "2025-10-12T16:12:05.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/taichengguo/MTSQL-R1",
+  "org": "amazon",
+  "tags": [
+    "Multi-turn Text-to-SQL",
+    "Markov Decision Process (MDP)",
+    "dialogue coherence",
+    "dialogue memory",
+    "iterative propose-execute-verify-refine cycle",
+    "conversational semantic parsing"
+  ],
+  "authors": [
+    "Taicheng Guo",
+    "Hai Wang",
+    "ChaoChun Liu",
+    "Mohsen Golalikhani",
+    "Xin Chen",
+    "Xiangliang Zhang",
+    "Chandan K. Reddy"
+  ]
+}

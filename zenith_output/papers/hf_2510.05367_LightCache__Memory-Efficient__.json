@@ -1,0 +1,33 @@
+{
+  "id": "2510.05367",
+  "title": "LightCache: Memory-Efficient, Training-Free Acceleration for Video\n  Generation",
+  "abstract": "Training-free acceleration has emerged as an advanced research area in video\ngeneration based on diffusion models. The redundancy of latents in diffusion\nmodel inference provides a natural entry point for acceleration. In this paper,\nwe decompose the inference process into the encoding, denoising, and decoding\nstages, and observe that cache-based acceleration methods often lead to\nsubstantial memory surges in the latter two stages. To address this problem, we\nanalyze the characteristics of inference across different stages and propose\nstage-specific strategies for reducing memory consumption: 1) Asynchronous\nCache Swapping. 2) Feature chunk. 3) Slicing latents to decode. At the same\ntime, we ensure that the time overhead introduced by these three strategies\nremains lower than the acceleration gains themselves. Compared with the\nbaseline, our approach achieves faster inference speed and lower memory usage,\nwhile maintaining quality degradation within an acceptable range. The Code is\navailable at https://github.com/NKUShaw/LightCache .",
+  "hf_url": "https://huggingface.co/papers/2510.05367",
+  "arxiv_url": "https://arxiv.org/abs/2510.05367",
+  "published_at": "2025-10-06T20:54:44.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/NKUShaw/LightCache",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "inference process",
+    "encoding",
+    "denoising",
+    "decoding",
+    "cache-based acceleration",
+    "memory surges",
+    "asynchronous cache swapping",
+    "feature chunk",
+    "slicing latents"
+  ],
+  "authors": [
+    "Yang Xiao",
+    "Gen Li",
+    "Kaiyuan Deng",
+    "Yushu Wu",
+    "Zheng Zhan",
+    "Yanzhi Wang",
+    "Xiaolong Ma",
+    "Bo Hui"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2502.06776",
+  "title": "InSTA: Towards Internet-Scale Training For Agents",
+  "abstract": "The predominant approach for training web navigation agents is to gather\nhuman demonstrations for a set of popular websites and hand-written tasks, but\nit is becoming clear that human data is an inefficient resource. We develop a\npipeline to facilitate internet-scale training for agents without laborious\nhuman annotations. In the first stage, an LLM annotates 150k sites with agentic\ntasks. In the next stage, LLM agents complete tasks and produce trajectories.\nIn the final stage, an LLM filters trajectories by judging their success.\nLanguage models are powerful data curation tools, identifying harmful content\nwith an accuracy of 97%, judging successful trajectories with an accuracy of\n82.6%, and producing effective data. We train agents based on Qwen 3 1.7B that\nare competitive with frontier LLMs as web agents, while being smaller and\nfaster. Our top agent reaches a success rate of 56.9%, outperforming the data\ncollection policy Qwen 3 235B, a 235 times larger Llama 4 Maverick, and\nreaching 94.7% of the performance of Gemini 2.5 Flash. We are releasing code,\nmodels and data at: https://data-for-agents.github.io.",
+  "hf_url": "https://huggingface.co/papers/2502.06776",
+  "arxiv_url": "https://arxiv.org/abs/2502.06776",
+  "published_at": "2025-02-10T18:54:05.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/data-for-agents/insta",
+  "org": null,
+  "tags": [
+    "LLM",
+    "latent diffusion models",
+    "task generation",
+    "trajectory completion",
+    "trajectory judgment",
+    "Llama 3.1 70B",
+    "human demonstrations",
+    "Step Accuracy",
+    "generalization",
+    "Mind2Web",
+    "WebLINX"
+  ],
+  "authors": [
+    "Brandon Trabucco",
+    "Gunnar Sigurdsson",
+    "Robinson Piramuthu",
+    "Ruslan Salakhutdinov"
+  ]
+}

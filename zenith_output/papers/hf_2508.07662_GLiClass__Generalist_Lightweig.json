@@ -1,0 +1,29 @@
+{
+  "id": "2508.07662",
+  "title": "GLiClass: Generalist Lightweight Model for Sequence Classification Tasks",
+  "abstract": "Classification is one of the most widespread tasks in AI applications,\nserving often as the first step in filtering, sorting, and categorizing data.\nSince modern AI systems must handle large volumes of input data and early\npipeline stages can propagate errors downstream, achieving high efficiency and\naccuracy is critical. Moreover, classification requirements can change\ndynamically based on user needs, necessitating models with strong zero-shot\ncapabilities. While generative LLMs have become mainstream for zero-shot\nclassification due to their versatility, they suffer from inconsistent\ninstruction following and computational inefficiency. Cross-encoders, commonly\nused as rerankers in RAG pipelines, face a different bottleneck: they must\nprocess text-label pairs sequentially, significantly reducing efficiency with\nlarge label sets. Embedding-based approaches offer good efficiency but struggle\nwith complex scenarios involving logical and semantic constraints. We propose\nGLiClass, a novel method that adapts the GLiNER architecture for sequence\nclassification tasks. Our approach achieves strong accuracy and efficiency\ncomparable to embedding-based methods, while maintaining the flexibility needed\nfor zero-shot and few-shot learning scenarios. Additionally, we adapted\nproximal policy optimization (PPO) for multi-label text classification,\nenabling training classifiers in data-sparse conditions or from human feedback.",
+  "hf_url": "https://huggingface.co/papers/2508.07662",
+  "arxiv_url": "https://arxiv.org/abs/2508.07662",
+  "published_at": "2025-08-11T06:22:25.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/Knowledgator/GLiClass",
+  "org": null,
+  "tags": [
+    "GLiClass",
+    "GLiNER",
+    "sequence classification",
+    "zero-shot learning",
+    "few-shot learning",
+    "proximal policy optimization",
+    "PPO",
+    "multi-label text classification"
+  ],
+  "authors": [
+    "Ihor Stepanov",
+    "Mykhailo Shtopko",
+    "Dmytro Vodianytskyi",
+    "Oleksandr Lukashov",
+    "Alexander Yavorskyi",
+    "Mykyta Yaroshenko"
+  ]
+}

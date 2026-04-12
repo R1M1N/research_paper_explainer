@@ -1,0 +1,38 @@
+{
+  "id": "2510.02245",
+  "title": "ExGRPO: Learning to Reason from Experience",
+  "abstract": "Reinforcement learning from verifiable rewards (RLVR) is an emerging paradigm\nfor improving the reasoning ability of large language models. However, standard\non-policy training discards rollout experiences after a single update, leading\nto computational inefficiency and instability. While prior work on RL has\nhighlighted the benefits of reusing past experience, the role of experience\ncharacteristics in shaping learning dynamics of large reasoning models remains\nunderexplored. In this paper, we are the first to investigate what makes a\nreasoning experience valuable and identify rollout correctness and entropy as\neffective indicators of experience value. Based on these insights, we propose\nExGRPO (Experiential Group Relative Policy Optimization), a framework that\norganizes and prioritizes valuable experiences, and employs a mixed-policy\nobjective to balance exploration with experience exploitation. Experiments on\nfive backbone models (1.5B-8B parameters) show that ExGRPO consistently\nimproves reasoning performance on mathematical/general benchmarks, with an\naverage gain of +3.5/7.6 points over on-policy RLVR. Moreover, ExGRPO\nstabilizes training on both stronger and weaker models where on-policy methods\nfail. These results highlight principled experience management as a key\ningredient for efficient and scalable RLVR.",
+  "hf_url": "https://huggingface.co/papers/2510.02245",
+  "arxiv_url": "https://arxiv.org/abs/2510.02245",
+  "published_at": "2025-10-02T17:31:30.000Z",
+  "upvotes": 80,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning from verifiable rewards",
+    "RLVR",
+    "on-policy training",
+    "rollout experiences",
+    "experience characteristics",
+    "rollout correctness",
+    "entropy",
+    "ExGRPO",
+    "Experiential Group Relative Policy Optimization",
+    "mixed-policy objective",
+    "exploration",
+    "experience exploitation",
+    "reasoning performance",
+    "mathematical benchmarks",
+    "general benchmarks"
+  ],
+  "authors": [
+    "Runzhe Zhan",
+    "Yafu Li",
+    "Zhi Wang",
+    "Xiaoye Qu",
+    "Dongrui Liu",
+    "Jing Shao",
+    "Derek F. Wong",
+    "Yu Cheng"
+  ]
+}

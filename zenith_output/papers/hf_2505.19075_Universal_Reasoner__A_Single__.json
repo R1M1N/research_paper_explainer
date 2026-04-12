@@ -1,0 +1,33 @@
+{
+  "id": "2505.19075",
+  "title": "Universal Reasoner: A Single, Composable Plug-and-Play Reasoner for\n  Frozen LLMs",
+  "abstract": "Large Language Models (LLMs) have demonstrated remarkable general\ncapabilities, but enhancing skills such as reasoning often demands substantial\ncomputational resources and may compromise their generalization. While\nParameter-Efficient Fine-Tuning (PEFT) methods offer a more resource-conscious\nalternative, they typically requires retraining for each LLM backbone due to\narchitectural dependencies. To address these challenges, here we propose\nUniversal Reasoner (UniR) - a single, lightweight, composable, and\nplug-and-play reasoning module that can be used with any frozen LLM to endow it\nwith specialized reasoning capabilities. Specifically, UniR decomposes the\nreward into a standalone reasoning module that is trained independently using\npredefined rewards, effectively translating trajectory-level signals into\ntoken-level guidance. Once trained, UniR can be combined with any frozen LLM at\ninference time by simply adding its output logits to those of the LLM backbone.\nThis additive structure naturally enables modular composition: multiple UniR\nmodules trained for different tasks can be jointly applied by summing their\nlogits, enabling complex reasoning via composition. Experimental results on\nmathematical reasoning and machine translation tasks show that UniR\nsignificantly outperforms existing baseline fine-tuning methods using the\nLlama3.2 model. Furthermore, UniR demonstrates strong weak-to-strong\ngeneralization: reasoning modules trained on smaller models effectively guide\nmuch larger LLMs. This makes UniR a cost-efficient, adaptable, and robust\nsolution for enhancing reasoning in LLMs without compromising their core\ncapabilities. Code is open-sourced at https://github.com/hangeol/UniR",
+  "hf_url": "https://huggingface.co/papers/2505.19075",
+  "arxiv_url": "https://arxiv.org/abs/2505.19075",
+  "published_at": "2025-05-25T10:19:10.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/hangeol/unir",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "Parameter-Efficient Fine-Tuning",
+    "Universal Reasoner",
+    "trajectory-level signals",
+    "token-level guidance",
+    "additive structure",
+    "modular composition",
+    "Llama3.2",
+    "mathematical reasoning",
+    "machine translation",
+    "cost-efficient",
+    "adaptable",
+    "robust"
+  ],
+  "authors": [
+    "Jaemin Kim",
+    "Hangeol Chang",
+    "Hyunmin Hwang",
+    "Choonghan Kim",
+    "Jong Chul Ye"
+  ]
+}

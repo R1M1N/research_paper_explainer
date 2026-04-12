@@ -1,0 +1,29 @@
+{
+  "id": "2508.07409",
+  "title": "CharacterShot: Controllable and Consistent 4D Character Animation",
+  "abstract": "In this paper, we propose CharacterShot, a controllable and\nconsistent 4D character animation framework that enables any individual\ndesigner to create dynamic 3D characters (i.e., 4D character animation) from a\nsingle reference character image and a 2D pose sequence. We begin by\npretraining a powerful 2D character animation model based on a cutting-edge\nDiT-based image-to-video model, which allows for any 2D pose sequnce as\ncontrollable signal. We then lift the animation model from 2D to 3D through\nintroducing dual-attention module together with camera prior to generate\nmulti-view videos with spatial-temporal and spatial-view consistency. Finally,\nwe employ a novel neighbor-constrained 4D gaussian splatting optimization on\nthese multi-view videos, resulting in continuous and stable 4D character\nrepresentations. Moreover, to improve character-centric performance, we\nconstruct a large-scale dataset Character4D, containing 13,115 unique\ncharacters with diverse appearances and motions, rendered from multiple\nviewpoints. Extensive experiments on our newly constructed benchmark,\nCharacterBench, demonstrate that our approach outperforms current\nstate-of-the-art methods. Code, models, and datasets will be publicly available\nat https://github.com/Jeoyal/CharacterShot.",
+  "hf_url": "https://huggingface.co/papers/2508.07409",
+  "arxiv_url": "https://arxiv.org/abs/2508.07409",
+  "published_at": "2025-08-10T16:15:04.000Z",
+  "upvotes": 39,
+  "github_url": "https://github.com/Jeoyal/CharacterShot",
+  "org": null,
+  "tags": [
+    "DiT-based image-to-video model",
+    "dual-attention module",
+    "camera prior",
+    "neighbor-constrained 4D gaussian splatting",
+    "Character4D dataset",
+    "CharacterBench benchmark"
+  ],
+  "authors": [
+    "Junyao Gao",
+    "Jiaxing Li",
+    "Wenran Liu",
+    "Yanhong Zeng",
+    "Fei Shen",
+    "Kai Chen",
+    "Yanan Sun",
+    "Cairong Zhao"
+  ]
+}

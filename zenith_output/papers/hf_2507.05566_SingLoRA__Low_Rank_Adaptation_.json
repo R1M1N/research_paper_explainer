@@ -1,0 +1,36 @@
+{
+  "id": "2507.05566",
+  "title": "SingLoRA: Low Rank Adaptation Using a Single Matrix",
+  "abstract": "Low-Rank Adaptation (LoRA) has significantly advanced parameter-efficient\nfine-tuning of large pretrained models. LoRA augments the pre-trained weights\nof a model by adding the product of two smaller matrices that together form a\nlow-rank matrix update. Recent research has shown that scale disparities\nbetween these two matrices often cause unstable training dynamics, leading to\nsuboptimal performance. In this paper, we propose SingLoRA, which reformulates\nlow-rank adaptation by learning the weights update as a decomposition of a\nsingle low-rank matrix multiplied by its transpose. This simple design\ninherently removes inter-matrix scale conflicts, ensuring stable optimization,\nand roughly halves the parameter count. We analyze SingLoRA within the\ninfinite-width neural network framework, showing that it guarantees stable\nfeature learning by construction. Extensive experiments on multiple tasks\nvalidate these benefits. In common sense reasoning, fine-tuning LLama 7B on\nMNLI with SingLoRA achieves 91.3% accuracy - surpassing LoRA (89.1%) and LoRA+\n(90.2%) - while using only 60% of their parameter budget. In image generation,\nfine-tuning Stable Diffusion with SingLoRA significantly improves image\nfidelity on DreamBooth, achieving a DINO similarity score of 0.151, compared to\nscores of 0.148 and 0.143 for DoRA and LoRA, respectively.",
+  "hf_url": "https://huggingface.co/papers/2507.05566",
+  "arxiv_url": "https://arxiv.org/abs/2507.05566",
+  "published_at": "2025-07-08T01:11:30.000Z",
+  "upvotes": 115,
+  "github_url": "https://github.com/kyegomez/SingLoRA",
+  "org": null,
+  "tags": [
+    "Low-Rank Adaptation",
+    "LoRA",
+    "SingLoRA",
+    "low-rank matrix",
+    "parameter-efficient fine-tuning",
+    "infinite-width neural network framework",
+    "feature learning",
+    "common sense reasoning",
+    "fine-tuning",
+    "LLama 7B",
+    "MNLI",
+    "image generation",
+    "Stable Diffusion",
+    "DreamBooth",
+    "DINO similarity score",
+    "DoRA"
+  ],
+  "authors": [
+    "David Bensa\u00efd",
+    "Noam Rotstein",
+    "Roy Velich",
+    "Daniel Bensa\u00efd",
+    "Ron Kimmel"
+  ]
+}

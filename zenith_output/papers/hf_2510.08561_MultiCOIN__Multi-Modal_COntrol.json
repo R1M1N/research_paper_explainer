@@ -1,0 +1,35 @@
+{
+  "id": "2510.08561",
+  "title": "MultiCOIN: Multi-Modal COntrollable Video INbetweening",
+  "abstract": "Video inbetweening creates smooth and natural transitions between two image\nframes, making it an indispensable tool for video editing and long-form video\nsynthesis. Existing works in this domain are unable to generate large, complex,\nor intricate motions. In particular, they cannot accommodate the versatility of\nuser intents and generally lack fine control over the details of intermediate\nframes, leading to misalignment with the creative mind. To fill these gaps, we\nintroduce MultiCOIN, a video inbetweening framework that allows multi-modal\ncontrols, including depth transition and layering, motion trajectories, text\nprompts, and target regions for movement localization, while achieving a\nbalance between flexibility, ease of use, and precision for fine-grained video\ninterpolation. To achieve this, we adopt the Diffusion Transformer (DiT)\narchitecture as our video generative model, due to its proven capability to\ngenerate high-quality long videos. To ensure compatibility between DiT and our\nmulti-modal controls, we map all motion controls into a common sparse and\nuser-friendly point-based representation as the video/noise input. Further, to\nrespect the variety of controls which operate at varying levels of granularity\nand influence, we separate content controls and motion controls into two\nbranches to encode the required features before guiding the denoising process,\nresulting in two generators, one for motion and the other for content. Finally,\nwe propose a stage-wise training strategy to ensure that our model learns the\nmulti-modal controls smoothly. Extensive qualitative and quantitative\nexperiments demonstrate that multi-modal controls enable a more dynamic,\ncustomizable, and contextually accurate visual narrative.",
+  "hf_url": "https://huggingface.co/papers/2510.08561",
+  "arxiv_url": "https://arxiv.org/abs/2510.08561",
+  "published_at": "2025-10-09T17:59:27.000Z",
+  "upvotes": 0,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Diffusion Transformer",
+    "DiT",
+    "video inbetweening",
+    "multi-modal controls",
+    "depth transition",
+    "layering",
+    "motion trajectories",
+    "text prompts",
+    "target regions",
+    "motion controls",
+    "content controls",
+    "denoising process",
+    "stage-wise training"
+  ],
+  "authors": [
+    "Maham Tanveer",
+    "Yang Zhou",
+    "Simon Niklaus",
+    "Ali Mahdavi Amiri",
+    "Hao Zhang",
+    "Krishna Kumar Singh",
+    "Nanxuan Zhao"
+  ]
+}

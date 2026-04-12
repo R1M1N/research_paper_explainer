@@ -1,0 +1,24 @@
+{
+  "id": "2510.01284",
+  "title": "Ovi: Twin Backbone Cross-Modal Fusion for Audio-Video Generation",
+  "abstract": "Audio-video generation has often relied on complex multi-stage architectures\nor sequential synthesis of sound and visuals. We introduce Ovi, a unified\nparadigm for audio-video generation that models the two modalities as a single\ngenerative process. By using blockwise cross-modal fusion of twin-DiT modules,\nOvi achieves natural synchronization and removes the need for separate\npipelines or post hoc alignment. To facilitate fine-grained multimodal fusion\nmodeling, we initialize an audio tower with an architecture identical to that\nof a strong pretrained video model. Trained from scratch on hundreds of\nthousands of hours of raw audio, the audio tower learns to generate realistic\nsound effects, as well as speech that conveys rich speaker identity and\nemotion. Fusion is obtained by jointly training the identical video and audio\ntowers via blockwise exchange of timing (via scaled-RoPE embeddings) and\nsemantics (through bidirectional cross-attention) on a vast video corpus. Our\nmodel enables cinematic storytelling with natural speech and accurate,\ncontext-matched sound effects, producing movie-grade video clips. All the\ndemos, code and model weights are published at https://aaxwaz.github.io/Ovi",
+  "hf_url": "https://huggingface.co/papers/2510.01284",
+  "arxiv_url": "https://arxiv.org/abs/2510.01284",
+  "published_at": "2025-09-30T21:03:50.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/character-ai/Ovi",
+  "org": "characterai",
+  "tags": [
+    "twin-DiT modules",
+    "blockwise cross-modal fusion",
+    "scaled-RoPE embeddings",
+    "bidirectional cross-attention",
+    "cinematic storytelling",
+    "movie-grade video clips"
+  ],
+  "authors": [
+    "Chetwin Low",
+    "Weimin Wang",
+    "Calder Katyal"
+  ]
+}

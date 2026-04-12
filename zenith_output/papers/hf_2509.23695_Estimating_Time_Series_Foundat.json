@@ -1,0 +1,31 @@
+{
+  "id": "2509.23695",
+  "title": "Estimating Time Series Foundation Model Transferability via In-Context\n  Learning",
+  "abstract": "Time series foundation models (TSFMs) offer strong zero-shot forecasting via\nlarge-scale pre-training, yet fine-tuning remains critical for boosting\nperformance in domains with limited public data. With the growing number of\nTSFMs, efficiently identifying the best model for downstream fine-tuning\nbecomes increasingly challenging. In this work, we introduce TimeTic, a\ntransferability estimation framework that recasts model selection as an\nin-context-learning problem: given observations on known (source) datasets, it\npredicts how a TSFM will perform after fine-tuning on a downstream (target)\ndataset. TimeTic flexibly organizes the observed model-data relationships as\ncontextual information, allowing it to adapt seamlessly to various test-time\nscenarios. Leveraging the natural tabular structure formed by dataset\nmeta-features, model characteristics, and fine-tuned performance, we employ\ntabular foundation models to serve as in-context learners. We further introduce\na novel model characterization based on entropy evolution across model layers,\ncapturing embedding-space distinctions and enabling TimeTic to generalize\nacross arbitrary model sets. We establish a comprehensive benchmark for\ntransferability estimation including 10 datasets, 10 foundation models, and 3\nforecasting tasks. On this benchmark, TimeTic's estimation demonstrates strong\nalignment with actual fine-tuned performance for previously unseen datasets,\nachieving a mean rank correlation of approximately 0.6 and a 30% improvement\ncompared to using zero-shot performance as the transferability score.",
+  "hf_url": "https://huggingface.co/papers/2509.23695",
+  "arxiv_url": "https://arxiv.org/abs/2509.23695",
+  "published_at": "2025-09-28T07:07:13.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "time series foundation models",
+    "zero-shot forecasting",
+    "fine-tuning",
+    "transferability estimation",
+    "in-context-learning",
+    "contextual information",
+    "tabular foundation models",
+    "entropy evolution",
+    "model characterization",
+    "mean rank correlation"
+  ],
+  "authors": [
+    "Qingren Yao",
+    "Ming Jin",
+    "Chengqi Zhang",
+    "Chao-Han Huck Yang",
+    "Jun Qi",
+    "Shirui Pan"
+  ]
+}

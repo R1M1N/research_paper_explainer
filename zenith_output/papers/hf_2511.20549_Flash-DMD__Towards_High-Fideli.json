@@ -1,0 +1,34 @@
+{
+  "id": "2511.20549",
+  "title": "Flash-DMD: Towards High-Fidelity Few-Step Image Generation with Efficient Distillation and Joint Reinforcement Learning",
+  "abstract": "Diffusion Models have emerged as a leading class of generative models, yet their iterative sampling process remains computationally expensive. Timestep distillation is a promising technique to accelerate generation, but it often requires extensive training and leads to image quality degradation. Furthermore, fine-tuning these distilled models for specific objectives, such as aesthetic appeal or user preference, using Reinforcement Learning (RL) is notoriously unstable and easily falls into reward hacking. In this work, we introduce Flash-DMD, a novel framework that enables fast convergence with distillation and joint RL-based refinement. Specifically, we first propose an efficient timestep-aware distillation strategy that significantly reduces training cost with enhanced realism, outperforming DMD2 with only 2.1% its training cost. Second, we introduce a joint training scheme where the model is fine-tuned with an RL objective while the timestep distillation training continues simultaneously. We demonstrate that the stable, well-defined loss from the ongoing distillation acts as a powerful regularizer, effectively stabilizing the RL training process and preventing policy collapse. Extensive experiments on score-based and flow matching models show that our proposed Flash-DMD not only converges significantly faster but also achieves state-of-the-art generation quality in the few-step sampling regime, outperforming existing methods in visual quality, human preference, and text-image alignment metrics. Our work presents an effective paradigm for training efficient, high-fidelity, and stable generative models. Codes are coming soon.",
+  "hf_url": "https://huggingface.co/papers/2511.20549",
+  "arxiv_url": "https://arxiv.org/abs/2511.20549",
+  "published_at": "2025-11-25T17:47:11.000Z",
+  "upvotes": 27,
+  "github_url": null,
+  "org": "tencent",
+  "tags": [
+    "diffusion models",
+    "timestep distillation",
+    "reinforcement learning",
+    "RL",
+    "policy collapse",
+    "score-based models",
+    "flow matching models",
+    "few-step sampling",
+    "visual quality",
+    "human preference",
+    "text-image alignment"
+  ],
+  "authors": [
+    "Guanjie Chen",
+    "Shirui Huang",
+    "Kai Liu",
+    "Jianchen Zhu",
+    "Xiaoye Qu",
+    "Peng Chen",
+    "Yu Cheng",
+    "Yifu Sun"
+  ]
+}

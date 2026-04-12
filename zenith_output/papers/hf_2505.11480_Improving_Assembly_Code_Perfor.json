@@ -1,0 +1,32 @@
+{
+  "id": "2505.11480",
+  "title": "Improving Assembly Code Performance with Large Language Models via\n  Reinforcement Learning",
+  "abstract": "Large language models (LLMs) have demonstrated strong performance across a\nwide range of programming tasks, yet their potential for code optimization\nremains underexplored. This work investigates whether LLMs can optimize the\nperformance of assembly code, where fine-grained control over execution enables\nimprovements that are difficult to express in high-level languages. We present\na reinforcement learning framework that trains LLMs using Proximal Policy\nOptimization (PPO), guided by a reward function that considers both functional\ncorrectness, validated through test cases, and execution performance relative\nto the industry-standard compiler gcc -O3. To support this study, we introduce\na benchmark of 8,072 real-world programs. Our model, Qwen2.5-Coder-7B-PPO,\nachieves 96.0% test pass rates and an average speedup of 1.47x over the gcc -O3\nbaseline, outperforming all 20 other models evaluated, including\nClaude-3.7-sonnet. These results indicate that reinforcement learning can\nunlock the potential of LLMs to serve as effective optimizers for assembly code\nperformance.",
+  "hf_url": "https://huggingface.co/papers/2505.11480",
+  "arxiv_url": "https://arxiv.org/abs/2505.11480",
+  "published_at": "2025-05-16T17:40:45.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "Proximal Policy Optimization",
+    "LLMs",
+    "assembly code",
+    "functional correctness",
+    "execution performance",
+    "gcc -O3",
+    "benchmark",
+    "Qwen2.5-Coder-7B-PPO",
+    "Claude-3.7-sonnet"
+  ],
+  "authors": [
+    "Anjiang Wei",
+    "Tarun Suresh",
+    "Huanmi Tan",
+    "Yinglun Xu",
+    "Gagandeep Singh",
+    "Ke Wang",
+    "Alex Aiken"
+  ]
+}

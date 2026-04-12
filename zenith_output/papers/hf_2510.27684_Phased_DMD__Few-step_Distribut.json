@@ -1,0 +1,40 @@
+{
+  "id": "2510.27684",
+  "title": "Phased DMD: Few-step Distribution Matching Distillation via Score\n  Matching within Subintervals",
+  "abstract": "Distribution Matching Distillation (DMD) distills score-based generative\nmodels into efficient one-step generators, without requiring a one-to-one\ncorrespondence with the sampling trajectories of their teachers. However,\nlimited model capacity causes one-step distilled models underperform on complex\ngenerative tasks, e.g., synthesizing intricate object motions in text-to-video\ngeneration. Directly extending DMD to multi-step distillation increases memory\nusage and computational depth, leading to instability and reduced efficiency.\nWhile prior works propose stochastic gradient truncation as a potential\nsolution, we observe that it substantially reduces the generation diversity of\nmulti-step distilled models, bringing it down to the level of their one-step\ncounterparts. To address these limitations, we propose Phased DMD, a multi-step\ndistillation framework that bridges the idea of phase-wise distillation with\nMixture-of-Experts (MoE), reducing learning difficulty while enhancing model\ncapacity. Phased DMD is built upon two key ideas: progressive distribution\nmatching and score matching within subintervals. First, our model divides the\nSNR range into subintervals, progressively refining the model to higher SNR\nlevels, to better capture complex distributions. Next, to ensure the training\nobjective within each subinterval is accurate, we have conducted rigorous\nmathematical derivations. We validate Phased DMD by distilling state-of-the-art\nimage and video generation models, including Qwen-Image (20B parameters) and\nWan2.2 (28B parameters). Experimental results demonstrate that Phased DMD\npreserves output diversity better than DMD while retaining key generative\ncapabilities. We will release our code and models.",
+  "hf_url": "https://huggingface.co/papers/2510.27684",
+  "arxiv_url": "https://arxiv.org/abs/2510.27684",
+  "published_at": "2025-10-31T17:55:10.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/ModelTC/Wan2.2-Lightning",
+  "org": "sensenova",
+  "tags": [
+    "score-based generative models",
+    "distribution matching distillation",
+    "one-step generators",
+    "multi-step distillation",
+    "memory usage",
+    "computational depth",
+    "stochastic gradient truncation",
+    "generation diversity",
+    "phase-wise distillation",
+    "Mixture-of-Experts",
+    "progressive distribution matching",
+    "score matching",
+    "subintervals",
+    "SNR range",
+    "Qwen-Image",
+    "Wan2.2"
+  ],
+  "authors": [
+    "Xiangyu Fan",
+    "Zesong Qiu",
+    "Zhuguanyu Wu",
+    "Fanzhou Wang",
+    "Zhiqian Lin",
+    "Tianxiang Ren",
+    "Dahua Lin",
+    "Ruihao Gong",
+    "Lei Yang"
+  ]
+}

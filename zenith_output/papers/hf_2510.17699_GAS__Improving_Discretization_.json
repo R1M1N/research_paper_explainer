@@ -1,0 +1,32 @@
+{
+  "id": "2510.17699",
+  "title": "GAS: Improving Discretization of Diffusion ODEs via Generalized\n  Adversarial Solver",
+  "abstract": "While diffusion models achieve state-of-the-art generation quality, they\nstill suffer from computationally expensive sampling. Recent works address this\nissue with gradient-based optimization methods that distill a few-step ODE\ndiffusion solver from the full sampling process, reducing the number of\nfunction evaluations from dozens to just a few. However, these approaches often\nrely on intricate training techniques and do not explicitly focus on preserving\nfine-grained details. In this paper, we introduce the Generalized Solver: a\nsimple parameterization of the ODE sampler that does not require additional\ntraining tricks and improves quality over existing approaches. We further\ncombine the original distillation loss with adversarial training, which\nmitigates artifacts and enhances detail fidelity. We call the resulting method\nthe Generalized Adversarial Solver and demonstrate its superior performance\ncompared to existing solver training methods under similar resource\nconstraints. Code is available at https://github.com/3145tttt/GAS.",
+  "hf_url": "https://huggingface.co/papers/2510.17699",
+  "arxiv_url": "https://arxiv.org/abs/2510.17699",
+  "published_at": "2025-10-20T16:14:38.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/3145tttt/GAS",
+  "org": "Bayes-Group",
+  "tags": [
+    "diffusion models",
+    "gradient-based optimization",
+    "ODE diffusion solver",
+    "function evaluations",
+    "adversarial training",
+    "Generalized Solver",
+    "Generalized Adversarial Solver"
+  ],
+  "authors": [
+    "Aleksandr Oganov",
+    "Ilya Bykov",
+    "Eva Neudachina",
+    "Mishan Aliev",
+    "Alexander Tolmachev",
+    "Alexander Sidorov",
+    "Aleksandr Zuev",
+    "Andrey Okhotin",
+    "Denis Rakitin",
+    "Aibek Alanov"
+  ]
+}

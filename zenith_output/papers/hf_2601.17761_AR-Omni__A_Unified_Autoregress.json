@@ -1,0 +1,29 @@
+{
+  "id": "2601.17761",
+  "title": "AR-Omni: A Unified Autoregressive Model for Any-to-Any Generation",
+  "abstract": "Real-world perception and interaction are inherently multimodal, encompassing not only language but also vision and speech, which motivates the development of \"Omni\" MLLMs that support both multimodal inputs and multimodal outputs. While a sequence of omni MLLMs has emerged, most existing systems still rely on additional expert components to achieve multimodal generation, limiting the simplicity of unified training and inference. Autoregressive (AR) modeling, with a single token stream, a single next-token objective, and a single decoder, is an elegant and scalable foundation in the text domain. Motivated by this, we present AR-Omni, a unified any-to-any model in the autoregressive paradigm without any expert decoders. AR-Omni supports autoregressive text and image generation, as well as streaming speech generation, all under a single Transformer decoder. We further address three practical issues in unified AR modeling: modality imbalance via task-aware loss reweighting, visual fidelity via a lightweight token-level perceptual alignment loss for image tokens, and stability-creativity trade-offs via a finite-state decoding mechanism. Empirically, AR-Omni achieves strong quality across three modalities while remaining real-time, achieving a 0.88 real-time factor for speech generation.",
+  "hf_url": "https://huggingface.co/papers/2601.17761",
+  "arxiv_url": "https://arxiv.org/abs/2601.17761",
+  "published_at": "2026-01-25T09:17:36.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/ModalityDance/AR-Omni",
+  "org": "ModalityDance",
+  "tags": [
+    "Omni MLLMs",
+    "autoregressive modeling",
+    "Transformer decoder",
+    "task-aware loss reweighting",
+    "token-level perceptual alignment loss",
+    "finite-state decoding mechanism"
+  ],
+  "authors": [
+    "Dongjie Cheng",
+    "Ruifeng Yuan",
+    "Yongqi Li",
+    "Runyang You",
+    "Wenjie Wang",
+    "Liqiang Nie",
+    "Lei Zhang",
+    "Wenjie Li"
+  ]
+}

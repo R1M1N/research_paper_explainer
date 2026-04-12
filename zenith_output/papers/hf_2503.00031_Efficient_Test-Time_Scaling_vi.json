@@ -1,0 +1,27 @@
+{
+  "id": "2503.00031",
+  "title": "Efficient Test-Time Scaling via Self-Calibration",
+  "abstract": "Increasing test-time computation is a straightforward approach to enhancing\nthe quality of responses in Large Language Models (LLMs). While Best-of-N\nsampling and Self-Consistency with majority voting are simple and effective,\nthey require a fixed number of sampling responses for each query, regardless of\nits complexity. This could result in wasted computation for simpler questions\nand insufficient exploration for more challenging ones. In this work, we argue\nthat model confidence of responses can be used for improving the efficiency of\ntest-time scaling. Unfortunately, LLMs are known to be overconfident and\nprovide unreliable confidence estimation. To address this limitation, we\nintroduce Self-Calibration by distilling Self-Consistency-derived confidence\ninto the model itself. This enables reliable confidence estimation at test time\nwith one forward pass. We then design confidence-based efficient test-time\nscaling methods to handle queries of various difficulty, such as Early-Stopping\nfor Best-of-N and Self-Consistency with calibrated confidence. Experiments on\nthree LLMs across six datasets demonstrate the effectiveness of our approach.\nSpecifically, applying confidence-based Early Stopping to Best-of-N improves\nMathQA accuracy from 81.0 to 83.6 with a sample budget of 16 responses,\nindicating the efficacy of confidence-based sampling strategy at inference\ntime.",
+  "hf_url": "https://huggingface.co/papers/2503.00031",
+  "arxiv_url": "https://arxiv.org/abs/2503.00031",
+  "published_at": "2025-02-25T00:21:14.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/Chengsong-Huang/Self-Calibration",
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "Best-of-N sampling",
+    "Self-Consistency",
+    "Self-Calibration",
+    "confidence estimation",
+    "Early-Stopping",
+    "MathQA"
+  ],
+  "authors": [
+    "Chengsong Huang",
+    "Langlin Huang",
+    "Jixuan Leng",
+    "Jiacheng Liu",
+    "Jiaxin Huang"
+  ]
+}

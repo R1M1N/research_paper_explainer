@@ -1,0 +1,32 @@
+{
+  "id": "2501.11873",
+  "title": "Demons in the Detail: On Implementing Load Balancing Loss for Training\n  Specialized Mixture-of-Expert Models",
+  "abstract": "This paper revisits the implementation of\nLoad-balancing Loss (LBL) when training\nMixture-of-Experts (MoEs) models. Specifically, LBL for MoEs is defined as N_E\nsum_{i=1}^{N_E} f_i p_i, where N_E is the total number of experts, f_i\nrepresents the frequency of expert i being selected, and p_i denotes the\naverage gating score of the expert i. Existing MoE training frameworks\nusually employ the parallel training strategy so that f_i and the LBL are\ncalculated within a micro-batch and then averaged across parallel\ngroups. In essence, a micro-batch for training billion-scale LLMs normally\ncontains very few sequences. So, the micro-batch LBL is almost at the sequence\nlevel, and the router is pushed to distribute the token evenly within each\nsequence. Under this strict constraint, even tokens from a domain-specific\nsequence (e.g., code) are uniformly routed to all experts, thereby\ninhibiting expert specialization. In this work, we propose calculating LBL\nusing a global-batch to loose this constraint. Because a\nglobal-batch contains much more diverse sequences than a micro-batch, which\nwill encourage load balance at the corpus level. Specifically, we introduce an\nextra communication step to synchronize f_i across micro-batches and then use\nit to calculate the LBL. Through experiments on training MoEs-based LLMs (up to\n42.8B total parameters and 400B tokens), we surprisingly\nfind that the global-batch LBL strategy yields excellent performance gains in\nboth pre-training perplexity and downstream tasks. Our analysis reveals that\nthe global-batch LBL also greatly improves the domain specialization of MoE\nexperts.",
+  "hf_url": "https://huggingface.co/papers/2501.11873",
+  "arxiv_url": "https://arxiv.org/abs/2501.11873",
+  "published_at": "2025-01-21T04:04:39.000Z",
+  "upvotes": 67,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Load-Balancing Loss (LBL)",
+    "Mixture-of-Experts (MoEs)",
+    "micro-batch",
+    "global-batch",
+    "expert specialization",
+    "pre-training perplexity",
+    "downstream tasks"
+  ],
+  "authors": [
+    "Zihan Qiu",
+    "Zeyu Huang",
+    "Bo Zheng",
+    "Kaiyue Wen",
+    "Zekun Wang",
+    "Rui Men",
+    "Ivan Titov",
+    "Dayiheng Liu",
+    "Jingren Zhou",
+    "Junyang Lin"
+  ]
+}

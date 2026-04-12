@@ -1,0 +1,32 @@
+{
+  "id": "2505.14640",
+  "title": "VideoEval-Pro: Robust and Realistic Long Video Understanding Evaluation",
+  "abstract": "Large multimodal models (LMMs) have recently emerged as a powerful tool for\nlong video understanding (LVU), prompting the development of standardized LVU\nbenchmarks to evaluate their performance. However, our investigation reveals a\nrather sober lesson for existing LVU benchmarks. First, most existing\nbenchmarks rely heavily on multiple-choice questions (MCQs), whose evaluation\nresults are inflated due to the possibility of guessing the correct answer;\nSecond, a significant portion of questions in these benchmarks have strong\npriors to allow models to answer directly without even reading the input video.\nFor example, Gemini-1.5-Pro can achieve over 50\\% accuracy given a random frame\nfrom a long video on Video-MME. We also observe that increasing the number of\nframes does not necessarily lead to improvement on existing benchmarks, which\nis counterintuitive. As a result, the validity and robustness of current LVU\nbenchmarks are undermined, impeding a faithful assessment of LMMs' long-video\nunderstanding capability. To tackle this problem, we propose VideoEval-Pro, a\nrealistic LVU benchmark containing questions with open-ended short-answer,\nwhich truly require understanding the entire video. VideoEval-Pro assesses both\nsegment-level and full-video understanding through perception and reasoning\ntasks. By evaluating 21 proprietary and open-source video LMMs, we conclude the\nfollowing findings: (1) video LMMs show drastic performance (>25\\%) drops on\nopen-ended questions compared with MCQs; (2) surprisingly, higher MCQ scores do\nnot lead to higher open-ended scores on VideoEval-Pro; (3) compared to other\nMCQ benchmarks, VideoEval-Pro benefits more from increasing the number of input\nframes. Our results show that VideoEval-Pro offers a more realistic and\nreliable measure of long video understanding, providing a clearer view of\nprogress in this domain.",
+  "hf_url": "https://huggingface.co/papers/2505.14640",
+  "arxiv_url": "https://arxiv.org/abs/2505.14640",
+  "published_at": "2025-05-20T17:26:32.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/TIGER-AI-Lab/VideoEval-Pro",
+  "org": null,
+  "tags": [
+    "large multimodal models",
+    "long video understanding",
+    "LVU benchmarks",
+    "multiple-choice questions",
+    "Video-MME",
+    "VideoEval-Pro",
+    "segment-level understanding",
+    "full-video understanding",
+    "perception tasks",
+    "reasoning tasks"
+  ],
+  "authors": [
+    "Wentao Ma",
+    "Weiming Ren",
+    "Yiming Jia",
+    "Zhuofeng Li",
+    "Ping Nie",
+    "Ge Zhang",
+    "Wenhu Chen"
+  ]
+}

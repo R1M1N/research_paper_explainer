@@ -1,0 +1,29 @@
+{
+  "id": "2509.16548",
+  "title": "SCAN: Self-Denoising Monte Carlo Annotation for Robust Process Reward\n  Learning",
+  "abstract": "Process reward models (PRMs) offer fine-grained, step-level evaluations that\nfacilitate deeper reasoning processes in large language models (LLMs), proving\neffective in complex tasks like mathematical reasoning. However, developing\nPRMs is challenging due to the high cost and limited scalability of\nhuman-annotated data. Synthetic data from Monte Carlo (MC) estimation is a\npromising alternative but suffers from a high noise ratio, which can cause\noverfitting and hinder large-scale training. In this work, we conduct a\npreliminary study on the noise distribution in synthetic data from MC\nestimation, identifying that annotation models tend to both underestimate and\noverestimate step correctness due to limitations in their annotation\ncapabilities. Building on these insights, we propose Self-Denoising Monte Carlo\nAnnotation (SCAN), an efficient data synthesis and noise-tolerant learning\nframework. Our key findings indicate that: (1) Even lightweight models (e.g.,\n1.5B parameters) can produce high-quality annotations through a self-denoising\nstrategy, enabling PRMs to achieve superior performance with only 6% the\ninference cost required by vanilla MC estimation. (2) With our robust learning\nstrategy, PRMs can effectively learn from this weak supervision, achieving a\n39.2 F1 score improvement (from 19.9 to 59.1) in ProcessBench. Despite using\nonly a compact synthetic dataset, our models surpass strong baselines,\nincluding those trained on large-scale human-annotated datasets such as\nPRM800K. Furthermore, performance continues to improve as we scale up the\nsynthetic data, highlighting the potential of SCAN for scalable,\ncost-efficient, and robust PRM training.",
+  "hf_url": "https://huggingface.co/papers/2509.16548",
+  "arxiv_url": "https://arxiv.org/abs/2509.16548",
+  "published_at": "2025-09-20T06:19:55.000Z",
+  "upvotes": 0,
+  "github_url": "https://github.com/yyDing1/SCAN-PRM",
+  "org": null,
+  "tags": [
+    "Process reward models",
+    "Monte Carlo estimation",
+    "self-denoising",
+    "noise distribution",
+    "annotation models",
+    "ProcessBench",
+    "F1 score",
+    "PRM800K"
+  ],
+  "authors": [
+    "Yuyang Ding",
+    "Xinyu Shi",
+    "Juntao Li",
+    "Xiaobo Liang",
+    "Zhaopeng Tu",
+    "Min Zhang"
+  ]
+}

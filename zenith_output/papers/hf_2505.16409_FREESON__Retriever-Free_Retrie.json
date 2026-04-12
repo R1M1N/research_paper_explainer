@@ -1,0 +1,31 @@
+{
+  "id": "2505.16409",
+  "title": "FREESON: Retriever-Free Retrieval-Augmented Reasoning via\n  Corpus-Traversing MCTS",
+  "abstract": "Large Reasoning Models (LRMs) have demonstrated remarkable capabilities in\nmulti-step reasoning and calling search engines at appropriate steps. However,\nexisting retrieval-augmented reasoning approaches rely on separate retrieval\nmodels, limiting the LRM's role in retrieval to deciding when to retrieve and\nhow to query. This separation not only increases hardware and operational costs\nbut also leads to errors in the retrieval process due to the representation\nbottleneck, a phenomenon where the retriever's embedding space is not\nexpressive enough to meet the generator's requirements. To address this, we\nshift our perspective from sequence-to-sequence matching to locating the\nanswer-containing paths within the corpus, and propose a novel framework called\nFREESON (Retriever-FREE Retrieval-Augmented ReaSONing). This framework enables\nLRMs to retrieve relevant knowledge on their own by acting as both a generator\nand retriever. To achieve this, we introduce a variant of the MCTS algorithm\nspecialized for the retrieval task, which we call CT-MCTS (Corpus-Traversing\nMonte Carlo Tree Search). In this algorithm, LRMs traverse through the corpus\ntoward answer-containing regions. Our results on five open-domain QA\nbenchmarks, including single-hop and multi-hop questions, show that FREESON\nachieves an average improvement of 14.4% in EM and F1 over four multi-step\nreasoning models with a separate retriever, and it also performs comparably to\nthe strongest baseline, surpassing it by 3% on PopQA and 2WikiMultihopQA.",
+  "hf_url": "https://huggingface.co/papers/2505.16409",
+  "arxiv_url": "https://arxiv.org/abs/2505.16409",
+  "published_at": "2025-05-22T09:00:08.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LREMS",
+    "multi-step reasoning",
+    "retrieval-augmented reasoning",
+    "sequence-to-sequence matching",
+    "MCTS",
+    "CT-MCTS",
+    "Corpus-Traversing Monte Carlo Tree Search",
+    "representation bottleneck",
+    "open-domain QA",
+    "single-hop and multi-hop questions",
+    "EM",
+    "F1",
+    "PopQA",
+    "2WikiMultihopQA"
+  ],
+  "authors": [
+    "Chaeeun Kim",
+    "Seungone Kim"
+  ]
+}

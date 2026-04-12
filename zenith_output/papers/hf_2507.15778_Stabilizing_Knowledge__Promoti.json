@@ -1,0 +1,29 @@
+{
+  "id": "2507.15778",
+  "title": "Stabilizing Knowledge, Promoting Reasoning: Dual-Token Constraints for\n  RLVR",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) has become an effective\npost-training method for improving the reasoning abilities of Large Language\nModels (LLMs), mainly by shaping higher-order behaviors such as reflection and\nplanning. However, previous RLVR algorithms often apply uniform training\nsignals to all tokens, without considering the different roles of low-entropy\nknowledge-related tokens and high-entropy reasoning-related tokens. Some recent\nmethods try to separate these token types by gradient masking or asynchronous\nupdates, but these approaches may break semantic dependencies in the model\noutput and hinder effective learning. In this work, we propose Archer, an\nentropy-aware RLVR approach with dual-token constraints and synchronous\nupdates. Specifically, our method applies weaker KL regularization and higher\nclipping thresholds to reasoning tokens to encourage exploration, while using\nstronger constraints on knowledge tokens to maintain factual knowledge.\nExperimental results on several mathematical reasoning and code generation\nbenchmarks show that our approach significantly outperforms previous RLVR\nmethods, reaching or exceeding state-of-the-art performance among models of\ncomparable size. The code is available at\nhttps://github.com/wizard-III/ArcherCodeR.",
+  "hf_url": "https://huggingface.co/papers/2507.15778",
+  "arxiv_url": "https://arxiv.org/abs/2507.15778",
+  "published_at": "2025-07-21T16:34:01.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/wizard-III/ArcherCodeR",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards (RLVR)",
+    "Large Language Models (LLMs)",
+    "entropy-aware RLVR",
+    "dual-token constraints",
+    "synchronous updates",
+    "KL regularization",
+    "clipping thresholds",
+    "mathematical reasoning",
+    "code generation"
+  ],
+  "authors": [
+    "Jiakang Wang",
+    "Runze Liu",
+    "Fuzheng Zhang",
+    "Xiu Li",
+    "Guorui Zhou"
+  ]
+}

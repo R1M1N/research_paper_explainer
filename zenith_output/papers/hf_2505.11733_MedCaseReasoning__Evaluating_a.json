@@ -1,0 +1,37 @@
+{
+  "id": "2505.11733",
+  "title": "MedCaseReasoning: Evaluating and learning diagnostic reasoning from\n  clinical case reports",
+  "abstract": "Doctors and patients alike increasingly use Large Language Models (LLMs) to\ndiagnose clinical cases. However, unlike domains such as math or coding, where\ncorrectness can be objectively defined by the final answer, medical diagnosis\nrequires both the outcome and the reasoning process to be accurate. Currently,\nwidely used medical benchmarks like MedQA and MMLU assess only accuracy in the\nfinal answer, overlooking the quality and faithfulness of the clinical\nreasoning process. To address this limitation, we introduce MedCaseReasoning,\nthe first open-access dataset for evaluating LLMs on their ability to align\nwith clinician-authored diagnostic reasoning. The dataset includes 14,489\ndiagnostic question-and-answer cases, each paired with detailed reasoning\nstatements derived from open-access medical case reports. We evaluate\nstate-of-the-art reasoning LLMs on MedCaseReasoning and find significant\nshortcomings in their diagnoses and reasoning: for instance, the top-performing\nopen-source model, DeepSeek-R1, achieves only 48% 10-shot diagnostic accuracy\nand mentions only 64% of the clinician reasoning statements (recall). However,\nwe demonstrate that fine-tuning LLMs on the reasoning traces derived from\nMedCaseReasoning significantly improves diagnostic accuracy and clinical\nreasoning recall by an average relative gain of 29% and 41%, respectively. The\nopen-source dataset, code, and models are available at\nhttps://github.com/kevinwu23/Stanford-MedCaseReasoning.",
+  "hf_url": "https://huggingface.co/papers/2505.11733",
+  "arxiv_url": "https://arxiv.org/abs/2505.11733",
+  "published_at": "2025-05-16T22:34:36.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/kevinwu23/stanford-medcasereasoning",
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "medical benchmarks",
+    "MedQA",
+    "MMLU",
+    "MedCaseReasoning",
+    "diagnostic question-and-answer cases",
+    "reasoning LLMs",
+    "DeepSeek-R1",
+    "diagnostic accuracy",
+    "recall",
+    "fine-tuning",
+    "reasoning traces"
+  ],
+  "authors": [
+    "Kevin Wu",
+    "Eric Wu",
+    "Rahul Thapa",
+    "Kevin Wei",
+    "Angela Zhang",
+    "Arvind Suresh",
+    "Jacqueline J. Tao",
+    "Min Woo Sun",
+    "Alejandro Lozano",
+    "James Zou"
+  ]
+}

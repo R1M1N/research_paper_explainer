@@ -1,0 +1,27 @@
+{
+  "id": "2511.06411",
+  "title": "SofT-GRPO: Surpassing Discrete-Token LLM Reinforcement Learning via\n  Gumbel-Reparameterized Soft-Thinking Policy Optimization",
+  "abstract": "The soft-thinking paradigm for Large Language Model (LLM) reasoning can\noutperform the conventional discrete-token Chain-of-Thought (CoT) reasoning in\nsome scenarios, underscoring its research and application value. However, while\nthe discrete-token CoT reasoning pattern can be reinforced through policy\noptimization algorithms such as group relative policy optimization (GRPO),\nextending the soft-thinking pattern with Reinforcement Learning (RL) remains\nchallenging. This difficulty stems from the complexities of injecting\nstochasticity into soft-thinking tokens and updating soft-thinking policies\naccordingly. As a result, previous attempts to combine soft-thinking with GRPO\ntypically underperform their discrete-token GRPO counterparts. To fully unlock\nthe potential of soft-thinking, this paper presents a novel policy optimization\nalgorithm, SofT-GRPO, to reinforce LLMs under the soft-thinking reasoning\npattern. SofT-GRPO injects the Gumbel noise into logits, employs the\nGumbel-Softmax technique to avoid soft-thinking tokens outside the pre-trained\nembedding space, and leverages the reparameterization trick in policy gradient.\nWe conduct experiments across base LLMs ranging from 1.5B to 7B parameters, and\nresults demonstrate that SofT-GRPO enables soft-thinking LLMs to slightly\noutperform discrete-token GRPO on Pass@1 (+0.13% on average accuracy), while\nexhibiting a substantial uplift on Pass@32 (+2.19% on average accuracy). Codes\nand weights are available on https://github.com/zz1358m/SofT-GRPO-master",
+  "hf_url": "https://huggingface.co/papers/2511.06411",
+  "arxiv_url": "https://arxiv.org/abs/2511.06411",
+  "published_at": "2025-11-09T14:55:50.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/zz1358m/SofT-GRPO-master",
+  "org": "NationalUniversityofSingapore",
+  "tags": [
+    "soft-thinking",
+    "Large Language Model (LLM)",
+    "Chain-of-Thought (CoT)",
+    "policy optimization",
+    "group relative policy optimization (GRPO)",
+    "Reinforcement Learning (RL)",
+    "Gumbel noise",
+    "Gumbel-Softmax",
+    "reparameterization trick",
+    "policy gradient"
+  ],
+  "authors": [
+    "Zhi Zheng",
+    "Wee Sun Lee"
+  ]
+}

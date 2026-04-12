@@ -1,0 +1,43 @@
+{
+  "id": "2505.10527",
+  "title": "WorldPM: Scaling Human Preference Modeling",
+  "abstract": "Motivated by scaling laws in language modeling that demonstrate how test loss\nscales as a power law with model and dataset sizes, we find that similar laws\nexist in preference modeling. We propose World Preference Modeling$ (WorldPM)\nto emphasize this scaling potential, where World Preference embodies a unified\nrepresentation of human preferences. In this paper, we collect preference data\nfrom public forums covering diverse user communities, and conduct extensive\ntraining using 15M-scale data across models ranging from 1.5B to 72B\nparameters. We observe distinct patterns across different evaluation metrics:\n(1) Adversarial metrics (ability to identify deceptive features) consistently\nscale up with increased training data and base model size; (2) Objective\nmetrics (objective knowledge with well-defined answers) show emergent behavior\nin larger language models, highlighting WorldPM's scalability potential; (3)\nSubjective metrics (subjective preferences from a limited number of humans or\nAI) do not demonstrate scaling trends. Further experiments validate the\neffectiveness of WorldPM as a foundation for preference fine-tuning. Through\nevaluations on 7 benchmarks with 20 subtasks, we find that WorldPM broadly\nimproves the generalization performance across human preference datasets of\nvarying sizes (7K, 100K and 800K samples), with performance gains exceeding 5%\non many key subtasks. Integrating WorldPM into our internal RLHF pipeline, we\nobserve significant improvements on both in-house and public evaluation sets,\nwith notable gains of 4% to 8% in our in-house evaluations.",
+  "hf_url": "https://huggingface.co/papers/2505.10527",
+  "arxiv_url": "https://arxiv.org/abs/2505.10527",
+  "published_at": "2025-05-15T17:38:37.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/qwenlm/worldpm",
+  "org": null,
+  "tags": [
+    "World Preference Modeling",
+    "preference data",
+    "preference fine-tuning",
+    "adversarial metrics",
+    "objective metrics",
+    "subjective metrics",
+    "generalization performance",
+    "RLHF pipeline"
+  ],
+  "authors": [
+    "Binghai Wang",
+    "Runji Lin",
+    "Keming Lu",
+    "Le Yu",
+    "Zhenru Zhang",
+    "Fei Huang",
+    "Chujie Zheng",
+    "Kai Dang",
+    "Yang Fan",
+    "Xingzhang Ren",
+    "An Yang",
+    "Binyuan Hui",
+    "Dayiheng Liu",
+    "Tao Gui",
+    "Qi Zhang",
+    "Xuanjing Huang",
+    "Yu-Gang Jiang",
+    "Bowen Yu",
+    "Jingren Zhou",
+    "Junyang Lin"
+  ]
+}

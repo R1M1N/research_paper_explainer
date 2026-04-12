@@ -1,0 +1,29 @@
+{
+  "id": "2509.14635",
+  "title": "SWE-QA: Can Language Models Answer Repository-level Code Questions?",
+  "abstract": "Understanding and reasoning about entire software repositories is an\nessential capability for intelligent software engineering tools. While existing\nbenchmarks such as CoSQA and CodeQA have advanced the field, they predominantly\nfocus on small, self-contained code snippets. These setups fail to capture the\ncomplexity of real-world repositories, where effective understanding and\nreasoning often require navigating multiple files, understanding software\narchitecture, and grounding answers in long-range code dependencies. In this\npaper, we present SWE-QA, a repository-level code question answering (QA)\nbenchmark designed to facilitate research on automated QA systems in realistic\ncode environments. SWE-QA involves 576 high-quality question-answer pairs\nspanning diverse categories, including intention understanding, cross-file\nreasoning, and multi-hop dependency analysis. To construct SWE-QA, we first\ncrawled 77,100 GitHub issues from 11 popular repositories. Based on an analysis\nof naturally occurring developer questions extracted from these issues, we\ndeveloped a two-level taxonomy of repository-level questions and constructed a\nset of seed questions for each category. For each category, we manually curated\nand validated questions and collected their corresponding answers. As a\nprototype application, we further develop SWE-QA-Agent, an agentic framework in\nwhich LLM agents reason and act to find answers automatically. We evaluate six\nadvanced LLMs on SWE-QA under various context augmentation strategies.\nExperimental results highlight the promise of LLMs, particularly our\nSWE-QA-Agent framework, in addressing repository-level QA, while also revealing\nopen challenges and pointing to future research directions.",
+  "hf_url": "https://huggingface.co/papers/2509.14635",
+  "arxiv_url": "https://arxiv.org/abs/2509.14635",
+  "published_at": "2025-09-18T05:25:32.000Z",
+  "upvotes": 35,
+  "github_url": "https://github.com/peng-weihan/SWE-QA-Bench",
+  "org": null,
+  "tags": [
+    "code question answering",
+    "repository-level QA",
+    "software repositories",
+    "cross-file reasoning",
+    "multi-hop dependency analysis",
+    "LLM agents",
+    "SWE-QA-Agent",
+    "GitHub issues"
+  ],
+  "authors": [
+    "Weihan Peng",
+    "Yuling Shi",
+    "Yuhang Wang",
+    "Xinyun Zhang",
+    "Beijun Shen",
+    "Xiaodong Gu"
+  ]
+}

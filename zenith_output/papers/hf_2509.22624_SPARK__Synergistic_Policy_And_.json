@@ -1,0 +1,40 @@
+{
+  "id": "2509.22624",
+  "title": "SPARK: Synergistic Policy And Reward Co-Evolving Framework",
+  "abstract": "Recent Large Language Models (LLMs) and Large Vision-Language Models (LVLMs)\nincreasingly use Reinforcement Learning (RL) for post-pretraining, such as RL\nwith Verifiable Rewards (RLVR) for objective tasks and RL from Human Feedback\n(RLHF) for subjective tasks. However, RLHF incurs high costs and potential\nreward-policy mismatch due to reliance on human preferences, while RLVR still\nwastes supervision by discarding rollouts and correctness signals after each\nupdate. To address these challenges, we introduce the Synergistic Policy And\nReward Co-Evolving Framework (SPARK), an efficient, on-policy, and stable\nmethod that builds on RLVR. Instead of discarding rollouts and correctness\ndata, SPARK recycles this valuable information to simultaneously train the\nmodel itself as a generative reward model. This auxiliary training uses a mix\nof objectives, such as pointwise reward score, pairwise comparison, and\nevaluation conditioned on further-reflection responses, to teach the model to\nevaluate and improve its own responses. Our process eliminates the need for a\nseparate reward model and costly human preference data. SPARK creates a\npositive co-evolving feedback loop: improved reward accuracy yields better\npolicy gradients, which in turn produce higher-quality rollouts that further\nrefine the reward model. Our unified framework supports test-time scaling via\nself-reflection without external reward models and their associated costs. We\nshow that SPARK achieves significant performance gains on multiple LLM and LVLM\nmodels and multiple reasoning, reward models, and general benchmarks. For\nexample, SPARK-VL-7B achieves an average 9.7% gain on 7 reasoning benchmarks,\n12.1% on 2 reward benchmarks, and 1.5% on 8 general benchmarks over the\nbaselines, demonstrating robustness and broad generalization.",
+  "hf_url": "https://huggingface.co/papers/2509.22624",
+  "arxiv_url": "https://arxiv.org/abs/2509.22624",
+  "published_at": "2025-09-26T17:50:12.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/InternLM/Spark",
+  "org": "internlm",
+  "tags": [
+    "Reinforcement Learning",
+    "RL with Verifiable Rewards",
+    "RL from Human Feedback",
+    "Synergistic Policy And Reward Co-Evolving Framework",
+    "SPARK",
+    "on-policy",
+    "generative reward model",
+    "pointwise reward score",
+    "pairwise comparison",
+    "self-reflection",
+    "policy gradients",
+    "rollouts",
+    "reward accuracy",
+    "performance gains",
+    "reasoning benchmarks",
+    "reward benchmarks",
+    "general benchmarks"
+  ],
+  "authors": [
+    "Ziyu Liu",
+    "Yuhang Zang",
+    "Shengyuan Ding",
+    "Yuhang Cao",
+    "Xiaoyi Dong",
+    "Haodong Duan",
+    "Dahua Lin",
+    "Jiaqi Wang"
+  ]
+}

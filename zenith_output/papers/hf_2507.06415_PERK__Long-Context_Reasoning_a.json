@@ -1,0 +1,32 @@
+{
+  "id": "2507.06415",
+  "title": "PERK: Long-Context Reasoning as Parameter-Efficient Test-Time Learning",
+  "abstract": "Long-context reasoning requires accurately identifying relevant information\nin extensive, noisy input contexts. Previous research shows that using\ntest-time learning to encode context directly into model parameters can\neffectively enable reasoning over noisy information. However, meta-learning\nmethods for enabling test-time learning are prohibitively memory-intensive,\npreventing their application to long context settings. In this work, we propose\nPERK (Parameter Efficient Reasoning over Knowledge), a scalable approach for\nlearning to encode long input contexts using gradient updates to a lightweight\nmodel adapter at test time. Specifically, PERK employs two nested optimization\nloops in a meta-training phase. The inner loop rapidly encodes contexts into a\nlow-rank adapter (LoRA) that serves as a parameter-efficient memory module for\nthe base model. Concurrently, the outer loop learns to use the updated adapter\nto accurately recall and reason over relevant information from the encoded long\ncontext. Our evaluations on several long-context reasoning tasks show that PERK\nsignificantly outperforms the standard prompt-based long-context baseline,\nachieving average absolute performance gains of up to 90% for smaller models\n(GPT-2) and up to 27% for our largest evaluated model, Qwen-2.5-0.5B. In\ngeneral, PERK is more robust to reasoning complexity, length extrapolation, and\nthe locations of relevant information in contexts. Finally, we show that while\nPERK is memory-intensive during training, it scales more efficiently at\ninference time than prompt-based long-context inference.",
+  "hf_url": "https://huggingface.co/papers/2507.06415",
+  "arxiv_url": "https://arxiv.org/abs/2507.06415",
+  "published_at": "2025-07-08T21:38:45.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/eric11eca/perk",
+  "org": null,
+  "tags": [
+    "test-time learning",
+    "meta-learning",
+    "parameter-efficient",
+    "PERK",
+    "nested optimization loops",
+    "low-rank adapter",
+    "LoRA",
+    "long-context reasoning",
+    "prompt-based",
+    "GPT-2",
+    "Qwen-2.5-0.5B",
+    "reasoning complexity",
+    "length extrapolation"
+  ],
+  "authors": [
+    "Zeming Chen",
+    "Angelika Romanou",
+    "Gail Weiss",
+    "Antoine Bosselut"
+  ]
+}

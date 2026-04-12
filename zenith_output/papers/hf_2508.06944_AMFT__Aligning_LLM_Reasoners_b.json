@@ -1,0 +1,28 @@
+{
+  "id": "2508.06944",
+  "title": "AMFT: Aligning LLM Reasoners by Meta-Learning the Optimal\n  Imitation-Exploration Balance",
+  "abstract": "Large Language Models (LLMs) are typically fine-tuned for reasoning tasks\nthrough a two-stage pipeline of Supervised Fine-Tuning (SFT) followed by\nReinforcement Learning (RL), a process fraught with catastrophic forgetting and\nsuboptimal trade-offs between imitation and exploration. Recent single-stage\nmethods attempt to unify SFT and RL using heuristics, but lack a principled\nmechanism for dynamically balancing the two paradigms. In this paper, we\nreframe this challenge through the theoretical lens of implicit\nrewards, viewing SFT and RL not as distinct methods but as complementary\nreward signals. We introduce Adaptive Meta Fine-Tuning (AMFT), a novel\nsingle-stage algorithm that learns the optimal balance between SFT's implicit,\npath-level reward and RL's explicit, outcome-based reward. The core of AMFT is\na meta-gradient adaptive weight controller that treats the SFT-RL\nbalance as a learnable parameter, dynamically optimizing it to maximize\nlong-term task performance. This forward-looking approach, regularized by\npolicy entropy for stability, autonomously discovers an effective training\ncurriculum. We conduct a comprehensive evaluation on challenging benchmarks\nspanning mathematical reasoning, abstract visual reasoning (General Points),\nand vision-language navigation (V-IRL). AMFT consistently establishes a new\nstate-of-the-art and demonstrats superior generalization on out-of-distribution\n(OOD) tasks. Ablation studies and training dynamic analysis confirm that the\nmeta-learning controller is crucial for AMFT's stability, sample efficiency,\nand performance, offering a more principled and effective paradigm for LLM\nalignment.Our codes are open-sourced via https://github.com/hlxtsyj/AMFT.",
+  "hf_url": "https://huggingface.co/papers/2508.06944",
+  "arxiv_url": "https://arxiv.org/abs/2508.06944",
+  "published_at": "2025-08-09T11:40:54.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Supervised Fine-Tuning",
+    "Reinforcement Learning",
+    "implicit rewards",
+    "Adaptive Meta Fine-Tuning",
+    "meta-gradient adaptive weight controller",
+    "policy entropy",
+    "mathematical reasoning",
+    "abstract visual reasoning",
+    "vision-language navigation",
+    "out-of-distribution tasks"
+  ],
+  "authors": [
+    "Lixuan He",
+    "Jie Feng",
+    "Yong Li"
+  ]
+}

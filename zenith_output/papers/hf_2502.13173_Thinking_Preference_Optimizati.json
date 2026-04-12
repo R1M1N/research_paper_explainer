@@ -1,0 +1,31 @@
+{
+  "id": "2502.13173",
+  "title": "Thinking Preference Optimization",
+  "abstract": "Supervised Fine-Tuning (SFT) has been a go-to and effective method for\nenhancing long chain-of-thought (CoT) reasoning in relatively small LLMs by\nfine-tuning them with long CoT responses from larger LLMs. To continually\nimprove reasoning abilities, we can either collect new high-quality long CoT\nreasoning SFT data or repeatedly train on existing SFT datasets. However,\nacquiring new long CoT SFT data is costly and limited, while repeated training\noften results in a performance plateau or decline. To further boost the\nperformance with the SFT data, we propose Thinking Preference Optimization\n(ThinkPO), a simple yet effective post-SFT method that enhances long CoT\nreasoning without requiring new long CoT responses. Instead, ThinkPO utilizes\nreadily available or easily obtainable short CoT reasoning responses as\nrejected answers and long CoT responses as chosen answers for the same\nquestion. It then applies direct preference optimization to encourage the model\nto favor longer reasoning outputs. Experiments show that ThinkPO further\nimproves the reasoning performance of SFT-ed models, e.g. it increases math\nreasoning accuracy of SFT-ed models by 8.6% and output length by 25.9%.\nNotably, ThinkPO is capable of continually boosting the performance of the\npublicly distilled SFT model, e.g., increasing the official\nDeepSeek-R1-Distill-Qwen-7B's performance on MATH500 from 87.4% to 91.2%.",
+  "hf_url": "https://huggingface.co/papers/2502.13173",
+  "arxiv_url": "https://arxiv.org/abs/2502.13173",
+  "published_at": "2025-02-17T19:56:21.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/uservan/ThinkPO",
+  "org": null,
+  "tags": [
+    "Supervised Fine-Tuning (SFT)",
+    "long chain-of-thought (CoT)",
+    "reasoning",
+    "long CoT responses",
+    "short CoT reasoning",
+    "direct preference optimization",
+    "Thinking Preference Optimization (ThinkPO)",
+    "math reasoning",
+    "output length",
+    "DeepSeek-R1-Distill-Qwen-7B",
+    "MATH500"
+  ],
+  "authors": [
+    "Wang Yang",
+    "Hongye Jin",
+    "Jingfeng Yang",
+    "Vipin Chaudhary",
+    "Xiaotian Han"
+  ]
+}

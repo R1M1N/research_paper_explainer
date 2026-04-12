@@ -1,0 +1,34 @@
+{
+  "id": "2503.11412",
+  "title": "MTV-Inpaint: Multi-Task Long Video Inpainting",
+  "abstract": "Video inpainting involves modifying local regions within a video, ensuring\nspatial and temporal consistency. Most existing methods focus primarily on\nscene completion (i.e., filling missing regions) and lack the capability to\ninsert new objects into a scene in a controllable manner. Fortunately, recent\nadvancements in text-to-video (T2V) diffusion models pave the way for\ntext-guided video inpainting. However, directly adapting T2V models for\ninpainting remains limited in unifying completion and insertion tasks, lacks\ninput controllability, and struggles with long videos, thereby restricting\ntheir applicability and flexibility. To address these challenges, we propose\nMTV-Inpaint, a unified multi-task video inpainting framework capable of\nhandling both traditional scene completion and novel object insertion tasks. To\nunify these distinct tasks, we design a dual-branch spatial attention mechanism\nin the T2V diffusion U-Net, enabling seamless integration of scene completion\nand object insertion within a single framework. In addition to textual\nguidance, MTV-Inpaint supports multimodal control by integrating various image\ninpainting models through our proposed image-to-video (I2V) inpainting mode.\nAdditionally, we propose a two-stage pipeline that combines keyframe inpainting\nwith in-between frame propagation, enabling MTV-Inpaint to effectively handle\nlong videos with hundreds of frames. Extensive experiments demonstrate that\nMTV-Inpaint achieves state-of-the-art performance in both scene completion and\nobject insertion tasks. Furthermore, it demonstrates versatility in derived\napplications such as multi-modal inpainting, object editing, removal, image\nobject brush, and the ability to handle long videos. Project page:\nhttps://mtv-inpaint.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2503.11412",
+  "arxiv_url": "https://arxiv.org/abs/2503.11412",
+  "published_at": "2025-03-14T13:54:10.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/ysy31415/MTV-Inpaint",
+  "org": null,
+  "tags": [
+    "text-to-video (T2V) diffusion models",
+    "dual-branch spatial attention mechanism",
+    "T2V diffusion U-Net",
+    "image-to-video (I2V) inpainting mode",
+    "keyframe inpainting",
+    "in-between frame propagation",
+    "scene completion",
+    "object insertion",
+    "multimodal inpainting",
+    "object editing",
+    "object removal",
+    "image object brush"
+  ],
+  "authors": [
+    "Shiyuan Yang",
+    "Zheng Gu",
+    "Liang Hou",
+    "Xin Tao",
+    "Pengfei Wan",
+    "Xiaodong Chen",
+    "Jing Liao"
+  ]
+}

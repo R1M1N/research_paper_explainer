@@ -1,0 +1,30 @@
+{
+  "id": "2503.17735",
+  "title": "RDTF: Resource-efficient Dual-mask Training Framework for Multi-frame\n  Animated Sticker Generation",
+  "abstract": "Recently, great progress has been made in video generation technology,\nattracting the widespread attention of scholars. To apply this technology to\ndownstream applications under resource-constrained conditions, researchers\nusually fine-tune the pre-trained models based on parameter-efficient tuning\nmethods such as Adapter or Lora. Although these methods can transfer the\nknowledge from the source domain to the target domain, fewer training\nparameters lead to poor fitting ability, and the knowledge from the source\ndomain may lead to the inference process deviating from the target domain. In\nthis paper, we argue that under constrained resources, training a smaller video\ngeneration model from scratch using only million-level samples can outperform\nparameter-efficient tuning on larger models in downstream applications: the\ncore lies in the effective utilization of data and curriculum strategy. Take\nanimated sticker generation (ASG) as a case study, we first construct a\ndiscrete frame generation network for stickers with low frame rates, ensuring\nthat its parameters meet the requirements of model training under constrained\nresources. In order to provide data support for models trained from scratch, we\ncome up with a dual-mask based data utilization strategy, which manages to\nimprove the availability and expand the diversity of limited data. To\nfacilitate convergence under dual-mask situation, we propose a\ndifficulty-adaptive curriculum learning method, which decomposes the sample\nentropy into static and adaptive components so as to obtain samples from easy\nto difficult. The experiment demonstrates that our resource-efficient dual-mask\ntraining framework is quantitatively and qualitatively superior to\nefficient-parameter tuning methods such as I2V-Adapter and SimDA, verifying the\nfeasibility of our method on downstream tasks under constrained resources. Code\nwill be available.",
+  "hf_url": "https://huggingface.co/papers/2503.17735",
+  "arxiv_url": "https://arxiv.org/abs/2503.17735",
+  "published_at": "2025-03-22T11:28:25.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Adapter",
+    "Lora",
+    "parameter-efficient tuning",
+    "discrete frame generation",
+    "dual-mask",
+    "curriculum learning",
+    "sample entropy"
+  ],
+  "authors": [
+    "Zhiqiang Yuan",
+    "Ting Zhang",
+    "Ying Deng",
+    "Jiapei Zhang",
+    "Yeshuang Zhu",
+    "Zexi Jia",
+    "Jie Zhou",
+    "Jinchao Zhang"
+  ]
+}

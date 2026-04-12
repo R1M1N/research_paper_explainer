@@ -1,0 +1,38 @@
+{
+  "id": "2502.20172",
+  "title": "Multimodal Representation Alignment for Image Generation: Text-Image\n  Interleaved Control Is Easier Than You Think",
+  "abstract": "The field of advanced text-to-image generation is witnessing the emergence of\nunified frameworks that integrate powerful text encoders, such as CLIP and T5,\nwith Diffusion Transformer backbones. Although there have been efforts to\ncontrol output images with additional conditions, like canny and depth map, a\ncomprehensive framework for arbitrary text-image interleaved control is still\nlacking. This gap is especially evident when attempting to merge concepts or\nvisual elements from multiple images in the generation process. To mitigate the\ngap, we conducted preliminary experiments showing that large multimodal models\n(LMMs) offer an effective shared representation space, where image and text can\nbe well-aligned to serve as a condition for external diffusion models. Based on\nthis discovery, we propose Dream Engine, an efficient and unified framework\ndesigned for arbitrary text-image interleaved control in image generation\nmodels. Building on powerful text-to-image models like SD3.5, we replace the\noriginal text-only encoders by incorporating versatile multimodal information\nencoders such as QwenVL. Our approach utilizes a two-stage training paradigm,\nconsisting of joint text-image alignment and multimodal interleaved instruction\ntuning. Our experiments demonstrate that this training method is effective,\nachieving a 0.69 overall score on the GenEval benchmark, and matching the\nperformance of state-of-the-art text-to-image models like SD3.5 and FLUX.",
+  "hf_url": "https://huggingface.co/papers/2502.20172",
+  "arxiv_url": "https://arxiv.org/abs/2502.20172",
+  "published_at": "2025-02-27T15:08:39.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/chenllliang/dreamengine",
+  "org": null,
+  "tags": [
+    "CLIP",
+    "T5",
+    "Diffusion Transformer",
+    "canny",
+    "depth map",
+    "large multimodal models",
+    "LMMs",
+    "Dream Engine",
+    "text-only encoders",
+    "QwenVL",
+    "joint text-image alignment",
+    "multimodal interleaved instruction tuning",
+    "GenEval benchmark",
+    "SD3.5",
+    "FLUX"
+  ],
+  "authors": [
+    "Liang Chen",
+    "Shuai Bai",
+    "Wenhao Chai",
+    "Weichu Xie",
+    "Haozhe Zhao",
+    "Leon Vinci",
+    "Junyang Lin",
+    "Baobao Chang"
+  ]
+}

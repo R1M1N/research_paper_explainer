@@ -1,0 +1,34 @@
+{
+  "id": "2505.19457",
+  "title": "BizFinBench: A Business-Driven Real-World Financial Benchmark for\n  Evaluating LLMs",
+  "abstract": "Large language models excel in general tasks, yet assessing their reliability\nin logic-heavy, precision-critical domains like finance, law, and healthcare\nremains challenging. To address this, we introduce BizFinBench, the first\nbenchmark specifically designed to evaluate LLMs in real-world financial\napplications. BizFinBench consists of 6,781 well-annotated queries in Chinese,\nspanning five dimensions: numerical calculation, reasoning, information\nextraction, prediction recognition, and knowledge-based question answering,\ngrouped into nine fine-grained categories. The benchmark includes both\nobjective and subjective metrics. We also introduce IteraJudge, a novel LLM\nevaluation method that reduces bias when LLMs serve as evaluators in objective\nmetrics. We benchmark 25 models, including both proprietary and open-source\nsystems. Extensive experiments show that no model dominates across all tasks.\nOur evaluation reveals distinct capability patterns: (1) In Numerical\nCalculation, Claude-3.5-Sonnet (63.18) and DeepSeek-R1 (64.04) lead, while\nsmaller models like Qwen2.5-VL-3B (15.92) lag significantly; (2) In Reasoning,\nproprietary models dominate (ChatGPT-o3: 83.58, Gemini-2.0-Flash: 81.15), with\nopen-source models trailing by up to 19.49 points; (3) In Information\nExtraction, the performance spread is the largest, with DeepSeek-R1 scoring\n71.46, while Qwen3-1.7B scores 11.23; (4) In Prediction Recognition,\nperformance variance is minimal, with top models scoring between 39.16 and\n50.00. We find that while current LLMs handle routine finance queries\ncompetently, they struggle with complex scenarios requiring cross-concept\nreasoning. BizFinBench offers a rigorous, business-aligned benchmark for future\nresearch. The code and dataset are available at\nhttps://github.com/HiThink-Research/BizFinBench.",
+  "hf_url": "https://huggingface.co/papers/2505.19457",
+  "arxiv_url": "https://arxiv.org/abs/2505.19457",
+  "published_at": "2025-05-26T03:23:02.000Z",
+  "upvotes": 64,
+  "github_url": "https://github.com/HiThink-Research/BizFinBench",
+  "org": null,
+  "tags": [
+    "large language models",
+    "BizFinBench",
+    "numerical calculation",
+    "reasoning",
+    "information extraction",
+    "prediction recognition",
+    "knowledge-based question answering",
+    "IteraJudge",
+    "Claude-3.5-Sonnet",
+    "DeepSeek-R1",
+    "Qwen2.5-VL-3B",
+    "ChatGPT-o3",
+    "Gemini-2.0-Flash",
+    "Qwen3-1.7B"
+  ],
+  "authors": [
+    "Guilong Lu",
+    "Xuntao Guo",
+    "Rongjunchen Zhang",
+    "Wenqiao Zhu",
+    "Ji Liu"
+  ]
+}

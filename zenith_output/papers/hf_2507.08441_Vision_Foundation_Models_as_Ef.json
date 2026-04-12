@@ -1,0 +1,32 @@
+{
+  "id": "2507.08441",
+  "title": "Vision Foundation Models as Effective Visual Tokenizers for\n  Autoregressive Image Generation",
+  "abstract": "Leveraging the powerful representations of pre-trained vision foundation\nmodels -- traditionally used for visual comprehension -- we explore a novel\ndirection: building an image tokenizer directly atop such models, a largely\nunderexplored area. Specifically, we employ a frozen vision foundation model as\nthe encoder of our tokenizer. To enhance its effectiveness, we introduce two\nkey components: (1) a region-adaptive quantization framework that reduces\nredundancy in the pre-trained features on regular 2D grids, and (2) a semantic\nreconstruction objective that aligns the tokenizer's outputs with the\nfoundation model's representations to preserve semantic fidelity. Based on\nthese designs, our proposed image tokenizer, VFMTok, achieves substantial\nimprovements in image reconstruction and generation quality, while also\nenhancing token efficiency. It further boosts autoregressive (AR) generation --\nachieving a gFID of 2.07 on ImageNet benchmarks, while accelerating model\nconvergence by three times, and enabling high-fidelity class-conditional\nsynthesis without the need for classifier-free guidance (CFG). The code will be\nreleased publicly to benefit the community.",
+  "hf_url": "https://huggingface.co/papers/2507.08441",
+  "arxiv_url": "https://arxiv.org/abs/2507.08441",
+  "published_at": "2025-07-11T09:32:45.000Z",
+  "upvotes": 62,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "vision foundation models",
+    "image tokenizer",
+    "region-adaptive quantization",
+    "semantic reconstruction objective",
+    "VFMTok",
+    "gFID",
+    "autoregressive generation",
+    "class-conditional synthesis",
+    "classifier-free guidance"
+  ],
+  "authors": [
+    "Anlin Zheng",
+    "Xin Wen",
+    "Xuanyang Zhang",
+    "Chuofan Ma",
+    "Tiancai Wang",
+    "Gang Yu",
+    "Xiangyu Zhang",
+    "Xiaojuan Qi"
+  ]
+}

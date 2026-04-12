@@ -1,0 +1,26 @@
+{
+  "id": "2601.09499",
+  "title": "V-DPM: 4D Video Reconstruction with Dynamic Point Maps",
+  "abstract": "Powerful 3D representations such as DUSt3R invariant point maps, which encode 3D shape and camera parameters, have significantly advanced feed forward 3D reconstruction. While point maps assume static scenes, Dynamic Point Maps (DPMs) extend this concept to dynamic 3D content by additionally representing scene motion. However, existing DPMs are limited to image pairs and, like DUSt3R, require post processing via optimization when more than two views are involved. We argue that DPMs are more useful when applied to videos and introduce V-DPM to demonstrate this. First, we show how to formulate DPMs for video input in a way that maximizes representational power, facilitates neural prediction, and enables reuse of pretrained models. Second, we implement these ideas on top of VGGT, a recent and powerful 3D reconstructor. Although VGGT was trained on static scenes, we show that a modest amount of synthetic data is sufficient to adapt it into an effective V-DPM predictor. Our approach achieves state of the art performance in 3D and 4D reconstruction for dynamic scenes. In particular, unlike recent dynamic extensions of VGGT such as P3, DPMs recover not only dynamic depth but also the full 3D motion of every point in the scene.",
+  "hf_url": "https://huggingface.co/papers/2601.09499",
+  "arxiv_url": "https://arxiv.org/abs/2601.09499",
+  "published_at": "2026-01-14T14:03:42.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/eldar/vdpm",
+  "org": null,
+  "tags": [
+    "Dynamic Point Maps",
+    "3D reconstruction",
+    "video input",
+    "VGGT",
+    "synthetic data",
+    "4D reconstruction",
+    "3D motion recovery"
+  ],
+  "authors": [
+    "Edgar Sucar",
+    "Eldar Insafutdinov",
+    "Zihang Lai",
+    "Andrea Vedaldi"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2509.11526",
+  "title": "Multiple Instance Learning Framework with Masked Hard Instance Mining\n  for Gigapixel Histopathology Image Analysis",
+  "abstract": "Digitizing pathological images into gigapixel Whole Slide Images (WSIs) has\nopened new avenues for Computational Pathology (CPath). As positive tissue\ncomprises only a small fraction of gigapixel WSIs, existing Multiple Instance\nLearning (MIL) methods typically focus on identifying salient instances via\nattention mechanisms. However, this leads to a bias towards easy-to-classify\ninstances while neglecting challenging ones. Recent studies have shown that\nhard examples are crucial for accurately modeling discriminative boundaries.\nApplying such an idea at the instance level, we elaborate a novel MIL framework\nwith masked hard instance mining (MHIM-MIL), which utilizes a Siamese structure\nwith a consistency constraint to explore the hard instances. Using a\nclass-aware instance probability, MHIM-MIL employs a momentum teacher to mask\nsalient instances and implicitly mine hard instances for training the student\nmodel. To obtain diverse, non-redundant hard instances, we adopt large-scale\nrandom masking while utilizing a global recycle network to mitigate the risk of\nlosing key features. Furthermore, the student updates the teacher using an\nexponential moving average, which identifies new hard instances for subsequent\ntraining iterations and stabilizes optimization. Experimental results on cancer\ndiagnosis, subtyping, survival analysis tasks, and 12 benchmarks demonstrate\nthat MHIM-MIL outperforms the latest methods in both performance and\nefficiency. The code is available at: https://github.com/DearCaat/MHIM-MIL.",
+  "hf_url": "https://huggingface.co/papers/2509.11526",
+  "arxiv_url": "https://arxiv.org/abs/2509.11526",
+  "published_at": "2025-09-15T02:31:33.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/DearCaat/MHIM-MIL",
+  "org": null,
+  "tags": [
+    "Multiple Instance Learning",
+    "MIL",
+    "masked hard instance mining",
+    "MHIM-MIL",
+    "Siamese structure",
+    "consistency constraint",
+    "class-aware instance probability",
+    "momentum teacher",
+    "large-scale random masking",
+    "global recycle network",
+    "exponential moving average"
+  ],
+  "authors": [
+    "Wenhao Tang",
+    "Sheng Huang",
+    "Heng Fang",
+    "Fengtao Zhou",
+    "Bo Liu",
+    "Qingshan Liu"
+  ]
+}

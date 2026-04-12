@@ -1,0 +1,36 @@
+{
+  "id": "2507.07999",
+  "title": "Traceable Evidence Enhanced Visual Grounded Reasoning: Evaluation and\n  Methodology",
+  "abstract": "Models like OpenAI-o3 pioneer visual grounded reasoning by dynamically\nreferencing visual regions, just like human \"thinking with images\". However, no\nbenchmark exists to evaluate these capabilities holistically. To bridge this\ngap, we propose TreeBench (Traceable Evidence Evaluation Benchmark), a\ndiagnostic benchmark built on three principles: (1) focused visual perception\nof subtle targets in complex scenes, (2) traceable evidence via bounding box\nevaluation, and (3) second-order reasoning to test object interactions and\nspatial hierarchies beyond simple object localization. Prioritizing images with\ndense objects, we initially sample 1K high-quality images from SA-1B, and\nincorporate eight LMM experts to manually annotate questions, candidate\noptions, and answers for each image. After three stages of quality control,\nTreeBench consists of 405 challenging visual question-answering pairs, even the\nmost advanced models struggle with this benchmark, where none of them reach 60%\naccuracy, e.g., OpenAI-o3 scores only 54.87. Furthermore, we introduce TreeVGR\n(Traceable Evidence Enhanced Visual Grounded Reasoning), a training paradigm to\nsupervise localization and reasoning jointly with reinforcement learning,\nenabling accurate localizations and explainable reasoning pathways. Initialized\nfrom Qwen2.5-VL-7B, it improves V* Bench (+16.8), MME-RealWorld (+12.6), and\nTreeBench (+13.4), proving traceability is key to advancing vision-grounded\nreasoning. The code is available at https://github.com/Haochen-Wang409/TreeVGR.",
+  "hf_url": "https://huggingface.co/papers/2507.07999",
+  "arxiv_url": "https://arxiv.org/abs/2507.07999",
+  "published_at": "2025-07-10T17:59:58.000Z",
+  "upvotes": 50,
+  "github_url": "https://github.com/Haochen-Wang409/TreeVGR",
+  "org": "ByteDance",
+  "tags": [
+    "visual grounded reasoning",
+    "TreeBench",
+    "bounding box evaluation",
+    "second-order reasoning",
+    "TreeVGR",
+    "reinforcement learning",
+    "Qwen2.5-VL-7B",
+    "V* Bench",
+    "MME-RealWorld"
+  ],
+  "authors": [
+    "Haochen Wang",
+    "Xiangtai Li",
+    "Zilong Huang",
+    "Anran Wang",
+    "Jiacong Wang",
+    "Tao Zhang",
+    "Jiani Zheng",
+    "Sule Bai",
+    "Zijian Kang",
+    "Jiashi Feng",
+    "Zhuochen Wang",
+    "Zhaoxiang Zhang"
+  ]
+}

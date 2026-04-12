@@ -1,0 +1,31 @@
+{
+  "id": "2510.08008",
+  "title": "Recycling Pretrained Checkpoints: Orthogonal Growth of\n  Mixture-of-Experts for Efficient Large Language Model Pre-Training",
+  "abstract": "The rapidly increasing computational cost of pretraining Large Language\nModels necessitates more efficient approaches. Numerous computational costs\nhave been invested in existing well-trained checkpoints, but many of them\nremain underutilized due to engineering constraints or limited model capacity.\nTo efficiently reuse this \"sunk\" cost, we propose to recycle pretrained\ncheckpoints by expanding their parameter counts and continuing training. We\npropose orthogonal growth method well-suited for converged Mixture-of-Experts\nmodel: interpositional layer copying for depth growth and expert duplication\nwith injected noise for width growth. To determine the optimal timing for such\ngrowth across checkpoints sequences, we perform comprehensive scaling\nexperiments revealing that the final accuracy has a strong positive correlation\nwith the amount of sunk cost, indicating that greater prior investment leads to\nbetter performance. We scale our approach to models with 70B parameters and\nover 1T training tokens, achieving 10.66% accuracy gain over training from\nscratch under the same additional compute budget. Our checkpoint recycling\napproach establishes a foundation for economically efficient large language\nmodel pretraining.",
+  "hf_url": "https://huggingface.co/papers/2510.08008",
+  "arxiv_url": "https://arxiv.org/abs/2510.08008",
+  "published_at": "2025-10-09T09:45:45.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "pretrained checkpoints",
+    "orthogonal growth method",
+    "interpositional layer copying",
+    "expert duplication",
+    "injected noise",
+    "scaling experiments",
+    "Mixture-of-Experts model"
+  ],
+  "authors": [
+    "Ruizhe Wang",
+    "Yucheng Ding",
+    "Xiao Liu",
+    "Yaoxiang Wang",
+    "Peng Cheng",
+    "Baining Guo",
+    "Zhengjun Zha",
+    "Yeyun Gong"
+  ]
+}

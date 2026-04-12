@@ -1,0 +1,35 @@
+{
+  "id": "2502.16894",
+  "title": "Make LoRA Great Again: Boosting LoRA with Adaptive Singular Values and\n  Mixture-of-Experts Optimization Alignment",
+  "abstract": "While Low-Rank Adaptation (LoRA) enables parameter-efficient fine-tuning for\nLarge Language Models (LLMs), its performance often falls short of Full\nFine-Tuning (Full FT). Current methods optimize LoRA by initializing with\nstatic singular value decomposition (SVD) subsets, leading to suboptimal\nleveraging of pre-trained knowledge. Another path for improving LoRA is\nincorporating a Mixture-of-Experts (MoE) architecture. However, weight\nmisalignment and complex gradient dynamics make it challenging to adopt SVD\nprior to the LoRA MoE architecture. To mitigate these issues, we propose\nGreat LoRA Mixture-of-Expert\n(GOAT), a framework that (1) adaptively integrates relevant priors using an\nSVD-structured MoE, and (2) aligns optimization with full fine-tuned MoE by\nderiving a theoretical scaling factor. We demonstrate that proper scaling,\nwithout modifying the architecture or training algorithms, boosts LoRA MoE's\nefficiency and performance. Experiments across 25 datasets, including natural\nlanguage understanding, commonsense reasoning, image classification, and\nnatural language generation, demonstrate GOAT's state-of-the-art performance,\nclosing the gap with Full FT.",
+  "hf_url": "https://huggingface.co/papers/2502.16894",
+  "arxiv_url": "https://arxiv.org/abs/2502.16894",
+  "published_at": "2025-02-24T06:48:13.000Z",
+  "upvotes": 32,
+  "github_url": "https://github.com/Facico/GOAT-PEFT",
+  "org": null,
+  "tags": [
+    "Low-Rank Adaptation",
+    "LoRA",
+    "Parameter-efficient fine-tuning",
+    "Large Language Models",
+    "Full Fine-Tuning",
+    "Singular value decomposition",
+    "SVD",
+    "Mixture-of-Experts",
+    "MoE",
+    "Weight misalignment",
+    "Gradient dynamics",
+    "SVD-structured MoE",
+    "Theoretical scaling factor"
+  ],
+  "authors": [
+    "Chenghao Fan",
+    "Zhenyi Lu",
+    "Sichen Liu",
+    "Xiaoye Qu",
+    "Wei Wei",
+    "Chengfeng Gu",
+    "Yu Cheng"
+  ]
+}

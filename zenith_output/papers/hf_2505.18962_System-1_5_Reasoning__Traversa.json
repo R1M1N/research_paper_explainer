@@ -1,0 +1,34 @@
+{
+  "id": "2505.18962",
+  "title": "System-1.5 Reasoning: Traversal in Language and Latent Spaces with\n  Dynamic Shortcuts",
+  "abstract": "Chain-of-thought (CoT) reasoning enables large language models (LLMs) to move\nbeyond fast System-1 responses and engage in deliberative System-2 reasoning.\nHowever, this comes at the cost of significant inefficiency due to verbose\nintermediate output. Recent latent-space reasoning methods improve efficiency\nby operating on hidden states without decoding into language, yet they treat\nall steps uniformly, failing to distinguish critical deductions from auxiliary\nsteps and resulting in suboptimal use of computational resources. In this\npaper, we propose System-1.5 Reasoning, an adaptive reasoning framework that\ndynamically allocates computation across reasoning steps through shortcut paths\nin latent space. Specifically, System-1.5 Reasoning introduces two types of\ndynamic shortcuts. The model depth shortcut (DS) adaptively reasons along the\nvertical depth by early exiting non-critical tokens through lightweight adapter\nbranches, while allowing critical tokens to continue through deeper Transformer\nlayers. The step shortcut (SS) reuses hidden states across the decoding steps\nto skip trivial steps and reason horizontally in latent space. Training\nSystem-1.5 Reasoning involves a two-stage self-distillation process: first\ndistilling natural language CoT into latent-space continuous thought, and then\ndistilling full-path System-2 latent reasoning into adaptive shortcut paths\n(System-1.5 Reasoning). Experiments on reasoning tasks demonstrate the superior\nperformance of our method. For example, on GSM8K, System-1.5 Reasoning achieves\nreasoning performance comparable to traditional CoT fine-tuning methods while\naccelerating inference by over 20x and reducing token generation by 92.31% on\naverage.",
+  "hf_url": "https://huggingface.co/papers/2505.18962",
+  "arxiv_url": "https://arxiv.org/abs/2505.18962",
+  "published_at": "2025-05-25T03:35:49.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Chain-of-thought (CoT) reasoning",
+    "System-1 reasoning",
+    "System-2 reasoning",
+    "latent-space reasoning",
+    "hidden states",
+    "adaptive reasoning framework",
+    "model depth shortcut (DS)",
+    "step shortcut (SS)",
+    "lightweight adapter branches",
+    "Transformer layers",
+    "self-distillation process",
+    "continuous thought",
+    "adaptive shortcut paths",
+    "GSM8K",
+    "CoT fine-tuning methods"
+  ],
+  "authors": [
+    "Xiaoqiang Wang",
+    "Suyuchen Wang",
+    "Yun Zhu",
+    "Bang Liu"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2602.22495",
+  "title": "Reinforcement-aware Knowledge Distillation for LLM Reasoning",
+  "abstract": "Reinforcement learning (RL) post-training has recently driven major gains in long chain-of-thought reasoning large language models (LLMs), but the high inference cost of such models motivates distillation into smaller students. Most existing knowledge distillation (KD) methods are designed for supervised fine-tuning (SFT), relying on fixed teacher traces or teacher-student Kullback-Leibler (KL) divergence-based regularization. When combined with RL, these approaches often suffer from distribution mismatch and objective interference: teacher supervision may not align with the student's evolving rollout distribution, and the KL regularizer can compete with reward maximization and require careful loss balancing. To address these issues, we propose RL-aware distillation (RLAD), which performs selective imitation during RL -- guiding the student toward the teacher only when it improves the current policy update. Our core component, Trust Region Ratio Distillation (TRRD), replaces the teacher-student KL regularizer with a PPO/GRPO-style likelihood-ratio objective anchored to a teacher--old-policy mixture, yielding advantage-aware, trust-region-bounded distillation on student rollouts and naturally balancing exploration, exploitation, and imitation. Across diverse logic reasoning and math benchmarks, RLAD consistently outperforms offline distillation, standard GRPO, and KL-based on-policy teacher-student knowledge distillation.",
+  "hf_url": "https://huggingface.co/papers/2602.22495",
+  "arxiv_url": "https://arxiv.org/abs/2602.22495",
+  "published_at": "2026-02-26T00:20:39.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": "amazonwebservices",
+  "tags": [
+    "reinforcement learning",
+    "knowledge distillation",
+    "teacher-student learning",
+    "PPO",
+    "GRPO",
+    "trust region ratio distillation",
+    "likelihood-ratio objective",
+    "advantage-aware distillation",
+    "policy update",
+    "rollout distribution"
+  ],
+  "authors": [
+    "Zhaoyang Zhang",
+    "Shuli Jiang",
+    "Yantao Shen",
+    "Yuting Zhang",
+    "Dhananjay Ram",
+    "Shuo Yang",
+    "Zhuowen Tu",
+    "Wei Xia",
+    "Stefano Soatto"
+  ]
+}

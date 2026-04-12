@@ -1,0 +1,29 @@
+{
+  "id": "2602.18846",
+  "title": "DUET-VLM: Dual stage Unified Efficient Token reduction for VLM Training and Inference",
+  "abstract": "Vision-language models (VLMs) have achieved remarkable multimodal understanding and reasoning capabilities, yet remain computationally expensive due to dense visual tokenization. Existing efficiency approaches either merge redundant visual tokens or drop them progressively in language backbone, often trading accuracy for speed. In this work, we propose DUET-VLM, a versatile plug-and-play dual compression framework that consists of (a) vision-only redundancy aware compression of vision encoder's output into information-preserving tokens, followed by (b) layer-wise, salient text-guided dropping of visual tokens within the language backbone to progressively prune less informative tokens. This coordinated token management enables aggressive compression while retaining critical semantics. On LLaVA-1.5-7B, our approach maintains over 99% of baseline accuracy with 67% fewer tokens, and still retains >97% even at 89% reduction. With this dual-stage compression during training, it achieves 99.7% accuracy at 67% and 97.6% at 89%, surpassing prior SoTA visual token reduction methods across multiple benchmarks. When integrated into Video-LLaVA-7B, it even surpasses the baseline -- achieving >100% accuracy with a substantial 53.1% token reduction and retaining 97.6% accuracy under an extreme 93.4% setting. These results highlight end-to-end training with DUET-VLM, enabling robust adaptation to reduced visual (image/video) input without sacrificing accuracy, producing compact yet semantically rich representations within the same computational budget. Our code is available at https://github.com/AMD-AGI/DUET-VLM.",
+  "hf_url": "https://huggingface.co/papers/2602.18846",
+  "arxiv_url": "https://arxiv.org/abs/2602.18846",
+  "published_at": "2026-02-21T14:22:49.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/AMD-AGI/DUET-VLM",
+  "org": "amd",
+  "tags": [
+    "vision-language models",
+    "visual tokenization",
+    "vision encoder",
+    "language backbone",
+    "token compression",
+    "visual token dropping",
+    "end-to-end training",
+    "multimodal understanding",
+    "computational efficiency"
+  ],
+  "authors": [
+    "Aditya Kumar Singh",
+    "Hitesh Kandala",
+    "Pratik Prabhanjan Brahma",
+    "Zicheng Liu",
+    "Emad Barsoum"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2505.22653",
+  "title": "The Climb Carves Wisdom Deeper Than the Summit: On the Noisy Rewards in\n  Learning to Reason",
+  "abstract": "Recent studies on post-training large language models (LLMs) for reasoning\nthrough reinforcement learning (RL) typically focus on tasks that can be\naccurately verified and rewarded, such as solving math problems. In contrast,\nour research investigates the impact of reward noise, a more practical\nconsideration for real-world scenarios involving the post-training of LLMs\nusing reward models. We found that LLMs demonstrate strong robustness to\nsubstantial reward noise. For example, manually flipping 40% of the reward\nfunction's outputs in math tasks still allows a Qwen-2.5-7B model to achieve\nrapid convergence, improving its performance on math tasks from 5% to 72%,\ncompared to the 75% accuracy achieved by a model trained with noiseless\nrewards. Surprisingly, by only rewarding the appearance of key reasoning\nphrases (namely reasoning pattern reward, RPR), such as ``first, I need\nto''-without verifying the correctness of answers, the model achieved peak\ndownstream performance (over 70% accuracy for Qwen-2.5-7B) comparable to models\ntrained with strict correctness verification and accurate rewards. Recognizing\nthe importance of the reasoning process over the final results, we combined RPR\nwith noisy reward models. RPR helped calibrate the noisy reward models,\nmitigating potential false negatives and enhancing the LLM's performance on\nopen-ended tasks. These findings suggest the importance of improving models'\nfoundational abilities during the pre-training phase while providing insights\nfor advancing post-training techniques. Our code and scripts are available at\nhttps://github.com/trestad/Noisy-Rewards-in-Learning-to-Reason.",
+  "hf_url": "https://huggingface.co/papers/2505.22653",
+  "arxiv_url": "https://arxiv.org/abs/2505.22653",
+  "published_at": "2025-05-28T17:59:03.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/trestad/Noisy-Rewards-in-Learning-to-Reason",
+  "org": null,
+  "tags": [
+    "large language models (LLMs)",
+    "post-training",
+    "reinforcement learning (RL)",
+    "reward noise",
+    "reward models",
+    "rapid convergence",
+    "reasoning pattern reward (RPR)",
+    "false negatives",
+    "open-ended tasks"
+  ],
+  "authors": [
+    "Ang Lv",
+    "Ruobing Xie",
+    "Xingwu Sun",
+    "Zhanhui Kang",
+    "Rui Yan"
+  ]
+}

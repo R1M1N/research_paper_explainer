@@ -1,0 +1,36 @@
+{
+  "id": "2510.02919",
+  "title": "Self-Reflective Generation at Test Time",
+  "abstract": "Large language models (LLMs) increasingly solve complex reasoning tasks via\nlong chain-of-thought, but their forward-only autoregressive generation process\nis fragile; early token errors can cascade, which creates a clear need for\nself-reflection mechanisms. However, existing self-reflection either performs\nrevisions over full drafts or learns self-correction via expensive training,\nboth fundamentally reactive and inefficient. To address this, we propose\nSelf-Reflective Generation at Test Time (SRGen), a lightweight test-time\nframework that reflects before generating at uncertain points. During token\ngeneration, SRGen utilizes dynamic entropy thresholding to identify\nhigh-uncertainty tokens. For each identified token, it trains a specific\ncorrective vector, which fully exploits the already generated context for a\nself-reflective generation to correct the token probability distribution. By\nretrospectively analyzing the partial output, this self-reflection enables more\ntrustworthy decisions, thereby significantly reducing the probability of errors\nat highly uncertain points. Evaluated on challenging mathematical reasoning\nbenchmarks and a diverse set of LLMs, SRGen can consistently strengthen model\nreasoning: improvements in single-pass quality also translate into stronger\nself-consistency voting. Especially, on AIME2024 with\nDeepSeek-R1-Distill-Qwen-7B, SRGen yields absolute improvements of +12.0% on\nPass@1 and +13.3% on Cons@5. Moreover, our findings position SRGen as a\nplug-and-play method that integrates reflection into the generation process for\nreliable LLM reasoning, achieving consistent gains with bounded overhead and\nbroad composability with other training-time (e.g., RLHF) and test-time (e.g.,\nSLOT) techniques.",
+  "hf_url": "https://huggingface.co/papers/2510.02919",
+  "arxiv_url": "https://arxiv.org/abs/2510.02919",
+  "published_at": "2025-10-03T11:46:04.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/2020-qqtcg/SRGen",
+  "org": null,
+  "tags": [
+    "Self-Reflective Generation",
+    "SRGen",
+    "dynamic entropy thresholding",
+    "corrective vector",
+    "self-reflective generation",
+    "token probability distribution",
+    "self-consistency voting",
+    "AIME2024",
+    "DeepSeek-R1-Distill-Qwen-7B",
+    "Pass@1",
+    "Cons@5",
+    "RLHF",
+    "SLOT"
+  ],
+  "authors": [
+    "Jian Mu",
+    "Qixin Zhang",
+    "Zhiyong Wang",
+    "Menglin Yang",
+    "Shuang Qiu",
+    "Chengwei Qin",
+    "Zhongxiang Dai",
+    "Yao Shu"
+  ]
+}

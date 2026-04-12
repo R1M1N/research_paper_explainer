@@ -1,0 +1,28 @@
+{
+  "id": "2510.07841",
+  "title": "Self-Improving LLM Agents at Test-Time",
+  "abstract": "One paradigm of language model (LM) fine-tuning relies on creating large\ntraining datasets, under the assumption that high quantity and diversity will\nenable models to generalize to novel tasks after post-training. In practice,\ngathering large sets of data is inefficient, and training on them is\nprohibitively expensive; worse, there is no guarantee that the resulting model\nwill handle complex scenarios or generalize better. Moreover, existing\ntechniques rarely assess whether a training sample provides novel information\nor is redundant with the knowledge already acquired by the model, resulting in\nunnecessary costs. In this work, we explore a new test-time self-improvement\nmethod to create more effective and generalizable agentic LMs on-the-fly. The\nproposed algorithm can be summarized in three steps: (i) first it identifies\nthe samples that model struggles with (self-awareness), (ii) then generates\nsimilar examples from detected uncertain samples (self-data augmentation), and\n(iii) uses these newly generated samples at test-time fine-tuning\n(self-improvement). We study two variants of this approach: Test-Time\nSelf-Improvement (TT-SI), where the same model generates additional training\nexamples from its own uncertain cases and then learns from them, and contrast\nthis approach with Test-Time Distillation (TT-D), where a stronger model\ngenerates similar examples for uncertain cases, enabling student to adapt using\ndistilled supervision. Empirical evaluations across different agent benchmarks\ndemonstrate that TT-SI improves the performance with +5.48% absolute accuracy\ngain on average across all benchmarks and surpasses other standard learning\nmethods, yet using 68x less training samples. Our findings highlight the\npromise of TT-SI, demonstrating the potential of self-improvement algorithms at\ntest-time as a new paradigm for building more capable agents toward\nself-evolution.",
+  "hf_url": "https://huggingface.co/papers/2510.07841",
+  "arxiv_url": "https://arxiv.org/abs/2510.07841",
+  "published_at": "2025-10-09T06:37:35.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "language model fine-tuning",
+    "self-awareness",
+    "self-data augmentation",
+    "test-time fine-tuning",
+    "Test-Time Self-Improvement (TT-SI)",
+    "Test-Time Distillation (TT-D)",
+    "self-improvement algorithms",
+    "self-evolution"
+  ],
+  "authors": [
+    "Emre Can Acikgoz",
+    "Cheng Qian",
+    "Heng Ji",
+    "Dilek Hakkani-T\u00fcr",
+    "Gokhan Tur"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2502.02671",
+  "title": "On Teacher Hacking in Language Model Distillation",
+  "abstract": "Post-training of language models (LMs) increasingly relies on the following\ntwo stages: (i) knowledge distillation, where the LM is trained to imitate a\nlarger teacher LM, and (ii) reinforcement learning from human feedback (RLHF),\nwhere the LM is aligned by optimizing a reward model. In the second RLHF stage,\na well-known challenge is reward hacking, where the LM over-optimizes the\nreward model. Such phenomenon is in line with Goodhart's law and can lead to\ndegraded performance on the true objective. In this paper, we investigate\nwhether a similar phenomenon, that we call teacher hacking, can occur during\nknowledge distillation. This could arise because the teacher LM is itself an\nimperfect approximation of the true distribution. To study this, we propose a\ncontrolled experimental setup involving: (i) an oracle LM representing the\nground-truth distribution, (ii) a teacher LM distilled from the oracle, and\n(iii) a student LM distilled from the teacher. Our experiments reveal the\nfollowing insights. When using a fixed offline dataset for distillation,\nteacher hacking occurs; moreover, we can detect it by observing when the\noptimization process deviates from polynomial convergence laws. In contrast,\nemploying online data generation techniques effectively mitigates teacher\nhacking. More precisely, we identify data diversity as the key factor in\npreventing hacking. Overall, our findings provide a deeper understanding of the\nbenefits and limitations of distillation for building robust and efficient LMs.",
+  "hf_url": "https://huggingface.co/papers/2502.02671",
+  "arxiv_url": "https://arxiv.org/abs/2502.02671",
+  "published_at": "2025-02-04T19:26:28.000Z",
+  "upvotes": 18,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "knowledge distillation",
+    "reinforcement learning from human feedback",
+    "RLHF",
+    "reward hacking",
+    "Goodhart's law",
+    "oracle LM",
+    "teacher hacking",
+    "polynomial convergence laws",
+    "data diversity"
+  ],
+  "authors": [
+    "Daniil Tiapkin",
+    "Daniele Calandriello",
+    "Johan Ferret",
+    "Sarah Perrin",
+    "Nino Vieillard",
+    "Alexandre Ram\u00e9",
+    "Mathieu Blondel"
+  ]
+}

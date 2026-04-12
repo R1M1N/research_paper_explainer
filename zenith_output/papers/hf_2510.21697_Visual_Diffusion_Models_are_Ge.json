@@ -1,0 +1,30 @@
+{
+  "id": "2510.21697",
+  "title": "Visual Diffusion Models are Geometric Solvers",
+  "abstract": "In this paper we show that visual diffusion models can serve as effective\ngeometric solvers: they can directly reason about geometric problems by working\nin pixel space. We first demonstrate this on the Inscribed Square Problem, a\nlong-standing problem in geometry that asks whether every Jordan curve contains\nfour points forming a square. We then extend the approach to two other\nwell-known hard geometric problems: the Steiner Tree Problem and the Simple\nPolygon Problem.\n  Our method treats each problem instance as an image and trains a standard\nvisual diffusion model that transforms Gaussian noise into an image\nrepresenting a valid approximate solution that closely matches the exact one.\nThe model learns to transform noisy geometric structures into correct\nconfigurations, effectively recasting geometric reasoning as image generation.\n  Unlike prior work that necessitates specialized architectures and\ndomain-specific adaptations when applying diffusion to parametric geometric\nrepresentations, we employ a standard visual diffusion model that operates on\nthe visual representation of the problem. This simplicity highlights a\nsurprising bridge between generative modeling and geometric problem solving.\nBeyond the specific problems studied here, our results point toward a broader\nparadigm: operating in image space provides a general and practical framework\nfor approximating notoriously hard problems, and opens the door to tackling a\nfar wider class of challenging geometric tasks.",
+  "hf_url": "https://huggingface.co/papers/2510.21697",
+  "arxiv_url": "https://arxiv.org/abs/2510.21697",
+  "published_at": "2025-10-24T17:57:31.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/kariander1/visual-geo-solver",
+  "org": null,
+  "tags": [
+    "visual diffusion models",
+    "Inscribed Square Problem",
+    "Steiner Tree Problem",
+    "Simple Polygon Problem",
+    "Gaussian noise",
+    "image representation",
+    "geometric reasoning",
+    "image generation",
+    "parametric geometric representations"
+  ],
+  "authors": [
+    "Nir Goren",
+    "Shai Yehezkel",
+    "Omer Dahary",
+    "Andrey Voynov",
+    "Or Patashnik",
+    "Daniel Cohen-Or"
+  ]
+}

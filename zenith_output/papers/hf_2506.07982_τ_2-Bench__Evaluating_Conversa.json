@@ -1,0 +1,27 @@
+{
+  "id": "2506.07982",
+  "title": "\u03c4^2-Bench: Evaluating Conversational Agents in a Dual-Control\n  Environment",
+  "abstract": "Existing benchmarks for conversational AI agents simulate single-control\nenvironments, where only the AI agent can use tools to interact with the world,\nwhile the user remains a passive information provider. This differs from\nreal-world scenarios like technical support, where users need to actively\nparticipate in modifying the state of the (shared) world. In order to address\nthis gap, we introduce tau^2-bench, with four key contributions:\n  1) A novel Telecom dual-control domain modeled as a Dec-POMDP, where both\nagent and user make use of tools to act in a shared, dynamic environment that\ntests both agent coordination and communication,\n  2) A compositional task generator that programmatically creates diverse,\nverifiable tasks from atomic components, ensuring domain coverage and\ncontrolled complexity,\n  3) A reliable user simulator tightly coupled with the environment, whose\nbehavior is constrained by tools and observable states, improving simulation\nfidelity,\n  4) Fine-grained analysis of agent performance through multiple ablations\nincluding separating errors arising from reasoning vs\ncommunication/coordination.\n  In particular, our experiments show significant performance drops when agents\nshift from no-user to dual-control, highlighting the challenges of guiding\nusers. Overall, tau^2-bench provides a controlled testbed for agents that\nmust both reason effectively and guide user actions.",
+  "hf_url": "https://huggingface.co/papers/2506.07982",
+  "arxiv_url": "https://arxiv.org/abs/2506.07982",
+  "published_at": "2025-06-09T17:52:18.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/sierra-research/tau2-bench",
+  "org": null,
+  "tags": [
+    "Dec-POMDP",
+    "compositional task generator",
+    "user simulator",
+    "ablations",
+    "reasoning",
+    "communication",
+    "coordination"
+  ],
+  "authors": [
+    "Victor Barres",
+    "Honghua Dong",
+    "Soham Ray",
+    "Xujie Si",
+    "Karthik Narasimhan"
+  ]
+}

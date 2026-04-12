@@ -1,0 +1,32 @@
+{
+  "id": "2506.06006",
+  "title": "Bootstrapping World Models from Dynamics Models in Multimodal Foundation\n  Models",
+  "abstract": "To what extent do vision-and-language foundation models possess a realistic\nworld model (observation times action rightarrow observation) and a\ndynamics model (observation times observation rightarrow action), when\nactions are expressed through language? While open-source foundation models\nstruggle with both, we find that fine-tuning them to acquire a dynamics model\nthrough supervision is significantly easier than acquiring a world model. In\nturn, dynamics models can be used to bootstrap world models through two main\nstrategies: 1) weakly supervised learning from synthetic data and 2) inference\ntime verification. Firstly, the dynamics model can annotate actions for\nunlabelled pairs of video frame observations to expand the training data. We\nfurther propose a new objective, where image tokens in observation pairs are\nweighted by their importance, as predicted by a recognition model. Secondly,\nthe dynamics models can assign rewards to multiple samples of the world model\nto score them, effectively guiding search at inference time. We evaluate the\nworld models resulting from both strategies through the task of action-centric\nimage editing on Aurora-Bench. Our best model achieves a performance\ncompetitive with state-of-the-art image editing models, improving on them by a\nmargin of 15% on real-world subsets according to GPT4o-as-judge, and\nachieving the best average human evaluation across all subsets of Aurora-Bench.",
+  "hf_url": "https://huggingface.co/papers/2506.06006",
+  "arxiv_url": "https://arxiv.org/abs/2506.06006",
+  "published_at": "2025-06-06T11:50:18.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/yfqiu-nlp/vlm-world-model",
+  "org": null,
+  "tags": [
+    "vision-and-language foundation models",
+    "realistic world model",
+    "dynamics model",
+    "fine-tuning",
+    "weakly supervised learning",
+    "synthetic data",
+    "inference time verification",
+    "image tokens",
+    "recognition model",
+    "action-centric image editing",
+    "Aurora-Bench",
+    "GPT4o-as-judge"
+  ],
+  "authors": [
+    "Yifu Qiu",
+    "Yftah Ziser",
+    "Anna Korhonen",
+    "Shay B. Cohen",
+    "Edoardo M. Ponti"
+  ]
+}

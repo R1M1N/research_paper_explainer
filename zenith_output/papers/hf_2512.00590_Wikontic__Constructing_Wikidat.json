@@ -1,0 +1,33 @@
+{
+  "id": "2512.00590",
+  "title": "Wikontic: Constructing Wikidata-Aligned, Ontology-Aware Knowledge Graphs with Large Language Models",
+  "abstract": "Knowledge graphs (KGs) provide structured, verifiable grounding for large language models (LLMs), but current LLM-based systems commonly use KGs as auxiliary structures for text retrieval, leaving their intrinsic quality underexplored. In this work, we propose Wikontic, a multi-stage pipeline that constructs KGs from open-domain text by extracting candidate triplets with qualifiers, enforcing Wikidata-based type and relation constraints, and normalizing entities to reduce duplication. The resulting KGs are compact, ontology-consistent, and well-connected; on MuSiQue, the correct answer entity appears in 96% of generated triplets. On HotpotQA, our triplets-only setup achieves 76.0 F1, and on MuSiQue 59.8 F1, matching or surpassing several retrieval-augmented generation baselines that still require textual context. In addition, Wikontic attains state-of-the-art information-retention performance on the MINE-1 benchmark (86%), outperforming prior KG construction methods. Wikontic is also efficient at build time: KG construction uses less than 1,000 output tokens, about 3times fewer than AriGraph and <1/20 of GraphRAG. The proposed pipeline enhances the quality of the generated KG and offers a scalable solution for leveraging structured knowledge in LLMs.",
+  "hf_url": "https://huggingface.co/papers/2512.00590",
+  "arxiv_url": "https://arxiv.org/abs/2512.00590",
+  "published_at": "2025-11-29T18:44:25.000Z",
+  "upvotes": 48,
+  "github_url": "https://github.com/screemix/Wikontic",
+  "org": null,
+  "tags": [
+    "knowledge graphs",
+    "large language models",
+    "candidate triplets",
+    "qualifiers",
+    "Wikidata",
+    "type constraints",
+    "relation constraints",
+    "entity normalization",
+    "MuSiQue",
+    "HotpotQA",
+    "MINE-1",
+    "information retention",
+    "AriGraph",
+    "GraphRAG"
+  ],
+  "authors": [
+    "Alla Chepurova",
+    "Aydar Bulatov",
+    "Yuri Kuratov",
+    "Mikhail Burtsev"
+  ]
+}

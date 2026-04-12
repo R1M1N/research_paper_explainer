@@ -1,0 +1,41 @@
+{
+  "id": "2510.17800",
+  "title": "Glyph: Scaling Context Windows via Visual-Text Compression",
+  "abstract": "Large language models (LLMs) increasingly rely on long-context modeling for\ntasks such as document understanding, code analysis, and multi-step reasoning.\nHowever, scaling context windows to the million-token level brings prohibitive\ncomputational and memory costs, limiting the practicality of long-context LLMs.\nIn this work, we take a different perspective-visual context scaling-to tackle\nthis challenge. Instead of extending token-based sequences, we propose Glyph, a\nframework that renders long texts into images and processes them with\nvision-language models (VLMs). This approach substantially compresses textual\ninput while preserving semantic information, and we further design an\nLLM-driven genetic search to identify optimal visual rendering configurations\nfor balancing accuracy and compression. Through extensive experiments, we\ndemonstrate that our method achieves 3-4x token compression while maintaining\naccuracy comparable to leading LLMs such as Qwen3-8B on various long-context\nbenchmarks. This compression also leads to around 4x faster prefilling and\ndecoding, and approximately 2x faster SFT training. Furthermore, under extreme\ncompression, a 128K-context VLM could scale to handle 1M-token-level text\ntasks. In addition, the rendered text data benefits real-world multimodal\ntasks, such as document understanding. Our code and model are released at\nhttps://github.com/thu-coai/Glyph.",
+  "hf_url": "https://huggingface.co/papers/2510.17800",
+  "arxiv_url": "https://arxiv.org/abs/2510.17800",
+  "published_at": "2025-10-20T17:58:56.000Z",
+  "upvotes": 68,
+  "github_url": "https://github.com/thu-coai/Glyph",
+  "org": null,
+  "tags": [
+    "long-context modeling",
+    "large language models",
+    "token-based sequences",
+    "Glyph",
+    "vision-language models",
+    "genetic search",
+    "token compression",
+    "prefilling",
+    "decoding",
+    "SFT training",
+    "multimodal tasks",
+    "document understanding"
+  ],
+  "authors": [
+    "Jiale Cheng",
+    "Yusen Liu",
+    "Xinyu Zhang",
+    "Yulin Fei",
+    "Wenyi Hong",
+    "Ruiliang Lyu",
+    "Weihan Wang",
+    "Zhe Su",
+    "Xiaotao Gu",
+    "Xiao Liu",
+    "Yushi Bai",
+    "Jie Tang",
+    "Hongning Wang",
+    "Minlie Huang"
+  ]
+}

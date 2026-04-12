@@ -1,0 +1,38 @@
+{
+  "id": "2510.11498",
+  "title": "ReLook: Vision-Grounded RL with a Multimodal LLM Critic for Agentic Web\n  Coding",
+  "abstract": "While Large Language Models (LLMs) excel at algorithmic code generation, they\nstruggle with front-end development, where correctness is judged on rendered\npixels and interaction. We present ReLook, an agentic, vision-grounded\nreinforcement learning framework that empowers an agent to close a robust\ngenerate--diagnose--refine loop by invoking a multimodal LLM (MLLM) as a tool.\nDuring training, the agent uses the MLLM-in-the-loop both as a visual\ncritic--scoring code with screenshots--and as a source of actionable,\nvision-grounded feedback; a strict zero-reward rule for invalid renders anchors\nrenderability and prevents reward hacking. To prevent behavioral collapse, we\nintroduce Forced Optimization, a strict acceptance rule that admits only\nimproving revisions, yielding monotonically better trajectories. At inference,\nwe decouple the critic and run a lightweight, critic-free self-edit cycle,\nkeeping latency comparable to base decoding while retaining most of the gains.\nAcross three widely used benchmarks, ReLook consistently outperforms strong\nbaselines in vision-grounded front-end code generation, highlighting the\nbenefits of agentic perception, visual rewards, and training-inference\ndecoupling.",
+  "hf_url": "https://huggingface.co/papers/2510.11498",
+  "arxiv_url": "https://arxiv.org/abs/2510.11498",
+  "published_at": "2025-10-13T15:05:50.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/Tencent-Hunyuan/ArtifactsBenchmark",
+  "org": "tencent",
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "front-end development",
+    "reinforcement learning",
+    "agentic",
+    "vision-grounded",
+    "multimodal LLM",
+    "MLLM",
+    "visual critic",
+    "vision-grounded feedback",
+    "Forced Optimization",
+    "behavioral collapse",
+    "self-edit cycle",
+    "vision-grounded front-end code generation"
+  ],
+  "authors": [
+    "Yuhang Li",
+    "Chenchen Zhang",
+    "Ruilin Lv",
+    "Ao Liu",
+    "Ken Deng",
+    "Yuanxing Zhang",
+    "Jiaheng Liu",
+    "Wiggin Zhou",
+    "Bo Zhou"
+  ]
+}

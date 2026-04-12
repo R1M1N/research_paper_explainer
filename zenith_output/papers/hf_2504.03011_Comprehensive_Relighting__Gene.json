@@ -1,0 +1,36 @@
+{
+  "id": "2504.03011",
+  "title": "Comprehensive Relighting: Generalizable and Consistent Monocular Human\n  Relighting and Harmonization",
+  "abstract": "This paper introduces Comprehensive Relighting, the first all-in-one approach\nthat can both control and harmonize the lighting from an image or video of\nhumans with arbitrary body parts from any scene. Building such a generalizable\nmodel is extremely challenging due to the lack of dataset, restricting existing\nimage-based relighting models to a specific scenario (e.g., face or static\nhuman). To address this challenge, we repurpose a pre-trained diffusion model\nas a general image prior and jointly model the human relighting and background\nharmonization in the coarse-to-fine framework. To further enhance the temporal\ncoherence of the relighting, we introduce an unsupervised temporal lighting\nmodel that learns the lighting cycle consistency from many real-world videos\nwithout any ground truth. In inference time, our temporal lighting module is\ncombined with the diffusion models through the spatio-temporal feature blending\nalgorithms without extra training; and we apply a new guided refinement as a\npost-processing to preserve the high-frequency details from the input image. In\nthe experiments, Comprehensive Relighting shows a strong generalizability and\nlighting temporal coherence, outperforming existing image-based human\nrelighting and harmonization methods.",
+  "hf_url": "https://huggingface.co/papers/2504.03011",
+  "arxiv_url": "https://arxiv.org/abs/2504.03011",
+  "published_at": "2025-04-03T20:10:50.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion model",
+    "image prior",
+    "coarse-to-fine",
+    "temporal lighting model",
+    "lighting cycle consistency",
+    "spatio-temporal feature blending",
+    "guided refinement",
+    "generalizability",
+    "lighting temporal coherence"
+  ],
+  "authors": [
+    "Junying Wang",
+    "Jingyuan Liu",
+    "Xin Sun",
+    "Krishna Kumar Singh",
+    "Zhixin Shu",
+    "He Zhang",
+    "Jimei Yang",
+    "Nanxuan Zhao",
+    "Tuanfeng Y. Wang",
+    "Simon S. Chen",
+    "Ulrich Neumann",
+    "Jae Shin Yoon"
+  ]
+}

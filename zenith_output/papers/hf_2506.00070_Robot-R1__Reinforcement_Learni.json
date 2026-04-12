@@ -1,0 +1,35 @@
+{
+  "id": "2506.00070",
+  "title": "Robot-R1: Reinforcement Learning for Enhanced Embodied Reasoning in\n  Robotics",
+  "abstract": "Large Vision-Language Models (LVLMs) have recently shown great promise in\nadvancing robotics by combining embodied reasoning with robot control. A common\napproach involves training on embodied reasoning tasks related to robot control\nusing Supervised Fine-Tuning (SFT). However, SFT datasets are often\nheuristically constructed and not explicitly optimized for improving robot\ncontrol. Furthermore, SFT often leads to issues such as catastrophic forgetting\nand reduced generalization performance. To address these limitations, we\nintroduce Robot-R1, a novel framework that leverages reinforcement learning to\nenhance embodied reasoning specifically for robot control. Robot-R1 learns to\npredict the next keypoint state required for task completion, conditioned on\nthe current scene image and environment metadata derived from expert\ndemonstrations. Inspired by the DeepSeek-R1 learning approach, Robot-R1 samples\nreasoning-based responses and reinforces those that lead to more accurate\npredictions. Our experiments show that models trained with Robot-R1 outperform\nSFT methods on embodied reasoning tasks. Despite having only 7B parameters,\nRobot-R1 even surpasses GPT-4o on reasoning tasks related to low-level action\ncontrol, such as spatial and primitive movement reasoning.",
+  "hf_url": "https://huggingface.co/papers/2506.00070",
+  "arxiv_url": "https://arxiv.org/abs/2506.00070",
+  "published_at": "2025-05-29T16:41:12.000Z",
+  "upvotes": 29,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Vision-Language Models (LVLMs)",
+    "embodied reasoning",
+    "robot control",
+    "Supervised Fine-Tuning (SFT)",
+    "catastrophic forgetting",
+    "generalization performance",
+    "reinforcement learning",
+    "keypoint state",
+    "scene image",
+    "environment metadata",
+    "expert demonstrations",
+    "DeepSeek-R1",
+    "reasoning-based responses",
+    "parameter-efficient fine-tuning"
+  ],
+  "authors": [
+    "Dongyoung Kim",
+    "Sumin Park",
+    "Huiwon Jang",
+    "Jinwoo Shin",
+    "Jaehyung Kim",
+    "Younggyo Seo"
+  ]
+}

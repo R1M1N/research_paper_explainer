@@ -1,0 +1,31 @@
+{
+  "id": "2510.13913",
+  "title": "Synthesizing Agentic Data for Web Agents with Progressive Difficulty\n  Enhancement Mechanisms",
+  "abstract": "Web-based 'deep research' agents aim to solve complex question - answering\ntasks through long-horizon interactions with online tools. These tasks remain\nchallenging, as the underlying language models are often not optimized for\nlong-horizon reasoning and exploration. Prior work has proposed workflows for\nconstructing instruction-tuning datasets, often leveraging knowledge graphs.\nHowever, such methods typically lack fine-grained control over difficulty and\nquality, yielding synthetic data that falls short of capturing the complexity\nrequired for long-horizon reasoning. Furthermore, many studies conflate data\nand training effects by comparing models trained under different optimization\nrecipes, making it difficult to isolate and evaluate the effectiveness of the\ndata itself. We introduce a two-pronged data synthesis pipeline that generates\nquestion - answer pairs by progressively increasing task complexity until a\nfrontier baseline web agent fails. The baseline agent plays multiple roles in\nthis process: attempting the questions, validating factuality, checking for\nalternative answers, and enforcing filtering. To evaluate the effectiveness of\nour synthesis methods, we adopt a controlled training setup based on\ndistillation from strong web agents. Experiments across multiple web-based\nbenchmarks show that our dataset - despite being smaller - enables the training\nof more effective web agents than existing datasets. In particular, our data\nexhibits twice the diversity in tool-use actions, allowing models trained on it\nto achieve stronger performance while avoiding repetitive tool-calling\nbehaviors.",
+  "hf_url": "https://huggingface.co/papers/2510.13913",
+  "arxiv_url": "https://arxiv.org/abs/2510.13913",
+  "published_at": "2025-10-15T06:34:46.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/facebookresearch/sam2",
+  "org": null,
+  "tags": [
+    "deep research agents",
+    "long-horizon reasoning",
+    "instruction-tuning datasets",
+    "knowledge graphs",
+    "data synthesis pipeline",
+    "baseline web agent",
+    "distillation",
+    "web-based benchmarks",
+    "tool-use actions"
+  ],
+  "authors": [
+    "Shrey Pandit",
+    "Xuan-Phi Nguyen",
+    "Yifei Ming",
+    "Austin Xu",
+    "Jiayu Wang",
+    "Caiming Xiong",
+    "Shafiq Joty"
+  ]
+}

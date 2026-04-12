@@ -1,0 +1,26 @@
+{
+  "id": "2506.03099",
+  "title": "TalkingMachines: Real-Time Audio-Driven FaceTime-Style Video via\n  Autoregressive Diffusion Models",
+  "abstract": "In this paper, we present TalkingMachines -- an efficient framework that\ntransforms pretrained video generation models into real-time, audio-driven\ncharacter animators. TalkingMachines enables natural conversational experiences\nby integrating an audio large language model (LLM) with our video generation\nfoundation model. Our primary contributions include: (1) We adapt a pretrained\nSOTA image-to-video DiT into an audio-driven avatar generation model of 18\nbillion parameters; (2) We enable infinite video streaming without error\naccumulation through asymmetric knowledge distillation from a bidirectional\nteacher model into a sparse causal, autoregressive student model; (3) We design\na high-throughput, low-latency inference pipeline incorporating several key\nengineering optimizations such as: (a) disaggregation of the DiT and VAE\ndecoder across separate devices, (b) efficient overlap of inter-device\ncommunication and computation using CUDA streams, (c) elimination of redundant\nrecomputations to maximize frame-generation throughput. Please see demo videos\nhere - https://aaxwaz.github.io/TalkingMachines/",
+  "hf_url": "https://huggingface.co/papers/2506.03099",
+  "arxiv_url": "https://arxiv.org/abs/2506.03099",
+  "published_at": "2025-06-03T17:29:28.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/aaxwaz/TalkingMachines",
+  "org": null,
+  "tags": [
+    "DiT",
+    "audio large language model",
+    "asymmetric knowledge distillation",
+    "bidirectional teacher model",
+    "sparse causal",
+    "autoregressive student model",
+    "inference pipeline",
+    "CUDA streams",
+    "frame-generation throughput"
+  ],
+  "authors": [
+    "Chetwin Low",
+    "Weimin Wang"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2504.08837",
+  "title": "VL-Rethinker: Incentivizing Self-Reflection of Vision-Language Models\n  with Reinforcement Learning",
+  "abstract": "Recently, slow-thinking systems like GPT-o1 and DeepSeek-R1 have demonstrated\ngreat potential in solving challenging problems through explicit reflection.\nThey significantly outperform the best fast-thinking models, such as GPT-4o, on\nvarious math and science benchmarks. However, their multimodal reasoning\ncapabilities remain on par with fast-thinking models. For instance, GPT-o1's\nperformance on benchmarks like MathVista, MathVerse, and MathVision is similar\nto fast-thinking models. In this paper, we aim to enhance the slow-thinking\ncapabilities of vision-language models using reinforcement learning (without\nrelying on distillation) to advance the state of the art. First, we adapt the\nGRPO algorithm with a novel technique called Selective Sample Replay (SSR) to\naddress the vanishing advantages problem. While this approach yields strong\nperformance, the resulting RL-trained models exhibit limited self-reflection or\nself-verification. To further encourage slow-thinking, we introduce Forced\nRethinking, which appends a textual rethinking trigger to the end of initial\nrollouts in RL training, explicitly enforcing a self-reflection reasoning step.\nBy combining these two techniques, our model, VL-Rethinker, advances\nstate-of-the-art scores on MathVista, MathVerse, and MathVision to achieve\n80.3%, 61.8%, and 43.9% respectively. VL-Rethinker also achieves open-source\nSoTA on multi-disciplinary benchmarks such as MMMU-Pro, EMMA, and MEGA-Bench,\nnarrowing the gap with GPT-o1.",
+  "hf_url": "https://huggingface.co/papers/2504.08837",
+  "arxiv_url": "https://arxiv.org/abs/2504.08837",
+  "published_at": "2025-04-10T17:41:56.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/TIGER-AI-Lab/VL-Rethinker",
+  "org": null,
+  "tags": [
+    "GRPO algorithm",
+    "Selective Sample Replay",
+    "Forced Rethinking",
+    "VL-Rethinker",
+    "MathVista",
+    "MathVerse",
+    "MathVision",
+    "MMMU-Pro",
+    "EMMA",
+    "MEGA-Bench"
+  ],
+  "authors": [
+    "Haozhe Wang",
+    "Chao Qu",
+    "Zuming Huang",
+    "Wei Chu",
+    "Fangzhen Lin",
+    "Wenhu Chen"
+  ]
+}

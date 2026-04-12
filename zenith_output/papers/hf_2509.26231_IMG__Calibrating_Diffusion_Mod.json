@@ -1,0 +1,35 @@
+{
+  "id": "2509.26231",
+  "title": "IMG: Calibrating Diffusion Models via Implicit Multimodal Guidance",
+  "abstract": "Ensuring precise multimodal alignment between diffusion-generated images and\ninput prompts has been a long-standing challenge. Earlier works finetune\ndiffusion weight using high-quality preference data, which tends to be limited\nand difficult to scale up. Recent editing-based methods further refine local\nregions of generated images but may compromise overall image quality. In this\nwork, we propose Implicit Multimodal Guidance (IMG), a novel\nre-generation-based multimodal alignment framework that requires no extra data\nor editing operations. Specifically, given a generated image and its prompt,\nIMG a) utilizes a multimodal large language model (MLLM) to identify\nmisalignments; b) introduces an Implicit Aligner that manipulates diffusion\nconditioning features to reduce misalignments and enable re-generation; and c)\nformulates the re-alignment goal into a trainable objective, namely Iteratively\nUpdated Preference Objective. Extensive qualitative and quantitative\nevaluations on SDXL, SDXL-DPO, and FLUX show that IMG outperforms existing\nalignment methods. Furthermore, IMG acts as a flexible plug-and-play adapter,\nseamlessly enhancing prior finetuning-based alignment methods. Our code will be\navailable at https://github.com/SHI-Labs/IMG-Multimodal-Diffusion-Alignment.",
+  "hf_url": "https://huggingface.co/papers/2509.26231",
+  "arxiv_url": "https://arxiv.org/abs/2509.26231",
+  "published_at": "2025-09-30T13:27:03.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/SHI-Labs/IMG-Multimodal-Diffusion-Alignment",
+  "org": "shi-labs",
+  "tags": [
+    "diffusion-generated images",
+    "multimodal alignment",
+    "diffusion weight",
+    "preference data",
+    "editing-based methods",
+    "Implicit Multimodal Guidance",
+    "multimodal large language model",
+    "Implicit Aligner",
+    "diffusion conditioning features",
+    "Iteratively Updated Preference Objective",
+    "SDXL",
+    "SDXL-DPO",
+    "FLUX"
+  ],
+  "authors": [
+    "Jiayi Guo",
+    "Chuanhao Yan",
+    "Xingqian Xu",
+    "Yulin Wang",
+    "Kai Wang",
+    "Gao Huang",
+    "Humphrey Shi"
+  ]
+}

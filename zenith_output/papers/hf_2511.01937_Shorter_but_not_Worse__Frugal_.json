@@ -1,0 +1,33 @@
+{
+  "id": "2511.01937",
+  "title": "Shorter but not Worse: Frugal Reasoning via Easy Samples as Length\n  Regularizers in Math RLVR",
+  "abstract": "Large language models (LLMs) trained for step-by-step reasoning often become\nexcessively verbose, raising inference cost. Standard Reinforcement Learning\nwith Verifiable Rewards (RLVR) pipelines filter out ``easy'' problems for\ntraining efficiency, leaving the model to train primarily on harder problems\nthat require longer reasoning chains. This skews the output length distribution\nupward, resulting in a model that conflates ``thinking longer'' with\n``thinking better''. In this work, we show that retaining and modestly\nup-weighting moderately easy problems acts as an implicit length regularizer.\nExposing the model to solvable short-chain tasks constrains its output\ndistribution and prevents runaway verbosity. The result is\n\\emph{emergent brevity for free}: the model learns to solve harder\nproblems without inflating the output length,  despite the absence of\nany explicit length penalization. RLVR experiments using this approach on\nQwen3-4B-Thinking-2507 (with a 16k token limit) achieve baseline\npass@1 AIME25 accuracy while generating solutions that are, on average, nearly\ntwice as short. The code is available at\nhttps://github.com/MBZUAI-Paris/Frugal-AI{GitHub}, with datasets and\nmodels on\nhttps://huggingface.co/collections/MBZUAI-Paris/k2-think-mini-68dcfa8b114686a4bd3dc2bc{Hugging\nFace}.",
+  "hf_url": "https://huggingface.co/papers/2511.01937",
+  "arxiv_url": "https://arxiv.org/abs/2511.01937",
+  "published_at": "2025-11-02T17:29:16.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/MBZUAI-Paris/Frugal-AI-Math",
+  "org": "MBZUAI-Paris",
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards (RLVR)",
+    "Large language models (LLMs)",
+    "step-by-step reasoning",
+    "inference cost",
+    "output length distribution",
+    "thinking longer",
+    "thinking better",
+    "emergent brevity",
+    "Qwen3-4B-Thinking-2507",
+    "pass@1 AIME25 accuracy"
+  ],
+  "authors": [
+    "Abdelaziz Bounhar",
+    "Hadi Abdine",
+    "Evan Dufraisse",
+    "Ahmad Chamma",
+    "Amr Mohamed",
+    "Dani Bouch",
+    "Michalis Vazirgiannis",
+    "Guokan Shang"
+  ]
+}

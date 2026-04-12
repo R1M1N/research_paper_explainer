@@ -1,0 +1,35 @@
+{
+  "id": "2511.07587",
+  "title": "Beyond Fact Retrieval: Episodic Memory for RAG with Generative Semantic Workspaces",
+  "abstract": "Large Language Models (LLMs) face fundamental challenges in long-context reasoning: many documents exceed their finite context windows, while performance on texts that do fit degrades with sequence length, necessitating their augmentation with external memory frameworks. Current solutions, which have evolved from retrieval using semantic embeddings to more sophisticated structured knowledge graphs representations for improved sense-making and associativity, are tailored for fact-based retrieval and fail to build the space-time-anchored narrative representations required for tracking entities through episodic events. To bridge this gap, we propose the Generative Semantic Workspace (GSW), a neuro-inspired generative memory framework that builds structured, interpretable representations of evolving situations, enabling LLMs to reason over evolving roles, actions, and spatiotemporal contexts. Our framework comprises an Operator, which maps incoming observations to intermediate semantic structures, and a Reconciler, which integrates these into a persistent workspace that enforces temporal, spatial, and logical coherence. On the Episodic Memory Benchmark (EpBench) huet_episodic_2025 comprising corpora ranging from 100k to 1M tokens in length, GSW outperforms existing RAG based baselines by up to 20\\%. Furthermore, GSW is highly efficient, reducing query-time context tokens by 51\\% compared to the next most token-efficient baseline, reducing inference time costs considerably. More broadly, GSW offers a concrete blueprint for endowing LLMs with human-like episodic memory, paving the way for more capable agents that can reason over long horizons.",
+  "hf_url": "https://huggingface.co/papers/2511.07587",
+  "arxiv_url": "https://arxiv.org/abs/2511.07587",
+  "published_at": "2025-11-10T19:59:34.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/roychowdhuryresearch/gsw-memory",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "long-context reasoning",
+    "context windows",
+    "external memory frameworks",
+    "semantic embeddings",
+    "knowledge graphs",
+    "Generative Semantic Workspace",
+    "neuro-inspired generative memory",
+    "Operator",
+    "Reconciler",
+    "Episodic Memory Benchmark",
+    "EpBench",
+    "token-efficient",
+    "inference time",
+    "human-like episodic memory"
+  ],
+  "authors": [
+    "Shreyas Rajesh",
+    "Pavan Holur",
+    "Chenda Duan",
+    "David Chong",
+    "Vwani Roychowdhury"
+  ]
+}

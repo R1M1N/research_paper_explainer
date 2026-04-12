@@ -1,0 +1,39 @@
+{
+  "id": "2501.18512",
+  "title": "Streaming DiLoCo with overlapping communication: Towards a Distributed\n  Free Lunch",
+  "abstract": "Training of large language models (LLMs) is typically distributed across a\nlarge number of accelerators to reduce training time. Since internal states and\nparameter gradients need to be exchanged at each and every single gradient\nstep, all devices need to be co-located using low-latency high-bandwidth\ncommunication links to support the required high volume of exchanged bits.\nRecently, distributed algorithms like DiLoCo have relaxed such co-location\nconstraint: accelerators can be grouped into ``workers'', where\nsynchronizations between workers only occur infrequently. This in turn means\nthat workers can afford being connected by lower bandwidth communication links\nwithout affecting learning quality. However, in these methods, communication\nacross workers still requires the same peak bandwidth as before, as the\nsynchronizations require all parameters to be exchanged across all workers. In\nthis paper, we improve DiLoCo in three ways. First, we synchronize only subsets\nof parameters in sequence, rather than all at once, which greatly reduces peak\nbandwidth. Second, we allow workers to continue training while synchronizing,\nwhich decreases wall clock time. Third, we quantize the data exchanged by\nworkers, which further reduces bandwidth across workers. By properly combining\nthese modifications, we show experimentally that we can distribute training of\nbillion-scale parameters and reach similar quality as before, but reducing\nrequired bandwidth by two orders of magnitude.",
+  "hf_url": "https://huggingface.co/papers/2501.18512",
+  "arxiv_url": "https://arxiv.org/abs/2501.18512",
+  "published_at": "2025-01-30T17:23:50.000Z",
+  "upvotes": 29,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models (LLMs)",
+    "distributed training",
+    "accelerators",
+    "low-latency communication",
+    "high-bandwidth communication",
+    "DiLoCo",
+    "parameter synchronization",
+    "peak bandwidth",
+    "wall clock time",
+    "quantization"
+  ],
+  "authors": [
+    "Arthur Douillard",
+    "Yanislav Donchev",
+    "Keith Rush",
+    "Satyen Kale",
+    "Zachary Charles",
+    "Zachary Garrett",
+    "Gabriel Teston",
+    "Dave Lacey",
+    "Ross McIlroy",
+    "Jiajun Shen",
+    "Alexandre Ram\u00e9",
+    "Arthur Szlam",
+    "Marc'Aurelio Ranzato",
+    "Paul Barham"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2503.12271",
+  "title": "Reflect-DiT: Inference-Time Scaling for Text-to-Image Diffusion\n  Transformers via In-Context Reflection",
+  "abstract": "The predominant approach to advancing text-to-image generation has been\ntraining-time scaling, where larger models are trained on more data using\ngreater computational resources. While effective, this approach is\ncomputationally expensive, leading to growing interest in inference-time\nscaling to improve performance. Currently, inference-time scaling for\ntext-to-image diffusion models is largely limited to best-of-N sampling, where\nmultiple images are generated per prompt and a selection model chooses the best\noutput. Inspired by the recent success of reasoning models like DeepSeek-R1 in\nthe language domain, we introduce an alternative to naive best-of-N sampling by\nequipping text-to-image Diffusion Transformers with in-context reflection\ncapabilities. We propose Reflect-DiT, a method that enables Diffusion\nTransformers to refine their generations using in-context examples of\npreviously generated images alongside textual feedback describing necessary\nimprovements. Instead of passively relying on random sampling and hoping for a\nbetter result in a future generation, Reflect-DiT explicitly tailors its\ngenerations to address specific aspects requiring enhancement. Experimental\nresults demonstrate that Reflect-DiT improves performance on the GenEval\nbenchmark (+0.19) using SANA-1.0-1.6B as a base model. Additionally, it\nachieves a new state-of-the-art score of 0.81 on GenEval while generating only\n20 samples per prompt, surpassing the previous best score of 0.80, which was\nobtained using a significantly larger model (SANA-1.5-4.8B) with 2048 samples\nunder the best-of-N approach.",
+  "hf_url": "https://huggingface.co/papers/2503.12271",
+  "arxiv_url": "https://arxiv.org/abs/2503.12271",
+  "published_at": "2025-03-15T21:58:12.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/jacklishufan/Reflect-DiT",
+  "org": null,
+  "tags": [
+    "text-to-image generation",
+    "diffusion models",
+    "best-of-N sampling",
+    "reasoning models",
+    "in-context reflection",
+    "Diffusion Transformers",
+    "GenEval",
+    "SANA-1.0-1.6B",
+    "SANA-1.5-4.8B"
+  ],
+  "authors": [
+    "Shufan Li",
+    "Konstantinos Kallidromitis",
+    "Akash Gokul",
+    "Arsh Koneru",
+    "Yusuke Kato",
+    "Kazuki Kozuka",
+    "Aditya Grover"
+  ]
+}

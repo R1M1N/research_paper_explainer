@@ -1,0 +1,31 @@
+{
+  "id": "2508.12466",
+  "title": "Inverse-LLaVA: Eliminating Alignment Pre-training Through Text-to-Vision\n  Mapping",
+  "abstract": "Traditional multimodal learning approaches require expensive alignment\npre-training to bridge vision and language modalities, typically projecting\nvisual features into discrete text token spaces. We challenge both fundamental\nassumptions underlying this paradigm by proposing Inverse-LLaVA, a novel\napproach that eliminates alignment pre-training entirely while inverting the\nconventional mapping direction. Rather than projecting visual features to text\nspace, our method maps text embeddings into continuous visual representation\nspace and performs fusion within transformer intermediate layers. Through\nselective additive components in attention mechanisms, we enable dynamic\nintegration of visual and textual representations without requiring massive\nimage-text alignment datasets. Comprehensive experiments across nine multimodal\nbenchmarks demonstrate nuanced performance trade-offs: Inverse-LLaVA achieves\nnotable improvements on reasoning-intensive and cognitive tasks (MM-VET: +0.2%,\nVizWiz: +1.8%, ScienceQA: +0.2%, cognitive reasoning: +27.2%), while showing\nexpected decreases in perception tasks requiring memorized visual-text\nassociations (celebrity recognition: -49.5%, OCR: -21.3%). These results\nprovide the first empirical evidence that alignment pre-training is not\nnecessary for effective multimodal learning, particularly for complex reasoning\ntasks. Our work establishes the feasibility of a new paradigm that reduces\ncomputational requirements by 45%, challenges conventional wisdom about\nmodality fusion, and opens new research directions for efficient multimodal\narchitectures that preserve modality-specific characteristics. Our project\nwebsite with code and additional resources is available at\nhttps://inverse-llava.github.io.",
+  "hf_url": "https://huggingface.co/papers/2508.12466",
+  "arxiv_url": "https://arxiv.org/abs/2508.12466",
+  "published_at": "2025-08-17T18:36:04.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/xuhuizhan5/Inverse-LLaVA",
+  "org": null,
+  "tags": [
+    "Inverse-LLaVA",
+    "multimodal learning",
+    "alignment pre-training",
+    "visual features",
+    "text embeddings",
+    "continuous visual representation space",
+    "transformer intermediate layers",
+    "attention mechanisms",
+    "MM-VET",
+    "VizWiz",
+    "ScienceQA",
+    "cognitive reasoning",
+    "celebrity recognition",
+    "OCR"
+  ],
+  "authors": [
+    "Xuhui Zhan",
+    "Tyler Derr"
+  ]
+}

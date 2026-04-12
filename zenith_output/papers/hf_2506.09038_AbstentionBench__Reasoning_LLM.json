@@ -1,0 +1,32 @@
+{
+  "id": "2506.09038",
+  "title": "AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions",
+  "abstract": "For Large Language Models (LLMs) to be reliably deployed in both everyday and\nhigh-stakes domains, knowing when not to answer is equally critical as\nanswering correctly. Real-world user queries, which can be underspecified,\nill-posed, or fundamentally unanswerable, require LLMs to reason about\nuncertainty and selectively abstain -- i.e., refuse to answer definitively.\nHowever, abstention remains understudied, without a systematic evaluation\nframework for modern LLMs. In this work, we introduce AbstentionBench, a\nlarge-scale benchmark for holistically evaluating abstention across 20 diverse\ndatasets, including questions with unknown answers, underspecification, false\npremises, subjective interpretations, and outdated information. Evaluating 20\nfrontier LLMs reveals abstention is an unsolved problem, and one where scaling\nmodels is of little use. While recent reasoning LLMs have shown impressive\nresults in complex problem solving, surprisingly, we find that reasoning\nfine-tuning degrades abstention (by 24% on average), even for math and\nscience domains on which reasoning models are explicitly trained. We find that\nwhile a carefully crafted system prompt can boost abstention in practice, it\ndoes not resolve models' fundamental inability to reason about uncertainty. We\nrelease AbstentionBench to foster research into advancing LLM reliability.",
+  "hf_url": "https://huggingface.co/papers/2506.09038",
+  "arxiv_url": "https://arxiv.org/abs/2506.09038",
+  "published_at": "2025-06-10T17:57:30.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/facebookresearch/abstentionbench",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "abstention",
+    "uncertainty reasoning",
+    "AbstentionBench",
+    "frontier LLMs",
+    "undetermined answers",
+    "underspecification",
+    "false premises",
+    "subjective interpretations",
+    "outdated information",
+    "parameter-efficient fine-tuning",
+    "reasoning fine-tuning"
+  ],
+  "authors": [
+    "Polina Kirichenko",
+    "Mark Ibrahim",
+    "Kamalika Chaudhuri",
+    "Samuel J. Bell"
+  ]
+}

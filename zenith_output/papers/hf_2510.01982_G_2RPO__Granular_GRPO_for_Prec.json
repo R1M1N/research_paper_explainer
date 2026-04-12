@@ -1,0 +1,37 @@
+{
+  "id": "2510.01982",
+  "title": "G^2RPO: Granular GRPO for Precise Reward in Flow Models",
+  "abstract": "The integration of online reinforcement learning (RL) into diffusion and flow\nmodels has recently emerged as a promising approach for aligning generative\nmodels with human preferences. Stochastic sampling via Stochastic Differential\nEquations (SDE) is employed during the denoising process to generate diverse\ndenoising directions for RL exploration. While existing methods effectively\nexplore potential high-value samples, they suffer from sub-optimal preference\nalignment due to sparse and narrow reward signals. To address these challenges,\nwe propose a novel Granular-GRPO (G^2RPO ) framework that achieves\nprecise and comprehensive reward assessments of sampling directions in\nreinforcement learning of flow models. Specifically, a Singular Stochastic\nSampling strategy is introduced to support step-wise stochastic exploration\nwhile enforcing a high correlation between the reward and the injected noise,\nthereby facilitating a faithful reward for each SDE perturbation. Concurrently,\nto eliminate the bias inherent in fixed-granularity denoising, we introduce a\nMulti-Granularity Advantage Integration module that aggregates advantages\ncomputed at multiple diffusion scales, producing a more comprehensive and\nrobust evaluation of the sampling directions. Experiments conducted on various\nreward models, including both in-domain and out-of-domain evaluations,\ndemonstrate that our G^2RPO significantly outperforms existing\nflow-based GRPO baselines,highlighting its effectiveness and robustness.",
+  "hf_url": "https://huggingface.co/papers/2510.01982",
+  "arxiv_url": "https://arxiv.org/abs/2510.01982",
+  "published_at": "2025-10-02T12:57:12.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/bcmi/Granular-GRPO",
+  "org": "OpenIXCLab",
+  "tags": [
+    "online reinforcement learning",
+    "diffusion models",
+    "flow models",
+    "Stochastic Differential Equations",
+    "SDE",
+    "denoising process",
+    "Singular Stochastic Sampling",
+    "Multi-Granularity Advantage Integration",
+    "reward signals",
+    "reward assessment",
+    "sampling directions",
+    "in-domain evaluations",
+    "out-of-domain evaluations",
+    "GRPO"
+  ],
+  "authors": [
+    "Yujie Zhou",
+    "Pengyang Ling",
+    "Jiazi Bu",
+    "Yibin Wang",
+    "Yuhang Zang",
+    "Jiaqi Wang",
+    "Li Niu",
+    "Guangtao Zhai"
+  ]
+}

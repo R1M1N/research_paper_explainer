@@ -1,0 +1,37 @@
+{
+  "id": "2506.03065",
+  "title": "Sparse-vDiT: Unleashing the Power of Sparse Attention to Accelerate\n  Video Diffusion Transformers",
+  "abstract": "While Diffusion Transformers (DiTs) have achieved breakthroughs in video\ngeneration, this long sequence generation task remains constrained by the\nquadratic complexity of attention mechanisms, resulting in significant\ninference latency. Through detailed analysis of attention maps in Video\nDiffusion Transformer (vDiT), we identify three recurring sparsity patterns:\ndiagonal, multi-diagonal, and vertical-stripe structures. And even 3-6\\%\nattention heads can be skipped. Crucially, these patterns exhibit strong\nlayer-depth and head-position correlations but show limited dependence on the\ninput content. Leveraging these findings, we propose Sparse-vDiT, a sparsity\nacceleration framework for vDiT comprising: 1) Pattern-optimized sparse kernels\nthat replace dense attention with computationally efficient implementations for\neach identified sparsity pattern. 2) An offline sparse diffusion search\nalgorithm that selects the optimal sparse computation strategy per layer and\nhead via hardware-aware cost modeling. After determining the optimal\nconfiguration, we fuse heads within the same layer that share the same\nattention strategy, enhancing inference efficiency. Integrated into\nstate-of-the-art vDiT models (CogVideoX1.5, HunyuanVideo, and Wan2.1),\nSparse-vDiT achieves 2.09times, 2.38times, and 1.67times theoretical\nFLOP reduction, and actual inference speedups of 1.76times, 1.85times,\nand 1.58times, respectively, while maintaining high visual fidelity, with\nPSNR values reaching 24.13, 27.09, and 22.59. Our work demonstrates that latent\nstructural sparsity in vDiTs can be systematically exploited for long video\nsynthesis.",
+  "hf_url": "https://huggingface.co/papers/2506.03065",
+  "arxiv_url": "https://arxiv.org/abs/2506.03065",
+  "published_at": "2025-06-03T16:42:37.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/Peyton-Chen/Sparse-vDiT",
+  "org": null,
+  "tags": [
+    "Diffusion Transformers",
+    "DiTs",
+    "Video Diffusion Transformer",
+    "vDiT",
+    "sparsity patterns",
+    "diagonal",
+    "multi-diagonal",
+    "vertical-stripe structures",
+    "sparse kernels",
+    "sparse diffusion search algorithm",
+    "FLOP reduction",
+    "inference speedups",
+    "PSNR",
+    "latent structural sparsity"
+  ],
+  "authors": [
+    "Pengtao Chen",
+    "Xianfang Zeng",
+    "Maosen Zhao",
+    "Peng Ye",
+    "Mingzhu Shen",
+    "Wei Cheng",
+    "Gang Yu",
+    "Tao Chen"
+  ]
+}

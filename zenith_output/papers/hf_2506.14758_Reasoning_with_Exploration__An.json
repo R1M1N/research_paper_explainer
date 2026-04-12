@@ -1,0 +1,30 @@
+{
+  "id": "2506.14758",
+  "title": "Reasoning with Exploration: An Entropy Perspective",
+  "abstract": "Balancing exploration and exploitation is a central goal in reinforcement\nlearning (RL). Despite recent advances in enhancing language model (LM)\nreasoning, most methods lean toward exploitation, and increasingly encounter\nperformance plateaus. In this work, we revisit entropy -- a signal of\nexploration in RL -- and examine its relationship to exploratory reasoning in\nLMs. Through empirical analysis, we uncover strong positive correlations\nbetween high-entropy regions and three types of exploratory reasoning actions:\n(1) pivotal tokens that determine or connect logical steps, (2) reflective\nactions such as self-verification and correction, and (3) rare behaviors\nunder-explored by the base LMs. Motivated by this, we introduce a minimal\nmodification to standard RL with only one line of code: augmenting the\nadvantage function with an entropy-based term. Unlike traditional\nmaximum-entropy methods which encourage exploration by promoting uncertainty,\nwe encourage exploration by promoting longer and deeper reasoning chains.\nNotably, our method achieves significant gains on the Pass@K metric -- an\nupper-bound estimator of LM reasoning capabilities -- even when evaluated with\nextremely large K values, pushing the boundaries of LM reasoning.",
+  "hf_url": "https://huggingface.co/papers/2506.14758",
+  "arxiv_url": "https://arxiv.org/abs/2506.14758",
+  "published_at": "2025-06-17T17:54:03.000Z",
+  "upvotes": 31,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "entropy",
+    "exploratory reasoning",
+    "pivotal tokens",
+    "reflective actions",
+    "rare behaviors",
+    "advantage function",
+    "Pass@K"
+  ],
+  "authors": [
+    "Daixuan Cheng",
+    "Shaohan Huang",
+    "Xuekai Zhu",
+    "Bo Dai",
+    "Wayne Xin Zhao",
+    "Zhenliang Zhang",
+    "Furu Wei"
+  ]
+}

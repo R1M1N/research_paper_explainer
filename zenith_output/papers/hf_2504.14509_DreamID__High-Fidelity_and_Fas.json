@@ -1,0 +1,38 @@
+{
+  "id": "2504.14509",
+  "title": "DreamID: High-Fidelity and Fast diffusion-based Face Swapping via\n  Triplet ID Group Learning",
+  "abstract": "In this paper, we introduce DreamID, a diffusion-based face swapping model\nthat achieves high levels of ID similarity, attribute preservation, image\nfidelity, and fast inference speed. Unlike the typical face swapping training\nprocess, which often relies on implicit supervision and struggles to achieve\nsatisfactory results. DreamID establishes explicit supervision for face\nswapping by constructing Triplet ID Group data, significantly enhancing\nidentity similarity and attribute preservation. The iterative nature of\ndiffusion models poses challenges for utilizing efficient image-space loss\nfunctions, as performing time-consuming multi-step sampling to obtain the\ngenerated image during training is impractical. To address this issue, we\nleverage the accelerated diffusion model SD Turbo, reducing the inference steps\nto a single iteration, enabling efficient pixel-level end-to-end training with\nexplicit Triplet ID Group supervision. Additionally, we propose an improved\ndiffusion-based model architecture comprising SwapNet, FaceNet, and ID Adapter.\nThis robust architecture fully unlocks the power of the Triplet ID Group\nexplicit supervision. Finally, to further extend our method, we explicitly\nmodify the Triplet ID Group data during training to fine-tune and preserve\nspecific attributes, such as glasses and face shape. Extensive experiments\ndemonstrate that DreamID outperforms state-of-the-art methods in terms of\nidentity similarity, pose and expression preservation, and image fidelity.\nOverall, DreamID achieves high-quality face swapping results at 512*512\nresolution in just 0.6 seconds and performs exceptionally well in challenging\nscenarios such as complex lighting, large angles, and occlusions.",
+  "hf_url": "https://huggingface.co/papers/2504.14509",
+  "arxiv_url": "https://arxiv.org/abs/2504.14509",
+  "published_at": "2025-04-20T06:53:00.000Z",
+  "upvotes": 53,
+  "github_url": "https://github.com/superhero-7/DreamID",
+  "org": null,
+  "tags": [
+    "diffusion-based face swapping model",
+    "Triplet ID Group data",
+    "diffusion models",
+    "explicit supervision",
+    "SD Turbo",
+    "SwapNet",
+    "FaceNet",
+    "ID Adapter",
+    "identity similarity",
+    "attribute preservation",
+    "image fidelity",
+    "pose and expression preservation",
+    "complex lighting",
+    "large angles",
+    "occlusions"
+  ],
+  "authors": [
+    "Fulong Ye",
+    "Miao Hua",
+    "Pengze Zhang",
+    "Xinghui Li",
+    "Qichao Sun",
+    "Songtao Zhao",
+    "Qian He",
+    "Xinglong Wu"
+  ]
+}

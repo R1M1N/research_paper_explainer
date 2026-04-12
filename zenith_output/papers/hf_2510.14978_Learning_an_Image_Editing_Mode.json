@@ -1,0 +1,33 @@
+{
+  "id": "2510.14978",
+  "title": "Learning an Image Editing Model without Image Editing Pairs",
+  "abstract": "Recent image editing models have achieved impressive results while following\nnatural language editing instructions, but they rely on supervised fine-tuning\nwith large datasets of input-target pairs. This is a critical bottleneck, as\nsuch naturally occurring pairs are hard to curate at scale. Current workarounds\nuse synthetic training pairs that leverage the zero-shot capabilities of\nexisting models. However, this can propagate and magnify the artifacts of the\npretrained model into the final trained model. In this work, we present a new\ntraining paradigm that eliminates the need for paired data entirely. Our\napproach directly optimizes a few-step diffusion model by unrolling it during\ntraining and leveraging feedback from vision-language models (VLMs). For each\ninput and editing instruction, the VLM evaluates if an edit follows the\ninstruction and preserves unchanged content, providing direct gradients for\nend-to-end optimization. To ensure visual fidelity, we incorporate distribution\nmatching loss (DMD), which constrains generated images to remain within the\nimage manifold learned by pretrained models. We evaluate our method on standard\nbenchmarks and include an extensive ablation study. Without any paired data,\nour method performs on par with various image editing diffusion models trained\non extensive supervised paired data, under the few-step setting. Given the same\nVLM as the reward model, we also outperform RL-based techniques like Flow-GRPO.",
+  "hf_url": "https://huggingface.co/papers/2510.14978",
+  "arxiv_url": "https://arxiv.org/abs/2510.14978",
+  "published_at": "2025-10-16T17:59:57.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": "adobe",
+  "tags": [
+    "diffusion model",
+    "unrolling",
+    "vision-language models",
+    "distribution matching loss",
+    "image manifold",
+    "few-step setting",
+    "RL-based techniques",
+    "Flow-GRPO"
+  ],
+  "authors": [
+    "Nupur Kumari",
+    "Sheng-Yu Wang",
+    "Nanxuan Zhao",
+    "Yotam Nitzan",
+    "Yuheng Li",
+    "Krishna Kumar Singh",
+    "Richard Zhang",
+    "Eli Shechtman",
+    "Jun-Yan Zhu",
+    "Xun Huang"
+  ]
+}

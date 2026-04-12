@@ -1,0 +1,34 @@
+{
+  "id": "2503.13082",
+  "title": "Free-form language-based robotic reasoning and grasping",
+  "abstract": "Performing robotic grasping from a cluttered bin based on human instructions\nis a challenging task, as it requires understanding both the nuances of\nfree-form language and the spatial relationships between objects.\nVision-Language Models (VLMs) trained on web-scale data, such as GPT-4o, have\ndemonstrated remarkable reasoning capabilities across both text and images. But\ncan they truly be used for this task in a zero-shot setting? And what are their\nlimitations? In this paper, we explore these research questions via the\nfree-form language-based robotic grasping task, and propose a novel method,\nFreeGrasp, leveraging the pre-trained VLMs' world knowledge to reason about\nhuman instructions and object spatial arrangements. Our method detects all\nobjects as keypoints and uses these keypoints to annotate marks on images,\naiming to facilitate GPT-4o's zero-shot spatial reasoning. This allows our\nmethod to determine whether a requested object is directly graspable or if\nother objects must be grasped and removed first. Since no existing dataset is\nspecifically designed for this task, we introduce a synthetic dataset\nFreeGraspData by extending the MetaGraspNetV2 dataset with human-annotated\ninstructions and ground-truth grasping sequences. We conduct extensive analyses\nwith both FreeGraspData and real-world validation with a gripper-equipped\nrobotic arm, demonstrating state-of-the-art performance in grasp reasoning and\nexecution. Project website: https://tev-fbk.github.io/FreeGrasp/.",
+  "hf_url": "https://huggingface.co/papers/2503.13082",
+  "arxiv_url": "https://arxiv.org/abs/2503.13082",
+  "published_at": "2025-03-17T11:41:16.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/tev-fbk/FreeGrasp_code",
+  "org": null,
+  "tags": [
+    "Vision-Language Models",
+    "VLMs",
+    "free-form language-based robotic grasping",
+    "keypoints",
+    "spatial reasoning",
+    "synthetic dataset",
+    "FreeGraspData",
+    "MetaGraspNetV2",
+    "robotic arm",
+    "grasp reasoning",
+    "execution"
+  ],
+  "authors": [
+    "Runyu Jiao",
+    "Alice Fasoli",
+    "Francesco Giuliari",
+    "Matteo Bortolon",
+    "Sergio Povoli",
+    "Guofeng Mei",
+    "Yiming Wang",
+    "Fabio Poiesi"
+  ]
+}

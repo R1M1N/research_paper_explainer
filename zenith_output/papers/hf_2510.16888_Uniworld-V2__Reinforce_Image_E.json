@@ -1,0 +1,35 @@
+{
+  "id": "2510.16888",
+  "title": "Uniworld-V2: Reinforce Image Editing with Diffusion Negative-aware\n  Finetuning and MLLM Implicit Feedback",
+  "abstract": "Instruction-based image editing has achieved remarkable progress; however,\nmodels solely trained via supervised fine-tuning often overfit to annotated\npatterns, hindering their ability to explore and generalize beyond training\ndistributions. To this end, we introduce Edit-R1, a novel post-training\nframework for instruction-based image editing based on policy optimization.\nSpecifically, we utilize Diffusion Negative-aware Finetuning (DiffusionNFT), a\nlikelihood-free policy optimization method consistent with the flow matching\nforward process, thereby enabling the use of higher-order samplers and more\nefficient training. Another key challenge here is the absence of a universal\nreward model, resulting from the diverse nature of editing instructions and\ntasks. To bridge this gap, we employ a Multimodal Large Language Model (MLLM)\nas a unified, training-free reward model, leveraging its output logits to\nprovide fine-grained feedback. Furthermore, we carefully design a low-variance\ngroup filtering mechanism to reduce MLLM scoring noise and stabilize\noptimization. UniWorld-V2, trained with this framework, achieves\nstate-of-the-art results on the ImgEdit and GEdit-Bench benchmarks,\nscoring 4.49 and 7.83, respectively. Crucially, our framework is\nmodel-agnostic, delivering substantial performance gains when applied to\ndiverse base models like Qwen-Image-Edit and FLUX-Kontext, demonstrating its\nwide applicability. Code and models are publicly available at\nhttps://github.com/PKU-YuanGroup/UniWorld-V2.",
+  "hf_url": "https://huggingface.co/papers/2510.16888",
+  "arxiv_url": "https://arxiv.org/abs/2510.16888",
+  "published_at": "2025-10-19T15:38:06.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/PKU-YuanGroup/UniWorld-V2",
+  "org": "PekingUniversity",
+  "tags": [
+    "Diffusion Negative-aware Finetuning",
+    "DiffusionNFT",
+    "flow matching",
+    "higher-order samplers",
+    "Multimodal Large Language Model",
+    "MLLM",
+    "low-variance group filtering",
+    "UniWorld-V2",
+    "ImgEdit",
+    "GEdit-Bench"
+  ],
+  "authors": [
+    "Zongjian Li",
+    "Zheyuan Liu",
+    "Qihui Zhang",
+    "Bin Lin",
+    "Shenghai Yuan",
+    "Zhiyuan Yan",
+    "Yang Ye",
+    "Wangbo Yu",
+    "Yuwei Niu",
+    "Li Yuan"
+  ]
+}

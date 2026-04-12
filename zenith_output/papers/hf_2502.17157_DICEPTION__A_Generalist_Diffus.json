@@ -1,0 +1,27 @@
+{
+  "id": "2502.17157",
+  "title": "DICEPTION: A Generalist Diffusion Model for Visual Perceptual Tasks",
+  "abstract": "Our primary goal here is to create a good, generalist perception model that\ncan tackle multiple tasks, within limits on computational resources and\ntraining data. To achieve this, we resort to text-to-image diffusion models\npre-trained on billions of images. Our exhaustive evaluation metrics\ndemonstrate that DICEPTION effectively tackles multiple perception tasks,\nachieving performance on par with state-of-the-art models. We achieve results\non par with SAM-vit-h using only 0.06% of their data (e.g., 600K vs. 1B\npixel-level annotated images). Inspired by Wang et al., DICEPTION formulates\nthe outputs of various perception tasks using color encoding; and we show that\nthe strategy of assigning random colors to different instances is highly\neffective in both entity segmentation and semantic segmentation. Unifying\nvarious perception tasks as conditional image generation enables us to fully\nleverage pre-trained text-to-image models. Thus, DICEPTION can be efficiently\ntrained at a cost of orders of magnitude lower, compared to conventional models\nthat were trained from scratch. When adapting our model to other tasks, it only\nrequires fine-tuning on as few as 50 images and 1% of its parameters. DICEPTION\nprovides valuable insights and a more promising solution for visual generalist\nmodels.",
+  "hf_url": "https://huggingface.co/papers/2502.17157",
+  "arxiv_url": "https://arxiv.org/abs/2502.17157",
+  "published_at": "2025-02-24T13:51:06.000Z",
+  "upvotes": 52,
+  "github_url": "https://github.com/aim-uofa/Diception",
+  "org": null,
+  "tags": [
+    "text-to-image diffusion models",
+    "perception tasks",
+    "color encoding",
+    "conditional image generation"
+  ],
+  "authors": [
+    "Canyu Zhao",
+    "Mingyu Liu",
+    "Huanyi Zheng",
+    "Muzhi Zhu",
+    "Zhiyue Zhao",
+    "Hao Chen",
+    "Tong He",
+    "Chunhua Shen"
+  ]
+}

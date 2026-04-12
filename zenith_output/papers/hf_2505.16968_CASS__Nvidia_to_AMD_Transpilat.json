@@ -1,0 +1,35 @@
+{
+  "id": "2505.16968",
+  "title": "CASS: Nvidia to AMD Transpilation with Data, Models, and Benchmark",
+  "abstract": "We introduce CASS, the first large-scale dataset and model suite for\ncross-architecture GPU code transpilation, targeting both source-level (CUDA\nleftrightarrow HIP) and assembly-level (Nvidia SASS leftrightarrow AMD\nRDNA3) translation. The dataset comprises 70k verified code pairs across host\nand device, addressing a critical gap in low-level GPU code portability.\nLeveraging this resource, we train the CASS family of domain-specific language\nmodels, achieving 95% source translation accuracy and 37.5% assembly\ntranslation accuracy, substantially outperforming commercial baselines such as\nGPT-4o, Claude, and Hipify. Our generated code matches native performance in\nover 85% of test cases, preserving runtime and memory behavior. To support\nrigorous evaluation, we introduce CASS-Bench, a curated benchmark spanning 16\nGPU domains with ground-truth execution. All data, models, and evaluation tools\nare released as open source to foster progress in GPU compiler tooling, binary\ncompatibility, and LLM-guided hardware translation. Dataset and benchmark are\non\nhttps://huggingface.co/datasets/MBZUAI/cass{blue{HuggingFace}},\nwith code at\nhttps://github.com/GustavoStahl/CASS{blue{GitHub}}.",
+  "hf_url": "https://huggingface.co/papers/2505.16968",
+  "arxiv_url": "https://arxiv.org/abs/2505.16968",
+  "published_at": "2025-05-22T17:48:53.000Z",
+  "upvotes": 40,
+  "github_url": "https://github.com/GustavoStahl/CASS",
+  "org": "MBZUAI",
+  "tags": [
+    "cross-architecture GPU code transpilation",
+    "CASS",
+    "CUDA",
+    "HIP",
+    "Nvidia SASS",
+    "AMD RDNA3",
+    "domain-specific language models",
+    "source translation accuracy",
+    "assembly translation accuracy",
+    "native performance",
+    "CASS-Bench",
+    "GPU compiler tooling",
+    "binary compatibility",
+    "LLM-guided hardware translation"
+  ],
+  "authors": [
+    "Ahmed Heakl",
+    "Sarim Hashmi",
+    "Gustavo Bertolo Stahl",
+    "Seung Hun Eddie Han",
+    "Salman Khan",
+    "Abdulrahman Mahmoud"
+  ]
+}

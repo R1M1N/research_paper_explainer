@@ -1,0 +1,33 @@
+{
+  "id": "2509.22613",
+  "title": "Benefits and Pitfalls of Reinforcement Learning for Language Model\n  Planning: A Theoretical Perspective",
+  "abstract": "Recent reinforcement learning (RL) methods have substantially enhanced the\nplanning capabilities of Large Language Models (LLMs), yet the theoretical\nbasis for their effectiveness remains elusive. In this work, we investigate\nRL's benefits and limitations through a tractable graph-based abstraction,\nfocusing on policy gradient (PG) and Q-learning methods. Our theoretical\nanalyses reveal that supervised fine-tuning (SFT) may introduce\nco-occurrence-based spurious solutions, whereas RL achieves correct planning\nprimarily through exploration, underscoring exploration's role in enabling\nbetter generalization. However, we also show that PG suffers from diversity\ncollapse, where output diversity decreases during training and persists even\nafter perfect accuracy is attained. By contrast, Q-learning provides two key\nadvantages: off-policy learning and diversity preservation at convergence. We\nfurther demonstrate that careful reward design is necessary to prevent reward\nhacking in Q-learning. Finally, applying our framework to the real-world\nplanning benchmark Blocksworld, we confirm that these behaviors manifest in\npractice.",
+  "hf_url": "https://huggingface.co/papers/2509.22613",
+  "arxiv_url": "https://arxiv.org/abs/2509.22613",
+  "published_at": "2025-09-26T17:39:48.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": "MicrosoftResearch",
+  "tags": [
+    "reinforcement learning",
+    "Large Language Models",
+    "policy gradient",
+    "Q-learning",
+    "supervised fine-tuning",
+    "co-occurrence-based spurious solutions",
+    "diversity collapse",
+    "off-policy learning",
+    "reward hacking",
+    "Blocksworld"
+  ],
+  "authors": [
+    "Siwei Wang",
+    "Yifei Shen",
+    "Haoran Sun",
+    "Shi Feng",
+    "Shang-Hua Teng",
+    "Li Dong",
+    "Yaru Hao",
+    "Wei Chen"
+  ]
+}

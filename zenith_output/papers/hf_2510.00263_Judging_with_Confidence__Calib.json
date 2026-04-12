@@ -1,0 +1,38 @@
+{
+  "id": "2510.00263",
+  "title": "Judging with Confidence: Calibrating Autoraters to Preference\n  Distributions",
+  "abstract": "The alignment of large language models (LLMs) with human values increasingly\nrelies on using other LLMs as automated judges, or ``autoraters''. However,\ntheir reliability is limited by a foundational issue: they are trained on\ndiscrete preference labels, forcing a single ground truth onto tasks that are\noften subjective, ambiguous, or nuanced. We argue that a reliable autorater\nmust learn to model the full distribution of preferences defined by a target\npopulation. In this paper, we propose a general framework for calibrating\nprobabilistic autoraters to any given preference distribution. We formalize the\nproblem and present two learning methods tailored to different data conditions:\n1) a direct supervised fine-tuning for dense, probabilistic labels, and 2) a\nreinforcement learning approach for sparse, binary labels. Our empirical\nresults show that finetuning autoraters with a distribution-matching objective\nleads to verbalized probability predictions that are better aligned with the\ntarget preference distribution, with improved calibration and significantly\nlower positional bias, all while preserving performance on objective tasks.",
+  "hf_url": "https://huggingface.co/papers/2510.00263",
+  "arxiv_url": "https://arxiv.org/abs/2510.00263",
+  "published_at": "2025-09-30T20:36:41.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": "google",
+  "tags": [
+    "large language models",
+    "LLMs",
+    "autoraters",
+    "preference labels",
+    "probabilistic autoraters",
+    "distribution-matching objective",
+    "verbalized probability predictions",
+    "calibration",
+    "positional bias"
+  ],
+  "authors": [
+    "Zhuohang Li",
+    "Xiaowei Li",
+    "Chengyu Huang",
+    "Guowang Li",
+    "Katayoon Goshvadi",
+    "Bo Dai",
+    "Dale Schuurmans",
+    "Paul Zhou",
+    "Hamid Palangi",
+    "Yiwen Song",
+    "Palash Goyal",
+    "Murat Kantarcioglu",
+    "Bradley A. Malin",
+    "Yuan Xue"
+  ]
+}

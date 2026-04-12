@@ -1,0 +1,25 @@
+{
+  "id": "2506.04462",
+  "title": "Watermarking Degrades Alignment in Language Models: Analysis and\n  Mitigation",
+  "abstract": "Watermarking techniques for large language models (LLMs) can significantly\nimpact output quality, yet their effects on truthfulness, safety, and\nhelpfulness remain critically underexamined. This paper presents a systematic\nanalysis of how two popular watermarking approaches-Gumbel and KGW-affect these\ncore alignment properties across four aligned LLMs. Our experiments reveal two\ndistinct degradation patterns: guard attenuation, where enhanced helpfulness\nundermines model safety, and guard amplification, where excessive caution\nreduces model helpfulness. These patterns emerge from watermark-induced shifts\nin token distribution, surfacing the fundamental tension that exists between\nalignment objectives.\n  To mitigate these degradations, we propose Alignment Resampling (AR), an\ninference-time sampling method that uses an external reward model to restore\nalignment. We establish a theoretical lower bound on the improvement in\nexpected reward score as the sample size is increased and empirically\ndemonstrate that sampling just 2-4 watermarked generations effectively recovers\nor surpasses baseline (unwatermarked) alignment scores. To overcome the limited\nresponse diversity of standard Gumbel watermarking, our modified implementation\nsacrifices strict distortion-freeness while maintaining robust detectability,\nensuring compatibility with AR. Experimental results confirm that AR\nsuccessfully recovers baseline alignment in both watermarking approaches, while\nmaintaining strong watermark detectability. This work reveals the critical\nbalance between watermark strength and model alignment, providing a simple\ninference-time solution to responsibly deploy watermarked LLMs in practice.",
+  "hf_url": "https://huggingface.co/papers/2506.04462",
+  "arxiv_url": "https://arxiv.org/abs/2506.04462",
+  "published_at": "2025-06-04T21:29:07.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/dapurv5/alignmark",
+  "org": null,
+  "tags": [
+    "Gumbel",
+    "KGW",
+    "Alignment Resampling",
+    "token distribution",
+    "alignment objectives",
+    "expected reward score",
+    "sample size"
+  ],
+  "authors": [
+    "Apurv Verma",
+    "NhatHai Phan",
+    "Shubhendu Trivedi"
+  ]
+}

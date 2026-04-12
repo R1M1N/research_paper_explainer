@@ -1,0 +1,43 @@
+{
+  "id": "2509.24006",
+  "title": "SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable\n  Sparse-Linear Attention",
+  "abstract": "In Diffusion Transformer (DiT) models, particularly for video generation,\nattention latency is a major bottleneck due to the long sequence length and the\nquadratic complexity. We find that attention weights can be separated into two\nparts: a small fraction of large weights with high rank and the remaining\nweights with very low rank. This naturally suggests applying sparse\nacceleration to the first part and low-rank acceleration to the second. Based\non this finding, we propose SLA (Sparse-Linear Attention), a trainable\nattention method that fuses sparse and linear attention to accelerate diffusion\nmodels. SLA classifies attention weights into critical, marginal, and\nnegligible categories, applying O(N^2) attention to critical weights, O(N)\nattention to marginal weights, and skipping negligible ones. SLA combines these\ncomputations into a single GPU kernel and supports both forward and backward\npasses. With only a few fine-tuning steps using SLA, DiT models achieve a 20x\nreduction in attention computation, resulting in significant acceleration\nwithout loss of generation quality. Experiments show that SLA reduces attention\ncomputation by 95% without degrading end-to-end generation quality,\noutperforming baseline methods. In addition, we implement an efficient GPU\nkernel for SLA, which yields a 13.7x speedup in attention computation and a\n2.2x end-to-end speedup in video generation on Wan2.1-1.3B.",
+  "hf_url": "https://huggingface.co/papers/2509.24006",
+  "arxiv_url": "https://arxiv.org/abs/2509.24006",
+  "published_at": "2025-09-28T17:58:59.000Z",
+  "upvotes": 118,
+  "github_url": "https://github.com/thu-ml/SLA",
+  "org": "Tsinghua",
+  "tags": [
+    "Diffusion Transformer",
+    "attention latency",
+    "sequence length",
+    "quadratic complexity",
+    "sparse acceleration",
+    "low-rank acceleration",
+    "SLA",
+    "critical weights",
+    "marginal weights",
+    "negligible weights",
+    "GPU kernel",
+    "fine-tuning",
+    "attention computation",
+    "generation quality",
+    "end-to-end speedup"
+  ],
+  "authors": [
+    "Jintao Zhang",
+    "Haoxu Wang",
+    "Kai Jiang",
+    "Shuo Yang",
+    "Kaiwen Zheng",
+    "Haocheng Xi",
+    "Ziteng Wang",
+    "Hongzhou Zhu",
+    "Min Zhao",
+    "Ion Stoica",
+    "Joseph E. Gonzalez",
+    "Jun Zhu",
+    "Jianfei Chen"
+  ]
+}

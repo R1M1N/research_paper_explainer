@@ -1,0 +1,32 @@
+{
+  "id": "2505.17612",
+  "title": "Distilling LLM Agent into Small Models with Retrieval and Code Tools",
+  "abstract": "Large language models (LLMs) excel at complex reasoning tasks but remain\ncomputationally expensive, limiting their practical deployment. To address\nthis, recent works have focused on distilling reasoning capabilities into\nsmaller language models (sLMs) using chain-of-thought (CoT) traces from teacher\nLLMs. However, this approach struggles in scenarios requiring rare factual\nknowledge or precise computation, where sLMs often hallucinate due to limited\ncapability. In this work, we propose Agent Distillation, a framework for\ntransferring not only reasoning capability but full task-solving behavior from\nLLM-based agents into sLMs with retrieval and code tools. We improve agent\ndistillation along two complementary axes: (1) we introduce a prompting method\ncalled first-thought prefix to enhance the quality of teacher-generated\ntrajectories; and (2) we propose a self-consistent action generation for\nimproving test-time robustness of small agents. We evaluate our method on eight\nreasoning tasks across factual and mathematical domains, covering both\nin-domain and out-of-domain generalization. Our results show that sLMs as small\nas 0.5B, 1.5B, 3B parameters can achieve performance competitive with next-tier\nlarger 1.5B, 3B, 7B models fine-tuned using CoT distillation, demonstrating the\npotential of agent distillation for building practical, tool-using small\nagents. Our code is available at https://github.com/Nardien/agent-distillation.",
+  "hf_url": "https://huggingface.co/papers/2505.17612",
+  "arxiv_url": "https://arxiv.org/abs/2505.17612",
+  "published_at": "2025-05-23T08:20:15.000Z",
+  "upvotes": 81,
+  "github_url": "https://github.com/Nardien/agent-distillation",
+  "org": null,
+  "tags": [
+    "Large language models",
+    "small language models",
+    "chain-of-thought",
+    "agent distillation",
+    "prompting method",
+    "first-thought prefix",
+    "self-consistent action generation",
+    "task-solving behavior",
+    "retrieval tools",
+    "code tools",
+    "in-domain generalization",
+    "out-of-domain generalization"
+  ],
+  "authors": [
+    "Minki Kang",
+    "Jongwon Jeong",
+    "Seanie Lee",
+    "Jaewoong Cho",
+    "Sung Ju Hwang"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2509.22638",
+  "title": "Language Models Can Learn from Verbal Feedback Without Scalar Rewards",
+  "abstract": "LLMs are often trained with RL from human or AI feedback, yet such methods\ntypically compress nuanced feedback into scalar rewards, discarding much of\ntheir richness and inducing scale imbalance. We propose treating verbal\nfeedback as a conditioning signal. Inspired by language priors in text-to-image\ngeneration, which enable novel outputs from unseen prompts, we introduce the\nfeedback-conditional policy (FCP). FCP learns directly from response-feedback\npairs, approximating the feedback-conditional posterior through maximum\nlikelihood training on offline data. We further develop an online bootstrapping\nstage where the policy generates under positive conditions and receives fresh\nfeedback to refine itself. This reframes feedback-driven learning as\nconditional generation rather than reward optimization, offering a more\nexpressive way for LLMs to directly learn from verbal feedback. Our code is\navailable at https://github.com/sail-sg/feedback-conditional-policy.",
+  "hf_url": "https://huggingface.co/papers/2509.22638",
+  "arxiv_url": "https://arxiv.org/abs/2509.22638",
+  "published_at": "2025-09-26T17:58:27.000Z",
+  "upvotes": 70,
+  "github_url": "https://github.com/sail-sg/feedback-conditional-policy",
+  "org": "sail",
+  "tags": [
+    "LLMs",
+    "RL",
+    "human feedback",
+    "AI feedback",
+    "scalar rewards",
+    "feedback-conditional policy",
+    "language priors",
+    "text-to-image generation",
+    "response-feedback pairs",
+    "maximum likelihood training",
+    "offline data",
+    "online bootstrapping",
+    "conditional generation",
+    "reward optimization"
+  ],
+  "authors": [
+    "Renjie Luo",
+    "Zichen Liu",
+    "Xiangyan Liu",
+    "Chao Du",
+    "Min Lin",
+    "Wenhu Chen",
+    "Wei Lu",
+    "Tianyu Pang"
+  ]
+}

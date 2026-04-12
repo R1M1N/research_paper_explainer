@@ -1,0 +1,33 @@
+{
+  "id": "2506.11924",
+  "title": "Aligned Novel View Image and Geometry Synthesis via Cross-modal\n  Attention Instillation",
+  "abstract": "We introduce a diffusion-based framework that performs aligned novel view\nimage and geometry generation via a warping-and-inpainting methodology. Unlike\nprior methods that require dense posed images or pose-embedded generative\nmodels limited to in-domain views, our method leverages off-the-shelf geometry\npredictors to predict partial geometries viewed from reference images, and\nformulates novel-view synthesis as an inpainting task for both image and\ngeometry. To ensure accurate alignment between generated images and geometry,\nwe propose cross-modal attention distillation, where attention maps from the\nimage diffusion branch are injected into a parallel geometry diffusion branch\nduring both training and inference. This multi-task approach achieves\nsynergistic effects, facilitating geometrically robust image synthesis as well\nas well-defined geometry prediction. We further introduce proximity-based mesh\nconditioning to integrate depth and normal cues, interpolating between point\ncloud and filtering erroneously predicted geometry from influencing the\ngeneration process. Empirically, our method achieves high-fidelity\nextrapolative view synthesis on both image and geometry across a range of\nunseen scenes, delivers competitive reconstruction quality under interpolation\nsettings, and produces geometrically aligned colored point clouds for\ncomprehensive 3D completion. Project page is available at\nhttps://cvlab-kaist.github.io/MoAI.",
+  "hf_url": "https://huggingface.co/papers/2506.11924",
+  "arxiv_url": "https://arxiv.org/abs/2506.11924",
+  "published_at": "2025-06-13T16:19:00.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/cvlab-kaist/MoAI",
+  "org": null,
+  "tags": [
+    "diffusion-based framework",
+    "warping-and-inpainting",
+    "off-the-shelf geometry predictors",
+    "cross-modal attention distillation",
+    "proximity-based mesh conditioning",
+    "novel-view synthesis",
+    "multi-task approach",
+    "geometrically robust image synthesis",
+    "well-defined geometry prediction",
+    "extrapolative view synthesis",
+    "3D completion"
+  ],
+  "authors": [
+    "Min-Seop Kwak",
+    "Junho Kim",
+    "Sangdoo Yun",
+    "Dongyoon Han",
+    "Taekyoung Kim",
+    "Seungryong Kim",
+    "Jin-Hwa Kim"
+  ]
+}

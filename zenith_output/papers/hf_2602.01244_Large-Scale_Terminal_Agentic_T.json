@@ -1,0 +1,35 @@
+{
+  "id": "2602.01244",
+  "title": "Large-Scale Terminal Agentic Trajectory Generation from Dockerized Environments",
+  "abstract": "Training agentic models for terminal-based tasks critically depends on high-quality terminal trajectories that capture realistic long-horizon interactions across diverse domains. However, constructing such data at scale remains challenging due to two key requirements: \\emph{Executability}, since each instance requires a suitable and often distinct Docker environment; and \\emph{Verifiability}, because heterogeneous task outputs preclude unified, standardized verification. To address these challenges, we propose TerminalTraj, a scalable pipeline that (i) filters high-quality repositories to construct Dockerized execution environments, (ii) generates Docker-aligned task instances, and (iii) synthesizes agent trajectories with executable validation code. Using TerminalTraj, we curate 32K Docker images and generate 50,733 verified terminal trajectories across eight domains. Models trained on this data with the Qwen2.5-Coder backbone achieve consistent performance improvements on TerminalBench (TB), with gains of up to 20\\% on TB~1.0 and 10\\% on TB~2.0 over their respective backbones. Notably, TerminalTraj-32B achieves strong performance among models with fewer than 100B parameters, reaching 35.30\\% on TB~1.0 and 22.00\\% on TB~2.0, and demonstrates improved test-time scaling behavior. All code and data are available at https://github.com/Wusiwei0410/TerminalTraj.",
+  "hf_url": "https://huggingface.co/papers/2602.01244",
+  "arxiv_url": "https://arxiv.org/abs/2602.01244",
+  "published_at": "2026-02-01T14:09:23.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/multimodal-art-projection/TerminalTraj",
+  "org": null,
+  "tags": [
+    "terminal trajectories",
+    "Docker environments",
+    "executability",
+    "verifiability",
+    "TerminalBench",
+    "Qwen2.5-Coder",
+    "terminal-based tasks",
+    "agent trajectories",
+    "Docker-aligned task instances"
+  ],
+  "authors": [
+    "Siwei Wu",
+    "Yizhi Li",
+    "Yuyang Song",
+    "Wei Zhang",
+    "Yang Wang",
+    "Riza Batista-Navarro",
+    "Xian Yang",
+    "Mingjie Tang",
+    "Bryan Dai",
+    "Jian Yang",
+    "Chenghua Lin"
+  ]
+}

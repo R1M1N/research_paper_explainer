@@ -1,0 +1,29 @@
+{
+  "id": "2412.20800",
+  "title": "VMix: Improving Text-to-Image Diffusion Model with Cross-Attention\n  Mixing Control",
+  "abstract": "While diffusion models show extraordinary talents in text-to-image\ngeneration, they may still fail to generate highly aesthetic images. More\nspecifically, there is still a gap between the generated images and the\nreal-world aesthetic images in finer-grained dimensions including color,\nlighting, composition, etc. In this paper, we propose Cross-Attention Value\nMixing Control (VMix) Adapter, a plug-and-play aesthetics adapter, to upgrade\nthe quality of generated images while maintaining generality across visual\nconcepts by (1) disentangling the input text prompt into the content\ndescription and aesthetic description by the initialization of aesthetic\nembedding, and (2) integrating aesthetic conditions into the denoising process\nthrough value-mixed cross-attention, with the network connected by\nzero-initialized linear layers. Our key insight is to enhance the aesthetic\npresentation of existing diffusion models by designing a superior condition\ncontrol method, all while preserving the image-text alignment. Through our\nmeticulous design, VMix is flexible enough to be applied to community models\nfor better visual performance without retraining. To validate the effectiveness\nof our method, we conducted extensive experiments, showing that VMix\noutperforms other state-of-the-art methods and is compatible with other\ncommunity modules (e.g., LoRA, ControlNet, and IPAdapter) for image generation.\nThe project page is https://vmix-diffusion.github.io/VMix/.",
+  "hf_url": "https://huggingface.co/papers/2412.20800",
+  "arxiv_url": "https://arxiv.org/abs/2412.20800",
+  "published_at": "2024-12-30T08:47:25.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/fenfenfenfan/VMix",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "text-to-image generation",
+    "aesthetic embedding",
+    "value-mixed cross-attention",
+    "zero-initialized linear layers",
+    "community models",
+    "LoRA",
+    "ControlNet",
+    "IPAdapter"
+  ],
+  "authors": [
+    "Shaojin Wu",
+    "Fei Ding",
+    "Mengqi Huang",
+    "Wei Liu",
+    "Qian He"
+  ]
+}

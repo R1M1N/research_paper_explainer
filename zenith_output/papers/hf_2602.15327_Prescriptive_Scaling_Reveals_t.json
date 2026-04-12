@@ -1,0 +1,29 @@
+{
+  "id": "2602.15327",
+  "title": "Prescriptive Scaling Reveals the Evolution of Language Model Capabilities",
+  "abstract": "For deploying foundation models, practitioners increasingly need prescriptive scaling laws: given a pre training compute budget, what downstream accuracy is attainable with contemporary post training practice, and how stable is that mapping as the field evolves? Using large scale observational evaluations with 5k observational and 2k newly sampled data on model performance, we estimate capability boundaries, high conditional quantiles of benchmark scores as a function of log pre training FLOPs, via smoothed quantile regression with a monotone, saturating sigmoid parameterization. We validate the temporal reliability by fitting on earlier model generations and evaluating on later releases. Across various tasks, the estimated boundaries are mostly stable, with the exception of math reasoning that exhibits a consistently advancing boundary over time. We then extend our approach to analyze task dependent saturation and to probe contamination related shifts on math reasoning tasks. Finally, we introduce an efficient algorithm that recovers near full data frontiers using roughly 20% of evaluation budget. Together, our work releases the Proteus 2k, the latest model performance evaluation dataset, and introduces a practical methodology for translating compute budgets into reliable performance expectations and for monitoring when capability boundaries shift across time.",
+  "hf_url": "https://huggingface.co/papers/2602.15327",
+  "arxiv_url": "https://arxiv.org/abs/2602.15327",
+  "published_at": "2026-02-17T03:13:51.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "scaling laws",
+    "quantile regression",
+    "sigmoid parameterization",
+    "conditional quantiles",
+    "observational evaluations",
+    "model performance",
+    "compute budget",
+    "capability boundaries",
+    "temporal reliability",
+    "smoothing"
+  ],
+  "authors": [
+    "Hanlin Zhang",
+    "Jikai Jin",
+    "Vasilis Syrgkanis",
+    "Sham Kakade"
+  ]
+}

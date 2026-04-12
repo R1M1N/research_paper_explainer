@@ -1,0 +1,28 @@
+{
+  "id": "2507.04610",
+  "title": "any4: Learned 4-bit Numeric Representation for LLMs",
+  "abstract": "We present any4, a learned 4-bit weight quantization solution for large\nlanguage models (LLMs) providing arbitrary numeric representations without\nrequiring pre-processing of weights or activations. any4 yields higher accuracy\ncompared to other related 4-bit numeric representation types: int4, fp4 and\nnf4, as evaluated on a range of model sizes, generations and families (Llama 2,\nLlama 3, Mistral and Mixtral). While any4 does not require preprocessing of\nweights or activations, it is also competitive with orthogonal techniques that\nrequire such preprocessing (e.g., AWQ and GPTQ). We also experiment with any3\nand any2 and show competitiveness at lower bits. Additionally, we show that we\ncan calibrate using a single curated diverse sample rather than hundreds of\nsamples from a dataset as done in most quantization approaches. We also open\nsource tinygemm, a latency optimized GPU matrix multiplication library for\nLLMs, that implements any4 using a GPU-efficient lookup table strategy along\nwith other common quantization methods. We open source our code at\nhttps://github.com/facebookresearch/any4 .",
+  "hf_url": "https://huggingface.co/papers/2507.04610",
+  "arxiv_url": "https://arxiv.org/abs/2507.04610",
+  "published_at": "2025-07-07T01:59:47.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/facebookresearch/any4",
+  "org": null,
+  "tags": [
+    "4-bit weight quantization",
+    "LLMs",
+    "int4",
+    "fp4",
+    "nf4",
+    "AWQ",
+    "GPTQ",
+    "any3",
+    "any2",
+    "latency optimized GPU matrix multiplication",
+    "lookup table strategy"
+  ],
+  "authors": [
+    "Mostafa Elhoushi",
+    "Jeff Johnson"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2508.10478",
+  "title": "Semantic IDs for Joint Generative Search and Recommendation",
+  "abstract": "Generative models powered by Large Language Models (LLMs) are emerging as a\nunified solution for powering both recommendation and search tasks. A key\ndesign choice in these models is how to represent items, traditionally through\nunique identifiers (IDs) and more recently with Semantic IDs composed of\ndiscrete codes, obtained from embeddings. While task-specific embedding models\ncan improve performance for individual tasks, they may not generalize well in a\njoint setting. In this paper, we explore how to construct Semantic IDs that\nperform well both in search and recommendation when using a unified model. We\ncompare a range of strategies to construct Semantic IDs, looking into\ntask-specific and cross-tasks approaches, and also whether each task should\nhave its own semantic ID tokens in a joint search and recommendation generative\nmodel. Our results show that using a bi-encoder model fine-tuned on both search\nand recommendation tasks to obtain item embeddings, followed by the\nconstruction of a unified Semantic ID space provides an effective trade-off,\nenabling strong performance in both tasks. We hope these findings spark\nfollow-up work on generalisable, semantically grounded ID schemes and inform\nthe next wave of unified generative recommender architectures.",
+  "hf_url": "https://huggingface.co/papers/2508.10478",
+  "arxiv_url": "https://arxiv.org/abs/2508.10478",
+  "published_at": "2025-08-14T09:28:49.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "Semantic IDs",
+    "embeddings",
+    "bi-encoder model",
+    "task-specific embedding models",
+    "semantic ID tokens",
+    "unified Semantic ID space"
+  ],
+  "authors": [
+    "Gustavo Penha",
+    "Edoardo D'Amico",
+    "Marco De Nadai",
+    "Enrico Palumbo",
+    "Alexandre Tamborrino",
+    "Ali Vardasbi",
+    "Max Lefarov",
+    "Shawn Lin",
+    "Timothy Heath",
+    "Francesco Fabbri",
+    "Hugues Bouchard"
+  ]
+}

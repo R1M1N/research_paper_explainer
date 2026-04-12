@@ -1,0 +1,34 @@
+{
+  "id": "2510.10390",
+  "title": "RefusalBench: Generative Evaluation of Selective Refusal in Grounded\n  Language Models",
+  "abstract": "The ability of language models in RAG systems to selectively refuse to answer\nbased on flawed context is critical for safety, yet remains a significant\nfailure point. Our large-scale study reveals that even frontier models struggle\nin this setting, with refusal accuracy dropping below 50% on multi-document\ntasks, while exhibiting either dangerous overconfidence or overcaution. Static\nbenchmarks fail to reliably evaluate this capability, as models exploit\ndataset-specific artifacts and memorize test instances. We introduce\nRefusalBench, a generative methodology that programmatically creates diagnostic\ntest cases through controlled linguistic perturbation. Our framework employs\n176 distinct perturbation strategies across six categories of informational\nuncertainty and three intensity levels. Evaluation of over 30 models uncovers\nsystematic failure patterns: refusal comprises separable detection and\ncategorization skills, and neither scale nor extended reasoning improves\nperformance. We find that selective refusal is a trainable, alignment-sensitive\ncapability, offering a clear path for improvement. We release two benchmarks --\nRefusalBench-NQ (single document) and RefusalBench-GaRAGe (multi-document) --\nand our complete generation framework to enable continued, dynamic evaluation\nof this critical capability.",
+  "hf_url": "https://huggingface.co/papers/2510.10390",
+  "arxiv_url": "https://arxiv.org/abs/2510.10390",
+  "published_at": "2025-10-12T00:53:42.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": "amazon-agi",
+  "tags": [
+    "RAG systems",
+    "language models",
+    "selective refusal",
+    "refusal accuracy",
+    "dangerous overconfidence",
+    "overcaution",
+    "static benchmarks",
+    "generative methodology",
+    "controlled linguistic perturbation",
+    "perturbation strategies",
+    "informational uncertainty",
+    "intensity levels",
+    "RefusalBench-NQ",
+    "RefusalBench-GaRAGe"
+  ],
+  "authors": [
+    "Aashiq Muhamed",
+    "Leonardo F. R. Ribeiro",
+    "Markus Dreyer",
+    "Virginia Smith",
+    "Mona T. Diab"
+  ]
+}

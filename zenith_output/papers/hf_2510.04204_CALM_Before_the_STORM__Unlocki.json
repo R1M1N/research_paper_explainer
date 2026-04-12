@@ -1,0 +1,42 @@
+{
+  "id": "2510.04204",
+  "title": "CALM Before the STORM: Unlocking Native Reasoning for Optimization\n  Modeling",
+  "abstract": "Large Reasoning Models (LRMs) have demonstrated strong capabilities in\ncomplex multi-step reasoning, opening new opportunities for automating\noptimization modeling. However, existing domain adaptation methods, originally\ndesigned for earlier instruction-tuned models, often fail to exploit the\nadvanced reasoning patterns of modern LRMs -- In particular, we show that\ndirect fine-tuning on traditional non-reflective datasets leads to\nlimited gains. To fully leverage LRMs' inherent reasoning abilities, we propose\nCALM (Corrective Adaptation with Lightweight Modification), a\nframework that progressively refines LRMs within their native reasoning modes\nfor optimization modeling tasks. In CALM, an expert intervener identifies\nreasoning flaws and provides concise corrective hints, which the LRM\nincorporates to produce improved reasoning trajectories. These interventions\nmodify fewer than 2.6\\% of generated tokens, but generate high-quality data for\nsoft adaptation through supervised fine-tuning. The adapted model is then\nfurther improved through reinforcement learning. Building on CALM, we develop\nSTORM (Smart Thinking Optimization Reasoning Model), a\n4B-parameter LRM that achieves a new state-of-the-art average accuracy of\n68.9\\% across five popular optimization modeling benchmarks, matching the\nperformance of a 671B LRM. These results demonstrate that dynamic, hint-based\ndata synthesis both preserves and amplifies the native reasoning patterns of\nmodern LRMs, offering a more effective and scalable path towards expert-level\nperformance on challenging optimization modeling tasks.",
+  "hf_url": "https://huggingface.co/papers/2510.04204",
+  "arxiv_url": "https://arxiv.org/abs/2510.04204",
+  "published_at": "2025-10-05T13:38:31.000Z",
+  "upvotes": 21,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Reasoning Models",
+    "domain adaptation",
+    "fine-tuning",
+    "non-reflective datasets",
+    "CALM",
+    "corrective adaptation",
+    "lightweight modification",
+    "reasoning flaws",
+    "corrective hints",
+    "reasoning trajectories",
+    "soft adaptation",
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "STORM",
+    "Smart Thinking Optimization Reasoning Model"
+  ],
+  "authors": [
+    "Zhengyang Tang",
+    "Zihan Ye",
+    "Chenyu Huang",
+    "Xuhan Huang",
+    "Chengpeng Li",
+    "Sihang Li",
+    "Guanhua Chen",
+    "Ming Yan",
+    "Zizhuo Wang",
+    "Hongyuan Zha",
+    "Dayiheng Liu",
+    "Benyou Wang"
+  ]
+}

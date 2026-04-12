@@ -1,0 +1,35 @@
+{
+  "id": "2509.26618",
+  "title": "DA^2: Depth Anything in Any Direction",
+  "abstract": "Panorama has a full FoV (360^circtimes180^circ), offering a more\ncomplete visual description than perspective images. Thanks to this\ncharacteristic, panoramic depth estimation is gaining increasing traction in 3D\nvision. However, due to the scarcity of panoramic data, previous methods are\noften restricted to in-domain settings, leading to poor zero-shot\ngeneralization. Furthermore, due to the spherical distortions inherent in\npanoramas, many approaches rely on perspective splitting (e.g., cubemaps),\nwhich leads to suboptimal efficiency. To address these challenges, we propose\nDA^{2}: Depth Anything in\nAny Direction, an accurate, zero-shot generalizable, and\nfully end-to-end panoramic depth estimator. Specifically, for scaling up\npanoramic data, we introduce a data curation engine for generating high-quality\npanoramic depth data from perspective, and create sim543K panoramic\nRGB-depth pairs, bringing the total to sim607K. To further mitigate the\nspherical distortions, we present SphereViT, which explicitly leverages\nspherical coordinates to enforce the spherical geometric consistency in\npanoramic image features, yielding improved performance. A comprehensive\nbenchmark on multiple datasets clearly demonstrates DA^{2}'s SoTA\nperformance, with an average 38% improvement on AbsRel over the strongest\nzero-shot baseline. Surprisingly, DA^{2} even outperforms prior in-domain\nmethods, highlighting its superior zero-shot generalization. Moreover, as an\nend-to-end solution, DA^{2} exhibits much higher efficiency over fusion-based\napproaches. Both the code and the curated panoramic data will be released.\nProject page: https://depth-any-in-any-dir.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2509.26618",
+  "arxiv_url": "https://arxiv.org/abs/2509.26618",
+  "published_at": "2025-09-30T17:55:37.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/EnVision-Research/DA-2",
+  "org": "Tencent-Hunyuan",
+  "tags": [
+    "panoramic depth estimation",
+    "3D vision",
+    "zero-shot generalization",
+    "perspective splitting",
+    "cubemaps",
+    "data curation engine",
+    "SphereViT",
+    "spherical coordinates",
+    "spherical geometric consistency",
+    "AbsRel",
+    "in-domain methods",
+    "fusion-based approaches"
+  ],
+  "authors": [
+    "Haodong Li",
+    "Wangguangdong Zheng",
+    "Jing He",
+    "Yuhao Liu",
+    "Xin Lin",
+    "Xin Yang",
+    "Ying-Cong Chen",
+    "Chunchao Guo"
+  ]
+}

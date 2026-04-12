@@ -1,0 +1,32 @@
+{
+  "id": "2502.05415",
+  "title": "Show-o Turbo: Towards Accelerated Unified Multimodal Understanding and\n  Generation",
+  "abstract": "There has been increasing research interest in building unified multimodal\nunderstanding and generation models, among which Show-o stands as a notable\nrepresentative, demonstrating great promise for both text-to-image and\nimage-to-text generation. The inference of Show-o involves progressively\ndenoising image tokens and autoregressively decoding text tokens, and hence,\nunfortunately, suffers from inefficiency issues from both sides. This paper\nintroduces Show-o Turbo to bridge the gap. We first identify a unified\ndenoising perspective for the generation of images and text in Show-o based on\nthe parallel decoding of text tokens. We then propose to extend consistency\ndistillation (CD), a qualified approach for shortening the denoising process of\ndiffusion models, to the multimodal denoising trajectories of Show-o. We\nintroduce a trajectory segmentation strategy and a curriculum learning\nprocedure to improve the training convergence. Empirically, in text-to-image\ngeneration, Show-o Turbo displays a GenEval score of 0.625 at 4 sampling steps\nwithout using classifier-free guidance (CFG), outperforming that of the\noriginal Show-o with 8 steps and CFG; in image-to-text generation, Show-o Turbo\nexhibits a 1.5x speedup without significantly sacrificing performance. The code\nis available at https://github.com/zhijie-group/Show-o-Turbo.",
+  "hf_url": "https://huggingface.co/papers/2502.05415",
+  "arxiv_url": "https://arxiv.org/abs/2502.05415",
+  "published_at": "2025-02-08T02:52:25.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/zhijie-group/unicms",
+  "org": null,
+  "tags": [
+    "denoising",
+    "inference",
+    "Show-o",
+    "text-to-image generation",
+    "image-to-text generation",
+    "parallel decoding",
+    "consistency distillation",
+    "trajectory segmentation",
+    "curriculum learning",
+    "GenEval score",
+    "classifier-free guidance"
+  ],
+  "authors": [
+    "Chenkai Xu",
+    "Xu Wang",
+    "Zhenyi Liao",
+    "Yishun Li",
+    "Tianqi Hou",
+    "Zhijie Deng"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2601.14750",
+  "title": "Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning",
+  "abstract": "Chain-of-Thought (CoT) prompting has achieved remarkable success in unlocking the reasoning capabilities of Large Language Models (LLMs). Although CoT prompting enhances reasoning, its verbosity imposes substantial computational overhead. Recent works often focus exclusively on outcome alignment and lack supervision on the intermediate reasoning process. These deficiencies obscure the analyzability of the latent reasoning chain. To address these challenges, we introduce Render-of-Thought (RoT), the first framework to reify the reasoning chain by rendering textual steps into images, making the latent rationale explicit and traceable. Specifically, we leverage the vision encoders of existing Vision Language Models (VLMs) as semantic anchors to align the vision embeddings with the textual space. This design ensures plug-and-play implementation without incurring additional pre-training overhead. Extensive experiments on mathematical and logical reasoning benchmarks demonstrate that our method achieves 3-4x token compression and substantial inference acceleration compared to explicit CoT. Furthermore, it maintains competitive performance against other methods, validating the feasibility of this paradigm. Our code is available at https://github.com/TencentBAC/RoT",
+  "hf_url": "https://huggingface.co/papers/2601.14750",
+  "arxiv_url": "https://arxiv.org/abs/2601.14750",
+  "published_at": "2026-01-21T08:09:25.000Z",
+  "upvotes": 17,
+  "github_url": null,
+  "org": "tencent",
+  "tags": [
+    "Chain-of-Thought prompting",
+    "Large Language Models",
+    "vision encoders",
+    "Vision Language Models",
+    "token compression",
+    "inference acceleration",
+    "reasoning chain",
+    "semantic anchors",
+    "latent reasoning",
+    "traceability"
+  ],
+  "authors": [
+    "Yifan Wang",
+    "Shiyu Li",
+    "Peiming Li",
+    "Xiaochen Yang",
+    "Yang Tang",
+    "Zheng Wei"
+  ]
+}

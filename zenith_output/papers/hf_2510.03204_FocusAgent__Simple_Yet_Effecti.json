@@ -1,0 +1,33 @@
+{
+  "id": "2510.03204",
+  "title": "FocusAgent: Simple Yet Effective Ways of Trimming the Large Context of\n  Web Agents",
+  "abstract": "Web agents powered by large language models (LLMs) must process lengthy web\npage observations to complete user goals; these pages often exceed tens of\nthousands of tokens. This saturates context limits and increases computational\ncost processing; moreover, processing full pages exposes agents to security\nrisks such as prompt injection. Existing pruning strategies either discard\nrelevant content or retain irrelevant context, leading to suboptimal action\nprediction. We introduce FocusAgent, a simple yet effective approach that\nleverages a lightweight LLM retriever to extract the most relevant lines from\naccessibility tree (AxTree) observations, guided by task goals. By pruning\nnoisy and irrelevant content, FocusAgent enables efficient reasoning while\nreducing vulnerability to injection attacks. Experiments on WorkArena and\nWebArena benchmarks show that FocusAgent matches the performance of strong\nbaselines, while reducing observation size by over 50%. Furthermore, a variant\nof FocusAgent significantly reduces the success rate of prompt-injection\nattacks, including banner and pop-up attacks, while maintaining task success\nperformance in attack-free settings. Our results highlight that targeted\nLLM-based retrieval is a practical and robust strategy for building web agents\nthat are efficient, effective, and secure.",
+  "hf_url": "https://huggingface.co/papers/2510.03204",
+  "arxiv_url": "https://arxiv.org/abs/2510.03204",
+  "published_at": "2025-10-03T17:41:30.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLM",
+    "accessibility tree",
+    "AxTree",
+    "prompt injection",
+    "WorkArena",
+    "WebArena",
+    "targeted LLM-based retrieval"
+  ],
+  "authors": [
+    "Imene Kerboua",
+    "Sahar Omidi Shayegan",
+    "Megh Thakkar",
+    "Xing Han L\u00f9",
+    "L\u00e9o Boisvert",
+    "Massimo Caccia",
+    "J\u00e9r\u00e9my Espinas",
+    "Alexandre Aussem",
+    "V\u00e9ronique Eglin",
+    "Alexandre Lacoste"
+  ]
+}

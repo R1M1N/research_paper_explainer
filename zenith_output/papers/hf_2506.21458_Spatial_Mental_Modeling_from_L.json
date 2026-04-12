@@ -1,0 +1,38 @@
+{
+  "id": "2506.21458",
+  "title": "Spatial Mental Modeling from Limited Views",
+  "abstract": "Can Vision Language Models (VLMs) imagine the full scene from just a few\nviews, like humans do? Humans form spatial mental models, internal\nrepresentations of unseen space, to reason about layout, perspective, and\nmotion. Our new MindCube benchmark with 21,154 questions across 3,268 images\nexposes this critical gap, where existing VLMs exhibit near-random performance.\nUsing MindCube, we systematically evaluate how well VLMs build robust spatial\nmental models through representing positions (cognitive mapping), orientations\n(perspective-taking), and dynamics (mental simulation for \"what-if\" movements).\nWe then explore three approaches to help VLMs approximate spatial mental\nmodels, including unseen intermediate views, natural language reasoning chains,\nand cognitive maps. The significant improvement comes from a synergistic\napproach, \"map-then-reason\", that jointly trains the model to first generate a\ncognitive map and then reason upon it. By training models to reason over these\ninternal maps, we boosted accuracy from 37.8% to 60.8% (+23.0%). Adding\nreinforcement learning pushed performance even further to 70.7% (+32.9%). Our\nkey insight is that such scaffolding of spatial mental models, actively\nconstructing and utilizing internal structured spatial representations with\nflexible reasoning processes, significantly improves understanding of\nunobservable space.",
+  "hf_url": "https://huggingface.co/papers/2506.21458",
+  "arxiv_url": "https://arxiv.org/abs/2506.21458",
+  "published_at": "2025-06-26T16:38:19.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/qinengwang-aiden/mindcube",
+  "org": null,
+  "tags": [
+    "Vision Language Models",
+    "MindCube",
+    "spatial mental models",
+    "cognitive mapping",
+    "perspective-taking",
+    "mental simulation",
+    "cognitive maps",
+    "map-then-reason",
+    "reinforcement learning"
+  ],
+  "authors": [
+    "Baiqiao Yin",
+    "Qineng Wang",
+    "Pingyue Zhang",
+    "Jianshu Zhang",
+    "Kangrui Wang",
+    "Zihan Wang",
+    "Jieyu Zhang",
+    "Keshigeyan Chandrasegaran",
+    "Han Liu",
+    "Ranjay Krishna",
+    "Saining Xie",
+    "Manling Li",
+    "Jiajun Wu",
+    "Li Fei-Fei"
+  ]
+}

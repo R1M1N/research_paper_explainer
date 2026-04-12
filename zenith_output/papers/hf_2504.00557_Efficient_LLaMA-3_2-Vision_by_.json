@@ -1,0 +1,31 @@
+{
+  "id": "2504.00557",
+  "title": "Efficient LLaMA-3.2-Vision by Trimming Cross-attended Visual Features",
+  "abstract": "Visual token reduction lowers inference costs caused by extensive image\nfeatures in large vision-language models (LVLMs). Unlike relevant studies that\nprune tokens in self-attention-only LVLMs, our work uniquely addresses\ncross-attention-based models, which achieve superior performance. We identify\nthat the key-value (KV) cache size for image tokens in cross-attention layers\nsignificantly exceeds that of text tokens in self-attention layers, posing a\nmajor compute bottleneck. To mitigate this issue, we exploit the sparse nature\nin cross-attention maps to selectively prune redundant visual features. Our\nTrimmed Llama effectively reduces KV cache demands without requiring additional\ntraining. By benefiting from 50%-reduced visual features, our model can reduce\ninference latency and memory usage while achieving benchmark parity.",
+  "hf_url": "https://huggingface.co/papers/2504.00557",
+  "arxiv_url": "https://arxiv.org/abs/2504.00557",
+  "published_at": "2025-04-01T09:10:32.000Z",
+  "upvotes": 15,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "key-value cache",
+    "cross-attention",
+    "visual features",
+    "inference latency",
+    "memory usage",
+    "benchmark parity",
+    "Trimmed Llama"
+  ],
+  "authors": [
+    "Jewon Lee",
+    "Ki-Ung Song",
+    "Seungmin Yang",
+    "Donguk Lim",
+    "Jaeyeon Kim",
+    "Wooksu Shin",
+    "Bo-Kyeong Kim",
+    "Yong Jae Lee",
+    "Tae-Ho Kim"
+  ]
+}

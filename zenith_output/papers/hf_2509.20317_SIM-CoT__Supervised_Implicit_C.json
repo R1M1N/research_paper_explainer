@@ -1,0 +1,39 @@
+{
+  "id": "2509.20317",
+  "title": "SIM-CoT: Supervised Implicit Chain-of-Thought",
+  "abstract": "Implicit Chain-of-Thought (CoT) methods present a promising, token-efficient\nalternative to explicit CoT reasoning in Large Language Models (LLMs), but a\npersistent performance gap has limited the application of implicit CoT. We\nidentify a core latent instability issue by scaling the computational budget of\nimplicit CoT approaches: as we increase the number of implicit reasoning tokens\nto enhance performance, the training process often becomes unstable and\ncollapses. Our analysis reveals that this instability arises from the latent\nrepresentations becoming homogeneous and losing their semantic diversity, a\nfailure caused by insufficient step-level supervision in existing implicit CoT\napproaches. To address this issue, we propose SIM-CoT, a plug-and-play training\nmodule that introduces step-level supervision to stabilize and enrich the\nlatent reasoning space. Specifically, SIM-CoT employs an auxiliary decoder\nduring training to align each implicit token with its corresponding explicit\nreasoning step, ensuring that latent states capture distinct and meaningful\ninformation. The proposed auxiliary decoder is removed during inference,\npreserving the computational efficiency of implicit CoT methods with no added\noverhead. In addition, the auxiliary decoder affords interpretability of\nimplicit reasoning by projecting each latent token onto an explicit reasoning\nvocabulary, enabling per-step visualization of semantic roles and diagnosis.\nSIM-CoT significantly enhances both the in-domain accuracy and out-of-domain\nstability of various implicit CoT methods, boosting baselines like Coconut by\n+8.2% on GPT-2 and CODI by +3.0% on LLaMA-3.1 8B. Demonstrating strong\nscalability, SIM-CoT also surpasses the explicit CoT baseline on GPT-2 by 2.1%\nwith 2.3\\times greater token efficiency, while substantially closing the\nperformance gap on larger models like LLaMA-3.1 8B.",
+  "hf_url": "https://huggingface.co/papers/2509.20317",
+  "arxiv_url": "https://arxiv.org/abs/2509.20317",
+  "published_at": "2025-09-24T17:01:32.000Z",
+  "upvotes": 42,
+  "github_url": "https://github.com/InternLM/SIM-CoT",
+  "org": "internlm",
+  "tags": [
+    "implicit Chain-of-Thought",
+    "explicit Chain-of-Thought",
+    "Large Language Models",
+    "latent instability",
+    "step-level supervision",
+    "SIM-CoT",
+    "auxiliary decoder",
+    "latent representations",
+    "semantic diversity",
+    "in-domain accuracy",
+    "out-of-domain stability",
+    "Coconut",
+    "CODI",
+    "GPT-2",
+    "LLaMA-3.1 8B",
+    "token efficiency"
+  ],
+  "authors": [
+    "Xilin Wei",
+    "Xiaoran Liu",
+    "Yuhang Zang",
+    "Xiaoyi Dong",
+    "Yuhang Cao",
+    "Jiaqi Wang",
+    "Xipeng Qiu",
+    "Dahua Lin"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2509.21319",
+  "title": "RLBFF: Binary Flexible Feedback to bridge between Human Feedback &\n  Verifiable Rewards",
+  "abstract": "Reinforcement Learning with Human Feedback (RLHF) and Reinforcement Learning\nwith Verifiable Rewards (RLVR) are the main RL paradigms used in LLM\npost-training, each offering distinct advantages. However, RLHF struggles with\ninterpretability and reward hacking because it relies on human judgments that\nusually lack explicit criteria, whereas RLVR is limited in scope by its focus\non correctness-based verifiers. We propose Reinforcement Learning with Binary\nFlexible Feedback (RLBFF), which combines the versatility of human-driven\npreferences with the precision of rule-based verification, enabling reward\nmodels to capture nuanced aspects of response quality beyond mere correctness.\nRLBFF extracts principles that can be answered in a binary fashion (e.g.\naccuracy of information: yes, or code readability: no) from natural language\nfeedback. Such principles can then be used to ground Reward Model training as\nan entailment task (response satisfies or does not satisfy an arbitrary\nprinciple). We show that Reward Models trained in this manner can outperform\nBradley-Terry models when matched for data and achieve top performance on\nRM-Bench (86.2%) and JudgeBench (81.4%, #1 on leaderboard as of September 24,\n2025). Additionally, users can specify principles of interest at inference time\nto customize the focus of our reward models, in contrast to Bradley-Terry\nmodels. Finally, we present a fully open source recipe (including data) to\nalign Qwen3-32B using RLBFF and our Reward Model, to match or exceed the\nperformance of o3-mini and DeepSeek R1 on general alignment benchmarks of\nMT-Bench, WildBench, and Arena Hard v2 (at <5% of the inference cost).",
+  "hf_url": "https://huggingface.co/papers/2509.21319",
+  "arxiv_url": "https://arxiv.org/abs/2509.21319",
+  "published_at": "2025-09-25T16:19:06.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": "nvidia",
+  "tags": [
+    "Reinforcement Learning with Human Feedback (RLHF)",
+    "Reinforcement Learning with Verifiable Rewards (RLVR)",
+    "Reinforcement Learning with Binary Flexible Feedback (RLBFF)",
+    "reward models",
+    "entailment task",
+    "RM-Bench",
+    "JudgeBench",
+    "MT-Bench",
+    "WildBench",
+    "Arena Hard v2"
+  ],
+  "authors": [
+    "Zhilin Wang",
+    "Jiaqi Zeng",
+    "Olivier Delalleau",
+    "Ellie Evans",
+    "Daniel Egert",
+    "Hoo-Chang Shin",
+    "Felipe Soares",
+    "Yi Dong",
+    "Oleksii Kuchaiev"
+  ]
+}

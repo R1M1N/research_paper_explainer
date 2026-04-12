@@ -1,0 +1,40 @@
+{
+  "id": "2507.10532",
+  "title": "Reasoning or Memorization? Unreliable Results of Reinforcement Learning\n  Due to Data Contamination",
+  "abstract": "The reasoning capabilities of large language models (LLMs) have been a\nlongstanding focus of research. Recent works have further enhanced these\ncapabilities using reinforcement learning (RL), with many new methods claiming\nsignificant improvements with minimal or no external supervision. Surprisingly,\nsome studies even suggest that random or incorrect reward signals can enhance\nreasoning performance. However, these breakthroughs are mostly reported on the\nQwen2.5 model family and evaluated on well-known benchmarks such as MATH-500,\nAMC, and AIME, while failing to achieve similar gains on other models like\nLlama, which warrants further investigation. Our analysis shows that although\nQwen2.5 achieves strong mathematical reasoning performance, its pretraining on\nlarge-scale web corpora makes it vulnerable to data contamination in popular\nbenchmarks. As a result, results derived from these benchmarks may be\nunreliable. To address this, we introduce a generator that produces fully\nsynthetic arithmetic problems of arbitrary length and difficulty, yielding a\nclean dataset we call RandomCalculation. Using these leakage-free datasets, we\nshow that only accurate reward signals consistently improve performance, while\nnoisy or incorrect signals do not. We advocate for evaluating RL methods on\nuncontaminated benchmarks and across diverse model families to ensure\ntrustworthy conclusions.",
+  "hf_url": "https://huggingface.co/papers/2507.10532",
+  "arxiv_url": "https://arxiv.org/abs/2507.10532",
+  "published_at": "2025-07-14T17:55:15.000Z",
+  "upvotes": 90,
+  "github_url": "https://github.com/wumingqi/LLM-Math-Evaluation",
+  "org": null,
+  "tags": [
+    "large language models",
+    "reinforcement learning",
+    "Qwen2.5",
+    "MATH-500",
+    "AMC",
+    "AIME",
+    "Llama",
+    "pretraining",
+    "web corpora",
+    "data contamination",
+    "synthetic arithmetic problems",
+    "RandomCalculation",
+    "leakage-free datasets"
+  ],
+  "authors": [
+    "Mingqi Wu",
+    "Zhihao Zhang",
+    "Qiaole Dong",
+    "Zhiheng Xi",
+    "Jun Zhao",
+    "Senjie Jin",
+    "Xiaoran Fan",
+    "Yuhao Zhou",
+    "Yanwei Fu",
+    "Qin Liu",
+    "Songyang Zhang",
+    "Qi Zhang"
+  ]
+}

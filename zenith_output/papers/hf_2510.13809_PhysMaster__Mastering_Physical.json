@@ -1,0 +1,25 @@
+{
+  "id": "2510.13809",
+  "title": "PhysMaster: Mastering Physical Representation for Video Generation via\n  Reinforcement Learning",
+  "abstract": "Video generation models nowadays are capable of generating visually realistic\nvideos, but often fail to adhere to physical laws, limiting their ability to\ngenerate physically plausible videos and serve as ''world models''. To address\nthis issue, we propose PhysMaster, which captures physical knowledge as a\nrepresentation for guiding video generation models to enhance their\nphysics-awareness. Specifically, PhysMaster is based on the image-to-video task\nwhere the model is expected to predict physically plausible dynamics from the\ninput image. Since the input image provides physical priors like relative\npositions and potential interactions of objects in the scenario, we devise\nPhysEncoder to encode physical information from it as an extra condition to\ninject physical knowledge into the video generation process. The lack of proper\nsupervision on the model's physical performance beyond mere appearance\nmotivates PhysEncoder to apply reinforcement learning with human feedback to\nphysical representation learning, which leverages feedback from generation\nmodels to optimize physical representations with Direct Preference Optimization\n(DPO) in an end-to-end manner. PhysMaster provides a feasible solution for\nimproving physics-awareness of PhysEncoder and thus of video generation,\nproving its ability on a simple proxy task and generalizability to wide-ranging\nphysical scenarios. This implies that our PhysMaster, which unifies solutions\nfor various physical processes via representation learning in the reinforcement\nlearning paradigm, can act as a generic and plug-in solution for physics-aware\nvideo generation and broader applications.",
+  "hf_url": "https://huggingface.co/papers/2510.13809",
+  "arxiv_url": "https://arxiv.org/abs/2510.13809",
+  "published_at": "2025-10-15T17:59:59.000Z",
+  "upvotes": 38,
+  "github_url": "https://github.com/KwaiVGI/PhysMaster",
+  "org": null,
+  "tags": [
+    "PhysMaster",
+    "PhysEncoder",
+    "reinforcement learning",
+    "Direct Preference Optimization",
+    "physics-aware video generation"
+  ],
+  "authors": [
+    "Sihui Ji",
+    "Xi Chen",
+    "Xin Tao",
+    "Pengfei Wan",
+    "Hengshuang Zhao"
+  ]
+}

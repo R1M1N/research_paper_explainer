@@ -1,0 +1,24 @@
+{
+  "id": "2504.08366",
+  "title": "In-2-4D: Inbetweening from Two Single-View Images to 4D Generation",
+  "abstract": "We propose a new problem, In-2-4D, for generative 4D (i.e., 3D + motion)\ninbetweening from a minimalistic input setting: two single-view images\ncapturing an object in two distinct motion states. Given two images\nrepresenting the start and end states of an object in motion, our goal is to\ngenerate and reconstruct the motion in 4D. We utilize a video interpolation\nmodel to predict the motion, but large frame-to-frame motions can lead to\nambiguous interpretations. To overcome this, we employ a hierarchical approach\nto identify keyframes that are visually close to the input states and show\nsignificant motion, then generate smooth fragments between them. For each\nfragment, we construct the 3D representation of the keyframe using Gaussian\nSplatting. The temporal frames within the fragment guide the motion, enabling\ntheir transformation into dynamic Gaussians through a deformation field. To\nimprove temporal consistency and refine 3D motion, we expand the self-attention\nof multi-view diffusion across timesteps and apply rigid transformation\nregularization. Finally, we merge the independently generated 3D motion\nsegments by interpolating boundary deformation fields and optimizing them to\nalign with the guiding video, ensuring smooth and flicker-free transitions.\nThrough extensive qualitative and quantitiave experiments as well as a user\nstudy, we show the effectiveness of our method and its components. The project\npage is available at https://in-2-4d.github.io/",
+  "hf_url": "https://huggingface.co/papers/2504.08366",
+  "arxiv_url": "https://arxiv.org/abs/2504.08366",
+  "published_at": "2025-04-11T09:01:09.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/sauradip/In-2-4D",
+  "org": null,
+  "tags": [
+    "Gaussian Splatting",
+    "multi-view diffusion",
+    "self-attention",
+    "deformation field",
+    "rigid transformation regularization"
+  ],
+  "authors": [
+    "Sauradip Nag",
+    "Daniel Cohen-Or",
+    "Hao Zhang",
+    "Ali Mahdavi-Amiri"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2505.20793",
+  "title": "Rendering-Aware Reinforcement Learning for Vector Graphics Generation",
+  "abstract": "Scalable Vector Graphics (SVG) offer a powerful format for representing\nvisual designs as interpretable code. Recent advances in vision-language models\n(VLMs) have enabled high-quality SVG generation by framing the problem as a\ncode generation task and leveraging large-scale pretraining. VLMs are\nparticularly suitable for this task as they capture both global semantics and\nfine-grained visual patterns, while transferring knowledge across vision,\nnatural language, and code domains. However, existing VLM approaches often\nstruggle to produce faithful and efficient SVGs because they never observe the\nrendered images during training. Although differentiable rendering for\nautoregressive SVG code generation remains unavailable, rendered outputs can\nstill be compared to original inputs, enabling evaluative feedback suitable for\nreinforcement learning (RL). We introduce RLRF(Reinforcement Learning from\nRendering Feedback), an RL method that enhances SVG generation in\nautoregressive VLMs by leveraging feedback from rendered SVG outputs. Given an\ninput image, the model generates SVG roll-outs that are rendered and compared\nto the original image to compute a reward. This visual fidelity feedback guides\nthe model toward producing more accurate, efficient, and semantically coherent\nSVGs. RLRF significantly outperforms supervised fine-tuning, addressing common\nfailure modes and enabling precise, high-quality SVG generation with strong\nstructural understanding and generalization.",
+  "hf_url": "https://huggingface.co/papers/2505.20793",
+  "arxiv_url": "https://arxiv.org/abs/2505.20793",
+  "published_at": "2025-05-27T06:56:00.000Z",
+  "upvotes": 13,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "code generation",
+    "large-scale pretraining",
+    "global semantics",
+    "fine-grained visual patterns",
+    "differentiable rendering",
+    "reinforcement learning",
+    "autoregressive VLMs",
+    "SVG roll-outs",
+    "visual fidelity feedback",
+    "supervised fine-tuning",
+    "structural understanding",
+    "generalization"
+  ],
+  "authors": [
+    "Juan A. Rodriguez",
+    "Haotian Zhang",
+    "Abhay Puri",
+    "Aarash Feizi",
+    "Rishav Pramanik",
+    "Pascal Wichmann",
+    "Arnab Mondal",
+    "Mohammad Reza Samsami",
+    "Rabiul Awal",
+    "Perouz Taslakian",
+    "Spandana Gella",
+    "Sai Rajeswar",
+    "David Vazquez",
+    "Christopher Pal",
+    "Marco Pedersoli"
+  ]
+}

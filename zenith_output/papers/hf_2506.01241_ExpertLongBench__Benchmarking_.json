@@ -1,0 +1,43 @@
+{
+  "id": "2506.01241",
+  "title": "ExpertLongBench: Benchmarking Language Models on Expert-Level Long-Form\n  Generation Tasks with Structured Checklists",
+  "abstract": "This paper introduces ExpertLongBench, an expert-level benchmark containing\n11 tasks from 9 domains that reflect realistic expert workflows and\napplications. Beyond question answering, the application-driven tasks in\nExpertLongBench demand long-form outputs that can exceed 5,000 tokens and\nstrict adherence to domain-specific requirements. Notably, each task in\nExpertLongBench includes a rubric, designed or validated by domain experts, to\nspecify task requirements and guide output evaluation. Furthermore, we propose\nCLEAR, an evaluation framework that supports accurate evaluation of long-form\nmodel outputs in our benchmark. To achieve fine-grained, expert-aligned\nevaluation, CLEAR derives checklists from both model outputs and references by\nextracting information corresponding to items in the task-specific rubric.\nChecklist items for model outputs are then compared with corresponding items\nfor reference outputs to assess their correctness, enabling grounded\nevaluation. We benchmark 11 large language models (LLMs) and analyze components\nin CLEAR, showing that (1) existing LLMs, with the top performer achieving only\na 26.8% F1 score, require significant improvement for expert-level tasks; (2)\nmodels can generate content corresponding to the required aspects, though often\nnot accurately; and (3) accurate checklist extraction and comparison in CLEAR\ncan be achieved by open-weight models for more scalable and low-cost usage.",
+  "hf_url": "https://huggingface.co/papers/2506.01241",
+  "arxiv_url": "https://arxiv.org/abs/2506.01241",
+  "published_at": "2025-06-02T01:39:02.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "ExpertLongBench",
+    "long-form outputs",
+    "domain-specific requirements",
+    "rubric",
+    "CLEAR",
+    "evaluation framework",
+    "checklist",
+    "large language models (LLMs)",
+    "F1 score",
+    "checklist extraction",
+    "checklist comparison"
+  ],
+  "authors": [
+    "Jie Ruan",
+    "Inderjeet Nair",
+    "Shuyang Cao",
+    "Amy Liu",
+    "Sheza Munir",
+    "Micah Pollens-Dempsey",
+    "Tiffany Chiang",
+    "Lucy Kates",
+    "Nicholas David",
+    "Sihan Chen",
+    "Ruxin Yang",
+    "Yuqian Yang",
+    "Jasmine Gump",
+    "Tessa Bialek",
+    "Vivek Sankaran",
+    "Margo Schlanger",
+    "Lu Wang"
+  ]
+}

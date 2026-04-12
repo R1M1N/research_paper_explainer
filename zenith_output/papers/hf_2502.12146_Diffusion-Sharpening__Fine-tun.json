@@ -1,0 +1,32 @@
+{
+  "id": "2502.12146",
+  "title": "Diffusion-Sharpening: Fine-tuning Diffusion Models with Denoising\n  Trajectory Sharpening",
+  "abstract": "We propose Diffusion-Sharpening, a fine-tuning approach that enhances\ndownstream alignment by optimizing sampling trajectories. Existing RL-based\nfine-tuning methods focus on single training timesteps and neglect\ntrajectory-level alignment, while recent sampling trajectory optimization\nmethods incur significant inference NFE costs. Diffusion-Sharpening overcomes\nthis by using a path integral framework to select optimal trajectories during\ntraining, leveraging reward feedback, and amortizing inference costs. Our\nmethod demonstrates superior training efficiency with faster convergence, and\nbest inference efficiency without requiring additional NFEs. Extensive\nexperiments show that Diffusion-Sharpening outperforms RL-based fine-tuning\nmethods (e.g., Diffusion-DPO) and sampling trajectory optimization methods\n(e.g., Inference Scaling) across diverse metrics including text alignment,\ncompositional capabilities, and human preferences, offering a scalable and\nefficient solution for future diffusion model fine-tuning. Code:\nhttps://github.com/Gen-Verse/Diffusion-Sharpening",
+  "hf_url": "https://huggingface.co/papers/2502.12146",
+  "arxiv_url": "https://arxiv.org/abs/2502.12146",
+  "published_at": "2025-02-17T18:57:26.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/gen-verse/diffusion-sharpening",
+  "org": null,
+  "tags": [
+    "Diffusion-Sharpening",
+    "fine-tuning",
+    "sampling trajectories",
+    "path integral framework",
+    "reward feedback",
+    "amortizing inference costs",
+    "Diffusion-DPO",
+    "Inference Scaling",
+    "text alignment",
+    "compositional capabilities",
+    "human preferences"
+  ],
+  "authors": [
+    "Ye Tian",
+    "Ling Yang",
+    "Xinchen Zhang",
+    "Yunhai Tong",
+    "Mengdi Wang",
+    "Bin Cui"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2510.15110",
+  "title": "DLER: Doing Length pEnalty Right - Incentivizing More Intelligence per\n  Token via Reinforcement Learning",
+  "abstract": "Reasoning language models such as OpenAI-o1, DeepSeek-R1, and Qwen achieve\nstrong performance via extended chains of thought but often generate\nunnecessarily long outputs. Maximizing intelligence per token--accuracy\nrelative to response length--remains an open problem. We revisit reinforcement\nlearning (RL) with the simplest length penalty--truncation--and show that\naccuracy degradation arises not from the lack of sophisticated penalties but\nfrom inadequate RL optimization. We identify three key challenges: (i) large\nbias in advantage estimation, (ii) entropy collapse, and (iii) sparse reward\nsignal. We address them with Doing Length pEnalty Right (DLER), a training\nrecipe combining batch-wise reward normalization, higher clipping, dynamic\nsampling, and a simple truncation length penalty. DLER achieves\nstate-of-the-art accuracy--efficiency trade-offs, cutting output length by over\n70 percent while surpassing all previous baseline accuracy. It also improves\ntest-time scaling: compared to DeepSeek-R1-7B, DLER-7B generates multiple\nconcise responses in parallel with 28 percent higher accuracy and lower\nlatency. We further introduce Difficulty-Aware DLER, which adaptively tightens\ntruncation on easier questions for additional efficiency gains. We also propose\nan update-selective merging method that preserves baseline accuracy while\nretaining the concise reasoning ability of the DLER model, which is useful for\nscenarios where RL training data is scarce.",
+  "hf_url": "https://huggingface.co/papers/2510.15110",
+  "arxiv_url": "https://arxiv.org/abs/2510.15110",
+  "published_at": "2025-10-16T20:05:57.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/NVlabs/DLER",
+  "org": "nvidia",
+  "tags": [
+    "reinforcement learning",
+    "advantage estimation",
+    "entropy collapse",
+    "sparse reward signal",
+    "Doing Length pEnalty Right",
+    "batch-wise reward normalization",
+    "dynamic sampling",
+    "Difficulty-Aware DLER",
+    "update-selective merging"
+  ],
+  "authors": [
+    "Shih-Yang Liu",
+    "Xin Dong",
+    "Ximing Lu",
+    "Shizhe Diao",
+    "Mingjie Liu",
+    "Min-Hung Chen",
+    "Hongxu Yin",
+    "Yu-Chiang Frank Wang",
+    "Kwang-Ting Cheng",
+    "Yejin Choi",
+    "Jan Kautz",
+    "Pavlo Molchanov"
+  ]
+}

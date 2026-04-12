@@ -1,0 +1,26 @@
+{
+  "id": "2503.02846",
+  "title": "Mask-DPO: Generalizable Fine-grained Factuality Alignment of LLMs",
+  "abstract": "Large language models (LLMs) exhibit hallucinations (i.e., unfaithful or\nnonsensical information) when serving as AI assistants in various domains.\nSince hallucinations always come with truthful content in the LLM responses,\nprevious factuality alignment methods that conduct response-level preference\nlearning inevitably introduced noises during training. Therefore, this paper\nproposes a fine-grained factuality alignment method based on Direct Preference\nOptimization (DPO), called Mask-DPO. Incorporating sentence-level factuality as\nmask signals, Mask-DPO only learns from factually correct sentences in the\npreferred samples and prevents the penalty on factual contents in the not\npreferred samples, which resolves the ambiguity in the preference learning.\nExtensive experimental results demonstrate that Mask-DPO can significantly\nimprove the factuality of LLMs responses to questions from both in-domain and\nout-of-domain datasets, although these questions and their corresponding topics\nare unseen during training. Only trained on the ANAH train set, the score of\nLlama3.1-8B-Instruct on the ANAH test set is improved from 49.19% to 77.53%,\neven surpassing the score of Llama3.1-70B-Instruct (53.44%), while its\nFactScore on the out-of-domain Biography dataset is also improved from 30.29%\nto 39.39%. We further study the generalization property of Mask-DPO using\ndifferent training sample scaling strategies and find that scaling the number\nof topics in the dataset is more effective than the number of questions. We\nprovide a hypothesis of what factual alignment is doing with LLMs, on the\nimplication of this phenomenon, and conduct proof-of-concept experiments to\nverify it. We hope the method and the findings pave the way for future research\non scaling factuality alignment.",
+  "hf_url": "https://huggingface.co/papers/2503.02846",
+  "arxiv_url": "https://arxiv.org/abs/2503.02846",
+  "published_at": "2025-03-04T18:20:24.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/open-compass/ANAH",
+  "org": null,
+  "tags": [
+    "Large language models (LLMs)",
+    "hallucinations",
+    "Direct Preference Optimization (DPO)",
+    "sentence-level factuality",
+    "Mask-DPO",
+    "factuality alignment"
+  ],
+  "authors": [
+    "Yuzhe Gu",
+    "Wenwei Zhang",
+    "Chengqi Lyu",
+    "Dahua Lin",
+    "Kai Chen"
+  ]
+}

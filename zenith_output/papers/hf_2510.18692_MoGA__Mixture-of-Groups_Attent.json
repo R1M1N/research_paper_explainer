@@ -1,0 +1,40 @@
+{
+  "id": "2510.18692",
+  "title": "MoGA: Mixture-of-Groups Attention for End-to-End Long Video Generation",
+  "abstract": "Long video generation with Diffusion Transformers (DiTs) is bottlenecked by\nthe quadratic scaling of full attention with sequence length. Since attention\nis highly redundant, outputs are dominated by a small subset of query-key\npairs. Existing sparse methods rely on blockwise coarse estimation, whose\naccuracy-efficiency trade-offs are constrained by block size. This paper\nintroduces Mixture-of-Groups Attention (MoGA), an efficient sparse attention\nthat uses a lightweight, learnable token router to precisely match tokens\nwithout blockwise estimation. Through semantic-aware routing, MoGA enables\neffective long-range interactions. As a kernel-free method, MoGA integrates\nseamlessly with modern attention stacks, including FlashAttention and sequence\nparallelism. Building on MoGA, we develop an efficient long video generation\nmodel that end-to-end produces minute-level, multi-shot, 480p videos at 24 fps,\nwith a context length of approximately 580k. Comprehensive experiments on\nvarious video generation tasks validate the effectiveness of our approach.",
+  "hf_url": "https://huggingface.co/papers/2510.18692",
+  "arxiv_url": "https://arxiv.org/abs/2510.18692",
+  "published_at": "2025-10-21T14:50:42.000Z",
+  "upvotes": 41,
+  "github_url": "https://github.com/bytedance-fanqie-ai/MoGA",
+  "org": "ByteDance",
+  "tags": [
+    "Diffusion Transformers",
+    "DiTs",
+    "full attention",
+    "sequence length",
+    "sparse attention",
+    "token router",
+    "semantic-aware routing",
+    "kernel-free method",
+    "FlashAttention",
+    "sequence parallelism",
+    "long video generation",
+    "minute-level",
+    "multi-shot",
+    "480p",
+    "24 fps",
+    "context length"
+  ],
+  "authors": [
+    "Weinan Jia",
+    "Yuning Lu",
+    "Mengqi Huang",
+    "Hualiang Wang",
+    "Binyuan Huang",
+    "Nan Chen",
+    "Mu Liu",
+    "Jidong Jiang",
+    "Zhendong Mao"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2509.25190",
+  "title": "Visual Jigsaw Post-Training Improves MLLMs",
+  "abstract": "Reinforcement learning based post-training has recently emerged as a powerful\nparadigm for enhancing the alignment and reasoning capabilities of multimodal\nlarge language models (MLLMs). While vision-centric post-training is crucial\nfor enhancing MLLMs' intrinsic understanding of visual signals, current\npost-training paradigms are predominantly text-centric, where dense visual\ninputs are only leveraged to extract sparse cues for text-based reasoning.\nThere exist a few approaches in this direction, however, they often still rely\non text as an intermediate mediator or introduce additional visual generative\ndesigns. In this work, we introduce Visual Jigsaw, a generic self-supervised\npost-training framework designed to strengthen visual understanding in MLLMs.\nVisual Jigsaw is formulated as a general ordering task: visual inputs are\npartitioned, shuffled, and the model must reconstruct the visual information by\nproducing the correct permutation in natural language. This naturally aligns\nwith reinforcement learning from verifiable rewards (RLVR), requires no\nadditional visual generative components, and derives its supervisory signal\nautomatically without any annotations. We instantiate Visual Jigsaw across\nthree visual modalities, including images, videos, and 3D data. Extensive\nexperiments demonstrate substantial improvements in fine-grained perception,\ntemporal reasoning, and 3D spatial understanding. Our findings highlight the\npotential of self-supervised vision-centric tasks in post-training MLLMs and\naim to inspire further research on vision-centric pretext designs. Project\nPage: https://penghao-wu.github.io/visual_jigsaw/",
+  "hf_url": "https://huggingface.co/papers/2509.25190",
+  "arxiv_url": "https://arxiv.org/abs/2509.25190",
+  "published_at": "2025-09-29T17:59:57.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/penghao-wu/visual_jigsaw",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "post-training",
+    "multimodal large language models",
+    "visual understanding",
+    "self-supervised",
+    "permutation task",
+    "reinforcement learning from verifiable rewards",
+    "fine-grained perception",
+    "temporal reasoning",
+    "3D spatial understanding"
+  ],
+  "authors": [
+    "Penghao Wu",
+    "Yushan Zhang",
+    "Haiwen Diao",
+    "Bo Li",
+    "Lewei Lu",
+    "Ziwei Liu"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2506.10920",
+  "title": "Decomposing MLP Activations into Interpretable Features via\n  Semi-Nonnegative Matrix Factorization",
+  "abstract": "A central goal for mechanistic interpretability has been to identify the\nright units of analysis in large language models (LLMs) that causally explain\ntheir outputs. While early work focused on individual neurons, evidence that\nneurons often encode multiple concepts has motivated a shift toward analyzing\ndirections in activation space. A key question is how to find directions that\ncapture interpretable features in an unsupervised manner. Current methods rely\non dictionary learning with sparse autoencoders (SAEs), commonly trained over\nresidual stream activations to learn directions from scratch. However, SAEs\noften struggle in causal evaluations and lack intrinsic interpretability, as\ntheir learning is not explicitly tied to the computations of the model. Here,\nwe tackle these limitations by directly decomposing MLP activations with\nsemi-nonnegative matrix factorization (SNMF), such that the learned features\nare (a) sparse linear combinations of co-activated neurons, and (b) mapped to\ntheir activating inputs, making them directly interpretable. Experiments on\nLlama 3.1, Gemma 2 and GPT-2 show that SNMF derived features outperform SAEs\nand a strong supervised baseline (difference-in-means) on causal steering,\nwhile aligning with human-interpretable concepts. Further analysis reveals that\nspecific neuron combinations are reused across semantically-related features,\nexposing a hierarchical structure in the MLP's activation space. Together,\nthese results position SNMF as a simple and effective tool for identifying\ninterpretable features and dissecting concept representations in LLMs.",
+  "hf_url": "https://huggingface.co/papers/2506.10920",
+  "arxiv_url": "https://arxiv.org/abs/2506.10920",
+  "published_at": "2025-06-12T17:33:29.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/ordavid-s/snmf-mlp-decomposition",
+  "org": null,
+  "tags": [
+    "mechanistic interpretability",
+    "large language models (LLMs)",
+    "individual neurons",
+    "activation space",
+    "dictionary learning",
+    "sparse autoencoders (SAEs)",
+    "semi-nonnegative matrix factorization (SNMF)",
+    "MLP activations",
+    "causal steering",
+    "concept representations"
+  ],
+  "authors": [
+    "Or Shafran",
+    "Atticus Geiger",
+    "Mor Geva"
+  ]
+}

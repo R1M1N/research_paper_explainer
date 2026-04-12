@@ -1,0 +1,33 @@
+{
+  "id": "2502.07374",
+  "title": "LLMs Can Easily Learn to Reason from Demonstrations Structure, not\n  content, is what matters!",
+  "abstract": "Large reasoning models (LRMs) tackle complex reasoning problems by following\nlong chain-of-thoughts (Long CoT) that incorporate reflection, backtracking,\nand self-validation. However, the training techniques and data requirements to\nelicit Long CoT remain poorly understood. In this work, we find that a Large\nLanguage model (LLM) can effectively learn Long CoT reasoning through\ndata-efficient supervised fine-tuning (SFT) and parameter-efficient low-rank\nadaptation (LoRA). With just 17k long CoT training samples, the\nQwen2.5-32B-Instruct model achieves significant improvements on a wide range of\nmath and coding benchmarks, including 56.7% (+40.0%) on AIME 2024 and 57.0%\n(+8.1%) on LiveCodeBench, competitive to the proprietary o1-preview model's\nscore of 44.6% and 59.1%. More importantly, we find that the structure of Long\nCoT is critical to the learning process, whereas the content of individual\nreasoning steps has minimal impact. Perturbations affecting content, such as\ntraining on incorrect samples or removing reasoning keywords, have little\nimpact on performance. In contrast, structural modifications that disrupt\nlogical consistency in the Long CoT, such as shuffling or deleting reasoning\nsteps, significantly degrade accuracy. For example, a model trained on Long CoT\nsamples with incorrect answers still achieves only 3.2% lower accuracy compared\nto training with fully correct samples. These insights deepen our understanding\nof how to elicit reasoning capabilities in LLMs and highlight key\nconsiderations for efficiently training the next generation of reasoning\nmodels. This is the academic paper of our previous released Sky-T1-32B-Preview\nmodel. Codes are available at https://github.com/NovaSky-AI/SkyThought.",
+  "hf_url": "https://huggingface.co/papers/2502.07374",
+  "arxiv_url": "https://arxiv.org/abs/2502.07374",
+  "published_at": "2025-02-11T08:48:48.000Z",
+  "upvotes": 40,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large reasoning models",
+    "long chain-of-thoughts",
+    "Large Language model",
+    "data-efficient supervised fine-tuning",
+    "parameter-efficient low-rank adaptation",
+    "Qwen2.5-32B-Instruct model",
+    "AIME 2024",
+    "LiveCodeBench",
+    "Sky-T1-32B-Preview model"
+  ],
+  "authors": [
+    "Dacheng Li",
+    "Shiyi Cao",
+    "Tyler Griggs",
+    "Shu Liu",
+    "Xiangxi Mo",
+    "Shishir G. Patil",
+    "Matei Zaharia",
+    "Joseph E. Gonzalez",
+    "Ion Stoica"
+  ]
+}

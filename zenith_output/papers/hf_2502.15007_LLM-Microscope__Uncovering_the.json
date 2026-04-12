@@ -1,0 +1,39 @@
+{
+  "id": "2502.15007",
+  "title": "LLM-Microscope: Uncovering the Hidden Role of Punctuation in Context\n  Memory of Transformers",
+  "abstract": "We introduce methods to quantify how Large Language Models (LLMs) encode and\nstore contextual information, revealing that tokens often seen as minor (e.g.,\ndeterminers, punctuation) carry surprisingly high context. Notably, removing\nthese tokens -- especially stopwords, articles, and commas -- consistently\ndegrades performance on MMLU and BABILong-4k, even if removing only irrelevant\ntokens. Our analysis also shows a strong correlation between contextualization\nand linearity, where linearity measures how closely the transformation from one\nlayer's embeddings to the next can be approximated by a single linear mapping.\nThese findings underscore the hidden importance of filler tokens in maintaining\ncontext. For further exploration, we present LLM-Microscope, an open-source\ntoolkit that assesses token-level nonlinearity, evaluates contextual memory,\nvisualizes intermediate layer contributions (via an adapted Logit Lens), and\nmeasures the intrinsic dimensionality of representations. This toolkit\nilluminates how seemingly trivial tokens can be critical for long-range\nunderstanding.",
+  "hf_url": "https://huggingface.co/papers/2502.15007",
+  "arxiv_url": "https://arxiv.org/abs/2502.15007",
+  "published_at": "2025-02-20T19:59:35.000Z",
+  "upvotes": 174,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "contextual information",
+    "tokens",
+    "determiners",
+    "punctuation",
+    "stopwords",
+    "articles",
+    "commas",
+    "MMLU",
+    "BABILong-4k",
+    "contextualization",
+    "linearity",
+    "embeddings",
+    "Logit Lens",
+    "intrinsic dimensionality",
+    "long-range understanding"
+  ],
+  "authors": [
+    "Anton Razzhigaev",
+    "Matvey Mikhalchuk",
+    "Temurbek Rahmatullaev",
+    "Elizaveta Goncharova",
+    "Polina Druzhinina",
+    "Ivan Oseledets",
+    "Andrey Kuznetsov"
+  ]
+}

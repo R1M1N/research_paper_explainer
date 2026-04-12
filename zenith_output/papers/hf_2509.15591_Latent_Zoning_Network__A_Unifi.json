@@ -1,0 +1,34 @@
+{
+  "id": "2509.15591",
+  "title": "Latent Zoning Network: A Unified Principle for Generative Modeling,\n  Representation Learning, and Classification",
+  "abstract": "Generative modeling, representation learning, and classification are three\ncore problems in machine learning (ML), yet their state-of-the-art (SoTA)\nsolutions remain largely disjoint. In this paper, we ask: Can a unified\nprinciple address all three? Such unification could simplify ML pipelines and\nfoster greater synergy across tasks. We introduce Latent Zoning Network (LZN)\nas a step toward this goal. At its core, LZN creates a shared Gaussian latent\nspace that encodes information across all tasks. Each data type (e.g., images,\ntext, labels) is equipped with an encoder that maps samples to disjoint latent\nzones, and a decoder that maps latents back to data. ML tasks are expressed as\ncompositions of these encoders and decoders: for example, label-conditional\nimage generation uses a label encoder and image decoder; image embedding uses\nan image encoder; classification uses an image encoder and label decoder. We\ndemonstrate the promise of LZN in three increasingly complex scenarios: (1) LZN\ncan enhance existing models (image generation): When combined with the SoTA\nRectified Flow model, LZN improves FID on CIFAR10 from 2.76 to 2.59-without\nmodifying the training objective. (2) LZN can solve tasks independently\n(representation learning): LZN can implement unsupervised representation\nlearning without auxiliary loss functions, outperforming the seminal MoCo and\nSimCLR methods by 9.3% and 0.2%, respectively, on downstream linear\nclassification on ImageNet. (3) LZN can solve multiple tasks simultaneously\n(joint generation and classification): With image and label encoders/decoders,\nLZN performs both tasks jointly by design, improving FID and achieving SoTA\nclassification accuracy on CIFAR10. The code and trained models are available\nat https://github.com/microsoft/latent-zoning-networks. The project website is\nat https://zinanlin.me/blogs/latent_zoning_networks.html.",
+  "hf_url": "https://huggingface.co/papers/2509.15591",
+  "arxiv_url": "https://arxiv.org/abs/2509.15591",
+  "published_at": "2025-09-19T04:47:16.000Z",
+  "upvotes": 45,
+  "github_url": "https://github.com/microsoft/latent-zoning-networks",
+  "org": null,
+  "tags": [
+    "Latent Zoning Network",
+    "Gaussian latent space",
+    "encoders",
+    "decoders",
+    "label-conditional image generation",
+    "image embedding",
+    "classification",
+    "Rectified Flow",
+    "FID",
+    "MoCo",
+    "SimCLR",
+    "unsupervised representation learning",
+    "joint generation and classification"
+  ],
+  "authors": [
+    "Zinan Lin",
+    "Enshu Liu",
+    "Xuefei Ning",
+    "Junyi Zhu",
+    "Wenyu Wang",
+    "Sergey Yekhanin"
+  ]
+}

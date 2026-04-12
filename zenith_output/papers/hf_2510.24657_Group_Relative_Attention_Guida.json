@@ -1,0 +1,31 @@
+{
+  "id": "2510.24657",
+  "title": "Group Relative Attention Guidance for Image Editing",
+  "abstract": "Recently, image editing based on Diffusion-in-Transformer models has\nundergone rapid development. However, existing editing methods often lack\neffective control over the degree of editing, limiting their ability to achieve\nmore customized results. To address this limitation, we investigate the\nMM-Attention mechanism within the DiT model and observe that the Query and Key\ntokens share a bias vector that is only layer-dependent. We interpret this bias\nas representing the model's inherent editing behavior, while the delta between\neach token and its corresponding bias encodes the content-specific editing\nsignals. Based on this insight, we propose Group Relative Attention Guidance, a\nsimple yet effective method that reweights the delta values of different tokens\nto modulate the focus of the model on the input image relative to the editing\ninstruction, enabling continuous and fine-grained control over editing\nintensity without any tuning. Extensive experiments conducted on existing image\nediting frameworks demonstrate that GRAG can be integrated with as few as four\nlines of code, consistently enhancing editing quality. Moreover, compared to\nthe commonly used Classifier-Free Guidance, GRAG achieves smoother and more\nprecise control over the degree of editing. Our code will be released at\nhttps://github.com/little-misfit/GRAG-Image-Editing.",
+  "hf_url": "https://huggingface.co/papers/2510.24657",
+  "arxiv_url": "https://arxiv.org/abs/2510.24657",
+  "published_at": "2025-10-28T17:22:44.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/little-misfit/GRAG-Image-Editing",
+  "org": "Kwai-Kolors",
+  "tags": [
+    "Diffusion-in-Transformer",
+    "MM-Attention",
+    "Query tokens",
+    "Key tokens",
+    "bias vector",
+    "Group Relative Attention Guidance",
+    "Classifier-Free Guidance"
+  ],
+  "authors": [
+    "Xuanpu Zhang",
+    "Xuesong Niu",
+    "Ruidong Chen",
+    "Dan Song",
+    "Jianhao Zeng",
+    "Penghui Du",
+    "Haoxiang Cao",
+    "Kai Wu",
+    "An-an Liu"
+  ]
+}

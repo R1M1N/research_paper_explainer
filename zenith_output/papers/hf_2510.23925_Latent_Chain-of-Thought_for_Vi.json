@@ -1,0 +1,39 @@
+{
+  "id": "2510.23925",
+  "title": "Latent Chain-of-Thought for Visual Reasoning",
+  "abstract": "Chain-of-thought (CoT) reasoning is critical for improving the\ninterpretability and reliability of Large Vision-Language Models (LVLMs).\nHowever, existing training algorithms such as SFT, PPO, and GRPO may not\ngeneralize well across unseen reasoning tasks and heavily rely on a biased\nreward model. To address this challenge, we reformulate reasoning in LVLMs as\nposterior inference and propose a scalable training algorithm based on\namortized variational inference. By leveraging diversity-seeking reinforcement\nlearning algorithms, we introduce a novel sparse reward function for\ntoken-level learning signals that encourage diverse, high-likelihood latent\nCoT, overcoming deterministic sampling limitations and avoiding reward hacking.\nAdditionally, we implement a Bayesian inference-scaling strategy that replaces\ncostly Best-of-N and Beam Search with a marginal likelihood to efficiently rank\noptimal rationales and answers. We empirically demonstrate that the proposed\nmethod enhances the state-of-the-art LVLMs on seven reasoning benchmarks, in\nterms of effectiveness, generalization, and interpretability.",
+  "hf_url": "https://huggingface.co/papers/2510.23925",
+  "arxiv_url": "https://arxiv.org/abs/2510.23925",
+  "published_at": "2025-10-27T23:10:06.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/heliossun/LaCoT",
+  "org": null,
+  "tags": [
+    "Chain-of-thought",
+    "Large Vision-Language Models",
+    "SFT",
+    "PPO",
+    "GRPO",
+    "posterior inference",
+    "amortized variational inference",
+    "diversity-seeking reinforcement learning",
+    "sparse reward function",
+    "token-level learning signals",
+    "latent CoT",
+    "deterministic sampling",
+    "reward hacking",
+    "Bayesian inference-scaling strategy",
+    "marginal likelihood",
+    "reasoning benchmarks"
+  ],
+  "authors": [
+    "Guohao Sun",
+    "Hang Hua",
+    "Jian Wang",
+    "Jiebo Luo",
+    "Sohail Dianat",
+    "Majid Rabbani",
+    "Raghuveer Rao",
+    "Zhiqiang Tao"
+  ]
+}

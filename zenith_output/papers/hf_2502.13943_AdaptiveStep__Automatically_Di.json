@@ -1,0 +1,43 @@
+{
+  "id": "2502.13943",
+  "title": "AdaptiveStep: Automatically Dividing Reasoning Step through Model\n  Confidence",
+  "abstract": "Current approaches for training Process Reward Models (PRMs) often involve\nbreaking down responses into multiple reasoning steps using rule-based\ntechniques, such as using predefined placeholder tokens or setting the\nreasoning step's length into a fixed size. These approaches overlook the fact\nthat specific words do not typically mark true decision points in a text. To\naddress this, we propose AdaptiveStep, a method that divides reasoning steps\nbased on the model's confidence in predicting the next word. This division\nmethod provides more decision-making information at each step, enhancing\ndownstream tasks, such as reward model learning. Moreover, our method does not\nrequire manual annotation. We demonstrate its effectiveness through experiments\nwith AdaptiveStep-trained PRMs in mathematical reasoning and code generation\ntasks. Experimental results indicate that the outcome PRM achieves\nstate-of-the-art Best-of-N performance, surpassing greedy search strategy with\ntoken-level value-guided decoding, while also reducing construction costs by\nover 30% compared to existing open-source PRMs. In addition, we provide a\nthorough analysis and case study on the PRM's performance, transferability, and\ngeneralization capabilities.",
+  "hf_url": "https://huggingface.co/papers/2502.13943",
+  "arxiv_url": "https://arxiv.org/abs/2502.13943",
+  "published_at": "2025-02-19T18:35:55.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/lux0926/asprm",
+  "org": null,
+  "tags": [
+    "Process Reward Models",
+    "AdaptiveStep",
+    "rule-based techniques",
+    "placeholder tokens",
+    "fixed size",
+    "decision points",
+    "model confidence",
+    "downstream tasks",
+    "reward model learning",
+    "mathematical reasoning",
+    "code generation",
+    "Best-of-N performance",
+    "greedy search strategy",
+    "token-level value-guided decoding",
+    "construction costs"
+  ],
+  "authors": [
+    "Yuliang Liu",
+    "Junjie Lu",
+    "Zhaoling Chen",
+    "Chaofeng Qu",
+    "Jason Klein Liu",
+    "Chonghan Liu",
+    "Zefan Cai",
+    "Yunhui Xia",
+    "Li Zhao",
+    "Jiang Bian",
+    "Chuheng Zhang",
+    "Wei Shen",
+    "Zhouhan Lin"
+  ]
+}

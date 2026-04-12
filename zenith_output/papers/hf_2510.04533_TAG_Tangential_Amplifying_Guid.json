@@ -1,0 +1,35 @@
+{
+  "id": "2510.04533",
+  "title": "TAG:Tangential Amplifying Guidance for Hallucination-Resistant Diffusion\n  Sampling",
+  "abstract": "Recent diffusion models achieve the state-of-the-art performance in image\ngeneration, but often suffer from semantic inconsistencies or hallucinations.\nWhile various inference-time guidance methods can enhance generation, they\noften operate indirectly by relying on external signals or architectural\nmodifications, which introduces additional computational overhead. In this\npaper, we propose Tangential Amplifying Guidance (TAG), a more efficient and\ndirect guidance method that operates solely on trajectory signals without\nmodifying the underlying diffusion model. TAG leverages an intermediate sample\nas a projection basis and amplifies the tangential components of the estimated\nscores with respect to this basis to correct the sampling trajectory. We\nformalize this guidance process by leveraging a first-order Taylor expansion,\nwhich demonstrates that amplifying the tangential component steers the state\ntoward higher-probability regions, thereby reducing inconsistencies and\nenhancing sample quality. TAG is a plug-and-play, architecture-agnostic module\nthat improves diffusion sampling fidelity with minimal computational addition,\noffering a new perspective on diffusion guidance.",
+  "hf_url": "https://huggingface.co/papers/2510.04533",
+  "arxiv_url": "https://arxiv.org/abs/2510.04533",
+  "published_at": "2025-10-06T06:53:29.000Z",
+  "upvotes": 48,
+  "github_url": "https://github.com/hyeon-cho/Tangential-Amplifying-Guidance",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "image generation",
+    "semantic inconsistencies",
+    "hallucinations",
+    "inference-time guidance",
+    "trajectory signals",
+    "intermediate sample",
+    "projection basis",
+    "tangential components",
+    "first-order Taylor expansion",
+    "sampling trajectory",
+    "higher-probability regions",
+    "plug-and-play",
+    "architecture-agnostic"
+  ],
+  "authors": [
+    "Hyunmin Cho",
+    "Donghoon Ahn",
+    "Susung Hong",
+    "Jee Eun Kim",
+    "Seungryong Kim",
+    "Kyong Hwan Jin"
+  ]
+}

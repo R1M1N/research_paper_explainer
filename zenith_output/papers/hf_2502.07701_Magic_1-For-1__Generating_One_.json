@@ -1,0 +1,32 @@
+{
+  "id": "2502.07701",
+  "title": "Magic 1-For-1: Generating One Minute Video Clips within One Minute",
+  "abstract": "In this technical report, we present Magic 1-For-1 (Magic141), an efficient\nvideo generation model with optimized memory consumption and inference latency.\nThe key idea is simple: factorize the text-to-video generation task into two\nseparate easier tasks for diffusion step distillation, namely text-to-image\ngeneration and image-to-video generation. We verify that with the same\noptimization algorithm, the image-to-video task is indeed easier to converge\nover the text-to-video task. We also explore a bag of optimization tricks to\nreduce the computational cost of training the image-to-video (I2V) models from\nthree aspects: 1) model convergence speedup by using a multi-modal prior\ncondition injection; 2) inference latency speed up by applying an adversarial\nstep distillation, and 3) inference memory cost optimization with parameter\nsparsification. With those techniques, we are able to generate 5-second video\nclips within 3 seconds. By applying a test time sliding window, we are able to\ngenerate a minute-long video within one minute with significantly improved\nvisual quality and motion dynamics, spending less than 1 second for generating\n1 second video clips on average. We conduct a series of preliminary\nexplorations to find out the optimal tradeoff between computational cost and\nvideo quality during diffusion step distillation and hope this could be a good\nfoundation model for open-source explorations. The code and the model weights\nare available at https://github.com/DA-Group-PKU/Magic-1-For-1.",
+  "hf_url": "https://huggingface.co/papers/2502.07701",
+  "arxiv_url": "https://arxiv.org/abs/2502.07701",
+  "published_at": "2025-02-11T16:58:15.000Z",
+  "upvotes": 36,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion step distillation",
+    "text-to-image generation",
+    "image-to-video generation",
+    "multi-modal prior condition injection",
+    "adversarial step distillation",
+    "parameter sparsification",
+    "test time sliding window"
+  ],
+  "authors": [
+    "Hongwei Yi",
+    "Shitong Shao",
+    "Tian Ye",
+    "Jiantong Zhao",
+    "Qingyu Yin",
+    "Michael Lingelbach",
+    "Li Yuan",
+    "Yonghong Tian",
+    "Enze Xie",
+    "Daquan Zhou"
+  ]
+}

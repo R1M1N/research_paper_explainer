@@ -1,0 +1,33 @@
+{
+  "id": "2508.13562",
+  "title": "Learnable SMPLify: A Neural Solution for Optimization-Free Human Pose\n  Inverse Kinematics",
+  "abstract": "In 3D human pose and shape estimation, SMPLify remains a robust baseline that\nsolves inverse kinematics (IK) through iterative optimization. However, its\nhigh computational cost limits its practicality. Recent advances across domains\nhave shown that replacing iterative optimization with data-driven neural\nnetworks can achieve significant runtime improvements without sacrificing\naccuracy. Motivated by this trend, we propose Learnable SMPLify, a neural\nframework that replaces the iterative fitting process in SMPLify with a\nsingle-pass regression model. The design of our framework targets two core\nchallenges in neural IK: data construction and generalization. To enable\neffective training, we propose a temporal sampling strategy that constructs\ninitialization-target pairs from sequential frames. To improve generalization\nacross diverse motions and unseen poses, we propose a human-centric\nnormalization scheme and residual learning to narrow the solution space.\nLearnable SMPLify supports both sequential inference and plug-in\npost-processing to refine existing image-based estimators. Extensive\nexperiments demonstrate that our method establishes itself as a practical and\nsimple baseline: it achieves nearly 200x faster runtime compared to SMPLify,\ngeneralizes well to unseen 3DPW and RICH, and operates in a model-agnostic\nmanner when used as a plug-in tool on LucidAction. The code is available at\nhttps://github.com/Charrrrrlie/Learnable-SMPLify.",
+  "hf_url": "https://huggingface.co/papers/2508.13562",
+  "arxiv_url": "https://arxiv.org/abs/2508.13562",
+  "published_at": "2025-08-19T06:53:57.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/Charrrrrlie/Learnable-SMPLify",
+  "org": null,
+  "tags": [
+    "SMPLify",
+    "inverse kinematics",
+    "iterative optimization",
+    "neural networks",
+    "single-pass regression model",
+    "temporal sampling",
+    "human-centric normalization",
+    "residual learning",
+    "sequential inference",
+    "plug-in post-processing",
+    "3DPW",
+    "RICH",
+    "LucidAction"
+  ],
+  "authors": [
+    "Yuchen Yang",
+    "Linfeng Dong",
+    "Wei Wang",
+    "Zhihang Zhong",
+    "Xiao Sun"
+  ]
+}

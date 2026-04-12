@@ -1,0 +1,31 @@
+{
+  "id": "2505.07796",
+  "title": "Learning Dynamics in Continual Pre-Training for Large Language Models",
+  "abstract": "Continual Pre-Training (CPT) has become a popular and effective method to\napply strong foundation models to specific downstream tasks. In this work, we\nexplore the learning dynamics throughout the CPT process for large language\nmodels. We specifically focus on how general and downstream domain performance\nevolves at each training step, with domain performance measured via validation\nlosses. We have observed that the CPT loss curve fundamentally characterizes\nthe transition from one curve to another hidden curve, and could be described\nby decoupling the effects of distribution shift and learning rate annealing. We\nderive a CPT scaling law that combines the two factors, enabling the prediction\nof loss at any (continual) training steps and across learning rate schedules\n(LRS) in CPT. Our formulation presents a comprehensive understanding of several\ncritical factors in CPT, including loss potential, peak learning rate, training\nsteps, replay ratio, etc. Moreover, our approach can be adapted to customize\ntraining hyper-parameters to different CPT goals such as balancing general and\ndomain-specific performance. Extensive experiments demonstrate that our scaling\nlaw holds across various CPT datasets and training hyper-parameters.",
+  "hf_url": "https://huggingface.co/papers/2505.07796",
+  "arxiv_url": "https://arxiv.org/abs/2505.07796",
+  "published_at": "2025-05-12T17:47:32.000Z",
+  "upvotes": 19,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Continual Pre-Training",
+    "CPT",
+    "large language models",
+    "distribution shift",
+    "learning rate annealing",
+    "CPT scaling law",
+    "validation losses",
+    "loss potential",
+    "peak learning rate",
+    "training steps",
+    "replay ratio"
+  ],
+  "authors": [
+    "Xingjin Wang",
+    "Howe Tissue",
+    "Lu Wang",
+    "Linjing Li",
+    "Daniel Dajun Zeng"
+  ]
+}

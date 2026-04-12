@@ -1,0 +1,30 @@
+{
+  "id": "2502.11177",
+  "title": "The Mirage of Model Editing: Revisiting Evaluation in the Wild",
+  "abstract": "Despite near-perfect results in artificial evaluations, the effectiveness of\nmodel editing in real-world applications remains unexplored. To bridge this\ngap, we propose to study model editing in question answering (QA) by\nestablishing a rigorous evaluation practice to assess the effectiveness of\nediting methods in correcting LLMs' errors. It consists of QAEdit, a new\nbenchmark derived from popular QA datasets, and a standardized evaluation\nframework. Our single editing experiments indicate that current editing methods\nperform substantially worse than previously reported (38.5% vs. ~96%). Through\nmodule analysis and controlled experiments, we demonstrate that this\nperformance decline stems from issues in evaluation practices of prior editing\nresearch. One key issue is the inappropriate use of teacher forcing in testing\nprevents error propagation by feeding ground truth tokens (inaccessible in\nreal-world scenarios) as input. Furthermore, we simulate real-world deployment\nby sequential editing, revealing that current approaches fail drastically with\nonly 1000 edits. Our analysis provides a fundamental reexamination of both the\nreal-world applicability of existing model editing methods and their evaluation\npractices, and establishes a rigorous evaluation framework with key insights to\nadvance reliable and practical model editing research.",
+  "hf_url": "https://huggingface.co/papers/2502.11177",
+  "arxiv_url": "https://arxiv.org/abs/2502.11177",
+  "published_at": "2025-02-16T15:57:55.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/wanliyoung/revisit-editing-evaluation",
+  "org": null,
+  "tags": [
+    "QAEdit",
+    "model editing",
+    "question answering",
+    "LLMs",
+    "evaluation practices",
+    "teacher forcing",
+    "sequential editing"
+  ],
+  "authors": [
+    "Wanli Yang",
+    "Fei Sun",
+    "Jiajun Tan",
+    "Xinyu Ma",
+    "Qi Cao",
+    "Dawei Yin",
+    "Huawei Shen",
+    "Xueqi Cheng"
+  ]
+}

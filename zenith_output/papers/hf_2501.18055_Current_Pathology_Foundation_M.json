@@ -1,0 +1,26 @@
+{
+  "id": "2501.18055",
+  "title": "Current Pathology Foundation Models are unrobust to Medical Center\n  Differences",
+  "abstract": "Pathology Foundation Models (FMs) hold great promise for healthcare. Before\nthey can be used in clinical practice, it is essential to ensure they are\nrobust to variations between medical centers. We measure whether pathology FMs\nfocus on biological features like tissue and cancer type, or on the well known\nconfounding medical center signatures introduced by staining procedure and\nother differences. We introduce the Robustness Index. This novel robustness\nmetric reflects to what degree biological features dominate confounding\nfeatures. Ten current publicly available pathology FMs are evaluated. We find\nthat all current pathology foundation models evaluated represent the medical\ncenter to a strong degree. Significant differences in the robustness index are\nobserved. Only one model so far has a robustness index greater than one,\nmeaning biological features dominate confounding features, but only slightly. A\nquantitative approach to measure the influence of medical center differences on\nFM-based prediction performance is described. We analyze the impact of\nunrobustness on classification performance of downstream models, and find that\ncancer-type classification errors are not random, but specifically attributable\nto same-center confounders: images of other classes from the same medical\ncenter. We visualize FM embedding spaces, and find these are more strongly\norganized by medical centers than by biological factors. As a consequence, the\nmedical center of origin is predicted more accurately than the tissue source\nand cancer type. The robustness index introduced here is provided with the aim\nof advancing progress towards clinical adoption of robust and reliable\npathology FMs.",
+  "hf_url": "https://huggingface.co/papers/2501.18055",
+  "arxiv_url": "https://arxiv.org/abs/2501.18055",
+  "published_at": "2025-01-29T23:38:14.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Pathology Foundation Models",
+    "Robustness Index",
+    "medical center signatures",
+    "biological features",
+    "confounding features",
+    "FM embedding spaces",
+    "cancer-type classification",
+    "tissue source"
+  ],
+  "authors": [
+    "Edwin D. de Jong",
+    "Eric Marcus",
+    "Jonas Teuwen"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2507.05065",
+  "title": "Replacing thinking with tool usage enables reasoning in small language\n  models",
+  "abstract": "Recent advances have established a new machine learning paradigm based on\nscaling up compute at inference time as well as at training time. In that line\nof work, a combination of Supervised Fine-Tuning (SFT) on synthetic\ndemonstrations and Reinforcement Learning with Verifiable Rewards (RLVR) is\nused for training Large Language Models to expend extra compute during\ninference in the form of \"thoughts\" expressed in natural language. In this\npaper, we propose to instead format these tokens as a multi-turn interaction\ntrace with a stateful tool. At each turn, the new state of the tool is appended\nto the context of the model, whose job is to generate the tokens necessary to\ncontrol the tool via a custom DSL. We benchmark this approach on the problem of\nrepairing malfunctioning Python code, and show that this constrained setup\nallows for faster sampling of experience and a denser reward signal, allowing\neven models of size up to 3B parameters to learn how to proficiently expend\nadditional compute on the task.",
+  "hf_url": "https://huggingface.co/papers/2507.05065",
+  "arxiv_url": "https://arxiv.org/abs/2507.05065",
+  "published_at": "2025-07-07T14:49:18.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Supervised Fine-Tuning",
+    "Reinforcement Learning with Verifiable Rewards",
+    "Large Language Models",
+    "multi-turn interaction trace",
+    "stateful tool",
+    "custom DSL"
+  ],
+  "authors": [
+    "Corrado Rainone",
+    "Tim Bakker",
+    "Roland Memisevic"
+  ]
+}

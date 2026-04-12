@@ -1,0 +1,34 @@
+{
+  "id": "2511.19433",
+  "title": "Mixture of Horizons in Action Chunking",
+  "abstract": "Vision-language-action (VLA) models have shown remarkable capabilities in robotic manipulation, but their performance is sensitive to the action chunk length used during training, termed horizon. Our empirical study reveals an inherent trade-off: longer horizons provide stronger global foresight but degrade fine-grained accuracy, while shorter ones sharpen local control yet struggle on long-term tasks, implying fixed choice of single horizons being suboptimal. To mitigate the trade-off, we propose a mixture of horizons (MoH) strategy. MoH rearranges the action chunk into several segments with different horizons, processes them in parallel with a shared action transformer, and fuses outputs with a light linear gate. It has three appealing benefits. 1) MoH exploits long-term foresight and short-term precision jointly within a single model, improving both performance and generalizability to complex tasks. 2) MoH is plug-and-play for full-attention action modules with minimal training or inference overhead. 3) MoH enables dynamic inference with adaptive horizons, which selects stable actions through cross-horizon consensus, achieving 2.5times higher throughput than baselines while preserving superior performance. Extensive experiments over flow-based policies \u03c0_0, \u03c0_{0.5}, and one-step regression policy \u03c0_{reg} demonstrate that MoH yields consistent and significant gains on both simulations and real-world tasks. Notably, under mixed-task setting, \u03c0_{0.5} with MoH reaches a new state-of-the-art with 99% average success rate on LIBERO after only 30k training iterations. Project page: https://github.com/Timsty1/MixtureOfHorizons",
+  "hf_url": "https://huggingface.co/papers/2511.19433",
+  "arxiv_url": "https://arxiv.org/abs/2511.19433",
+  "published_at": "2025-11-24T18:59:51.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/Timsty1/MixtureOfHorizons",
+  "org": null,
+  "tags": [
+    "Vision-language-action models",
+    "action chunk length",
+    "horizon",
+    "mixture of horizons (MoH)",
+    "action transformer",
+    "cross-horizon consensus",
+    "flow-based policies",
+    "one-step regression policy",
+    "LIBERO"
+  ],
+  "authors": [
+    "Dong Jing",
+    "Gang Wang",
+    "Jiaqi Liu",
+    "Weiliang Tang",
+    "Zelong Sun",
+    "Yunchao Yao",
+    "Zhenyu Wei",
+    "Yunhui Liu",
+    "Zhiwu Lu",
+    "Mingyu Ding"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2508.14896",
+  "title": "Quantization Meets dLLMs: A Systematic Study of Post-training\n  Quantization for Diffusion LLMs",
+  "abstract": "Recent advances in diffusion large language models (dLLMs) have introduced a\npromising alternative to autoregressive (AR) LLMs for natural language\ngeneration tasks, leveraging full attention and denoising-based decoding\nstrategies. However, the deployment of these models on edge devices remains\nchallenging due to their massive parameter scale and high resource demands.\nWhile post-training quantization (PTQ) has emerged as a widely adopted\ntechnique for compressing AR LLMs, its applicability to dLLMs remains largely\nunexplored. In this work, we present the first systematic study on quantizing\ndiffusion-based language models. We begin by identifying the presence of\nactivation outliers, characterized by abnormally large activation values that\ndominate the dynamic range. These outliers pose a key challenge to low-bit\nquantization, as they make it difficult to preserve precision for the majority\nof values. More importantly, we implement state-of-the-art PTQ methods and\nconduct a comprehensive evaluation across multiple task types and model\nvariants. Our analysis is structured along four key dimensions: bit-width,\nquantization method, task category, and model type. Through this\nmulti-perspective evaluation, we offer practical insights into the quantization\nbehavior of dLLMs under different configurations. We hope our findings provide\na foundation for future research in efficient dLLM deployment. All codes and\nexperimental setups will be released to support the community.",
+  "hf_url": "https://huggingface.co/papers/2508.14896",
+  "arxiv_url": "https://arxiv.org/abs/2508.14896",
+  "published_at": "2025-08-20T17:59:51.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/FelixMessi/QDLM",
+  "org": null,
+  "tags": [
+    "diffusion large language models",
+    "autoregressive LLMs",
+    "full attention",
+    "denoising-based decoding",
+    "post-training quantization",
+    "activation outliers",
+    "low-bit quantization",
+    "bit-width",
+    "quantization method",
+    "task category",
+    "model type"
+  ],
+  "authors": [
+    "Haokun Lin",
+    "Haobo Xu",
+    "Yichen Wu",
+    "Ziyu Guo",
+    "Renrui Zhang",
+    "Zhichao Lu",
+    "Ying Wei",
+    "Qingfu Zhang",
+    "Zhenan Sun"
+  ]
+}

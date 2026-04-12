@@ -1,0 +1,38 @@
+{
+  "id": "2511.11005",
+  "title": "Draft and Refine with Visual Experts",
+  "abstract": "While recent Large Vision-Language Models (LVLMs) exhibit strong multimodal reasoning abilities, they often produce ungrounded or hallucinated responses because they rely too heavily on linguistic priors instead of visual evidence. This limitation highlights the absence of a quantitative measure of how much these models actually use visual information during reasoning. We propose Draft and Refine (DnR), an agent framework driven by a question-conditioned utilization metric. The metric quantifies the model's reliance on visual evidence by first constructing a query-conditioned relevance map to localize question-specific cues and then measuring dependence through relevance-guided probabilistic masking. Guided by this metric, the DnR agent refines its initial draft using targeted feedback from external visual experts. Each expert's output (such as boxes or masks) is rendered as visual cues on the image, and the model is re-queried to select the response that yields the largest improvement in utilization. This process strengthens visual grounding without retraining or architectural changes. Experiments across VQA and captioning benchmarks show consistent accuracy gains and reduced hallucination, demonstrating that measuring visual utilization provides a principled path toward more interpretable and evidence-driven multimodal agent systems.",
+  "hf_url": "https://huggingface.co/papers/2511.11005",
+  "arxiv_url": "https://arxiv.org/abs/2511.11005",
+  "published_at": "2025-11-14T06:50:14.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/EavnJeong/Draft-and-Refine-with-Visual-Experts",
+  "org": "UCI6055",
+  "tags": [
+    "Large Vision-Language Models (LVLMs)",
+    "multimodal reasoning",
+    "hallucinations",
+    "linguistic priors",
+    "visual evidence",
+    "question-conditioned utilization metric",
+    "relevance map",
+    "probabilistic masking",
+    "visual experts",
+    "visual cues",
+    "VQA",
+    "captioning benchmarks",
+    "visual grounding",
+    "interpretable",
+    "evidence-driven multimodal agent systems"
+  ],
+  "authors": [
+    "Sungheon Jeong",
+    "Ryozo Masukawa",
+    "Jihong Park",
+    "Sanggeon Yun",
+    "Wenjun Huang",
+    "Hanning Chen",
+    "Mahdi Imani",
+    "Mohsen Imani"
+  ]
+}

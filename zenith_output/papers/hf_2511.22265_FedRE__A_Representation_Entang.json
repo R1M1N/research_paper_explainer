@@ -1,0 +1,35 @@
+{
+  "id": "2511.22265",
+  "title": "FedRE: A Representation Entanglement Framework for Model-Heterogeneous Federated Learning",
+  "abstract": "Federated learning (FL) enables collaborative training across clients without compromising privacy. While most existing FL methods assume homogeneous model architectures, client heterogeneity in data and resources renders this assumption impractical, motivating model-heterogeneous FL. To address this problem, we propose Federated Representation Entanglement (FedRE), a framework built upon a novel form of client knowledge termed entangled representation. In FedRE, each client aggregates its local representations into a single entangled representation using normalized random weights and applies the same weights to integrate the corresponding one-hot label encodings into the entangled-label encoding. Those are then uploaded to the server to train a global classifier. During training, each entangled representation is supervised across categories via its entangled-label encoding, while random weights are resampled each round to introduce diversity, mitigating the global classifier's overconfidence and promoting smoother decision boundaries. Furthermore, each client uploads a single cross-category entangled representation along with its entangled-label encoding, mitigating the risk of representation inversion attacks and reducing communication overhead. Extensive experiments demonstrate that FedRE achieves an effective trade-off among model performance, privacy protection, and communication overhead. The codes are available at https://github.com/AIResearch-Group/FedRE.",
+  "hf_url": "https://huggingface.co/papers/2511.22265",
+  "arxiv_url": "https://arxiv.org/abs/2511.22265",
+  "published_at": "2025-11-27T09:42:22.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/AIResearch-Group/FedRE",
+  "org": null,
+  "tags": [
+    "Federated learning",
+    "model-heterogeneous FL",
+    "entangled representation",
+    "one-hot label encodings",
+    "entangled-label encoding",
+    "global classifier",
+    "overconfidence",
+    "decision boundaries",
+    "representation inversion attacks",
+    "communication overhead"
+  ],
+  "authors": [
+    "Yuan Yao",
+    "Lixu Wang",
+    "Jiaqi Wu",
+    "Jin Song",
+    "Simin Chen",
+    "Zehua Wang",
+    "Zijian Tian",
+    "Wei Chen",
+    "Huixia Li",
+    "Xiaoxiao Li"
+  ]
+}

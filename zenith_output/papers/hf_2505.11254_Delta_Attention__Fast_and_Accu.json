@@ -1,0 +1,31 @@
+{
+  "id": "2505.11254",
+  "title": "Delta Attention: Fast and Accurate Sparse Attention Inference by Delta\n  Correction",
+  "abstract": "The attention mechanism of a transformer has a quadratic complexity, leading\nto high inference costs and latency for long sequences. However, attention\nmatrices are mostly sparse, which implies that many entries may be omitted from\ncomputation for efficient inference. Sparse attention inference methods aim to\nreduce this computational burden; however, they also come with a troublesome\nperformance degradation. We discover that one reason for this degradation is\nthat the sparse calculation induces a distributional shift in the attention\noutputs. The distributional shift causes decoding-time queries to fail to align\nwell with the appropriate keys from the prefill stage, leading to a drop in\nperformance. We propose a simple, novel, and effective procedure for correcting\nthis distributional shift, bringing the distribution of sparse attention\noutputs closer to that of quadratic attention. Our method can be applied on top\nof any sparse attention method, and results in an average 36%pt performance\nincrease, recovering 88% of quadratic attention accuracy on the 131K RULER\nbenchmark when applied on top of sliding window attention with sink tokens\nwhile only adding a small overhead. Our method can maintain approximately 98.5%\nsparsity over full quadratic attention, making our model 32 times faster than\nFlash Attention 2 when processing 1M token prefills.",
+  "hf_url": "https://huggingface.co/papers/2505.11254",
+  "arxiv_url": "https://arxiv.org/abs/2505.11254",
+  "published_at": "2025-05-16T13:48:33.000Z",
+  "upvotes": 48,
+  "github_url": "https://github.com/jeffwillette/delta-attention",
+  "org": null,
+  "tags": [
+    "attention mechanism",
+    "transformer",
+    "quadratic complexity",
+    "inference costs",
+    "latency",
+    "sparse attention",
+    "distributional shift",
+    "decoding-time queries",
+    "keys",
+    "prefill stage",
+    "sliding window attention",
+    "sink tokens",
+    "Flash Attention 2"
+  ],
+  "authors": [
+    "Jeffrey Willette",
+    "Heejun Lee",
+    "Sung Ju Hwang"
+  ]
+}

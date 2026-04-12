@@ -1,0 +1,36 @@
+{
+  "id": "2501.03218",
+  "title": "Dispider: Enabling Video LLMs with Active Real-Time Interaction via\n  Disentangled Perception, Decision, and Reaction",
+  "abstract": "Active Real-time interaction with video LLMs introduces a new paradigm for\nhuman-computer interaction, where the model not only understands user intent\nbut also responds while continuously processing streaming video on the fly.\nUnlike offline video LLMs, which analyze the entire video before answering\nquestions, active real-time interaction requires three capabilities: 1)\nPerception: real-time video monitoring and interaction capturing. 2) Decision:\nraising proactive interaction in proper situations, 3) Reaction: continuous\ninteraction with users. However, inherent conflicts exist among the desired\ncapabilities. The Decision and Reaction require a contrary Perception scale and\ngrain, and the autoregressive decoding blocks the real-time Perception and\nDecision during the Reaction. To unify the conflicted capabilities within a\nharmonious system, we present Dispider, a system that disentangles Perception,\nDecision, and Reaction. Dispider features a lightweight proactive streaming\nvideo processing module that tracks the video stream and identifies optimal\nmoments for interaction. Once the interaction is triggered, an asynchronous\ninteraction module provides detailed responses, while the processing module\ncontinues to monitor the video in the meantime. Our disentangled and\nasynchronous design ensures timely, contextually accurate, and computationally\nefficient responses, making Dispider ideal for active real-time interaction for\nlong-duration video streams. Experiments show that Dispider not only maintains\nstrong performance in conventional video QA tasks, but also significantly\nsurpasses previous online models in streaming scenario responses, thereby\nvalidating the effectiveness of our architecture. The code and model are\nreleased at https://github.com/Mark12Ding/Dispider.",
+  "hf_url": "https://huggingface.co/papers/2501.03218",
+  "arxiv_url": "https://arxiv.org/abs/2501.03218",
+  "published_at": "2025-01-06T18:55:10.000Z",
+  "upvotes": 35,
+  "github_url": "https://github.com/mark12ding/dispider",
+  "org": null,
+  "tags": [
+    "active real-time interaction",
+    "video LLMs",
+    "human-computer interaction",
+    "real-time video monitoring",
+    "interaction capturing",
+    "proactive interaction",
+    "autoregressive decoding",
+    "Dispider",
+    "lightweight proactive streaming video processing module",
+    "asynchronous interaction module",
+    "disentangled design",
+    "streaming scenario responses",
+    "video QA tasks"
+  ],
+  "authors": [
+    "Rui Qian",
+    "Shuangrui Ding",
+    "Xiaoyi Dong",
+    "Pan Zhang",
+    "Yuhang Zang",
+    "Yuhang Cao",
+    "Dahua Lin",
+    "Jiaqi Wang"
+  ]
+}

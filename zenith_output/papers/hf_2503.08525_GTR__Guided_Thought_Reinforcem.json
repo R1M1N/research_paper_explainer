@@ -1,0 +1,37 @@
+{
+  "id": "2503.08525",
+  "title": "GTR: Guided Thought Reinforcement Prevents Thought Collapse in RL-based\n  VLM Agent Training",
+  "abstract": "Reinforcement learning with verifiable outcome rewards (RLVR) has effectively\nscaled up chain-of-thought (CoT) reasoning in large language models (LLMs).\nYet, its efficacy in training vision-language model (VLM) agents for\ngoal-directed action reasoning in visual environments is less established. This\nwork investigates this problem through extensive experiments on complex card\ngames, such as 24 points, and embodied tasks from ALFWorld. We find that when\nrewards are based solely on action outcomes, RL fails to incentivize CoT\nreasoning in VLMs, instead leading to a phenomenon we termed thought collapse,\ncharacterized by a rapid loss of diversity in the agent's thoughts,\nstate-irrelevant and incomplete reasoning, and subsequent invalid actions,\nresulting in negative rewards. To counteract thought collapse, we highlight the\nnecessity of process guidance and propose an automated corrector that evaluates\nand refines the agent's reasoning at each RL step. This simple and scalable GTR\n(Guided Thought Reinforcement) framework trains reasoning and action\nsimultaneously without the need for dense, per-step human labeling. Our\nexperiments demonstrate that GTR significantly enhances the performance and\ngeneralization of the LLaVA-7b model across various visual environments,\nachieving 3-5 times higher task success rates compared to SoTA models with\nnotably smaller model sizes.",
+  "hf_url": "https://huggingface.co/papers/2503.08525",
+  "arxiv_url": "https://arxiv.org/abs/2503.08525",
+  "published_at": "2025-03-11T15:17:02.000Z",
+  "upvotes": 17,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement learning",
+    "verifiable outcome rewards",
+    "RLVR",
+    "chain-of-thought reasoning",
+    "large language models",
+    "vision-language models",
+    "goal-directed action reasoning",
+    "thought collapse",
+    "state-irrelevant reasoning",
+    "invalid actions",
+    "negative rewards",
+    "process guidance",
+    "Guided Thought Reinforcement",
+    "GTR",
+    "LLaVA-7b",
+    "task success rates"
+  ],
+  "authors": [
+    "Tong Wei",
+    "Yijun Yang",
+    "Junliang Xing",
+    "Yuanchun Shi",
+    "Zongqing Lu",
+    "Deheng Ye"
+  ]
+}

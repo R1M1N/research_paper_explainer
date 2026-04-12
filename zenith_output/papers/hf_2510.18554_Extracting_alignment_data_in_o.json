@@ -1,0 +1,35 @@
+{
+  "id": "2510.18554",
+  "title": "Extracting alignment data in open models",
+  "abstract": "In this work, we show that it is possible to extract significant amounts of\nalignment training data from a post-trained model -- useful to steer the model\nto improve certain capabilities such as long-context reasoning, safety,\ninstruction following, and maths. While the majority of related work on\nmemorisation has focused on measuring success of training data extraction\nthrough string matching, we argue that embedding models are better suited for\nour specific goals. Distances measured through a high quality embedding model\ncan identify semantic similarities between strings that a different metric such\nas edit distance will struggle to capture. In fact, in our investigation,\napproximate string matching would have severely undercounted (by a conservative\nestimate of 10times) the amount of data that can be extracted due to trivial\nartifacts that deflate the metric. Interestingly, we find that models readily\nregurgitate training data that was used in post-training phases such as SFT or\nRL. We show that this data can be then used to train a base model, recovering a\nmeaningful amount of the original performance. We believe our work exposes a\npossibly overlooked risk towards extracting alignment data. Finally, our work\nopens up an interesting discussion on the downstream effects of distillation\npractices: since models seem to be regurgitating aspects of their training set,\ndistillation can therefore be thought of as indirectly training on the model's\noriginal dataset.",
+  "hf_url": "https://huggingface.co/papers/2510.18554",
+  "arxiv_url": "https://arxiv.org/abs/2510.18554",
+  "published_at": "2025-10-21T12:06:00.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": "google",
+  "tags": [
+    "embedding models",
+    "long-context reasoning",
+    "safety",
+    "instruction following",
+    "maths",
+    "string matching",
+    "edit distance",
+    "semantic similarities",
+    "SFT",
+    "RL",
+    "distillation"
+  ],
+  "authors": [
+    "Federico Barbero",
+    "Xiangming Gu",
+    "Christopher A. Choquette-Choo",
+    "Chawin Sitawarin",
+    "Matthew Jagielski",
+    "Itay Yona",
+    "Petar Veli\u010dkovi\u0107",
+    "Ilia Shumailov",
+    "Jamie Hayes"
+  ]
+}

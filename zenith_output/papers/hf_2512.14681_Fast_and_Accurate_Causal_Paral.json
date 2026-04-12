@@ -1,0 +1,35 @@
+{
+  "id": "2512.14681",
+  "title": "Fast and Accurate Causal Parallel Decoding using Jacobi Forcing",
+  "abstract": "Multi-token generation has emerged as a promising paradigm for accelerating transformer-based large model inference. Recent efforts primarily explore diffusion Large Language Models (dLLMs) for parallel decoding to reduce inference latency. To achieve AR-level generation quality, many techniques adapt AR models into dLLMs to enable parallel decoding. However, they suffer from limited speedup compared to AR models due to a pretrain-to-posttrain mismatch. Specifically, the masked data distribution in post-training deviates significantly from the real-world data distribution seen during pretraining, and dLLMs rely on bidirectional attention, which conflicts with the causal prior learned during pretraining and hinders the integration of exact KV cache reuse. To address this, we introduce Jacobi Forcing, a progressive distillation paradigm where models are trained on their own generated parallel decoding trajectories, smoothly shifting AR models into efficient parallel decoders while preserving their pretrained causal inference property. The models trained under this paradigm, Jacobi Forcing Model, achieves 3.8x wall-clock speedup on coding and math benchmarks with minimal loss in performance. Based on Jacobi Forcing Models' trajectory characteristics, we introduce multi-block decoding with rejection recycling, which enables up to 4.5x higher token acceptance count per iteration and nearly 4.0x wall-clock speedup, effectively trading additional compute for lower inference latency. Our code is available at https://github.com/hao-ai-lab/JacobiForcing.",
+  "hf_url": "https://huggingface.co/papers/2512.14681",
+  "arxiv_url": "https://arxiv.org/abs/2512.14681",
+  "published_at": "2025-12-16T18:45:18.000Z",
+  "upvotes": 42,
+  "github_url": "https://github.com/hao-ai-lab/JacobiForcing",
+  "org": null,
+  "tags": [
+    "transformer-based large models",
+    "parallel decoding",
+    "diffusion Large Language Models",
+    "AR-level generation quality",
+    "masked data distribution",
+    "bidirectional attention",
+    "causal prior",
+    "KV cache reuse",
+    "progressive distillation",
+    "Jacobi Forcing",
+    "multi-block decoding",
+    "rejection recycling"
+  ],
+  "authors": [
+    "Lanxiang Hu",
+    "Siqi Kou",
+    "Yichao Fu",
+    "Samyam Rajbhandari",
+    "Tajana Rosing",
+    "Yuxiong He",
+    "Zhijie Deng",
+    "Hao Zhang"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2508.20586",
+  "title": "FastFit: Accelerating Multi-Reference Virtual Try-On via Cacheable\n  Diffusion Models",
+  "abstract": "Despite its great potential, virtual try-on technology is hindered from\nreal-world application by two major challenges: the inability of current\nmethods to support multi-reference outfit compositions (including garments and\naccessories), and their significant inefficiency caused by the redundant\nre-computation of reference features in each denoising step. To address these\nchallenges, we propose FastFit, a high-speed multi-reference virtual try-on\nframework based on a novel cacheable diffusion architecture. By employing a\nSemi-Attention mechanism and substituting traditional timestep embeddings with\nclass embeddings for reference items, our model fully decouples reference\nfeature encoding from the denoising process with negligible parameter overhead.\nThis allows reference features to be computed only once and losslessly reused\nacross all steps, fundamentally breaking the efficiency bottleneck and\nachieving an average 3.5x speedup over comparable methods. Furthermore, to\nfacilitate research on complex, multi-reference virtual try-on, we introduce\nDressCode-MR, a new large-scale dataset. It comprises 28,179 sets of\nhigh-quality, paired images covering five key categories (tops, bottoms,\ndresses, shoes, and bags), constructed through a pipeline of expert models and\nhuman feedback refinement. Extensive experiments on the VITON-HD, DressCode,\nand our DressCode-MR datasets show that FastFit surpasses state-of-the-art\nmethods on key fidelity metrics while offering its significant advantage in\ninference efficiency.",
+  "hf_url": "https://huggingface.co/papers/2508.20586",
+  "arxiv_url": "https://arxiv.org/abs/2508.20586",
+  "published_at": "2025-08-28T09:25:52.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/Zheng-Chong/FastFit",
+  "org": null,
+  "tags": [
+    "diffusion architecture",
+    "Semi-Attention mechanism",
+    "timestep embeddings",
+    "class embeddings",
+    "reference feature encoding",
+    "denoising process",
+    "DressCode-MR",
+    "VITON-HD",
+    "DressCode",
+    "fidelity metrics",
+    "inference efficiency"
+  ],
+  "authors": [
+    "Zheng Chong",
+    "Yanwei Lei",
+    "Shiyue Zhang",
+    "Zhuandi He",
+    "Zhen Wang",
+    "Xujie Zhang",
+    "Xiao Dong",
+    "Yiling Wu",
+    "Dongmei Jiang",
+    "Xiaodan Liang"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2506.17417",
+  "title": "Aha Moment Revisited: Are VLMs Truly Capable of Self Verification in\n  Inference-time Scaling?",
+  "abstract": "Recent advances in large language models (LLMs) have demonstrated that\ninference-time computation techniques, such as decoding-time scaling and\nself-refinement, can significantly enhance reasoning capabilities without\nrelying on external knowledge. A key driver of this success is the emergence of\nself-correction and self-verification behaviors, often elicited through\nreinforcement learning (RL). In this paper, we investigate whether these\ninference-time techniques extend effectively to vision-language models (VLMs),\nparticularly those trained with RL. We find that while decoding strategies such\nas majority voting and best-of-N selection with self-verification all improve\nVLM reasoning performance, generation-reliant methods such as the former\nachieve significantly higher gains versus verification-reliant methods such as\nthe latter. Additionally, the self-correction behavior often associated with\nRL-tuned models, such as aha moment, does not lead to measurable gains. We show\nvia extensive experimentation within the inference-time scaling framework to\nidentify a key root cause: RL-trained VLMs still lack robust self-verification\ncapabilities across both visual and textual modalities.",
+  "hf_url": "https://huggingface.co/papers/2506.17417",
+  "arxiv_url": "https://arxiv.org/abs/2506.17417",
+  "published_at": "2025-06-20T18:23:48.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "inference-time computation",
+    "decoding-time scaling",
+    "self-refinement",
+    "self-correction",
+    "self-verification",
+    "reinforcement learning",
+    "vision-language models",
+    "majority voting",
+    "best-of-N selection",
+    "aha moment"
+  ],
+  "authors": [
+    "Mingyuan Wu",
+    "Meitang Li",
+    "Jingcheng Yang",
+    "Jize Jiang",
+    "Kaizhuo Yan",
+    "Zhaoheng Li",
+    "Minjia Zhang",
+    "Klara Nahrstedt"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2512.22323",
+  "title": "SpotEdit: Selective Region Editing in Diffusion Transformers",
+  "abstract": "Diffusion Transformer models have significantly advanced image editing by encoding conditional images and integrating them into transformer layers. However, most edits involve modifying only small regions, while current methods uniformly process and denoise all tokens at every timestep, causing redundant computation and potentially degrading unchanged areas. This raises a fundamental question: Is it truly necessary to regenerate every region during editing? To address this, we propose SpotEdit, a training-free diffusion editing framework that selectively updates only the modified regions. SpotEdit comprises two key components: SpotSelector identifies stable regions via perceptual similarity and skips their computation by reusing conditional image features; SpotFusion adaptively blends these features with edited tokens through a dynamic fusion mechanism, preserving contextual coherence and editing quality. By reducing unnecessary computation and maintaining high fidelity in unmodified areas, SpotEdit achieves efficient and precise image editing.",
+  "hf_url": "https://huggingface.co/papers/2512.22323",
+  "arxiv_url": "https://arxiv.org/abs/2512.22323",
+  "published_at": "2025-12-26T14:59:41.000Z",
+  "upvotes": 39,
+  "github_url": "https://github.com/Biangbiang0321/SpotEdit",
+  "org": "NationalUniversityofSingapore",
+  "tags": [],
+  "authors": [
+    "Zhibin Qin",
+    "Zhenxiong Tan",
+    "Zeqing Wang",
+    "Songhua Liu",
+    "Xinchao Wang"
+  ]
+}

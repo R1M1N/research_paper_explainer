@@ -1,0 +1,28 @@
+{
+  "id": "2509.01977",
+  "title": "MOSAIC: Multi-Subject Personalized Generation via Correspondence-Aware\n  Alignment and Disentanglement",
+  "abstract": "Multi-subject personalized generation presents unique challenges in\nmaintaining identity fidelity and semantic coherence when synthesizing images\nconditioned on multiple reference subjects. Existing methods often suffer from\nidentity blending and attribute leakage due to inadequate modeling of how\ndifferent subjects should interact within shared representation spaces. We\npresent MOSAIC, a representation-centric framework that rethinks multi-subject\ngeneration through explicit semantic correspondence and orthogonal feature\ndisentanglement. Our key insight is that multi-subject generation requires\nprecise semantic alignment at the representation level - knowing exactly which\nregions in the generated image should attend to which parts of each reference.\nTo enable this, we introduce SemAlign-MS, a meticulously annotated dataset\nproviding fine-grained semantic correspondences between multiple reference\nsubjects and target images, previously unavailable in this domain. Building on\nthis foundation, we propose the semantic correspondence attention loss to\nenforce precise point-to-point semantic alignment, ensuring high consistency\nfrom each reference to its designated regions. Furthermore, we develop the\nmulti-reference disentanglement loss to push different subjects into orthogonal\nattention subspaces, preventing feature interference while preserving\nindividual identity characteristics. Extensive experiments demonstrate that\nMOSAIC achieves state-of-the-art performance on multiple benchmarks. Notably,\nwhile existing methods typically degrade beyond 3 subjects, MOSAIC maintains\nhigh fidelity with 4+ reference subjects, opening new possibilities for complex\nmulti-subject synthesis applications.",
+  "hf_url": "https://huggingface.co/papers/2509.01977",
+  "arxiv_url": "https://arxiv.org/abs/2509.01977",
+  "published_at": "2025-09-02T05:40:07.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/bytedance-fanqie-ai/MOSAIC",
+  "org": null,
+  "tags": [
+    "representation-centric framework",
+    "semantic correspondence",
+    "orthogonal feature disentanglement",
+    "SemAlign-MS",
+    "semantic correspondence attention loss",
+    "multi-reference disentanglement loss"
+  ],
+  "authors": [
+    "Dong She",
+    "Siming Fu",
+    "Mushui Liu",
+    "Qiaoqiao Jin",
+    "Hualiang Wang",
+    "Mu Liu",
+    "Jidong Jiang"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2506.15154",
+  "title": "SonicVerse: Multi-Task Learning for Music Feature-Informed Captioning",
+  "abstract": "Detailed captions that accurately reflect the characteristics of a music\npiece can enrich music databases and drive forward research in music AI. This\npaper introduces a multi-task music captioning model, SonicVerse, that\nintegrates caption generation with auxiliary music feature detection tasks such\nas key detection, vocals detection, and more, so as to directly capture both\nlow-level acoustic details as well as high-level musical attributes. The key\ncontribution is a projection-based architecture that transforms audio input\ninto language tokens, while simultaneously detecting music features through\ndedicated auxiliary heads. The outputs of these heads are also projected into\nlanguage tokens, to enhance the captioning input. This framework not only\nproduces rich, descriptive captions for short music fragments but also directly\nenables the generation of detailed time-informed descriptions for longer music\npieces, by chaining the outputs using a large-language model. To train the\nmodel, we extended the MusicBench dataset by annotating it with music features\nusing MIRFLEX, a modular music feature extractor, resulting in paired audio,\ncaptions and music feature data. Experimental results show that incorporating\nfeatures in this way improves the quality and detail of the generated captions.",
+  "hf_url": "https://huggingface.co/papers/2506.15154",
+  "arxiv_url": "https://arxiv.org/abs/2506.15154",
+  "published_at": "2025-06-18T05:51:36.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/AMAAI-Lab/sonicverse",
+  "org": "amaai-lab",
+  "tags": [
+    "multi-task music captioning",
+    "SonicVerse",
+    "caption generation",
+    "key detection",
+    "vocals detection",
+    "projection-based architecture",
+    "language tokens",
+    "auxiliary heads",
+    "time-informed descriptions",
+    "large-language model",
+    "MusicBench dataset",
+    "MIRFLEX",
+    "music feature extractor"
+  ],
+  "authors": [
+    "Anuradha Chopra",
+    "Abhinaba Roy",
+    "Dorien Herremans"
+  ]
+}

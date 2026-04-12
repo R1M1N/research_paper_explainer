@@ -1,0 +1,34 @@
+{
+  "id": "2603.00516",
+  "title": "ProtegoFed: Backdoor-Free Federated Instruction Tuning with Interspersed Poisoned Data",
+  "abstract": "Federated Instruction Tuning (FIT) enables collaborative instruction tuning of large language models across multiple organizations (clients) in a cross-silo setting without requiring the sharing of private instructions. Recent findings on natural backdoors and the existing training data collection method suggest that poisoned samples may be pervasive and inadvertently embedded in real-world datasets, potentially distributed across all clients, even if the clients are benign. This work systematically examine this threat in FIT, demonstrating that existing defenses are ineffective when poisoned data is interspersed among all clients. Addressing this challenge entails two major difficulties: identifying the distinctive characteristics of poisoned samples at each client and enabling collaborative defense when some clients are heavily dominated by poisoned samples. To address these difficulties, we identify gradients in the frequency domain as a robust signal to distinguish poisoned data. We further propose a global secondary clustering mechanism that facilitates collaborative identification of poisoned samples across clients. In summary, this paper introduces ProtegoFed, the first backdoor-free FIT framework that accurately detects, removes, and even purifies interspersed poisoned data across clients during the training. Experimental results on four FL datasets show that ProtegoFed identifies 92.00% sim 100.00% of poisoned samples, reduces the attack success rate to almost zero, and maintains utility on the main task. Code is available at https://github.com/dongdongzhaoUP/ProtegoFed.",
+  "hf_url": "https://huggingface.co/papers/2603.00516",
+  "arxiv_url": "https://arxiv.org/abs/2603.00516",
+  "published_at": "2026-02-28T07:25:32.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/dongdongzhaoUP/ProtegoFed",
+  "org": "SJTU",
+  "tags": [
+    "federated instruction tuning",
+    "cross-silo setting",
+    "natural backdoors",
+    "poisoned samples",
+    "gradients",
+    "frequency domain",
+    "global secondary clustering",
+    "collaborative defense",
+    "backdoor-free framework"
+  ],
+  "authors": [
+    "Haodong Zhao",
+    "Jinming Hu",
+    "Zhaomin Wu",
+    "Zongru Wu",
+    "Wei Du",
+    "Junyi Hou",
+    "Caibei Zhao",
+    "Zhuosheng Zhang",
+    "Bingsheng He",
+    "Gongshen Liu"
+  ]
+}

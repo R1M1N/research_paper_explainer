@@ -1,0 +1,34 @@
+{
+  "id": "2505.19000",
+  "title": "VerIPO: Cultivating Long Reasoning in Video-LLMs via Verifier-Gudied\n  Iterative Policy Optimization",
+  "abstract": "Applying Reinforcement Learning (RL) to Video Large Language Models\n(Video-LLMs) shows significant promise for complex video reasoning. However,\npopular Reinforcement Fine-Tuning (RFT) methods, such as outcome-based Group\nRelative Policy Optimization (GRPO), are limited by data preparation\nbottlenecks (e.g., noise or high cost) and exhibit unstable improvements in the\nquality of long chain-of-thoughts (CoTs) and downstream performance.To address\nthese limitations, we propose VerIPO, a Verifier-guided Iterative Policy\nOptimization method designed to gradually improve video LLMs' capacity for\ngenerating deep, long-term reasoning chains. The core component is\nRollout-Aware Verifier, positioned between the GRPO and Direct Preference\nOptimization (DPO) training phases to form the GRPO-Verifier-DPO training loop.\nThis verifier leverages small LLMs as a judge to assess the reasoning logic of\nrollouts, enabling the construction of high-quality contrastive data, including\nreflective and contextually consistent CoTs. These curated preference samples\ndrive the efficient DPO stage (7x faster than GRPO), leading to marked\nimprovements in reasoning chain quality, especially in terms of length and\ncontextual consistency. This training loop benefits from GRPO's expansive\nsearch and DPO's targeted optimization. Experimental results demonstrate: 1)\nSignificantly faster and more effective optimization compared to standard GRPO\nvariants, yielding superior performance; 2) Our trained models exceed the\ndirect inference of large-scale instruction-tuned Video-LLMs, producing long\nand contextually consistent CoTs on diverse video reasoning tasks; and 3) Our\nmodel with one iteration outperforms powerful LMMs (e.g., Kimi-VL) and long\nreasoning models (e.g., Video-R1), highlighting its effectiveness and\nstability.",
+  "hf_url": "https://huggingface.co/papers/2505.19000",
+  "arxiv_url": "https://arxiv.org/abs/2505.19000",
+  "published_at": "2025-05-25T06:41:28.000Z",
+  "upvotes": 42,
+  "github_url": "https://github.com/hitsz-tmg/veripo",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning",
+    "Video Large Language Models",
+    "Reinforcement Fine-Tuning",
+    "Group Relative Policy Optimization",
+    "Rollout-Aware Verifier",
+    "Direct Preference Optimization",
+    "long chain-of-thoughts",
+    "video reasoning",
+    "contrastive data",
+    "reasoning chain quality",
+    "contextual consistency"
+  ],
+  "authors": [
+    "Yunxin Li",
+    "Xinyu Chen",
+    "Zitao Li",
+    "Zhenyu Liu",
+    "Longyue Wang",
+    "Wenhan Luo",
+    "Baotian Hu",
+    "Min Zhang"
+  ]
+}

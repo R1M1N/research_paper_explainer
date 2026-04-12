@@ -1,0 +1,26 @@
+{
+  "id": "2505.10558",
+  "title": "Style Customization of Text-to-Vector Generation with Image Diffusion\n  Priors",
+  "abstract": "Scalable Vector Graphics (SVGs) are highly favored by designers due to their\nresolution independence and well-organized layer structure. Although existing\ntext-to-vector (T2V) generation methods can create SVGs from text prompts, they\noften overlook an important need in practical applications: style\ncustomization, which is vital for producing a collection of vector graphics\nwith consistent visual appearance and coherent aesthetics. Extending existing\nT2V methods for style customization poses certain challenges.\nOptimization-based T2V models can utilize the priors of text-to-image (T2I)\nmodels for customization, but struggle with maintaining structural regularity.\nOn the other hand, feed-forward T2V models can ensure structural regularity,\nyet they encounter difficulties in disentangling content and style due to\nlimited SVG training data.\n  To address these challenges, we propose a novel two-stage style customization\npipeline for SVG generation, making use of the advantages of both feed-forward\nT2V models and T2I image priors. In the first stage, we train a T2V diffusion\nmodel with a path-level representation to ensure the structural regularity of\nSVGs while preserving diverse expressive capabilities. In the second stage, we\ncustomize the T2V diffusion model to different styles by distilling customized\nT2I models. By integrating these techniques, our pipeline can generate\nhigh-quality and diverse SVGs in custom styles based on text prompts in an\nefficient feed-forward manner. The effectiveness of our method has been\nvalidated through extensive experiments. The project page is\nhttps://customsvg.github.io.",
+  "hf_url": "https://huggingface.co/papers/2505.10558",
+  "arxiv_url": "https://arxiv.org/abs/2505.10558",
+  "published_at": "2025-05-15T17:59:21.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/intchous/custom-svg-style",
+  "org": null,
+  "tags": [
+    "T2V diffusion model",
+    "path-level representation",
+    "structural regularity",
+    "text-to-vector",
+    "text-to-image",
+    "style customization",
+    "T2I models",
+    "SVG generation"
+  ],
+  "authors": [
+    "Peiying Zhang",
+    "Nanxuan Zhao",
+    "Jing Liao"
+  ]
+}

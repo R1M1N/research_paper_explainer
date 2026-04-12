@@ -1,0 +1,27 @@
+{
+  "id": "2502.14637",
+  "title": "ReQFlow: Rectified Quaternion Flow for Efficient and High-Quality\n  Protein Backbone Generation",
+  "abstract": "Protein backbone generation plays a central role in de novo protein design\nand is significant for many biological and medical applications. Although\ndiffusion and flow-based generative models provide potential solutions to this\nchallenging task, they often generate proteins with undesired designability and\nsuffer computational inefficiency. In this study, we propose a novel rectified\nquaternion flow (ReQFlow) matching method for fast and high-quality protein\nbackbone generation. In particular, our method generates a local translation\nand a 3D rotation from random noise for each residue in a protein chain, which\nrepresents each 3D rotation as a unit quaternion and constructs its flow by\nspherical linear interpolation (SLERP) in an exponential format. We train the\nmodel by quaternion flow (QFlow) matching with guaranteed numerical stability\nand rectify the QFlow model to accelerate its inference and improve the\ndesignability of generated protein backbones, leading to the proposed ReQFlow\nmodel. Experiments show that ReQFlow achieves state-of-the-art performance in\nprotein backbone generation while requiring much fewer sampling steps and\nsignificantly less inference time (e.g., being 37x faster than RFDiffusion and\n62x faster than Genie2 when generating a backbone of length 300), demonstrating\nits effectiveness and efficiency. The code is available at\nhttps://github.com/AngxiaoYue/ReQFlow.",
+  "hf_url": "https://huggingface.co/papers/2502.14637",
+  "arxiv_url": "https://arxiv.org/abs/2502.14637",
+  "published_at": "2025-02-20T15:20:37.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/AngxiaoYue/ReQFlow",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "flow-based generative models",
+    "protein backbone generation",
+    "quaternions",
+    "spherical linear interpolation",
+    "SLERP",
+    "quaternion flow",
+    "numerical stability",
+    "ReQFlow"
+  ],
+  "authors": [
+    "Angxiao Yue",
+    "Zichong Wang",
+    "Hongteng Xu"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2505.07818",
+  "title": "DanceGRPO: Unleashing GRPO on Visual Generation",
+  "abstract": "Recent breakthroughs in generative models-particularly diffusion models and\nrectified flows-have revolutionized visual content creation, yet aligning model\noutputs with human preferences remains a critical challenge. Existing\nreinforcement learning (RL)-based methods for visual generation face critical\nlimitations: incompatibility with modern Ordinary Differential Equations\n(ODEs)-based sampling paradigms, instability in large-scale training, and lack\nof validation for video generation. This paper introduces DanceGRPO, the first\nunified framework to adapt Group Relative Policy Optimization (GRPO) to visual\ngeneration paradigms, unleashing one unified RL algorithm across two generative\nparadigms (diffusion models and rectified flows), three tasks (text-to-image,\ntext-to-video, image-to-video), four foundation models (Stable Diffusion,\nHunyuanVideo, FLUX, SkyReel-I2V), and five reward models (image/video\naesthetics, text-image alignment, video motion quality, and binary reward). To\nour knowledge, DanceGRPO is the first RL-based unified framework capable of\nseamless adaptation across diverse generative paradigms, tasks, foundational\nmodels, and reward models. DanceGRPO demonstrates consistent and substantial\nimprovements, which outperform baselines by up to 181% on benchmarks such as\nHPS-v2.1, CLIP Score, VideoAlign, and GenEval. Notably, DanceGRPO not only can\nstabilize policy optimization for complex video generation, but also enables\ngenerative policy to better capture denoising trajectories for Best-of-N\ninference scaling and learn from sparse binary feedback. Our results establish\nDanceGRPO as a robust and versatile solution for scaling Reinforcement Learning\nfrom Human Feedback (RLHF) tasks in visual generation, offering new insights\ninto harmonizing reinforcement learning and visual synthesis. The code will be\nreleased.",
+  "hf_url": "https://huggingface.co/papers/2505.07818",
+  "arxiv_url": "https://arxiv.org/abs/2505.07818",
+  "published_at": "2025-05-12T17:59:34.000Z",
+  "upvotes": 32,
+  "github_url": "https://github.com/XueZeyue/DanceGRPO",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "rectified flows",
+    "reinforcement learning",
+    "Group Relative Policy Optimization (GRPO)",
+    "text-to-image",
+    "text-to-video",
+    "image-to-video",
+    "Stable Diffusion",
+    "HunyuanVideo",
+    "FLUX",
+    "SkyReel-I2V",
+    "image/video aesthetics",
+    "text-image alignment",
+    "video motion quality",
+    "binary reward",
+    "Best-of-N inference",
+    "Reinforcement Learning from Human Feedback (RLHF)"
+  ],
+  "authors": [
+    "Zeyue Xue",
+    "Jie Wu",
+    "Yu Gao",
+    "Fangyuan Kong",
+    "Lingting Zhu",
+    "Mengzhao Chen",
+    "Zhiheng Liu",
+    "Wei Liu",
+    "Qiushan Guo",
+    "Weilin Huang",
+    "Ping Luo"
+  ]
+}

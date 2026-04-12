@@ -1,0 +1,25 @@
+{
+  "id": "2505.07812",
+  "title": "Continuous Visual Autoregressive Generation via Score Maximization",
+  "abstract": "Conventional wisdom suggests that autoregressive models are used to process\ndiscrete data. When applied to continuous modalities such as visual data,\nVisual AutoRegressive modeling (VAR) typically resorts to quantization-based\napproaches to cast the data into a discrete space, which can introduce\nsignificant information loss. To tackle this issue, we introduce a Continuous\nVAR framework that enables direct visual autoregressive generation without\nvector quantization. The underlying theoretical foundation is strictly proper\nscoring rules, which provide powerful statistical tools capable of evaluating\nhow well a generative model approximates the true distribution. Within this\nframework, all we need is to select a strictly proper score and set it as the\ntraining objective to optimize. We primarily explore a class of training\nobjectives based on the energy score, which is likelihood-free and thus\novercomes the difficulty of making probabilistic predictions in the continuous\nspace. Previous efforts on continuous autoregressive generation, such as GIVT\nand diffusion loss, can also be derived from our framework using other strictly\nproper scores. Source code: https://github.com/shaochenze/EAR.",
+  "hf_url": "https://huggingface.co/papers/2505.07812",
+  "arxiv_url": "https://arxiv.org/abs/2505.07812",
+  "published_at": "2025-05-12T17:58:14.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/shaochenze/ear",
+  "org": null,
+  "tags": [
+    "Visual AutoRegressive modeling",
+    "VAR",
+    "continuous VAR",
+    "strictly proper scoring rules",
+    "energy score",
+    "GIVT",
+    "diffusion loss"
+  ],
+  "authors": [
+    "Chenze Shao",
+    "Fandong Meng",
+    "Jie Zhou"
+  ]
+}

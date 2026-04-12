@@ -1,0 +1,35 @@
+{
+  "id": "2505.07849",
+  "title": "SweRank: Software Issue Localization with Code Ranking",
+  "abstract": "Software issue localization, the task of identifying the precise code\nlocations (files, classes, or functions) relevant to a natural language issue\ndescription (e.g., bug report, feature request), is a critical yet\ntime-consuming aspect of software development. While recent LLM-based agentic\napproaches demonstrate promise, they often incur significant latency and cost\ndue to complex multi-step reasoning and relying on closed-source LLMs.\nAlternatively, traditional code ranking models, typically optimized for\nquery-to-code or code-to-code retrieval, struggle with the verbose and\nfailure-descriptive nature of issue localization queries. To bridge this gap,\nwe introduce SweRank, an efficient and effective retrieve-and-rerank framework\nfor software issue localization. To facilitate training, we construct SweLoc, a\nlarge-scale dataset curated from public GitHub repositories, featuring\nreal-world issue descriptions paired with corresponding code modifications.\nEmpirical results on SWE-Bench-Lite and LocBench show that SweRank achieves\nstate-of-the-art performance, outperforming both prior ranking models and\ncostly agent-based systems using closed-source LLMs like Claude-3.5. Further,\nwe demonstrate SweLoc's utility in enhancing various existing retriever and\nreranker models for issue localization, establishing the dataset as a valuable\nresource for the community.",
+  "hf_url": "https://huggingface.co/papers/2505.07849",
+  "arxiv_url": "https://arxiv.org/abs/2505.07849",
+  "published_at": "2025-05-07T19:44:09.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "retrieve-and-rerank",
+    "SweRank",
+    "SweLoc",
+    "dataset",
+    "GitHub repositories",
+    "issue localization",
+    "SWE-Bench-Lite",
+    "LocBench",
+    "retriever",
+    "reranker"
+  ],
+  "authors": [
+    "Revanth Gangi Reddy",
+    "Tarun Suresh",
+    "JaeHyeok Doo",
+    "Ye Liu",
+    "Xuan Phi Nguyen",
+    "Yingbo Zhou",
+    "Semih Yavuz",
+    "Caiming Xiong",
+    "Heng Ji",
+    "Shafiq Joty"
+  ]
+}

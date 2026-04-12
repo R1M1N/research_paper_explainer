@@ -1,0 +1,34 @@
+{
+  "id": "2506.01004",
+  "title": "Motion-Aware Concept Alignment for Consistent Video Editing",
+  "abstract": "We introduce MoCA-Video (Motion-Aware Concept Alignment in Video), a\ntraining-free framework bridging the gap between image-domain semantic mixing\nand video. Given a generated video and a user-provided reference image,\nMoCA-Video injects the semantic features of the reference image into a specific\nobject within the video, while preserving the original motion and visual\ncontext. Our approach leverages a diagonal denoising schedule and\nclass-agnostic segmentation to detect and track objects in the latent space and\nprecisely control the spatial location of the blended objects. To ensure\ntemporal coherence, we incorporate momentum-based semantic corrections and\ngamma residual noise stabilization for smooth frame transitions. We evaluate\nMoCA's performance using the standard SSIM, image-level LPIPS, temporal LPIPS,\nand introduce a novel metric CASS (Conceptual Alignment Shift Score) to\nevaluate the consistency and effectiveness of the visual shifts between the\nsource prompt and the modified video frames. Using self-constructed dataset,\nMoCA-Video outperforms current baselines, achieving superior spatial\nconsistency, coherent motion, and a significantly higher CASS score, despite\nhaving no training or fine-tuning. MoCA-Video demonstrates that structured\nmanipulation in the diffusion noise trajectory allows for controllable,\nhigh-quality video synthesis.",
+  "hf_url": "https://huggingface.co/papers/2506.01004",
+  "arxiv_url": "https://arxiv.org/abs/2506.01004",
+  "published_at": "2025-06-01T13:28:04.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/ZhangT-tech/MoCA-Video",
+  "org": null,
+  "tags": [
+    "MoCA-Video",
+    "Motion-Aware Concept Alignment",
+    "image-domain semantic mixing",
+    "diagonal denoising schedule",
+    "class-agnostic segmentation",
+    "latent space",
+    "momentum-based semantic corrections",
+    "gamma residual noise stabilization",
+    "SSIM",
+    "image-level LPIPS",
+    "temporal LPIPS",
+    "CASS",
+    "Conceptual Alignment Shift Score",
+    "diffusion noise trajectory",
+    "video synthesis",
+    "structured manipulation"
+  ],
+  "authors": [
+    "Tong Zhang",
+    "Juan C Leon Alcazar",
+    "Bernard Ghanem"
+  ]
+}

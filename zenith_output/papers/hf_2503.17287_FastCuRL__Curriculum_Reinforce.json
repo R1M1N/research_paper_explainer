@@ -1,0 +1,33 @@
+{
+  "id": "2503.17287",
+  "title": "FastCuRL: Curriculum Reinforcement Learning with Progressive Context\n  Extension for Efficient Training R1-like Reasoning Models",
+  "abstract": "In this paper, we propose \\textsc{FastCuRL}, a simple yet efficient\nCurriculum Reinforcement Learning approach with\ncontext window extending strategy to accelerate the reinforcement learning\ntraining efficiency for R1-like reasoning models while enhancing their\nperformance in tackling complex reasoning tasks with long chain-of-thought\nrationales, particularly with a 1.5B parameter language model.\n\\textsc{FastCuRL} consists of two main procedures: length-aware\ntraining data segmentation and context window extension training. Specifically,\nthe former first splits the original training data into three different levels\nby the input prompt length, and then the latter leverages segmented training\ndatasets with a progressively increasing context window length to train the\nreasoning model. Experimental results demonstrate that\n\\textsc{FastCuRL}-1.5B-Preview surpasses DeepScaleR-1.5B-Preview\nacross all five datasets (including MATH 500, AIME 2024, AMC 2023, Minerva\nMath, and OlympiadBench) while only utilizing 50\\% of training steps.\nFurthermore, all training stages for FastCuRL-1.5B-Preview are completed using\njust a single node with 8 GPUs.",
+  "hf_url": "https://huggingface.co/papers/2503.17287",
+  "arxiv_url": "https://arxiv.org/abs/2503.17287",
+  "published_at": "2025-03-21T16:35:31.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/nick7nlp/FastCuRL",
+  "org": null,
+  "tags": [
+    "Curriculum Reinforcement Learning",
+    "context window",
+    "length-aware training",
+    "reasoning models",
+    "chain-of-thought",
+    "language model",
+    "MATH 500",
+    "AIME 2024",
+    "AMC 2023",
+    "Minerva Math",
+    "OlympiadBench"
+  ],
+  "authors": [
+    "Mingyang Song",
+    "Mao Zheng",
+    "Zheng Li",
+    "Wenjie Yang",
+    "Xuan Luo",
+    "Yue Pan",
+    "Feng Zhang"
+  ]
+}

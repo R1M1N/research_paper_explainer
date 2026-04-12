@@ -1,0 +1,30 @@
+{
+  "id": "2502.05431",
+  "title": "APE: Faster and Longer Context-Augmented Generation via Adaptive\n  Parallel Encoding",
+  "abstract": "Context-augmented generation (CAG) techniques, including RAG and ICL, require\nthe efficient combination of multiple contexts to generate responses to user\nqueries. Directly inputting these contexts as a sequence introduces a\nconsiderable computational burden by re-encoding the combined selection of\ncontexts for every request. To address this, we explore the promising potential\nof parallel encoding to independently pre-compute and cache each context's KV\nstates. This approach enables the direct loading of cached states during\ninference while accommodating more contexts through position reuse across\ncontexts. However, due to misalignments in attention distribution, directly\napplying parallel encoding results in a significant performance drop. To enable\neffective and efficient CAG, we propose Adaptive Parallel Encoding\n(APE), which brings shared prefix, attention temperature, and\nscaling factor to align the distribution of parallel encoding with sequential\nencoding. Results on RAG and ICL tasks demonstrate that APE can preserve 98%\nand 93% sequential encoding performance using the same inputs while\noutperforming parallel encoding by 3.6% and 7.9%, respectively. It also scales\nto many-shot CAG, effectively encoding hundreds of contexts in parallel.\nEfficiency evaluation shows that APE can achieve an end-to-end 4.5times\nspeedup by reducing 28times prefilling time for a 128K-length context.",
+  "hf_url": "https://huggingface.co/papers/2502.05431",
+  "arxiv_url": "https://arxiv.org/abs/2502.05431",
+  "published_at": "2025-02-08T03:41:16.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/infini-ai-lab/ape",
+  "org": null,
+  "tags": [
+    "Context-augmented generation",
+    "RAG",
+    "ICL",
+    "parallel encoding",
+    "KV states",
+    "position reuse",
+    "attention distribution",
+    "shared prefix",
+    "attention temperature",
+    "scaling factor",
+    "many-shot CAG",
+    "prefilling time"
+  ],
+  "authors": [
+    "Xinyu Yang",
+    "Tianqi Chen",
+    "Beidi Chen"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2502.04416",
+  "title": "CMoE: Fast Carving of Mixture-of-Experts for Efficient LLM Inference",
+  "abstract": "Large language models (LLMs) achieve impressive performance by scaling model\nparameters, but this comes with significant inference overhead. Feed-forward\nnetworks (FFNs), which dominate LLM parameters, exhibit high activation\nsparsity in hidden neurons. To exploit this, researchers have proposed using a\nmixture-of-experts (MoE) architecture, where only a subset of parameters is\nactivated. However, existing approaches often require extensive training data\nand resources, limiting their practicality. We propose CMoE (Carved MoE), a\nnovel framework to efficiently carve MoE models from dense models. CMoE\nachieves remarkable performance through efficient expert grouping and\nlightweight adaptation. First, neurons are grouped into shared and routed\nexperts based on activation rates. Next, we construct a routing mechanism\nwithout training from scratch, incorporating a differentiable routing process\nand load balancing. Using modest data, CMoE produces a well-designed, usable\nMoE from a 7B dense model within five minutes. With lightweight fine-tuning, it\nachieves high-performance recovery in under an hour. We make our code publicly\navailable at https://github.com/JarvisPei/CMoE.",
+  "hf_url": "https://huggingface.co/papers/2502.04416",
+  "arxiv_url": "https://arxiv.org/abs/2502.04416",
+  "published_at": "2025-02-06T14:05:30.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/JarvisPei/CMoE",
+  "org": null,
+  "tags": [
+    "large language models (LLMs)",
+    "feed-forward networks (FFNs)",
+    "activation sparsity",
+    "mixture-of-experts (MoE)",
+    "Carved MoE (CMoE)",
+    "shared and routed experts",
+    "differentiable routing",
+    "load balancing"
+  ],
+  "authors": [
+    "Zehua Pei",
+    "Lancheng Zou",
+    "Hui-Ling Zhen",
+    "Xianzhi Yu",
+    "Wulong Liu",
+    "Sinno Jialin Pan",
+    "Mingxuan Yuan",
+    "Bei Yu"
+  ]
+}

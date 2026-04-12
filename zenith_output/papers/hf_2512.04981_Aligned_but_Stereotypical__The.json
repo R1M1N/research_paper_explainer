@@ -1,0 +1,33 @@
+{
+  "id": "2512.04981",
+  "title": "Aligned but Stereotypical? The Hidden Influence of System Prompts on Social Bias in LVLM-Based Text-to-Image Models",
+  "abstract": "Large vision-language model (LVLM) based text-to-image (T2I) systems have become the dominant paradigm in image generation, yet whether they amplify social biases remains insufficiently understood. In this paper, we show that LVLM-based models produce markedly more socially biased images than non-LVLM-based models. We introduce a 1,024 prompt benchmark spanning four levels of linguistic complexity and evaluate demographic bias across multiple attributes in a systematic manner. Our analysis identifies system prompts, the predefined instructions guiding LVLMs, as a primary driver of biased behavior. Through decoded intermediate representations, token-probability diagnostics, and embedding-association analyses, we reveal how system prompts encode demographic priors that propagate into image synthesis. To this end, we propose FairPro, a training-free meta-prompting framework that enables LVLMs to self-audit and construct fairness-aware system prompts at test time. Experiments on two LVLM-based T2I models, SANA and Qwen-Image, show that FairPro substantially reduces demographic bias while preserving text-image alignment. We believe our findings provide deeper insight into the central role of system prompts in bias propagation and offer a practical, deployable approach for building more socially responsible T2I systems.",
+  "hf_url": "https://huggingface.co/papers/2512.04981",
+  "arxiv_url": "https://arxiv.org/abs/2512.04981",
+  "published_at": "2025-12-04T16:52:45.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/nahyeonkaty/fairpro",
+  "org": "kaist-ai",
+  "tags": [
+    "Large vision-language model",
+    "text-to-image",
+    "social biases",
+    "benchmark",
+    "linguistic complexity",
+    "demographic bias",
+    "system prompts",
+    "decoded intermediate representations",
+    "token-probability diagnostics",
+    "embedding-association analyses",
+    "FairPro",
+    "text-image alignment"
+  ],
+  "authors": [
+    "NaHyeon Park",
+    "Namin An",
+    "Kunhee Kim",
+    "Soyeon Yoon",
+    "Jiahao Huo",
+    "Hyunjung Shim"
+  ]
+}

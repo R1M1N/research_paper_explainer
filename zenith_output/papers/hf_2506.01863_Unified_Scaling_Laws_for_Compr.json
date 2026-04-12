@@ -1,0 +1,32 @@
+{
+  "id": "2506.01863",
+  "title": "Unified Scaling Laws for Compressed Representations",
+  "abstract": "Scaling laws have shaped recent advances in machine learning by enabling\npredictable scaling of model performance based on model size, computation, and\ndata volume. Concurrently, the rise in computational cost for AI has motivated\nmodel compression techniques, notably quantization and sparsification, which\nhave emerged to mitigate the steep computational demands associated with\nlarge-scale training and inference. This paper investigates the interplay\nbetween scaling laws and compression formats, exploring whether a unified\nscaling framework can accurately predict model performance when training occurs\nover various compressed representations, such as sparse, scalar-quantized,\nsparse-quantized or even vector-quantized formats. Our key contributions\ninclude validating a general scaling law formulation and showing that it is\napplicable both individually but also composably across compression types.\nBased on this, our main finding is demonstrating both theoretically and\nempirically that there exists a simple \"capacity\" metric -- based on the\nrepresentation's ability to fit random Gaussian data -- which can robustly\npredict parameter efficiency across multiple compressed representations. On the\npractical side, we extend our formulation to directly compare the accuracy\npotential of different compressed formats, and to derive better algorithms for\ntraining over sparse-quantized formats.",
+  "hf_url": "https://huggingface.co/papers/2506.01863",
+  "arxiv_url": "https://arxiv.org/abs/2506.01863",
+  "published_at": "2025-06-02T16:52:51.000Z",
+  "upvotes": 19,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "scaling laws",
+    "model compression",
+    "quantization",
+    "sparsification",
+    "sparse representations",
+    "scalar-quantized",
+    "sparse-quantized",
+    "vector-quantized",
+    "parameter efficiency",
+    "Gaussian data",
+    "capacity metric"
+  ],
+  "authors": [
+    "Andrei Panferov",
+    "Alexandra Volkova",
+    "Ionut-Vlad Modoranu",
+    "Vage Egiazarian",
+    "Mher Safaryan",
+    "Dan Alistarh"
+  ]
+}

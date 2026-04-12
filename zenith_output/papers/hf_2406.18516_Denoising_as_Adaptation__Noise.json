@@ -1,0 +1,27 @@
+{
+  "id": "2406.18516",
+  "title": "Denoising as Adaptation: Noise-Space Domain Adaptation for Image\n  Restoration",
+  "abstract": "Although learning-based image restoration methods have made significant\nprogress, they still struggle with limited generalization to real-world\nscenarios due to the substantial domain gap caused by training on synthetic\ndata. Existing methods address this issue by improving data synthesis\npipelines, estimating degradation kernels, employing deep internal learning,\nand performing domain adaptation and regularization. Previous domain adaptation\nmethods have sought to bridge the domain gap by learning domain-invariant\nknowledge in either feature or pixel space. However, these techniques often\nstruggle to extend to low-level vision tasks within a stable and compact\nframework. In this paper, we show that it is possible to perform domain\nadaptation via the noise space using diffusion models. In particular, by\nleveraging the unique property of how auxiliary conditional inputs influence\nthe multi-step denoising process, we derive a meaningful diffusion loss that\nguides the restoration model in progressively aligning both restored synthetic\nand real-world outputs with a target clean distribution. We refer to this\nmethod as denoising as adaptation. To prevent shortcuts during joint training,\nwe present crucial strategies such as channel-shuffling layer and\nresidual-swapping contrastive learning in the diffusion model. They implicitly\nblur the boundaries between conditioned synthetic and real data and prevent the\nreliance of the model on easily distinguishable features. Experimental results\non three classical image restoration tasks, namely denoising, deblurring, and\nderaining, demonstrate the effectiveness of the proposed method.",
+  "hf_url": "https://huggingface.co/papers/2406.18516",
+  "arxiv_url": "https://arxiv.org/abs/2406.18516",
+  "published_at": "2024-06-26T17:40:30.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/KangLiao929/Noise-DA",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "noise space",
+    "denoising as adaptation",
+    "channel-shuffling layer",
+    "residual-swapping contrastive learning",
+    "denoising",
+    "deblurring",
+    "deraining"
+  ],
+  "authors": [
+    "Kang Liao",
+    "Zongsheng Yue",
+    "Zhouxia Wang",
+    "Chen Change Loy"
+  ]
+}

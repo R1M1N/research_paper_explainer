@@ -1,0 +1,24 @@
+{
+  "id": "2510.11715",
+  "title": "Point Prompting: Counterfactual Tracking with Video Diffusion Models",
+  "abstract": "Trackers and video generators solve closely related problems: the former\nanalyze motion, while the latter synthesize it. We show that this connection\nenables pretrained video diffusion models to perform zero-shot point tracking\nby simply prompting them to visually mark points as they move over time. We\nplace a distinctively colored marker at the query point, then regenerate the\nrest of the video from an intermediate noise level. This propagates the marker\nacross frames, tracing the point's trajectory. To ensure that the marker\nremains visible in this counterfactual generation, despite such markers being\nunlikely in natural videos, we use the unedited initial frame as a negative\nprompt. Through experiments with multiple image-conditioned video diffusion\nmodels, we find that these \"emergent\" tracks outperform those of prior\nzero-shot methods and persist through occlusions, often obtaining performance\nthat is competitive with specialized self-supervised models.",
+  "hf_url": "https://huggingface.co/papers/2510.11715",
+  "arxiv_url": "https://arxiv.org/abs/2510.11715",
+  "published_at": "2025-10-13T17:59:46.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/ayshrv/cmrw",
+  "org": null,
+  "tags": [
+    "video diffusion models",
+    "zero-shot point tracking",
+    "image-conditioned video diffusion models",
+    "emergent tracks",
+    "self-supervised models"
+  ],
+  "authors": [
+    "Ayush Shrivastava",
+    "Sanyam Mehta",
+    "Daniel Geng",
+    "Andrew Owens"
+  ]
+}

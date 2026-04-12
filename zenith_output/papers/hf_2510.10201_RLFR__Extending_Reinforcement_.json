@@ -1,0 +1,41 @@
+{
+  "id": "2510.10201",
+  "title": "RLFR: Extending Reinforcement Learning for LLMs with Flow Environment",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) has recently emerged as\na promising framework for improving reasoning abilities in Large Language\nModels (LLMs). However, policy optimized with binary verification prone to\noverlook potential valuable exploration in reasoning trajectory. In view of\nheavy annotation cost of golden Process Reward Models (PRMs), recent works\nattempt using auxiliary signals for reward shaping of process tokens, involving\nentropy and likelihood collected from logit space. In this work, we offer a\nnovel perspective on shaping RLVR with flow rewards derived from latent space,\nand propose RLFR, where the flow fields of model latents are constructed from\neither off-policy high-quality data and on-policy rejection sampling data, and\nthe velocity deviations of policy latents within it are quantified to serve as\na reward signal. RLFR first demonstrates that a well-established flow field can\nbe a sound environment for reward signal collection, highlighting the\nexpressive latent space is much underexplored. Moreover, RLFR is able to\ncompress any off-policy expert data as reference for constituting reward\nsignals, and we show that the efficient context dependence compressed within\nthe hidden states are utilized, rather than individual token-level denotation\nfor context comprehending. Experiments on both language and multimodal\nreasoning benchmarks demonstrate the reliability of flow rewards, and\nsuggesting a promising paradigm for reward shaping with auxiliary signals.",
+  "hf_url": "https://huggingface.co/papers/2510.10201",
+  "arxiv_url": "https://arxiv.org/abs/2510.10201",
+  "published_at": "2025-10-11T13:00:25.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/Jinghaoleven/RLFR",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "RLVR",
+    "Large Language Models",
+    "LLMs",
+    "Process Reward Models",
+    "PRMs",
+    "reward shaping",
+    "process tokens",
+    "logit space",
+    "flow rewards",
+    "latent space",
+    "flow fields",
+    "off-policy data",
+    "on-policy rejection sampling",
+    "velocity deviations",
+    "hidden states",
+    "context comprehension",
+    "language benchmarks",
+    "multimodal reasoning benchmarks"
+  ],
+  "authors": [
+    "Jinghao Zhang",
+    "Naishan Zheng",
+    "Ruilin Li",
+    "Dongzhou Cheng",
+    "Zheming Liang",
+    "Feng Zhao",
+    "Jiaqi Wang"
+  ]
+}

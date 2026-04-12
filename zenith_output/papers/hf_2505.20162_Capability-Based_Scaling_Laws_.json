@@ -1,0 +1,25 @@
+{
+  "id": "2505.20162",
+  "title": "Capability-Based Scaling Laws for LLM Red-Teaming",
+  "abstract": "As large language models grow in capability and agency, identifying\nvulnerabilities through red-teaming becomes vital for safe deployment. However,\ntraditional prompt-engineering approaches may prove ineffective once\nred-teaming turns into a weak-to-strong problem, where target models surpass\nred-teamers in capabilities. To study this shift, we frame red-teaming through\nthe lens of the capability gap between attacker and target. We evaluate more\nthan 500 attacker-target pairs using LLM-based jailbreak attacks that mimic\nhuman red-teamers across diverse families, sizes, and capability levels. Three\nstrong trends emerge: (i) more capable models are better attackers, (ii) attack\nsuccess drops sharply once the target's capability exceeds the attacker's, and\n(iii) attack success rates correlate with high performance on social science\nsplits of the MMLU-Pro benchmark. From these trends, we derive a jailbreaking\nscaling law that predicts attack success for a fixed target based on\nattacker-target capability gap. These findings suggest that fixed-capability\nattackers (e.g., humans) may become ineffective against future models,\nincreasingly capable open-source models amplify risks for existing systems, and\nmodel providers must accurately measure and control models' persuasive and\nmanipulative abilities to limit their effectiveness as attackers.",
+  "hf_url": "https://huggingface.co/papers/2505.20162",
+  "arxiv_url": "https://arxiv.org/abs/2505.20162",
+  "published_at": "2025-05-26T16:05:41.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/kotekjedi/capability-based-scaling",
+  "org": null,
+  "tags": [
+    "large language models",
+    "red-teaming",
+    "prompt-engineering",
+    "LLM-based jailbreak attacks",
+    "MMLU-Pro benchmark",
+    "jailbreaking scaling law"
+  ],
+  "authors": [
+    "Alexander Panfilov",
+    "Paul Kassianik",
+    "Maksym Andriushchenko",
+    "Jonas Geiping"
+  ]
+}

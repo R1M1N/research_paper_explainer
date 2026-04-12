@@ -1,0 +1,32 @@
+{
+  "id": "2506.07464",
+  "title": "DeepVideo-R1: Video Reinforcement Fine-Tuning via Difficulty-aware\n  Regressive GRPO",
+  "abstract": "Recent works have demonstrated the effectiveness of reinforcement learning\n(RL)-based post-training in enhancing the reasoning capabilities of large\nlanguage models (LLMs). In particular, Group Relative Policy Optimization\n(GRPO) has shown impressive success by employing a PPO-style reinforcement\nalgorithm with group-based normalized rewards. However, the application of GRPO\nto Video Large Language Models (Video LLMs) has been less studied. In this\npaper, we explore GRPO for video LLMs and identify two primary issues that\nimpede its effective learning: (1) reliance on safeguards, and (2) the\nvanishing advantage problem. To mitigate these challenges, we propose\nDeepVideo-R1, a video large language model trained with our proposed Reg-GRPO\n(Regressive GRPO) and difficulty-aware data augmentation strategy. Reg-GRPO\nreformulates the GRPO objective as a regression task, directly predicting the\nadvantage in GRPO. This design eliminates the need for safeguards like clipping\nand min functions, thereby facilitating more direct policy guidance by aligning\nthe model with the advantage values. We also design the difficulty-aware data\naugmentation strategy that dynamically augments training samples at solvable\ndifficulty levels, fostering diverse and informative reward signals. Our\ncomprehensive experiments show that DeepVideo-R1 significantly improves video\nreasoning performance across multiple video reasoning benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2506.07464",
+  "arxiv_url": "https://arxiv.org/abs/2506.07464",
+  "published_at": "2025-06-09T06:15:54.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/mlvlab/DeepVideoR1",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "Group Relative Policy Optimization",
+    "GRPO",
+    "Policy Optimization",
+    "PPO",
+    "Video Large Language Models",
+    "Video LLMs",
+    "DeepVideo-R1",
+    "Reg-GRPO",
+    "regression task",
+    "advantage values",
+    "difficulty-aware data augmentation",
+    "video reasoning benchmarks"
+  ],
+  "authors": [
+    "Jinyoung Park",
+    "Jeehye Na",
+    "Jinyoung Kim",
+    "Hyunwoo J. Kim"
+  ]
+}

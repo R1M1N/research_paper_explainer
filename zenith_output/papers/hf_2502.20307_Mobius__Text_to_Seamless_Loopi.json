@@ -1,0 +1,28 @@
+{
+  "id": "2502.20307",
+  "title": "Mobius: Text to Seamless Looping Video Generation via Latent Shift",
+  "abstract": "We present Mobius, a novel method to generate seamlessly looping videos from\ntext descriptions directly without any user annotations, thereby creating new\nvisual materials for the multi-media presentation. Our method repurposes the\npre-trained video latent diffusion model for generating looping videos from\ntext prompts without any training. During inference, we first construct a\nlatent cycle by connecting the starting and ending noise of the videos. Given\nthat the temporal consistency can be maintained by the context of the video\ndiffusion model, we perform multi-frame latent denoising by gradually shifting\nthe first-frame latent to the end in each step. As a result, the denoising\ncontext varies in each step while maintaining consistency throughout the\ninference process. Moreover, the latent cycle in our method can be of any\nlength. This extends our latent-shifting approach to generate seamless looping\nvideos beyond the scope of the video diffusion model's context. Unlike previous\ncinemagraphs, the proposed method does not require an image as appearance,\nwhich will restrict the motions of the generated results. Instead, our method\ncan produce more dynamic motion and better visual quality. We conduct multiple\nexperiments and comparisons to verify the effectiveness of the proposed method,\ndemonstrating its efficacy in different scenarios. All the code will be made\navailable.",
+  "hf_url": "https://huggingface.co/papers/2502.20307",
+  "arxiv_url": "https://arxiv.org/abs/2502.20307",
+  "published_at": "2025-02-27T17:33:51.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/YisuiTT/Mobius",
+  "org": null,
+  "tags": [
+    "video latent diffusion model",
+    "latent cycle",
+    "multi-frame latent denoising",
+    "temporal consistency",
+    "context",
+    "latent-shifting approach"
+  ],
+  "authors": [
+    "Xiuli Bi",
+    "Jianfei Yuan",
+    "Bo Liu",
+    "Yong Zhang",
+    "Xiaodong Cun",
+    "Chi-Man Pun",
+    "Bin Xiao"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2506.14002",
+  "title": "Taming Polysemanticity in LLMs: Provable Feature Recovery via Sparse\n  Autoencoders",
+  "abstract": "We study the challenge of achieving theoretically grounded feature recovery\nusing Sparse Autoencoders (SAEs) for the interpretation of Large Language\nModels. Existing SAE training algorithms often lack rigorous mathematical\nguarantees and suffer from practical limitations such as hyperparameter\nsensitivity and instability. To address these issues, we first propose a novel\nstatistical framework for the feature recovery problem, which includes a new\nnotion of feature identifiability by modeling polysemantic features as sparse\nmixtures of underlying monosemantic concepts. Building on this framework, we\nintroduce a new SAE training algorithm based on ``bias adaptation'', a\ntechnique that adaptively adjusts neural network bias parameters to ensure\nappropriate activation sparsity. We theoretically prove that this\nalgorithm correctly recovers all monosemantic features when input data is\nsampled from our proposed statistical model. Furthermore, we develop an\nimproved empirical variant, Group Bias Adaptation (GBA), and\ndemonstrate its superior performance against benchmark methods when\napplied to LLMs with up to 1.5 billion parameters. This work represents a\nfoundational step in demystifying SAE training by providing the first SAE\nalgorithm with theoretical recovery guarantees, thereby advancing the\ndevelopment of more transparent and trustworthy AI systems through enhanced\nmechanistic interpretability.",
+  "hf_url": "https://huggingface.co/papers/2506.14002",
+  "arxiv_url": "https://arxiv.org/abs/2506.14002",
+  "published_at": "2025-06-16T20:58:05.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/FFishy-git/TamingSAE_GBA",
+  "org": null,
+  "tags": [
+    "Sparse Autoencoders",
+    "feature recovery",
+    "statistical framework",
+    "feature identifiability",
+    "polysemantic features",
+    "monosemantic concepts",
+    "bias adaptation",
+    "Group Bias Adaptation",
+    "Large Language Models",
+    "theoretical recovery guarantees",
+    "mechnistic interpretability"
+  ],
+  "authors": [
+    "Siyu Chen",
+    "Heejune Sheen",
+    "Xuyuan Xiong",
+    "Tianhao Wang",
+    "Zhuoran Yang"
+  ]
+}

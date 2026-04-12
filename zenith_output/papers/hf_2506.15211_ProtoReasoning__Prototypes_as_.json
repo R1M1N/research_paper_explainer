@@ -1,0 +1,35 @@
+{
+  "id": "2506.15211",
+  "title": "ProtoReasoning: Prototypes as the Foundation for Generalizable Reasoning\n  in LLMs",
+  "abstract": "Recent advances in Large Reasoning Models (LRMs) trained with Long\nChain-of-Thought (Long CoT) reasoning have demonstrated remarkable cross-domain\ngeneralization capabilities. However, the underlying mechanisms supporting such\ntransfer remain poorly understood. We hypothesize that cross-domain\ngeneralization arises from shared abstract reasoning prototypes -- fundamental\nreasoning patterns that capture the essence of problems across domains. These\nprototypes minimize the nuances of the representation, revealing that seemingly\ndiverse tasks are grounded in shared reasoning structures.Based on this\nhypothesis, we propose ProtoReasoning, a framework that enhances the reasoning\nability of LLMs by leveraging scalable and verifiable prototypical\nrepresentations (Prolog for logical reasoning, PDDL for\nplanning).ProtoReasoning features: (1) an automated prototype construction\npipeline that transforms problems into corresponding prototype representations;\n(2) a comprehensive verification system providing reliable feedback through\nProlog/PDDL interpreters; (3) the scalability to synthesize problems\narbitrarily within prototype space while ensuring correctness. Extensive\nexperiments show that ProtoReasoning achieves 4.7% improvement over baseline\nmodels on logical reasoning (Enigmata-Eval), 6.3% improvement on planning\ntasks, 4.0% improvement on general reasoning (MMLU) and 1.0% on mathematics\n(AIME24). Significantly, our ablation studies confirm that learning in\nprototype space also demonstrates enhanced generalization to structurally\nsimilar problems compared to training solely on natural language\nrepresentations, validating our hypothesis that reasoning prototypes serve as\nthe foundation for generalizable reasoning in large language models.",
+  "hf_url": "https://huggingface.co/papers/2506.15211",
+  "arxiv_url": "https://arxiv.org/abs/2506.15211",
+  "published_at": "2025-06-18T07:44:09.000Z",
+  "upvotes": 39,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Reasoning Models",
+    "Long Chain-of-Thought",
+    "cross-domain generalization",
+    "abstract reasoning prototypes",
+    "ProtoReasoning",
+    "prototype representations",
+    "Prolog",
+    "PDDL",
+    "automated prototype construction pipeline",
+    "verification system",
+    "Enigmata-Eval",
+    "MMLU",
+    "AIME24"
+  ],
+  "authors": [
+    "Feng He",
+    "Zijun Chen",
+    "Xinnian Liang",
+    "Tingting Ma",
+    "Yunqi Qiu",
+    "Shuangzhi Wu",
+    "Junchi Yan"
+  ]
+}

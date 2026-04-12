@@ -1,0 +1,36 @@
+{
+  "id": "2504.08641",
+  "title": "Training-free Guidance in Text-to-Video Generation via Multimodal\n  Planning and Structured Noise Initialization",
+  "abstract": "Recent advancements in text-to-video (T2V) diffusion models have\nsignificantly enhanced the visual quality of the generated videos. However,\neven recent T2V models find it challenging to follow text descriptions\naccurately, especially when the prompt requires accurate control of spatial\nlayouts or object trajectories. A recent line of research uses layout guidance\nfor T2V models that require fine-tuning or iterative manipulation of the\nattention map during inference time. This significantly increases the memory\nrequirement, making it difficult to adopt a large T2V model as a backbone. To\naddress this, we introduce Video-MSG, a training-free Guidance method for T2V\ngeneration based on Multimodal planning and Structured noise initialization.\nVideo-MSG consists of three steps, where in the first two steps, Video-MSG\ncreates Video Sketch, a fine-grained spatio-temporal plan for the final video,\nspecifying background, foreground, and object trajectories, in the form of\ndraft video frames. In the last step, Video-MSG guides a downstream T2V\ndiffusion model with Video Sketch through noise inversion and denoising.\nNotably, Video-MSG does not need fine-tuning or attention manipulation with\nadditional memory during inference time, making it easier to adopt large T2V\nmodels. Video-MSG demonstrates its effectiveness in enhancing text alignment\nwith multiple T2V backbones (VideoCrafter2 and CogVideoX-5B) on popular T2V\ngeneration benchmarks (T2VCompBench and VBench). We provide comprehensive\nablation studies about noise inversion ratio, different background generators,\nbackground object detection, and foreground object segmentation.",
+  "hf_url": "https://huggingface.co/papers/2504.08641",
+  "arxiv_url": "https://arxiv.org/abs/2504.08641",
+  "published_at": "2025-04-11T15:41:43.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/jialuli-luka/Video-MSG",
+  "org": null,
+  "tags": [
+    "text-to-video (T2V) diffusion models",
+    "layout guidance",
+    "attention map",
+    "inference time",
+    "multimodal planning",
+    "structured noise initialization",
+    "Video Sketch",
+    "spatio-temporal plan",
+    "draft video frames",
+    "noise inversion",
+    "denoising",
+    "VideoCrafter2",
+    "CogVideoX-5B",
+    "T2VCompBench",
+    "VBench"
+  ],
+  "authors": [
+    "Jialu Li",
+    "Shoubin Yu",
+    "Han Lin",
+    "Jaemin Cho",
+    "Jaehong Yoon",
+    "Mohit Bansal"
+  ]
+}

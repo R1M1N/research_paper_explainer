@@ -1,0 +1,30 @@
+{
+  "id": "2512.02551",
+  "title": "CUDA-L2: Surpassing cuBLAS Performance for Matrix Multiplication through Reinforcement Learning",
+  "abstract": "In this paper, we propose CUDA-L2, a system that combines large language models (LLMs) and reinforcement learning (RL) to automatically optimize Half-precision General Matrix Multiply (HGEMM) CUDA kernels. Using CUDA execution speed as the RL reward, CUDA-L2 automatically optimizes HGEMM kernels across 1,000 configurations. CUDA-L2 systematically outperforms major matmul baselines to date, from the widely-used {\\it torch.matmul} to state-of-the-art Nvidia's closed-source libraries, i.e., {\\it cuBLAS}, {\\it cuBLASLt}. In offline mode, where kernels are executed consecutively without time intervals, CUDA-L2 yields +22.0\\% over {\\it torch.matmul} on average; +19.2\\% over {\\it cuBLAS} using the optimal layout configuration (normal-normal NN and transposed-normal TN); +16.8\\% over {\\it cuBLASLt-heuristic}, which queries {\\it cuBLASLt} library and selects the algorithm based on the heuristic's suggestion; and +11.4\\% over the most competitive {\\it cuBLASLt-AutoTuning} model, which selects the fastest algorithm from up to 100 candidates from {\\it cuBLASLt}'s suggestions. In server mode, where kernels are executed at random intervals simulating real-time inference, the speedups further increase to +28.7\\%, +26.0\\%, +22.4\\%, and +15.9\\% for {\\it torch.matmul}, {\\it cuBLAS}, {\\it cuBLASLt-heuristic}, and {\\it cuBLASLt-AutoTuning} respectively. CUDA-L2 shows that even the most performance-critical, heavily-optimized kernels like HGEMM can be improved through LLM-guided RL automation by systematically exploring configuration spaces at scales impractical for humans. Project and code can be found at github.com/deepreinforce-ai/CUDA-L2",
+  "hf_url": "https://huggingface.co/papers/2512.02551",
+  "arxiv_url": "https://arxiv.org/abs/2512.02551",
+  "published_at": "2025-12-02T09:20:15.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/deepreinforce-ai/CUDA-L2",
+  "org": "deepreinforce-ai",
+  "tags": [
+    "LARGE LANGUAGE MODELS",
+    "REINFORCEMENT LEARNING",
+    "HALF-PRECISION GENERAL MATRIX MULTIPLY",
+    "CUDA KERNELS",
+    "RL REWARD",
+    "cuBLAS",
+    "cuBLASLt",
+    "cuBLASLt-heuristic",
+    "cuBLASLt-AutoTuning"
+  ],
+  "authors": [
+    "Songqiao Su",
+    "Xiaofei Sun",
+    "Xiaoya Li",
+    "Albert Wang",
+    "Jiwei Li",
+    "Chris Shum"
+  ]
+}

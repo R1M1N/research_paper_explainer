@@ -1,0 +1,34 @@
+{
+  "id": "2504.09858",
+  "title": "Reasoning Models Can Be Effective Without Thinking",
+  "abstract": "Recent LLMs have significantly improved reasoning capabilities, primarily by\nincluding an explicit, lengthy Thinking process as part of generation. In this\npaper, we question whether this explicit thinking is necessary. Using the\nstate-of-the-art DeepSeek-R1-Distill-Qwen, we find that bypassing the thinking\nprocess via simple prompting, denoted as NoThinking, can be surprisingly\neffective. When controlling for the number of tokens, NoThinking outperforms\nThinking across a diverse set of seven challenging reasoning\ndatasets--including mathematical problem solving, formal theorem proving, and\ncoding--especially in low-budget settings, e.g., 51.3 vs. 28.9 on ACM 23 with\n700 tokens. Notably, the performance of NoThinking becomes more competitive\nwith pass@k as k increases. Building on this observation, we demonstrate that a\nparallel scaling approach that uses NoThinking to generate N outputs\nindependently and aggregates them is highly effective. For aggregation, we use\ntask-specific verifiers when available, or we apply simple best-of-N strategies\nsuch as confidence-based selection. Our method outperforms a range of baselines\nwith similar latency using Thinking, and is comparable to Thinking with\nsignificantly longer latency (up to 9x). Together, our research encourages a\nreconsideration of the necessity of lengthy thinking processes, while also\nestablishing a competitive reference for achieving strong reasoning performance\nin low-budget settings or at low latency using parallel scaling.",
+  "hf_url": "https://huggingface.co/papers/2504.09858",
+  "arxiv_url": "https://arxiv.org/abs/2504.09858",
+  "published_at": "2025-04-14T04:08:16.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Thinking process",
+    "NoThinking",
+    "DeepSeek-R1-Distill-Qwen",
+    "reasoning datasets",
+    "mathematical problem solving",
+    "formal theorem proving",
+    "coding",
+    "ACM 23",
+    "pass@k",
+    "parallel scaling",
+    "task-specific verifiers",
+    "best-of-N strategies",
+    "confidence-based selection"
+  ],
+  "authors": [
+    "Wenjie Ma",
+    "Jingxuan He",
+    "Charlie Snell",
+    "Tyler Griggs",
+    "Sewon Min",
+    "Matei Zaharia"
+  ]
+}

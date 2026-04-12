@@ -1,0 +1,33 @@
+{
+  "id": "2505.16916",
+  "title": "Backdoor Cleaning without External Guidance in MLLM Fine-tuning",
+  "abstract": "Multimodal Large Language Models (MLLMs) are increasingly deployed in\nfine-tuning-as-a-service (FTaaS) settings, where user-submitted datasets adapt\ngeneral-purpose models to downstream tasks. This flexibility, however,\nintroduces serious security risks, as malicious fine-tuning can implant\nbackdoors into MLLMs with minimal effort. In this paper, we observe that\nbackdoor triggers systematically disrupt cross-modal processing by causing\nabnormal attention concentration on non-semantic regions--a phenomenon we term\nattention collapse. Based on this insight, we propose Believe Your Eyes (BYE),\na data filtering framework that leverages attention entropy patterns as\nself-supervised signals to identify and filter backdoor samples. BYE operates\nvia a three-stage pipeline: (1) extracting attention maps using the fine-tuned\nmodel, (2) computing entropy scores and profiling sensitive layers via bimodal\nseparation, and (3) performing unsupervised clustering to remove suspicious\nsamples. Unlike prior defenses, BYE equires no clean supervision, auxiliary\nlabels, or model modifications. Extensive experiments across various datasets,\nmodels, and diverse trigger types validate BYE's effectiveness: it achieves\nnear-zero attack success rates while maintaining clean-task performance,\noffering a robust and generalizable solution against backdoor threats in MLLMs.",
+  "hf_url": "https://huggingface.co/papers/2505.16916",
+  "arxiv_url": "https://arxiv.org/abs/2505.16916",
+  "published_at": "2025-05-22T17:11:58.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/xuankunrong/bye",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "fine-tuning-as-a-service",
+    "FTaaS",
+    "backdoors",
+    "attention collapse",
+    "attention entropy",
+    "self-supervised",
+    "bimodal separation",
+    "unsupervised clustering",
+    "clean-task performance"
+  ],
+  "authors": [
+    "Xuankun Rong",
+    "Wenke Huang",
+    "Jian Liang",
+    "Jinhe Bi",
+    "Xun Xiao",
+    "Yiming Li",
+    "Bo Du",
+    "Mang Ye"
+  ]
+}

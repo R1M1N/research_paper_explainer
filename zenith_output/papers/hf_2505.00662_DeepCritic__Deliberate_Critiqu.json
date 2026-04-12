@@ -1,0 +1,28 @@
+{
+  "id": "2505.00662",
+  "title": "DeepCritic: Deliberate Critique with Large Language Models",
+  "abstract": "As Large Language Models (LLMs) are rapidly evolving, providing accurate\nfeedback and scalable oversight on their outputs becomes an urgent and critical\nproblem. Leveraging LLMs as critique models to achieve automated supervision is\na promising solution. In this work, we focus on studying and enhancing the math\ncritique ability of LLMs. Current LLM critics provide critiques that are too\nshallow and superficial on each step, leading to low judgment accuracy and\nstruggling to offer sufficient feedback for the LLM generator to correct\nmistakes. To tackle this issue, we propose a novel and effective two-stage\nframework to develop LLM critics that are capable of deliberately critiquing on\neach reasoning step of math solutions. In the first stage, we utilize\nQwen2.5-72B-Instruct to generate 4.5K long-form critiques as seed data for\nsupervised fine-tuning. Each seed critique consists of deliberate step-wise\ncritiques that includes multi-perspective verifications as well as in-depth\ncritiques of initial critiques for each reasoning step. Then, we perform\nreinforcement learning on the fine-tuned model with either existing\nhuman-labeled data from PRM800K or our automatically annotated data obtained\nvia Monte Carlo sampling-based correctness estimation, to further incentivize\nits critique ability. Our developed critique model built on Qwen2.5-7B-Instruct\nnot only significantly outperforms existing LLM critics (including the\nsame-sized DeepSeek-R1-distill models and GPT-4o) on various error\nidentification benchmarks, but also more effectively helps the LLM generator\nrefine erroneous steps through more detailed feedback.",
+  "hf_url": "https://huggingface.co/papers/2505.00662",
+  "arxiv_url": "https://arxiv.org/abs/2505.00662",
+  "published_at": "2025-05-01T17:03:17.000Z",
+  "upvotes": 54,
+  "github_url": "https://github.com/rucbm/deepcritic",
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "critique models",
+    "Qwen2.5-72B-Instruct",
+    "supervised fine-tuning",
+    "Monte Carlo sampling",
+    "reinforcement learning",
+    "DeepSeek-R1-distill",
+    "GPT-4o",
+    "error identification benchmarks"
+  ],
+  "authors": [
+    "Wenkai Yang",
+    "Jingwen Chen",
+    "Yankai Lin",
+    "Ji-Rong Wen"
+  ]
+}

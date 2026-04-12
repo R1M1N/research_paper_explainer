@@ -1,0 +1,33 @@
+{
+  "id": "2509.13755",
+  "title": "Scrub It Out! Erasing Sensitive Memorization in Code Language Models via\n  Machine Unlearning",
+  "abstract": "While Code Language Models (CLMs) have demonstrated superior performance in\nsoftware engineering tasks such as code generation and summarization, recent\nempirical studies reveal a critical privacy vulnerability: these models exhibit\nunintended memorization of sensitive training data, enabling verbatim\nreproduction of confidential information when specifically prompted. To address\nthis issue, several approaches, including training data de-duplication and\ndifferential privacy augmentation, have been proposed. However, these methods\nrequire full-model retraining for deployed CLMs, which incurs substantial\ncomputational costs. In this paper, we aim to answer the following research\nquestion: Can sensitive information memorized by CLMs be erased effectively and\nefficiently?\n  We conduct a pioneering investigation into erasing sensitive memorization in\nCLMs through machine unlearning - a post-hoc modification method that removes\nspecific information from trained models without requiring full retraining.\nSpecifically, we first quantify the memorization risks of sensitive data within\nCLM training datasets and curate a high-risk dataset of 50,000 sensitive\nmemorized samples as unlearning targets. We study two widely used gradient\nascent-based unlearning approaches: the vanilla and constraint-based methods,\nand introduce CodeEraser, an advanced variant that selectively unlearns\nsensitive memorized segments in code while preserving the structural integrity\nand functional correctness of the surrounding code. Extensive experiments on\nthree families of CLMs, i.e., CodeParrot, CodeGen-Mono, and Qwen2.5-Coder,\nvalidate the effectiveness and efficiency of CodeEraser in erasing targeted\nsensitive memorization while maintaining model utility.",
+  "hf_url": "https://huggingface.co/papers/2509.13755",
+  "arxiv_url": "https://arxiv.org/abs/2509.13755",
+  "published_at": "2025-09-17T07:12:35.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/Zhaoyang-Chu/code-unlearning",
+  "org": null,
+  "tags": [
+    "Code Language Models",
+    "CLMs",
+    "machine unlearning",
+    "gradient ascent",
+    "CodeParrot",
+    "CodeGen-Mono",
+    "Qwen2.5-Coder",
+    "CodeEraser"
+  ],
+  "authors": [
+    "Zhaoyang Chu",
+    "Yao Wan",
+    "Zhikun Zhang",
+    "Di Wang",
+    "Zhou Yang",
+    "Hongyu Zhang",
+    "Pan Zhou",
+    "Xuanhua Shi",
+    "Hai Jin",
+    "David Lo"
+  ]
+}

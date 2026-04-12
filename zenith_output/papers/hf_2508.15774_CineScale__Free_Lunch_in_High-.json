@@ -1,0 +1,31 @@
+{
+  "id": "2508.15774",
+  "title": "CineScale: Free Lunch in High-Resolution Cinematic Visual Generation",
+  "abstract": "Visual diffusion models achieve remarkable progress, yet they are typically\ntrained at limited resolutions due to the lack of high-resolution data and\nconstrained computation resources, hampering their ability to generate\nhigh-fidelity images or videos at higher resolutions. Recent efforts have\nexplored tuning-free strategies to exhibit the untapped potential\nhigher-resolution visual generation of pre-trained models. However, these\nmethods are still prone to producing low-quality visual content with repetitive\npatterns. The key obstacle lies in the inevitable increase in high-frequency\ninformation when the model generates visual content exceeding its training\nresolution, leading to undesirable repetitive patterns deriving from the\naccumulated errors. In this work, we propose CineScale, a novel inference\nparadigm to enable higher-resolution visual generation. To tackle the various\nissues introduced by the two types of video generation architectures, we\npropose dedicated variants tailored to each. Unlike existing baseline methods\nthat are confined to high-resolution T2I and T2V generation, CineScale broadens\nthe scope by enabling high-resolution I2V and V2V synthesis, built atop\nstate-of-the-art open-source video generation frameworks. Extensive experiments\nvalidate the superiority of our paradigm in extending the capabilities of\nhigher-resolution visual generation for both image and video models.\nRemarkably, our approach enables 8k image generation without any fine-tuning,\nand achieves 4k video generation with only minimal LoRA fine-tuning. Generated\nvideo samples are available at our website:\nhttps://eyeline-labs.github.io/CineScale/.",
+  "hf_url": "https://huggingface.co/papers/2508.15774",
+  "arxiv_url": "https://arxiv.org/abs/2508.15774",
+  "published_at": "2025-08-21T17:59:57.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/Eyeline-Labs/CineScale",
+  "org": null,
+  "tags": [
+    "visual diffusion models",
+    "high-resolution visual generation",
+    "pre-trained models",
+    "high-frequency information",
+    "repetitive patterns",
+    "inference paradigm",
+    "high-resolution T2I",
+    "high-resolution T2V",
+    "high-resolution I2V",
+    "high-resolution V2V synthesis",
+    "LoRA fine-tuning"
+  ],
+  "authors": [
+    "Haonan Qiu",
+    "Ning Yu",
+    "Ziqi Huang",
+    "Paul Debevec",
+    "Ziwei Liu"
+  ]
+}

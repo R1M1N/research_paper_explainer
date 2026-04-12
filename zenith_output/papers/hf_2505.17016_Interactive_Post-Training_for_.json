@@ -1,0 +1,36 @@
+{
+  "id": "2505.17016",
+  "title": "Interactive Post-Training for Vision-Language-Action Models",
+  "abstract": "We introduce RIPT-VLA, a simple and scalable reinforcement-learning-based\ninteractive post-training paradigm that fine-tunes pretrained\nVision-Language-Action (VLA) models using only sparse binary success rewards.\nExisting VLA training pipelines rely heavily on offline expert demonstration\ndata and supervised imitation, limiting their ability to adapt to new tasks and\nenvironments under low-data regimes. RIPT-VLA addresses this by enabling\ninteractive post-training with a stable policy optimization algorithm based on\ndynamic rollout sampling and leave-one-out advantage estimation.\n  RIPT-VLA has the following characteristics. First, it applies to various VLA\nmodels, resulting in an improvement on the lightweight QueST model by 21.2%,\nand the 7B OpenVLA-OFT model to an unprecedented 97.5% success rate. Second, it\nis computationally efficient and data-efficient: with only one demonstration,\nRIPT-VLA enables an unworkable SFT model (4%) to succeed with a 97% success\nrate within 15 iterations. Furthermore, we demonstrate that the policy learned\nby RIPT-VLA generalizes across different tasks and scenarios and is robust to\nthe initial state context. These results highlight RIPT-VLA as a practical and\neffective paradigm for post-training VLA models through minimal supervision.",
+  "hf_url": "https://huggingface.co/papers/2505.17016",
+  "arxiv_url": "https://arxiv.org/abs/2505.17016",
+  "published_at": "2025-05-22T17:59:45.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/Ariostgx/ript-vla",
+  "org": null,
+  "tags": [
+    "reinforcement-learning-based",
+    "interactive post-training",
+    "Vision-Language-Action (VLA) models",
+    "sparse binary success rewards",
+    "offline expert demonstration",
+    "supervised imitation",
+    "dynamic rollout sampling",
+    "leave-one-out advantage estimation",
+    "policy optimization",
+    "lightweight QueST model",
+    "OpenVLA-OFT model",
+    "success rate",
+    "computational efficiency",
+    "data-efficient",
+    "policy learned",
+    "generalization",
+    "initial state context"
+  ],
+  "authors": [
+    "Shuhan Tan",
+    "Kairan Dou",
+    "Yue Zhao",
+    "Philipp Kr\u00e4henb\u00fchl"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2502.01441",
+  "title": "Improved Training Technique for Latent Consistency Models",
+  "abstract": "Consistency models are a new family of generative models capable of producing\nhigh-quality samples in either a single step or multiple steps. Recently,\nconsistency models have demonstrated impressive performance, achieving results\non par with diffusion models in the pixel space. However, the success of\nscaling consistency training to large-scale datasets, particularly for\ntext-to-image and video generation tasks, is determined by performance in the\nlatent space. In this work, we analyze the statistical differences between\npixel and latent spaces, discovering that latent data often contains highly\nimpulsive outliers, which significantly degrade the performance of iCT in the\nlatent space. To address this, we replace Pseudo-Huber losses with Cauchy\nlosses, effectively mitigating the impact of outliers. Additionally, we\nintroduce a diffusion loss at early timesteps and employ optimal transport (OT)\ncoupling to further enhance performance. Lastly, we introduce the adaptive\nscaling-c scheduler to manage the robust training process and adopt\nNon-scaling LayerNorm in the architecture to better capture the statistics of\nthe features and reduce outlier impact. With these strategies, we successfully\ntrain latent consistency models capable of high-quality sampling with one or\ntwo steps, significantly narrowing the performance gap between latent\nconsistency and diffusion models. The implementation is released here:\nhttps://github.com/quandao10/sLCT/",
+  "hf_url": "https://huggingface.co/papers/2502.01441",
+  "arxiv_url": "https://arxiv.org/abs/2502.01441",
+  "published_at": "2025-02-03T15:25:58.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/quandao10/sLCT",
+  "org": null,
+  "tags": [
+    "consistency models",
+    "diffusion models",
+    "pixel space",
+    "latent space",
+    "Pseudo-Huber losses",
+    "Cauchy losses",
+    "diffusion loss",
+    "optimal transport",
+    "adaptive scaling-$c$ scheduler",
+    "Non-scaling LayerNorm"
+  ],
+  "authors": [
+    "Quan Dao",
+    "Khanh Doan",
+    "Di Liu",
+    "Trung Le",
+    "Dimitris Metaxas"
+  ]
+}

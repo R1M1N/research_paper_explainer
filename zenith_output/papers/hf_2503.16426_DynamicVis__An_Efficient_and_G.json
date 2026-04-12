@@ -1,0 +1,28 @@
+{
+  "id": "2503.16426",
+  "title": "DynamicVis: An Efficient and General Visual Foundation Model for Remote\n  Sensing Image Understanding",
+  "abstract": "The advancement of remote sensing technology has improved the spatial\nresolution of satellite imagery, facilitating more detailed visual\nrepresentations for diverse interpretations. However, existing methods exhibit\nlimited generalization capabilities across varied applications. While some\ncontemporary foundation models demonstrate potential, they are hindered by\ninsufficient cross-task adaptability and primarily process low-resolution\nimagery of restricted sizes, thus failing to fully exploit high-resolution data\nor leverage comprehensive large-scene semantics. Crucially, remote sensing\nimagery differs fundamentally from natural images, as key foreground targets\n(eg., maritime objects, artificial structures) often occupy minimal spatial\nproportions (~1%) and exhibit sparse distributions. Efficiently modeling\ncross-task generalizable knowledge from lengthy 2D tokens (~100,000) poses a\nsignificant challenge yet remains critical for remote sensing image\nunderstanding. Motivated by the selective attention mechanisms inherent to the\nhuman visual system, we propose DynamicVis, a dynamic visual perception\nfoundation model for remote sensing imagery. The framework integrates a novel\ndynamic region perception backbone based on the selective state space model,\nwhich strategically balances localized detail extraction with global contextual\nintegration, enabling computationally efficient encoding of large-scale data\nwhile maintaining architectural scalability. To enhance cross-task knowledge\ntransferring, we introduce a multi-instance learning paradigm utilizing\nmeta-embedding representations, trained on million-scale region-level\nannotations. Evaluations across nine downstream tasks demonstrate the model's\nversatility. DynamicVis achieves multi-level feature modeling with exceptional\nefficiency, processing (2048x2048) pixels with 97 ms latency (6% of ViT's) and\n833 MB GPU memory (3% of ViT's).",
+  "hf_url": "https://huggingface.co/papers/2503.16426",
+  "arxiv_url": "https://arxiv.org/abs/2503.16426",
+  "published_at": "2025-03-20T17:59:54.000Z",
+  "upvotes": 0,
+  "github_url": "https://github.com/KyanChen/DynamicVis",
+  "org": null,
+  "tags": [
+    "selective attention mechanisms",
+    "dynamic region perception backbone",
+    "selective state space model",
+    "global contextual integration",
+    "multi-instance learning",
+    "meta-embedding representations",
+    "feature modeling"
+  ],
+  "authors": [
+    "Keyan Chen",
+    "Chenyang Liu",
+    "Bowen Chen",
+    "Wenyuan Li",
+    "Zhengxia Zou",
+    "Zhenwei Shi"
+  ]
+}

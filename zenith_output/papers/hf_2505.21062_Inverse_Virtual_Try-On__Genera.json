@@ -1,0 +1,26 @@
+{
+  "id": "2505.21062",
+  "title": "Inverse Virtual Try-On: Generating Multi-Category Product-Style Images\n  from Clothed Individuals",
+  "abstract": "While virtual try-on (VTON) systems aim to render a garment onto a target\nperson image, this paper tackles the novel task of virtual try-off (VTOFF),\nwhich addresses the inverse problem: generating standardized product images of\ngarments from real-world photos of clothed individuals. Unlike VTON, which must\nresolve diverse pose and style variations, VTOFF benefits from a consistent and\nwell-defined output format -- typically a flat, lay-down-style representation\nof the garment -- making it a promising tool for data generation and dataset\nenhancement. However, existing VTOFF approaches face two major limitations: (i)\ndifficulty in disentangling garment features from occlusions and complex poses,\noften leading to visual artifacts, and (ii) restricted applicability to\nsingle-category garments (e.g., upper-body clothes only), limiting\ngeneralization. To address these challenges, we present Text-Enhanced\nMUlti-category Virtual Try-Off (TEMU-VTOFF), a novel architecture featuring a\ndual DiT-based backbone with a modified multimodal attention mechanism for\nrobust garment feature extraction. Our architecture is designed to receive\ngarment information from multiple modalities like images, text, and masks to\nwork in a multi-category setting. Finally, we propose an additional alignment\nmodule to further refine the generated visual details. Experiments on VITON-HD\nand Dress Code datasets show that TEMU-VTOFF sets a new state-of-the-art on the\nVTOFF task, significantly improving both visual quality and fidelity to the\ntarget garments.",
+  "hf_url": "https://huggingface.co/papers/2505.21062",
+  "arxiv_url": "https://arxiv.org/abs/2505.21062",
+  "published_at": "2025-05-27T11:47:51.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/davidelobba/TEMU-VTOFF",
+  "org": null,
+  "tags": [
+    "DiT",
+    "multimodal attention mechanism",
+    "garment feature extraction",
+    "multi-category virtual try-off",
+    "alignment module"
+  ],
+  "authors": [
+    "Davide Lobba",
+    "Fulvio Sanguigni",
+    "Bin Ren",
+    "Marcella Cornia",
+    "Rita Cucchiara",
+    "Nicu Sebe"
+  ]
+}

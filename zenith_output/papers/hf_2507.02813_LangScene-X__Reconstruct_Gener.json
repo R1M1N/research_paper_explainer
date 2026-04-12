@@ -1,0 +1,31 @@
+{
+  "id": "2507.02813",
+  "title": "LangScene-X: Reconstruct Generalizable 3D Language-Embedded Scenes with\n  TriMap Video Diffusion",
+  "abstract": "Recovering 3D structures with open-vocabulary scene understanding from 2D\nimages is a fundamental but daunting task. Recent developments have achieved\nthis by performing per-scene optimization with embedded language information.\nHowever, they heavily rely on the calibrated dense-view reconstruction\nparadigm, thereby suffering from severe rendering artifacts and implausible\nsemantic synthesis when limited views are available. In this paper, we\nintroduce a novel generative framework, coined LangScene-X, to unify and\ngenerate 3D consistent multi-modality information for reconstruction and\nunderstanding. Powered by the generative capability of creating more consistent\nnovel observations, we can build generalizable 3D language-embedded scenes from\nonly sparse views. Specifically, we first train a TriMap video diffusion model\nthat can generate appearance (RGBs), geometry (normals), and semantics\n(segmentation maps) from sparse inputs through progressive knowledge\nintegration. Furthermore, we propose a Language Quantized Compressor (LQC),\ntrained on large-scale image datasets, to efficiently encode language\nembeddings, enabling cross-scene generalization without per-scene retraining.\nFinally, we reconstruct the language surface fields by aligning language\ninformation onto the surface of 3D scenes, enabling open-ended language\nqueries. Extensive experiments on real-world data demonstrate the superiority\nof our LangScene-X over state-of-the-art methods in terms of quality and\ngeneralizability. Project Page: https://liuff19.github.io/LangScene-X.",
+  "hf_url": "https://huggingface.co/papers/2507.02813",
+  "arxiv_url": "https://arxiv.org/abs/2507.02813",
+  "published_at": "2025-07-03T17:21:23.000Z",
+  "upvotes": 60,
+  "github_url": "https://github.com/liuff19/LangScene-X",
+  "org": null,
+  "tags": [
+    "TriMap video diffusion model",
+    "Language Quantized Compressor",
+    "appearance",
+    "geometry",
+    "semantics",
+    "progressive knowledge integration",
+    "language embeddings",
+    "language surface fields",
+    "open-ended language queries"
+  ],
+  "authors": [
+    "Fangfu Liu",
+    "Hao Li",
+    "Jiawei Chi",
+    "Hanyang Wang",
+    "Minghui Yang",
+    "Fudong Wang",
+    "Yueqi Duan"
+  ]
+}

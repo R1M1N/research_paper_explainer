@@ -1,0 +1,29 @@
+{
+  "id": "2601.22801",
+  "title": "Clipping-Free Policy Optimization for Large Language Models",
+  "abstract": "Reinforcement learning has become central to post-training large language models, yet dominant algorithms rely on clipping mechanisms that introduce optimization issues at scale, including zero-gradient regions, reward hacking, and training instability. We propose Clipping-Free Policy Optimization (CFPO), which replaces heuristic clipping with a convex quadratic penalty derived from Total Variation divergence constraints, yielding an everywhere-differentiable objective that enforces stable policy updates without hard boundaries. We evaluate CFPO across both reasoning and alignment settings. In reasoning, CFPO matches clipping-based methods on downstream benchmarks while extending the stable training regime. In alignment, CFPO mitigates verbosity exploitation and reduces capability degradation, while achieving competitive instruction-following performance. CFPO requires only a one-line code change and no additional hyperparameters. Our results suggest that CFPO is a promising drop-in alternative to clipping-based methods for LLM post-training.",
+  "hf_url": "https://huggingface.co/papers/2601.22801",
+  "arxiv_url": "https://arxiv.org/abs/2601.22801",
+  "published_at": "2026-01-30T10:32:37.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "policy optimization",
+    "clipping mechanisms",
+    "optimization issues",
+    "reward hacking",
+    "training instability",
+    "convex quadratic penalty",
+    "Total Variation divergence",
+    "policy updates",
+    "instruction-following"
+  ],
+  "authors": [
+    "\u00d6mer Veysel \u00c7a\u011fatan",
+    "Bar\u0131\u015f Akg\u00fcn",
+    "G\u00f6zde G\u00fcl \u015eahin",
+    "Xuandong Zhao"
+  ]
+}

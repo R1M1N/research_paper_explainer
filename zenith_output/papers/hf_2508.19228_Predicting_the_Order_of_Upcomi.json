@@ -1,0 +1,24 @@
+{
+  "id": "2508.19228",
+  "title": "Predicting the Order of Upcoming Tokens Improves Language Modeling",
+  "abstract": "Multi-Token Prediction (MTP) has been proposed as an auxiliary objective to\nimprove next-token prediction (NTP) in language model training but shows\ninconsistent improvements, underperforming in standard NLP benchmarks. We argue\nthat MTP's exact future token prediction is too difficult as an auxiliary loss.\nInstead, we propose Token Order Prediction (TOP), which trains models to order\nupcoming tokens by their proximity using a learning-to-rank loss. TOP requires\nonly a single additional unembedding layer compared to MTP's multiple\ntransformer layers. We pretrain models of 340M, 1.8B, and 7B parameters using\nNTP, MTP, and TOP objectives. Results on eight standard NLP benchmarks show\nthat TOP overall outperforms both NTP and MTP even at scale. Our code is\navailable at https://github.com/zaydzuhri/token-order-prediction",
+  "hf_url": "https://huggingface.co/papers/2508.19228",
+  "arxiv_url": "https://arxiv.org/abs/2508.19228",
+  "published_at": "2025-08-26T17:43:30.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/zaydzuhri/token-order-prediction",
+  "org": null,
+  "tags": [
+    "Multi-Token Prediction",
+    "Next-Token Prediction",
+    "Token Order Prediction",
+    "learning-to-rank loss",
+    "unembedding layer",
+    "transformer layers"
+  ],
+  "authors": [
+    "Zayd M. K. Zuhri",
+    "Erland Hilman Fuadi",
+    "Alham Fikri Aji"
+  ]
+}

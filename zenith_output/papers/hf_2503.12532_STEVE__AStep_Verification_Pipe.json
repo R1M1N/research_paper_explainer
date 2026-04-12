@@ -1,0 +1,29 @@
+{
+  "id": "2503.12532",
+  "title": "STEVE: AStep Verification Pipeline for Computer-use Agent Training",
+  "abstract": "Developing AI agents to autonomously manipulate graphical user interfaces is\na long challenging task. Recent advances in data scaling law inspire us to\ntrain computer-use agents with a scaled instruction set, yet using behavior\ncloning to train agents still requires immense high-quality trajectories. To\nmeet the scalability need, we designed STEVE, a step verification pipeline for\ncomputer-use agent training. First, we establish a large instruction set for\ncomputer-use agents and collect trajectory data with some suboptimal agents.\nGPT-4o is used to verify the correctness of each step in the trajectories based\non the screens before and after the action execution, assigning each step with\na binary label. Last, we adopt the Kahneman and Tversky Optimization to\noptimize the agent from the binary stepwise labels. Extensive experiments\nmanifest that our agent outperforms supervised finetuning by leveraging both\npositive and negative actions within a trajectory. Also, STEVE enables us to\ntrain a 7B vision-language model as a computer-use agent, achieving leading\nperformance in the challenging live desktop environment WinAgentArena with\ngreat efficiency at a reduced cost. Code and data:\nhttps://github.com/FanbinLu/STEVE.",
+  "hf_url": "https://huggingface.co/papers/2503.12532",
+  "arxiv_url": "https://arxiv.org/abs/2503.12532",
+  "published_at": "2025-03-16T14:53:43.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/FanbinLu/STEVE",
+  "org": null,
+  "tags": [
+    "STEVE",
+    "step verification",
+    "GPT-4o",
+    "Kahneman and Tversky Optimization",
+    "computer-use agents",
+    "trajectory data",
+    "vision-language model",
+    "WinAgentArena"
+  ],
+  "authors": [
+    "Fanbin Lu",
+    "Zhisheng Zhong",
+    "Ziqin Wei",
+    "Shu Liu",
+    "Chi-Wing Fu",
+    "Jiaya Jia"
+  ]
+}

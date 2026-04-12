@@ -1,0 +1,36 @@
+{
+  "id": "2506.02397",
+  "title": "OThink-R1: Intrinsic Fast/Slow Thinking Mode Switching for\n  Over-Reasoning Mitigation",
+  "abstract": "Recent advanced large reasoning models (LRMs) leverage extended\nchain-of-thought (CoT) reasoning to solve complex tasks, achieving\nstate-of-the-art performance. Despite their success, we identify a critical\nissue: a substantial portion of simple tasks solved by LRMs can also be\naddressed by non-reasoning LLMs using significantly fewer tokens, indicating\nthe complex reasoning may not always be necessary. To address this, we\nsystematically analyze the reasoning trajectories of LRMs and present a method\nutilizing identified paradigms and LLM-Judge to classify these trajectories as\neither Redundant Reasoning or Essential Reasoning. And we introduce OThink-R1,\na method that prunes redundant reasoning steps while preserving logical\nvalidity. OThink-R1 dynamically employs the non-thinking mode (fast-thinking)\nfor straightforward problems while engaging in deliberate thinking\n(slow-thinking) for complex problems. Experiments across mathematical and\nquestion-answering tasks demonstrate that OThink-R1 reduces reasoning\nredundancy by almost 23\\% on average without compromising accuracy, offering\npractical guidelines for efficient reasoning models. The code is available at\nhttps://github.com/AgenticIR-Lab/OThink-R1.",
+  "hf_url": "https://huggingface.co/papers/2506.02397",
+  "arxiv_url": "https://arxiv.org/abs/2506.02397",
+  "published_at": "2025-06-03T03:31:30.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/agenticir-lab/othink-r1",
+  "org": null,
+  "tags": [
+    "chain-of-thought (CoT) reasoning",
+    "large reasoning models (LRMs)",
+    "non-reasoning LLMs",
+    "reasoning trajectories",
+    "LLM-Judge",
+    "Redundant Reasoning",
+    "Essential Reasoning",
+    "OThink-R1",
+    "fast-thinking",
+    "slow-thinking",
+    "mathematical tasks",
+    "question-answering tasks"
+  ],
+  "authors": [
+    "Shengjia Zhang",
+    "Junjie Wu",
+    "Jiawei Chen",
+    "Changwang Zhang",
+    "Xingyu Lou",
+    "Wangchunshu Zhou",
+    "Sheng Zhou",
+    "Can Wang",
+    "Jun Wang"
+  ]
+}

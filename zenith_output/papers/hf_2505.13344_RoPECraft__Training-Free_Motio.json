@@ -1,0 +1,31 @@
+{
+  "id": "2505.13344",
+  "title": "RoPECraft: Training-Free Motion Transfer with Trajectory-Guided RoPE\n  Optimization on Diffusion Transformers",
+  "abstract": "We propose RoPECraft, a training-free video motion transfer method for\ndiffusion transformers that operates solely by modifying their rotary\npositional embeddings (RoPE). We first extract dense optical flow from a\nreference video, and utilize the resulting motion offsets to warp the\ncomplex-exponential tensors of RoPE, effectively encoding motion into the\ngeneration process. These embeddings are then further optimized during\ndenoising time steps via trajectory alignment between the predicted and target\nvelocities using a flow-matching objective. To keep the output faithful to the\ntext prompt and prevent duplicate generations, we incorporate a regularization\nterm based on the phase components of the reference video's Fourier transform,\nprojecting the phase angles onto a smooth manifold to suppress high-frequency\nartifacts. Experiments on benchmarks reveal that RoPECraft outperforms all\nrecently published methods, both qualitatively and quantitatively.",
+  "hf_url": "https://huggingface.co/papers/2505.13344",
+  "arxiv_url": "https://arxiv.org/abs/2505.13344",
+  "published_at": "2025-05-19T16:50:26.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/berkegokmen1/RoPECraft",
+  "org": null,
+  "tags": [
+    "RoPECraft",
+    "diffusion transformers",
+    "rotary positional embeddings",
+    "dense optical flow",
+    "complex-exponential tensors",
+    "denoising time steps",
+    "trajectory alignment",
+    "flow-matching objective",
+    "Fourier transform",
+    "phase components",
+    "smooth manifold",
+    "high-frequency artifacts"
+  ],
+  "authors": [
+    "Ahmet Berke Gokmen",
+    "Yigit Ekin",
+    "Bahri Batuhan Bilecen",
+    "Aysegul Dundar"
+  ]
+}

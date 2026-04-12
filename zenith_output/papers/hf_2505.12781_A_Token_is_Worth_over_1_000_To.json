@@ -1,0 +1,31 @@
+{
+  "id": "2505.12781",
+  "title": "A Token is Worth over 1,000 Tokens: Efficient Knowledge Distillation\n  through Low-Rank Clone",
+  "abstract": "Training high-performing Small Language Models (SLMs) remains costly, even\nwith knowledge distillation and pruning from larger teacher models. Existing\nwork often faces three key challenges: (1) information loss from hard pruning,\n(2) inefficient alignment of representations, and (3) underutilization of\ninformative activations, particularly from Feed-Forward Networks (FFNs). To\naddress these challenges, we introduce Low-Rank Clone (LRC), an efficient\npre-training method that constructs SLMs aspiring to behavioral equivalence\nwith strong teacher models. LRC trains a set of low-rank projection matrices\nthat jointly enable soft pruning by compressing teacher weights, and activation\nclone by aligning student activations, including FFN signals, with those of the\nteacher. This unified design maximizes knowledge transfer while removing the\nneed for explicit alignment modules. Extensive experiments with open-source\nteachers (e.g., Llama-3.2-3B-Instruct, Qwen2.5-3B/7B-Instruct) show that LRC\nmatches or surpasses state-of-the-art models trained on trillions of\ntokens--while using only 20B tokens, achieving over 1,000x training efficiency.\nOur codes and model checkpoints are available at\nhttps://github.com/CURRENTF/LowRankClone and\nhttps://huggingface.co/collections/JitaiHao/low-rank-clone-lrc-6828389e96a93f1d4219dfaf.",
+  "hf_url": "https://huggingface.co/papers/2505.12781",
+  "arxiv_url": "https://arxiv.org/abs/2505.12781",
+  "published_at": "2025-05-19T07:10:42.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/CURRENTF/LowRankClone",
+  "org": null,
+  "tags": [
+    "Small Language Models",
+    "knowledge distillation",
+    "pruning",
+    "Feed-Forward Networks",
+    "low-rank projection matrices",
+    "soft pruning",
+    "activation clone",
+    "behavioral equivalence",
+    "LRC",
+    "training efficiency"
+  ],
+  "authors": [
+    "Jitai Hao",
+    "Qiang Huang",
+    "Hao Liu",
+    "Xinyan Xiao",
+    "Zhaochun Ren",
+    "Jun Yu"
+  ]
+}

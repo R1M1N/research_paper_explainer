@@ -1,0 +1,27 @@
+{
+  "id": "2503.19385",
+  "title": "Inference-Time Scaling for Flow Models via Stochastic Generation and\n  Rollover Budget Forcing",
+  "abstract": "We propose an inference-time scaling approach for pretrained flow models.\nRecently, inference-time scaling has gained significant attention in LLMs and\ndiffusion models, improving sample quality or better aligning outputs with user\npreferences by leveraging additional computation. For diffusion models,\nparticle sampling has allowed more efficient scaling due to the stochasticity\nat intermediate denoising steps. On the contrary, while flow models have gained\npopularity as an alternative to diffusion models--offering faster generation\nand high-quality outputs in state-of-the-art image and video generative\nmodels--efficient inference-time scaling methods used for diffusion models\ncannot be directly applied due to their deterministic generative process. To\nenable efficient inference-time scaling for flow models, we propose three key\nideas: 1) SDE-based generation, enabling particle sampling in flow models, 2)\nInterpolant conversion, broadening the search space and enhancing sample\ndiversity, and 3) Rollover Budget Forcing (RBF), an adaptive allocation of\ncomputational resources across timesteps to maximize budget utilization. Our\nexperiments show that SDE-based generation, particularly variance-preserving\n(VP) interpolant-based generation, improves the performance of particle\nsampling methods for inference-time scaling in flow models. Additionally, we\ndemonstrate that RBF with VP-SDE achieves the best performance, outperforming\nall previous inference-time scaling approaches.",
+  "hf_url": "https://huggingface.co/papers/2503.19385",
+  "arxiv_url": "https://arxiv.org/abs/2503.19385",
+  "published_at": "2025-03-25T06:30:45.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/KAIST-Visual-AI-Group/Flow-Inference-Time-Scaling",
+  "org": null,
+  "tags": [
+    "pretrained flow models",
+    "inference-time scaling",
+    "diffusion models",
+    "particle sampling",
+    "stochasticity",
+    "denoising steps",
+    "variance-preserving interpolant",
+    "Rollover Budget Forcing"
+  ],
+  "authors": [
+    "Jaihoon Kim",
+    "Taehoon Yoon",
+    "Jisung Hwang",
+    "Minhyuk Sung"
+  ]
+}

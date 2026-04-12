@@ -1,0 +1,36 @@
+{
+  "id": "2510.03222",
+  "title": "Low-probability Tokens Sustain Exploration in Reinforcement Learning\n  with Verifiable Reward",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) has propelled Large\nLanguage Models in complex reasoning, yet its scalability is often hindered by\na training bottleneck where performance plateaus as policy entropy collapses,\nsignaling a loss of exploration. Previous methods typically address this by\nmaintaining high policy entropy, yet the precise mechanisms that govern\nmeaningful exploration have remained underexplored. Our analysis suggests that\nan unselective focus on entropy risks amplifying irrelevant tokens and\ndestabilizing training. This paper investigates the exploration dynamics within\nRLVR and identifies a key issue: the gradual elimination of valuable\nlow-probability exploratory tokens, which we term \\textit{reasoning\nsparks}. We find that while abundant in pre-trained models, these sparks are\nsystematically extinguished during RLVR due to over-penalization, leading to a\ndegeneracy in exploration. To address this, we introduce Low-probability\nRegularization (Lp-Reg). Its core mechanism regularizes the policy towards a\nheuristic proxy distribution. This proxy is constructed by filtering out\npresumed noise tokens and re-normalizing the distribution over the remaining\ncandidates. The result is a less-noisy proxy where the probability of\nreasoning sparks is amplified, which then serves as a soft\nregularization target to shield these valuable tokens from elimination via KL\ndivergence. Experiments show that Lp-Reg enables stable on-policy training for\naround 1,000 steps, a regime where baseline entropy-control methods collapse.\nThis sustained exploration leads to state-of-the-art performance, achieving a\n60.17% average accuracy on five math benchmarks, an improvement of 2.66%\nover prior methods. Code is available at https://github.com/CarlanLark/Lp-Reg.",
+  "hf_url": "https://huggingface.co/papers/2510.03222",
+  "arxiv_url": "https://arxiv.org/abs/2510.03222",
+  "published_at": "2025-10-03T17:56:13.000Z",
+  "upvotes": 75,
+  "github_url": "https://github.com/CarlanLark/Lp-Reg-dev",
+  "org": "tencent",
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "RLVR",
+    "policy entropy",
+    "exploration dynamics",
+    "reasoning sparks",
+    "Low-probability Regularization",
+    "Lp-Reg",
+    "heuristic proxy distribution",
+    "KL divergence",
+    "on-policy training",
+    "math benchmarks"
+  ],
+  "authors": [
+    "Guanhua Huang",
+    "Tingqiang Xu",
+    "Mingze Wang",
+    "Qi Yi",
+    "Xue Gong",
+    "Siheng Li",
+    "Ruibin Xiong",
+    "Kejiao Li",
+    "Yuhao Jiang",
+    "Bo Zhou"
+  ]
+}

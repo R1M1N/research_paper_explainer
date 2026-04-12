@@ -1,0 +1,26 @@
+{
+  "id": "2502.04520",
+  "title": "Linear Correlation in LM's Compositional Generalization and\n  Hallucination",
+  "abstract": "The generalization of language models (LMs) is undergoing active debates,\ncontrasting their potential for general intelligence with their struggles with\nbasic knowledge composition (e.g., reverse/transition curse). This paper\nuncovers the phenomenon of linear correlations in LMs during knowledge\ncomposition. For explanation, there exists a linear transformation between\ncertain related knowledge that maps the next token prediction logits from one\nprompt to another, e.g., \"X lives in the city of\" rightarrow \"X lives in the\ncountry of\" for every given X. This mirrors the linearity in human knowledge\ncomposition, such as Paris rightarrow France. Our findings indicate that the\nlinear transformation is resilient to large-scale fine-tuning, generalizing\nupdated knowledge when aligned with real-world relationships, but causing\nhallucinations when it deviates. Empirical results suggest that linear\ncorrelation can serve as a potential identifier of LM's generalization.\nFinally, we show such linear correlations can be learned with a single\nfeedforward network and pre-trained vocabulary representations, indicating LM\ngeneralization heavily relies on the latter.",
+  "hf_url": "https://huggingface.co/papers/2502.04520",
+  "arxiv_url": "https://arxiv.org/abs/2502.04520",
+  "published_at": "2025-02-06T21:44:30.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/KomeijiForce/LinCorr",
+  "org": null,
+  "tags": [
+    "linear correlations",
+    "language models",
+    "knowledge composition",
+    "linear transformation",
+    "feedforward network",
+    "pre-trained vocabulary"
+  ],
+  "authors": [
+    "Letian Peng",
+    "Chenyang An",
+    "Shibo Hao",
+    "Chengyu Dong",
+    "Jingbo Shang"
+  ]
+}

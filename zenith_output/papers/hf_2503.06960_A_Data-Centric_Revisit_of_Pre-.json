@@ -1,0 +1,33 @@
+{
+  "id": "2503.06960",
+  "title": "A Data-Centric Revisit of Pre-Trained Vision Models for Robot Learning",
+  "abstract": "Pre-trained vision models (PVMs) are fundamental to modern robotics, yet\ntheir optimal configuration remains unclear. Through systematic evaluation, we\nfind that while DINO and iBOT outperform MAE across visuomotor control and\nperception tasks, they struggle when trained on non-(single-)object-centric\n(NOC) data--a limitation strongly correlated with their diminished ability to\nlearn object-centric representations. This investigation indicates that the\nability to form object-centric representations from the non-object-centric\nrobotics dataset is the key to success for PVMs. Motivated by this discovery,\nwe designed SlotMIM, a method that induces object-centric representations by\nintroducing a semantic bottleneck to reduce the number of prototypes to\nencourage the emergence of objectness as well as cross-view consistency\nregularization for encouraging multiview invariance. Our experiments encompass\npre-training on object-centric, scene-centric, web-crawled, and ego-centric\ndata. Across all settings, our approach learns transferrable representations\nand achieves significant improvements over prior work in image recognition,\nscene understanding, and robot learning evaluations. When scaled up with\nmillion-scale datasets, our method also demonstrates superior data efficiency\nand scalability. Our code and models are publicly available at\nhttps://github.com/CVMI-Lab/SlotMIM.",
+  "hf_url": "https://huggingface.co/papers/2503.06960",
+  "arxiv_url": "https://arxiv.org/abs/2503.06960",
+  "published_at": "2025-03-10T06:18:31.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/CVMI-Lab/SlotMIM",
+  "org": null,
+  "tags": [
+    "DINO",
+    "iBOT",
+    "MAE",
+    "SlotMIM",
+    "object-centric representations",
+    "semantic bottleneck",
+    "cross-view consistency regularization",
+    "pre-training",
+    "image recognition",
+    "scene understanding",
+    "robot learning",
+    "data efficiency",
+    "scalability"
+  ],
+  "authors": [
+    "Xin Wen",
+    "Bingchen Zhao",
+    "Yilun Chen",
+    "Jiangmiao Pang",
+    "Xiaojuan Qi"
+  ]
+}

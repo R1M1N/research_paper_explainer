@@ -1,0 +1,30 @@
+{
+  "id": "2602.02016",
+  "title": "DASH: Faster Shampoo via Batched Block Preconditioning and Efficient Inverse-Root Solvers",
+  "abstract": "Shampoo is one of the leading approximate second-order optimizers: a variant of it has won the MLCommons AlgoPerf competition, and it has been shown to produce models with lower activation outliers that are easier to compress. Yet, applying Shampoo currently comes at the cost of significant computational slowdown, due to its expensive internal operations. In this paper, we take a significant step to address this shortcoming by proposing \\method (for Distributed Accelerated SHampoo), a faster implementation of Distributed Shampoo based on two main new techniques: First, we show that preconditioner blocks can be stacked into 3D tensors to significantly improve GPU utilization; second, we introduce the Newton-DB iteration and the Chebyshev polynomial approximations as novel and faster approaches for computing the inverse matrix roots required by Shampoo. Along with these algorithmic contributions, we provide a first in-depth analysis of how matrix scaling critically affects Shampoo convergence. On the practical side, our GPU-aware implementation achieves up to 4.83times faster optimizer steps compared to the well-optimized Distributed Shampoo, while Newton-DB attains the lowest validation perplexity per iteration among all tested methods. Our code is available at https://github.com/IST-DASLab/DASH.",
+  "hf_url": "https://huggingface.co/papers/2602.02016",
+  "arxiv_url": "https://arxiv.org/abs/2602.02016",
+  "published_at": "2026-02-02T12:14:45.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/IST-DASLab/DASH",
+  "org": "ISTA-DASLab",
+  "tags": [
+    "Shampoo",
+    "second-order optimizers",
+    "preconditioner blocks",
+    "3D tensors",
+    "GPU utilization",
+    "Newton-DB iteration",
+    "Chebyshev polynomial approximations",
+    "inverse matrix roots",
+    "distributed optimization",
+    "convergence analysis"
+  ],
+  "authors": [
+    "Ionut-Vlad Modoranu",
+    "Philip Zmushko",
+    "Erik Schultheis",
+    "Mher Safaryan",
+    "Dan Alistarh"
+  ]
+}

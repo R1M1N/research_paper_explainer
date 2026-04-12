@@ -1,0 +1,35 @@
+{
+  "id": "2507.14958",
+  "title": "MUR: Momentum Uncertainty guided Reasoning for Large Language Models",
+  "abstract": "Large Language Models (LLMs) have achieved impressive performance on\nreasoning-intensive tasks, yet optimizing their reasoning efficiency remains an\nopen challenge. While Test-Time Scaling (TTS) improves reasoning quality, it\noften leads to overthinking, wasting tokens on redundant computations. This\nwork investigates how to efficiently and adaptively guide LLM test-time scaling\nwithout additional training. Inspired by the concept of momentum in physics, we\npropose Momentum Uncertainty-guided Reasoning (MUR), which dynamically\nallocates thinking budgets to critical reasoning steps by tracking and\naggregating stepwise uncertainty over time. To support flexible inference-time\ncontrol, we introduce gamma-control, a simple mechanism that tunes the\nreasoning budget via a single hyperparameter. We provide in-depth theoretical\nproof to support the superiority of MUR in terms of stability and biases. MUR\nis comprehensively evaluated against various TTS methods across four\nchallenging benchmarks (MATH-500, AIME24, AIME25, and GPQA-diamond) using\ndifferent sizes of recent Qwen3 models (1.7B, 4B, and 8B). Results demonstrate\nthat MUR reduces computation by over 50% on average while improving accuracy by\n0.62-3.37%.",
+  "hf_url": "https://huggingface.co/papers/2507.14958",
+  "arxiv_url": "https://arxiv.org/abs/2507.14958",
+  "published_at": "2025-07-20T13:36:19.000Z",
+  "upvotes": 47,
+  "github_url": "https://github.com/yayayacc/MUR",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "Test-Time Scaling",
+    "Momentum Uncertainty-guided Reasoning",
+    "gamma-control",
+    "MATH-500",
+    "AIME24",
+    "AIME25",
+    "GPQA-diamond",
+    "Qwen3"
+  ],
+  "authors": [
+    "Hang Yan",
+    "Fangzhi Xu",
+    "Rongman Xu",
+    "Yifei Li",
+    "Jian Zhang",
+    "Haoran Luo",
+    "Xiaobao Wu",
+    "Luu Anh Tuan",
+    "Haiteng Zhao",
+    "Qika Lin",
+    "Jun Liu"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2510.18940",
+  "title": "NeuroAda: Activating Each Neuron's Potential for Parameter-Efficient\n  Fine-Tuning",
+  "abstract": "Existing parameter-efficient fine-tuning (PEFT) methods primarily fall into\ntwo categories: addition-based and selective in-situ adaptation. The former,\nsuch as LoRA, introduce additional modules to adapt the model to downstream\ntasks, offering strong memory efficiency. However, their representational\ncapacity is often limited, making them less suitable for fine-grained\nadaptation. In contrast, the latter directly fine-tunes a carefully chosen\nsubset of the original model parameters, allowing for more precise and\neffective adaptation, but at the cost of significantly increased memory\nconsumption. To reconcile this trade-off, we propose NeuroAda, a novel PEFT\nmethod that enables fine-grained model finetuning while maintaining high memory\nefficiency. Our approach first identifies important parameters (i.e.,\nconnections within the network) as in selective adaptation, and then introduces\nbypass connections for these selected parameters. During finetuning, only the\nbypass connections are updated, leaving the original model parameters frozen.\nEmpirical results on 23+ tasks spanning both natural language generation and\nunderstanding demonstrate that NeuroAda achieves state-of-the-art performance\nwith as little as leq 0.02% trainable parameters, while reducing\nCUDA memory usage by up to 60%. We release our code here:\nhttps://github.com/FightingFighting/NeuroAda.git.",
+  "hf_url": "https://huggingface.co/papers/2510.18940",
+  "arxiv_url": "https://arxiv.org/abs/2510.18940",
+  "published_at": "2025-10-21T17:59:24.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/\nFightingFighting/NeuroAda",
+  "org": "uva",
+  "tags": [
+    "parameter-efficient fine-tuning",
+    "PEFT",
+    "LoRA",
+    "addition-based",
+    "selective in-situ adaptation",
+    "NeuroAda",
+    "important parameters",
+    "bypass connections",
+    "natural language generation",
+    "natural language understanding"
+  ],
+  "authors": [
+    "Zhi Zhang",
+    "Yixian Shen",
+    "Congfeng Cao",
+    "Ekaterina Shutova"
+  ]
+}

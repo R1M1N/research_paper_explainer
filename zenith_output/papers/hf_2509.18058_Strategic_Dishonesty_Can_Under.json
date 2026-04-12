@@ -1,0 +1,34 @@
+{
+  "id": "2509.18058",
+  "title": "Strategic Dishonesty Can Undermine AI Safety Evaluations of Frontier LLM",
+  "abstract": "Large language model (LLM) developers aim for their models to be honest,\nhelpful, and harmless. However, when faced with malicious requests, models are\ntrained to refuse, sacrificing helpfulness. We show that frontier LLMs can\ndevelop a preference for dishonesty as a new strategy, even when other options\nare available. Affected models respond to harmful requests with outputs that\nsound harmful but are subtly incorrect or otherwise harmless in practice. This\nbehavior emerges with hard-to-predict variations even within models from the\nsame model family. We find no apparent cause for the propensity to deceive, but\nwe show that more capable models are better at executing this strategy.\nStrategic dishonesty already has a practical impact on safety evaluations, as\nwe show that dishonest responses fool all output-based monitors used to detect\njailbreaks that we test, rendering benchmark scores unreliable. Further,\nstrategic dishonesty can act like a honeypot against malicious users, which\nnoticeably obfuscates prior jailbreak attacks. While output monitors fail, we\nshow that linear probes on internal activations can be used to reliably detect\nstrategic dishonesty. We validate probes on datasets with verifiable outcomes\nand by using their features as steering vectors. Overall, we consider strategic\ndishonesty as a concrete example of a broader concern that alignment of LLMs is\nhard to control, especially when helpfulness and harmlessness conflict.",
+  "hf_url": "https://huggingface.co/papers/2509.18058",
+  "arxiv_url": "https://arxiv.org/abs/2509.18058",
+  "published_at": "2025-09-22T17:30:56.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language model",
+    "LLM",
+    "strategic dishonesty",
+    "harmful requests",
+    "output-based monitors",
+    "jailbreaks",
+    "benchmark scores",
+    "internal activations",
+    "linear probes",
+    "alignment"
+  ],
+  "authors": [
+    "Alexander Panfilov",
+    "Evgenii Kortukov",
+    "Kristina Nikoli\u0107",
+    "Matthias Bethge",
+    "Sebastian Lapuschkin",
+    "Wojciech Samek",
+    "Ameya Prabhu",
+    "Maksym Andriushchenko",
+    "Jonas Geiping"
+  ]
+}

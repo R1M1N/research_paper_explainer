@@ -1,0 +1,26 @@
+{
+  "id": "2503.14201",
+  "title": "Why Personalizing Deep Learning-Based Code Completion Tools Matters",
+  "abstract": "Deep learning (DL)-based code completion tools have transformed software\ndevelopment by enabling advanced code generation. These tools leverage models\ntrained on vast amounts of code from numerous repositories, capturing general\ncoding patterns. However, the impact of fine-tuning these models for specific\norganizations or developers to boost their performance on such subjects remains\nunexplored. In this work, we fill this gap by presenting solid empirical\nevidence answering this question. More specifically, we consider 136 developers\nfrom two organizations (Apache and Spring), two model architectures (T5 and\nCode Llama), and three model sizes (60M, 750M, and 7B trainable parameters). T5\nmodels (60M, 750M) were pre-trained and fine-tuned on over 2,000 open-source\nprojects, excluding the subject organizations' data, and compared against\nversions fine-tuned on organization- and developer-specific datasets. For the\nCode Llama model (7B), we compared the performance of the already pre-trained\nmodel publicly available online with the same model fine-tuned via\nparameter-efficient fine-tuning on organization- and developer-specific\ndatasets. Our results show that there is a boost in prediction capabilities\nprovided by both an organization-specific and a developer-specific additional\nfine-tuning, with the former being particularly performant. Such a finding\ngeneralizes across (i) the two subject organizations (i.e., Apache and Spring)\nand (ii) models of completely different magnitude (from 60M to 7B trainable\nparameters). Finally, we show that DL models fine-tuned on an\norganization-specific dataset achieve the same completion performance of\npre-trained code models used out of the box and being sim10times larger,\nwith consequent savings in terms of deployment and inference cost (e.g.,\nsmaller GPUs needed).",
+  "hf_url": "https://huggingface.co/papers/2503.14201",
+  "arxiv_url": "https://arxiv.org/abs/2503.14201",
+  "published_at": "2025-03-18T12:26:06.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/Devy99/comp-personalization",
+  "org": null,
+  "tags": [
+    "T5",
+    "Code Llama",
+    "pre-trained",
+    "fine-tuned",
+    "parameter-efficient fine-tuning",
+    "prediction capabilities",
+    "deployment",
+    "inference cost"
+  ],
+  "authors": [
+    "Alessandro Giagnorio",
+    "Alberto Martin-Lopez",
+    "Gabriele Bavota"
+  ]
+}

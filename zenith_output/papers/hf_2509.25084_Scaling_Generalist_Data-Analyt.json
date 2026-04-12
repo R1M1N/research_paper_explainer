@@ -1,0 +1,39 @@
+{
+  "id": "2509.25084",
+  "title": "Scaling Generalist Data-Analytic Agents",
+  "abstract": "Data-analytic agents are emerging as a key catalyst for automated scientific\ndiscovery and for the vision of Innovating AI. Current approaches, however,\nrely heavily on prompt engineering over proprietary models, while open-source\nmodels struggle to face diverse-format, large-scale data files and\nlong-horizon, multi-step reasoning that real-world analytics demands. This\npaper introduces DataMind, a scalable data synthesis and agent training recipe\ndesigned to build generalist data-analytic agents. DataMind tackles three key\nchallenges in building open-source data-analytic agents, including insufficient\ndata resources, improper training strategy, and unstable code-based multi-turn\nrollout. Concretely, DataMind applies 1) a fine-grained task taxonomy and a\nrecursive easy-to-hard task composition mechanism to increase the diversity and\ndifficulty of synthesized queries; 2) a knowledge-augmented trajectory sampling\nstrategy followed by model-based and rule-based filtering; 3) a dynamically\nadjustable training objective combining both SFT and RL losses; 4) a\nmemory-frugal and stable code-based multi-turn rollout framework. Built on\nDataMind, we curate DataMind-12K, a high-quality trajectory set spanning\ndiverse domains, task categories, and data file formats for data-analytic\ntasks. Trained on DataMind-12K, our DataMind-14B achieves state-of-the-art with\nan average score of 71.16% on multiple data analysis benchmarks, outperforming\nthe strongest proprietary baselines DeepSeek-V3.1 and GPT-5. Our DataMind-7B\nalso performs best among all open-source models with a score of 68.10%. We also\nincorporate some empirical insights gained from our exploratory trials into the\nanalysis experiments, aiming to provide actionable insights about agentic\ntraining for the community. We will release DataMind-12K and DataMind-7B,14B\nfor the community's future research.",
+  "hf_url": "https://huggingface.co/papers/2509.25084",
+  "arxiv_url": "https://arxiv.org/abs/2509.25084",
+  "published_at": "2025-09-29T17:23:08.000Z",
+  "upvotes": 20,
+  "github_url": null,
+  "org": "Qwen",
+  "tags": [
+    "fine-grained task taxonomy",
+    "recursive easy-to-hard task composition",
+    "knowledge-augmented trajectory sampling",
+    "model-based filtering",
+    "rule-based filtering",
+    "dynamically adjustable training objective",
+    "SFT",
+    "RL losses",
+    "memory-frugal",
+    "code-based multi-turn rollout",
+    "DataMind-12K",
+    "DataMind-14B",
+    "DataMind-7B"
+  ],
+  "authors": [
+    "Shuofei Qiao",
+    "Yanqiu Zhao",
+    "Zhisong Qiu",
+    "Xiaobin Wang",
+    "Jintian Zhang",
+    "Zhao Bin",
+    "Ningyu Zhang",
+    "Yong Jiang",
+    "Pengjun Xie",
+    "Fei Huang",
+    "Huajun Chen"
+  ]
+}

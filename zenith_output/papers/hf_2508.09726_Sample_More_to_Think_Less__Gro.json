@@ -1,0 +1,34 @@
+{
+  "id": "2508.09726",
+  "title": "Sample More to Think Less: Group Filtered Policy Optimization for\n  Concise Reasoning",
+  "abstract": "Large language models trained with reinforcement learning with verifiable\nrewards tend to trade accuracy for length--inflating response lengths to\nachieve gains in accuracy. While longer answers may be warranted for harder\nproblems, many tokens are merely \"filler\": repetitive, verbose text that makes\nno real progress. We introduce GFPO (Group Filtered Policy Optimization), which\ncurbs this length explosion by sampling larger groups per problem during\ntraining and filtering responses to train on based on two key metrics: (1)\nresponse length and (2) token efficiency: reward per token ratio. By sampling\nmore at training time, we teach models to think less at inference time. On the\nPhi-4-reasoning model, GFPO cuts GRPO's length inflation by 46-71% across\nchallenging STEM and coding benchmarks (AIME 24/25, GPQA, Omni-MATH,\nLiveCodeBench) while maintaining accuracy. Optimizing for reward per token\nfurther increases reductions in length inflation to 71-85%. We also propose\nAdaptive Difficulty GFPO, which dynamically allocates more training resources\nto harder problems based on real-time difficulty estimates, improving the\nbalance between computational efficiency and accuracy especially on difficult\nquestions. GFPO demonstrates that increased training-time compute directly\ntranslates to reduced test-time compute--a simple yet effective trade-off for\nefficient reasoning.",
+  "hf_url": "https://huggingface.co/papers/2508.09726",
+  "arxiv_url": "https://arxiv.org/abs/2508.09726",
+  "published_at": "2025-08-13T11:43:49.000Z",
+  "upvotes": 15,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "verifiable rewards",
+    "length explosion",
+    "token efficiency",
+    "Group Filtered Policy Optimization",
+    "GFPO",
+    "GRPO",
+    "Phi-4-reasoning model",
+    "AIME",
+    "GPQA",
+    "Omni-MATH",
+    "LiveCodeBench",
+    "Adaptive Difficulty GFPO"
+  ],
+  "authors": [
+    "Vaishnavi Shrivastava",
+    "Ahmed Awadallah",
+    "Vidhisha Balachandran",
+    "Shivam Garg",
+    "Harkirat Behl",
+    "Dimitris Papailiopoulos"
+  ]
+}

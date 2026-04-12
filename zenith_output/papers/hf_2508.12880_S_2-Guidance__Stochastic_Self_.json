@@ -1,0 +1,32 @@
+{
+  "id": "2508.12880",
+  "title": "S^2-Guidance: Stochastic Self Guidance for Training-Free Enhancement of\n  Diffusion Models",
+  "abstract": "Classifier-free Guidance (CFG) is a widely used technique in modern diffusion\nmodels for enhancing sample quality and prompt adherence. However, through an\nempirical analysis on Gaussian mixture modeling with a closed-form solution, we\nobserve a discrepancy between the suboptimal results produced by CFG and the\nground truth. The model's excessive reliance on these suboptimal predictions\noften leads to semantic incoherence and low-quality outputs. To address this\nissue, we first empirically demonstrate that the model's suboptimal predictions\ncan be effectively refined using sub-networks of the model itself. Building on\nthis insight, we propose S^2-Guidance, a novel method that leverages stochastic\nblock-dropping during the forward process to construct stochastic sub-networks,\neffectively guiding the model away from potential low-quality predictions and\ntoward high-quality outputs. Extensive qualitative and quantitative experiments\non text-to-image and text-to-video generation tasks demonstrate that\nS^2-Guidance delivers superior performance, consistently surpassing CFG and\nother advanced guidance strategies. Our code will be released.",
+  "hf_url": "https://huggingface.co/papers/2508.12880",
+  "arxiv_url": "https://arxiv.org/abs/2508.12880",
+  "published_at": "2025-08-18T12:31:20.000Z",
+  "upvotes": 48,
+  "github_url": "https://github.com/AMAP-ML/S2-Guidance",
+  "org": null,
+  "tags": [
+    "Classifier-free Guidance",
+    "Gaussian mixture modeling",
+    "suboptimal predictions",
+    "sub-networks",
+    "stochastic block-dropping",
+    "S^2-Guidance",
+    "text-to-image",
+    "text-to-video generation"
+  ],
+  "authors": [
+    "Chubin Chen",
+    "Jiashu Zhu",
+    "Xiaokun Feng",
+    "Nisha Huang",
+    "Meiqi Wu",
+    "Fangyuan Mao",
+    "Jiahong Wu",
+    "Xiangxiang Chu",
+    "Xiu Li"
+  ]
+}

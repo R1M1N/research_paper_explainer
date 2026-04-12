@@ -1,0 +1,30 @@
+{
+  "id": "2503.06269",
+  "title": "Using Mechanistic Interpretability to Craft Adversarial Attacks against\n  Large Language Models",
+  "abstract": "Traditional white-box methods for creating adversarial perturbations against\nLLMs typically rely only on gradient computation from the targeted model,\nignoring the internal mechanisms responsible for attack success or failure.\nConversely, interpretability studies that analyze these internal mechanisms\nlack practical applications beyond runtime interventions. We bridge this gap by\nintroducing a novel white-box approach that leverages mechanistic\ninterpretability techniques to craft practical adversarial inputs.\nSpecifically, we first identify acceptance subspaces - sets of feature vectors\nthat do not trigger the model's refusal mechanisms - then use gradient-based\noptimization to reroute embeddings from refusal subspaces to acceptance\nsubspaces, effectively achieving jailbreaks. This targeted approach\nsignificantly reduces computation cost, achieving attack success rates of\n80-95\\% on state-of-the-art models including Gemma2, Llama3.2, and Qwen2.5\nwithin minutes or even seconds, compared to existing techniques that often fail\nor require hours of computation. We believe this approach opens a new direction\nfor both attack research and defense development. Furthermore, it showcases a\npractical application of mechanistic interpretability where other methods are\nless efficient, which highlights its utility. The code and generated datasets\nare available at https://github.com/Sckathach/subspace-rerouting.",
+  "hf_url": "https://huggingface.co/papers/2503.06269",
+  "arxiv_url": "https://arxiv.org/abs/2503.06269",
+  "published_at": "2025-03-08T16:29:45.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/Sckathach/subspace-rerouting",
+  "org": null,
+  "tags": [
+    "white-box methods",
+    "adversarial perturbations",
+    "LLMs",
+    "gradient computation",
+    "mechanistic interpretability",
+    "acceptance subspaces",
+    "gradient-based optimization",
+    "refusal subspaces",
+    "jailbreaks",
+    "Gemma2",
+    "Llama3.2",
+    "Qwen2.5"
+  ],
+  "authors": [
+    "Thomas Winninger",
+    "Boussad Addad",
+    "Katarzyna Kapusta"
+  ]
+}

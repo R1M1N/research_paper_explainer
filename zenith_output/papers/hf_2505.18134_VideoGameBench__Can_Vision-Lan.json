@@ -1,0 +1,27 @@
+{
+  "id": "2505.18134",
+  "title": "VideoGameBench: Can Vision-Language Models complete popular video games?",
+  "abstract": "Vision-language models (VLMs) have achieved strong results on coding and math\nbenchmarks that are challenging for humans, yet their ability to perform tasks\nthat come naturally to humans--such as perception, spatial navigation, and\nmemory management--remains understudied. Real video games are crafted to be\nintuitive for humans to learn and master by leveraging innate inductive biases,\nmaking them an ideal testbed for evaluating such capabilities in VLMs. To this\nend, we introduce VideoGameBench, a benchmark consisting of 10 popular video\ngames from the 1990s that VLMs directly interact with in real-time.\nVideoGameBench challenges models to complete entire games with access to only\nraw visual inputs and a high-level description of objectives and controls, a\nsignificant departure from existing setups that rely on game-specific\nscaffolding and auxiliary information. We keep three of the games secret to\nencourage solutions that generalize to unseen environments. Our experiments\nshow that frontier vision-language models struggle to progress beyond the\nbeginning of each game. We find inference latency to be a major limitation of\nfrontier models in the real-time setting; therefore, we introduce\nVideoGameBench Lite, a setting where the game pauses while waiting for the LM's\nnext action. The best performing model, Gemini 2.5 Pro, completes only 0.48% of\nVideoGameBench and 1.6% of VideoGameBench Lite. We hope that the formalization\nof the human skills mentioned above into this benchmark motivates progress in\nthese research directions.",
+  "hf_url": "https://huggingface.co/papers/2505.18134",
+  "arxiv_url": "https://arxiv.org/abs/2505.18134",
+  "published_at": "2025-05-23T17:43:27.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/alexzhang13/videogamebench",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "VideoGameBench",
+    "real-time interaction",
+    "visual inputs",
+    "high-level objectives",
+    "inference latency",
+    "VideoGameBench Lite",
+    "Gemini 2.5 Pro"
+  ],
+  "authors": [
+    "Alex L. Zhang",
+    "Thomas L. Griffiths",
+    "Karthik R. Narasimhan",
+    "Ofir Press"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2503.02783",
+  "title": "IterPref: Focal Preference Learning for Code Generation via Iterative\n  Debugging",
+  "abstract": "Preference learning enhances Code LLMs beyond supervised fine-tuning by\nleveraging relative quality comparisons. Existing methods construct preference\npairs from\n  candidates based on test case success, treating the higher pass rate sample\nas positive and the lower as negative. However, this approach does not pinpoint\nspecific errors in the code, which prevents the model from learning more\ninformative error correction patterns, as aligning failing code as a whole\nlacks the granularity needed to capture meaningful error-resolution\nrelationships. To address these issues, we propose IterPref, a new preference\nalignment framework that mimics human iterative debugging to refine Code LLMs.\nIterPref explicitly locates error regions and aligns the corresponding tokens\nvia a tailored DPO algorithm. To generate informative pairs, we introduce the\nCodeFlow dataset, where samples are iteratively refined until passing tests,\nwith modifications capturing error corrections. Extensive experiments show that\na diverse suite of Code LLMs equipped with IterPref achieves significant\nperformance gains in code generation and improves on challenging tasks like\nBigCodeBench. In-depth analysis reveals that IterPref yields fewer errors. Our\ncode and data will be made publicaly available.",
+  "hf_url": "https://huggingface.co/papers/2503.02783",
+  "arxiv_url": "https://arxiv.org/abs/2503.02783",
+  "published_at": "2025-03-04T16:56:34.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/JieWu02/Target-DPO",
+  "org": null,
+  "tags": [
+    "preference learning",
+    "Code LLMs",
+    "supervised fine-tuning",
+    "preference pairs",
+    "error correction patterns",
+    "iterative debugging",
+    "error regions",
+    "tokens",
+    "DPO algorithm",
+    "CodeFlow dataset",
+    "code generation",
+    "BigCodeBench"
+  ],
+  "authors": [
+    "Jie Wu",
+    "Haoling Li",
+    "Xin Zhang",
+    "Jianwen Luo",
+    "Yangyu Huang",
+    "Ruihang Chu",
+    "Yujiu Yang",
+    "Scarlett Li"
+  ]
+}

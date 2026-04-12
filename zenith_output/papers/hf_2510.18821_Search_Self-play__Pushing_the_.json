@@ -1,0 +1,38 @@
+{
+  "id": "2510.18821",
+  "title": "Search Self-play: Pushing the Frontier of Agent Capability without\n  Supervision",
+  "abstract": "Reinforcement learning with verifiable rewards (RLVR) has become the\nmainstream technique for training LLM agents. However, RLVR highly depends on\nwell-crafted task queries and corresponding ground-truth answers to provide\naccurate rewards, which requires massive human efforts and hinders the RL\nscaling processes, especially under agentic scenarios. Although a few recent\nworks explore task synthesis methods, the difficulty of generated agentic tasks\ncan hardly be controlled to provide effective RL training advantages. To\nachieve agentic RLVR with higher scalability, we explore self-play training for\ndeep search agents, in which the learning LLM utilizes multi-turn search engine\ncalling and acts simultaneously as both a task proposer and a problem solver.\nThe task proposer aims to generate deep search queries with well-defined\nground-truth answers and increasing task difficulty. The problem solver tries\nto handle the generated search queries and output the correct answer\npredictions. To ensure that each generated search query has accurate ground\ntruth, we collect all the searching results from the proposer's trajectory as\nexternal knowledge, then conduct retrieval-augmentation generation (RAG) to\ntest whether the proposed query can be correctly answered with all necessary\nsearch documents provided. In this search self-play (SSP) game, the proposer\nand the solver co-evolve their agent capabilities through both competition and\ncooperation. With substantial experimental results, we find that SSP can\nsignificantly improve search agents' performance uniformly on various\nbenchmarks without any supervision under both from-scratch and continuous RL\ntraining setups. The code is at https://github.com/Alibaba-Quark/SSP.",
+  "hf_url": "https://huggingface.co/papers/2510.18821",
+  "arxiv_url": "https://arxiv.org/abs/2510.18821",
+  "published_at": "2025-10-21T17:19:35.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/Qwen-Applications/SSP",
+  "org": "Quark-LLM",
+  "tags": [
+    "reinforcement learning with verifiable rewards",
+    "RLVR",
+    "self-play training",
+    "deep search agents",
+    "multi-turn search engine calling",
+    "task proposer",
+    "problem solver",
+    "retrieval-augmentation generation",
+    "RAG",
+    "search self-play",
+    "SSP",
+    "from-scratch",
+    "continuous RL training"
+  ],
+  "authors": [
+    "Hongliang Lu",
+    "Yuhang Wen",
+    "Pengyu Cheng",
+    "Ruijin Ding",
+    "Haotian Xu",
+    "Jiaqi Guo",
+    "Chutian Wang",
+    "Haonan Chen",
+    "Xiaoxi Jiang",
+    "Guanjun Jiang"
+  ]
+}

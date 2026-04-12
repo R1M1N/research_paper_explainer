@@ -1,0 +1,35 @@
+{
+  "id": "2508.20374",
+  "title": "TCIA: A Task-Centric Instruction Augmentation Method for Instruction\n  Finetuning",
+  "abstract": "Diverse instruction data is vital for effective instruction tuning of large\nlanguage models, as it enables the model to generalize across different types\nof inputs . Building such diversified instruction dataset is an essential step\nin this process. Existing approaches often leverage large language models to\nautomatically explore and generate diverse instructions, ensuring both data\ndiversity and quality. However, they tend to overlook an important factor in\nreal-world applications: on-task relevance. In practice, only a few real-world\napplications require a truly general-purpose model; most benefit from\ntask-specific knowledge tailored to their particular use case. Therefore, it is\nvital to develop instruction augmentation methods that not only maintain\ndiversity but are also optimized for specific, real-world scenarios.\n  We thus introduce Task Centric Instruction Augmentation (TCIA), a framework\nthat systematically expands instructions while preserving both diversity and\ntask alignment. By representing instructions in a discrete query-constraints\nspace, TCIA creates a rich set of task-relevant instructions and enables models\nto generalize to these task-specific instructions without sacrificing overall\nperformance. Experiments show that TCIA improves open-source LLMs' performance\nby an average of 8.7% across four real-world, task-specific applications, and\nin some cases outperforming leading closed-source models. These improvements do\nnot compromise general instruction-following ability, making TCIA a scalable\nand efficient solution for adapting LLMs to real-world, task-focused\napplications.",
+  "hf_url": "https://huggingface.co/papers/2508.20374",
+  "arxiv_url": "https://arxiv.org/abs/2508.20374",
+  "published_at": "2025-08-28T02:42:10.000Z",
+  "upvotes": 21,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "instruction tuning",
+    "large language models",
+    "instruction dataset",
+    "data diversity",
+    "task-specific knowledge",
+    "instruction augmentation",
+    "discrete query-constraints space",
+    "task-relevant instructions",
+    "open-source LLMs",
+    "closed-source models"
+  ],
+  "authors": [
+    "Simin Ma",
+    "Shujian Liu",
+    "Jun Tan",
+    "Yebowen Hu",
+    "Song Wang",
+    "Sathish Reddy Indurthi",
+    "Sanqiang Zhao",
+    "Liwei Wu",
+    "Jianbing Han",
+    "Kaiqiang Song"
+  ]
+}

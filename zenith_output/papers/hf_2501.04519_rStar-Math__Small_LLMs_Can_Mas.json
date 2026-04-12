@@ -1,0 +1,33 @@
+{
+  "id": "2501.04519",
+  "title": "rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep\n  Thinking",
+  "abstract": "We present rStar-Math to demonstrate that small language models (SLMs) can\nrival or even surpass the math reasoning capability of OpenAI o1, without\ndistillation from superior models. rStar-Math achieves this by exercising \"deep\nthinking\" through Monte Carlo Tree Search (MCTS), where a math policy SLM\nperforms test-time search guided by an SLM-based process reward model.\nrStar-Math introduces three innovations to tackle the challenges in training\nthe two SLMs: (1) a novel code-augmented CoT data sythesis method, which\nperforms extensive MCTS rollouts to generate step-by-step verified reasoning\ntrajectories used to train the policy SLM; (2) a novel process reward model\ntraining method that avoids na\\\"ive step-level score annotation, yielding a\nmore effective process preference model (PPM); (3) a self-evolution recipe in\nwhich the policy SLM and PPM are built from scratch and iteratively evolved to\nimprove reasoning capabilities. Through 4 rounds of self-evolution with\nmillions of synthesized solutions for 747k math problems, rStar-Math boosts\nSLMs' math reasoning to state-of-the-art levels. On the MATH benchmark, it\nimproves Qwen2.5-Math-7B from 58.8% to 90.0% and Phi3-mini-3.8B from 41.4% to\n86.4%, surpassing o1-preview by +4.5% and +0.9%. On the USA Math Olympiad\n(AIME), rStar-Math solves an average of 53.3% (8/15) of problems, ranking among\nthe top 20% the brightest high school math students. Code and data will be\navailable at https://github.com/microsoft/rStar.",
+  "hf_url": "https://huggingface.co/papers/2501.04519",
+  "arxiv_url": "https://arxiv.org/abs/2501.04519",
+  "published_at": "2025-01-08T14:12:57.000Z",
+  "upvotes": 288,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Monte Carlo Tree Search",
+    "policy SLM",
+    "process reward model",
+    "code-augmented CoT data synthesis",
+    "process preference model",
+    "PPM",
+    "self-evolution",
+    "MATH benchmark",
+    "USA Math Olympiad",
+    "AIME"
+  ],
+  "authors": [
+    "Xinyu Guan",
+    "Li Lyna Zhang",
+    "Yifei Liu",
+    "Ning Shang",
+    "Youran Sun",
+    "Yi Zhu",
+    "Fan Yang",
+    "Mao Yang"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2508.19247",
+  "title": "VoxHammer: Training-Free Precise and Coherent 3D Editing in Native 3D\n  Space",
+  "abstract": "3D local editing of specified regions is crucial for game industry and robot\ninteraction. Recent methods typically edit rendered multi-view images and then\nreconstruct 3D models, but they face challenges in precisely preserving\nunedited regions and overall coherence. Inspired by structured 3D generative\nmodels, we propose VoxHammer, a novel training-free approach that performs\nprecise and coherent editing in 3D latent space. Given a 3D model, VoxHammer\nfirst predicts its inversion trajectory and obtains its inverted latents and\nkey-value tokens at each timestep. Subsequently, in the denoising and editing\nphase, we replace the denoising features of preserved regions with the\ncorresponding inverted latents and cached key-value tokens. By retaining these\ncontextual features, this approach ensures consistent reconstruction of\npreserved areas and coherent integration of edited parts. To evaluate the\nconsistency of preserved regions, we constructed Edit3D-Bench, a\nhuman-annotated dataset comprising hundreds of samples, each with carefully\nlabeled 3D editing regions. Experiments demonstrate that VoxHammer\nsignificantly outperforms existing methods in terms of both 3D consistency of\npreserved regions and overall quality. Our method holds promise for\nsynthesizing high-quality edited paired data, thereby laying the data\nfoundation for in-context 3D generation. See our project page at\nhttps://huanngzh.github.io/VoxHammer-Page/.",
+  "hf_url": "https://huggingface.co/papers/2508.19247",
+  "arxiv_url": "https://arxiv.org/abs/2508.19247",
+  "published_at": "2025-08-26T17:59:47.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/Nelipot-Lee/VoxHammer",
+  "org": null,
+  "tags": [
+    "structured 3D generative models",
+    "VoxHammer",
+    "3D latent space",
+    "inversion trajectory",
+    "inverted latents",
+    "key-value tokens",
+    "denoising",
+    "Edit3D-Bench",
+    "3D consistency",
+    "in-context 3D generation"
+  ],
+  "authors": [
+    "Lin Li",
+    "Zehuan Huang",
+    "Haoran Feng",
+    "Gengxiong Zhuang",
+    "Rui Chen",
+    "Chunchao Guo",
+    "Lu Sheng"
+  ]
+}

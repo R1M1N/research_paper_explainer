@@ -1,0 +1,36 @@
+{
+  "id": "2506.05229",
+  "title": "Diagonal Batching Unlocks Parallelism in Recurrent Memory Transformers\n  for Long Contexts",
+  "abstract": "Transformer models struggle with long-context inference due to their\nquadratic time and linear memory complexity. Recurrent Memory Transformers\n(RMTs) offer a solution by reducing the asymptotic cost to linear time and\nconstant memory usage. However, their memory update mechanism leads to\nsequential execution, causing a performance bottleneck.\n  We introduce Diagonal Batching, a scheduling scheme that unlocks parallelism\nacross segments in RMTs while preserving exact recurrence. This approach\neliminates the sequential constraint, enabling efficient GPU inference even for\nsingle long-context inputs without complex batching and pipelining techniques.\nBecause the technique is purely a run-time computation reordering, existing RMT\nmodels adopt it with no retraining.\n  Applied to a LLaMA-1B ARMT model, Diagonal Batching yields a 3.3x speedup\nover standard full-attention LLaMA-1B and a 1.8x speedup over the sequential\nRMT implementation on 131,072-token sequences. By removing sequential\nbottleneck, Diagonal Batching reduces inference cost and latency, thereby\nstrengthening RMTs as a practical solution for real-world, long-context\napplications.",
+  "hf_url": "https://huggingface.co/papers/2506.05229",
+  "arxiv_url": "https://arxiv.org/abs/2506.05229",
+  "published_at": "2025-06-05T16:43:48.000Z",
+  "upvotes": 38,
+  "github_url": "https://github.com/svtdanny/diagonal-batching",
+  "org": null,
+  "tags": [
+    "Transformer models",
+    "long-context inference",
+    "quadratic time complexity",
+    "linear memory complexity",
+    "Recurrent Memory Transformers",
+    "RMTs",
+    "memory update mechanism",
+    "sequential execution",
+    "Diagonal Batching",
+    "run-time computation reordering",
+    "parallelism",
+    "GPU inference",
+    "LLaMA-1B ARMT model",
+    "full-attention LLaMA-1B",
+    "inference cost",
+    "latency"
+  ],
+  "authors": [
+    "Danil Sivtsov",
+    "Ivan Rodkin",
+    "Gleb Kuzmin",
+    "Yuri Kuratov",
+    "Ivan Oseledets"
+  ]
+}

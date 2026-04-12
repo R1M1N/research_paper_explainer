@@ -1,0 +1,30 @@
+{
+  "id": "2506.06952",
+  "title": "LaTtE-Flow: Layerwise Timestep-Expert Flow-based Transformer",
+  "abstract": "Recent advances in multimodal foundation models unifying image understanding\nand generation have opened exciting avenues for tackling a wide range of\nvision-language tasks within a single framework. Despite progress, existing\nunified models typically require extensive pretraining and struggle to achieve\nthe same level of performance compared to models dedicated to each task.\nAdditionally, many of these models suffer from slow image generation speeds,\nlimiting their practical deployment in real-time or resource-constrained\nsettings. In this work, we propose Layerwise Timestep-Expert Flow-based\nTransformer (LaTtE-Flow), a novel and efficient architecture that unifies image\nunderstanding and generation within a single multimodal model. LaTtE-Flow\nbuilds upon powerful pretrained Vision-Language Models (VLMs) to inherit strong\nmultimodal understanding capabilities, and extends them with a novel Layerwise\nTimestep Experts flow-based architecture for efficient image generation.\nLaTtE-Flow distributes the flow-matching process across specialized groups of\nTransformer layers, each responsible for a distinct subset of timesteps. This\ndesign significantly improves sampling efficiency by activating only a small\nsubset of layers at each sampling timestep. To further enhance performance, we\npropose a Timestep-Conditioned Residual Attention mechanism for efficient\ninformation reuse across layers. Experiments demonstrate that LaTtE-Flow\nachieves strong performance on multimodal understanding tasks, while achieving\ncompetitive image generation quality with around 6x faster inference speed\ncompared to recent unified multimodal models.",
+  "hf_url": "https://huggingface.co/papers/2506.06952",
+  "arxiv_url": "https://arxiv.org/abs/2506.06952",
+  "published_at": "2025-06-08T00:15:32.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/yingShen-ys/LaTtE-Flow",
+  "org": null,
+  "tags": [
+    "Vision-Language Models",
+    "Layerwise Timestep Experts",
+    "flow-based architecture",
+    "Transformer layers",
+    "flow-matching process",
+    "Timestep-Conditioned Residual Attention mechanism"
+  ],
+  "authors": [
+    "Ying Shen",
+    "Zhiyang Xu",
+    "Jiuhai Chen",
+    "Shizhe Diao",
+    "Jiaxin Zhang",
+    "Yuguang Yao",
+    "Joy Rimchala",
+    "Ismini Lourentzou",
+    "Lifu Huang"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2602.02341",
+  "title": "LongVPO: From Anchored Cues to Self-Reasoning for Long-Form Video Preference Optimization",
+  "abstract": "We present LongVPO, a novel two-stage Direct Preference Optimization framework that enables short-context vision-language models to robustly understand ultra-long videos without any long-video annotations. In Stage 1, we synthesize preference triples by anchoring questions to individual short clips, interleaving them with distractors, and applying visual-similarity and question-specificity filtering to mitigate positional bias and ensure unambiguous supervision. We also approximate the reference model's scoring over long contexts by evaluating only the anchor clip, reducing computational overhead. In Stage 2, we employ a recursive captioning pipeline on long videos to generate scene-level metadata, then use a large language model to craft multi-segment reasoning queries and dispreferred responses, aligning the model's preferences through multi-segment reasoning tasks. With only 16K synthetic examples and no costly human labels, LongVPO outperforms the state-of-the-art open-source models on multiple long-video benchmarks, while maintaining strong short-video performance (e.g., on MVBench), offering a scalable paradigm for efficient long-form video understanding.",
+  "hf_url": "https://huggingface.co/papers/2602.02341",
+  "arxiv_url": "https://arxiv.org/abs/2602.02341",
+  "published_at": "2026-02-02T17:03:37.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Direct Preference Optimization",
+    "vision-language models",
+    "ultra-long videos",
+    "preference triples",
+    "visual-similarity filtering",
+    "question-specificity filtering",
+    "positional bias",
+    "recursive captioning",
+    "multi-segment reasoning",
+    "large language model",
+    "scene-level metadata"
+  ],
+  "authors": [
+    "Zhenpeng Huang",
+    "Jiaqi Li",
+    "Zihan Jia",
+    "Xinhao Li",
+    "Desen Meng",
+    "Lingxue Song",
+    "Xi Chen",
+    "Liang Li",
+    "Limin Wang"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2510.17803",
+  "title": "ConsistEdit: Highly Consistent and Precise Training-free Visual Editing",
+  "abstract": "Recent advances in training-free attention control methods have enabled\nflexible and efficient text-guided editing capabilities for existing generation\nmodels. However, current approaches struggle to simultaneously deliver strong\nediting strength while preserving consistency with the source. This limitation\nbecomes particularly critical in multi-round and video editing, where visual\nerrors can accumulate over time. Moreover, most existing methods enforce global\nconsistency, which limits their ability to modify individual attributes such as\ntexture while preserving others, thereby hindering fine-grained editing.\nRecently, the architectural shift from U-Net to MM-DiT has brought significant\nimprovements in generative performance and introduced a novel mechanism for\nintegrating text and vision modalities. These advancements pave the way for\novercoming challenges that previous methods failed to resolve. Through an\nin-depth analysis of MM-DiT, we identify three key insights into its attention\nmechanisms. Building on these, we propose ConsistEdit, a novel attention\ncontrol method specifically tailored for MM-DiT. ConsistEdit incorporates\nvision-only attention control, mask-guided pre-attention fusion, and\ndifferentiated manipulation of the query, key, and value tokens to produce\nconsistent, prompt-aligned edits. Extensive experiments demonstrate that\nConsistEdit achieves state-of-the-art performance across a wide range of image\nand video editing tasks, including both structure-consistent and\nstructure-inconsistent scenarios. Unlike prior methods, it is the first\napproach to perform editing across all inference steps and attention layers\nwithout handcraft, significantly enhancing reliability and consistency, which\nenables robust multi-round and multi-region editing. Furthermore, it supports\nprogressive adjustment of structural consistency, enabling finer control.",
+  "hf_url": "https://huggingface.co/papers/2510.17803",
+  "arxiv_url": "https://arxiv.org/abs/2510.17803",
+  "published_at": "2025-10-20T17:59:52.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/zxYin/ConsistEdit_Code",
+  "org": null,
+  "tags": [
+    "attention control",
+    "MM-DiT",
+    "vision-only attention control",
+    "mask-guided pre-attention fusion",
+    "query",
+    "key",
+    "value tokens",
+    "structure-consistent",
+    "structure-inconsistent",
+    "multi-round editing",
+    "multi-region editing",
+    "progressive adjustment"
+  ],
+  "authors": [
+    "Zixin Yin",
+    "Ling-Hao Chen",
+    "Lionel Ni",
+    "Xili Dai"
+  ]
+}

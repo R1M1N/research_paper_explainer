@@ -1,0 +1,29 @@
+{
+  "id": "2509.23233",
+  "title": "Detecting Corpus-Level Knowledge Inconsistencies in Wikipedia with Large\n  Language Models",
+  "abstract": "Wikipedia is the largest open knowledge corpus, widely used worldwide and\nserving as a key resource for training large language models (LLMs) and\nretrieval-augmented generation (RAG) systems. Ensuring its accuracy is\ntherefore critical. But how accurate is Wikipedia, and how can we improve it?\n  We focus on inconsistencies, a specific type of factual inaccuracy, and\nintroduce the task of corpus-level inconsistency detection. We present CLAIRE,\nan agentic system that combines LLM reasoning with retrieval to surface\npotentially inconsistent claims along with contextual evidence for human\nreview. In a user study with experienced Wikipedia editors, 87.5% reported\nhigher confidence when using CLAIRE, and participants identified 64.7% more\ninconsistencies in the same amount of time.\n  Combining CLAIRE with human annotation, we contribute WIKICOLLIDE, the first\nbenchmark of real Wikipedia inconsistencies. Using random sampling with\nCLAIRE-assisted analysis, we find that at least 3.3% of English Wikipedia facts\ncontradict another fact, with inconsistencies propagating into 7.3% of FEVEROUS\nand 4.0% of AmbigQA examples. Benchmarking strong baselines on this dataset\nreveals substantial headroom: the best fully automated system achieves an AUROC\nof only 75.1%.\n  Our results show that contradictions are a measurable component of Wikipedia\nand that LLM-based systems like CLAIRE can provide a practical tool to help\neditors improve knowledge consistency at scale.",
+  "hf_url": "https://huggingface.co/papers/2509.23233",
+  "arxiv_url": "https://arxiv.org/abs/2509.23233",
+  "published_at": "2025-09-27T10:32:41.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/stanford-oval/inconsistency-detection",
+  "org": "stanford-oval",
+  "tags": [
+    "large language models",
+    "retrieval-augmented generation",
+    "corpus-level inconsistency detection",
+    "CLAIRE",
+    "WIKICOLLIDE",
+    "AUROC",
+    "FEVEROUS",
+    "AmbigQA"
+  ],
+  "authors": [
+    "Sina J. Semnani",
+    "Jirayu Burapacheep",
+    "Arpandeep Khatua",
+    "Thanawan Atchariyachanvanit",
+    "Zheng Wang",
+    "Monica S. Lam"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2503.18893",
+  "title": "xKV: Cross-Layer SVD for KV-Cache Compression",
+  "abstract": "Large Language Models (LLMs) with long context windows enable powerful\napplications but come at the cost of high memory consumption to store the Key\nand Value states (KV-Cache). Recent studies attempted to merge KV-cache from\nmultiple layers into shared representations, yet these approaches either\nrequire expensive pretraining or rely on assumptions of high per-token cosine\nsimilarity across layers which generally does not hold in practice. We find\nthat the dominant singular vectors are remarkably well-aligned across multiple\nlayers of the KV-Cache. Exploiting this insight, we propose xKV, a simple\npost-training method that applies Singular Value Decomposition (SVD) on the\nKV-Cache of grouped layers. xKV consolidates the KV-Cache of multiple layers\ninto a shared low-rank subspace, significantly reducing KV-Cache sizes. Through\nextensive evaluations on the RULER long-context benchmark with widely-used LLMs\n(e.g., Llama-3.1 and Qwen2.5), xKV achieves up to 6.8x higher compression rates\nthan state-of-the-art inter-layer technique while improving accuracy by 2.7%.\nMoreover, xKV is compatible with the emerging Multi-Head Latent Attention (MLA)\n(e.g., DeepSeek-Coder-V2), yielding a notable 3x compression rates on coding\ntasks without performance degradation. These results highlight xKV's strong\ncapability and versatility in addressing memory bottlenecks for long-context\nLLM inference. Our code is publicly available at:\nhttps://github.com/abdelfattah-lab/xKV.",
+  "hf_url": "https://huggingface.co/papers/2503.18893",
+  "arxiv_url": "https://arxiv.org/abs/2503.18893",
+  "published_at": "2025-03-24T17:06:37.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/abdelfattah-lab/xKV",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "long context windows",
+    "KV-Cache",
+    "Singular Value Decomposition",
+    "SVD",
+    "RULER benchmark",
+    "Multi-Head Latent Attention",
+    "MLA",
+    "DeepSeek-Coder-V2"
+  ],
+  "authors": [
+    "Chi-Chih Chang",
+    "Chien-Yu Lin",
+    "Yash Akhauri",
+    "Wei-Cheng Lin",
+    "Kai-Chiang Wu",
+    "Luis Ceze",
+    "Mohamed S. Abdelfattah"
+  ]
+}

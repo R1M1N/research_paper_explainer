@@ -1,0 +1,26 @@
+{
+  "id": "2511.02818",
+  "title": "Orion-MSP: Multi-Scale Sparse Attention for Tabular In-Context Learning",
+  "abstract": "Tabular data remain the predominant format for real-world applications. Yet,\ndeveloping effective neural models for tabular data remains challenging due to\nheterogeneous feature types and complex interactions occurring at multiple\nscales. Recent advances in tabular in-context learning (ICL), such as TabPFN\nand TabICL, have achieved state-of-the-art performance comparable to\ngradient-boosted trees (GBTs) without task-specific fine-tuning. However,\ncurrent architectures exhibit key limitations: (1) single-scale feature\nprocessing that overlooks hierarchical dependencies, (2) dense attention with\nquadratic scaling in table width, and (3) strictly sequential component\nprocessing that prevents iterative representation refinement and\ncross-component communication. To address these challenges, we introduce\nOrion-MSP, a tabular ICL architecture featuring three key innovations: (1)\nmulti-scale processing to capture hierarchical feature interactions; (2)\nblock-sparse attention combining windowed, global, and random patterns for\nscalable efficiency and long-range connectivity; and (3) a Perceiver-style\nmemory enabling safe bidirectional information flow across components. Across\ndiverse benchmarks, Orion-MSP matches or surpasses state-of-the-art performance\nwhile scaling effectively to high-dimensional tables, establishing a new\nstandard for efficient tabular in-context learning. The model is publicly\navailable at https://github.com/Lexsi-Labs/Orion-MSP .",
+  "hf_url": "https://huggingface.co/papers/2511.02818",
+  "arxiv_url": "https://arxiv.org/abs/2511.02818",
+  "published_at": "2025-11-04T18:43:44.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/Lexsi-Labs/Orion-MSP",
+  "org": "Lexsi",
+  "tags": [
+    "tabular in-context learning",
+    "TabPFN",
+    "TabICL",
+    "gradient-boosted trees",
+    "multi-scale processing",
+    "block-sparse attention",
+    "Perceiver-style memory"
+  ],
+  "authors": [
+    "Mohamed Bouadi",
+    "Pratinav Seth",
+    "Aditya Tanna",
+    "Vinay Kumar Sankarapu"
+  ]
+}

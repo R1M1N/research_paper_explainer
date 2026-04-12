@@ -1,0 +1,30 @@
+{
+  "id": "2507.16535",
+  "title": "EarthCrafter: Scalable 3D Earth Generation via Dual-Sparse Latent\n  Diffusion",
+  "abstract": "Despite the remarkable developments achieved by recent 3D generation works,\nscaling these methods to geographic extents, such as modeling thousands of\nsquare kilometers of Earth's surface, remains an open challenge. We address\nthis through a dual innovation in data infrastructure and model architecture.\nFirst, we introduce Aerial-Earth3D, the largest 3D aerial dataset to date,\nconsisting of 50k curated scenes (each measuring 600m x 600m) captured across\nthe U.S. mainland, comprising 45M multi-view Google Earth frames. Each scene\nprovides pose-annotated multi-view images, depth maps, normals, semantic\nsegmentation, and camera poses, with explicit quality control to ensure terrain\ndiversity. Building on this foundation, we propose EarthCrafter, a tailored\nframework for large-scale 3D Earth generation via sparse-decoupled latent\ndiffusion. Our architecture separates structural and textural generation: 1)\nDual sparse 3D-VAEs compress high-resolution geometric voxels and textural 2D\nGaussian Splats (2DGS) into compact latent spaces, largely alleviating the\ncostly computation suffering from vast geographic scales while preserving\ncritical information. 2) We propose condition-aware flow matching models\ntrained on mixed inputs (semantics, images, or neither) to flexibly model\nlatent geometry and texture features independently. Extensive experiments\ndemonstrate that EarthCrafter performs substantially better in extremely\nlarge-scale generation. The framework further supports versatile applications,\nfrom semantic-guided urban layout generation to unconditional terrain\nsynthesis, while maintaining geographic plausibility through our rich data\npriors from Aerial-Earth3D. Our project page is available at\nhttps://whiteinblue.github.io/earthcrafter/",
+  "hf_url": "https://huggingface.co/papers/2507.16535",
+  "arxiv_url": "https://arxiv.org/abs/2507.16535",
+  "published_at": "2025-07-22T12:46:48.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/whiteinblue/EarthCrafter",
+  "org": null,
+  "tags": [
+    "3D generation",
+    "Aerial-Earth3D",
+    "EarthCrafter",
+    "sparse-decoupled latent diffusion",
+    "3D-VAEs",
+    "Gaussian Splats",
+    "condition-aware flow matching models",
+    "semantic-guided urban layout generation",
+    "unconditional terrain synthesis"
+  ],
+  "authors": [
+    "Shang Liu",
+    "Chenjie Cao",
+    "Chaohui Yu",
+    "Wen Qian",
+    "Jing Wang",
+    "Fan Wang"
+  ]
+}

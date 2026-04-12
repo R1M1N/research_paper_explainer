@@ -1,0 +1,29 @@
+{
+  "id": "2508.06429",
+  "title": "SPARSE Data, Rich Results: Few-Shot Semi-Supervised Learning via\n  Class-Conditioned Image Translation",
+  "abstract": "Deep learning has revolutionized medical imaging, but its effectiveness is\nseverely limited by insufficient labeled training data. This paper introduces a\nnovel GAN-based semi-supervised learning framework specifically designed for\nlow labeled-data regimes, evaluated across settings with 5 to 50 labeled\nsamples per class. Our approach integrates three specialized neural networks --\na generator for class-conditioned image translation, a discriminator for\nauthenticity assessment and classification, and a dedicated classifier --\nwithin a three-phase training framework. The method alternates between\nsupervised training on limited labeled data and unsupervised learning that\nleverages abundant unlabeled images through image-to-image translation rather\nthan generation from noise. We employ ensemble-based pseudo-labeling that\ncombines confidence-weighted predictions from the discriminator and classifier\nwith temporal consistency through exponential moving averaging, enabling\nreliable label estimation for unlabeled data. Comprehensive evaluation across\neleven MedMNIST datasets demonstrates that our approach achieves statistically\nsignificant improvements over six state-of-the-art GAN-based semi-supervised\nmethods, with particularly strong performance in the extreme 5-shot setting\nwhere the scarcity of labeled data is most challenging. The framework maintains\nits superiority across all evaluated settings (5, 10, 20, and 50 shots per\nclass). Our approach offers a practical solution for medical imaging\napplications where annotation costs are prohibitive, enabling robust\nclassification performance even with minimal labeled data. Code is available at\nhttps://github.com/GuidoManni/SPARSE.",
+  "hf_url": "https://huggingface.co/papers/2508.06429",
+  "arxiv_url": "https://arxiv.org/abs/2508.06429",
+  "published_at": "2025-08-08T16:16:43.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/GuidoManni/SPARSE",
+  "org": null,
+  "tags": [
+    "GAN-based semi-supervised learning",
+    "class-conditioned image translation",
+    "discriminator",
+    "classifier",
+    "three-phase training framework",
+    "ensemble-based pseudo-labeling",
+    "confidence-weighted predictions",
+    "exponential moving averaging",
+    "MedMNIST datasets",
+    "5-shot setting"
+  ],
+  "authors": [
+    "Guido Manni",
+    "Clemente Lauretti",
+    "Loredana Zollo",
+    "Paolo Soda"
+  ]
+}

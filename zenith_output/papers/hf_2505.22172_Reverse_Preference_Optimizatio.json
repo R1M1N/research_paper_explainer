@@ -1,0 +1,33 @@
+{
+  "id": "2505.22172",
+  "title": "Reverse Preference Optimization for Complex Instruction Following",
+  "abstract": "Instruction following (IF) is a critical capability for large language models\n(LLMs). However, handling complex instructions with multiple constraints\nremains challenging. Previous methods typically select preference pairs based\non the number of constraints they satisfy, introducing noise where chosen\nexamples may fail to follow some constraints and rejected examples may excel in\ncertain respects over the chosen ones. To address the challenge of aligning\nwith multiple preferences, we propose a simple yet effective method called\nReverse Preference Optimization (RPO). It mitigates noise in preference pairs\nby dynamically reversing the constraints within the instruction to ensure the\nchosen response is perfect, alleviating the burden of extensive sampling and\nfiltering to collect perfect responses. Besides, reversal also enlarges the gap\nbetween chosen and rejected responses, thereby clarifying the optimization\ndirection and making it more robust to noise. We evaluate RPO on two multi-turn\nIF benchmarks, Sysbench and Multi-IF, demonstrating average improvements over\nthe DPO baseline of 4.6 and 2.5 points (on Llama-3.1 8B), respectively.\nMoreover, RPO scales effectively across model sizes (8B to 70B parameters),\nwith the 70B RPO model surpassing GPT-4o.",
+  "hf_url": "https://huggingface.co/papers/2505.22172",
+  "arxiv_url": "https://arxiv.org/abs/2505.22172",
+  "published_at": "2025-05-28T09:44:27.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Instruction Following",
+    "Reverse Preference Optimization",
+    "preference pairs",
+    "constraints",
+    "multi-turn IF",
+    "Sysbench",
+    "Multi-IF",
+    "DPO",
+    "Llama-3.1",
+    "GPT-4o"
+  ],
+  "authors": [
+    "Xiang Huang",
+    "Ting-En Lin",
+    "Feiteng Fang",
+    "Yuchuan Wu",
+    "Hangyu Li",
+    "Yuzhong Qu",
+    "Fei Huang",
+    "Yongbin Li"
+  ]
+}

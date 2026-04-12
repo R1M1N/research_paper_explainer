@@ -1,0 +1,32 @@
+{
+  "id": "2501.12570",
+  "title": "O1-Pruner: Length-Harmonizing Fine-Tuning for O1-Like Reasoning Pruning",
+  "abstract": "Recently, long-thought reasoning LLMs, such as OpenAI's O1, adopt extended\nreasoning processes similar to how humans ponder over complex problems. This\nreasoning paradigm significantly enhances the model's problem-solving abilities\nand has achieved promising results. However, long-thought reasoning process\nleads to a substantial increase in inference time. A pressing challenge is\nreducing the inference overhead of long-thought LLMs while ensuring accuracy.\nIn this paper, we experimentally demonstrate that long-thought reasoning models\nstruggle to effectively allocate token budgets based on problem difficulty and\nreasoning redundancies. To address this, we propose Length-Harmonizing\nFine-Tuning (O1-Pruner), aiming at minimizing reasoning overhead while\nmaintaining accuracy. This effective fine-tuning method first estimates the\nLLM's baseline performance through pre-sampling and then uses RL-style\nfine-tuning to encourage the model to generate shorter reasoning processes\nunder accuracy constraints. This allows the model to achieve efficient\nreasoning with lower redundancy while maintaining accuracy. Experiments on\nvarious mathematical reasoning benchmarks show that O1-Pruner not only\nsignificantly reduces inference overhead but also achieves higher accuracy,\nproviding a novel and promising solution to this challenge. Our code is coming\nsoon at https://github.com/StarDewXXX/O1-Pruner",
+  "hf_url": "https://huggingface.co/papers/2501.12570",
+  "arxiv_url": "https://arxiv.org/abs/2501.12570",
+  "published_at": "2025-01-22T01:35:11.000Z",
+  "upvotes": 28,
+  "github_url": "https://github.com/stardewxxx/o1-pruner",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "long-thought reasoning",
+    "token budgets",
+    "RL-style fine-tuning",
+    "Length-Harmonizing Fine-Tuning",
+    "O1-Pruner",
+    "reasoning redundancies",
+    "inference overhead"
+  ],
+  "authors": [
+    "Haotian Luo",
+    "Li Shen",
+    "Haiying He",
+    "Yibo Wang",
+    "Shiwei Liu",
+    "Wei Li",
+    "Naiqiang Tan",
+    "Xiaochun Cao",
+    "Dacheng Tao"
+  ]
+}

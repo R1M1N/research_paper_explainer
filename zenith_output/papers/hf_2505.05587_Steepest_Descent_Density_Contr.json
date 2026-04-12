@@ -1,0 +1,38 @@
+{
+  "id": "2505.05587",
+  "title": "Steepest Descent Density Control for Compact 3D Gaussian Splatting",
+  "abstract": "3D Gaussian Splatting (3DGS) has emerged as a powerful technique for\nreal-time, high-resolution novel view synthesis. By representing scenes as a\nmixture of Gaussian primitives, 3DGS leverages GPU rasterization pipelines for\nefficient rendering and reconstruction. To optimize scene coverage and capture\nfine details, 3DGS employs a densification algorithm to generate additional\npoints. However, this process often leads to redundant point clouds, resulting\nin excessive memory usage, slower performance, and substantial storage demands\n- posing significant challenges for deployment on resource-constrained devices.\nTo address this limitation, we propose a theoretical framework that demystifies\nand improves density control in 3DGS. Our analysis reveals that splitting is\ncrucial for escaping saddle points. Through an optimization-theoretic approach,\nwe establish the necessary conditions for densification, determine the minimal\nnumber of offspring Gaussians, identify the optimal parameter update direction,\nand provide an analytical solution for normalizing off-spring opacity. Building\non these insights, we introduce SteepGS, incorporating steepest density\ncontrol, a principled strategy that minimizes loss while maintaining a compact\npoint cloud. SteepGS achieves a ~50% reduction in Gaussian points without\ncompromising rendering quality, significantly enhancing both efficiency and\nscalability.",
+  "hf_url": "https://huggingface.co/papers/2505.05587",
+  "arxiv_url": "https://arxiv.org/abs/2505.05587",
+  "published_at": "2025-05-08T18:41:38.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/facebookresearch/SteepGS",
+  "org": null,
+  "tags": [
+    "Gaussian Splatting",
+    "GPU rasterization",
+    "densification algorithm",
+    "Gaussian primitives",
+    "density control",
+    "splitting",
+    "optimization-theoretic approach",
+    "SteepGS",
+    "steepest density control",
+    "rendering quality",
+    "efficiency",
+    "scalability"
+  ],
+  "authors": [
+    "Peihao Wang",
+    "Yuehao Wang",
+    "Dilin Wang",
+    "Sreyas Mohan",
+    "Zhiwen Fan",
+    "Lemeng Wu",
+    "Ruisi Cai",
+    "Yu-Ying Yeh",
+    "Zhangyang Wang",
+    "Qiang Liu",
+    "Rakesh Ranjan"
+  ]
+}

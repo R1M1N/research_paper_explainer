@@ -1,0 +1,32 @@
+{
+  "id": "2510.00177",
+  "title": "Personalized Reasoning: Just-In-Time Personalization and Why LLMs Fail\n  At It",
+  "abstract": "Current large language model (LLM) development treats task-solving and\npreference alignment as separate challenges, optimizing first for objective\ncorrectness, then for alignment to aggregated human preferences. This paradigm\nfails in human-facing applications where solving a problem correctly is\ninsufficient if the response mismatches the user's needs. This challenge\nintensifies in just-in-time scenarios where no prior user interaction history\nexists due to cold-start conditions or privacy constraints. LLMs need to\nidentify what they don't know about user preferences, strategically elicit\npreference values through questioning, then adapt their reasoning processes and\nresponses accordingly -- a complicated chain of cognitive processes which we\nterm personalized reasoning. We introduce PREFDISCO, an evaluation methodology\nthat transforms static benchmarks into interactive personalization tasks using\npsychologically-grounded personas with sparse preferences. Our framework\ncreates scenarios where identical questions require different reasoning chains\ndepending on user context, as optimal explanation approaches vary by individual\nexpertise and preferences while maintaining factual accuracy. Evaluation of 21\nfrontier models across 10 tasks reveals 29.0% of naive personalization attempts\nproduce worse preference alignment than generic responses, yet generic\nresponses also fail to serve individual user needs effectively. These findings\nsuggest personalized reasoning requires dedicated development rather than\nemerging naturally. PREFDISCO establishes personalized reasoning as a\nmeasurable research frontier and reveals fundamental limitations in current\nLLMs' interactive capabilities, providing a foundation for developing systems\nthat can adapt to individual users in education, healthcare, and technical\ndomains where personalization is critical.",
+  "hf_url": "https://huggingface.co/papers/2510.00177",
+  "arxiv_url": "https://arxiv.org/abs/2510.00177",
+  "published_at": "2025-09-30T18:55:28.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/stellalisy/PrefDisco",
+  "org": "uwnlp",
+  "tags": [
+    "large language model",
+    "personalized reasoning",
+    "PREFDISCO",
+    "psychologically-grounded personas",
+    "sparse preferences",
+    "interactive personalization tasks",
+    "reasoning chains",
+    "user context",
+    "preference alignment",
+    "generic responses"
+  ],
+  "authors": [
+    "Shuyue Stella Li",
+    "Avinandan Bose",
+    "Faeze Brahman",
+    "Simon Shaolei Du",
+    "Pang Wei Koh",
+    "Maryam Fazel",
+    "Yulia Tsvetkov"
+  ]
+}

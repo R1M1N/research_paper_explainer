@@ -1,0 +1,29 @@
+{
+  "id": "2503.16397",
+  "title": "Scale-wise Distillation of Diffusion Models",
+  "abstract": "We present SwD, a scale-wise distillation framework for diffusion models\n(DMs), which effectively employs next-scale prediction ideas for\ndiffusion-based few-step generators. In more detail, SwD is inspired by the\nrecent insights relating diffusion processes to the implicit spectral\nautoregression. We suppose that DMs can initiate generation at lower data\nresolutions and gradually upscale the samples at each denoising step without\nloss in performance while significantly reducing computational costs. SwD\nnaturally integrates this idea into existing diffusion distillation methods\nbased on distribution matching. Also, we enrich the family of distribution\nmatching approaches by introducing a novel patch loss enforcing finer-grained\nsimilarity to the target distribution. When applied to state-of-the-art\ntext-to-image diffusion models, SwD approaches the inference times of two full\nresolution steps and significantly outperforms the counterparts under the same\ncomputation budget, as evidenced by automated metrics and human preference\nstudies.",
+  "hf_url": "https://huggingface.co/papers/2503.16397",
+  "arxiv_url": "https://arxiv.org/abs/2503.16397",
+  "published_at": "2025-03-20T17:54:02.000Z",
+  "upvotes": 41,
+  "github_url": "https://github.com/yandex-research/swd",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "scale-wise distillation",
+    "next-scale prediction",
+    "implicit spectral autoregression",
+    "denoising",
+    "computational costs",
+    "distribution matching",
+    "patch loss",
+    "inference times",
+    "text-to-image diffusion models"
+  ],
+  "authors": [
+    "Nikita Starodubcev",
+    "Denis Kuznedelev",
+    "Artem Babenko",
+    "Dmitry Baranchuk"
+  ]
+}

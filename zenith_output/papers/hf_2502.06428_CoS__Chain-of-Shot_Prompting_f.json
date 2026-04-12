@@ -1,0 +1,36 @@
+{
+  "id": "2502.06428",
+  "title": "CoS: Chain-of-Shot Prompting for Long Video Understanding",
+  "abstract": "Multi-modal Large Language Models (MLLMs) struggle with long videos due to\nthe need for excessive visual tokens. These tokens exceed massively the context\nlength of MLLMs, resulting in filled by redundant task-irrelevant shots. How to\nselect shots is an unsolved critical problem: sparse sampling risks missing key\ndetails, while exhaustive sampling overwhelms the model with irrelevant\ncontent, leading to video misunderstanding. To solve this problem, we propose\nChain-of-Shot prompting (CoS). The key idea is to frame shot selection as\ntest-time visual prompt optimisation, choosing shots adaptive to video\nunderstanding semantic task by optimising shots-task alignment. CoS has two key\nparts: (1) a binary video summary mechanism that performs pseudo temporal\ngrounding, discovering a binary coding to identify task-relevant shots, and (2)\na video co-reasoning module that deploys the binary coding to pair (learning to\nalign) task-relevant positive shots with irrelevant negative shots. It embeds\nthe optimised shot selections into the original video, facilitating a focus on\nrelevant context to optimize long video understanding. Experiments across three\nbaselines and five datasets demonstrate the effectiveness and adaptability of\nCoS. Code given in https://lwpyh.github.io/CoS.",
+  "hf_url": "https://huggingface.co/papers/2502.06428",
+  "arxiv_url": "https://arxiv.org/abs/2502.06428",
+  "published_at": "2025-02-10T13:03:05.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/lwpyh/CoS_codes",
+  "org": null,
+  "tags": [
+    "multi-modal large language models",
+    "MLLMs",
+    "long videos",
+    "visual tokens",
+    "context length",
+    "sparse sampling",
+    "exhaustive sampling",
+    "shot selection",
+    "test-time visual prompt optimisation",
+    "shots-task alignment",
+    "binary video summary",
+    "pseudo temporal grounding",
+    "video co-reasoning module",
+    "task-relevant shots",
+    "irrelevant shots",
+    "long video understanding"
+  ],
+  "authors": [
+    "Jian Hu",
+    "Zixu Cheng",
+    "Chenyang Si",
+    "Wei Li",
+    "Shaogang Gong"
+  ]
+}

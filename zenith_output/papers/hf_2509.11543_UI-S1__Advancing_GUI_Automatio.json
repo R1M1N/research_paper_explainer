@@ -1,0 +1,41 @@
+{
+  "id": "2509.11543",
+  "title": "UI-S1: Advancing GUI Automation via Semi-online Reinforcement Learning",
+  "abstract": "Graphical User Interface (GUI) agents have demonstrated remarkable progress\nin automating complex user interface interactions through reinforcement\nlearning. However, current approaches face a fundamental dilemma: offline RL\nenables stable training on pre-collected trajectories, but struggles with\nmulti-step task execution for lack of trajectory-level reward signals; online\nRL captures these signals through environment interaction, but suffers from\nsparse rewards and prohibitive deployment costs. To address it, we present\nSemi-online Reinforcement Learning, a novel paradigm that simulates online RL\non offline trajectories. During each rollout process, we preserve the original\nmodel output within the multi-turn dialogue, where a Patch Module adaptively\nrecovers the divergence between rollout and expert trajectories. To capture\nlong-term training signals, Semi-online RL introduces discounted future returns\ninto the reward computation and optimizes the policy with weighted step-level\nand episode-level advantages. We further introduce Semi-Online Performance\n(SOP), a metric that aligns better with true online performance, serving as a\npractical and effective proxy for real-world evaluation. Experiments show that\nours Semi-online RL achieves SOTA performance among 7B models across four\ndynamic benchmarks, with significant gains over the base model (e.g., +12.0% on\nAndroidWorld, +23.8% on AITW), demonstrating significant progress in bridging\nthe gap between offline training efficiency and online multi-turn reasoning.\nThe code is available at https://github.com/X-PLUG/MobileAgent/tree/main/UI-S1.",
+  "hf_url": "https://huggingface.co/papers/2509.11543",
+  "arxiv_url": "https://arxiv.org/abs/2509.11543",
+  "published_at": "2025-09-15T03:24:08.000Z",
+  "upvotes": 49,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "offline RL",
+    "online RL",
+    "multi-step task execution",
+    "trajectory-level reward signals",
+    "sparse rewards",
+    "deployment costs",
+    "Patch Module",
+    "discounted future returns",
+    "step-level advantages",
+    "episode-level advantages",
+    "Semi-Online Performance (SOP)",
+    "dynamic benchmarks",
+    "AndroidWorld",
+    "AITW"
+  ],
+  "authors": [
+    "Zhengxi Lu",
+    "Jiabo Ye",
+    "Fei Tang",
+    "Yongliang Shen",
+    "Haiyang Xu",
+    "Ziwei Zheng",
+    "Weiming Lu",
+    "Ming Yan",
+    "Fei Huang",
+    "Jun Xiao",
+    "Yueting Zhuang"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2508.03164",
+  "title": "ChartCap: Mitigating Hallucination of Dense Chart Captioning",
+  "abstract": "Generating accurate, informative, and hallucination-free captions for charts\nremains challenging for vision language models, primarily due to the lack of\nlarge-scale, high-quality datasets of real-world charts. However, existing\nreal-world chart datasets suffer from the inclusion of extraneous information\nthat cannot be inferred from the chart and failure to sufficiently capture\nstructural elements and key insights. Therefore, we introduce ChartCap, a\nlarge-scale dataset of 565K real-world chart images paired with type-specific,\ndense captions that exclude extraneous information and highlight both\nstructural elements and key insights in detail. To build ChartCap, we design a\nfour-stage pipeline that generates captions using only the discernible data\nfrom the chart and employ a cycle consistency-based human verification, which\naccelerates quality control without sacrificing accuracy. Additionally, we\npropose a novel metric, the Visual Consistency Score, which evaluates caption\nquality by measuring the similarity between the chart regenerated from a\ncaption and the original chart, independent of reference captions. Extensive\nexperiments confirms that models fine-tuned on ChartCap consistently generate\nmore accurate and informative captions with reduced hallucinations, surpassing\nboth open-source and proprietary models and even human-annotated captions.",
+  "hf_url": "https://huggingface.co/papers/2508.03164",
+  "arxiv_url": "https://arxiv.org/abs/2508.03164",
+  "published_at": "2025-08-05T07:09:07.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/junyoung-00/ChartCap",
+  "org": null,
+  "tags": [
+    "vision language models",
+    "large-scale dataset",
+    "real-world charts",
+    "dense captions",
+    "extraneous information",
+    "structural elements",
+    "key insights",
+    "four-stage pipeline",
+    "cycle consistency-based human verification",
+    "Visual Consistency Score",
+    "caption quality",
+    "hallucinations"
+  ],
+  "authors": [
+    "Junyoung Lim",
+    "Jaewoo Ahn",
+    "Gunhee Kim"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2507.23284",
+  "title": "Bidirectional Likelihood Estimation with Multi-Modal Large Language\n  Models for Text-Video Retrieval",
+  "abstract": "Text-Video Retrieval aims to find the most relevant text (or video) candidate\ngiven a video (or text) query from large-scale online databases. Recent work\nleverages multi-modal large language models (MLLMs) to improve retrieval,\nespecially for long or complex query-candidate pairs. However, we observe that\nthe naive application of MLLMs, i.e., retrieval based on candidate likelihood,\nintroduces candidate prior bias, favoring candidates with inherently higher\npriors over those more relevant to the query. To this end, we propose a novel\nretrieval framework, Bidirectional Likelihood Estimation with MLLM (BLiM),\nwhich leverages both query and candidate likelihoods by training the model to\ngenerate text from a given video as well as video features from a given text.\nFurthermore, we introduce Candidate Prior Normalization (CPN), a simple yet\neffective training-free score calibration module designed to mitigate candidate\nprior bias in candidate likelihood. On four Text-Video Retrieval benchmarks,\nour BLiM equipped with CPN outperforms previous state-of-the-art models by 6.4\nR@1 on average, effectively alleviating candidate prior bias and emphasizing\nquery-candidate relevance. Our in-depth analysis across various multi-modal\ntasks beyond retrieval highlights the broad applicability of CPN which enhances\nvisual understanding by reducing reliance on textual priors. Code is available\nat https://github.com/mlvlab/BLiM.",
+  "hf_url": "https://huggingface.co/papers/2507.23284",
+  "arxiv_url": "https://arxiv.org/abs/2507.23284",
+  "published_at": "2025-07-31T06:57:28.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/mlvlab/BLiM",
+  "org": null,
+  "tags": [
+    "multi-modal large language models",
+    "MLLMs",
+    "bidirectional likelihood estimation",
+    "BLiM",
+    "candidate prior bias",
+    "candidate likelihood",
+    "Candidate Prior Normalization",
+    "CPN",
+    "text-video retrieval",
+    "R@1",
+    "visual understanding"
+  ],
+  "authors": [
+    "Dohwan Ko",
+    "Ji Soo Lee",
+    "Minhyuk Choi",
+    "Zihang Meng",
+    "Hyunwoo J. Kim"
+  ]
+}

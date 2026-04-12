@@ -1,0 +1,28 @@
+{
+  "id": "2502.06060",
+  "title": "Training Language Models for Social Deduction with Multi-Agent\n  Reinforcement Learning",
+  "abstract": "Communicating in natural language is a powerful tool in multi-agent settings,\nas it enables independent agents to share information in partially observable\nsettings and allows zero-shot coordination with humans. However, most prior\nworks are limited as they either rely on training with large amounts of human\ndemonstrations or lack the ability to generate natural and useful communication\nstrategies. In this work, we train language models to have productive\ndiscussions about their environment in natural language without any human\ndemonstrations. We decompose the communication problem into listening and\nspeaking. Our key idea is to leverage the agent's goal to predict useful\ninformation about the world as a dense reward signal that guides communication.\nSpecifically, we improve a model's listening skills by training them to predict\ninformation about the environment based on discussions, and we simultaneously\nimprove a model's speaking skills with multi-agent reinforcement learning by\nrewarding messages based on their influence on other agents. To investigate the\nrole and necessity of communication in complex social settings, we study an\nembodied social deduction game based on Among Us, where the key question to\nanswer is the identity of an adversarial imposter. We analyze emergent\nbehaviors due to our technique, such as accusing suspects and providing\nevidence, and find that it enables strong discussions, doubling the win rates\ncompared to standard RL. We release our code and models at\nhttps://socialdeductionllm.github.io/",
+  "hf_url": "https://huggingface.co/papers/2502.06060",
+  "arxiv_url": "https://arxiv.org/abs/2502.06060",
+  "published_at": "2025-02-09T22:44:45.000Z",
+  "upvotes": 38,
+  "github_url": "https://github.com/SocialDeductionLLM/SocialDeductionLLM",
+  "org": null,
+  "tags": [
+    "language models",
+    "multi-agent reinforcement learning",
+    "communication strategies",
+    "dense reward signal",
+    "embodiment",
+    "social deduction",
+    "adversarial imposter",
+    "emergent behaviors",
+    "zero-shot coordination"
+  ],
+  "authors": [
+    "Bidipta Sarkar",
+    "Warren Xia",
+    "C. Karen Liu",
+    "Dorsa Sadigh"
+  ]
+}

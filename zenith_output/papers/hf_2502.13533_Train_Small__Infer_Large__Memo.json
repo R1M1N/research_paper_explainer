@@ -1,0 +1,37 @@
+{
+  "id": "2502.13533",
+  "title": "Train Small, Infer Large: Memory-Efficient LoRA Training for Large\n  Language Models",
+  "abstract": "Large Language Models (LLMs) have significantly advanced natural language\nprocessing with exceptional task generalization capabilities. Low-Rank Adaption\n(LoRA) offers a cost-effective fine-tuning solution, freezing the original\nmodel parameters and training only lightweight, low-rank adapter matrices.\nHowever, the memory footprint of LoRA is largely dominated by the original\nmodel parameters. To mitigate this, we propose LoRAM, a memory-efficient LoRA\ntraining scheme founded on the intuition that many neurons in\nover-parameterized LLMs have low training utility but are essential for\ninference. LoRAM presents a unique twist: it trains on a pruned (small) model\nto obtain pruned low-rank matrices, which are then recovered and utilized with\nthe original (large) model for inference. Additionally, minimal-cost continual\npre-training, performed by the model publishers in advance, aligns the\nknowledge discrepancy between pruned and original models. Our extensive\nexperiments demonstrate the efficacy of LoRAM across various pruning strategies\nand downstream tasks. For a model with 70 billion parameters, LoRAM enables\ntraining on a GPU with only 20G HBM, replacing an A100-80G GPU for LoRA\ntraining and 15 GPUs for full fine-tuning. Specifically, QLoRAM implemented by\nstructured pruning combined with 4-bit quantization, for LLaMA-3.1-70B\n(LLaMA-2-70B), reduces the parameter storage cost that dominates the memory\nusage in low-rank matrix training by 15.81times (16.95times), while\nachieving dominant performance gains over both the original LLaMA-3.1-70B\n(LLaMA-2-70B) and LoRA-trained LLaMA-3.1-8B (LLaMA-2-13B).",
+  "hf_url": "https://huggingface.co/papers/2502.13533",
+  "arxiv_url": "https://arxiv.org/abs/2502.13533",
+  "published_at": "2025-02-19T08:39:15.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/junzhang-zj/LoRAM",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "Low-Rank Adaption",
+    "LoRA",
+    "LoRAM",
+    "memory footprint",
+    "over-parameterized models",
+    "prune",
+    "pruned low-rank matrices",
+    "minimal-cost continual pre-training",
+    "pruning strategies",
+    "structured pruning",
+    "quantization",
+    "parameter storage cost"
+  ],
+  "authors": [
+    "Jun Zhang",
+    "Jue Wang",
+    "Huan Li",
+    "Lidan Shou",
+    "Ke Chen",
+    "Yang You",
+    "Guiming Xie",
+    "Xuejian Gong",
+    "Kunlong Zhou"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2502.09969",
+  "title": "Data Valuation using Neural Networks for Efficient Instruction\n  Fine-Tuning",
+  "abstract": "Influence functions provide crucial insights into model training, but\nexisting methods suffer from large computational costs and limited\ngeneralization. Particularly, recent works have proposed various metrics and\nalgorithms to calculate the influence of data using language models, which do\nnot scale well with large models and datasets. This is because of the expensive\nforward and backward passes required for computation, substantial memory\nrequirements to store large models, and poor generalization of influence\nestimates to new data. In this paper, we explore the use of small neural\nnetworks -- which we refer to as the InfluenceNetwork -- to estimate influence\nvalues, achieving up to 99% cost reduction. Our evaluation demonstrates that\ninfluence values can be estimated with models just 0.0027% the size of full\nlanguage models (we use 7B and 8B versions). We apply our algorithm of\nestimating influence values (called NN-CIFT: Neural Networks for effiCient\nInstruction Fine-Tuning) to the downstream task of subset selection for general\ninstruction fine-tuning. In our study, we include four state-of-the-art\ninfluence functions and show no compromise in performance, despite large\nspeedups, between NN-CIFT and the original influence functions. We provide an\nin-depth hyperparameter analyses of NN-CIFT. The code for our method can be\nfound here: https://github.com/agarwalishika/NN-CIFT.",
+  "hf_url": "https://huggingface.co/papers/2502.09969",
+  "arxiv_url": "https://arxiv.org/abs/2502.09969",
+  "published_at": "2025-02-14T07:55:47.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/agarwalishika/NN-CIFT",
+  "org": null,
+  "tags": [
+    "Influence functions",
+    "InfluenceNetwork",
+    "NN-CIFT",
+    "instruction fine-tuning",
+    "subset selection",
+    "state-of-the-art influence functions",
+    "hyperparameter analyses"
+  ],
+  "authors": [
+    "Ishika Agarwal",
+    "Dilek Hakkani-T\u00fcr"
+  ]
+}

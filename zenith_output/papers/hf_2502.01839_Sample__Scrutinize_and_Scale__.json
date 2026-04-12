@@ -1,0 +1,23 @@
+{
+  "id": "2502.01839",
+  "title": "Sample, Scrutinize and Scale: Effective Inference-Time Search by Scaling\n  Verification",
+  "abstract": "Sampling-based search, a simple paradigm for utilizing test-time compute,\ninvolves generating multiple candidate responses and selecting the best one --\ntypically by verifying each response for correctness. In this paper, we study\nthe scaling trends governing sampling-based search. Among our findings is that\nsimply scaling up a minimalist implementation that uses only random sampling\nand direct self-verification results in sustained performance improvements\nthat, for example, elevate the Gemini v1.5 Pro model's reasoning capabilities\npast that of o1-Preview on popular benchmarks. We partially attribute the\nscalability of sampling-based search to a phenomenon of implicit scaling, where\nsampling a larger pool of responses in turn improves verification accuracy. We\nfurther identify two useful principles for improving self-verification\ncapabilities with test-time compute: (1) comparing across responses provides\nhelpful signals about the locations of errors and hallucinations, and (2)\ndifferent model output styles are useful for different contexts -- chains of\nthought are useful for reasoning but harder to verify. We also find that,\nthough accurate verification can be elicited, frontier models demonstrate\nremarkably weak out-of-box verification capabilities and introduce a benchmark\nto measure progress on these deficiencies.",
+  "hf_url": "https://huggingface.co/papers/2502.01839",
+  "arxiv_url": "https://arxiv.org/abs/2502.01839",
+  "published_at": "2025-02-03T21:31:07.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "sampling-based search",
+    "random sampling",
+    "self-verification",
+    "implicit scaling",
+    "chains of thought"
+  ],
+  "authors": [
+    "Eric Zhao",
+    "Pranjal Awasthi",
+    "Sreenivas Gollapudi"
+  ]
+}

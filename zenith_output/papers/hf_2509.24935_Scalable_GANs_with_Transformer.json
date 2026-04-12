@@ -1,0 +1,29 @@
+{
+  "id": "2509.24935",
+  "title": "Scalable GANs with Transformers",
+  "abstract": "Scalability has driven recent advances in generative modeling, yet its\nprinciples remain underexplored for adversarial learning. We investigate the\nscalability of Generative Adversarial Networks (GANs) through two design\nchoices that have proven to be effective in other types of generative models:\ntraining in a compact Variational Autoencoder latent space and adopting purely\ntransformer-based generators and discriminators. Training in latent space\nenables efficient computation while preserving perceptual fidelity, and this\nefficiency pairs naturally with plain transformers, whose performance scales\nwith computational budget. Building on these choices, we analyze failure modes\nthat emerge when naively scaling GANs. Specifically, we find issues as\nunderutilization of early layers in the generator and optimization instability\nas the network scales. Accordingly, we provide simple and scale-friendly\nsolutions as lightweight intermediate supervision and width-aware learning-rate\nadjustment. Our experiments show that GAT, a purely transformer-based and\nlatent-space GANs, can be easily trained reliably across a wide range of\ncapacities (S through XL). Moreover, GAT-XL/2 achieves state-of-the-art\nsingle-step, class-conditional generation performance (FID of 2.96) on\nImageNet-256 in just 40 epochs, 6x fewer epochs than strong baselines.",
+  "hf_url": "https://huggingface.co/papers/2509.24935",
+  "arxiv_url": "https://arxiv.org/abs/2509.24935",
+  "published_at": "2025-09-29T15:36:15.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Generative Adversarial Networks",
+    "GANs",
+    "Variational Autoencoder",
+    "latent space",
+    "transformers",
+    "perceptual fidelity",
+    "intermediate supervision",
+    "width-aware learning-rate adjustment",
+    "GAT",
+    "FID",
+    "ImageNet-256"
+  ],
+  "authors": [
+    "Sangeek Hyun",
+    "MinKyu Lee",
+    "Jae-Pil Heo"
+  ]
+}

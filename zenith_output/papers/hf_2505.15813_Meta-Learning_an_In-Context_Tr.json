@@ -1,0 +1,38 @@
+{
+  "id": "2505.15813",
+  "title": "Meta-Learning an In-Context Transformer Model of Human Higher Visual\n  Cortex",
+  "abstract": "Understanding functional representations within higher visual cortex is a\nfundamental question in computational neuroscience. While artificial neural\nnetworks pretrained on large-scale datasets exhibit striking representational\nalignment with human neural responses, learning image-computable models of\nvisual cortex relies on individual-level, large-scale fMRI datasets. The\nnecessity for expensive, time-intensive, and often impractical data acquisition\nlimits the generalizability of encoders to new subjects and stimuli. BraInCoRL\nuses in-context learning to predict voxelwise neural responses from few-shot\nexamples without any additional finetuning for novel subjects and stimuli. We\nleverage a transformer architecture that can flexibly condition on a variable\nnumber of in-context image stimuli, learning an inductive bias over multiple\nsubjects. During training, we explicitly optimize the model for in-context\nlearning. By jointly conditioning on image features and voxel activations, our\nmodel learns to directly generate better performing voxelwise models of higher\nvisual cortex. We demonstrate that BraInCoRL consistently outperforms existing\nvoxelwise encoder designs in a low-data regime when evaluated on entirely novel\nimages, while also exhibiting strong test-time scaling behavior. The model also\ngeneralizes to an entirely new visual fMRI dataset, which uses different\nsubjects and fMRI data acquisition parameters. Further, BraInCoRL facilitates\nbetter interpretability of neural signals in higher visual cortex by attending\nto semantically relevant stimuli. Finally, we show that our framework enables\ninterpretable mappings from natural language queries to voxel selectivity.",
+  "hf_url": "https://huggingface.co/papers/2505.15813",
+  "arxiv_url": "https://arxiv.org/abs/2505.15813",
+  "published_at": "2025-05-21T17:59:41.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "functional representations",
+    "higher visual cortex",
+    "artificial neural networks",
+    "fMRI datasets",
+    "in-context learning",
+    "transformer architecture",
+    "inductive bias",
+    "voxelwise neural responses",
+    "image features",
+    "voxel activations",
+    "test-time scaling",
+    "interpretability",
+    "natural language queries",
+    "voxel selectivity"
+  ],
+  "authors": [
+    "Muquan Yu",
+    "Mu Nan",
+    "Hossein Adeli",
+    "Jacob S. Prince",
+    "John A. Pyles",
+    "Leila Wehbe",
+    "Margaret M. Henderson",
+    "Michael J. Tarr",
+    "Andrew F. Luo"
+  ]
+}

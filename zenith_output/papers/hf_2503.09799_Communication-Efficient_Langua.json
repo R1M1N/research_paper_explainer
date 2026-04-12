@@ -1,0 +1,34 @@
+{
+  "id": "2503.09799",
+  "title": "Communication-Efficient Language Model Training Scales Reliably and\n  Robustly: Scaling Laws for DiLoCo",
+  "abstract": "As we scale to more massive machine learning models, the frequent\nsynchronization demands inherent in data-parallel approaches create significant\nslowdowns, posing a critical challenge to further scaling. Recent work develops\nan approach (DiLoCo) that relaxes synchronization demands without compromising\nmodel quality. However, these works do not carefully analyze how DiLoCo's\nbehavior changes with model size. In this work, we study the scaling law\nbehavior of DiLoCo when training LLMs under a fixed compute budget. We focus on\nhow algorithmic factors, including number of model replicas, hyperparameters,\nand token budget affect training in ways that can be accurately predicted via\nscaling laws. We find that DiLoCo scales both predictably and robustly with\nmodel size. When well-tuned, DiLoCo scales better than data-parallel training\nwith model size, and can outperform data-parallel training even at small model\nsizes. Our results showcase a more general set of benefits of DiLoCo than\npreviously documented, including increased optimal batch sizes, improved\ndownstream generalization with scale, and improved evaluation loss for a fixed\ntoken budget.",
+  "hf_url": "https://huggingface.co/papers/2503.09799",
+  "arxiv_url": "https://arxiv.org/abs/2503.09799",
+  "published_at": "2025-03-12T20:04:38.000Z",
+  "upvotes": 15,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "data-parallel approaches",
+    "synchronization demands",
+    "DiLoCo",
+    "scaling law",
+    "LLMs",
+    "model replicas",
+    "hyperparameters",
+    "token budget",
+    "optimal batch sizes",
+    "downstream generalization",
+    "evaluation loss"
+  ],
+  "authors": [
+    "Zachary Charles",
+    "Gabriel Teston",
+    "Lucio Dery",
+    "Keith Rush",
+    "Nova Fallen",
+    "Zachary Garrett",
+    "Arthur Szlam",
+    "Arthur Douillard"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2512.24146",
+  "title": "Taming Preference Mode Collapse via Directional Decoupling Alignment in Diffusion Reinforcement Learning",
+  "abstract": "Recent studies have demonstrated significant progress in aligning text-to-image diffusion models with human preference via Reinforcement Learning from Human Feedback. However, while existing methods achieve high scores on automated reward metrics, they often lead to Preference Mode Collapse (PMC)-a specific form of reward hacking where models converge on narrow, high-scoring outputs (e.g., images with monolithic styles or pervasive overexposure), severely degrading generative diversity. In this work, we introduce and quantify this phenomenon, proposing DivGenBench, a novel benchmark designed to measure the extent of PMC. We posit that this collapse is driven by over-optimization along the reward model's inherent biases. Building on this analysis, we propose Directional Decoupling Alignment (D^2-Align), a novel framework that mitigates PMC by directionally correcting the reward signal. Specifically, our method first learns a directional correction within the reward model's embedding space while keeping the model frozen. This correction is then applied to the reward signal during the optimization process, preventing the model from collapsing into specific modes and thereby maintaining diversity. Our comprehensive evaluation, combining qualitative analysis with quantitative metrics for both quality and diversity, reveals that D^2-Align achieves superior alignment with human preference.",
+  "hf_url": "https://huggingface.co/papers/2512.24146",
+  "arxiv_url": "https://arxiv.org/abs/2512.24146",
+  "published_at": "2025-12-30T11:17:52.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": "GD-ML",
+  "tags": [
+    "text-to-image diffusion models",
+    "Reinforcement Learning from Human Feedback",
+    "Preference Mode Collapse",
+    "reward hacking",
+    "DivGenBench",
+    "Directional Decoupling Alignment",
+    "D$^2$-Align",
+    "reward model",
+    "embedding space",
+    "reward signal",
+    "optimization process"
+  ],
+  "authors": [
+    "Chubin Chen",
+    "Sujie Hu",
+    "Jiashu Zhu",
+    "Meiqi Wu",
+    "Jintao Chen",
+    "Yanxun Li",
+    "Nisha Huang",
+    "Chengyu Fang",
+    "Jiahong Wu",
+    "Xiangxiang Chu",
+    "Xiu Li"
+  ]
+}

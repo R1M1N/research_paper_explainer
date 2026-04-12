@@ -20,17 +20,18 @@ logger = logging.getLogger(__name__)
 class BaseAgent:
     """Base class for all AI agents"""
     
-    def __init__(self, model_name: str = "microsoft/DialoGPT-medium"):
+    def __init__(self, model_name: str = "microsoft/DialoGPT-medium", use_cpu: bool = True):
         self.model_name = model_name
         self.tokenizer = None
         self.model = None
-        self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        # Force CPU to avoid GPU OOM errors with multiple model instances
+        self.device = torch.device("cpu") if use_cpu else torch.device("cuda" if torch.cuda.is_available() else "cpu")
         self.load_model()
     
     def load_model(self):
         """Load the AI model for text generation"""
         try:
-            logger.info(f"Loading model: {self.model_name}")
+            logger.info(f"Loading model: {self.model_name} on {self.device}")
             
             # For this implementation, we'll use smaller models that are more feasible
             # In production, you might want to use models like:
@@ -39,7 +40,12 @@ class BaseAgent:
             # - "microsoft/DialoGPT-medium"
             
             self.tokenizer = AutoTokenizer.from_pretrained(self.model_name)
-            self.model = AutoModelForCausalLM.from_pretrained(self.model_name)
+            # Use low_cpu_mem_usage for memory efficiency
+            self.model = AutoModelForCausalLM.from_pretrained(
+                self.model_name,
+                low_cpu_mem_usage=True,
+                torch_dtype=torch.float32  # Use float32 for CPU
+            )
             
             if self.tokenizer.pad_token is None:
                 self.tokenizer.pad_token = self.tokenizer.eos_token

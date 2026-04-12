@@ -1,0 +1,33 @@
+{
+  "id": "2505.19187",
+  "title": "LIMOPro: Reasoning Refinement for Efficient and Effective Test-time\n  Scaling",
+  "abstract": "Large language models (LLMs) have demonstrated remarkable reasoning\ncapabilities through test-time scaling approaches, particularly when fine-tuned\nwith chain-of-thought (CoT) data distilled from more powerful large reasoning\nmodels (LRMs). However, these reasoning chains often contain verbose elements\nthat mirror human problem-solving, categorized as progressive reasoning (the\nessential solution development path) and functional elements (verification\nprocesses, alternative solution approaches, and error corrections). While\nprogressive reasoning is crucial, the functional elements significantly\nincrease computational demands during test-time inference. We introduce PIR\n(Perplexity-based Importance Refinement), a principled framework that\nquantitatively evaluates the importance of each reasoning step based on its\nimpact on answer prediction confidence. PIR systematically identifies and\nselectively prunes only low-importance functional steps while preserving\nprogressive reasoning components, creating optimized training data that\nmaintains the integrity of the core solution path while reducing verbosity.\nModels fine-tuned on PIR-optimized data exhibit superior test-time scaling\nproperties, generating more concise reasoning chains while achieving improved\naccuracy (+0.9\\% to +6.6\\%) with significantly reduced token usage (-3\\% to\n-41\\%) across challenging reasoning benchmarks (AIME, AMC, and GPQA Diamond).\nOur approach demonstrates strong generalizability across different model sizes,\ndata sources, and token budgets, offering a practical solution for deploying\nreasoning-capable LLMs in scenarios where efficient test-time scaling, response\ntime, and computational efficiency are valuable constraints.",
+  "hf_url": "https://huggingface.co/papers/2505.19187",
+  "arxiv_url": "https://arxiv.org/abs/2505.19187",
+  "published_at": "2025-05-25T15:17:57.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/GAIR-NLP/LIMOPro",
+  "org": null,
+  "tags": [
+    "large language models",
+    "chain-of-thought",
+    "large reasoning models",
+    "progressive reasoning",
+    "functional elements",
+    "perplexity-based importance refinement",
+    "token usage",
+    "reasoning benchmarks",
+    "AIME",
+    "AMC",
+    "GPQA Diamond"
+  ],
+  "authors": [
+    "Yang Xiao",
+    "Jiashuo Wang",
+    "Ruifeng Yuan",
+    "Chunpu Xu",
+    "Kaishuai Xu",
+    "Wenjie Li",
+    "Pengfei Liu"
+  ]
+}

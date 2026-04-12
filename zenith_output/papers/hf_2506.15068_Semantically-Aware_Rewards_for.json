@@ -1,0 +1,31 @@
+{
+  "id": "2506.15068",
+  "title": "Semantically-Aware Rewards for Open-Ended R1 Training in Free-Form\n  Generation",
+  "abstract": "Evaluating open-ended long-form generation is challenging because it is hard\nto define what clearly separates good from bad outputs. Existing methods often\nmiss key aspects like coherence, style, or relevance, or are biased by\npretraining data, making open-ended long-form evaluation an underexplored\nproblem. To address this gap, we propose PrefBERT, a scoring model for\nevaluating open-ended long-form generation in GRPO and guiding its training\nwith distinct rewards for good and bad outputs. Trained on two response\nevaluation datasets with diverse long-form styles and Likert-rated quality,\nPrefBERT effectively supports GRPO by offering better semantic reward feedback\nthan traditional metrics ROUGE-L and BERTScore do. Through comprehensive\nevaluations, including LLM-as-a-judge, human ratings, and qualitative analysis,\nwe show that PrefBERT, trained on multi-sentence and paragraph-length\nresponses, remains reliable across varied long passages and aligns well with\nthe verifiable rewards GRPO needs. Human evaluations confirm that using\nPrefBERT as the reward signal to train policy models yields responses better\naligned with human preferences than those trained with traditional metrics. Our\ncode is available at https://github.com/zli12321/long_form_rl.",
+  "hf_url": "https://huggingface.co/papers/2506.15068",
+  "arxiv_url": "https://arxiv.org/abs/2506.15068",
+  "published_at": "2025-06-18T02:16:53.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/zli12321/long_form_rl",
+  "org": null,
+  "tags": [
+    "PrefBERT",
+    "GRPO",
+    "multi-sentence responses",
+    "paragraph-length responses",
+    "Likert-rated quality",
+    "LLM-as-a-judge",
+    "human ratings",
+    "qualitative analysis",
+    "verifiable rewards"
+  ],
+  "authors": [
+    "Zongxia Li",
+    "Yapei Chang",
+    "Yuhang Zhou",
+    "Xiyang Wu",
+    "Zichao Liang",
+    "Yoo Yeon Sung",
+    "Jordan Lee Boyd-Graber"
+  ]
+}

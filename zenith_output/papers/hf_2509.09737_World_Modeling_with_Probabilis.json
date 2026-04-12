@@ -1,0 +1,41 @@
+{
+  "id": "2509.09737",
+  "title": "World Modeling with Probabilistic Structure Integration",
+  "abstract": "We present Probabilistic Structure Integration (PSI), a system for learning\nrichly controllable and flexibly promptable world models from data. PSI\nconsists of a three-step cycle. The first step, Probabilistic prediction,\ninvolves building a probabilistic graphical model Psi of the data, in the form\nof a random-access autoregressive sequence model. Psi supports a complete set\nof learned conditional distributions describing the dependence of any variables\nin the data on any other set of variables. In step 2, Structure extraction, we\nshow how to extract underlying low-dimensional properties in the data,\ncorresponding to a diverse set of meaningful \"intermediate structures\", in a\nzero-shot fashion via causal inference on Psi. Step 3, Integration, completes\nthe cycle by converting these structures into new token types that are then\ncontinually mixed back into the training diet as conditioning signals and\nprediction targets. Each such cycle augments the capabilities of Psi, both\nallowing it to model the underlying data better, and creating new control\nhandles -- akin to an LLM-like universal prompting language. We train an\ninstance of Psi on 1.4 trillion tokens of internet video data; we use it to\nperform a variety of useful video prediction and understanding inferences; we\nextract state-of-the-art optical flow, self-supervised depth and object\nsegmentation; and we use these structures to support a full cycle of predictive\nimprovements.",
+  "hf_url": "https://huggingface.co/papers/2509.09737",
+  "arxiv_url": "https://arxiv.org/abs/2509.09737",
+  "published_at": "2025-09-10T18:01:04.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "probabilistic graphical model",
+    "random-access autoregressive sequence model",
+    "conditional distributions",
+    "causal inference",
+    "intermediate structures",
+    "token types",
+    "predictive improvements",
+    "optical flow",
+    "self-supervised depth",
+    "object segmentation"
+  ],
+  "authors": [
+    "Klemen Kotar",
+    "Wanhee Lee",
+    "Rahul Venkatesh",
+    "Honglin Chen",
+    "Daniel Bear",
+    "Jared Watrous",
+    "Simon Kim",
+    "Khai Loong Aw",
+    "Lilian Naing Chen",
+    "Stefan Stojanov",
+    "Kevin Feigelis",
+    "Imran Thobani",
+    "Alex Durango",
+    "Khaled Jedoui",
+    "Atlas Kazemian",
+    "Dan Yamins"
+  ]
+}

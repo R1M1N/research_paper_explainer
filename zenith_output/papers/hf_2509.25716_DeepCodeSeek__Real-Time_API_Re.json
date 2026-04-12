@@ -1,0 +1,31 @@
+{
+  "id": "2509.25716",
+  "title": "DeepCodeSeek: Real-Time API Retrieval for Context-Aware Code Generation",
+  "abstract": "Current search techniques are limited to standard RAG query-document\napplications. In this paper, we propose a novel technique to expand the code\nand index for predicting the required APIs, directly enabling high-quality,\nend-to-end code generation for auto-completion and agentic AI applications. We\naddress the problem of API leaks in current code-to-code benchmark datasets by\nintroducing a new dataset built from real-world ServiceNow Script Includes that\ncapture the challenge of unclear API usage intent in the code. Our evaluation\nmetrics show that this method achieves 87.86% top-40 retrieval accuracy,\nallowing the critical context with APIs needed for successful downstream code\ngeneration. To enable real-time predictions, we develop a comprehensive\npost-training pipeline that optimizes a compact 0.6B reranker through synthetic\ndataset generation, supervised fine-tuning, and reinforcement learning. This\napproach enables our compact reranker to outperform a much larger 8B model\nwhile maintaining 2.5x reduced latency, effectively addressing the nuances of\nenterprise-specific code without the computational overhead of larger models.",
+  "hf_url": "https://huggingface.co/papers/2509.25716",
+  "arxiv_url": "https://arxiv.org/abs/2509.25716",
+  "published_at": "2025-09-30T03:23:27.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/ServiceNow/snowdoc",
+  "org": "ServiceNow-AI",
+  "tags": [
+    "API leaks",
+    "code generation",
+    "auto-completion",
+    "agentic AI",
+    "ServiceNow Script Includes",
+    "top-40 retrieval accuracy",
+    "post-training pipeline",
+    "synthetic dataset generation",
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "compact reranker",
+    "latency"
+  ],
+  "authors": [
+    "Esakkivel Esakkiraja",
+    "Denis Akhiyarov",
+    "Aditya Shanmugham",
+    "Chitra Ganapathy"
+  ]
+}

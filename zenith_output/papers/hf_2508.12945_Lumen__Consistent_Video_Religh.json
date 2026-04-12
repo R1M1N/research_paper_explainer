@@ -1,0 +1,35 @@
+{
+  "id": "2508.12945",
+  "title": "Lumen: Consistent Video Relighting and Harmonious Background Replacement\n  with Video Generative Models",
+  "abstract": "Video relighting is a challenging yet valuable task, aiming to replace the\nbackground in videos while correspondingly adjusting the lighting in the\nforeground with harmonious blending. During translation, it is essential to\npreserve the original properties of the foreground, e.g., albedo, and propagate\nconsistent relighting among temporal frames. In this paper, we propose Lumen,\nan end-to-end video relighting framework developed on large-scale video\ngenerative models, receiving flexible textual description for instructing the\ncontrol of lighting and background. Considering the scarcity of high-qualified\npaired videos with the same foreground in various lighting conditions, we\nconstruct a large-scale dataset with a mixture of realistic and synthetic\nvideos. For the synthetic domain, benefiting from the abundant 3D assets in the\ncommunity, we leverage advanced 3D rendering engine to curate video pairs in\ndiverse environments. For the realistic domain, we adapt a HDR-based lighting\nsimulation to complement the lack of paired in-the-wild videos. Powered by the\naforementioned dataset, we design a joint training curriculum to effectively\nunleash the strengths of each domain, i.e., the physical consistency in\nsynthetic videos, and the generalized domain distribution in realistic videos.\nTo implement this, we inject a domain-aware adapter into the model to decouple\nthe learning of relighting and domain appearance distribution. We construct a\ncomprehensive benchmark to evaluate Lumen together with existing methods, from\nthe perspectives of foreground preservation and video consistency assessment.\nExperimental results demonstrate that Lumen effectively edit the input into\ncinematic relighted videos with consistent lighting and strict foreground\npreservation. Our project page: https://lumen-relight.github.io/",
+  "hf_url": "https://huggingface.co/papers/2508.12945",
+  "arxiv_url": "https://arxiv.org/abs/2508.12945",
+  "published_at": "2025-08-18T14:21:22.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/Kunbyte-AI/Lumen",
+  "org": null,
+  "tags": [
+    "video relighting",
+    "albedo",
+    "temporal frames",
+    "end-to-end framework",
+    "large-scale video generative models",
+    "textual description",
+    "3D rendering engine",
+    "HDR-based lighting simulation",
+    "domain-aware adapter",
+    "foreground preservation",
+    "video consistency assessment"
+  ],
+  "authors": [
+    "Jianshu Zeng",
+    "Yuxuan Liu",
+    "Yutong Feng",
+    "Chenxuan Miao",
+    "Zixiang Gao",
+    "Jiwang Qu",
+    "Jianzhang Zhang",
+    "Bin Wang",
+    "Kun Yuan"
+  ]
+}

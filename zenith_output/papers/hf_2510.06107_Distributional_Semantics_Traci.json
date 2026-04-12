@@ -1,0 +1,26 @@
+{
+  "id": "2510.06107",
+  "title": "Distributional Semantics Tracing: A Framework for Explaining\n  Hallucinations in Large Language Models",
+  "abstract": "Large Language Models (LLMs) are prone to hallucination, the generation of\nplausible yet factually incorrect statements. This work investigates the\nintrinsic, architectural origins of this failure mode through three primary\ncontributions.First, to enable the reliable tracing of internal semantic\nfailures, we propose Distributional Semantics Tracing (DST), a unified\nframework that integrates established interpretability techniques to produce a\ncausal map of a model's reasoning, treating meaning as a function of context\n(distributional semantics). Second, we pinpoint the model's layer at which a\nhallucination becomes inevitable, identifying a specific commitment\nlayer where a model's internal representations irreversibly diverge from\nfactuality. Third, we identify the underlying mechanism for these failures. We\nobserve a conflict between distinct computational pathways, which we interpret\nusing the lens of dual-process theory: a fast, heuristic associative\npathway (akin to System 1) and a slow, deliberate contextual pathway\n(akin to System 2), leading to predictable failure modes such as\nReasoning Shortcut Hijacks. Our framework's ability to quantify the\ncoherence of the contextual pathway reveals a strong negative correlation\n(rho = -0.863) with hallucination rates, implying that these failures are\npredictable consequences of internal semantic weakness. The result is a\nmechanistic account of how, when, and why hallucinations occur within the\nTransformer architecture.",
+  "hf_url": "https://huggingface.co/papers/2510.06107",
+  "arxiv_url": "https://arxiv.org/abs/2510.06107",
+  "published_at": "2025-10-07T16:40:31.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/gagan3012/ltr",
+  "org": null,
+  "tags": [
+    "Distributional Semantics Tracing",
+    "commitment layer",
+    "associative pathway",
+    "contextual pathway",
+    "dual-process theory",
+    "Reasoning Shortcut Hijacks",
+    "Transformer architecture"
+  ],
+  "authors": [
+    "Gagan Bhatia",
+    "Somayajulu G Sripada",
+    "Kevin Allan",
+    "Jacobo Azcona"
+  ]
+}

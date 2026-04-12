@@ -1,0 +1,31 @@
+{
+  "id": "2509.25849",
+  "title": "Knapsack RL: Unlocking Exploration of LLMs via Optimizing Budget\n  Allocation",
+  "abstract": "Large Language Models (LLMs) can self-improve through reinforcement learning,\nwhere they generate trajectories to explore and discover better solutions.\nHowever, this exploration process is computationally expensive, often forcing\ncurrent methods to assign limited exploration budgets to each task. This\nuniform allocation creates problematic edge cases: easy tasks consistently\nsucceed while difficult tasks consistently fail, both producing zero gradients\nduring training updates for the widely used Group Relative Policy Optimization\n(GRPO). We address this problem from the lens of exploration budget allocation.\nViewing each task's exploration as an \"item\" with a distinct \"value\" and\n\"cost\", we establish a connection to the classical knapsack problem. This\nformulation allows us to derive an optimal assignment rule that adaptively\ndistributes resources based on the model's current learning status. When\napplied to GRPO, our method increases the effective ratio of non-zero policy\ngradients by 20-40% during training. Acting as a computational \"free lunch\",\nour approach could reallocate exploration budgets from tasks where learning is\nsaturated to those where it is most impactful. This enables significantly\nlarger budgets (e.g., 93 rollouts) for especially challenging problems, which\nwould be computationally prohibitive under a uniform allocation. These\nimprovements translate to meaningful gains on mathematical reasoning\nbenchmarks, with average improvements of 2-4 points and peak gains of 9 points\non specific tasks. Notably, achieving comparable performance with traditional\nhomogeneous allocation would require about 2x the computational resources.",
+  "hf_url": "https://huggingface.co/papers/2509.25849",
+  "arxiv_url": "https://arxiv.org/abs/2509.25849",
+  "published_at": "2025-09-30T06:41:57.000Z",
+  "upvotes": 48,
+  "github_url": "https://github.com/liziniu/KnapsackRL",
+  "org": "ByteDance-Seed",
+  "tags": [
+    "reinforcement learning",
+    "trajectories",
+    "Group Relative Policy Optimization (GRPO)",
+    "exploration budget allocation",
+    "knapsack problem",
+    "policy gradients",
+    "computational resources",
+    "mathematical reasoning benchmarks"
+  ],
+  "authors": [
+    "Ziniu Li",
+    "Congliang Chen",
+    "Tianyun Yang",
+    "Tian Ding",
+    "Ruoyu Sun",
+    "Ge Zhang",
+    "Wenhao Huang",
+    "Zhi-Quan Luo"
+  ]
+}

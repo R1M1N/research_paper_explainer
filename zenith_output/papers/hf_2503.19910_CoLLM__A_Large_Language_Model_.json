@@ -1,0 +1,32 @@
+{
+  "id": "2503.19910",
+  "title": "CoLLM: A Large Language Model for Composed Image Retrieval",
+  "abstract": "Composed Image Retrieval (CIR) is a complex task that aims to retrieve images\nbased on a multimodal query. Typical training data consists of triplets\ncontaining a reference image, a textual description of desired modifications,\nand the target image, which are expensive and time-consuming to acquire. The\nscarcity of CIR datasets has led to zero-shot approaches utilizing synthetic\ntriplets or leveraging vision-language models (VLMs) with ubiquitous\nweb-crawled image-caption pairs. However, these methods have significant\nlimitations: synthetic triplets suffer from limited scale, lack of diversity,\nand unnatural modification text, while image-caption pairs hinder joint\nembedding learning of the multimodal query due to the absence of triplet data.\nMoreover, existing approaches struggle with complex and nuanced modification\ntexts that demand sophisticated fusion and understanding of vision and language\nmodalities. We present CoLLM, a one-stop framework that effectively addresses\nthese limitations. Our approach generates triplets on-the-fly from\nimage-caption pairs, enabling supervised training without manual annotation. We\nleverage Large Language Models (LLMs) to generate joint embeddings of reference\nimages and modification texts, facilitating deeper multimodal fusion.\nAdditionally, we introduce Multi-Text CIR (MTCIR), a large-scale dataset\ncomprising 3.4M samples, and refine existing CIR benchmarks (CIRR and\nFashion-IQ) to enhance evaluation reliability. Experimental results demonstrate\nthat CoLLM achieves state-of-the-art performance across multiple CIR benchmarks\nand settings. MTCIR yields competitive results, with up to 15% performance\nimprovement. Our refined benchmarks provide more reliable evaluation metrics\nfor CIR models, contributing to the advancement of this important field.",
+  "hf_url": "https://huggingface.co/papers/2503.19910",
+  "arxiv_url": "https://arxiv.org/abs/2503.19910",
+  "published_at": "2025-03-25T17:59:50.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/hmchuong/CoLLM",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLNs",
+    "Multi-Text CIR",
+    "MTCIR",
+    "joint embeddings",
+    "multimodal fusion",
+    "CIR benchmarks",
+    "CIRR",
+    "Fashion-IQ"
+  ],
+  "authors": [
+    "Chuong Huynh",
+    "Jinyu Yang",
+    "Ashish Tawari",
+    "Mubarak Shah",
+    "Son Tran",
+    "Raffay Hamid",
+    "Trishul Chilimbi",
+    "Abhinav Shrivastava"
+  ]
+}

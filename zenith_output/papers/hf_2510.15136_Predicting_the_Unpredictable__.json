@@ -1,0 +1,31 @@
+{
+  "id": "2510.15136",
+  "title": "Predicting the Unpredictable: Reproducible BiLSTM Forecasting of\n  Incident Counts in the Global Terrorism Database (GTD)",
+  "abstract": "We study short-horizon forecasting of weekly terrorism incident counts using\nthe Global Terrorism Database (GTD, 1970--2016). We build a reproducible\npipeline with fixed time-based splits and evaluate a Bidirectional LSTM\n(BiLSTM) against strong classical anchors (seasonal-naive, linear/ARIMA) and a\ndeep LSTM-Attention baseline. On the held-out test set, the BiLSTM attains RMSE\n6.38, outperforming LSTM-Attention (9.19; +30.6\\%) and a linear lag-regression\nbaseline (+35.4\\% RMSE gain), with parallel improvements in MAE and MAPE.\nAblations varying temporal memory, training-history length, spatial grain,\nlookback size, and feature groups show that models trained on long historical\ndata generalize best; a moderate lookback (20--30 weeks) provides strong\ncontext; and bidirectional encoding is critical for capturing both build-up and\naftermath patterns within the window. Feature-group analysis indicates that\nshort-horizon structure (lagged counts and rolling statistics) contributes\nmost, with geographic and casualty features adding incremental lift. We release\ncode, configs, and compact result tables, and provide a data/ethics statement\ndocumenting GTD licensing and research-only use. Overall, the study offers a\ntransparent, baseline-beating reference for GTD incident forecasting.",
+  "hf_url": "https://huggingface.co/papers/2510.15136",
+  "arxiv_url": "https://arxiv.org/abs/2510.15136",
+  "published_at": "2025-10-16T20:53:43.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/Davidavid45/Deep-Learning-in-Counterterrorism",
+  "org": null,
+  "tags": [
+    "Bidirectional LSTM",
+    "BiLSTM",
+    "LSTM-Attention",
+    "RMSE",
+    "MAE",
+    "MAPE",
+    "temporal memory",
+    "training-history length",
+    "spatial grain",
+    "lookback size",
+    "feature groups",
+    "lagged counts",
+    "rolling statistics",
+    "geographic features",
+    "casualty features"
+  ],
+  "authors": [
+    "Oluwasegun Adegoke"
+  ]
+}

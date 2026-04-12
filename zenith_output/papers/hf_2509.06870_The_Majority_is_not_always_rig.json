@@ -1,0 +1,27 @@
+{
+  "id": "2509.06870",
+  "title": "The Majority is not always right: RL training for solution aggregation",
+  "abstract": "Scaling up test-time compute, by generating multiple independent solutions\nand selecting or aggregating among them, has become a central paradigm for\nimproving large language models (LLMs) on challenging reasoning tasks. While\nmost prior work relies on simple majority voting or reward model ranking to\naggregate solutions, these approaches may only yield limited benefits. In this\nwork, we propose to learn aggregation as an explicit reasoning skill: given a\nset of candidate solutions, we train an aggregator model to review, reconcile,\nand synthesize a final, correct answer using reinforcement learning from\nverifiable rewards. A key ingredient is careful balancing of easy and hard\ntraining examples, allowing the model to learn both to recover\nminority-but-correct answers as well as easy majority-correct answers.\nEmpirically, we find our method, AggLM, outperforms both strong rule-based and\nreward-model baselines, across multiple benchmarks. Furthermore, it generalizes\neffectively to solutions from differing models, including stronger ones than\ncontained in the training data, all while requiring substantially fewer tokens\nthan majority voting with larger numbers of solutions.",
+  "hf_url": "https://huggingface.co/papers/2509.06870",
+  "arxiv_url": "https://arxiv.org/abs/2509.06870",
+  "published_at": "2025-09-08T16:39:38.000Z",
+  "upvotes": 15,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "reinforcement learning",
+    "aggregation",
+    "reasoning tasks",
+    "verifiable rewards",
+    "AggLM"
+  ],
+  "authors": [
+    "Wenting Zhao",
+    "Pranjal Aggarwal",
+    "Swarnadeep Saha",
+    "Asli Celikyilmaz",
+    "Jason Weston",
+    "Ilia Kulikov"
+  ]
+}

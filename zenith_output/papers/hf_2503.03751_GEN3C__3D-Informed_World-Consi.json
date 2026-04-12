@@ -1,0 +1,36 @@
+{
+  "id": "2503.03751",
+  "title": "GEN3C: 3D-Informed World-Consistent Video Generation with Precise Camera\n  Control",
+  "abstract": "We present GEN3C, a generative video model with precise Camera Control and\ntemporal 3D Consistency. Prior video models already generate realistic videos,\nbut they tend to leverage little 3D information, leading to inconsistencies,\nsuch as objects popping in and out of existence. Camera control, if implemented\nat all, is imprecise, because camera parameters are mere inputs to the neural\nnetwork which must then infer how the video depends on the camera. In contrast,\nGEN3C is guided by a 3D cache: point clouds obtained by predicting the\npixel-wise depth of seed images or previously generated frames. When generating\nthe next frames, GEN3C is conditioned on the 2D renderings of the 3D cache with\nthe new camera trajectory provided by the user. Crucially, this means that\nGEN3C neither has to remember what it previously generated nor does it have to\ninfer the image structure from the camera pose. The model, instead, can focus\nall its generative power on previously unobserved regions, as well as advancing\nthe scene state to the next frame. Our results demonstrate more precise camera\ncontrol than prior work, as well as state-of-the-art results in sparse-view\nnovel view synthesis, even in challenging settings such as driving scenes and\nmonocular dynamic video. Results are best viewed in videos. Check out our\nwebpage! https://research.nvidia.com/labs/toronto-ai/GEN3C/",
+  "hf_url": "https://huggingface.co/papers/2503.03751",
+  "arxiv_url": "https://arxiv.org/abs/2503.03751",
+  "published_at": "2025-03-05T18:59:50.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/nv-tlabs/GEN3C",
+  "org": null,
+  "tags": [
+    "generative video model",
+    "camera control",
+    "temporal 3D consistency",
+    "point clouds",
+    "pixel-wise depth",
+    "3D cache",
+    "2D renderings",
+    "camera trajectory",
+    "sparse-view novel view synthesis",
+    "driving scenes",
+    "monocular dynamic video"
+  ],
+  "authors": [
+    "Xuanchi Ren",
+    "Tianchang Shen",
+    "Jiahui Huang",
+    "Huan Ling",
+    "Yifan Lu",
+    "Merlin Nimier-David",
+    "Thomas M\u00fcller",
+    "Alexander Keller",
+    "Sanja Fidler",
+    "Jun Gao"
+  ]
+}

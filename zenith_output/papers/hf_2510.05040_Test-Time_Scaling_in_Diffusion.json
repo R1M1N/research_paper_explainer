@@ -1,0 +1,35 @@
+{
+  "id": "2510.05040",
+  "title": "Test-Time Scaling in Diffusion LLMs via Hidden Semi-Autoregressive\n  Experts",
+  "abstract": "Diffusion-based large language models (dLLMs) are trained flexibly to model\nextreme dependence in the data distribution; however, how to best utilize this\ninformation at inference time remains an open problem. In this work, we uncover\nan interesting property of these models: dLLMs trained on textual data\nimplicitly learn a mixture of semi-autoregressive experts, where different\ngeneration orders reveal different specialized behaviors. We show that\ncommitting to any single, fixed inference time schedule, a common practice,\ncollapses performance by failing to leverage this latent ensemble. To address\nthis, we introduce HEX (Hidden semiautoregressive EXperts for test-time\nscaling), a training-free inference method that ensembles across heterogeneous\nblock schedules. By doing a majority vote over diverse block-sized generation\npaths, HEX robustly avoids failure modes associated with any single fixed\nschedule. On reasoning benchmarks such as GSM8K, it boosts accuracy by up to\n3.56X (from 24.72% to 88.10%), outperforming top-K margin inference and\nspecialized fine-tuned methods like GRPO, without additional training. HEX even\nyields significant gains on MATH benchmark from 16.40% to 40.00%, scientific\nreasoning on ARC-C from 54.18% to 87.80%, and TruthfulQA from 28.36% to 57.46%.\nOur results establish a new paradigm for test-time scaling in diffusion-based\nLLMs (dLLMs), revealing that the sequence in which masking is performed plays a\ncritical role in determining performance during inference.",
+  "hf_url": "https://huggingface.co/papers/2510.05040",
+  "arxiv_url": "https://arxiv.org/abs/2510.05040",
+  "published_at": "2025-10-06T17:16:41.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/junos-ai-org/hex",
+  "org": "UCF-Ai-LLMs",
+  "tags": [
+    "diffusion-based large language models",
+    "dLLMs",
+    "semi-autoregressive experts",
+    "inference time schedule",
+    "HEX",
+    "Hidden semiautoregressive EXperts",
+    "test-time scaling",
+    "GSM8K",
+    "MATH",
+    "ARC-C",
+    "TruthfulQA"
+  ],
+  "authors": [
+    "Jihoon Lee",
+    "Hoyeon Moon",
+    "Kevin Zhai",
+    "Arun Kumar Chithanar",
+    "Anit Kumar Sahu",
+    "Soummya Kar",
+    "Chul Lee",
+    "Souradip Chakraborty",
+    "Amrit Singh Bedi"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2504.10483",
+  "title": "REPA-E: Unlocking VAE for End-to-End Tuning with Latent Diffusion\n  Transformers",
+  "abstract": "In this paper we tackle a fundamental question: \"Can we train latent\ndiffusion models together with the variational auto-encoder (VAE) tokenizer in\nan end-to-end manner?\" Traditional deep-learning wisdom dictates that\nend-to-end training is often preferable when possible. However, for latent\ndiffusion transformers, it is observed that end-to-end training both VAE and\ndiffusion-model using standard diffusion-loss is ineffective, even causing a\ndegradation in final performance. We show that while diffusion loss is\nineffective, end-to-end training can be unlocked through the\nrepresentation-alignment (REPA) loss -- allowing both VAE and diffusion model\nto be jointly tuned during the training process. Despite its simplicity, the\nproposed training recipe (REPA-E) shows remarkable performance; speeding up\ndiffusion model training by over 17x and 45x over REPA and vanilla training\nrecipes, respectively. Interestingly, we observe that end-to-end tuning with\nREPA-E also improves the VAE itself; leading to improved latent space structure\nand downstream generation performance. In terms of final performance, our\napproach sets a new state-of-the-art; achieving FID of 1.26 and 1.83 with and\nwithout classifier-free guidance on ImageNet 256 x 256. Code is available at\nhttps://end2end-diffusion.github.io.",
+  "hf_url": "https://huggingface.co/papers/2504.10483",
+  "arxiv_url": "https://arxiv.org/abs/2504.10483",
+  "published_at": "2025-04-14T17:59:53.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/End2End-Diffusion/REPA-E",
+  "org": null,
+  "tags": [
+    "latent diffusion models",
+    "variational auto-encoder",
+    "VAE",
+    "diffusion-loss",
+    "representation-alignment loss",
+    "REPA loss",
+    "REPA-E",
+    "FID",
+    "ImageNet",
+    "classifier-free guidance"
+  ],
+  "authors": [
+    "Xingjian Leng",
+    "Jaskirat Singh",
+    "Yunzhong Hou",
+    "Zhenchang Xing",
+    "Saining Xie",
+    "Liang Zheng"
+  ]
+}

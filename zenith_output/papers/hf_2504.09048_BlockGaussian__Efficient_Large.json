@@ -1,0 +1,34 @@
+{
+  "id": "2504.09048",
+  "title": "BlockGaussian: Efficient Large-Scale Scene Novel View Synthesis via\n  Adaptive Block-Based Gaussian Splatting",
+  "abstract": "The recent advancements in 3D Gaussian Splatting (3DGS) have demonstrated\nremarkable potential in novel view synthesis tasks. The divide-and-conquer\nparadigm has enabled large-scale scene reconstruction, but significant\nchallenges remain in scene partitioning, optimization, and merging processes.\nThis paper introduces BlockGaussian, a novel framework incorporating a\ncontent-aware scene partition strategy and visibility-aware block optimization\nto achieve efficient and high-quality large-scale scene reconstruction.\nSpecifically, our approach considers the content-complexity variation across\ndifferent regions and balances computational load during scene partitioning,\nenabling efficient scene reconstruction. To tackle the supervision mismatch\nissue during independent block optimization, we introduce auxiliary points\nduring individual block optimization to align the ground-truth supervision,\nwhich enhances the reconstruction quality. Furthermore, we propose a\npseudo-view geometry constraint that effectively mitigates rendering\ndegradation caused by airspace floaters during block merging. Extensive\nexperiments on large-scale scenes demonstrate that our approach achieves\nstate-of-the-art performance in both reconstruction efficiency and rendering\nquality, with a 5x speedup in optimization and an average PSNR improvement of\n1.21 dB on multiple benchmarks. Notably, BlockGaussian significantly reduces\ncomputational requirements, enabling large-scale scene reconstruction on a\nsingle 24GB VRAM device. The project page is available at\nhttps://github.com/SunshineWYC/BlockGaussian",
+  "hf_url": "https://huggingface.co/papers/2504.09048",
+  "arxiv_url": "https://arxiv.org/abs/2504.09048",
+  "published_at": "2025-04-12T02:05:55.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/sunshinewyc/blockgaussian",
+  "org": null,
+  "tags": [
+    "Gaussian Splatting",
+    "3DGS",
+    "divide-and-conquer",
+    "scene partitioning",
+    "optimization",
+    "merging",
+    "content-aware",
+    "visibility-aware",
+    "auxiliary points",
+    "ground-truth supervision",
+    "pseudo-view geometry constraint",
+    "3D scene reconstruction",
+    "rendering quality",
+    "PSNR",
+    "VRAM"
+  ],
+  "authors": [
+    "Yongchang Wu",
+    "Zipeng Qi",
+    "Zhenwei Shi",
+    "Zhengxia Zou"
+  ]
+}

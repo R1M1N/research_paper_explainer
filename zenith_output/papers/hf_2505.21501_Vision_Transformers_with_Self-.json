@@ -1,0 +1,30 @@
+{
+  "id": "2505.21501",
+  "title": "Vision Transformers with Self-Distilled Registers",
+  "abstract": "Vision Transformers (ViTs) have emerged as the dominant architecture for\nvisual processing tasks, demonstrating excellent scalability with increased\ntraining data and model size. However, recent work has identified the emergence\nof artifact tokens in ViTs that are incongruous with the local semantics. These\nanomalous tokens degrade ViT performance in tasks that require fine-grained\nlocalization or structural coherence. An effective mitigation of this issue is\nto the addition of register tokens to ViTs, which implicitly \"absorb\" the\nartifact term during training. Given the availability of various large-scale\npre-trained ViTs, in this paper we aim at equipping them with such register\ntokens without the need of re-training them from scratch, which is infeasible\nconsidering their size. Specifically, we propose Post Hoc Registers (PH-Reg),\nan efficient self-distillation method that integrates registers into an\nexisting ViT without requiring additional labeled data and full retraining.\nPH-Reg initializes both teacher and student networks from the same pre-trained\nViT. The teacher remains frozen and unmodified, while the student is augmented\nwith randomly initialized register tokens. By applying test-time augmentation\nto the teacher's inputs, we generate denoised dense embeddings free of\nartifacts, which are then used to optimize only a small subset of unlocked\nstudent weights. We show that our approach can effectively reduce the number of\nartifact tokens, improving the segmentation and depth prediction of the student\nViT under zero-shot and linear probing.",
+  "hf_url": "https://huggingface.co/papers/2505.21501",
+  "arxiv_url": "https://arxiv.org/abs/2505.21501",
+  "published_at": "2025-05-27T17:59:41.000Z",
+  "upvotes": 0,
+  "github_url": "https://github.com/0raiser0/PH-Reg",
+  "org": null,
+  "tags": [
+    "vision transformers",
+    "artifact tokens",
+    "register tokens",
+    "self-distillation",
+    "test-time augmentation",
+    "denoised dense embeddings",
+    "segmentation",
+    "depth prediction",
+    "zero-shot learning",
+    "linear probing"
+  ],
+  "authors": [
+    "Yinjie Chen",
+    "Zipeng Yan",
+    "Chong Zhou",
+    "Bo Dai",
+    "Andrew F. Luo"
+  ]
+}

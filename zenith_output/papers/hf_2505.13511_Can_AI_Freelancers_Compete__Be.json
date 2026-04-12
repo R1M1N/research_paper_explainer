@@ -1,0 +1,38 @@
+{
+  "id": "2505.13511",
+  "title": "Can AI Freelancers Compete? Benchmarking Earnings, Reliability, and Task\n  Success at Scale",
+  "abstract": "This study explores Large Language Models (LLMs) as autonomous agents for\nreal-world tasks, including freelance software development. This work presents\na new benchmark that evaluates LLMs on freelance programming and data analysis\ntasks derived from economic data. We construct the benchmark using synthetic\ntasks created from a Kaggle Freelancer dataset of job postings, with all job\nprices standardized to USD (median fixed-project price around 250, and an\naverage of 306). Each task is accompanied by structured input-output test\ncases and an estimated price tag, enabling automated correctness checking and a\nmonetary performance valuation. This approach is inspired by OpenAI's recent\nSWE-Lancer benchmark (1,400 real Upwork tasks worth 1M total). Still, our\nframework simplifies evaluation using programmatically testable tasks and\npredicted price values, making it highly scalable and repeatable. On this\nbenchmark, we evaluate four modern LLMs - Claude 3.5 Haiku, GPT-4o-mini, Qwen\n2.5, and Mistral. We report each model's accuracy (task success rate and\ntest-case pass rate) and the total \"freelance earnings\" it achieves (sum of\nprices of solved tasks). Our results show that Claude 3.5 Haiku performs best,\nearning approximately 1.52 million USD, followed closely by GPT-4o-mini at\n1.49 million, then Qwen 2.5 (1.33M) and Mistral ($0.70M). We analyze the\ndistribution of errors per task and observe that the strongest models solve the\nmost tasks and rarely fail completely on any project. We discuss the\nimplications of these results for the feasibility of AI as a freelance\ndeveloper, the advantages and limitations of our automated benchmark approach,\nand the gap between performance on structured tasks versus the true complexity\nof real-world freelance jobs.",
+  "hf_url": "https://huggingface.co/papers/2505.13511",
+  "arxiv_url": "https://arxiv.org/abs/2505.13511",
+  "published_at": "2025-05-16T22:42:04.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "autonomous agents",
+    "freelance programming",
+    "data analysis",
+    "benchmark",
+    "synthetic tasks",
+    "Kaggle Freelancer dataset",
+    "structured input-output test cases",
+    "OpenAI's SWE-Lancer benchmark",
+    "programmatically testable tasks",
+    "predicted price values",
+    "task success rate",
+    "test-case pass rate",
+    "freelance earnings",
+    "Claude 3.5 Haiku",
+    "GPT-4o-mini",
+    "Qwen 2.5",
+    "Mistral",
+    "error distribution",
+    "real-world freelance jobs"
+  ],
+  "authors": [
+    "David Noever",
+    "Forrest McKee"
+  ]
+}

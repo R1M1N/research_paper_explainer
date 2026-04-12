@@ -1,0 +1,32 @@
+{
+  "id": "2506.00523",
+  "title": "SenseFlow: Scaling Distribution Matching for Flow-based Text-to-Image\n  Distillation",
+  "abstract": "The Distribution Matching Distillation (DMD) has been successfully applied to\ntext-to-image diffusion models such as Stable Diffusion (SD) 1.5. However,\nvanilla DMD suffers from convergence difficulties on large-scale flow-based\ntext-to-image models, such as SD 3.5 and FLUX. In this paper, we first analyze\nthe issues when applying vanilla DMD on large-scale models. Then, to overcome\nthe scalability challenge, we propose implicit distribution alignment (IDA) to\nregularize the distance between the generator and fake distribution.\nFurthermore, we propose intra-segment guidance (ISG) to relocate the timestep\nimportance distribution from the teacher model. With IDA alone, DMD converges\nfor SD 3.5; employing both IDA and ISG, DMD converges for SD 3.5 and FLUX.1\ndev. Along with other improvements such as scaled up discriminator models, our\nfinal model, dubbed SenseFlow, achieves superior performance in\ndistillation for both diffusion based text-to-image models such as SDXL, and\nflow-matching models such as SD 3.5 Large and FLUX. The source code will be\navaliable at https://github.com/XingtongGe/SenseFlow.",
+  "hf_url": "https://huggingface.co/papers/2506.00523",
+  "arxiv_url": "https://arxiv.org/abs/2506.00523",
+  "published_at": "2025-05-31T11:59:02.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/XingtongGe/SenseFlow",
+  "org": null,
+  "tags": [
+    "implicit distribution alignment",
+    "intra-segment guidance",
+    "distribution matching distillation",
+    "text-to-image diffusion models",
+    "flow-based models",
+    "generator",
+    "fake distribution",
+    "timestep importance distribution",
+    "SenseFlow",
+    "discriminator models"
+  ],
+  "authors": [
+    "Xingtong Ge",
+    "Xin Zhang",
+    "Tongda Xu",
+    "Yi Zhang",
+    "Xinjie Zhang",
+    "Yan Wang",
+    "Jun Zhang"
+  ]
+}

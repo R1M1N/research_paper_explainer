@@ -1,0 +1,33 @@
+{
+  "id": "2504.06261",
+  "title": "Hogwild! Inference: Parallel LLM Generation via Concurrent Attention",
+  "abstract": "Large Language Models (LLMs) have demonstrated the ability to tackle\nincreasingly complex tasks through advanced reasoning, long-form content\ngeneration, and tool use. Solving these tasks often involves long\ninference-time computations. In human problem solving, a common strategy to\nexpedite work is collaboration: by dividing the problem into sub-tasks,\nexploring different strategies concurrently, etc. Recent research has shown\nthat LLMs can also operate in parallel by implementing explicit cooperation\nframeworks, such as voting mechanisms or the explicit creation of independent\nsub-tasks that can be executed in parallel. However, each of these frameworks\nmay not be suitable for all types of tasks, which can hinder their\napplicability. In this work, we propose a different design approach: we run LLM\n\"workers\" in parallel , allowing them to synchronize via a concurrently-updated\nattention cache and prompt these workers to decide how best to collaborate. Our\napproach allows the instances to come up with their own collaboration strategy\nfor the problem at hand, all the while \"seeing\" each other's partial progress\nin the concurrent cache. We implement this approach via Hogwild! Inference: a\nparallel LLM inference engine where multiple instances of the same LLM run in\nparallel with the same attention cache, with \"instant\" access to each other's\ngenerated tokens. Hogwild! inference takes advantage of Rotary Position\nEmbeddings (RoPE) to avoid recomputation while improving parallel hardware\nutilization. We find that modern reasoning-capable LLMs can perform inference\nwith shared Key-Value cache out of the box, without additional fine-tuning.",
+  "hf_url": "https://huggingface.co/papers/2504.06261",
+  "arxiv_url": "https://arxiv.org/abs/2504.06261",
+  "published_at": "2025-04-08T17:59:41.000Z",
+  "upvotes": 110,
+  "github_url": "https://github.com/eqimp/hogwild_llm",
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "parallel inference",
+    "cooperation frameworks",
+    "voting mechanisms",
+    "independent sub-tasks",
+    "Hogwild! Inference",
+    "attention cache",
+    "generated tokens",
+    "Rotary Position Embeddings (RoPE)",
+    "Key-Value cache"
+  ],
+  "authors": [
+    "Gleb Rodionov",
+    "Roman Garipov",
+    "Alina Shutova",
+    "George Yakushev",
+    "Vage Egiazarian",
+    "Anton Sinitsin",
+    "Denis Kuznedelev",
+    "Dan Alistarh"
+  ]
+}

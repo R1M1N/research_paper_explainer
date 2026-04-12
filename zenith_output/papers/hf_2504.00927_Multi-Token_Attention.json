@@ -1,0 +1,30 @@
+{
+  "id": "2504.00927",
+  "title": "Multi-Token Attention",
+  "abstract": "Soft attention is a critical mechanism powering LLMs to locate relevant parts\nwithin a given context. However, individual attention weights are determined by\nthe similarity of only a single query and key token vector. This \"single token\nattention\" bottlenecks the amount of information used in distinguishing a\nrelevant part from the rest of the context. To address this issue, we propose a\nnew attention method, Multi-Token Attention (MTA), which allows LLMs to\ncondition their attention weights on multiple query and key vectors\nsimultaneously. This is achieved by applying convolution operations over\nqueries, keys and heads, allowing nearby queries and keys to affect each\nother's attention weights for more precise attention. As a result, our method\ncan locate relevant context using richer, more nuanced information that can\nexceed a single vector's capacity. Through extensive evaluations, we\ndemonstrate that MTA achieves enhanced performance on a range of popular\nbenchmarks. Notably, it outperforms Transformer baseline models on standard\nlanguage modeling tasks, and on tasks that require searching for information\nwithin long contexts, where our method's ability to leverage richer information\nproves particularly beneficial.",
+  "hf_url": "https://huggingface.co/papers/2504.00927",
+  "arxiv_url": "https://arxiv.org/abs/2504.00927",
+  "published_at": "2025-04-01T15:59:32.000Z",
+  "upvotes": 56,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "soft attention",
+    "LLMs",
+    "single token attention",
+    "Multi-Token Attention (MTA)",
+    "convolution operations",
+    "attention weights",
+    "queries",
+    "keys",
+    "heads",
+    "language modeling",
+    "long contexts"
+  ],
+  "authors": [
+    "Olga Golovneva",
+    "Tianlu Wang",
+    "Jason Weston",
+    "Sainbayar Sukhbaatar"
+  ]
+}

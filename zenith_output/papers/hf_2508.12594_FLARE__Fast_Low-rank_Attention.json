@@ -1,0 +1,32 @@
+{
+  "id": "2508.12594",
+  "title": "FLARE: Fast Low-rank Attention Routing Engine",
+  "abstract": "The quadratic complexity of self-attention limits its applicability and\nscalability on large unstructured meshes. We introduce Fast Low-rank Attention\nRouting Engine (FLARE), a linear complexity self-attention mechanism that\nroutes attention through fixed-length latent sequences. Each attention head\nperforms global communication among N tokens by projecting the input sequence\nonto a fixed length latent sequence of M ll N tokens using learnable query\ntokens. By routing attention through a bottleneck sequence, FLARE learns a\nlow-rank form of attention that can be applied at O(NM) cost. FLARE not only\nscales to unprecedented problem sizes, but also delivers superior accuracy\ncompared to state-of-the-art neural PDE surrogates across diverse benchmarks.\nWe also release a new additive manufacturing dataset to spur further research.\nOur code is available at https://github.com/vpuri3/FLARE.py.",
+  "hf_url": "https://huggingface.co/papers/2508.12594",
+  "arxiv_url": "https://arxiv.org/abs/2508.12594",
+  "published_at": "2025-08-18T03:00:55.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/vpuri3/FLARE.py",
+  "org": null,
+  "tags": [
+    "self-attention",
+    "Fast Low-rank Attention Routing Engine",
+    "FLARE",
+    "linear complexity",
+    "fixed-length latent sequences",
+    "attention heads",
+    "global communication",
+    "learnable query tokens",
+    "low-rank form of attention",
+    "neural PDE surrogates",
+    "additive manufacturing dataset"
+  ],
+  "authors": [
+    "Vedant Puri",
+    "Aditya Joglekar",
+    "Kevin Ferguson",
+    "Yu-hsuan Chen",
+    "Yongjie Jessica Zhang",
+    "Levent Burak Kara"
+  ]
+}

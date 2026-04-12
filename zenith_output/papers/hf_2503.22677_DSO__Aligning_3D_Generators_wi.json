@@ -1,0 +1,28 @@
+{
+  "id": "2503.22677",
+  "title": "DSO: Aligning 3D Generators with Simulation Feedback for Physical\n  Soundness",
+  "abstract": "Most 3D object generators focus on aesthetic quality, often neglecting\nphysical constraints necessary in applications. One such constraint is that the\n3D object should be self-supporting, i.e., remains balanced under gravity.\nPrior approaches to generating stable 3D objects used differentiable physics\nsimulators to optimize geometry at test-time, which is slow, unstable, and\nprone to local optima. Inspired by the literature on aligning generative models\nto external feedback, we propose Direct Simulation Optimization (DSO), a\nframework to use the feedback from a (non-differentiable) simulator to increase\nthe likelihood that the 3D generator outputs stable 3D objects directly. We\nconstruct a dataset of 3D objects labeled with a stability score obtained from\nthe physics simulator. We can then fine-tune the 3D generator using the\nstability score as the alignment metric, via direct preference optimization\n(DPO) or direct reward optimization (DRO), a novel objective, which we\nintroduce, to align diffusion models without requiring pairwise preferences.\nOur experiments show that the fine-tuned feed-forward generator, using either\nDPO or DRO objective, is much faster and more likely to produce stable objects\nthan test-time optimization. Notably, the DSO framework works even without any\nground-truth 3D objects for training, allowing the 3D generator to self-improve\nby automatically collecting simulation feedback on its own outputs.",
+  "hf_url": "https://huggingface.co/papers/2503.22677",
+  "arxiv_url": "https://arxiv.org/abs/2503.22677",
+  "published_at": "2025-03-28T17:59:53.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Differentiable physics simulators",
+    "Direct Simulation Optimization (DSO)",
+    "stability score",
+    "direct preference optimization (DPO)",
+    "direct reward optimization (DRO)",
+    "diffusion models",
+    "3D generator",
+    "self-supporting",
+    "feed-forward generator"
+  ],
+  "authors": [
+    "Ruining Li",
+    "Chuanxia Zheng",
+    "Christian Rupprecht",
+    "Andrea Vedaldi"
+  ]
+}

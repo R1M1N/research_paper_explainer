@@ -1,0 +1,22 @@
+{
+  "id": "2510.12276",
+  "title": "Spatial Forcing: Implicit Spatial Representation Alignment for\n  Vision-language-action Model",
+  "abstract": "Vision-language-action (VLA) models have recently shown strong potential in\nenabling robots to follow language instructions and execute precise actions.\nHowever, most VLAs are built upon vision-language models pretrained solely on\n2D data, which lack accurate spatial awareness and hinder their ability to\noperate in the 3D physical world. Existing solutions attempt to incorporate\nexplicit 3D sensor inputs such as depth maps or point clouds, but these\napproaches face challenges due to sensor noise, hardware heterogeneity, and\nincomplete depth coverage in existing datasets. Alternative methods that\nestimate 3D cues from 2D images also suffer from the limited performance of\ndepth estimators.We propose Spatial Forcing (SF), a simple yet effective\nalignment strategy that implicitly forces VLA models to develop spatial\ncomprehension capabilities without relying on explicit 3D inputs or depth\nestimators. SF aligns intermediate visual embeddings of VLAs with geometric\nrepresentations produced by pretrained 3D foundation models. By enforcing\nalignment at intermediate layers, SF guides VLAs to encode richer spatial\nrepresentations that enhance action precision.Extensive experiments in\nsimulation and real-world environments demonstrate that SF achieves\nstate-of-the-art results, surpassing both 2D- and 3D-based VLAs. SF further\naccelerates training by up to 3.8x and improves data efficiency across diverse\nrobotic tasks. Project page is at https://spatial-forcing.github.io/",
+  "hf_url": "https://huggingface.co/papers/2510.12276",
+  "arxiv_url": "https://arxiv.org/abs/2510.12276",
+  "published_at": "2025-10-14T08:27:10.000Z",
+  "upvotes": 147,
+  "github_url": "https://github.com/OpenHelix-Team/Spatial-Forcing",
+  "org": "HKUSTGZ",
+  "tags": [],
+  "authors": [
+    "Fuhao Li",
+    "Wenxuan Song",
+    "Han Zhao",
+    "Jingbo Wang",
+    "Pengxiang Ding",
+    "Donglin Wang",
+    "Long Zeng",
+    "Haoang Li"
+  ]
+}

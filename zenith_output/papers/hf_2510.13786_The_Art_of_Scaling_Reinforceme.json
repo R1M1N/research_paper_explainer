@@ -1,0 +1,35 @@
+{
+  "id": "2510.13786",
+  "title": "The Art of Scaling Reinforcement Learning Compute for LLMs",
+  "abstract": "Reinforcement learning (RL) has become central to training large language\nmodels (LLMs), yet the field lacks predictive scaling methodologies comparable\nto those established for pre-training. Despite rapidly rising compute budgets,\nthere is no principled understanding of how to evaluate algorithmic\nimprovements for scaling RL compute. We present the first large-scale\nsystematic study, amounting to more than 400,000 GPU-hours, that defines a\nprincipled framework for analyzing and predicting RL scaling in LLMs. We fit\nsigmoidal compute-performance curves for RL training and ablate a wide range of\ncommon design choices to analyze their effects on asymptotic performance and\ncompute efficiency. We observe: (1) Not all recipes yield similar asymptotic\nperformance, (2) Details such as loss aggregation, normalization, curriculum,\nand off-policy algorithm primarily modulate compute efficiency without\nmaterially shifting the asymptote, and (3) Stable, scalable recipes follow\npredictable scaling trajectories, enabling extrapolation from smaller-scale\nruns. Combining these insights, we propose a best-practice recipe, ScaleRL, and\ndemonstrate its effectiveness by successfully scaling and predicting validation\nperformance on a single RL run scaled up to 100,000 GPU-hours. Our work\nprovides both a scientific framework for analyzing scaling in RL and a\npractical recipe that brings RL training closer to the predictability long\nachieved in pre-training.",
+  "hf_url": "https://huggingface.co/papers/2510.13786",
+  "arxiv_url": "https://arxiv.org/abs/2510.13786",
+  "published_at": "2025-10-15T17:43:03.000Z",
+  "upvotes": 32,
+  "github_url": null,
+  "org": "facebook",
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "sigmoidal compute-performance curves",
+    "loss aggregation",
+    "normalization",
+    "curriculum",
+    "off-policy algorithm",
+    "asymptotic performance",
+    "compute efficiency",
+    "scaling trajectories",
+    "ScaleRL"
+  ],
+  "authors": [
+    "Devvrit Khatri",
+    "Lovish Madaan",
+    "Rishabh Tiwari",
+    "Rachit Bansal",
+    "Sai Surya Duvvuri",
+    "Manzil Zaheer",
+    "Inderjit S. Dhillon",
+    "David Brandfonbrener",
+    "Rishabh Agarwal"
+  ]
+}

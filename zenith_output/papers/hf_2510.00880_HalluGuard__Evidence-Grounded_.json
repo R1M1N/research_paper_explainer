@@ -1,0 +1,38 @@
+{
+  "id": "2510.00880",
+  "title": "HalluGuard: Evidence-Grounded Small Reasoning Models to Mitigate\n  Hallucinations in Retrieval-Augmented Generation",
+  "abstract": "Large Language Models (LLMs) excel in many NLP tasks but remain prone to\nhallucinations, limiting trust in real-world applications. We present\nHalluGuard, a 4B-parameter Small Reasoning Model (SRM) for mitigating\nhallucinations in Retrieval-Augmented Generation (RAG). HalluGuard classifies\ndocument-claim pairs as grounded or hallucinated and produces evidence-grounded\njustifications for transparency. Our approach combines (i) a domain-agnostic\nsynthetic dataset derived from FineWeb and refined through multi-stage curation\nand data reformation, (ii) synthetic grounded and hallucinated claims, and\n(iii) preference-based fine-tuning with Odds Ratio Preference Optimization to\ndistill large-model reasoning into a smaller backbone. On the RAGTruth subset\nof the LLM-AggreFact benchmark, HalluGuard achieves 84.0% balanced accuracy\n(BAcc), rivaling specialized models, MiniCheck (7B; 84.0%) and Granite Guardian\n3.3 (8B; 82.2%) while using roughly half their parameters. Over the full\nbenchmark it reaches 75.7% BAcc, matching larger general-purpose LLMs such as\nGPT-4o (75.9%). We will release HalluGuard and datasets under Apache 2.0 upon\nacceptance.",
+  "hf_url": "https://huggingface.co/papers/2510.00880",
+  "arxiv_url": "https://arxiv.org/abs/2510.00880",
+  "published_at": "2025-10-01T13:28:20.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "HalluGuard",
+    "Small Reasoning Model",
+    "Retrieval-Augmented Generation",
+    "document-claim pairs",
+    "grounded",
+    "hallucinated",
+    "evidence-grounded justifications",
+    "FineWeb",
+    "multi-stage curation",
+    "data reformation",
+    "preference-based fine-tuning",
+    "Odds Ratio Preference Optimization",
+    "RAGTruth",
+    "LLM-AggreFact benchmark",
+    "MiniCheck",
+    "Granite Guardian",
+    "GPT-4o",
+    "balanced accuracy"
+  ],
+  "authors": [
+    "Loris Bergeron",
+    "Ioana Buhnila",
+    "J\u00e9r\u00f4me Fran\u00e7ois",
+    "Radu State"
+  ]
+}

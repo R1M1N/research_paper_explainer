@@ -1,0 +1,28 @@
+{
+  "id": "2508.01226",
+  "title": "CM^3: Calibrating Multimodal Recommendation",
+  "abstract": "Alignment and uniformity are fundamental principles within the domain of\ncontrastive learning. In recommender systems, prior work has established that\noptimizing the Bayesian Personalized Ranking (BPR) loss contributes to the\nobjectives of alignment and uniformity. Specifically, alignment aims to draw\ntogether the representations of interacting users and items, while uniformity\nmandates a uniform distribution of user and item embeddings across a unit\nhypersphere. This study revisits the alignment and uniformity properties within\nthe context of multimodal recommender systems, revealing a proclivity among\nextant models to prioritize uniformity to the detriment of alignment. Our\nhypothesis challenges the conventional assumption of equitable item treatment\nthrough a uniformity loss, proposing a more nuanced approach wherein items with\nsimilar multimodal attributes converge toward proximal representations within\nthe hyperspheric manifold. Specifically, we leverage the inherent similarity\nbetween items' multimodal data to calibrate their uniformity distribution,\nthereby inducing a more pronounced repulsive force between dissimilar entities\nwithin the embedding space. A theoretical analysis elucidates the relationship\nbetween this calibrated uniformity loss and the conventional uniformity\nfunction. Moreover, to enhance the fusion of multimodal features, we introduce\na Spherical B\\'ezier method designed to integrate an arbitrary number of\nmodalities while ensuring that the resulting fused features are constrained to\nthe same hyperspherical manifold. Empirical evaluations conducted on five\nreal-world datasets substantiate the superiority of our approach over competing\nbaselines. We also shown that the proposed methods can achieve up to a 5.4%\nincrease in NDCG@20 performance via the integration of MLLM-extracted features.\nSource code is available at: https://github.com/enoche/CM3.",
+  "hf_url": "https://huggingface.co/papers/2508.01226",
+  "arxiv_url": "https://arxiv.org/abs/2508.01226",
+  "published_at": "2025-08-02T06:44:59.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/enoche/CM3",
+  "org": null,
+  "tags": [
+    "contrastive learning",
+    "Bayesian Personalized Ranking (BPR) loss",
+    "alignment",
+    "uniformity",
+    "multimodal recommender systems",
+    "hypersphere",
+    "uniformity loss",
+    "Spherical B\u00e9zier method",
+    "NDCG@20",
+    "MLLM-extracted features"
+  ],
+  "authors": [
+    "Xin Zhou",
+    "Yongjie Wang",
+    "Zhiqi Shen"
+  ]
+}

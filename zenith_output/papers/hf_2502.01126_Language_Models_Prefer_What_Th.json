@@ -1,0 +1,33 @@
+{
+  "id": "2502.01126",
+  "title": "Language Models Prefer What They Know: Relative Confidence Estimation\n  via Confidence Preferences",
+  "abstract": "Language models (LMs) should provide reliable confidence estimates to help\nusers detect mistakes in their outputs and defer to human experts when\nnecessary. Asking a language model to assess its confidence (\"Score your\nconfidence from 0-1.\") is a natural way of evaluating its uncertainty. However,\nmodels struggle to provide absolute assessments of confidence (i.e. judging\nconfidence in answering a question independent of other questions) and the\ncoarse-grained scores they produce are not useful for evaluating the\ncorrectness of their answers. We propose relative confidence estimation, where\nwe match up questions against each other and ask the model to make relative\njudgments of confidence (\"Which question are you more confident in answering\ncorrectly?\"). Treating each question as a \"player\" in a series of matchups\nagainst other questions and the model's preferences as match outcomes, we can\nuse rank aggregation methods like Elo rating and Bradley-Terry to translate the\nmodel's confidence preferences into confidence scores. We evaluate relative\nconfidence estimation against absolute confidence estimation and\nself-consistency confidence methods on five state-of-the-art LMs -- GPT-4,\nGPT-4o, Gemini 1.5 Pro, Claude 3.5 Sonnet, and Llama 3.1 405B -- across 14\nchallenging STEM, social science, and commonsense reasoning question answering\ntasks. Our results demonstrate that relative confidence estimation consistently\nprovides more reliable confidence scores than absolute confidence estimation,\nwith average gains of 3.5% in selective classification AUC over direct absolute\nconfidence estimation methods and 1.7% over self-consistency approaches across\nall models and datasets.",
+  "hf_url": "https://huggingface.co/papers/2502.01126",
+  "arxiv_url": "https://arxiv.org/abs/2502.01126",
+  "published_at": "2025-02-03T07:43:27.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "relative confidence estimation",
+    "absolute confidence estimation",
+    "self-consistency confidence methods",
+    "Elo rating",
+    "Bradley-Terry",
+    "selective classification AUC",
+    "state-of-the-art LMs",
+    "GPT-4",
+    "GPT-4o",
+    "Gemini 1.5 Pro",
+    "Claude 3.5 Sonnet",
+    "Llama 3.1 405B",
+    "STEM",
+    "social science",
+    "commonsense reasoning"
+  ],
+  "authors": [
+    "Vaishnavi Shrivastava",
+    "Ananya Kumar",
+    "Percy Liang"
+  ]
+}

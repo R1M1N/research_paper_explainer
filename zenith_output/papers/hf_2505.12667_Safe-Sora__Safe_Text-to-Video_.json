@@ -1,0 +1,32 @@
+{
+  "id": "2505.12667",
+  "title": "Safe-Sora: Safe Text-to-Video Generation via Graphical Watermarking",
+  "abstract": "The explosive growth of generative video models has amplified the demand for\nreliable copyright preservation of AI-generated content. Despite its popularity\nin image synthesis, invisible generative watermarking remains largely\nunderexplored in video generation. To address this gap, we propose Safe-Sora,\nthe first framework to embed graphical watermarks directly into the video\ngeneration process. Motivated by the observation that watermarking performance\nis closely tied to the visual similarity between the watermark and cover\ncontent, we introduce a hierarchical coarse-to-fine adaptive matching\nmechanism. Specifically, the watermark image is divided into patches, each\nassigned to the most visually similar video frame, and further localized to the\noptimal spatial region for seamless embedding. To enable spatiotemporal fusion\nof watermark patches across video frames, we develop a 3D wavelet\ntransform-enhanced Mamba architecture with a novel spatiotemporal local\nscanning strategy, effectively modeling long-range dependencies during\nwatermark embedding and retrieval. To the best of our knowledge, this is the\nfirst attempt to apply state space models to watermarking, opening new avenues\nfor efficient and robust watermark protection. Extensive experiments\ndemonstrate that Safe-Sora achieves state-of-the-art performance in terms of\nvideo quality, watermark fidelity, and robustness, which is largely attributed\nto our proposals. We will release our code upon publication.",
+  "hf_url": "https://huggingface.co/papers/2505.12667",
+  "arxiv_url": "https://arxiv.org/abs/2505.12667",
+  "published_at": "2025-05-19T03:31:31.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/Sugewud/Safe-Sora",
+  "org": null,
+  "tags": [
+    "generative watermarking",
+    "hierarchical coarse-to-fine adaptive matching",
+    "3D wavelet transform",
+    "Mamba architecture",
+    "spatiotemporal local scanning",
+    "state space models",
+    "watermark embedding",
+    "watermark retrieval"
+  ],
+  "authors": [
+    "Zihan Su",
+    "Xuerui Qiu",
+    "Hongbin Xu",
+    "Tangyu Jiang",
+    "Junhao Zhuang",
+    "Chun Yuan",
+    "Ming Li",
+    "Shengfeng He",
+    "Fei Richard Yu"
+  ]
+}

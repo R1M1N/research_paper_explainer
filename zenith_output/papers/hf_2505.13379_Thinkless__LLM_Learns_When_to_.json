@@ -1,0 +1,31 @@
+{
+  "id": "2505.13379",
+  "title": "Thinkless: LLM Learns When to Think",
+  "abstract": "Reasoning Language Models, capable of extended chain-of-thought reasoning,\nhave demonstrated remarkable performance on tasks requiring complex logical\ninference. However, applying elaborate reasoning for all queries often results\nin substantial computational inefficiencies, particularly when many problems\nadmit straightforward solutions. This motivates an open question: Can LLMs\nlearn when to think? To answer this, we propose Thinkless, a learnable\nframework that empowers an LLM to adaptively select between short-form and\nlong-form reasoning, based on both task complexity and the model's ability.\nThinkless is trained under a reinforcement learning paradigm and employs two\ncontrol tokens, <short> for concise responses and <think> for detailed\nreasoning. At the core of our method is a Decoupled Group Relative Policy\nOptimization (DeGRPO) algorithm, which decomposes the learning objective of\nhybrid reasoning into two components: (1) a control token loss that governs the\nselection of the reasoning mode, and (2) a response loss that improves the\naccuracy of the generated answers. This decoupled formulation enables\nfine-grained control over the contributions of each objective, stabilizing\ntraining and effectively preventing collapse observed in vanilla GRPO.\nEmpirically, on several benchmarks such as Minerva Algebra, MATH-500, and\nGSM8K, Thinkless is able to reduce the usage of long-chain thinking by 50% -\n90%, significantly improving the efficiency of Reasoning Language Models. The\ncode is available at https://github.com/VainF/Thinkless",
+  "hf_url": "https://huggingface.co/papers/2505.13379",
+  "arxiv_url": "https://arxiv.org/abs/2505.13379",
+  "published_at": "2025-05-19T17:24:16.000Z",
+  "upvotes": 50,
+  "github_url": "https://github.com/VainF/Thinkless",
+  "org": null,
+  "tags": [
+    "Reasoning Language Models",
+    "extended chain-of-thought reasoning",
+    "computational inefficiencies",
+    "Thinkless",
+    "reinforcement learning",
+    "control tokens",
+    "Decoupled Group Relative Policy Optimization",
+    "DeGRPO",
+    "control token loss",
+    "response loss",
+    "Minerva Algebra",
+    "MATH-500",
+    "GSM8K"
+  ],
+  "authors": [
+    "Gongfan Fang",
+    "Xinyin Ma",
+    "Xinchao Wang"
+  ]
+}

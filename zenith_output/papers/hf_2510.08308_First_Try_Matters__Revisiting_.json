@@ -1,0 +1,29 @@
+{
+  "id": "2510.08308",
+  "title": "First Try Matters: Revisiting the Role of Reflection in Reasoning Models",
+  "abstract": "Large language models have recently demonstrated significant gains in\nreasoning ability, often attributed to their capacity to generate longer chains\nof thought and engage in reflective reasoning. However, the contribution of\nreflections to performance improvement remains unclear. In this paper, we\nsystematically analyze the rollouts of eight reasoning models on five\nmathematical datasets. We focus on reflective behaviours where the model has\nalready produced an answer but continues reflecting before finalizing its\noutput. Our analysis reveals that reflections are predominantly confirmatory\nand rarely alter the model's initial answer, a pattern consistent across models\nand datasets. To understand the role of reflections in training, we construct\nsupervised fine-tuning (SFT) datasets with varying amounts of reflection steps.\nWe observe that training models on rollouts with more reflection steps\nprimarily enhances first-answer correctness rather than the ability to correct\ninitially wrong answers through reflections. This motivates us to propose a\nquestion-aware early-stopping method that enhances inference-time token\nefficiency by stopping the reasoning process once a few plausible candidate\nanswers are generated, thereby reducing unnecessary reflection steps. Motivated\nby this, we further propose to dynamically truncate the reflections after a\ncandidate answer has appeared during generation, which reduces reasoning tokens\nby 24.5% across five mathematical datasets, within a 2.9% drop in accuracy.",
+  "hf_url": "https://huggingface.co/papers/2510.08308",
+  "arxiv_url": "https://arxiv.org/abs/2510.08308",
+  "published_at": "2025-10-09T14:57:10.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/Olafyii/first-try-matters",
+  "org": null,
+  "tags": [
+    "reasoning models",
+    "reflective behaviors",
+    "confirmatory reflections",
+    "supervised fine-tuning",
+    "early-stopping method",
+    "token efficiency",
+    "reasoning tokens",
+    "candidate answers"
+  ],
+  "authors": [
+    "Liwei Kang",
+    "Yue Deng",
+    "Yao Xiao",
+    "Zhanfeng Mo",
+    "Wee Sun Lee",
+    "Lidong Bing"
+  ]
+}

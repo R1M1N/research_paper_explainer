@@ -1,0 +1,36 @@
+{
+  "id": "2510.13515",
+  "title": "UniME-V2: MLLM-as-a-Judge for Universal Multimodal Embedding Learning",
+  "abstract": "Universal multimodal embedding models are foundational to various tasks.\nExisting approaches typically employ in-batch negative mining by measuring the\nsimilarity of query-candidate pairs. However, these methods often struggle to\ncapture subtle semantic differences among candidates and lack diversity in\nnegative samples. Moreover, the embeddings exhibit limited discriminative\nability in distinguishing false and hard negatives. In this paper, we leverage\nthe advanced understanding capabilities of MLLMs to enhance representation\nlearning and present a novel Universal Multimodal Embedding (UniME-V2) model.\nOur approach first constructs a potential hard negative set through global\nretrieval. We then introduce the MLLM-as-a-Judge mechanism, which utilizes\nMLLMs to assess the semantic alignment of query-candidate pairs and generate\nsoft semantic matching scores. These scores serve as a foundation for hard\nnegative mining, mitigating the impact of false negatives and enabling the\nidentification of diverse, high-quality hard negatives. Furthermore, the\nsemantic matching scores are used as soft labels to mitigate the rigid\none-to-one mapping constraint. By aligning the similarity matrix with the soft\nsemantic matching score matrix, the model learns semantic distinctions among\ncandidates, significantly enhancing its discriminative capacity. To further\nimprove performance, we propose UniME-V2-Reranker, a reranking model trained on\nour mined hard negatives through a joint pairwise and listwise optimization\napproach. We conduct comprehensive experiments on the MMEB benchmark and\nmultiple retrieval tasks, demonstrating that our method achieves\nstate-of-the-art performance on average across all tasks.",
+  "hf_url": "https://huggingface.co/papers/2510.13515",
+  "arxiv_url": "https://arxiv.org/abs/2510.13515",
+  "published_at": "2025-10-15T13:07:00.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/GaryGuTC/UniME-v2",
+  "org": null,
+  "tags": [
+    "Universal Multimodal Embedding",
+    "UniME-V2",
+    "MLLMs",
+    "in-batch negative mining",
+    "global retrieval",
+    "hard negative mining",
+    "semantic alignment",
+    "soft semantic matching scores",
+    "soft labels",
+    "joint pairwise and listwise optimization",
+    "MMEB benchmark",
+    "retrieval tasks"
+  ],
+  "authors": [
+    "Tiancheng Gu",
+    "Kaicheng Yang",
+    "Kaichen Zhang",
+    "Xiang An",
+    "Ziyong Feng",
+    "Yueyi Zhang",
+    "Weidong Cai",
+    "Jiankang Deng",
+    "Lidong Bing"
+  ]
+}

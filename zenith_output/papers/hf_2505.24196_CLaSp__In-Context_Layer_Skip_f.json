@@ -1,0 +1,32 @@
+{
+  "id": "2505.24196",
+  "title": "CLaSp: In-Context Layer Skip for Self-Speculative Decoding",
+  "abstract": "Speculative decoding (SD) is a promising method for accelerating the decoding\nprocess of Large Language Models (LLMs). The efficiency of SD primarily hinges\non the consistency between the draft model and the verify model. However,\nexisting drafting approaches typically require additional modules to be\ntrained, which can be challenging to implement and ensure compatibility across\nvarious LLMs. In this paper, we propose CLaSp, an in-context layer-skipping\nstrategy for self-speculative decoding. Unlike prior methods, CLaSp does not\nrequire additional drafting modules or extra training. Instead, it employs a\nplug-and-play mechanism by skipping intermediate layers of the verify model to\nconstruct a compressed draft model. Specifically, we develop a dynamic\nprogramming algorithm that optimizes the layer-skipping process by leveraging\nthe complete hidden states from the last verification stage as an objective.\nThis enables CLaSp to dynamically adjust its layer-skipping strategy after each\nverification stage, without relying on pre-optimized sets of skipped layers.\nExperimental results across diverse downstream tasks demonstrate that CLaSp\nachieves a speedup of 1.3x ~ 1.7x on LLaMA3 series models without altering the\noriginal distribution of the generated text.",
+  "hf_url": "https://huggingface.co/papers/2505.24196",
+  "arxiv_url": "https://arxiv.org/abs/2505.24196",
+  "published_at": "2025-05-30T04:15:06.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "speculative decoding",
+    "large language models",
+    "draft model",
+    "verify model",
+    "in-context layer-skipping",
+    "dynamic programming algorithm",
+    "hidden states",
+    "verification stage"
+  ],
+  "authors": [
+    "Longze Chen",
+    "Renke Shan",
+    "Huiming Wang",
+    "Lu Wang",
+    "Ziqiang Liu",
+    "Run Luo",
+    "Jiawei Wang",
+    "Hamid Alinejad-Rokny",
+    "Min Yang"
+  ]
+}

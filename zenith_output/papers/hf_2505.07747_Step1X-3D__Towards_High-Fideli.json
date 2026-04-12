@@ -1,0 +1,43 @@
+{
+  "id": "2505.07747",
+  "title": "Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured\n  3D Assets",
+  "abstract": "While generative artificial intelligence has advanced significantly across\ntext, image, audio, and video domains, 3D generation remains comparatively\nunderdeveloped due to fundamental challenges such as data scarcity, algorithmic\nlimitations, and ecosystem fragmentation. To this end, we present Step1X-3D, an\nopen framework addressing these challenges through: (1) a rigorous data\ncuration pipeline processing >5M assets to create a 2M high-quality dataset\nwith standardized geometric and textural properties; (2) a two-stage 3D-native\narchitecture combining a hybrid VAE-DiT geometry generator with an\ndiffusion-based texture synthesis module; and (3) the full open-source release\nof models, training code, and adaptation modules. For geometry generation, the\nhybrid VAE-DiT component produces TSDF representations by employing\nperceiver-based latent encoding with sharp edge sampling for detail\npreservation. The diffusion-based texture synthesis module then ensures\ncross-view consistency through geometric conditioning and latent-space\nsynchronization. Benchmark results demonstrate state-of-the-art performance\nthat exceeds existing open-source methods, while also achieving competitive\nquality with proprietary solutions. Notably, the framework uniquely bridges the\n2D and 3D generation paradigms by supporting direct transfer of 2D control\ntechniques~(e.g., LoRA) to 3D synthesis. By simultaneously advancing data\nquality, algorithmic fidelity, and reproducibility, Step1X-3D aims to establish\nnew standards for open research in controllable 3D asset generation.",
+  "hf_url": "https://huggingface.co/papers/2505.07747",
+  "arxiv_url": "https://arxiv.org/abs/2505.07747",
+  "published_at": "2025-05-12T16:56:30.000Z",
+  "upvotes": 61,
+  "github_url": "https://github.com/stepfun-ai/Step1X-3D",
+  "org": null,
+  "tags": [
+    "hybrid VAE-DiT",
+    "diffusion-based texture synthesis",
+    "TSDF representations",
+    "perceiver-based latent encoding",
+    "sharp edge sampling",
+    "cross-view consistency",
+    "geometric conditioning",
+    "latent-space synchronization",
+    "LoRA",
+    "3D-native architecture"
+  ],
+  "authors": [
+    "Weiyu Li",
+    "Xuanyang Zhang",
+    "Zheng Sun",
+    "Di Qi",
+    "Hao Li",
+    "Wei Cheng",
+    "Weiwei Cai",
+    "Shihao Wu",
+    "Jiarui Liu",
+    "Zihao Wang",
+    "Xiao Chen",
+    "Feipeng Tian",
+    "Jianxiong Pan",
+    "Zeming Li",
+    "Gang Yu",
+    "Xiangyu Zhang",
+    "Daxin Jiang",
+    "Ping Tan"
+  ]
+}

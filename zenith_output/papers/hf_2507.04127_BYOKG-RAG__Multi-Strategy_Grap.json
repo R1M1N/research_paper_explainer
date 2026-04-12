@@ -1,0 +1,38 @@
+{
+  "id": "2507.04127",
+  "title": "BYOKG-RAG: Multi-Strategy Graph Retrieval for Knowledge Graph Question\n  Answering",
+  "abstract": "Knowledge graph question answering (KGQA) presents significant challenges due\nto the structural and semantic variations across input graphs. Existing works\nrely on Large Language Model (LLM) agents for graph traversal and retrieval; an\napproach that is sensitive to traversal initialization, as it is prone to\nentity linking errors and may not generalize well to custom (\"bring-your-own\")\nKGs. We introduce BYOKG-RAG, a framework that enhances KGQA by synergistically\ncombining LLMs with specialized graph retrieval tools. In BYOKG-RAG, LLMs\ngenerate critical graph artifacts (question entities, candidate answers,\nreasoning paths, and OpenCypher queries), and graph tools link these artifacts\nto the KG and retrieve relevant graph context. The retrieved context enables\nthe LLM to iteratively refine its graph linking and retrieval, before final\nanswer generation. By retrieving context from different graph tools, BYOKG-RAG\noffers a more general and robust solution for QA over custom KGs. Through\nexperiments on five benchmarks spanning diverse KG types, we demonstrate that\nBYOKG-RAG outperforms the second-best graph retrieval method by 4.5% points\nwhile showing better generalization to custom KGs. BYOKG-RAG framework is\nopen-sourced at https://github.com/awslabs/graphrag-toolkit.",
+  "hf_url": "https://huggingface.co/papers/2507.04127",
+  "arxiv_url": "https://arxiv.org/abs/2507.04127",
+  "published_at": "2025-07-05T18:47:14.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/awslabs/graphrag-toolkit",
+  "org": null,
+  "tags": [
+    "Large Language Model (LLM)",
+    "graph traversal",
+    "entity linking",
+    "BYOKG-RAG",
+    "graph retrieval tools",
+    "question entities",
+    "candidate answers",
+    "reasoning paths",
+    "OpenCypher queries",
+    "graph linking",
+    "graph context",
+    "iterative refinement",
+    "custom KGs",
+    "generalization"
+  ],
+  "authors": [
+    "Costas Mavromatis",
+    "Soji Adeshina",
+    "Vassilis N. Ioannidis",
+    "Zhen Han",
+    "Qi Zhu",
+    "Ian Robinson",
+    "Bryan Thompson",
+    "Huzefa Rangwala",
+    "George Karypis"
+  ]
+}

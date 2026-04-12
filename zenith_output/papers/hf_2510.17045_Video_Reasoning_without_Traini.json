@@ -1,0 +1,29 @@
+{
+  "id": "2510.17045",
+  "title": "Video Reasoning without Training",
+  "abstract": "Video reasoning using Large Multimodal Models (LMMs) relies on costly\nreinforcement learning (RL) and verbose chain-of-thought, resulting in\nsubstantial computational overhead during both training and inference.\nMoreover, the mechanisms that control the thinking process in these reasoning\nmodels are very limited. In this paper, using entropy of the model's output as\na signal, we discover that the high-quality models go through a series of\nmicro-explorations and micro-exploitations which keep the reasoning process\ngrounded (i.e., avoid excessive randomness while the model is exploring or\nthinking through an answer). We further observe that once this \"thinking\"\nprocess is over, more accurate models demonstrate a better convergence by\nreducing the entropy significantly via a final exploitation phase (i.e., a more\ncertain convergence towards a solution trajectory). We then use these novel,\ntheoretically-grounded insights to tune the model's behavior directly at\ninference, without using any RL or supervised fine-tuning. Specifically, during\ninference, our proposed approach called V-Reason (Video-Reason) adapts the\nvalue cache of the LMM via a few optimization steps on a small, trainable\ncontroller using an entropy-based objective, i.e., no supervision from any\ndataset or RL is necessary. This tuning improves the model's micro-exploration\nand exploitation behavior during inference. Our experiments show that our\nproposed method achieves significant improvements over the base\ninstruction-tuned models across several video reasoning datasets, narrowing the\ngap with RL-trained models to within 0.6% average accuracy without any\ntraining, while offering massive efficiency benefits: output tokens are reduced\nby 58.6% compared to the RL model.",
+  "hf_url": "https://huggingface.co/papers/2510.17045",
+  "arxiv_url": "https://arxiv.org/abs/2510.17045",
+  "published_at": "2025-10-19T23:17:13.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": "qualcomm",
+  "tags": [
+    "Large Multimodal Models",
+    "reinforcement learning",
+    "entropy",
+    "micro-explorations",
+    "micro-exploitations",
+    "value cache",
+    "entropy-based objective",
+    "video reasoning datasets"
+  ],
+  "authors": [
+    "Deepak Sridhar",
+    "Kartikeya Bhardwaj",
+    "Jeya Pradha Jeyaraj",
+    "Nuno Vasconcelos",
+    "Ankita Nayak",
+    "Harris Teague"
+  ]
+}

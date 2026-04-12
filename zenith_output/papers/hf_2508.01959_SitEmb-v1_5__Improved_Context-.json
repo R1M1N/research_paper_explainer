@@ -1,0 +1,31 @@
+{
+  "id": "2508.01959",
+  "title": "SitEmb-v1.5: Improved Context-Aware Dense Retrieval for Semantic\n  Association and Long Story Comprehension",
+  "abstract": "Retrieval-augmented generation (RAG) over long documents typically involves\nsplitting the text into smaller chunks, which serve as the basic units for\nretrieval. However, due to dependencies across the original document,\ncontextual information is often essential for accurately interpreting each\nchunk. To address this, prior work has explored encoding longer context windows\nto produce embeddings for longer chunks. Despite these efforts, gains in\nretrieval and downstream tasks remain limited. This is because (1) longer\nchunks strain the capacity of embedding models due to the increased amount of\ninformation they must encode, and (2) many real-world applications still\nrequire returning localized evidence due to constraints on model or human\nbandwidth.\n  We propose an alternative approach to this challenge by representing short\nchunks in a way that is conditioned on a broader context window to enhance\nretrieval performance -- i.e., situating a chunk's meaning within its context.\nWe further show that existing embedding models are not well-equipped to encode\nsuch situated context effectively, and thus introduce a new training paradigm\nand develop the situated embedding models (SitEmb). To evaluate our method, we\ncurate a book-plot retrieval dataset specifically designed to assess situated\nretrieval capabilities. On this benchmark, our SitEmb-v1 model based on BGE-M3\nsubstantially outperforms state-of-the-art embedding models, including several\nwith up to 7-8B parameters, with only 1B parameters. Our 8B SitEmb-v1.5 model\nfurther improves performance by over 10% and shows strong results across\ndifferent languages and several downstream applications.",
+  "hf_url": "https://huggingface.co/papers/2508.01959",
+  "arxiv_url": "https://arxiv.org/abs/2508.01959",
+  "published_at": "2025-08-03T23:59:31.000Z",
+  "upvotes": 59,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Retrieval-augmented generation (RAG)",
+    "context window",
+    "embedding models",
+    "situated context",
+    "situated embedding models (SitEmb)",
+    "BGE-M3",
+    "downstream applications"
+  ],
+  "authors": [
+    "Junjie Wu",
+    "Jiangnan Li",
+    "Yuqing Li",
+    "Lemao Liu",
+    "Liyan Xu",
+    "Jiwei Li",
+    "Dit-Yan Yeung",
+    "Jie Zhou",
+    "Mo Yu"
+  ]
+}

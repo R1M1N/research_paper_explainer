@@ -1,0 +1,39 @@
+{
+  "id": "2505.18454",
+  "title": "Hybrid Latent Reasoning via Reinforcement Learning",
+  "abstract": "Recent advances in large language models (LLMs) have introduced latent\nreasoning as a promising alternative to autoregressive reasoning. By performing\ninternal computation with hidden states from previous steps, latent reasoning\nbenefit from more informative features rather than sampling a discrete\nchain-of-thought (CoT) path. Yet latent reasoning approaches are often\nincompatible with LLMs, as their continuous paradigm conflicts with the\ndiscrete nature of autoregressive generation. Moreover, these methods rely on\nCoT traces for training and thus fail to exploit the inherent reasoning\npatterns of LLMs. In this work, we explore latent reasoning by leveraging the\nintrinsic capabilities of LLMs via reinforcement learning (RL). To this end, we\nintroduce hybrid reasoning policy optimization (HRPO), an RL-based hybrid\nlatent reasoning approach that (1) integrates prior hidden states into sampled\ntokens with a learnable gating mechanism, and (2) initializes training with\npredominantly token embeddings while progressively incorporating more hidden\nfeatures. This design maintains LLMs' generative capabilities and incentivizes\nhybrid reasoning using both discrete and continuous representations. In\naddition, the hybrid HRPO introduces stochasticity into latent reasoning via\ntoken sampling, thereby enabling RL-based optimization without requiring CoT\ntrajectories. Extensive evaluations across diverse benchmarks show that HRPO\noutperforms prior methods in both knowledge- and reasoning-intensive tasks.\nFurthermore, HRPO-trained LLMs remain interpretable and exhibit intriguing\nbehaviors like cross-lingual patterns and shorter completion lengths,\nhighlighting the potential of our RL-based approach and offer insights for\nfuture work in latent reasoning.",
+  "hf_url": "https://huggingface.co/papers/2505.18454",
+  "arxiv_url": "https://arxiv.org/abs/2505.18454",
+  "published_at": "2025-05-24T01:26:16.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/yueeeeeeee/hrpo",
+  "org": null,
+  "tags": [
+    "latent reasoning",
+    "autoregressive reasoning",
+    "hidden states",
+    "chain-of-thought (CoT)",
+    "reinforcement learning (RL)",
+    "hybrid reasoning",
+    "HRPO",
+    "token embeddings",
+    "generative capabilities",
+    "discrete representations",
+    "continuous representations",
+    "stochasticity",
+    "token sampling",
+    "cross-lingual patterns",
+    "completion lengths"
+  ],
+  "authors": [
+    "Zhenrui Yue",
+    "Bowen Jin",
+    "Huimin Zeng",
+    "Honglei Zhuang",
+    "Zhen Qin",
+    "Jinsung Yoon",
+    "Lanyu Shang",
+    "Jiawei Han",
+    "Dong Wang"
+  ]
+}

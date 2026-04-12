@@ -1,0 +1,28 @@
+{
+  "id": "2503.07103",
+  "title": "Quantizing Large Language Models for Code Generation: A Differentiated\n  Replication",
+  "abstract": "Large Language Models (LLMs) have shown an impressive capability in code\ngeneration and, specifically, to automatically implement requirements described\nin natural language. The LLM effectiveness generally increases with its size:\nThe higher the number of LLM's trainable parameters the better its ability to\nimplement code. However, when it comes to deploying LLM-based code generators,\nlarger LLMs pose significant challenges related to their memory (and,\nconsequently, carbon) footprint. A previous work by Wei et al. proposed to\nleverage quantization techniques to reduce the memory footprint of LLM-based\ncode generators without substantially degrading their effectiveness. In short,\nthey studied LLMs featuring up to 16B parameters, quantizing their precision\nfrom floating point 32 bits down to int 8 bits and showing their limited impact\non code generation performance. Given the fast pace at which LLM capabilities\nand quantization techniques are evolving, in this work we present a\ndifferentiated replication of the work by Wei et al. in which we consider (i)\non the one side, more recent and larger code-related LLMs, of up to 34B\nparameters; (ii) the latest advancements in model quantization techniques,\nwhich allow pushing the compression to the extreme quantization level of 2 bits\nper model parameter and; (iii) different types of calibration datasets to guide\nthe quantization process, including code-specific ones. Our empirical\nevaluation reveals that the new frontier for LLM quantization is 4-bit\nprecision, resulting in an average memory footprint reduction of 70% compared\nto the original model without observing any significant decrease in\nperformance. Additionally, when the quantization becomes even more extreme (3\nand 2 bits), a code-specific calibration dataset helps to limit the loss of\nperformance.",
+  "hf_url": "https://huggingface.co/papers/2503.07103",
+  "arxiv_url": "https://arxiv.org/abs/2503.07103",
+  "published_at": "2025-03-10T09:26:08.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "code generation",
+    "trainable parameters",
+    "memory footprint",
+    "carbon footprint",
+    "quantization techniques",
+    "precision",
+    "calibration datasets"
+  ],
+  "authors": [
+    "Alessandro Giagnorio",
+    "Antonio Mastropaolo",
+    "Saima Afrin",
+    "Massimiliano Di Penta",
+    "Gabriele Bavota"
+  ]
+}

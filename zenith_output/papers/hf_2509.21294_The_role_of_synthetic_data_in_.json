@@ -1,0 +1,37 @@
+{
+  "id": "2509.21294",
+  "title": "The role of synthetic data in Multilingual, Multi-cultural AI systems:\n  Lessons from Indic Languages",
+  "abstract": "Developing AI systems that operate effectively across languages while\nremaining culturally grounded is a long-standing challenge, particularly in\nlow-resource settings. Synthetic data provides a promising avenue, yet its\neffectiveness in multilingual and multicultural contexts remains underexplored.\nWe investigate the creation and impact of synthetic, culturally contextualized\ndatasets for Indian languages through a bottom-up generation strategy that\nprompts large open-source LLMs (>= 235B parameters) to ground data generation\nin language-specific Wikipedia content. This approach complements the dominant\ntop-down paradigm of translating synthetic datasets from high-resource\nlanguages such as English. We introduce Updesh, a high-quality large-scale\nsynthetic instruction-following dataset comprising 9.5M data points across 13\nIndian languages, encompassing diverse reasoning and generative tasks with an\nemphasis on long-context, multi-turn capabilities, and alignment with Indian\ncultural contexts. A comprehensive evaluation incorporating both automated\nmetrics and human annotation across 10k assessments indicates that generated\ndata is high quality; though, human evaluation highlights areas for further\nimprovement. Additionally, we perform downstream evaluations by fine-tuning\nmodels on our dataset and assessing the performance across 15 diverse\nmultilingual datasets. Models trained on Updesh consistently achieve\nsignificant gains on generative tasks and remain competitive on multiple-choice\nstyle NLU tasks. Notably, relative improvements are most pronounced in low and\nmedium-resource languages, narrowing their gap with high-resource languages.\nThese findings provide empirical evidence that effective multilingual AI\nrequires multi-faceted data curation and generation strategies that incorporate\ncontext-aware, culturally grounded methodologies.",
+  "hf_url": "https://huggingface.co/papers/2509.21294",
+  "arxiv_url": "https://arxiv.org/abs/2509.21294",
+  "published_at": "2025-09-25T15:13:00.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": "microsoft",
+  "tags": [
+    "LLMs",
+    "large-scale synthetic instruction-following dataset",
+    "Updesh",
+    "long-context",
+    "multi-turn capabilities",
+    "cultural contexts",
+    "automated metrics",
+    "human annotation",
+    "fine-tuning",
+    "generative tasks",
+    "multiple-choice style NLU tasks",
+    "multilingual datasets",
+    "low-resource languages",
+    "medium-resource languages",
+    "high-resource languages"
+  ],
+  "authors": [
+    "Pranjal A. Chitale",
+    "Varun Gumma",
+    "Sanchit Ahuja",
+    "Prashant Kodali",
+    "Manan Uppadhyay",
+    "Deepthi Sudharsan",
+    "Sunayana Sitaram"
+  ]
+}

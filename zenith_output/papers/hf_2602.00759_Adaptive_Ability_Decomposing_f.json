@@ -1,0 +1,30 @@
+{
+  "id": "2602.00759",
+  "title": "Adaptive Ability Decomposing for Unlocking Large Reasoning Model Effective Reinforcement Learning",
+  "abstract": "Reinforcement learning with verifiable rewards (RLVR) has shown great potential to enhance the reasoning ability of large language models (LLMs). However, due to the limited amount of information provided during the RLVR process, the model can only engage in largely blind exploration, which often results in failure on challenging problems. To provide additional information for the RLVR process without relying on a teacher model, we propose A^2D, an Adaptive Ability Decomposing method for enhancing the effectiveness of RLVR. Specifically, we first train a decomposer via RLVR without distillation, enabling it to decompose complex questions into a set of simpler sub-questions. Next, we use this decomposer to annotate sub-questions for each question in the training dataset, and then train the reasoner under RLVR with sub-question guidance. To better understand A^2D, we first compare its performance with competitive baselines, showing its effectiveness. Next, we observe that our method functions as a plug-and-play module that can be applied to different RLVR algorithms. Furthermore, we conduct an analysis of the decomposer, revealing how the RLVR process affects its performance and behavior, and which type of guidance is better suited for enhancing the reasoner's exploration and exploitation abilities.",
+  "hf_url": "https://huggingface.co/papers/2602.00759",
+  "arxiv_url": "https://arxiv.org/abs/2602.00759",
+  "published_at": "2026-01-31T14:48:23.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": "RUC-AIBOX",
+  "tags": [
+    "reinforcement learning with verifiable rewards",
+    "large language models",
+    "blind exploration",
+    "adaptive ability decomposing",
+    "decomposer",
+    "sub-questions",
+    "reasoner",
+    "plug-and-play module",
+    "exploration",
+    "exploitation"
+  ],
+  "authors": [
+    "Zhipeng Chen",
+    "Xiaobo Qin",
+    "Wayne Xin Zhao",
+    "Youbin Wu",
+    "Ji-Rong Wen"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2503.07274",
+  "title": "Efficient Distillation of Classifier-Free Guidance using Adapters",
+  "abstract": "While classifier-free guidance (CFG) is essential for conditional diffusion\nmodels, it doubles the number of neural function evaluations (NFEs) per\ninference step. To mitigate this inefficiency, we introduce adapter guidance\ndistillation (AGD), a novel approach that simulates CFG in a single forward\npass. AGD leverages lightweight adapters to approximate CFG, effectively\ndoubling the sampling speed while maintaining or even improving sample quality.\nUnlike prior guidance distillation methods that tune the entire model, AGD\nkeeps the base model frozen and only trains minimal additional parameters\n(sim2%) to significantly reduce the resource requirement of the distillation\nphase. Additionally, this approach preserves the original model weights and\nenables the adapters to be seamlessly combined with other checkpoints derived\nfrom the same base model. We also address a key mismatch between training and\ninference in existing guidance distillation methods by training on CFG-guided\ntrajectories instead of standard diffusion trajectories. Through extensive\nexperiments, we show that AGD achieves comparable or superior FID to CFG across\nmultiple architectures with only half the NFEs. Notably, our method enables the\ndistillation of large models (sim2.6B parameters) on a single consumer GPU\nwith 24 GB of VRAM, making it more accessible than previous approaches that\nrequire multiple high-end GPUs. We will publicly release the implementation of\nour method.",
+  "hf_url": "https://huggingface.co/papers/2503.07274",
+  "arxiv_url": "https://arxiv.org/abs/2503.07274",
+  "published_at": "2025-03-10T12:55:08.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/cristianpjensen/agd",
+  "org": null,
+  "tags": [
+    "classifier-free guidance",
+    "conditional diffusion models",
+    "neural function evaluations",
+    "adapter guidance distillation",
+    "lightweight adapters",
+    "guidance distillation",
+    "sampling speed",
+    "model weights",
+    "CFG-guided trajectories",
+    "standard diffusion trajectories",
+    "FID"
+  ],
+  "authors": [
+    "Cristian Perez Jensen",
+    "Seyedmorteza Sadat"
+  ]
+}

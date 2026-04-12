@@ -1,0 +1,37 @@
+{
+  "id": "2602.05929",
+  "title": "KV-CoRE: Benchmarking Data-Dependent Low-Rank Compressibility of KV-Caches in LLMs",
+  "abstract": "Large language models rely on kv-caches to avoid redundant computation during autoregressive decoding, but as context length grows, reading and writing the cache can quickly saturate GPU memory bandwidth. Recent work has explored KV-cache compression, yet most approaches neglect the data-dependent nature of kv-caches and their variation across layers. We introduce KV-CoRE KV-cache Compressibility by Rank Evaluation), an SVD-based method for quantifying the data-dependent low-rank compressibility of kv-caches. KV-CoRE computes the optimal low-rank approximation under the Frobenius norm and, being gradient-free and incremental, enables efficient dataset-level, layer-wise evaluation. Using this method, we analyze multiple models and datasets spanning five English domains and sixteen languages, uncovering systematic patterns that link compressibility to model architecture, training data, and language coverage. As part of this analysis, we employ the Normalized Effective Rank as a metric of compressibility and show that it correlates strongly with performance degradation under compression. Our study establishes a principled evaluation framework and the first large-scale benchmark of kv-cache compressibility in LLMs, offering insights for dynamic, data-aware compression and data-centric model development.",
+  "hf_url": "https://huggingface.co/papers/2602.05929",
+  "arxiv_url": "https://arxiv.org/abs/2602.05929",
+  "published_at": "2026-02-05T17:41:57.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": "Tele-AI",
+  "tags": [
+    "KV-cache",
+    "SVD-based method",
+    "low-rank approximation",
+    "Frobenius norm",
+    "gradient-free",
+    "incremental evaluation",
+    "Normalized Effective Rank",
+    "compressibility",
+    "autoregressive decoding",
+    "GPU memory bandwidth",
+    "KV-cache compression",
+    "dataset-level evaluation",
+    "layer-wise evaluation"
+  ],
+  "authors": [
+    "Jian Chen",
+    "Zhuoran Wang",
+    "Jiayu Qin",
+    "Ming Li",
+    "Meng Wang",
+    "Changyou Chen",
+    "Yin Chen",
+    "Qizhen Weng",
+    "Yirui Liu"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2505.23387",
+  "title": "Afterburner: Reinforcement Learning Facilitates Self-Improving Code\n  Efficiency Optimization",
+  "abstract": "Large Language Models (LLMs) generate functionally correct solutions but\noften fall short in code efficiency, a critical bottleneck for real-world\ndeployment. In this paper, we introduce a novel test-time iterative\noptimization framework to address this, employing a closed-loop system where\nLLMs iteratively refine code based on empirical performance feedback from an\nexecution sandbox. We explore three training strategies: Supervised Fine-Tuning\n(SFT), Direct Preference Optimization (DPO), and Group Relative Policy\nOptimization~(GRPO). Experiments on our Venus dataset and the APPS benchmark\nshow that SFT and DPO rapidly saturate in efficiency gains. In contrast, GRPO,\nusing reinforcement learning (RL) with execution feedback, continuously\noptimizes code performance, significantly boosting both pass@1 (from 47% to\n62%) and the likelihood of outperforming human submissions in efficiency (from\n31% to 45%). Our work demonstrates effective test-time code efficiency\nimprovement and critically reveals the power of RL in teaching LLMs to truly\nself-improve code efficiency.",
+  "hf_url": "https://huggingface.co/papers/2505.23387",
+  "arxiv_url": "https://arxiv.org/abs/2505.23387",
+  "published_at": "2025-05-29T12:14:29.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/Elfsong/Afterburner",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "iterative optimization",
+    "closed-loop system",
+    "empirical performance feedback",
+    "Supervised Fine-Tuning",
+    "Direct Preference Optimization",
+    "Group Relative Policy Optimization",
+    "reinforcement learning",
+    "pass@1",
+    "Venus dataset",
+    "APPS benchmark"
+  ],
+  "authors": [
+    "Mingzhe Du",
+    "Luu Tuan Tuan",
+    "Yue Liu",
+    "Yuhao Qing",
+    "Dong Huang",
+    "Xinyi He",
+    "Qian Liu",
+    "Zejun Ma",
+    "See-kiong Ng"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2602.03677",
+  "title": "Instruction Anchors: Dissecting the Causal Dynamics of Modality Arbitration",
+  "abstract": "Modality following serves as the capacity of multimodal large language models (MLLMs) to selectively utilize multimodal contexts based on user instructions. It is fundamental to ensuring safety and reliability in real-world deployments. However, the underlying mechanisms governing this decision-making process remain poorly understood. In this paper, we investigate its working mechanism through an information flow lens. Our findings reveal that instruction tokens function as structural anchors for modality arbitration: Shallow attention layers perform non-selective information transfer, routing multimodal cues to these anchors as a latent buffer; Modality competition is resolved within deep attention layers guided by the instruction intent, while MLP layers exhibit semantic inertia, acting as an adversarial force. Furthermore, we identify a sparse set of specialized attention heads that drive this arbitration. Causal interventions demonstrate that manipulating a mere 5% of these critical heads can decrease the modality-following ratio by 60% through blocking, or increase it by 60% through targeted amplification of failed samples. Our work provides a substantial step toward model transparency and offers a principled framework for the orchestration of multimodal information in MLLMs.",
+  "hf_url": "https://huggingface.co/papers/2602.03677",
+  "arxiv_url": "https://arxiv.org/abs/2602.03677",
+  "published_at": "2026-02-03T15:59:24.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "instruction tokens",
+    "modality arbitration",
+    "attention layers",
+    "multimodal cues",
+    "semantic inertia",
+    "attention heads",
+    "causal interventions",
+    "information flow lens"
+  ],
+  "authors": [
+    "Yu Zhang",
+    "Mufan Xu",
+    "Xuefeng Bai",
+    "Kehai chen",
+    "Pengfei Zhang",
+    "Yang Xiang",
+    "Min Zhang"
+  ]
+}

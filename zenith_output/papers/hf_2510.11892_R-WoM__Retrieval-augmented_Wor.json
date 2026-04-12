@@ -1,0 +1,33 @@
+{
+  "id": "2510.11892",
+  "title": "R-WoM: Retrieval-augmented World Model For Computer-use Agents",
+  "abstract": "Large Language Models (LLMs) can serve as world models to enhance agent\ndecision-making in digital environments by simulating future states and\npredicting action outcomes, potentially eliminating costly trial-and-error\nexploration. However, this capability is fundamentally limited by LLMs'\ntendency toward hallucination and their reliance on static training knowledge,\nwhich can lead to compounding errors that inhibit long-horizon simulations. To\nsystematically investigate whether LLMs are appropriate for world modeling, we\nprobe two core capabilities of world models--future state prediction and reward\nestimation--through three tasks: next-state identification, full-procedure\nplanning alignment, and milestone transition recognition. Our analysis shows\nthat while LLMs effectively capture immediate next states and identify\nmeaningful state transitions, their performance rapidly degrades in\nfull-procedure planning. This highlights LLMs' limitations in reliably modeling\nenvironment dynamics over long horizons. To address these limitations, we\npropose the Retrieval-augmented World Model (R-WoM), which grounds LLM\nsimulations by incorporating factual, up-to-date knowledge retrieved from\nexternal tutorials. Experiments show that R-WoM achieves substantial\nimprovements of up to 25.3% (OSWorld) and 18.1% (WebArena) compared to\nbaselines, with particular advantages in longer-horizon simulations.",
+  "hf_url": "https://huggingface.co/papers/2510.11892",
+  "arxiv_url": "https://arxiv.org/abs/2510.11892",
+  "published_at": "2025-10-13T19:52:04.000Z",
+  "upvotes": 22,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "world models",
+    "future state prediction",
+    "reward estimation",
+    "next-state identification",
+    "full-procedure planning",
+    "milestone transition recognition",
+    "Retrieval-augmented World Model",
+    "R-WoM",
+    "OSWorld",
+    "WebArena"
+  ],
+  "authors": [
+    "Kai Mei",
+    "Jiang Guo",
+    "Shuaichen Chang",
+    "Mingwen Dong",
+    "Dongkyu Lee",
+    "Xing Niu",
+    "Jiarong Jiang"
+  ]
+}

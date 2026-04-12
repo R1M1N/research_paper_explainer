@@ -1,0 +1,29 @@
+{
+  "id": "2512.11150",
+  "title": "Causal Judge Evaluation: Calibrated Surrogate Metrics for LLM Systems",
+  "abstract": "LLM-as-judge evaluation has become the de facto standard for scaling model assessment, but the practice is statistically unsound: uncalibrated scores can invert preferences, naive confidence intervals on uncalibrated scores achieve near-0% coverage, and importance-weighted estimators collapse under limited overlap despite high effective sample size (ESS). We introduce Causal Judge Evaluation (CJE), a framework that fixes all three failures. On n=4,961 Chatbot Arena prompts (after filtering from 5k), CJE achieves 99% pairwise ranking accuracy at full sample size (94% averaged across configurations), matching oracle quality, at 14x lower cost (for ranking 5 policies) by calibrating a 16x cheaper judge on just 5% oracle labels (~250 labels). CJE combines three components: (i) AutoCal-R, reward calibration via mean-preserving isotonic regression; (ii) SIMCal-W, weight stabilization via stacking of S-monotone candidates; and (iii) Oracle-Uncertainty Aware (OUA) inference that propagates calibration uncertainty into confidence intervals. We formalize the Coverage-Limited Efficiency (CLE) diagnostic, which explains why IPS-style estimators fail even when ESS exceeds 90%: the logger rarely visits regions where target policies concentrate. Key findings: SNIPS inverts rankings even with reward calibration (38% pairwise, negative Kendall's tau) due to weight instability; calibrated IPS remains near-random (47%) despite weight stabilization, consistent with CLE; OUA improves coverage from near-0% to ~86% (Direct) and ~96% (stacked-DR), where naive intervals severely under-cover.",
+  "hf_url": "https://huggingface.co/papers/2512.11150",
+  "arxiv_url": "https://arxiv.org/abs/2512.11150",
+  "published_at": "2025-12-11T22:16:24.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/cimo-labs/cje",
+  "org": null,
+  "tags": [
+    "LLM-as-judge evaluation",
+    "causal inference",
+    "reward calibration",
+    "mean-preserving isotonic regression",
+    "S-monotone candidates",
+    "weight stabilization",
+    "oracle uncertainty aware inference",
+    "coverage-limited efficiency",
+    "importance-weighted estimators",
+    "pairwise ranking accuracy",
+    "effective sample size",
+    "Kendall's tau",
+    "confidence intervals"
+  ],
+  "authors": [
+    "Eddie Landesberg"
+  ]
+}

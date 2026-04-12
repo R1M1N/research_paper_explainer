@@ -1,0 +1,34 @@
+{
+  "id": "2508.00890",
+  "title": "AgentTTS: Large Language Model Agent for Test-time Compute-optimal\n  Scaling Strategy in Complex Tasks",
+  "abstract": "Test-time scaling (TTS) enhances the performance of large language models\n(LLMs) by allocating additional compute resources during inference. However,\nexisting research primarily investigates TTS in single-stage tasks; while many\nreal-world problems are multi-stage complex tasks, composed of a sequence of\nheterogeneous subtasks with each subtask requires LLM of specific capability.\nTherefore, we study a novel problem: the test-time compute-optimal scaling in\nmulti-stage complex tasks, aiming to select suitable models and allocate\nbudgets per subtask to maximize overall performance. TTS in multi-stage tasks\nintroduces two fundamental challenges: (i) The combinatorial search space of\nmodel and budget allocations, combined with the high cost of inference, makes\nbrute-force search impractical. (ii) The optimal model and budget allocations\nacross subtasks are interdependent, increasing the complexity of the\ncompute-optimal search. To address this gap, we conduct extensive pilot\nexperiments on four tasks across six datasets, deriving three empirical\ninsights characterizing the behavior of LLMs in multi-stage complex tasks.\nInformed by these insights, we propose AgentTTS, an LLM-agent-based framework\nthat autonomously searches for compute-optimal allocations through iterative\nfeedback-driven interactions with the execution environment. Experimental\nresults demonstrate that AgentTTS significantly outperforms traditional and\nother LLM-based baselines in search efficiency, and shows improved robustness\nto varying training set sizes and enhanced interpretability.",
+  "hf_url": "https://huggingface.co/papers/2508.00890",
+  "arxiv_url": "https://arxiv.org/abs/2508.00890",
+  "published_at": "2025-07-26T19:21:18.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "test-time scaling",
+    "large language models",
+    "multi-stage complex tasks",
+    "combinatorial search space",
+    "inference cost",
+    "compute-optimal scaling",
+    "AgentTTS",
+    "iterative feedback-driven interactions"
+  ],
+  "authors": [
+    "Fali Wang",
+    "Hui Liu",
+    "Zhenwei Dai",
+    "Jingying Zeng",
+    "Zhiwei Zhang",
+    "Zongyu Wu",
+    "Chen Luo",
+    "Zhen Li",
+    "Xianfeng Tang",
+    "Qi He",
+    "Suhang Wang"
+  ]
+}

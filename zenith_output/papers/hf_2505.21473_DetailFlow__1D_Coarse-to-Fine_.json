@@ -1,0 +1,39 @@
+{
+  "id": "2505.21473",
+  "title": "DetailFlow: 1D Coarse-to-Fine Autoregressive Image Generation via\n  Next-Detail Prediction",
+  "abstract": "This paper presents DetailFlow, a coarse-to-fine 1D autoregressive (AR) image\ngeneration method that models images through a novel next-detail prediction\nstrategy. By learning a resolution-aware token sequence supervised with\nprogressively degraded images, DetailFlow enables the generation process to\nstart from the global structure and incrementally refine details. This\ncoarse-to-fine 1D token sequence aligns well with the autoregressive inference\nmechanism, providing a more natural and efficient way for the AR model to\ngenerate complex visual content. Our compact 1D AR model achieves high-quality\nimage synthesis with significantly fewer tokens than previous approaches, i.e.\nVAR/VQGAN. We further propose a parallel inference mechanism with\nself-correction that accelerates generation speed by approximately 8x while\nreducing accumulation sampling error inherent in teacher-forcing supervision.\nOn the ImageNet 256x256 benchmark, our method achieves 2.96 gFID with 128\ntokens, outperforming VAR (3.3 FID) and FlexVAR (3.05 FID), which both require\n680 tokens in their AR models. Moreover, due to the significantly reduced token\ncount and parallel inference mechanism, our method runs nearly 2x faster\ninference speed compared to VAR and FlexVAR. Extensive experimental results\ndemonstrate DetailFlow's superior generation quality and efficiency compared to\nexisting state-of-the-art methods.",
+  "hf_url": "https://huggingface.co/papers/2505.21473",
+  "arxiv_url": "https://arxiv.org/abs/2505.21473",
+  "published_at": "2025-05-27T17:45:21.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/ByteFlow-AI/DetailFlow",
+  "org": null,
+  "tags": [
+    "coarse-to-fine",
+    "autoregressive",
+    "token sequence",
+    "resolution-aware",
+    "autoregressive inference",
+    "parallel inference",
+    "self-correction",
+    "gFID",
+    "VAR",
+    "VQGAN",
+    "FlexVAR"
+  ],
+  "authors": [
+    "Yiheng Liu",
+    "Liao Qu",
+    "Huichao Zhang",
+    "Xu Wang",
+    "Yi Jiang",
+    "Yiming Gao",
+    "Hu Ye",
+    "Xian Li",
+    "Shuai Wang",
+    "Daniel K. Du",
+    "Shu Cheng",
+    "Zehuan Yuan",
+    "Xinglong Wu"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2505.10769",
+  "title": "Unifying Segment Anything in Microscopy with Multimodal Large Language\n  Model",
+  "abstract": "Accurate segmentation of regions of interest in biomedical images holds\nsubstantial value in image analysis. Although several foundation models for\nbiomedical segmentation have currently achieved excellent performance on\ncertain datasets, they typically demonstrate sub-optimal performance on unseen\ndomain data. We owe the deficiency to lack of vision-language knowledge before\nsegmentation. Multimodal Large Language Models (MLLMs) bring outstanding\nunderstanding and reasoning capabilities to multimodal tasks, which inspires us\nto leverage MLLMs to inject Vision-Language Knowledge (VLK), thereby enabling\nvision models to demonstrate superior generalization capabilities on\ncross-domain datasets. In this paper, we propose using MLLMs to guide SAM in\nlearning microscopy crose-domain data, unifying Segment Anything in Microscopy,\nnamed uLLSAM. Specifically, we propose the Vision-Language Semantic Alignment\n(VLSA) module, which injects VLK into Segment Anything Model (SAM). We find\nthat after SAM receives global VLK prompts, its performance improves\nsignificantly, but there are deficiencies in boundary contour perception.\nTherefore, we further propose Semantic Boundary Regularization (SBR) to prompt\nSAM. Our method achieves performance improvements of 7.71% in Dice and 12.10%\nin SA across 9 in-domain microscopy datasets, achieving state-of-the-art\nperformance. Our method also demonstrates improvements of 6.79% in Dice and\n10.08% in SA across 10 out-ofdomain datasets, exhibiting strong generalization\ncapabilities. Code is available at https://github.com/ieellee/uLLSAM.",
+  "hf_url": "https://huggingface.co/papers/2505.10769",
+  "arxiv_url": "https://arxiv.org/abs/2505.10769",
+  "published_at": "2025-05-16T00:55:56.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/ieellee/ullsam",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "MLLMs",
+    "Vision-Language Knowledge",
+    "VLK",
+    "Segment Anything Model",
+    "SAM",
+    "Vision-Language Semantic Alignment",
+    "VLSA",
+    "Semantic Boundary Regularization",
+    "SBR",
+    "Dice",
+    "SA"
+  ],
+  "authors": [
+    "Manyu Li",
+    "Ruian He",
+    "Zixian Zhang",
+    "Weimin Tan",
+    "Bo Yan"
+  ]
+}

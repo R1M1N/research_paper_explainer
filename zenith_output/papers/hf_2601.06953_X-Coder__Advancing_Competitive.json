@@ -1,0 +1,37 @@
+{
+  "id": "2601.06953",
+  "title": "X-Coder: Advancing Competitive Programming with Fully Synthetic Tasks, Solutions, and Tests",
+  "abstract": "Competitive programming presents great challenges for Code LLMs due to its intensive reasoning demands and high logical complexity. However, current Code LLMs still rely heavily on real-world data, which limits their scalability. In this paper, we explore a fully synthetic approach: training Code LLMs with entirely generated tasks, solutions, and test cases, to empower code reasoning models without relying on real-world data. To support this, we leverage feature-based synthesis to propose a novel data synthesis pipeline called SynthSmith. SynthSmith shows strong potential in producing diverse and challenging tasks, along with verified solutions and tests, supporting both supervised fine-tuning and reinforcement learning. Based on the proposed synthetic SFT and RL datasets, we introduce the X-Coder model series, which achieves a notable pass rate of 62.9 avg@8 on LiveCodeBench v5 and 55.8 on v6, outperforming DeepCoder-14B-Preview and AReal-boba2-14B despite having only 7B parameters. In-depth analysis reveals that scaling laws hold on our synthetic dataset, and we explore which dimensions are more effective to scale. We further provide insights into code-centric reinforcement learning and highlight the key factors that shape performance through detailed ablations and analysis. Our findings demonstrate that scaling high-quality synthetic data and adopting staged training can greatly advance code reasoning, while mitigating reliance on real-world coding data.",
+  "hf_url": "https://huggingface.co/papers/2601.06953",
+  "arxiv_url": "https://arxiv.org/abs/2601.06953",
+  "published_at": "2026-01-11T15:22:33.000Z",
+  "upvotes": 44,
+  "github_url": "https://github.com/JieWu02/X-Coder",
+  "org": "MicrosoftResearch",
+  "tags": [
+    "Code LLMs",
+    "synthetic data",
+    "feature-based synthesis",
+    "data synthesis pipeline",
+    "SynthSmith",
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "X-Coder model series",
+    "LiveCodeBench",
+    "scaling laws",
+    "staged training",
+    "code reasoning"
+  ],
+  "authors": [
+    "Jie Wu",
+    "Haoling Li",
+    "Xin Zhang",
+    "Jiani Guo",
+    "Jane Luo",
+    "Steven Liu",
+    "Yangyu Huang",
+    "Ruihang Chu",
+    "Scarlett Li",
+    "Yujiu Yang"
+  ]
+}

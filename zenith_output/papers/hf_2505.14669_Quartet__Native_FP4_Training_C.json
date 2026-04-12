@@ -1,0 +1,31 @@
+{
+  "id": "2505.14669",
+  "title": "Quartet: Native FP4 Training Can Be Optimal for Large Language Models",
+  "abstract": "The rapid advancement of large language models (LLMs) has been paralleled by\nunprecedented increases in computational demands, with training costs for\nstate-of-the-art models doubling every few months. Training models directly in\nlow-precision arithmetic offers a solution, by improving both computational\nthroughput and energy efficiency. Specifically, NVIDIA's recent Blackwell\narchitecture facilitates extremely low-precision operations, specifically FP4\nvariants, promising substantial efficiency gains. Yet, current algorithms for\ntraining LLMs in FP4 precision face significant accuracy degradation and often\nrely on mixed-precision fallbacks. In this paper, we systematically investigate\nhardware-supported FP4 training and introduce Quartet, a new approach enabling\naccurate, end-to-end FP4 training with all the major computations (in e.g.\nlinear layers) being performed in low precision. Through extensive evaluations\non Llama-type models, we reveal a new low-precision scaling law that quantifies\nperformance trade-offs across varying bit-widths and allows us to identify a\n\"near-optimal\" low-precision training technique in terms of\naccuracy-vs-computation, called Quartet. We implement Quartet using optimized\nCUDA kernels tailored for NVIDIA Blackwell GPUs, and show that it can achieve\nstate-of-the-art accuracy for FP4 precision, successfully training\nbillion-scale models. Our method demonstrates that fully FP4-based training is\na competitive alternative to standard-precision and FP8 training. Our code is\navailable at https://github.com/IST-DASLab/Quartet.",
+  "hf_url": "https://huggingface.co/papers/2505.14669",
+  "arxiv_url": "https://arxiv.org/abs/2505.14669",
+  "published_at": "2025-05-20T17:55:50.000Z",
+  "upvotes": 78,
+  "github_url": "https://github.com/IST-DASLab/Quartet",
+  "org": "ISTA-DASLab",
+  "tags": [
+    "large language models",
+    "low-precision arithmetic",
+    "Blackwell architecture",
+    "FP4",
+    "mixed-precision",
+    "linear layers",
+    "low-precision scaling law",
+    "CUDA kernels"
+  ],
+  "authors": [
+    "Roberto L. Castro",
+    "Andrei Panferov",
+    "Soroush Tabesh",
+    "Oliver Sieberling",
+    "Jiale Chen",
+    "Mahdi Nikdan",
+    "Saleh Ashkboos",
+    "Dan Alistarh"
+  ]
+}

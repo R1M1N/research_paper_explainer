@@ -1,0 +1,23 @@
+{
+  "id": "2502.17425",
+  "title": "Introducing Visual Perception Token into Multimodal Large Language Model",
+  "abstract": "To utilize visual information, Multimodal Large Language Model (MLLM) relies\non the perception process of its vision encoder. The completeness and accuracy\nof visual perception significantly influence the precision of spatial\nreasoning, fine-grained understanding, and other tasks. However, MLLM still\nlacks the autonomous capability to control its own visual perception processes,\nfor example, selectively reviewing specific regions of an image or focusing on\ninformation related to specific object categories. In this work, we propose the\nconcept of Visual Perception Token, aiming to empower MLLM with a mechanism to\ncontrol its visual perception processes. We design two types of Visual\nPerception Tokens, termed the Region Selection Token and the Vision Re-Encoding\nToken. MLLMs autonomously generate these tokens, just as they generate text,\nand use them to trigger additional visual perception actions. The Region\nSelection Token explicitly identifies specific regions in an image that require\nfurther perception, while the Vision Re-Encoding Token uses its hidden states\nas control signals to guide additional visual perception processes. Extensive\nexperiments demonstrate the advantages of these tokens in handling spatial\nreasoning, improving fine-grained understanding, and other tasks. On average,\nthe introduction of Visual Perception Tokens improves the performance of a 2B\nmodel by 23.6\\%, increasing its score from 0.572 to 0.708, and even outperforms\na 7B parameter model by 13.4\\% (from 0.624). Please check out our repo\nhttps://github.com/yu-rp/VisualPerceptionToken",
+  "hf_url": "https://huggingface.co/papers/2502.17425",
+  "arxiv_url": "https://arxiv.org/abs/2502.17425",
+  "published_at": "2025-02-24T18:56:12.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/yu-rp/visualperceptiontoken",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Model",
+    "vision encoder",
+    "Visual Perception Token",
+    "Region Selection Token",
+    "Vision Re-Encoding Token"
+  ],
+  "authors": [
+    "Runpeng Yu",
+    "Xinyin Ma",
+    "Xinchao Wang"
+  ]
+}

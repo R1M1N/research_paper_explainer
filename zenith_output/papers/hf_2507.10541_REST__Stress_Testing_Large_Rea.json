@@ -1,0 +1,31 @@
+{
+  "id": "2507.10541",
+  "title": "REST: Stress Testing Large Reasoning Models by Asking Multiple Problems\n  at Once",
+  "abstract": "Recent Large Reasoning Models (LRMs) have achieved remarkable progress on\ntask-specific benchmarks, yet their evaluation methods remain constrained by\nisolated problem-solving paradigms. Existing benchmarks predominantly assess\nsingle-question reasoning through sequential testing, resulting critical\nlimitations: (1) vulnerability to data contamination and less challenging\n(e.g., DeepSeek-R1 achieves 97.0% on MATH500), forcing costly and perpetual\ncreation of new questions with large human efforts, (2) failure to evaluate\nmodels under multi-context pressure, a key requirement for real-world\ndeployment. To bridge this gap, we present REST (Reasoning Evaluation through\nSimultaneous Testing), a stress-testing framework that concurrently exposes\nLRMs to multiple problems simultaneously. Beyond basic reasoning, REST\nspecifically evaluates several under-tested capabilities: contextual priority\nallocation, cross-problem interference resistance, and dynamic cognitive load\nmanagement. Our evaluation reveals several striking findings: Even\nstate-of-the-art (SOTA) models like DeepSeek-R1 exhibit substantial performance\ndegradation under stress testing. Crucially, REST demonstrates stronger\ndiscriminative power than existing benchmarks, revealing pronounced performance\ndifferences among models that exhibit similar, near-ceiling performance under\nsingle-question evaluations. Some key mechanistic insights emerge from our\nanalysis: (1) the \"overthinking trap\" is a critical factor contributing to the\nperformance degradation; (2) the models trained with \"long2short\" technique\npreserve more accuracy of their single-problem performance under REST,\noutperforming standard-trained counterparts. These results establish REST as a\ncost-efficient, future-proof evaluation paradigm that better reflects\nreal-world reasoning demands while reducing reliance on continuous human\nannotation.",
+  "hf_url": "https://huggingface.co/papers/2507.10541",
+  "arxiv_url": "https://arxiv.org/abs/2507.10541",
+  "published_at": "2025-07-14T17:58:47.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/opendatalab/REST",
+  "org": null,
+  "tags": [
+    "Large Reasoning Models",
+    "REST",
+    "stress-testing framework",
+    "contextual priority allocation",
+    "cross-problem interference resistance",
+    "dynamic cognitive load management",
+    "overthinking trap",
+    "long2short technique"
+  ],
+  "authors": [
+    "Zhuoshi Pan",
+    "Qizhi Pei",
+    "Yu Li",
+    "Qiyao Sun",
+    "Zinan Tang",
+    "H. Vicky Zhao",
+    "Conghui He",
+    "Lijun Wu"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2510.14545",
+  "title": "Agentic Entropy-Balanced Policy Optimization",
+  "abstract": "Recently, Agentic Reinforcement Learning (Agentic RL) has made significant\nprogress in incentivizing the multi-turn, long-horizon tool-use capabilities of\nweb agents. While mainstream agentic RL algorithms autonomously explore\nhigh-uncertainty tool-call steps under the guidance of entropy, excessive\nreliance on entropy signals can impose further constraints, leading to the\ntraining collapse. In this paper, we delve into the challenges caused by\nentropy and propose the Agentic Entropy-Balanced Policy Optimization (AEPO), an\nagentic RL algorithm designed to balance entropy in both the rollout and policy\nupdate phases. AEPO comprises two core components: (1) a dynamic\nentropy-balanced rollout mechanism that adaptively allocate global and branch\nsampling budget through entropy pre-monitoring, while imposing a branch penalty\non consecutive high-entropy tool-call steps to prevent over-branching issues;\nand (2) Entropy-Balanced Policy Optimization that inserts a stop-gradient\noperation into the high-entropy clipping term to preserve and properly rescale\ngradients on high-entropy tokens, while incorporating entropy-aware advantage\nestimation to prioritize learning on high-uncertainty tokens. Results across 14\nchallenging datasets show that AEPO consistently outperforms 7 mainstream RL\nalgorithms. With just 1K RL samples, Qwen3-14B with AEPO achieves impressive\nresults: 47.6% on GAIA, 11.2% on Humanity's Last Exam, and 43.0% on WebWalker\nfor Pass@1; 65.0% on GAIA, 26.0% on Humanity's Last Exam, and 70.0% on\nWebWalker for Pass@5. Further analysis reveals that AEPO improves rollout\nsampling diversity while maintaining stable policy entropy, facilitating\nscalable web agent training.",
+  "hf_url": "https://huggingface.co/papers/2510.14545",
+  "arxiv_url": "https://arxiv.org/abs/2510.14545",
+  "published_at": "2025-10-16T10:40:52.000Z",
+  "upvotes": 106,
+  "github_url": "https://github.com/RUC-NLPIR/ARPO",
+  "org": "RUC",
+  "tags": [
+    "Agentic Reinforcement Learning",
+    "AEPO",
+    "entropy",
+    "rollout",
+    "policy update",
+    "dynamic entropy-balanced rollout",
+    "branch penalty",
+    "stop-gradient operation",
+    "high-entropy clipping",
+    "entropy-aware advantage estimation",
+    "rollout sampling diversity",
+    "policy entropy"
+  ],
+  "authors": [
+    "Guanting Dong",
+    "Licheng Bao",
+    "Zhongyuan Wang",
+    "Kangzhi Zhao",
+    "Xiaoxi Li",
+    "Jiajie Jin",
+    "Jinghan Yang",
+    "Hangyu Mao",
+    "Fuzheng Zhang",
+    "Kun Gai",
+    "Guorui Zhou",
+    "Yutao Zhu",
+    "Ji-Rong Wen",
+    "Zhicheng Dou"
+  ]
+}

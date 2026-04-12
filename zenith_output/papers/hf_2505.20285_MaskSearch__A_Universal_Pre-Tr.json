@@ -1,0 +1,34 @@
+{
+  "id": "2505.20285",
+  "title": "MaskSearch: A Universal Pre-Training Framework to Enhance Agentic Search\n  Capability",
+  "abstract": "Retrieval-Augmented Language Models (RALMs) represent a classic paradigm\nwhere models enhance generative capabilities using external knowledge retrieved\nvia a specialized module. Recent advancements in Agent techniques enable Large\nLanguage Models (LLMs) to autonomously utilize tools for retrieval, planning,\nand reasoning. While existing training-based methods show promise, their\nagentic abilities are limited by inherent characteristics of the task-specific\ndata used during training. To further enhance the universal search capability\nof agents, we propose a novel pre-training framework, MaskSearch. In the\npre-training stage, we introduce the Retrieval Augmented Mask Prediction (RAMP)\ntask, where the model learns to leverage search tools to fill masked spans on a\nlarge number of pre-training data, thus acquiring universal retrieval and\nreasoning capabilities for LLMs. After that, the model is trained on downstream\ntasks to achieve further improvement. We apply both Supervised Fine-tuning\n(SFT) and Reinforcement Learning (RL) for training. For SFT, we combine\nagent-based and distillation-based methods to generate training data, starting\nwith a multi-agent system consisting of a planner, rewriter, observer, and\nfollowed by a self-evolving teacher model. While for RL, we employ DAPO as the\ntraining framework and adopt a hybrid reward system consisting of answer\nrewards and format rewards. Additionally, we introduce a curriculum learning\napproach that allows the model to learn progressively from easier to more\nchallenging instances based on the number of masked spans. We evaluate the\neffectiveness of our framework in the scenario of open-domain multi-hop\nquestion answering. Through extensive experiments, we demonstrate that\nMaskSearch significantly enhances the performance of LLM-based search agents on\nboth in-domain and out-of-domain downstream tasks.",
+  "hf_url": "https://huggingface.co/papers/2505.20285",
+  "arxiv_url": "https://arxiv.org/abs/2505.20285",
+  "published_at": "2025-05-26T17:58:50.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/Alibaba-NLP/MaskSearch",
+  "org": null,
+  "tags": [
+    "Retrieval-Augmented Language Models",
+    "Agent techniques",
+    "Large Language Models",
+    "MaskSearch",
+    "Retrieval Augmented Mask Prediction",
+    "Supervised Fine-tuning",
+    "Reinforcement Learning",
+    "DAPO",
+    "curriculum learning",
+    "open-domain multi-hop question answering"
+  ],
+  "authors": [
+    "Weiqi Wu",
+    "Xin Guan",
+    "Shen Huang",
+    "Yong Jiang",
+    "Pengjun Xie",
+    "Fei Huang",
+    "Jiuxin Cao",
+    "Hai Zhao",
+    "Jingren Zhou"
+  ]
+}

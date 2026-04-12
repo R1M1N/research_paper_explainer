@@ -1,0 +1,31 @@
+{
+  "id": "2501.00658",
+  "title": "Understanding and Mitigating Bottlenecks of State Space Models through\n  the Lens of Recency and Over-smoothing",
+  "abstract": "Structured State Space Models (SSMs) have emerged as alternatives to\ntransformers. While SSMs are often regarded as effective in capturing\nlong-sequence dependencies, we rigorously demonstrate that they are inherently\nlimited by strong recency bias. Our empirical studies also reveal that this\nbias impairs the models' ability to recall distant information and introduces\nrobustness issues. Our scaling experiments then discovered that deeper\nstructures in SSMs can facilitate the learning of long contexts. However,\nsubsequent theoretical analysis reveals that as SSMs increase in depth, they\nexhibit another inevitable tendency toward over-smoothing, e.g., token\nrepresentations becoming increasingly indistinguishable. This fundamental\ndilemma between recency and over-smoothing hinders the scalability of existing\nSSMs. Inspired by our theoretical findings, we propose to polarize two channels\nof the state transition matrices in SSMs, setting them to zero and one,\nrespectively, simultaneously addressing recency bias and over-smoothing.\nExperiments demonstrate that our polarization technique consistently enhances\nthe associative recall accuracy of long-range tokens and unlocks SSMs to\nbenefit further from deeper architectures. All source codes are released at\nhttps://github.com/VITA-Group/SSM-Bottleneck.",
+  "hf_url": "https://huggingface.co/papers/2501.00658",
+  "arxiv_url": "https://arxiv.org/abs/2501.00658",
+  "published_at": "2024-12-31T22:06:39.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/vita-group/ssm-bottleneck",
+  "org": null,
+  "tags": [
+    "Structured State Space Models",
+    "SSMs",
+    "recency bias",
+    "state transition matrices",
+    "long-context learning",
+    "over-smoothing",
+    "associative recall accuracy",
+    "token representations",
+    "deep architectures"
+  ],
+  "authors": [
+    "Peihao Wang",
+    "Ruisi Cai",
+    "Yuehao Wang",
+    "Jiajun Zhu",
+    "Pragya Srivastava",
+    "Zhangyang Wang",
+    "Pan Li"
+  ]
+}

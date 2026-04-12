@@ -1,0 +1,32 @@
+{
+  "id": "2510.24078",
+  "title": "Beyond Objects: Contextual Synthetic Data Generation for Fine-Grained\n  Classification",
+  "abstract": "Text-to-image (T2I) models are increasingly used for synthetic dataset\ngeneration, but generating effective synthetic training data for classification\nremains challenging. Fine-tuning a T2I model with a few real examples can help\nimprove the quality of synthetic training data; however, it may also cause\noverfitting and reduce diversity in the generated samples. We propose a\nfine-tuning strategy BOB (BeyondOBjects) to mitigate these concerns for\nfine-grained classification. Given a small set of real examples, we first\nextract class-agnostic attributes such as scene background and object pose. We\nthen explicitly condition on these attributes during fine-tuning of the T2I\nmodel and marginalize them out during generation. This design mitigates\noverfitting, preserves the T2I model's generative prior, reduces estimation\nerrors, and further minimizes unintended inter-class associations. Extensive\nexperiments across multiple T2I models, backbones, and datasets show that our\nmethod achieves state-of-the-art performance in low-shot fine-grained\nclassification when augmented with synthetic data. Concretely, BOB outperforms\nDataDream by 7.4% on the Aircraft dataset (from 50.0% to 57.4% when fine-tuning\na CLIP classifier with five real images augmented with 100 synthetic images).\nIn three of the four benchmarks, fine-tuning downstream models with 5 real\nimages augmented with BOB achieves better performance than fine-tuning with 10\nreal images. Collectively, BOB outperforms prior art in 18 of 24 experimental\nsettings, with 2+% accuracy improvements in 14 of these settings.",
+  "hf_url": "https://huggingface.co/papers/2510.24078",
+  "arxiv_url": "https://arxiv.org/abs/2510.24078",
+  "published_at": "2025-10-28T05:40:14.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/princetonvisualai/BeyondObjects",
+  "org": null,
+  "tags": [
+    "text-to-image models",
+    "fine-tuning",
+    "class-agnostic attributes",
+    "scene background",
+    "object pose",
+    "generative prior",
+    "estimation errors",
+    "unintended inter-class associations",
+    "low-shot fine-grained classification",
+    "DataDream",
+    "CLIP classifier",
+    "synthetic data"
+  ],
+  "authors": [
+    "William Yang",
+    "Xindi Wu",
+    "Zhiwei Deng",
+    "Esin Tureci",
+    "Olga Russakovsky"
+  ]
+}

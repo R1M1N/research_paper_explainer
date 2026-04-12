@@ -1,0 +1,33 @@
+{
+  "id": "2506.19143",
+  "title": "Thought Anchors: Which LLM Reasoning Steps Matter?",
+  "abstract": "Reasoning large language models have recently achieved state-of-the-art\nperformance in many fields. However, their long-form chain-of-thought reasoning\ncreates interpretability challenges as each generated token depends on all\nprevious ones, making the computation harder to decompose. We argue that\nanalyzing reasoning traces at the sentence level is a promising approach to\nunderstanding reasoning processes. We present three complementary attribution\nmethods: (1) a black-box method measuring each sentence's counterfactual\nimportance by comparing final answers across 100 rollouts conditioned on the\nmodel generating that sentence or one with a different meaning; (2) a white-box\nmethod of aggregating attention patterns between pairs of sentences, which\nidentified ``broadcasting'' sentences that receive disproportionate attention\nfrom all future sentences via ``receiver'' attention heads; (3) a causal\nattribution method measuring logical connections between sentences by\nsuppressing attention toward one sentence and measuring the effect on each\nfuture sentence's tokens. Each method provides evidence for the existence of\nthought anchors, reasoning steps that have outsized importance and that\ndisproportionately influence the subsequent reasoning process. These thought\nanchors are typically planning or backtracking sentences. We provide an\nopen-source tool (www.thought-anchors.com) for visualizing the outputs of our\nmethods, and present a case study showing converging patterns across methods\nthat map how a model performs multi-step reasoning. The consistency across\nmethods demonstrates the potential of sentence-level analysis for a deeper\nunderstanding of reasoning models.",
+  "hf_url": "https://huggingface.co/papers/2506.19143",
+  "arxiv_url": "https://arxiv.org/abs/2506.19143",
+  "published_at": "2025-06-23T21:28:45.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/interp-reasoning/principled-attribution",
+  "org": null,
+  "tags": [
+    "large language models",
+    "chain-of-thought reasoning",
+    "interpretability challenges",
+    "black-box method",
+    "counterfactual importance",
+    "white-box method",
+    "attention patterns",
+    "broadcasting sentences",
+    "receiver attention heads",
+    "causal attribution method",
+    "logical connections",
+    "thought anchors",
+    "planning sentences",
+    "backtracking sentences"
+  ],
+  "authors": [
+    "Paul C. Bogdan",
+    "Uzay Macar",
+    "Neel Nanda",
+    "Arthur Conmy"
+  ]
+}

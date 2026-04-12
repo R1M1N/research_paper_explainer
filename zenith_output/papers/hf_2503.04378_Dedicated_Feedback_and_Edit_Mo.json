@@ -1,0 +1,30 @@
+{
+  "id": "2503.04378",
+  "title": "Dedicated Feedback and Edit Models Empower Inference-Time Scaling for\n  Open-Ended General-Domain Tasks",
+  "abstract": "Inference-Time Scaling has been critical to the success of recent models such\nas OpenAI o1 and DeepSeek R1. However, many techniques used to train models for\ninference-time scaling require tasks to have answers that can be verified,\nlimiting their application to domains such as math, coding and logical\nreasoning. We take inspiration from how humans make first attempts, ask for\ndetailed feedback from others and make improvements based on such feedback\nacross a wide spectrum of open-ended endeavors. To this end, we collect data\nfor and train dedicated Feedback and Edit Models that are capable of performing\ninference-time scaling for open-ended general-domain tasks. In our setup, one\nmodel generates an initial response, which are given feedback by a second\nmodel, that are then used by a third model to edit the response. We show that\nperformance on Arena Hard, a benchmark strongly predictive of Chatbot Arena Elo\ncan be boosted by scaling the number of initial response drafts, effective\nfeedback and edited responses. When scaled optimally, our setup based on 70B\nmodels from the Llama 3 family can reach SoTA performance on Arena Hard at 92.7\nas of 5 Mar 2025, surpassing OpenAI o1-preview-2024-09-12 with 90.4 and\nDeepSeek R1 with 92.3.",
+  "hf_url": "https://huggingface.co/papers/2503.04378",
+  "arxiv_url": "https://arxiv.org/abs/2503.04378",
+  "published_at": "2025-03-06T12:30:24.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Inference-Time Scaling",
+    "Feedback and Edit Models",
+    "Arena Hard",
+    "Chatbot Arena Elo",
+    "Llama 3",
+    "parameter-efficient fine-tuning"
+  ],
+  "authors": [
+    "Zhilin Wang",
+    "Jiaqi Zeng",
+    "Olivier Delalleau",
+    "Daniel Egert",
+    "Ellie Evans",
+    "Hoo-Chang Shin",
+    "Felipe Soares",
+    "Yi Dong",
+    "Oleksii Kuchaiev"
+  ]
+}

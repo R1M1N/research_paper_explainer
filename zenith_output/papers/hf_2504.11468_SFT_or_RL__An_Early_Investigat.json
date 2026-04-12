@@ -1,0 +1,38 @@
+{
+  "id": "2504.11468",
+  "title": "SFT or RL? An Early Investigation into Training R1-Like Reasoning Large\n  Vision-Language Models",
+  "abstract": "This work revisits the dominant supervised fine-tuning (SFT) then\nreinforcement learning (RL) paradigm for training Large Vision-Language Models\n(LVLMs), and reveals a key finding: SFT can significantly undermine subsequent\nRL by inducing ``pseudo reasoning paths'' imitated from expert models. While\nthese paths may resemble the native reasoning paths of RL models, they often\ninvolve prolonged, hesitant, less informative steps, and incorrect reasoning.\nTo systematically study this effect, we introduce VLAA-Thinking, a new\nmultimodal dataset designed to support reasoning in LVLMs. Constructed via a\nsix-step pipeline involving captioning, reasoning distillation, answer rewrite\nand verification, VLAA-Thinking comprises high-quality, step-by-step visual\nreasoning traces for SFT, along with a more challenging RL split from the same\ndata source. Using this dataset, we conduct extensive experiments comparing\nSFT, RL and their combinations. Results show that while SFT helps models learn\nreasoning formats, it often locks aligned models into imitative, rigid\nreasoning modes that impede further learning. In contrast, building on the\nGroup Relative Policy Optimization (GRPO) with a novel mixed reward module\nintegrating both perception and cognition signals, our RL approach fosters more\ngenuine, adaptive reasoning behavior. Notably, our model VLAA-Thinker, based on\nQwen2.5VL 3B, achieves top-1 performance on Open LMM Reasoning Leaderboard\n(https://huggingface.co/spaces/opencompass/Open_LMM_Reasoning_Leaderboard)\namong 4B scale LVLMs, surpassing the previous state-of-the-art by 1.8%. We hope\nour findings provide valuable insights in developing reasoning-capable LVLMs\nand can inform future research in this area.",
+  "hf_url": "https://huggingface.co/papers/2504.11468",
+  "arxiv_url": "https://arxiv.org/abs/2504.11468",
+  "published_at": "2025-04-10T16:54:05.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/ucsc-vlaa/vlaa-thinking",
+  "org": null,
+  "tags": [
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "Large Vision-Language Models",
+    "pseudo reasoning paths",
+    "VLAA-Thinking",
+    "reasoning distillation",
+    "answer rewrite",
+    "verification",
+    "Group Relative Policy Optimization",
+    "mixed reward module",
+    "perception signals",
+    "cognition signals",
+    "VLAA-Thinker",
+    "Qwen2.5VL 3B",
+    "Open LMM Reasoning Leaderboard"
+  ],
+  "authors": [
+    "Hardy Chen",
+    "Haoqin Tu",
+    "Fali Wang",
+    "Hui Liu",
+    "Xianfeng Tang",
+    "Xinya Du",
+    "Yuyin Zhou",
+    "Cihang Xie"
+  ]
+}

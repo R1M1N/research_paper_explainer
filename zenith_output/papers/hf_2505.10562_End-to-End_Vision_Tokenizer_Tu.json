@@ -1,0 +1,30 @@
+{
+  "id": "2505.10562",
+  "title": "End-to-End Vision Tokenizer Tuning",
+  "abstract": "Existing vision tokenization isolates the optimization of vision tokenizers\nfrom downstream training, implicitly assuming the visual tokens can generalize\nwell across various tasks, e.g., image generation and visual question\nanswering. The vision tokenizer optimized for low-level reconstruction is\nagnostic to downstream tasks requiring varied representations and semantics.\nThis decoupled paradigm introduces a critical misalignment: The loss of the\nvision tokenization can be the representation bottleneck for target tasks. For\nexample, errors in tokenizing text in a given image lead to poor results when\nrecognizing or generating them. To address this, we propose ETT, an end-to-end\nvision tokenizer tuning approach that enables joint optimization between vision\ntokenization and target autoregressive tasks. Unlike prior autoregressive\nmodels that use only discrete indices from a frozen vision tokenizer, ETT\nleverages the visual embeddings of the tokenizer codebook, and optimizes the\nvision tokenizers end-to-end with both reconstruction and caption objectives.\nETT can be seamlessly integrated into existing training pipelines with minimal\narchitecture modifications. Our ETT is simple to implement and integrate,\nwithout the need to adjust the original codebooks or architectures of the\nemployed large language models. Extensive experiments demonstrate that our\nproposed end-to-end vision tokenizer tuning unlocks significant performance\ngains, i.e., 2-6% for multimodal understanding and visual generation tasks\ncompared to frozen tokenizer baselines, while preserving the original\nreconstruction capability. We hope this very simple and strong method can\nempower multimodal foundation models besides image generation and\nunderstanding.",
+  "hf_url": "https://huggingface.co/papers/2505.10562",
+  "arxiv_url": "https://arxiv.org/abs/2505.10562",
+  "published_at": "2025-05-15T17:59:39.000Z",
+  "upvotes": 22,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "vision tokenization",
+    "end-to-end vision tokenizer tuning",
+    "autoregressive models",
+    "visual embeddings",
+    "codebook",
+    "multimodal understanding",
+    "visual generation"
+  ],
+  "authors": [
+    "Wenxuan Wang",
+    "Fan Zhang",
+    "Yufeng Cui",
+    "Haiwen Diao",
+    "Zhuoyan Luo",
+    "Huchuan Lu",
+    "Jing Liu",
+    "Xinlong Wang"
+  ]
+}

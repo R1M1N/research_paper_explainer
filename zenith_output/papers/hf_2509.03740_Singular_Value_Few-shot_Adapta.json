@@ -1,0 +1,17 @@
+{
+  "id": "2509.03740",
+  "title": "Singular Value Few-shot Adaptation of Vision-Language Models",
+  "abstract": "Vision-language models (VLMs) like CLIP have shown impressive zero-shot and\nfew-shot learning capabilities across diverse applications. However, adapting\nthese models to new fine-grained domains remains difficult due to reliance on\nprompt engineering and the high cost of full model fine-tuning. Existing\nadaptation approaches rely on augmented components, such as prompt tokens and\nadapter modules, which could limit adaptation quality, destabilize the model,\nand compromise the rich knowledge learned during pretraining. In this work, we\npresent CLIP-SVD, a novel multi-modal and\nparameter-efficient adaptation technique that leverages Singular Value\nDecomposition (SVD) to modify the internal parameter space of CLIP without\ninjecting additional modules. Specifically, we fine-tune only the singular\nvalues of the CLIP parameter matrices to rescale the basis vectors for domain\nadaptation while retaining the pretrained model. This design enables enhanced\nadaptation performance using only 0.04\\% of the model's total\nparameters and better preservation of its generalization ability. CLIP-SVD\nachieves state-of-the-art classification results on 11 natural and 10\nbiomedical datasets, outperforming previous methods in both accuracy and\ngeneralization under few-shot settings. Additionally, we leverage a natural\nlanguage-based approach to analyze the effectiveness and dynamics of the CLIP\nadaptation to allow interpretability of CLIP-SVD. The code is publicly\navailable at https://github.com/HealthX-Lab/CLIP-SVD.",
+  "hf_url": "https://huggingface.co/papers/2509.03740",
+  "arxiv_url": "https://arxiv.org/abs/2509.03740",
+  "published_at": "2025-09-03T22:00:23.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/HealthX-Lab/CLIP-SVD",
+  "org": null,
+  "tags": [],
+  "authors": [
+    "Taha Koleilat",
+    "Hassan Rivaz",
+    "Yiming Xiao"
+  ]
+}

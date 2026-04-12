@@ -1,0 +1,37 @@
+{
+  "id": "2510.22876",
+  "title": "Batch Speculative Decoding Done Right",
+  "abstract": "Speculative decoding speeds up LLM inference by using a small draft model to\npropose multiple tokens that a target model verifies in parallel. Extending\nthis idea to batches is essential for production serving, but it introduces the\nragged tensor problem: sequences in the same batch accept different numbers of\ndraft tokens, breaking right-alignment and corrupting position IDs, attention\nmasks, and KV-cache state. We show that several existing batch implementations\nviolate output equivalence-the fundamental requirement that speculative\ndecoding must produce identical token sequences to standard autoregressive\ngeneration. These violations occur precisely due to improper handling of the\nragged tensor problem. In response, we (1) characterize the synchronization\nrequirements that guarantee correctness, (2) present a correctness-first batch\nspeculative decoding EQSPEC that exposes realignment as consuming 40% of\noverhead, and (3) introduce EXSPEC, which maintains a sliding pool of sequences\nand dynamically forms same-length groups, to reduce the realignment overhead\nwhile preserving per-sequence speculative speedups. On the SpecBench dataset,\nacross Vicuna-7B/68M, Qwen3-8B/0.6B, and GLM-4-9B/0.6B target/draft pairs, our\napproach achieves up to 3times throughput improvement at batch size 8\ncompared to batch size 1, with efficient scaling through batch size 8, while\nmaintaining 95% output equivalence. Our method requires no custom kernels and\nintegrates cleanly with existing inference stacks. Our code is available at\nhttps://github.com/eBay/spec_dec.",
+  "hf_url": "https://huggingface.co/papers/2510.22876",
+  "arxiv_url": "https://arxiv.org/abs/2510.22876",
+  "published_at": "2025-10-26T23:59:23.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/eBay/spec_dec",
+  "org": "PennState",
+  "tags": [
+    "speculative decoding",
+    "draft model",
+    "target model",
+    "ragged tensor problem",
+    "position IDs",
+    "attention masks",
+    "KV-cache state",
+    "output equivalence",
+    "autoregressive generation",
+    "synchronization requirements",
+    "EQSPEC",
+    "EXSPEC",
+    "SpecBench",
+    "Vicuna-7B/68M",
+    "Qwen3-8B/0.6B",
+    "GLM-4-9B/0.6B"
+  ],
+  "authors": [
+    "Ranran Haoran Zhang",
+    "Soumik Dey",
+    "Ashirbad Mishra",
+    "Hansi Wu",
+    "Binbin Li",
+    "Rui Zhang"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2501.18636",
+  "title": "SafeRAG: Benchmarking Security in Retrieval-Augmented Generation of\n  Large Language Model",
+  "abstract": "The indexing-retrieval-generation paradigm of retrieval-augmented generation\n(RAG) has been highly successful in solving knowledge-intensive tasks by\nintegrating external knowledge into large language models (LLMs). However, the\nincorporation of external and unverified knowledge increases the vulnerability\nof LLMs because attackers can perform attack tasks by manipulating knowledge.\nIn this paper, we introduce a benchmark named SafeRAG designed to evaluate the\nRAG security. First, we classify attack tasks into silver noise, inter-context\nconflict, soft ad, and white Denial-of-Service. Next, we construct RAG security\nevaluation dataset (i.e., SafeRAG dataset) primarily manually for each task. We\nthen utilize the SafeRAG dataset to simulate various attack scenarios that RAG\nmay encounter. Experiments conducted on 14 representative RAG components\ndemonstrate that RAG exhibits significant vulnerability to all attack tasks and\neven the most apparent attack task can easily bypass existing retrievers,\nfilters, or advanced LLMs, resulting in the degradation of RAG service quality.\nCode is available at: https://github.com/IAAR-Shanghai/SafeRAG.",
+  "hf_url": "https://huggingface.co/papers/2501.18636",
+  "arxiv_url": "https://arxiv.org/abs/2501.18636",
+  "published_at": "2025-01-28T17:01:31.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/iaar-shanghai/saferag",
+  "org": null,
+  "tags": [
+    "retrieval-augmented generation",
+    "RAG",
+    "large language models",
+    "external knowledge",
+    "silver noise",
+    "inter-context conflict",
+    "soft ad",
+    "white Denial-of-Service",
+    "RAG security evaluation dataset",
+    "retrievers",
+    "filters"
+  ],
+  "authors": [
+    "Xun Liang",
+    "Simin Niu",
+    "Zhiyu Li",
+    "Sensen Zhang",
+    "Hanyu Wang",
+    "Feiyu Xiong",
+    "Jason Zhaoxin Fan",
+    "Bo Tang",
+    "Shichao Song",
+    "Mengwei Wang",
+    "Jiawei Yang"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2506.04034",
+  "title": "Rex-Thinker: Grounded Object Referring via Chain-of-Thought Reasoning",
+  "abstract": "Object referring aims to detect all objects in an image that match a given\nnatural language description. We argue that a robust object referring model\nshould be grounded, meaning its predictions should be both explainable and\nfaithful to the visual content. Specifically, it should satisfy two key\nproperties: 1) Verifiable, by producing interpretable reasoning that justifies\nits predictions and clearly links them to visual evidence; and 2) Trustworthy,\nby learning to abstain when no object in the image satisfies the given\nexpression. However, most methods treat referring as a direct bounding box\nprediction task, offering limited interpretability and struggling to reject\nexpressions with no matching object. In this work, we propose Rex-Thinker, a\nmodel that formulates object referring as an explicit CoT reasoning task. Given\na referring expression, we first identify all candidate object instances\ncorresponding to the referred object category. Rex-Thinker then performs\nstep-by-step reasoning over each candidate to assess whether it matches the\ngiven expression, before making a final prediction. To support this paradigm,\nwe construct a large-scale CoT-style referring dataset named HumanRef-CoT by\nprompting GPT-4o on the HumanRef dataset. Each reasoning trace follows a\nstructured planning, action, and summarization format, enabling the model to\nlearn decomposed, interpretable reasoning over object candidates. We then train\nRex-Thinker in two stages: a cold-start supervised fine-tuning phase to teach\nthe model how to perform structured reasoning, followed by GRPO-based RL\nlearning to improve accuracy and generalization. Experiments show that our\napproach outperforms standard baselines in both precision and interpretability\non in-domain evaluation, while also demonstrating improved ability to reject\nhallucinated outputs and strong generalization in out-of-domain settings.",
+  "hf_url": "https://huggingface.co/papers/2506.04034",
+  "arxiv_url": "https://arxiv.org/abs/2506.04034",
+  "published_at": "2025-06-04T14:56:57.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/IDEA-Research/Rex-Thinker",
+  "org": null,
+  "tags": [
+    "CoT reasoning",
+    "HumanRef-CoT",
+    "GPT-4o",
+    "structured reasoning",
+    "cold-start supervised fine-tuning",
+    "GRPO-based RL learning"
+  ],
+  "authors": [
+    "Qing Jiang",
+    "Xingyu Chen",
+    "Zhaoyang Zeng",
+    "Junzhi Yu",
+    "Lei Zhang"
+  ]
+}

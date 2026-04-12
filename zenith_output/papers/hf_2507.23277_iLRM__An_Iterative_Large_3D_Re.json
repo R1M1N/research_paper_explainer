@@ -1,0 +1,32 @@
+{
+  "id": "2507.23277",
+  "title": "iLRM: An Iterative Large 3D Reconstruction Model",
+  "abstract": "Feed-forward 3D modeling has emerged as a promising approach for rapid and\nhigh-quality 3D reconstruction. In particular, directly generating explicit 3D\nrepresentations, such as 3D Gaussian splatting, has attracted significant\nattention due to its fast and high-quality rendering, as well as numerous\napplications. However, many state-of-the-art methods, primarily based on\ntransformer architectures, suffer from severe scalability issues because they\nrely on full attention across image tokens from multiple input views, resulting\nin prohibitive computational costs as the number of views or image resolution\nincreases. Toward a scalable and efficient feed-forward 3D reconstruction, we\nintroduce an iterative Large 3D Reconstruction Model (iLRM) that generates 3D\nGaussian representations through an iterative refinement mechanism, guided by\nthree core principles: (1) decoupling the scene representation from input-view\nimages to enable compact 3D representations; (2) decomposing fully-attentional\nmulti-view interactions into a two-stage attention scheme to reduce\ncomputational costs; and (3) injecting high-resolution information at every\nlayer to achieve high-fidelity reconstruction. Experimental results on widely\nused datasets, such as RE10K and DL3DV, demonstrate that iLRM outperforms\nexisting methods in both reconstruction quality and speed. Notably, iLRM\nexhibits superior scalability, delivering significantly higher reconstruction\nquality under comparable computational cost by efficiently leveraging a larger\nnumber of input views.",
+  "hf_url": "https://huggingface.co/papers/2507.23277",
+  "arxiv_url": "https://arxiv.org/abs/2507.23277",
+  "published_at": "2025-07-31T06:33:07.000Z",
+  "upvotes": 32,
+  "github_url": "https://github.com/Gynjn/iLRM",
+  "org": null,
+  "tags": [
+    "feed-forward 3D modeling",
+    "3D Gaussian splatting",
+    "transformer architectures",
+    "full attention",
+    "image tokens",
+    "iterative refinement mechanism",
+    "decoupling",
+    "two-stage attention scheme",
+    "high-resolution information",
+    "RE10K",
+    "DL3DV"
+  ],
+  "authors": [
+    "Gyeongjin Kang",
+    "Seungtae Nam",
+    "Xiangyu Sun",
+    "Sameh Khamis",
+    "Abdelrahman Mohamed",
+    "Eunbyung Park"
+  ]
+}

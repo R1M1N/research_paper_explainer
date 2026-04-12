@@ -1,0 +1,36 @@
+{
+  "id": "2510.14630",
+  "title": "Adapting Self-Supervised Representations as a Latent Space for Efficient\n  Generation",
+  "abstract": "We introduce Representation Tokenizer (RepTok), a generative modeling\nframework that represents an image using a single continuous latent token\nobtained from self-supervised vision transformers. Building on a pre-trained\nSSL encoder, we fine-tune only the semantic token embedding and pair it with a\ngenerative decoder trained jointly using a standard flow matching objective.\nThis adaptation enriches the token with low-level, reconstruction-relevant\ndetails, enabling faithful image reconstruction. To preserve the favorable\ngeometry of the original SSL space, we add a cosine-similarity loss that\nregularizes the adapted token, ensuring the latent space remains smooth and\nsuitable for generation. Our single-token formulation resolves spatial\nredundancies of 2D latent spaces and significantly reduces training costs.\nDespite its simplicity and efficiency, RepTok achieves competitive results on\nclass-conditional ImageNet generation and naturally extends to text-to-image\nsynthesis, reaching competitive zero-shot performance on MS-COCO under\nextremely limited training budgets. Our findings highlight the potential of\nfine-tuned SSL representations as compact and effective latent spaces for\nefficient generative modeling.",
+  "hf_url": "https://huggingface.co/papers/2510.14630",
+  "arxiv_url": "https://arxiv.org/abs/2510.14630",
+  "published_at": "2025-10-16T12:43:03.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/CompVis/RepTok",
+  "org": "CompVis",
+  "tags": [
+    "Representation Tokenizer",
+    "RepTok",
+    "generative modeling",
+    "self-supervised vision transformers",
+    "SSL encoder",
+    "semantic token embedding",
+    "generative decoder",
+    "flow matching objective",
+    "cosine-similarity loss",
+    "latent space",
+    "class-conditional ImageNet generation",
+    "text-to-image synthesis",
+    "MS-COCO",
+    "zero-shot performance"
+  ],
+  "authors": [
+    "Ming Gui",
+    "Johannes Schusterbauer",
+    "Timy Phan",
+    "Felix Krause",
+    "Josh Susskind",
+    "Miguel Angel Bautista",
+    "Bj\u00f6rn Ommer"
+  ]
+}

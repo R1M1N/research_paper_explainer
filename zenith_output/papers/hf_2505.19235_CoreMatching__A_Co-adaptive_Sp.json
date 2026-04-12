@@ -1,0 +1,32 @@
+{
+  "id": "2505.19235",
+  "title": "CoreMatching: A Co-adaptive Sparse Inference Framework with Token and\n  Neuron Pruning for Comprehensive Acceleration of Vision-Language Models",
+  "abstract": "Vision-Language Models (VLMs) excel across diverse tasks but suffer from high\ninference costs in time and memory. Token sparsity mitigates inefficiencies in\ntoken usage, while neuron sparsity reduces high-dimensional computations, both\noffering promising solutions to enhance efficiency. Recently, these two\nsparsity paradigms have evolved largely in parallel, fostering the prevailing\nassumption that they function independently. However, a fundamental yet\nunderexplored question remains: Do they truly operate in isolation, or is there\na deeper underlying interplay that has yet to be uncovered? In this paper, we\nconduct the first comprehensive investigation into this question. By\nintroducing and analyzing the matching mechanism between Core Neurons and Core\nTokens, we found that key neurons and tokens for inference mutually influence\nand reinforce each other. Building on this insight, we propose CoreMatching, a\nco-adaptive sparse inference framework, which leverages the synergy between\ntoken and neuron sparsity to enhance inference efficiency. Through theoretical\nanalysis and efficiency evaluations, we demonstrate that the proposed method\nsurpasses state-of-the-art baselines on ten image understanding tasks and three\nhardware devices. Notably, on the NVIDIA Titan Xp, it achieved 5x FLOPs\nreduction and a 10x overall speedup. Code is released at\nhttps://github.com/wangqinsi1/2025-ICML-CoreMatching/tree/main.",
+  "hf_url": "https://huggingface.co/papers/2505.19235",
+  "arxiv_url": "https://arxiv.org/abs/2505.19235",
+  "published_at": "2025-05-25T17:16:34.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/wangqinsi1/2025-icml-corematching",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "token sparsity",
+    "neuron sparsity",
+    "inference efficiency",
+    "core neurons",
+    "core tokens",
+    "\u534f\u540cadaptive sparse inference framework",
+    "FLOPs reduction"
+  ],
+  "authors": [
+    "Qinsi Wang",
+    "Hancheng Ye",
+    "Ming-Yu Chung",
+    "Yudong Liu",
+    "Yueqian Lin",
+    "Martin Kuo",
+    "Mingyuan Ma",
+    "Jianyi Zhang",
+    "Yiran Chen"
+  ]
+}

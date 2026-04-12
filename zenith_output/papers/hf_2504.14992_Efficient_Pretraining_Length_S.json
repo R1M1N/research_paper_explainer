@@ -1,0 +1,27 @@
+{
+  "id": "2504.14992",
+  "title": "Efficient Pretraining Length Scaling",
+  "abstract": "Recent advances in large language models have demonstrated the effectiveness\nof length scaling during post-training, yet its potential in pre-training\nremains underexplored. We present the Parallel Hidden Decoding Transformer\n(PHD-Transformer), a novel framework that enables efficient length\nscaling during pre-training while maintaining inference efficiency.\nPHD-Transformer achieves this through an innovative KV cache\nmanagement strategy that distinguishes between original tokens and hidden\ndecoding tokens. By retaining only the KV cache of original tokens for\nlong-range dependencies while immediately discarding hidden decoding tokens\nafter use, our approach maintains the same KV cache size as the vanilla\ntransformer while enabling effective length scaling. To further enhance\nperformance, we introduce two optimized variants: PHD-SWA employs\nsliding window attention to preserve local dependencies, while\nPHD-CSWA implements chunk-wise sliding window attention to eliminate\nlinear growth in pre-filling time. Extensive experiments demonstrate consistent\nimprovements across multiple benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2504.14992",
+  "arxiv_url": "https://arxiv.org/abs/2504.14992",
+  "published_at": "2025-04-21T09:41:26.000Z",
+  "upvotes": 20,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Parallel Hidden Decoding Transformer",
+    "PHD-Transformer",
+    "KV cache management",
+    "sliding window attention",
+    "chunk-wise sliding window attention"
+  ],
+  "authors": [
+    "Bohong Wu",
+    "Shen Yan",
+    "Sijun Zhang",
+    "Jianqiao Lu",
+    "Yutao Zeng",
+    "Ya Wang",
+    "Xun Zhou"
+  ]
+}

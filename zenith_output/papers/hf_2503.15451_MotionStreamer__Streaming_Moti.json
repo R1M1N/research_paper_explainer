@@ -1,0 +1,32 @@
+{
+  "id": "2503.15451",
+  "title": "MotionStreamer: Streaming Motion Generation via Diffusion-based\n  Autoregressive Model in Causal Latent Space",
+  "abstract": "This paper addresses the challenge of text-conditioned streaming motion\ngeneration, which requires us to predict the next-step human pose based on\nvariable-length historical motions and incoming texts. Existing methods\nstruggle to achieve streaming motion generation, e.g., diffusion models are\nconstrained by pre-defined motion lengths, while GPT-based methods suffer from\ndelayed response and error accumulation problem due to discretized non-causal\ntokenization. To solve these problems, we propose MotionStreamer, a novel\nframework that incorporates a continuous causal latent space into a\nprobabilistic autoregressive model. The continuous latents mitigate information\nloss caused by discretization and effectively reduce error accumulation during\nlong-term autoregressive generation. In addition, by establishing temporal\ncausal dependencies between current and historical motion latents, our model\nfully utilizes the available information to achieve accurate online motion\ndecoding. Experiments show that our method outperforms existing approaches\nwhile offering more applications, including multi-round generation, long-term\ngeneration, and dynamic motion composition. Project Page:\nhttps://zju3dv.github.io/MotionStreamer/",
+  "hf_url": "https://huggingface.co/papers/2503.15451",
+  "arxiv_url": "https://arxiv.org/abs/2503.15451",
+  "published_at": "2025-03-19T17:32:24.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/zju3dv/MotionStreamer",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "GPT-based methods",
+    "streaming motion generation",
+    "continuous causal latent space",
+    "probabilistic autoregressive model",
+    "error accumulation",
+    "online motion decoding"
+  ],
+  "authors": [
+    "Lixing Xiao",
+    "Shunlin Lu",
+    "Huaijin Pi",
+    "Ke Fan",
+    "Liang Pan",
+    "Yueer Zhou",
+    "Ziyong Feng",
+    "Xiaowei Zhou",
+    "Sida Peng",
+    "Jingbo Wang"
+  ]
+}

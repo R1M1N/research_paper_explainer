@@ -1,0 +1,37 @@
+{
+  "id": "2510.09913",
+  "title": "Don't Throw Away Your Pretrained Model",
+  "abstract": "Alignment training has tradeoffs: it helps language models (LMs) gain in\nreasoning and instruction following but might lose out on skills such as\ncreativity and calibration, where unaligned base models are better at. We aim\nto make the best of both worlds through model collaboration, where different\nmodels in the training pipeline collaborate and complement each other. Since LM\nresponses feature interleaving skills that favor different models, we propose\nSwitch Generation, where pretrained and aligned model versions take turns to\n``speak'' in a response sequence. Specifically, we train a switcher LM by\nlearning from outcomes of choosing different models to generate the next\nsegment across diverse queries and contexts. At inference time, the switcher LM\nguides different model checkpoints to dynamically generate the next segment\nwhere their strengths are most needed. Extensive experiments with 8 model\ncollaboration baselines and 18 datasets show that 1) model collaboration\nconsistently outperforms individual models on 16 out of 18 tasks, and 2) Switch\nGeneration further outperforms baselines by 12.9% on average. Further analysis\nreveals that Switch Generation discovers compositional skills to solve problems\nwhere individual models struggle and generalizes to unseen models and tasks,\nreusing and repurposing by-products in expensive model training pipelines that\nare otherwise discarded.",
+  "hf_url": "https://huggingface.co/papers/2510.09913",
+  "arxiv_url": "https://arxiv.org/abs/2510.09913",
+  "published_at": "2025-10-10T23:12:20.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/BunsenFeng/switch_generation",
+  "org": "tencent",
+  "tags": [
+    "alignment training",
+    "language models",
+    "reasoning",
+    "instruction following",
+    "creativity",
+    "calibration",
+    "model collaboration",
+    "Switch Generation",
+    "pretrained models",
+    "aligned models",
+    "switcher LM",
+    "inference time",
+    "compositional skills",
+    "unseen models",
+    "tasks",
+    "expensive model training pipelines"
+  ],
+  "authors": [
+    "Shangbin Feng",
+    "Wenhao Yu",
+    "Yike Wang",
+    "Hongming Zhang",
+    "Yulia Tsvetkov",
+    "Dong Yu"
+  ]
+}

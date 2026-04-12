@@ -1,0 +1,37 @@
+{
+  "id": "2505.20321",
+  "title": "BiomedSQL: Text-to-SQL for Scientific Reasoning on Biomedical Knowledge\n  Bases",
+  "abstract": "Biomedical researchers increasingly rely on large-scale structured databases\nfor complex analytical tasks. However, current text-to-SQL systems often\nstruggle to map qualitative scientific questions into executable SQL,\nparticularly when implicit domain reasoning is required. We introduce\nBiomedSQL, the first benchmark explicitly designed to evaluate scientific\nreasoning in text-to-SQL generation over a real-world biomedical knowledge\nbase. BiomedSQL comprises 68,000 question/SQL query/answer triples grounded in\na harmonized BigQuery knowledge base that integrates gene-disease associations,\ncausal inference from omics data, and drug approval records. Each question\nrequires models to infer domain-specific criteria, such as genome-wide\nsignificance thresholds, effect directionality, or trial phase filtering,\nrather than rely on syntactic translation alone. We evaluate a range of open-\nand closed-source LLMs across prompting strategies and interaction paradigms.\nOur results reveal a substantial performance gap: GPT-o3-mini achieves 59.0%\nexecution accuracy, while our custom multi-step agent, BMSQL, reaches 62.6%,\nboth well below the expert baseline of 90.0%. BiomedSQL provides a new\nfoundation for advancing text-to-SQL systems capable of supporting scientific\ndiscovery through robust reasoning over structured biomedical knowledge bases.\nOur dataset is publicly available at\nhttps://huggingface.co/datasets/NIH-CARD/BiomedSQL, and our code is open-source\nat https://github.com/NIH-CARD/biomedsql.",
+  "hf_url": "https://huggingface.co/papers/2505.20321",
+  "arxiv_url": "https://arxiv.org/abs/2505.20321",
+  "published_at": "2025-05-23T17:58:07.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/nih-card/biomedsql",
+  "org": null,
+  "tags": [
+    "text-to-SQL",
+    "biomedical knowledge base",
+    "gene-disease associations",
+    "causal inference",
+    "omics data",
+    "drug approval records",
+    "genome-wide significance",
+    "effect directionality",
+    "trial phase filtering",
+    "multi-step agent",
+    "expert baseline"
+  ],
+  "authors": [
+    "Mathew J. Koretsky",
+    "Maya Willey",
+    "Adi Asija",
+    "Owen Bianchi",
+    "Chelsea X. Alvarado",
+    "Tanay Nayak",
+    "Nicole Kuznetsov",
+    "Sungwon Kim",
+    "Mike A. Nalls",
+    "Daniel Khashabi",
+    "Faraz Faghri"
+  ]
+}

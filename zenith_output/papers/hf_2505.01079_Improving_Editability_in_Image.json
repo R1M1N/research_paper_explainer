@@ -1,0 +1,27 @@
+{
+  "id": "2505.01079",
+  "title": "Improving Editability in Image Generation with Layer-wise Memory",
+  "abstract": "Most real-world image editing tasks require multiple sequential edits to\nachieve desired results. Current editing approaches, primarily designed for\nsingle-object modifications, struggle with sequential editing: especially with\nmaintaining previous edits along with adapting new objects naturally into the\nexisting content. These limitations significantly hinder complex editing\nscenarios where multiple objects need to be modified while preserving their\ncontextual relationships. We address this fundamental challenge through two key\nproposals: enabling rough mask inputs that preserve existing content while\nnaturally integrating new elements and supporting consistent editing across\nmultiple modifications. Our framework achieves this through layer-wise memory,\nwhich stores latent representations and prompt embeddings from previous edits.\nWe propose Background Consistency Guidance that leverages memorized latents to\nmaintain scene coherence and Multi-Query Disentanglement in cross-attention\nthat ensures natural adaptation to existing content. To evaluate our method, we\npresent a new benchmark dataset incorporating semantic alignment metrics and\ninteractive editing scenarios. Through comprehensive experiments, we\ndemonstrate superior performance in iterative image editing tasks with minimal\nuser effort, requiring only rough masks while maintaining high-quality results\nthroughout multiple editing steps.",
+  "hf_url": "https://huggingface.co/papers/2505.01079",
+  "arxiv_url": "https://arxiv.org/abs/2505.01079",
+  "published_at": "2025-05-02T07:36:49.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/carpedkm/improving-editability",
+  "org": null,
+  "tags": [
+    "layer-wise memory",
+    "latent representations",
+    "prompt embeddings",
+    "Background Consistency Guidance",
+    "Multi-Query Disentanglement",
+    "cross-attention",
+    "benchmark dataset",
+    "semantic alignment",
+    "interactive editing scenarios"
+  ],
+  "authors": [
+    "Daneul Kim",
+    "Jaeah Lee",
+    "Jaesik Park"
+  ]
+}

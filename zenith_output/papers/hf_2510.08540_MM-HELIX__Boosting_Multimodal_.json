@@ -1,0 +1,37 @@
+{
+  "id": "2510.08540",
+  "title": "MM-HELIX: Boosting Multimodal Long-Chain Reflective Reasoning with\n  Holistic Platform and Adaptive Hybrid Policy Optimization",
+  "abstract": "While current Multimodal Large Language Models (MLLMs) have demonstrated\nproficiency in reasoning tasks such as mathematics and logic, their capacity\nfor long-chain reflective reasoning, a prerequisite for solving complex\nreal-world problems, remains largely underexplored. In this work, we first\nconduct an extensive empirical investigation to evaluate this capability.\nLeveraging a carefully designed data synthesis engine, we construct MM-HELIX, a\nmultimodal benchmark consisting 1,260 samples of 42 challenging synthetic tasks\nthat require iterative thinking and backtracking. Empirical results on this\nbenchmark reveal that existing MLLMs exhibit significant performance deficits\nin long-chain reflective reasoning. To address this limitation, we generate\npost-training data and further explore learning paradigms for exploiting such\ndata. We first develop the Step-Elicited Response Generation pipeline to create\nMM-HELIX-100K, a large-scale dataset of 100k high-quality, reflective reasoning\ntraces for instruction-tuning stage. Given that standard Reinforcement Learning\nfails on complex tasks due to sparse reward signals and catastrophic forgetting\nafter Supervised Fine-Tuning, we propose Adaptive Hybrid Policy Optimization\n(AHPO), a novel training strategy that dynamically unifies offline supervision\nand online optimization into a single stage. This strategy enables the model to\nlearn from expert data when rewards are sparse and conduct independent\nexploration once proficient. When applied to the Qwen2.5-VL-7B baseline, our\nmethod achieves a +18.6\\% accuracy improvement on MM-HELIX benchmark and\ndemonstrates strong generalization with a +5.7\\% average performance gain on\ngeneral mathematic and logic tasks. Our work demonstrate that reflective\nreasoning in MLLMs can be effectively learned and generalized, paving the way\nfor developing more capable MLLMs.",
+  "hf_url": "https://huggingface.co/papers/2510.08540",
+  "arxiv_url": "https://arxiv.org/abs/2510.08540",
+  "published_at": "2025-10-09T17:53:58.000Z",
+  "upvotes": 109,
+  "github_url": "https://github.com/PhoenixZ810/MM-HELIX",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "long-chain reflective reasoning",
+    "MM-HELIX",
+    "Step-Elicited Response Generation",
+    "Adaptive Hybrid Policy Optimization",
+    "offline supervision",
+    "online optimization",
+    "Qwen2.5-VL-7B"
+  ],
+  "authors": [
+    "Xiangyu Zhao",
+    "Junming Lin",
+    "Tianhao Liang",
+    "Yifan Zhou",
+    "Wenhao Chai",
+    "Yuzhe Gu",
+    "Weiyun Wang",
+    "Kai Chen",
+    "Gen Luo",
+    "Wenwei Zhang",
+    "Junchi Yan",
+    "Hua Yang",
+    "Haodong Duan",
+    "Xue Yang"
+  ]
+}

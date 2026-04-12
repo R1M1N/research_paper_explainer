@@ -1,0 +1,37 @@
+{
+  "id": "2512.13687",
+  "title": "Towards Scalable Pre-training of Visual Tokenizers for Generation",
+  "abstract": "The quality of the latent space in visual tokenizers (e.g., VAEs) is crucial for modern generative models. However, the standard reconstruction-based training paradigm produces a latent space that is biased towards low-level information, leading to a foundation flaw: better pixel-level accuracy does not lead to higher-quality generation. This implies that pouring extensive compute into visual tokenizer pre-training translates poorly to improved performance in generation. We identify this as the ``pre-training scaling problem`` and suggest a necessary shift: to be effective for generation, a latent space must concisely represent high-level semantics. We present VTP, a unified visual tokenizer pre-training framework, pioneering the joint optimization of image-text contrastive, self-supervised, and reconstruction losses. Our large-scale study reveals two principal findings: (1) understanding is a key driver of generation, and (2) much better scaling properties, where generative performance scales effectively with compute, parameters, and data allocated to the pretraining of the visual tokenizer. After large-scale pre-training, our tokenizer delivers a competitive profile (78.2 zero-shot accuracy and 0.36 rFID on ImageNet) and 4.1 times faster convergence on generation compared to advanced distillation methods. More importantly, it scales effectively: without modifying standard DiT training specs, solely investing more FLOPS in pretraining VTP achieves 65.8\\% FID improvement in downstream generation, while conventional autoencoder stagnates very early at 1/10 FLOPS. Our pre-trained models are available at https://github.com/MiniMax-AI/VTP.",
+  "hf_url": "https://huggingface.co/papers/2512.13687",
+  "arxiv_url": "https://arxiv.org/abs/2512.13687",
+  "published_at": "2025-12-15T18:59:54.000Z",
+  "upvotes": 105,
+  "github_url": "https://github.com/MiniMax-AI/VTP",
+  "org": "MiniMaxAI",
+  "tags": [
+    "latent space",
+    "visual tokenizers",
+    "VAEs",
+    "reconstruction-based training",
+    "low-level information",
+    "pre-training scaling problem",
+    "high-level semantics",
+    "VTP",
+    "image-text contrastive",
+    "self-supervised",
+    "reconstruction losses",
+    "generative performance",
+    "ImageNet",
+    "zero-shot accuracy",
+    "rFID",
+    "FLOPS",
+    "DiT",
+    "advanced distillation methods"
+  ],
+  "authors": [
+    "Jingfeng Yao",
+    "Yuda Song",
+    "Yucong Zhou",
+    "Xinggang Wang"
+  ]
+}

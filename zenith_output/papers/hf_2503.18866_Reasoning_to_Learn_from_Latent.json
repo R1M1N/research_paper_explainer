@@ -1,0 +1,26 @@
+{
+  "id": "2503.18866",
+  "title": "Reasoning to Learn from Latent Thoughts",
+  "abstract": "Compute scaling for language model (LM) pretraining has outpaced the growth\nof human-written texts, leading to concerns that data will become the\nbottleneck to LM scaling. To continue scaling pretraining in this\ndata-constrained regime, we propose that explicitly modeling and inferring the\nlatent thoughts that underlie the text generation process can significantly\nimprove pretraining data efficiency. Intuitively, our approach views web text\nas the compressed final outcome of a verbose human thought process and that the\nlatent thoughts contain important contextual knowledge and reasoning steps that\nare critical to data-efficient learning. We empirically demonstrate the\neffectiveness of our approach through data-constrained continued pretraining\nfor math. We first show that synthetic data approaches to inferring latent\nthoughts significantly improve data efficiency, outperforming training on the\nsame amount of raw data (5.7\\% rightarrow 25.4\\% on MATH). Furthermore, we\ndemonstrate latent thought inference without a strong teacher, where an LM\nbootstraps its own performance by using an EM algorithm to iteratively improve\nthe capability of the trained LM and the quality of thought-augmented\npretraining data. We show that a 1B LM can bootstrap its performance across at\nleast three iterations and significantly outperform baselines trained on raw\ndata, with increasing gains from additional inference compute when performing\nthe E-step. The gains from inference scaling and EM iterations suggest new\nopportunities for scaling data-constrained pretraining.",
+  "hf_url": "https://huggingface.co/papers/2503.18866",
+  "arxiv_url": "https://arxiv.org/abs/2503.18866",
+  "published_at": "2025-03-24T16:41:23.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/ryoungj/BoLT",
+  "org": null,
+  "tags": [
+    "latent thoughts",
+    "text generation process",
+    "data-efficient learning",
+    "synthetic data",
+    "EM algorithm",
+    "thought-augmented pretraining data",
+    "inference scaling"
+  ],
+  "authors": [
+    "Yangjun Ruan",
+    "Neil Band",
+    "Chris J. Maddison",
+    "Tatsunori Hashimoto"
+  ]
+}

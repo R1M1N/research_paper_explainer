@@ -1,0 +1,31 @@
+{
+  "id": "2505.19427",
+  "title": "WINA: Weight Informed Neuron Activation for Accelerating Large Language\n  Model Inference",
+  "abstract": "The growing computational demands of large language models (LLMs) make\nefficient inference and activation strategies increasingly critical. While\nrecent approaches, such as Mixture-of-Experts (MoE), leverage selective\nactivation but require specialized training, training-free sparse activation\nmethods offer broader applicability and superior resource efficiency through\ntheir plug-and-play design. However, many existing methods rely solely on\nhidden state magnitudes to determine activation, resulting in high\napproximation errors and suboptimal inference accuracy. To address these\nlimitations, we propose WINA (Weight Informed Neuron Activation), a novel,\nsimple, and training-free sparse activation framework that jointly considers\nhidden state magnitudes and the column-wise ell_2-norms of weight matrices.\nWe show that this leads to a sparsification strategy that obtains optimal\napproximation error bounds with theoretical guarantees tighter than existing\ntechniques. Empirically, WINA also outperforms state-of-the-art methods (e.g.,\nTEAL) by up to 2.94% in average performance at the same sparsity levels,\nacross a diverse set of LLM architectures and datasets. These results position\nWINA as a new performance frontier for training-free sparse activation in LLM\ninference, advancing training-free sparse activation methods and setting a\nrobust baseline for efficient inference. The source code is available at\nhttps://github.com/microsoft/wina.",
+  "hf_url": "https://huggingface.co/papers/2505.19427",
+  "arxiv_url": "https://arxiv.org/abs/2505.19427",
+  "published_at": "2025-05-26T02:37:32.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/microsoft/wina",
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts (MoE)",
+    "sparse activation",
+    "hidden state magnitudes",
+    "column-wise $\\ell_2$-norms",
+    "weight matrices",
+    "sparsification strategy",
+    "approximation error bounds",
+    "training-free sparse activation",
+    "large language models"
+  ],
+  "authors": [
+    "Sihan Chen",
+    "Dan Zhao",
+    "Jongwoo Ko",
+    "Colby Banbury",
+    "Huiping Zhuang",
+    "Luming Liang",
+    "Tianyi Chen"
+  ]
+}

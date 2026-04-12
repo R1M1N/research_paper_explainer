@@ -1,0 +1,32 @@
+{
+  "id": "2512.14698",
+  "title": "TimeLens: Rethinking Video Temporal Grounding with Multimodal LLMs",
+  "abstract": "This paper does not introduce a novel method but instead establishes a straightforward, incremental, yet essential baseline for video temporal grounding (VTG), a core capability in video understanding. While multimodal large language models (MLLMs) excel at various video understanding tasks, the recipes for optimizing them for VTG remain under-explored. In this paper, we present TimeLens, a systematic investigation into building MLLMs with strong VTG ability, along two primary dimensions: data quality and algorithmic design. We first expose critical quality issues in existing VTG benchmarks and introduce TimeLens-Bench, comprising meticulously re-annotated versions of three popular benchmarks with strict quality criteria. Our analysis reveals dramatic model re-rankings compared to legacy benchmarks, confirming the unreliability of prior evaluation standards. We also address noisy training data through an automated re-annotation pipeline, yielding TimeLens-100K, a large-scale, high-quality training dataset. Building on our data foundation, we conduct in-depth explorations of algorithmic design principles, yielding a series of meaningful insights and effective yet efficient practices. These include interleaved textual encoding for time representation, a thinking-free reinforcement learning with verifiable rewards (RLVR) approach as the training paradigm, and carefully designed recipes for RLVR training. These efforts culminate in TimeLens models, a family of MLLMs with state-of-the-art VTG performance among open-source models and even surpass proprietary models such as GPT-5 and Gemini-2.5-Flash. All codes, data, and models will be released to facilitate future research.",
+  "hf_url": "https://huggingface.co/papers/2512.14698",
+  "arxiv_url": "https://arxiv.org/abs/2512.14698",
+  "published_at": "2025-12-16T18:59:58.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/TencentARC/TimeLens",
+  "org": "TencentARC",
+  "tags": [
+    "multimodal large language models",
+    "video temporal grounding",
+    "TimeLens",
+    "TimeLens-Bench",
+    "TimeLens-100K",
+    "interleaved textual encoding",
+    "thinking-free reinforcement learning with verifiable rewards",
+    "RLVR",
+    "GPT-5",
+    "Gemini-2.5-Flash"
+  ],
+  "authors": [
+    "Jun Zhang",
+    "Teng Wang",
+    "Yuying Ge",
+    "Yixiao Ge",
+    "Xinhao Li",
+    "Ying Shan",
+    "Limin Wang"
+  ]
+}

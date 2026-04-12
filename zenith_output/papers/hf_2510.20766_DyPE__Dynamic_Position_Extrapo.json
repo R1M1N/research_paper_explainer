@@ -1,0 +1,31 @@
+{
+  "id": "2510.20766",
+  "title": "DyPE: Dynamic Position Extrapolation for Ultra High Resolution Diffusion",
+  "abstract": "Diffusion Transformer models can generate images with remarkable fidelity and\ndetail, yet training them at ultra-high resolutions remains extremely costly\ndue to the self-attention mechanism's quadratic scaling with the number of\nimage tokens. In this paper, we introduce Dynamic Position Extrapolation\n(DyPE), a novel, training-free method that enables pre-trained diffusion\ntransformers to synthesize images at resolutions far beyond their training\ndata, with no additional sampling cost. DyPE takes advantage of the spectral\nprogression inherent to the diffusion process, where low-frequency structures\nconverge early, while high-frequencies take more steps to resolve.\nSpecifically, DyPE dynamically adjusts the model's positional encoding at each\ndiffusion step, matching their frequency spectrum with the current stage of the\ngenerative process. This approach allows us to generate images at resolutions\nthat exceed the training resolution dramatically, e.g., 16 million pixels using\nFLUX. On multiple benchmarks, DyPE consistently improves performance and\nachieves state-of-the-art fidelity in ultra-high-resolution image generation,\nwith gains becoming even more pronounced at higher resolutions. Project page is\navailable at https://noamissachar.github.io/DyPE/.",
+  "hf_url": "https://huggingface.co/papers/2510.20766",
+  "arxiv_url": "https://arxiv.org/abs/2510.20766",
+  "published_at": "2025-10-23T17:42:14.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/guyyariv/DyPE",
+  "org": "HUJI-IL",
+  "tags": [
+    "Diffusion Transformer models",
+    "self-attention mechanism",
+    "Dynamic Position Extrapolation (DyPE)",
+    "positional encoding",
+    "spectral progression",
+    "low-frequency structures",
+    "high-frequencies",
+    "generative process",
+    "ultra-high-resolution image generation",
+    "FLUX"
+  ],
+  "authors": [
+    "Noam Issachar",
+    "Guy Yariv",
+    "Sagie Benaim",
+    "Yossi Adi",
+    "Dani Lischinski",
+    "Raanan Fattal"
+  ]
+}

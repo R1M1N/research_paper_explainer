@@ -1,0 +1,28 @@
+{
+  "id": "2502.15631",
+  "title": "The Relationship Between Reasoning and Performance in Large Language\n  Models -- o3 (mini) Thinks Harder, Not Longer",
+  "abstract": "Large language models have demonstrated remarkable progress in mathematical\nreasoning, leveraging chain-of-thought and test-time compute scaling. However,\nmany open questions remain regarding the interplay between reasoning token\nusage and accuracy gains. In particular, when comparing models across\ngenerations, it is unclear whether improved performance results from longer\nreasoning chains or more efficient reasoning. We systematically analyze\nchain-of-thought length across o1-mini and o3-mini variants on the Omni-MATH\nbenchmark, finding that o3-mini (m) achieves superior accuracy without\nrequiring longer reasoning chains than o1-mini. Moreover, we show that accuracy\ngenerally declines as reasoning chains grow across all models and compute\nsettings, even when controlling for difficulty of the questions. This accuracy\ndrop is significantly smaller in more proficient models, suggesting that new\ngenerations of reasoning models use test-time compute more effectively.\nFinally, we highlight that while o3-mini (h) achieves a marginal accuracy gain\nover o3-mini (m), it does so by allocating substantially more reasoning tokens\nacross all problems, even the ones that o3-mini (m) can already solve. These\nfindings provide new insights into the relationship between model capability\nand reasoning length, with implications for efficiency, scaling, and evaluation\nmethodologies.",
+  "hf_url": "https://huggingface.co/papers/2502.15631",
+  "arxiv_url": "https://arxiv.org/abs/2502.15631",
+  "published_at": "2025-02-21T17:59:13.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/MartheBallon/analysis_o3-mini_thinks_harder_not_longer",
+  "org": null,
+  "tags": [
+    "chain-of-thought",
+    "test-time compute scaling",
+    "Omni-MATH benchmark",
+    "reasoning token usage",
+    "o1-mini",
+    "o3-mini",
+    "reasoning chains",
+    "model capability",
+    "computational resources",
+    "evaluation methodologies"
+  ],
+  "authors": [
+    "Marthe Ballon",
+    "Andres Algaba",
+    "Vincent Ginis"
+  ]
+}

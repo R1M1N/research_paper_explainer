@@ -1,0 +1,26 @@
+{
+  "id": "2509.17818",
+  "title": "ContextFlow: Training-Free Video Object Editing via Adaptive Context\n  Enrichment",
+  "abstract": "Training-free video object editing aims to achieve precise object-level\nmanipulation, including object insertion, swapping, and deletion. However, it\nfaces significant challenges in maintaining fidelity and temporal consistency.\nExisting methods, often designed for U-Net architectures, suffer from two\nprimary limitations: inaccurate inversion due to first-order solvers, and\ncontextual conflicts caused by crude \"hard\" feature replacement. These issues\nare more challenging in Diffusion Transformers (DiTs), where the unsuitability\nof prior layer-selection heuristics makes effective guidance challenging. To\naddress these limitations, we introduce ContextFlow, a novel training-free\nframework for DiT-based video object editing. In detail, we first employ a\nhigh-order Rectified Flow solver to establish a robust editing foundation. The\ncore of our framework is Adaptive Context Enrichment (for specifying what to\nedit), a mechanism that addresses contextual conflicts. Instead of replacing\nfeatures, it enriches the self-attention context by concatenating Key-Value\npairs from parallel reconstruction and editing paths, empowering the model to\ndynamically fuse information. Additionally, to determine where to apply this\nenrichment (for specifying where to edit), we propose a systematic, data-driven\nanalysis to identify task-specific vital layers. Based on a novel Guidance\nResponsiveness Metric, our method pinpoints the most influential DiT blocks for\ndifferent tasks (e.g., insertion, swapping), enabling targeted and highly\neffective guidance. Extensive experiments show that ContextFlow significantly\noutperforms existing training-free methods and even surpasses several\nstate-of-the-art training-based approaches, delivering temporally coherent,\nhigh-fidelity results.",
+  "hf_url": "https://huggingface.co/papers/2509.17818",
+  "arxiv_url": "https://arxiv.org/abs/2509.17818",
+  "published_at": "2025-09-22T14:13:31.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/yyChen233/ContextFlow",
+  "org": null,
+  "tags": [
+    "Diffusion Transformers",
+    "DiTs",
+    "Rectified Flow solver",
+    "Adaptive Context Enrichment",
+    "self-attention",
+    "Key-Value pairs",
+    "Guidance Responsiveness Metric"
+  ],
+  "authors": [
+    "Yiyang Chen",
+    "Xuanhua He",
+    "Xiujun Ma",
+    "Yue Ma"
+  ]
+}

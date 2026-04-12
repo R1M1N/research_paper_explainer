@@ -1,0 +1,32 @@
+{
+  "id": "2502.02492",
+  "title": "VideoJAM: Joint Appearance-Motion Representations for Enhanced Motion\n  Generation in Video Models",
+  "abstract": "Despite tremendous recent progress, generative video models still struggle to\ncapture real-world motion, dynamics, and physics. We show that this limitation\narises from the conventional pixel reconstruction objective, which biases\nmodels toward appearance fidelity at the expense of motion coherence. To\naddress this, we introduce VideoJAM, a novel framework that instills an\neffective motion prior to video generators, by encouraging the model to learn a\njoint appearance-motion representation. VideoJAM is composed of two\ncomplementary units. During training, we extend the objective to predict both\nthe generated pixels and their corresponding motion from a single learned\nrepresentation. During inference, we introduce Inner-Guidance, a mechanism that\nsteers the generation toward coherent motion by leveraging the model's own\nevolving motion prediction as a dynamic guidance signal. Notably, our framework\ncan be applied to any video model with minimal adaptations, requiring no\nmodifications to the training data or scaling of the model. VideoJAM achieves\nstate-of-the-art performance in motion coherence, surpassing highly competitive\nproprietary models while also enhancing the perceived visual quality of the\ngenerations. These findings emphasize that appearance and motion can be\ncomplementary and, when effectively integrated, enhance both the visual quality\nand the coherence of video generation. Project website:\nhttps://hila-chefer.github.io/videojam-paper.github.io/",
+  "hf_url": "https://huggingface.co/papers/2502.02492",
+  "arxiv_url": "https://arxiv.org/abs/2502.02492",
+  "published_at": "2025-02-04T17:07:10.000Z",
+  "upvotes": 66,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "generative video models",
+    "motion coherence",
+    "dynamics",
+    "physics",
+    "pixel reconstruction",
+    "VideoJAM",
+    "joint appearance-motion representation",
+    "Inner-Guidance",
+    "dynamic guidance signal"
+  ],
+  "authors": [
+    "Hila Chefer",
+    "Uriel Singer",
+    "Amit Zohar",
+    "Yuval Kirstain",
+    "Adam Polyak",
+    "Yaniv Taigman",
+    "Lior Wolf",
+    "Shelly Sheynin"
+  ]
+}

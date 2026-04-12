@@ -1,0 +1,32 @@
+{
+  "id": "2501.06751",
+  "title": "Padding Tone: A Mechanistic Analysis of Padding Tokens in T2I Models",
+  "abstract": "Text-to-image (T2I) diffusion models rely on encoded prompts to guide the\nimage generation process. Typically, these prompts are extended to a fixed\nlength by adding padding tokens before text encoding. Despite being a default\npractice, the influence of padding tokens on the image generation process has\nnot been investigated. In this work, we conduct the first in-depth analysis of\nthe role padding tokens play in T2I models. We develop two causal techniques to\nanalyze how information is encoded in the representation of tokens across\ndifferent components of the T2I pipeline. Using these techniques, we\ninvestigate when and how padding tokens impact the image generation process.\nOur findings reveal three distinct scenarios: padding tokens may affect the\nmodel's output during text encoding, during the diffusion process, or be\neffectively ignored. Moreover, we identify key relationships between these\nscenarios and the model's architecture (cross or self-attention) and its\ntraining process (frozen or trained text encoder). These insights contribute to\na deeper understanding of the mechanisms of padding tokens, potentially\ninforming future model design and training practices in T2I systems.",
+  "hf_url": "https://huggingface.co/papers/2501.06751",
+  "arxiv_url": "https://arxiv.org/abs/2501.06751",
+  "published_at": "2025-01-12T08:36:38.000Z",
+  "upvotes": 32,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "text-to-image (T2I)",
+    "padding tokens",
+    "causal techniques",
+    "token representation",
+    "text encoding",
+    "diffusion process",
+    "cross-attention",
+    "self-attention",
+    "text encoder"
+  ],
+  "authors": [
+    "Michael Toker",
+    "Ido Galil",
+    "Hadas Orgad",
+    "Rinon Gal",
+    "Yoad Tewel",
+    "Gal Chechik",
+    "Yonatan Belinkov"
+  ]
+}

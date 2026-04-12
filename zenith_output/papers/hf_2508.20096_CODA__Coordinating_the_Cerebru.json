@@ -1,0 +1,33 @@
+{
+  "id": "2508.20096",
+  "title": "CODA: Coordinating the Cerebrum and Cerebellum for a Dual-Brain Computer\n  Use Agent with Decoupled Reinforcement Learning",
+  "abstract": "Autonomous agents for Graphical User Interfaces (GUIs) face significant\nchallenges in specialized domains such as scientific computing, where both\nlong-horizon planning and precise execution are required. Existing approaches\nsuffer from a trade-off: generalist agents excel at planning but perform poorly\nin execution, while specialized agents demonstrate the opposite weakness.\nRecent compositional frameworks attempt to bridge this gap by combining a\nplanner and an actor, but they are typically static and non-trainable, which\nprevents adaptation from experience. This is a critical limitation given the\nscarcity of high-quality data in scientific domains. To address these\nlimitations, we introduce CODA, a novel and trainable compositional framework\nthat integrates a generalist planner (Cerebrum) with a specialist executor\n(Cerebellum), trained via a dedicated two-stage pipeline. In the first stage,\nSpecialization, we apply a decoupled GRPO approach to train an expert planner\nfor each scientific application individually, bootstrapping from a small set of\ntask trajectories. In the second stage, Generalization, we aggregate all\nsuccessful trajectories from the specialized experts to build a consolidated\ndataset, which is then used for supervised fine-tuning of the final planner.\nThis equips CODA with both robust execution and cross-domain generalization.\nEvaluated on four challenging applications from the ScienceBoard benchmark,\nCODA significantly outperforms baselines and establishes a new state of the art\namong open-source models.",
+  "hf_url": "https://huggingface.co/papers/2508.20096",
+  "arxiv_url": "https://arxiv.org/abs/2508.20096",
+  "published_at": "2025-08-27T17:59:50.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/OpenIXCLab/CODA",
+  "org": null,
+  "tags": [
+    "compositional frameworks",
+    "planner",
+    "actor",
+    "long-horizon planning",
+    "precise execution",
+    "GRPO",
+    "ScienceBoard benchmark"
+  ],
+  "authors": [
+    "Zeyi Sun",
+    "Yuhang Cao",
+    "Jianze Liang",
+    "Qiushi Sun",
+    "Ziyu Liu",
+    "Zhixiong Zhang",
+    "Yuhang Zang",
+    "Xiaoyi Dong",
+    "Kai Chen",
+    "Dahua Lin",
+    "Jiaqi Wang"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2509.21042",
+  "title": "Behind RoPE: How Does Causal Mask Encode Positional Information?",
+  "abstract": "While explicit positional encodings such as RoPE are a primary source of\npositional information in Transformer decoders, the causal mask also provides\npositional information. In this work, we prove that the causal mask can induce\nposition-dependent patterns in attention scores, even without parameters or\ncausal dependency in the input. Our theoretical analysis indicates that the\ninduced attention pattern tends to favor nearby query-key pairs, mirroring the\nbehavior of common positional encodings. Empirical analysis confirms that\ntrained models exhibit the same behavior, with learned parameters further\namplifying these patterns. Notably, we found that the interaction of causal\nmask and RoPE distorts RoPE's relative attention score patterns into\nnon-relative ones. We consistently observed this effect in modern large\nlanguage models, suggesting the importance of considering the causal mask as a\nsource of positional information alongside explicit positional encodings.",
+  "hf_url": "https://huggingface.co/papers/2509.21042",
+  "arxiv_url": "https://arxiv.org/abs/2509.21042",
+  "published_at": "2025-09-25T11:48:24.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/starmpcc/causal_mask_encodes_positional",
+  "org": "microsoft",
+  "tags": [
+    "Transformer decoders",
+    "RoPE",
+    "causal mask",
+    "attention scores",
+    "positional encodings",
+    "relative attention score patterns"
+  ],
+  "authors": [
+    "Junu Kim",
+    "Xiao Liu",
+    "Zhenghao Lin",
+    "Lei Ji",
+    "Yeyun Gong",
+    "Edward Choi"
+  ]
+}

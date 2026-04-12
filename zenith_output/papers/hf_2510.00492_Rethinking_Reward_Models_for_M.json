@@ -1,0 +1,43 @@
+{
+  "id": "2510.00492",
+  "title": "Rethinking Reward Models for Multi-Domain Test-Time Scaling",
+  "abstract": "The reliability of large language models (LLMs) during test-time scaling is\noften assessed with external verifiers or reward models that\ndistinguish correct reasoning from flawed logic. Prior work generally assumes\nthat process reward models (PRMs), which score every intermediate reasoning\nstep, outperform outcome reward models (ORMs) that assess only the final\nanswer. This view is based mainly on evidence from narrow, math-adjacent\ndomains. We present the first unified evaluation of four reward model variants,\ndiscriminative ORM and PRM (\\DisORM, \\DisPRM) and generative ORM and PRM\n(\\GenORM, \\GenPRM), across 14 diverse domains. Contrary to conventional wisdom,\nwe find that (i) \\DisORM performs on par with \\DisPRM, (ii) \\GenPRM is not\ncompetitive, and (iii) overall, \\GenORM is the most robust, yielding\nsignificant and consistent gains across every tested domain. We attribute this\nto PRM-style stepwise scoring, which inherits label noise from LLM\nauto-labeling and has difficulty evaluating long reasoning trajectories,\nincluding those involving self-correcting reasoning. Our theoretical analysis\nshows that step-wise aggregation compounds errors as reasoning length grows,\nand our empirical observations confirm this effect. These findings challenge\nthe prevailing assumption that fine-grained supervision is always better and\nsupport generative outcome verification for multi-domain deployment. We\npublicly release our code, datasets, and checkpoints at\nhttps://github.com/db-Lee/Multi-RM{\\small\\texttt{https://github.com/db-Lee/Multi-RM}}\nto facilitate future research in multi-domain settings.",
+  "hf_url": "https://huggingface.co/papers/2510.00492",
+  "arxiv_url": "https://arxiv.org/abs/2510.00492",
+  "published_at": "2025-10-01T04:21:14.000Z",
+  "upvotes": 28,
+  "github_url": "https://github.com/db-Lee/Multi-RM",
+  "org": null,
+  "tags": [
+    "large language models",
+    "external verifiers",
+    "reward models",
+    "process reward models",
+    "outcome reward models",
+    "discriminative ORM",
+    "discriminative PRM",
+    "generative ORM",
+    "generative PRM",
+    "label noise",
+    "self-correcting reasoning",
+    "step-wise aggregation",
+    "multi-domain deployment"
+  ],
+  "authors": [
+    "Dong Bok Lee",
+    "Seanie Lee",
+    "Sangwoo Park",
+    "Minki Kang",
+    "Jinheon Baek",
+    "Dongki Kim",
+    "Dominik Wagner",
+    "Jiongdao Jin",
+    "Heejun Lee",
+    "Tobias Bocklet",
+    "Jinyu Wang",
+    "Jingjing Fu",
+    "Sung Ju Hwang",
+    "Jiang Bia",
+    "Lei Song"
+  ]
+}

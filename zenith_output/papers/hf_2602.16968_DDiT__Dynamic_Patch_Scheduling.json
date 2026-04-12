@@ -1,0 +1,28 @@
+{
+  "id": "2602.16968",
+  "title": "DDiT: Dynamic Patch Scheduling for Efficient Diffusion Transformers",
+  "abstract": "Diffusion Transformers (DiTs) have achieved state-of-the-art performance in image and video generation, but their success comes at the cost of heavy computation. This inefficiency is largely due to the fixed tokenization process, which uses constant-sized patches throughout the entire denoising phase, regardless of the content's complexity. We propose dynamic tokenization, an efficient test-time strategy that varies patch sizes based on content complexity and the denoising timestep. Our key insight is that early timesteps only require coarser patches to model global structure, while later iterations demand finer (smaller-sized) patches to refine local details. During inference, our method dynamically reallocates patch sizes across denoising steps for image and video generation and substantially reduces cost while preserving perceptual generation quality. Extensive experiments demonstrate the effectiveness of our approach: it achieves up to 3.52times and 3.2times speedup on FLUX-1.Dev and Wan 2.1, respectively, without compromising the generation quality and prompt adherence.",
+  "hf_url": "https://huggingface.co/papers/2602.16968",
+  "arxiv_url": "https://arxiv.org/abs/2602.16968",
+  "published_at": "2026-02-19T00:15:20.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": "amazon",
+  "tags": [
+    "diffusion transformers",
+    "tokenization",
+    "denoising phase",
+    "patch sizes",
+    "content complexity",
+    "denoising timestep",
+    "inference",
+    "computational efficiency",
+    "perceptual quality",
+    "speedup"
+  ],
+  "authors": [
+    "Dahye Kim",
+    "Deepti Ghadiyaram",
+    "Raghudeep Gadde"
+  ]
+}

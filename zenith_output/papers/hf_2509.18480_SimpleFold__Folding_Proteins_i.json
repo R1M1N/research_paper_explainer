@@ -1,0 +1,31 @@
+{
+  "id": "2509.18480",
+  "title": "SimpleFold: Folding Proteins is Simpler than You Think",
+  "abstract": "Protein folding models have achieved groundbreaking results typically via a\ncombination of integrating domain knowledge into the architectural blocks and\ntraining pipelines. Nonetheless, given the success of generative models across\ndifferent but related problems, it is natural to question whether these\narchitectural designs are a necessary condition to build performant models. In\nthis paper, we introduce SimpleFold, the first flow-matching based protein\nfolding model that solely uses general purpose transformer blocks. Protein\nfolding models typically employ computationally expensive modules involving\ntriangular updates, explicit pair representations or multiple training\nobjectives curated for this specific domain. Instead, SimpleFold employs\nstandard transformer blocks with adaptive layers and is trained via a\ngenerative flow-matching objective with an additional structural term. We scale\nSimpleFold to 3B parameters and train it on approximately 9M distilled protein\nstructures together with experimental PDB data. On standard folding benchmarks,\nSimpleFold-3B achieves competitive performance compared to state-of-the-art\nbaselines, in addition SimpleFold demonstrates strong performance in ensemble\nprediction which is typically difficult for models trained via deterministic\nreconstruction objectives. Due to its general-purpose architecture, SimpleFold\nshows efficiency in deployment and inference on consumer-level hardware.\nSimpleFold challenges the reliance on complex domain-specific architectures\ndesigns in protein folding, opening up an alternative design space for future\nprogress.",
+  "hf_url": "https://huggingface.co/papers/2509.18480",
+  "arxiv_url": "https://arxiv.org/abs/2509.18480",
+  "published_at": "2025-09-23T00:33:32.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/apple/ml-simplefold",
+  "org": null,
+  "tags": [
+    "flow-matching",
+    "transformer blocks",
+    "adaptive layers",
+    "generative flow-matching objective",
+    "structural term",
+    "protein folding",
+    "triangular updates",
+    "pair representations",
+    "multiple training objectives",
+    "ensemble prediction",
+    "consumer-level hardware"
+  ],
+  "authors": [
+    "Yuyang Wang",
+    "Jiarui Lu",
+    "Navdeep Jaitly",
+    "Josh Susskind",
+    "Miguel Angel Bautista"
+  ]
+}

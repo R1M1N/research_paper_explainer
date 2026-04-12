@@ -1,0 +1,32 @@
+{
+  "id": "2510.06751",
+  "title": "OBS-Diff: Accurate Pruning For Diffusion Models in One-Shot",
+  "abstract": "Large-scale text-to-image diffusion models, while powerful, suffer from\nprohibitive computational cost. Existing one-shot network pruning methods can\nhardly be directly applied to them due to the iterative denoising nature of\ndiffusion models. To bridge the gap, this paper presents OBS-Diff, a novel\none-shot pruning framework that enables accurate and training-free compression\nof large-scale text-to-image diffusion models. Specifically, (i) OBS-Diff\nrevitalizes the classic Optimal Brain Surgeon (OBS), adapting it to the complex\narchitectures of modern diffusion models and supporting diverse pruning\ngranularity, including unstructured, N:M semi-structured, and structured (MHA\nheads and FFN neurons) sparsity; (ii) To align the pruning criteria with the\niterative dynamics of the diffusion process, by examining the problem from an\nerror-accumulation perspective, we propose a novel timestep-aware Hessian\nconstruction that incorporates a logarithmic-decrease weighting scheme,\nassigning greater importance to earlier timesteps to mitigate potential error\naccumulation; (iii) Furthermore, a computationally efficient group-wise\nsequential pruning strategy is proposed to amortize the expensive calibration\nprocess. Extensive experiments show that OBS-Diff achieves state-of-the-art\none-shot pruning for diffusion models, delivering inference acceleration with\nminimal degradation in visual quality.",
+  "hf_url": "https://huggingface.co/papers/2510.06751",
+  "arxiv_url": "https://arxiv.org/abs/2510.06751",
+  "published_at": "2025-10-08T08:19:15.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/Alrightlone/OBS-Diff",
+  "org": "WestlakeUniversity",
+  "tags": [
+    "diffusion models",
+    "one-shot pruning",
+    "OBS-Diff",
+    "Optimal Brain Surgeon",
+    "unstructured",
+    "N:M semi-structured",
+    "structured",
+    "MHA heads",
+    "FFN neurons",
+    "timestep-aware Hessian",
+    "logarithmic-decrease weighting scheme",
+    "group-wise sequential pruning"
+  ],
+  "authors": [
+    "Junhan Zhu",
+    "Hesong Wang",
+    "Mingluo Su",
+    "Zefang Wang",
+    "Huan Wang"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2512.14531",
+  "title": "VersatileFFN: Achieving Parameter Efficiency in LLMs via Adaptive Wide-and-Deep Reuse",
+  "abstract": "The rapid scaling of Large Language Models (LLMs) has achieved remarkable performance, but it also leads to prohibitive memory costs. Existing parameter-efficient approaches such as pruning and quantization mainly compress pretrained models without enhancing architectural capacity, thereby hitting the representational ceiling of the base model. In this work, we propose VersatileFFN, a novel feed-forward network (FFN) that enables flexible reuse of parameters in both width and depth dimensions within a fixed parameter budget. Inspired by the dual-process theory of cognition, VersatileFFN comprises two adaptive pathways: a width-versatile path that generates a mixture of sub-experts from a single shared FFN, mimicking sparse expert routing without increasing parameters, and a depth-versatile path that recursively applies the same FFN to emulate deeper processing for complex tokens. A difficulty-aware gating dynamically balances the two pathways, steering \"easy\" tokens through the efficient width-wise route and allocating deeper iterative refinement to \"hard\" tokens. Crucially, both pathways reuse the same parameters, so all additional capacity comes from computation rather than memory. Experiments across diverse benchmarks and model scales demonstrate the effectiveness of the method. The code will be available at https://github.com/huawei-noah/noah-research/tree/master/VersatileFFN.",
+  "hf_url": "https://huggingface.co/papers/2512.14531",
+  "arxiv_url": "https://arxiv.org/abs/2512.14531",
+  "published_at": "2025-12-16T16:08:23.000Z",
+  "upvotes": 15,
+  "github_url": null,
+  "org": "huawei-noah",
+  "tags": [],
+  "authors": [
+    "Ying Nie",
+    "Kai Han",
+    "Hongguang Li",
+    "Hang Zhou",
+    "Tianyu Guo",
+    "Enhua Wu",
+    "Xinghao Chen",
+    "Yunhe Wang"
+  ]
+}

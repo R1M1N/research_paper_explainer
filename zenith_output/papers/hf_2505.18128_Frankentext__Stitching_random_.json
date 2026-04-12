@@ -1,0 +1,29 @@
+{
+  "id": "2505.18128",
+  "title": "Frankentext: Stitching random text fragments into long-form narratives",
+  "abstract": "We introduce Frankentexts, a new type of long-form narratives produced by\nLLMs under the extreme constraint that most tokens (e.g., 90%) must be copied\nverbatim from human writings. This task presents a challenging test of\ncontrollable generation, requiring models to satisfy a writing prompt,\nintegrate disparate text fragments, and still produce a coherent narrative. To\ngenerate Frankentexts, we instruct the model to produce a draft by selecting\nand combining human-written passages, then iteratively revise the draft while\nmaintaining a user-specified copy ratio. We evaluate the resulting Frankentexts\nalong three axes: writing quality, instruction adherence, and detectability.\nGemini-2.5-Pro performs surprisingly well on this task: 81% of its Frankentexts\nare coherent and 100% relevant to the prompt. Notably, up to 59% of these\noutputs are misclassified as human-written by detectors like Pangram, revealing\nlimitations in AI text detectors. Human annotators can sometimes identify\nFrankentexts through their abrupt tone shifts and inconsistent grammar between\nsegments, especially in longer generations. Beyond presenting a challenging\ngeneration task, Frankentexts invite discussion on building effective detectors\nfor this new grey zone of authorship, provide training data for mixed\nauthorship detection, and serve as a sandbox for studying human-AI co-writing\nprocesses.",
+  "hf_url": "https://huggingface.co/papers/2505.18128",
+  "arxiv_url": "https://arxiv.org/abs/2505.18128",
+  "published_at": "2025-05-23T17:38:47.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/chtmp223/frankentext",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "Frankentexts",
+    "controllable generation",
+    "writing quality",
+    "instruction adherence",
+    "detectability",
+    "Gemini-2.5-Pro",
+    "Pangram",
+    "mixed authorship detection",
+    "human-AI co-writing processes"
+  ],
+  "authors": [
+    "Chau Minh Pham",
+    "Jenna Russell",
+    "Dzung Pham",
+    "Mohit Iyyer"
+  ]
+}

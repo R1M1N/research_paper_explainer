@@ -1,0 +1,43 @@
+{
+  "id": "2506.14315",
+  "title": "ImmerseGen: Agent-Guided Immersive World Generation with Alpha-Textured\n  Proxies",
+  "abstract": "Automatic creation of 3D scenes for immersive VR presence has been a\nsignificant research focus for decades. However, existing methods often rely on\neither high-poly mesh modeling with post-hoc simplification or massive 3D\nGaussians, resulting in a complex pipeline or limited visual realism. In this\npaper, we demonstrate that such exhaustive modeling is unnecessary for\nachieving compelling immersive experience. We introduce ImmerseGen, a novel\nagent-guided framework for compact and photorealistic world modeling.\nImmerseGen represents scenes as hierarchical compositions of lightweight\ngeometric proxies, i.e., simplified terrain and billboard meshes, and generates\nphotorealistic appearance by synthesizing RGBA textures onto these proxies.\nSpecifically, we propose terrain-conditioned texturing for user-centric base\nworld synthesis, and RGBA asset texturing for midground and foreground scenery.\nThis reformulation offers several advantages: (i) it simplifies modeling by\nenabling agents to guide generative models in producing coherent textures that\nintegrate seamlessly with the scene; (ii) it bypasses complex geometry creation\nand decimation by directly synthesizing photorealistic textures on proxies,\npreserving visual quality without degradation; (iii) it enables compact\nrepresentations suitable for real-time rendering on mobile VR headsets. To\nautomate scene creation from text prompts, we introduce VLM-based modeling\nagents enhanced with semantic grid-based analysis for improved spatial\nreasoning and accurate asset placement. ImmerseGen further enriches scenes with\ndynamic effects and ambient audio to support multisensory immersion.\nExperiments on scene generation and live VR showcases demonstrate that\nImmerseGen achieves superior photorealism, spatial coherence and rendering\nefficiency compared to prior methods. Project webpage:\nhttps://immersegen.github.io.",
+  "hf_url": "https://huggingface.co/papers/2506.14315",
+  "arxiv_url": "https://arxiv.org/abs/2506.14315",
+  "published_at": "2025-06-17T08:50:05.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "agent-guided framework",
+    "photorealistic world modeling",
+    "hierarchical compositions",
+    "lightweight geometric proxies",
+    "simplified terrain",
+    "billboard meshes",
+    "terrain-conditioned texturing",
+    "RGBA asset texturing",
+    "generative models",
+    "coherent textures",
+    "semantic grid-based analysis",
+    "VLM-based modeling agents",
+    "dynamic effects",
+    "ambient audio",
+    "spatial reasoning",
+    "asset placement",
+    "photorealism",
+    "spatial coherence",
+    "rendering efficiency"
+  ],
+  "authors": [
+    "Jinyan Yuan",
+    "Bangbang Yang",
+    "Keke Wang",
+    "Panwang Pan",
+    "Lin Ma",
+    "Xuehai Zhang",
+    "Xiao Liu",
+    "Zhaopeng Cui",
+    "Yuewen Ma"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2505.16122",
+  "title": "Plan and Budget: Effective and Efficient Test-Time Scaling on Large\n  Language Model Reasoning",
+  "abstract": "Large Language Models (LLMs) have achieved remarkable success in complex\nreasoning tasks, but their inference remains computationally inefficient. We\nobserve a common failure mode in many prevalent LLMs, overthinking, where\nmodels generate verbose and tangential reasoning traces even for simple\nqueries. Recent works have tried to mitigate this by enforcing fixed token\nbudgets, however, this can lead to underthinking, especially on harder\nproblems. Through empirical analysis, we identify that this inefficiency often\nstems from unclear problem-solving strategies. To formalize this, we develop a\ntheoretical model, BBAM (Bayesian Budget Allocation Model), which models\nreasoning as a sequence of sub-questions with varying uncertainty, and\nintroduce the E^3 metric to capture the trade-off between correctness and\ncomputation efficiency. Building on theoretical results from BBAM, we propose\nPlan-and-Budget, a model-agnostic, test-time framework that decomposes complex\nqueries into sub-questions and allocates token budgets based on estimated\ncomplexity using adaptive scheduling. Plan-and-Budget improves reasoning\nefficiency across a range of tasks and models, achieving up to +70% accuracy\ngains, -39% token reduction, and +187.5% improvement in E^3. Notably, it\nelevates a smaller model (DS-Qwen-32B) to match the efficiency of a larger\nmodel (DS-LLaMA-70B)-demonstrating Plan-and-Budget's ability to close\nperformance gaps without retraining. Our code is available at\nanonymous.4open.science/r/P-and-B-6513/.",
+  "hf_url": "https://huggingface.co/papers/2505.16122",
+  "arxiv_url": "https://arxiv.org/abs/2505.16122",
+  "published_at": "2025-05-22T01:56:29.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/junhongmit/P-and-B",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "inference",
+    "overthinking",
+    "underthinking",
+    "BBAM",
+    "Bayesian Budget Allocation Model",
+    "$E^3$",
+    "Plan-and-Budget",
+    "reasoning efficiency",
+    "accuracy gains",
+    "token reduction"
+  ],
+  "authors": [
+    "Junhong Lin",
+    "Xinyue Zeng",
+    "Jie Zhu",
+    "Song Wang",
+    "Julian Shun",
+    "Jun Wu",
+    "Dawei Zhou"
+  ]
+}

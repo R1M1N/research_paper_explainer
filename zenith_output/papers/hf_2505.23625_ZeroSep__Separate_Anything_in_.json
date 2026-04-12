@@ -1,0 +1,34 @@
+{
+  "id": "2505.23625",
+  "title": "ZeroSep: Separate Anything in Audio with Zero Training",
+  "abstract": "Audio source separation is fundamental for machines to understand complex\nacoustic environments and underpins numerous audio applications. Current\nsupervised deep learning approaches, while powerful, are limited by the need\nfor extensive, task-specific labeled data and struggle to generalize to the\nimmense variability and open-set nature of real-world acoustic scenes. Inspired\nby the success of generative foundation models, we investigate whether\npre-trained text-guided audio diffusion models can overcome these limitations.\nWe make a surprising discovery: zero-shot source separation can be achieved\npurely through a pre-trained text-guided audio diffusion model under the right\nconfiguration. Our method, named ZeroSep, works by inverting the mixed audio\ninto the diffusion model's latent space and then using text conditioning to\nguide the denoising process to recover individual sources. Without any\ntask-specific training or fine-tuning, ZeroSep repurposes the generative\ndiffusion model for a discriminative separation task and inherently supports\nopen-set scenarios through its rich textual priors. ZeroSep is compatible with\na variety of pre-trained text-guided audio diffusion backbones and delivers\nstrong separation performance on multiple separation benchmarks, surpassing\neven supervised methods.",
+  "hf_url": "https://huggingface.co/papers/2505.23625",
+  "arxiv_url": "https://arxiv.org/abs/2505.23625",
+  "published_at": "2025-05-29T16:31:45.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/WikiChao/ZeroSep",
+  "org": null,
+  "tags": [
+    "audio source separation",
+    "supervised deep learning",
+    "generative foundation models",
+    "text-guided audio diffusion models",
+    "zero-shot source separation",
+    "latent space",
+    "denoising process",
+    "discriminative separation task",
+    "textual priors",
+    "open-set scenarios"
+  ],
+  "authors": [
+    "Chao Huang",
+    "Yuesheng Ma",
+    "Junxuan Huang",
+    "Susan Liang",
+    "Yunlong Tang",
+    "Jing Bi",
+    "Wenqiang Liu",
+    "Nima Mesgarani",
+    "Chenliang Xu"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2506.09350",
+  "title": "Autoregressive Adversarial Post-Training for Real-Time Interactive Video\n  Generation",
+  "abstract": "Existing large-scale video generation models are computationally intensive,\npreventing adoption in real-time and interactive applications. In this work, we\npropose autoregressive adversarial post-training (AAPT) to transform a\npre-trained latent video diffusion model into a real-time, interactive video\ngenerator. Our model autoregressively generates a latent frame at a time using\na single neural function evaluation (1NFE). The model can stream the result to\nthe user in real time and receive interactive responses as controls to generate\nthe next latent frame. Unlike existing approaches, our method explores\nadversarial training as an effective paradigm for autoregressive generation.\nThis not only allows us to design an architecture that is more efficient for\none-step generation while fully utilizing the KV cache, but also enables\ntraining the model in a student-forcing manner that proves to be effective in\nreducing error accumulation during long video generation. Our experiments\ndemonstrate that our 8B model achieves real-time, 24fps, streaming video\ngeneration at 736x416 resolution on a single H100, or 1280x720 on 8xH100 up to\na minute long (1440 frames). Visit our research website at\nhttps://seaweed-apt.com/2",
+  "hf_url": "https://huggingface.co/papers/2506.09350",
+  "arxiv_url": "https://arxiv.org/abs/2506.09350",
+  "published_at": "2025-06-11T03:04:23.000Z",
+  "upvotes": 48,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "autoregressive adversarial post-training",
+    "latent video diffusion model",
+    "single neural function evaluation",
+    "KV cache",
+    "student-forcing",
+    "real-time video generation",
+    "24fps",
+    "736x416 resolution",
+    "1280x720 resolution",
+    "H100 GPUs"
+  ],
+  "authors": [
+    "Shanchuan Lin",
+    "Ceyuan Yang",
+    "Hao He",
+    "Jianwen Jiang",
+    "Yuxi Ren",
+    "Xin Xia",
+    "Yang Zhao",
+    "Xuefeng Xiao",
+    "Lu Jiang"
+  ]
+}

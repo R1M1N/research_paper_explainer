@@ -1,0 +1,34 @@
+{
+  "id": "2508.09192",
+  "title": "Diffusion LLMs Can Do Faster-Than-AR Inference via Discrete Diffusion\n  Forcing",
+  "abstract": "Diffusion Large Language Models (dLLMs) have emerged as a promising\nalternative to autoregressive (AR) LLMs for text generation, with the potential\nto decode multiple tokens in a single iteration. However, none of the existing\nopen-source dLLMs have achieved superior inference speed over AR LLMs of\nsimilar size. This paper breaks this barrier based on a simple and effective\nstrategy named discrete diffusion forcing (D2F). D2F equips dLLMs with two key\ncapabilities: (1) block-wise autoregressive generation to enable KV cache\nutilization; (2) prediction of following tokens without requiring completion of\nprior blocks for inter-block parallel decoding. In this way, the vanilla dLLMs\nare refurbished into an AR-diffusion hybrid paradigm for efficient inference.\nD2F can be implemented with an asymmetric distillation process based on\npre-trained dLLMs. We further propose a pipelined parallel decoding algorithm,\nwhich enables a trade-off between efficiency and efficacy. Empirically, D2F\ndLLMs achieve more than 2.5times inference speed than LLaMA3 and\nQwen2.5 on GSM8K. Compared to vanilla dLLMs like LLaDA and Dream, the\nacceleration can be more than 50times while maintaining comparable\noutput quality. The code is available at\nhttps://github.com/zhijie-group/Discrete-Diffusion-Forcing.",
+  "hf_url": "https://huggingface.co/papers/2508.09192",
+  "arxiv_url": "https://arxiv.org/abs/2508.09192",
+  "published_at": "2025-08-08T04:51:37.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/zhijie-group/Discrete-Diffusion-Forcing",
+  "org": null,
+  "tags": [
+    "diffusion large language models",
+    "autoregressive LLMs",
+    "discrete diffusion forcing",
+    "block-wise autoregressive generation",
+    "KV cache",
+    "inter-block parallel decoding",
+    "asymmetric distillation",
+    "pipelined parallel decoding",
+    "GSM8K",
+    "LLaMA3",
+    "Qwen2.5",
+    "LLaDA",
+    "Dream"
+  ],
+  "authors": [
+    "Xu Wang",
+    "Chenkai Xu",
+    "Yijie Jin",
+    "Jiachun Jin",
+    "Hao Zhang",
+    "Zhijie Deng"
+  ]
+}

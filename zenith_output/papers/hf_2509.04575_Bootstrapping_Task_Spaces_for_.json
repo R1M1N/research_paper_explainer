@@ -1,0 +1,31 @@
+{
+  "id": "2509.04575",
+  "title": "Bootstrapping Task Spaces for Self-Improvement",
+  "abstract": "Progress in many task domains emerges from repeated revisions to previous\nsolution attempts. Training agents that can reliably self-improve over such\nsequences at inference-time is a natural target for reinforcement learning\n(RL), yet the naive approach assumes a fixed maximum iteration depth, which can\nbe both costly and arbitrary. We present Exploratory Iteration (ExIt), a family\nof autocurriculum RL methods that directly exploits the recurrent structure of\nself-improvement tasks to train LLMs to perform multi-step self-improvement at\ninference-time while only training on the most informative single-step\niterations. ExIt grows a task space by selectively sampling the most\ninformative intermediate, partial histories encountered during an episode for\ncontinued iteration, treating these starting points as new self-iteration task\ninstances to train a self-improvement policy. ExIt can further pair with\nexplicit exploration mechanisms to sustain greater task diversity. Across\nseveral domains, encompassing competition math, multi-turn tool-use, and\nmachine learning engineering, we demonstrate that ExIt strategies, starting\nfrom either a single or many task instances, can produce policies exhibiting\nstrong inference-time self-improvement on held-out task instances, and the\nability to iterate towards higher performance over a step budget extending\nbeyond the average iteration depth encountered during training.",
+  "hf_url": "https://huggingface.co/papers/2509.04575",
+  "arxiv_url": "https://arxiv.org/abs/2509.04575",
+  "published_at": "2025-09-04T18:01:00.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "RL",
+    "autocurriculum RL",
+    "LLMs",
+    "self-improvement",
+    "inference-time",
+    "multi-step self-improvement",
+    "task space",
+    "intermediate histories",
+    "explicit exploration mechanisms",
+    "competition math",
+    "multi-turn tool-use",
+    "machine learning engineering"
+  ],
+  "authors": [
+    "Minqi Jiang",
+    "Andrei Lupu",
+    "Yoram Bachrach"
+  ]
+}

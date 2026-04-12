@@ -1,0 +1,38 @@
+{
+  "id": "2508.18672",
+  "title": "Optimal Sparsity of Mixture-of-Experts Language Models for Reasoning\n  Tasks",
+  "abstract": "Empirical scaling laws have driven the evolution of large language models\n(LLMs), yet their coefficients shift whenever the model architecture or data\npipeline changes. Mixture-of-Experts (MoE) models, now standard in\nstate-of-the-art systems, introduce a new sparsity dimension that current\ndense-model frontiers overlook. We investigate how MoE sparsity influences two\ndistinct capability regimes: memorization and reasoning. We train families of\nMoE Transformers that systematically vary total parameters, active parameters,\nand top-k routing while holding the compute budget fixed. For every model we\nrecord pre-training loss, downstream task loss, and task accuracy, allowing us\nto separate the train-test generalization gap from the loss-accuracy gap.\nMemorization benchmarks improve monotonically with total parameters, mirroring\ntraining loss. By contrast, reasoning performance saturates and can even\nregress despite continued gains in both total parameters and training loss.\nAltering top-k alone has little effect when active parameters are constant,\nand classic hyperparameters such as learning rate and initialization modulate\nthe generalization gap in the same direction as sparsity. Neither post-training\nreinforcement learning (GRPO) nor extra test-time compute rescues the reasoning\ndeficit of overly sparse models. Our model checkpoints, code and logs are\nopen-source at https://github.com/rioyokotalab/optimal-sparsity.",
+  "hf_url": "https://huggingface.co/papers/2508.18672",
+  "arxiv_url": "https://arxiv.org/abs/2508.18672",
+  "published_at": "2025-08-26T04:31:28.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/rioyokotalab/optimal-sparsity",
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts",
+    "MoE",
+    "Transformers",
+    "active parameters",
+    "top-$k$ routing",
+    "pre-training loss",
+    "downstream task loss",
+    "memorization",
+    "reasoning",
+    "sparsity",
+    "generalization gap",
+    "loss-accuracy gap",
+    "learning rate",
+    "initialization",
+    "post-training reinforcement learning",
+    "GRPO"
+  ],
+  "authors": [
+    "Taishi Nakamura",
+    "Satoki Ishikawa",
+    "Masaki Kawamura",
+    "Takumi Okamoto",
+    "Daisuke Nohara",
+    "Jun Suzuki",
+    "Rio Yokota"
+  ]
+}

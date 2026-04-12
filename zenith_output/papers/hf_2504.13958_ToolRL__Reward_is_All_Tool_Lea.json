@@ -1,0 +1,31 @@
+{
+  "id": "2504.13958",
+  "title": "ToolRL: Reward is All Tool Learning Needs",
+  "abstract": "Current Large Language Models (LLMs) often undergo supervised fine-tuning\n(SFT) to acquire tool use capabilities. However, SFT struggles to generalize to\nunfamiliar or complex tool use scenarios. Recent advancements in reinforcement\nlearning (RL), particularly with R1-like models, have demonstrated promising\nreasoning and generalization abilities. Yet, reward design for tool use\npresents unique challenges: multiple tools may be invoked with diverse\nparameters, and coarse-grained reward signals, such as answer matching, fail to\noffer the finegrained feedback required for effective learning. In this work,\nwe present the first comprehensive study on reward design for tool selection\nand application tasks within the RL paradigm. We systematically explore a wide\nrange of reward strategies, analyzing their types, scales, granularity, and\ntemporal dynamics. Building on these insights, we propose a principled reward\ndesign tailored for tool use tasks and apply it to train LLMs using Group\nRelative Policy Optimization (GRPO). Empirical evaluations across diverse\nbenchmarks demonstrate that our approach yields robust, scalable, and stable\ntraining, achieving a 17% improvement over base models and a 15% gain over SFT\nmodels. These results highlight the critical role of thoughtful reward design\nin enhancing the tool use capabilities and generalization performance of LLMs.\nAll the codes are released to facilitate future research.",
+  "hf_url": "https://huggingface.co/papers/2504.13958",
+  "arxiv_url": "https://arxiv.org/abs/2504.13958",
+  "published_at": "2025-04-16T21:45:32.000Z",
+  "upvotes": 49,
+  "github_url": "https://github.com/qiancheng0/ToolRL",
+  "org": null,
+  "tags": [
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "R1-like models",
+    "reward design",
+    "tool selection",
+    "application tasks",
+    "reward strategies",
+    "Group Relative Policy Optimization (GRPO)"
+  ],
+  "authors": [
+    "Cheng Qian",
+    "Emre Can Acikgoz",
+    "Qi He",
+    "Hongru Wang",
+    "Xiusi Chen",
+    "Dilek Hakkani-T\u00fcr",
+    "Gokhan Tur",
+    "Heng Ji"
+  ]
+}

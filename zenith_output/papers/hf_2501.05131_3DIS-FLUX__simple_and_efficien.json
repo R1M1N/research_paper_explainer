@@ -1,0 +1,30 @@
+{
+  "id": "2501.05131",
+  "title": "3DIS-FLUX: simple and efficient multi-instance generation with DiT\n  rendering",
+  "abstract": "The growing demand for controllable outputs in text-to-image generation has\ndriven significant advancements in multi-instance generation (MIG), enabling\nusers to define both instance layouts and attributes. Currently, the\nstate-of-the-art methods in MIG are primarily adapter-based. However, these\nmethods necessitate retraining a new adapter each time a more advanced model is\nreleased, resulting in significant resource consumption. A methodology named\nDepth-Driven Decoupled Instance Synthesis (3DIS) has been introduced, which\ndecouples MIG into two distinct phases: 1) depth-based scene construction and\n2) detail rendering with widely pre-trained depth control models. The 3DIS\nmethod requires adapter training solely during the scene construction phase,\nwhile enabling various models to perform training-free detail rendering.\nInitially, 3DIS focused on rendering techniques utilizing U-Net architectures\nsuch as SD1.5, SD2, and SDXL, without exploring the potential of recent\nDiT-based models like FLUX. In this paper, we present 3DIS-FLUX, an extension\nof the 3DIS framework that integrates the FLUX model for enhanced rendering\ncapabilities. Specifically, we employ the FLUX.1-Depth-dev model for depth map\ncontrolled image generation and introduce a detail renderer that manipulates\nthe Attention Mask in FLUX's Joint Attention mechanism based on layout\ninformation. This approach allows for the precise rendering of fine-grained\nattributes of each instance. Our experimental results indicate that 3DIS-FLUX,\nleveraging the FLUX model, outperforms the original 3DIS method, which utilized\nSD2 and SDXL, and surpasses current state-of-the-art adapter-based methods in\nterms of both performance and image quality. Project Page:\nhttps://limuloo.github.io/3DIS/.",
+  "hf_url": "https://huggingface.co/papers/2501.05131",
+  "arxiv_url": "https://arxiv.org/abs/2501.05131",
+  "published_at": "2025-01-09T10:34:00.000Z",
+  "upvotes": 37,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "multi-instance generation",
+    "adapter-based methods",
+    "Depth-Driven Decoupled Instance Synthesis (3DIS)",
+    "U-Net",
+    "SD1.5",
+    "SD2",
+    "SDXL",
+    "FLUX",
+    "FLUX.1-Depth-dev",
+    "Joint Attention mechanism",
+    "Attention Mask"
+  ],
+  "authors": [
+    "Dewei Zhou",
+    "Ji Xie",
+    "Zongxin Yang",
+    "Yi Yang"
+  ]
+}

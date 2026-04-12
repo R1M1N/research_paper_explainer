@@ -1,0 +1,37 @@
+{
+  "id": "2505.21179",
+  "title": "Normalized Attention Guidance: Universal Negative Guidance for Diffusion\n  Model",
+  "abstract": "Negative guidance -- explicitly suppressing unwanted attributes -- remains a\nfundamental challenge in diffusion models, particularly in few-step sampling\nregimes. While Classifier-Free Guidance (CFG) works well in standard settings,\nit fails under aggressive sampling step compression due to divergent\npredictions between positive and negative branches. We present Normalized\nAttention Guidance (NAG), an efficient, training-free mechanism that applies\nextrapolation in attention space with L1-based normalization and refinement.\nNAG restores effective negative guidance where CFG collapses while maintaining\nfidelity. Unlike existing approaches, NAG generalizes across architectures\n(UNet, DiT), sampling regimes (few-step, multi-step), and modalities (image,\nvideo), functioning as a universal plug-in with minimal computational\noverhead. Through extensive experimentation, we demonstrate consistent\nimprovements in text alignment (CLIP Score), fidelity (FID, PFID), and\nhuman-perceived quality (ImageReward). Our ablation studies validate each\ndesign component, while user studies confirm significant preference for\nNAG-guided outputs. As a model-agnostic inference-time approach requiring no\nretraining, NAG provides effortless negative guidance for all modern diffusion\nframeworks -- pseudocode in the Appendix!",
+  "hf_url": "https://huggingface.co/papers/2505.21179",
+  "arxiv_url": "https://arxiv.org/abs/2505.21179",
+  "published_at": "2025-05-27T13:30:46.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/ChenDarYen/Normalized-Attention-Guidance",
+  "org": null,
+  "tags": [
+    "negative guidance",
+    "diffusion models",
+    "few-step sampling",
+    "Classifier-Free Guidance (CFG)",
+    "Normalized Attention Guidance (NAG)",
+    "attention space",
+    "L1-based normalization",
+    "extrapolation",
+    "fidelity",
+    "CLIP Score",
+    "FID",
+    "PFID",
+    "ImageReward",
+    "UNet",
+    "DiT",
+    "image",
+    "video",
+    "model-agnostic inference-time approach"
+  ],
+  "authors": [
+    "Dar-Yen Chen",
+    "Hmrishav Bandyopadhyay",
+    "Kai Zou",
+    "Yi-Zhe Song"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2510.03978",
+  "title": "No Tokens Wasted: Leveraging Long Context in Biomedical Vision-Language\n  Models",
+  "abstract": "Embedding vision-language models (VLMs) are typically pretrained with short\ntext windows (<77 tokens), which forces the truncation of long-format captions.\nYet, the distribution of biomedical captions from large-scale open source\nliterature reveals that a huge portion of captions far exceed 77 tokens. To\nthis end, we investigate the impact of pretraining on long-format biomedical\ncaptions by extending the context length of text encoders in VLMs. We find that\nlonger context (thus, enabling additional supervision provided in long-format\ncaptions) correlates with better retrieval and classification performance.\nGiven this finding, we introduce BIOMEDICA-LongCAP, a dataset of 1M\nimage-caption pairs enriched with context-aware descriptions from full-text\narticles, providing longer and additional textual supervision. Using\nBIOMEDICA-LongCAP, we train BMC-LongCLIP, a long-context biomedical VLM with a\ntext encoder supporting windows of up to 512 tokens. Our model extends context\ncapacity by 6.6x, reducing token waste from 55% to just 2.2%. On long-caption\nretrieval benchmarks, BMC-LongCLIP achieves up to +30% absolute gains in\nRecall@1 and +2% average improvements in classification, while also converging\nfaster than short-context. Our results demonstrate that long-context modeling\nis a promising direction for advancing biomedical VLMs.",
+  "hf_url": "https://huggingface.co/papers/2510.03978",
+  "arxiv_url": "https://arxiv.org/abs/2510.03978",
+  "published_at": "2025-10-04T23:38:18.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/minwoosun/open_clip_bmc",
+  "org": null,
+  "tags": [
+    "embedding vision-language models",
+    "VLMs",
+    "text encoders",
+    "biomedical captions",
+    "context length",
+    "token windows",
+    "long-format captions",
+    "BIOMEDICA-LongCAP",
+    "BMC-LongCLIP",
+    "long-context modeling",
+    "Recall@1",
+    "classification performance"
+  ],
+  "authors": [
+    "Min Woo Sun",
+    "Alejandro Lozano",
+    "Javier Gamazo Tejero",
+    "Vishwesh Nath",
+    "Xiao Xiao Sun",
+    "James Burgess",
+    "Yuhui Zhang",
+    "Kun Yuan",
+    "Robert Tibshirani",
+    "Sean Huver",
+    "Serena Yeung-Levy"
+  ]
+}

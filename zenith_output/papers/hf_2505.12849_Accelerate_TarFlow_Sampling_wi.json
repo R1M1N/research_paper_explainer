@@ -1,0 +1,29 @@
+{
+  "id": "2505.12849",
+  "title": "Accelerate TarFlow Sampling with GS-Jacobi Iteration",
+  "abstract": "Image generation models have achieved widespread applications. As an\ninstance, the TarFlow model combines the transformer architecture with\nNormalizing Flow models, achieving state-of-the-art results on multiple\nbenchmarks. However, due to the causal form of attention requiring sequential\ncomputation, TarFlow's sampling process is extremely slow. In this paper, we\ndemonstrate that through a series of optimization strategies, TarFlow sampling\ncan be greatly accelerated by using the Gauss-Seidel-Jacobi (abbreviated as\nGS-Jacobi) iteration method. Specifically, we find that blocks in the TarFlow\nmodel have varying importance: a small number of blocks play a major role in\nimage generation tasks, while other blocks contribute relatively little; some\nblocks are sensitive to initial values and prone to numerical overflow, while\nothers are relatively robust. Based on these two characteristics, we propose\nthe Convergence Ranking Metric (CRM) and the Initial Guessing Metric (IGM): CRM\nis used to identify whether a TarFlow block is \"simple\" (converges in few\niterations) or \"tough\" (requires more iterations); IGM is used to evaluate\nwhether the initial value of the iteration is good. Experiments on four TarFlow\nmodels demonstrate that GS-Jacobi sampling can significantly enhance sampling\nefficiency while maintaining the quality of generated images (measured by FID),\nachieving speed-ups of 4.53x in Img128cond, 5.32x in AFHQ, 2.96x in\nImg64uncond, and 2.51x in Img64cond without degrading FID scores or sample\nquality. Code and checkpoints are accessible on\nhttps://github.com/encoreus/GS-Jacobi_for_TarFlow",
+  "hf_url": "https://huggingface.co/papers/2505.12849",
+  "arxiv_url": "https://arxiv.org/abs/2505.12849",
+  "published_at": "2025-05-19T08:35:44.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/encoreus/GS-Jacobi_for_TarFlow",
+  "org": null,
+  "tags": [
+    "transformer architecture",
+    "Normalizing Flow models",
+    "causal form",
+    "attention",
+    "Gauss-Seidel-Jacobi iteration",
+    "Convergence Ranking Metric",
+    "Initial Guessing Metric",
+    "FID",
+    "Img128cond",
+    "AFHQ",
+    "Img64uncond",
+    "Img64cond"
+  ],
+  "authors": [
+    "Ben Liu",
+    "Zhen Qin"
+  ]
+}

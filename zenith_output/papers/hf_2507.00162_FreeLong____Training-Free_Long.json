@@ -1,0 +1,30 @@
+{
+  "id": "2507.00162",
+  "title": "FreeLong++: Training-Free Long Video Generation via Multi-band\n  SpectralFusion",
+  "abstract": "Recent advances in video generation models have enabled high-quality short\nvideo generation from text prompts. However, extending these models to longer\nvideos remains a significant challenge, primarily due to degraded temporal\nconsistency and visual fidelity. Our preliminary observations show that naively\napplying short-video generation models to longer sequences leads to noticeable\nquality degradation. Further analysis identifies a systematic trend where\nhigh-frequency components become increasingly distorted as video length grows,\nan issue we term high-frequency distortion. To address this, we propose\nFreeLong, a training-free framework designed to balance the frequency\ndistribution of long video features during the denoising process. FreeLong\nachieves this by blending global low-frequency features, which capture holistic\nsemantics across the full video, with local high-frequency features extracted\nfrom short temporal windows to preserve fine details. Building on this,\nFreeLong++ extends FreeLong dual-branch design into a multi-branch architecture\nwith multiple attention branches, each operating at a distinct temporal scale.\nBy arranging multiple window sizes from global to local, FreeLong++ enables\nmulti-band frequency fusion from low to high frequencies, ensuring both\nsemantic continuity and fine-grained motion dynamics across longer video\nsequences. Without any additional training, FreeLong++ can be plugged into\nexisting video generation models (e.g. Wan2.1 and LTX-Video) to produce longer\nvideos with substantially improved temporal consistency and visual fidelity. We\ndemonstrate that our approach outperforms previous methods on longer video\ngeneration tasks (e.g. 4x and 8x of native length). It also supports coherent\nmulti-prompt video generation with smooth scene transitions and enables\ncontrollable video generation using long depth or pose sequences.",
+  "hf_url": "https://huggingface.co/papers/2507.00162",
+  "arxiv_url": "https://arxiv.org/abs/2507.00162",
+  "published_at": "2025-06-30T18:11:21.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/aniki-ly/FreeLong",
+  "org": null,
+  "tags": [
+    "high-frequency distortion",
+    "denoising process",
+    "global low-frequency features",
+    "local high-frequency features",
+    "multi-branch architecture",
+    "attention branches",
+    "temporal scale",
+    "multi-band frequency fusion",
+    "semantic continuity",
+    "fine-grained motion dynamics",
+    "multi-prompt video generation",
+    "smooth scene transitions",
+    "controllable video generation"
+  ],
+  "authors": [
+    "Yu Lu",
+    "Yi Yang"
+  ]
+}

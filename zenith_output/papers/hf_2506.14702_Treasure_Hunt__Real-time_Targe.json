@@ -1,0 +1,36 @@
+{
+  "id": "2506.14702",
+  "title": "Treasure Hunt: Real-time Targeting of the Long Tail using Training-Time\n  Markers",
+  "abstract": "One of the most profound challenges of modern machine learning is performing\nwell on the long-tail of rare and underrepresented features. Large\ngeneral-purpose models are trained for many tasks, but work best on\nhigh-frequency use cases. After training, it is hard to adapt a model to\nperform well on specific use cases underrepresented in the training corpus.\nRelying on prompt engineering or few-shot examples to maximize the output\nquality on a particular test case can be frustrating, as models can be highly\nsensitive to small changes, react in unpredicted ways or rely on a fixed system\nprompt for maintaining performance. In this work, we ask: \"Can we optimize our\ntraining protocols to both improve controllability and performance on\nunderrepresented use cases at inference time?\" We revisit the divide between\ntraining and inference techniques to improve long-tail performance while\nproviding users with a set of control levers the model is trained to be\nresponsive to. We create a detailed taxonomy of data characteristics and task\nprovenance to explicitly control generation attributes and implicitly condition\ngenerations at inference time. We fine-tune a base model to infer these markers\nautomatically, which makes them optional at inference time. This principled and\nflexible approach yields pronounced improvements in performance, especially on\nexamples from the long tail of the training distribution. While we observe an\naverage lift of 5.7% win rates in open-ended generation quality with our\nmarkers, we see over 9.1% gains in underrepresented domains. We also observe\nrelative lifts of up to 14.1% on underrepresented tasks like CodeRepair and\nabsolute improvements of 35.3% on length instruction following evaluations.",
+  "hf_url": "https://huggingface.co/papers/2506.14702",
+  "arxiv_url": "https://arxiv.org/abs/2506.14702",
+  "published_at": "2025-06-17T16:40:42.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "prompt engineering",
+    "few-shot examples",
+    "controllability",
+    "performance",
+    "long-tail",
+    "training protocols",
+    "inference techniques",
+    "taxonomy",
+    "data characteristics",
+    "task provenance",
+    "fine-tuning",
+    "generation attributes",
+    "markers",
+    "underrepresented domains",
+    "CodeRepair",
+    "length instruction following"
+  ],
+  "authors": [
+    "Daniel D'souza",
+    "Julia Kreutzer",
+    "Adrien Morisot",
+    "Ahmet \u00dcst\u00fcn",
+    "Sara Hooker"
+  ]
+}

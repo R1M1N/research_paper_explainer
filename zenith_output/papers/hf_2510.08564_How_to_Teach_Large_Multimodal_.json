@@ -1,0 +1,25 @@
+{
+  "id": "2510.08564",
+  "title": "How to Teach Large Multimodal Models New Skills",
+  "abstract": "How can we teach large multimodal models (LMMs) new skills without erasing\nprior abilities? We study sequential fine-tuning on five target skills while\nmonitoring general ability on eight held-out benchmarks across three model\nfamilies. We observe that apparent \"forgetting\" on held-out tasks after narrow\nfine-tuning can partly recover at later stages. We trace this behavior to a\nmeasurable shift in the output token distribution, manifested through a simple\ncounting-bias probe that co-varies with forgetting. Guided by this picture, we\nidentify two simple, robust tuning recipes that learn strongly while limiting\ndrift: (i) updating only the self-attention projection layers, and (ii)\nupdating only the MLP Gate&Up while freezing the Down projection. Across models\nand tasks, these choices deliver strong target gains while largely preserving\nheld-out performance. Code is available at\nhttps://github.com/jessemelpolio/LMM_CL",
+  "hf_url": "https://huggingface.co/papers/2510.08564",
+  "arxiv_url": "https://arxiv.org/abs/2510.08564",
+  "published_at": "2025-10-09T17:59:37.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/jessemelpolio/LMM_CL",
+  "org": "UIUC-CS",
+  "tags": [
+    "multimodal models",
+    "sequential fine-tuning",
+    "self-attention projection layers",
+    "MLP Gate&Up",
+    "Down projection"
+  ],
+  "authors": [
+    "Zhen Zhu",
+    "Yiming Gong",
+    "Yao Xiao",
+    "Yaoyao Liu",
+    "Derek Hoiem"
+  ]
+}

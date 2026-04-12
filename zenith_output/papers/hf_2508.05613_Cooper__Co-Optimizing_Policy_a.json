@@ -1,0 +1,34 @@
+{
+  "id": "2508.05613",
+  "title": "Cooper: Co-Optimizing Policy and Reward Models in Reinforcement Learning\n  for Large Language Models",
+  "abstract": "Large language models (LLMs) have demonstrated remarkable performance in\nreasoning tasks, where reinforcement learning (RL) serves as a key algorithm\nfor enhancing their reasoning capabilities. Currently, there are two mainstream\nreward paradigms: model-based rewards and rule-based rewards. However, both\napproaches suffer from limitations: rule-based rewards lack robustness, while\nmodel-based rewards are vulnerable to reward hacking. To address these issues,\nwe propose Cooper(Co-optimizing Policy Model and Reward Model), a RL framework\nthat jointly optimizes both the policy model and the reward model. Cooper\nleverages the high precision of rule-based rewards when identifying correct\nresponses, and dynamically constructs and selects positive-negative sample\npairs for continued training the reward model. This design enhances robustness\nand mitigates the risk of reward hacking. To further support Cooper, we\nintroduce a hybrid annotation strategy that efficiently and accurately\ngenerates training data for the reward model. We also propose a reference-based\nreward modeling paradigm, where the reward model takes a reference answer as\ninput. Based on this design, we train a reward model named VerifyRM, which\nachieves higher accuracy on VerifyBench compared to other models of the same\nsize. We conduct reinforcement learning using both VerifyRM and Cooper. Our\nexperiments show that Cooper not only alleviates reward hacking but also\nimproves end-to-end RL performance, for instance, achieving a 0.54% gain in\naverage accuracy on Qwen2.5-1.5B-Instruct. Our findings demonstrate that\ndynamically updating reward model is an effective way to combat reward hacking,\nproviding a reference for better integrating reward models into RL.",
+  "hf_url": "https://huggingface.co/papers/2508.05613",
+  "arxiv_url": "https://arxiv.org/abs/2508.05613",
+  "published_at": "2025-08-07T17:53:56.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/ZJU-REAL/cooper",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "policy model",
+    "reward model",
+    "model-based rewards",
+    "rule-based rewards",
+    "reward hacking",
+    "hybrid annotation strategy",
+    "reference-based reward modeling",
+    "VerifyRM",
+    "VerifyBench",
+    "Qwen2.5-1.5B-Instruct"
+  ],
+  "authors": [
+    "Haitao Hong",
+    "Yuchen Yan",
+    "Xingyu Wu",
+    "Guiyang Hou",
+    "Wenqi Zhang",
+    "Weiming Lu",
+    "Yongliang Shen",
+    "Jun Xiao"
+  ]
+}

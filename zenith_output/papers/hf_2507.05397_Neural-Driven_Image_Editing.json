@@ -1,0 +1,41 @@
+{
+  "id": "2507.05397",
+  "title": "Neural-Driven Image Editing",
+  "abstract": "Traditional image editing typically relies on manual prompting, making it\nlabor-intensive and inaccessible to individuals with limited motor control or\nlanguage abilities. Leveraging recent advances in brain-computer interfaces\n(BCIs) and generative models, we propose LoongX, a hands-free image editing\napproach driven by multimodal neurophysiological signals. LoongX utilizes\nstate-of-the-art diffusion models trained on a comprehensive dataset of 23,928\nimage editing pairs, each paired with synchronized electroencephalography\n(EEG), functional near-infrared spectroscopy (fNIRS), photoplethysmography\n(PPG), and head motion signals that capture user intent. To effectively address\nthe heterogeneity of these signals, LoongX integrates two key modules. The\ncross-scale state space (CS3) module encodes informative modality-specific\nfeatures. The dynamic gated fusion (DGF) module further aggregates these\nfeatures into a unified latent space, which is then aligned with edit semantics\nvia fine-tuning on a diffusion transformer (DiT). Additionally, we pre-train\nthe encoders using contrastive learning to align cognitive states with semantic\nintentions from embedded natural language. Extensive experiments demonstrate\nthat LoongX achieves performance comparable to text-driven methods (CLIP-I:\n0.6605 vs. 0.6558; DINO: 0.4812 vs. 0.4636) and outperforms them when neural\nsignals are combined with speech (CLIP-T: 0.2588 vs. 0.2549). These results\nhighlight the promise of neural-driven generative models in enabling\naccessible, intuitive image editing and open new directions for\ncognitive-driven creative technologies. Datasets and code will be released to\nsupport future work and foster progress in this emerging area.",
+  "hf_url": "https://huggingface.co/papers/2507.05397",
+  "arxiv_url": "https://arxiv.org/abs/2507.05397",
+  "published_at": "2025-07-07T18:31:50.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/LanceZPF/loongx",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "electroencephalography (EEG)",
+    "functional near-infrared spectroscopy (fNIRS)",
+    "photoplethysmography (PPG)",
+    "head motion signals",
+    "cross-scale state space (CS3) module",
+    "dynamic gated fusion (DGF) module",
+    "diffusion transformer (DiT)",
+    "contrastive learning"
+  ],
+  "authors": [
+    "Pengfei Zhou",
+    "Jie Xia",
+    "Xiaopeng Peng",
+    "Wangbo Zhao",
+    "Zilong Ye",
+    "Zekai Li",
+    "Suorong Yang",
+    "Jiadong Pan",
+    "Yuanxiang Chen",
+    "Ziqiao Wang",
+    "Kai Wang",
+    "Qian Zheng",
+    "Xiaojun Chang",
+    "Gang Pan",
+    "Shurong Dong",
+    "Kaipeng Zhang",
+    "Yang You"
+  ]
+}

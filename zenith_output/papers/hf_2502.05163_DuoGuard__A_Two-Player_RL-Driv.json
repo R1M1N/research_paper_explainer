@@ -1,0 +1,28 @@
+{
+  "id": "2502.05163",
+  "title": "DuoGuard: A Two-Player RL-Driven Framework for Multilingual LLM\n  Guardrails",
+  "abstract": "The rapid advancement of large language models (LLMs) has increased the need\nfor guardrail models to ensure responsible use, particularly in detecting\nunsafe and illegal content. While substantial safety data exist in English,\nmultilingual guardrail modeling remains underexplored due to the scarcity of\nopen-source safety data in other languages. To address this gap, we propose a\nnovel two-player Reinforcement Learning (RL) framework, where a generator and a\nguardrail model co-evolve adversarially to produce high-quality synthetic data\nfor multilingual guardrail training. We theoretically formalize this\ninteraction as a two-player game, proving convergence to a Nash equilibrium.\nEmpirical evaluations show that our model \\ours outperforms state-of-the-art\nmodels, achieving nearly 10% improvement over LlamaGuard3 (8B) on English\nbenchmarks while being 4.5x faster at inference with a significantly smaller\nmodel (0.5B). We achieve substantial advancements in multilingual safety tasks,\nparticularly in addressing the imbalance for lower-resource languages in a\ncollected real dataset. Ablation studies emphasize the critical role of\nsynthetic data generation in bridging the imbalance in open-source data between\nEnglish and other languages. These findings establish a scalable and efficient\napproach to synthetic data generation, paving the way for improved multilingual\nguardrail models to enhance LLM safety. Code, model, and data will be\nopen-sourced at https://github.com/yihedeng9/DuoGuard.",
+  "hf_url": "https://huggingface.co/papers/2502.05163",
+  "arxiv_url": "https://arxiv.org/abs/2502.05163",
+  "published_at": "2025-02-07T18:45:03.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/yihedeng9/duoguard",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning",
+    "RL",
+    "generator",
+    "guardrail model",
+    "Nash equilibrium",
+    "synthetic data generation",
+    "multilingual safety",
+    "LlamaGuard3"
+  ],
+  "authors": [
+    "Yihe Deng",
+    "Yu Yang",
+    "Junkai Zhang",
+    "Wei Wang",
+    "Bo Li"
+  ]
+}

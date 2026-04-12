@@ -1,0 +1,42 @@
+{
+  "id": "2509.00404",
+  "title": "Metis: Training Large Language Models with Advanced Low-Bit Quantization",
+  "abstract": "This work identifies anisotropic parameter distributions as a fundamental\nbarrier to training large language models (LLMs) with low-bit quantization: a\nfew dominant singular values create wide numerical ranges that conflict with\nthe inherent bias of block-wise quantization. This bias disproportionately\npreserves high-magnitude values while discarding smaller ones, causing training\ninstability and low model performance. This work introduces Metis, a training\nframework that combines (i) spectral decomposition with random embedding to\nefficiently disentangle dominant from long-tail components, compressing broad\ndistributions into quantization-friendly narrow ranges; (ii) adaptive learning\nrates in the spectral domain to amplify underrepresented directions and better\ncapture diverse features critical for performance; and (iii) a dual-range\nregularizer that jointly constrains numerical precision and parameter range\ndistribution, ensuring stable, unbiased low-bit training. With Metis, FP8\ntraining surpasses FP32 baselines, and FP4 training achieves accuracy\ncomparable to FP32, paving the way for robust and scalable LLM training under\nadvanced low-bit quantization. The code implementation for Metis is available\nat: https://github.com/typename-yyf/Metis-quantization.",
+  "hf_url": "https://huggingface.co/papers/2509.00404",
+  "arxiv_url": "https://arxiv.org/abs/2509.00404",
+  "published_at": "2025-08-30T08:09:08.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/sii-research/Metis",
+  "org": null,
+  "tags": [
+    "anisotropic parameter distributions",
+    "large language models",
+    "low-bit quantization",
+    "singular values",
+    "block-wise quantization",
+    "spectral decomposition",
+    "random embedding",
+    "adaptive learning rates",
+    "dual-range regularizer",
+    "FP8",
+    "FP32"
+  ],
+  "authors": [
+    "Hengjie Cao",
+    "Mengyi Chen",
+    "Yifeng Yang",
+    "Ruijun Huang",
+    "Fang Dong",
+    "Jixian Zhou",
+    "Anrui Chen",
+    "Mingzhi Dong",
+    "Yujiang Wang",
+    "Jinlong Hou",
+    "Yuan Cheng",
+    "Fan Wu",
+    "Fan Yang",
+    "Tun Lu",
+    "Ning Gu",
+    "Li Shang"
+  ]
+}

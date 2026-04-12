@@ -1,0 +1,26 @@
+{
+  "id": "2509.20706",
+  "title": "MI-Fuse: Label Fusion for Unsupervised Domain Adaptation with\n  Closed-Source Large-Audio Language Model",
+  "abstract": "Large audio-language models (LALMs) show strong zero-shot ability on speech\ntasks, suggesting promise for speech emotion recognition (SER). However, SER in\nreal-world deployments often fails under domain mismatch, where source data are\nunavailable and powerful LALMs are accessible only through an API. We ask:\ngiven only unlabeled target-domain audio and an API-only LALM, can a student\nmodel be adapted to outperform the LALM in the target domain? To this end, we\npropose MI-Fuse, a denoised label fusion framework that supplements the LALM\nwith a source-domain trained SER classifier as an auxiliary teacher. The\nframework draws multiple stochastic predictions from both teachers, weights\ntheir mean distributions by mutual-information-based uncertainty, and\nstabilizes training with an exponential moving average teacher. Experiments\nacross three public emotion datasets and six cross-domain transfers show\nconsistent gains, with the student surpassing the LALM and outperforming the\nstrongest baseline by 3.9%. This approach strengthens emotion-aware speech\nsystems without sharing source data, enabling realistic adaptation.",
+  "hf_url": "https://huggingface.co/papers/2509.20706",
+  "arxiv_url": "https://arxiv.org/abs/2509.20706",
+  "published_at": "2025-09-25T03:16:32.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large audio-language models",
+    "speech emotion recognition",
+    "domain mismatch",
+    "unlabeled target-domain audio",
+    "denoised label fusion",
+    "source-domain trained SER classifier",
+    "mutual-information-based uncertainty",
+    "exponential moving average teacher"
+  ],
+  "authors": [
+    "Hsiao-Ying Huang",
+    "Yi-Cheng Lin",
+    "Hung-yi Lee"
+  ]
+}

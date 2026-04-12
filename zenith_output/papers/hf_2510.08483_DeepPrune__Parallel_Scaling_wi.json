@@ -1,0 +1,31 @@
+{
+  "id": "2510.08483",
+  "title": "DeepPrune: Parallel Scaling without Inter-trace Redundancy",
+  "abstract": "Parallel scaling has emerged as a powerful paradigm to enhance reasoning\ncapabilities in large language models (LLMs) by generating multiple\nChain-of-Thought (CoT) traces simultaneously. However, this approach introduces\nsignificant computational inefficiency due to inter-trace redundancy -- our\nanalysis reveals that over 80% of parallel reasoning traces yield identical\nfinal answers, representing substantial wasted computation. To address this\ncritical efficiency bottleneck, we propose DeepPrune, a novel framework that\nenables efficient parallel scaling through dynamic pruning. Our method features\na specialized judge model trained with focal loss and oversampling techniques\nto accurately predict answer equivalence from partial reasoning traces which\nrealizes 0.87 AUROC on equivalence prediction, combined with an online greedy\nclustering algorithm that dynamically prunes redundant paths while preserving\nanswer diversity. Comprehensive evaluations across three challenging benchmarks\n(AIME 2024, AIME 2025, and GPQA) and multiple reasoning models demonstrate that\nDeepPrune achieves remarkable token reduction by over 80% compared to\nconventional consensus sampling on most cases, while maintaining competitive\naccuracy within 3 percentage points. Our work establishes a new standard for\nefficient parallel reasoning, making high-performance reasoning more efficient.\nOur code and data are here: https://deepprune.github.io/",
+  "hf_url": "https://huggingface.co/papers/2510.08483",
+  "arxiv_url": "https://arxiv.org/abs/2510.08483",
+  "published_at": "2025-10-09T17:24:54.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/THU-KEG/DeepPrune",
+  "org": "THU-KEG",
+  "tags": [
+    "Chain-of-Thought",
+    "DeepPrune",
+    "dynamic pruning",
+    "judge model",
+    "focal loss",
+    "oversampling techniques",
+    "AUROC",
+    "online greedy clustering",
+    "token reduction",
+    "parallel reasoning",
+    "large language models"
+  ],
+  "authors": [
+    "Shangqing Tu",
+    "Yaxuan Li",
+    "Yushi Bai",
+    "Lei Hou",
+    "Juanzi Li"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2601.13677",
+  "title": "Finally Outshining the Random Baseline: A Simple and Effective Solution for Active Learning in 3D Biomedical Imaging",
+  "abstract": "Active learning (AL) has the potential to drastically reduce annotation costs in 3D biomedical image segmentation, where expert labeling of volumetric data is both time-consuming and expensive. Yet, existing AL methods are unable to consistently outperform improved random sampling baselines adapted to 3D data, leaving the field without a reliable solution. We introduce Class-stratified Scheduled Power Predictive Entropy (ClaSP PE), a simple and effective query strategy that addresses two key limitations of standard uncertainty-based AL methods: class imbalance and redundancy in early selections. ClaSP PE combines class-stratified querying to ensure coverage of underrepresented structures and log-scale power noising with a decaying schedule to enforce query diversity in early-stage AL and encourage exploitation later. In our evaluation on 24 experimental settings using four 3D biomedical datasets within the comprehensive nnActive benchmark, ClaSP PE is the only method that generally outperforms improved random baselines in terms of both segmentation quality with statistically significant gains, whilst remaining annotation efficient. Furthermore, we explicitly simulate the real-world application by testing our method on four previously unseen datasets without manual adaptation, where all experiment parameters are set according to predefined guidelines. The results confirm that ClaSP PE robustly generalizes to novel tasks without requiring dataset-specific tuning. Within the nnActive framework, we present compelling evidence that an AL method can consistently outperform random baselines adapted to 3D segmentation, in terms of both performance and annotation efficiency in a realistic, close-to-production scenario. Our open-source implementation and clear deployment guidelines make it readily applicable in practice. Code is at https://github.com/MIC-DKFZ/nnActive.",
+  "hf_url": "https://huggingface.co/papers/2601.13677",
+  "arxiv_url": "https://arxiv.org/abs/2601.13677",
+  "published_at": "2026-01-20T07:29:50.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/MIC-DKFZ/nnActive",
+  "org": "MIC-DKFZ",
+  "tags": [
+    "active learning",
+    "3D biomedical image segmentation",
+    "class-stratified querying",
+    "predictive entropy",
+    "power noising",
+    "decaying schedule",
+    "nnActive benchmark",
+    "annotation efficiency",
+    "segmentation quality"
+  ],
+  "authors": [
+    "Carsten T. L\u00fcth",
+    "Jeremias Traub",
+    "Kim-Celine Kahl",
+    "Till J. Bungert",
+    "Lukas Klein",
+    "Lars Kr\u00e4mer",
+    "Paul F. J\u00e4ger",
+    "Klaus Maier-Hein",
+    "Fabian Isensee"
+  ]
+}

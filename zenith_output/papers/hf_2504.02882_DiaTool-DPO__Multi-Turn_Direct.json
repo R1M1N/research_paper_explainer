@@ -1,0 +1,34 @@
+{
+  "id": "2504.02882",
+  "title": "DiaTool-DPO: Multi-Turn Direct Preference Optimization for\n  Tool-Augmented Large Language Models",
+  "abstract": "Tool-Augmented Larage Language Models (TA-LLMs) have shown promise in\nreal-world applications, but face challenges in handling incomplete queries and\nout-of-scope requests. While existing approaches rely mainly on Supervised\nFine-Tuning with expert trajectories, we propose DiaTool-DPO, a novel method\nthat enhances TA-LLM's dialogue capabilities through Direct Preference\nOptimization. We model TA-LLM interactions as a Markov Decision Process with 5\ndistinct dialogue states and categorize user queries into 3 types based on\ntheir state transition trajectories. We automatically construct paired\ntrajectory datasets of correct and incorrect dialogue flows and introduce a\nspecialized objective loss for dialogue control. Our comprehensive evaluation\ndemonstrates that DiaTool-DPO approaches GPT-4o's performance (94.8% in\ninformation gathering, 91% in tool call rejection) with substantial\nimprovements over baseline (44% and 9.6% respectively) while maintaining core\nfunctionality. Our approach opens new possibilities for developing TA-LLMs that\ncan handle diverse real-world scenarios without requiring additional expert\ndemonstrations or human labeling.",
+  "hf_url": "https://huggingface.co/papers/2504.02882",
+  "arxiv_url": "https://arxiv.org/abs/2504.02882",
+  "published_at": "2025-04-02T05:47:28.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/kakao/diatool-dpo",
+  "org": null,
+  "tags": [
+    "Supervised Fine-Tuning",
+    "Direct Preference Optimization",
+    "Markov Decision Process",
+    "dialogue states",
+    "user queries",
+    "dialogue control",
+    "information gathering",
+    "tool call rejection",
+    "TA-LLMs"
+  ],
+  "authors": [
+    "Sunghee Jung",
+    "Donghun Lee",
+    "Shinbok Lee",
+    "Gaeun Seo",
+    "Daniel Lee",
+    "Byeongil Ko",
+    "Junrae Cho",
+    "Kihyun Kim",
+    "Eunggyun Kim",
+    "Myeongcheol Shin"
+  ]
+}

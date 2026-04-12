@@ -1,0 +1,35 @@
+{
+  "id": "2507.03698",
+  "title": "SAMed-2: Selective Memory Enhanced Medical Segment Anything Model",
+  "abstract": "Recent \"segment anything\" efforts show promise by learning from large-scale\ndata, but adapting such models directly to medical images remains challenging\ndue to the complexity of medical data, noisy annotations, and continual\nlearning requirements across diverse modalities and anatomical structures. In\nthis work, we propose SAMed-2, a new foundation model for medical image\nsegmentation built upon the SAM-2 architecture. Specifically, we introduce a\ntemporal adapter into the image encoder to capture image correlations and a\nconfidence-driven memory mechanism to store high-certainty features for later\nretrieval. This memory-based strategy counters the pervasive noise in\nlarge-scale medical datasets and mitigates catastrophic forgetting when\nencountering new tasks or modalities. To train and evaluate SAMed-2, we curate\nMedBank-100k, a comprehensive dataset spanning seven imaging modalities and 21\nmedical segmentation tasks. Our experiments on both internal benchmarks and 10\nexternal datasets demonstrate superior performance over state-of-the-art\nbaselines in multi-task scenarios. The code is available at:\nhttps://github.com/ZhilingYan/Medical-SAM-Bench.",
+  "hf_url": "https://huggingface.co/papers/2507.03698",
+  "arxiv_url": "https://arxiv.org/abs/2507.03698",
+  "published_at": "2025-07-04T16:30:38.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/zhilingyan/medical-sam-bench",
+  "org": null,
+  "tags": [
+    "SAM-2",
+    "temporal adapter",
+    "confidence-driven memory",
+    "catastrophic forgetting",
+    "MedBank-100k",
+    "medical segmentation tasks"
+  ],
+  "authors": [
+    "Zhiling Yan",
+    "Sifan Song",
+    "Dingjie Song",
+    "Yiwei Li",
+    "Rong Zhou",
+    "Weixiang Sun",
+    "Zhennong Chen",
+    "Sekeun Kim",
+    "Hui Ren",
+    "Tianming Liu",
+    "Quanzheng Li",
+    "Xiang Li",
+    "Lifang He",
+    "Lichao Sun"
+  ]
+}

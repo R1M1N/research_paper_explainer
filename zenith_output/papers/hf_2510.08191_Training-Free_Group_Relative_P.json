@@ -1,0 +1,41 @@
+{
+  "id": "2510.08191",
+  "title": "Training-Free Group Relative Policy Optimization",
+  "abstract": "Recent advances in Large Language Model (LLM) agents have demonstrated their\npromising general capabilities. However, their performance in specialized\nreal-world domains often degrades due to challenges in effectively integrating\nexternal tools and specific prompting strategies. While methods like agentic\nreinforcement learning have been proposed to address this, they typically rely\non costly parameter updates, for example, through a process that uses\nSupervised Fine-Tuning (SFT) followed by a Reinforcement Learning (RL) phase\nwith Group Relative Policy Optimization (GRPO) to alter the output\ndistribution. However, we argue that LLMs can achieve a similar effect on the\noutput distribution by learning experiential knowledge as a token prior, which\nis a far more lightweight approach that not only addresses practical data\nscarcity but also avoids the common issue of overfitting. To this end, we\npropose Training-Free Group Relative Policy Optimization (Training-Free GRPO),\na cost-effective solution that enhances LLM agent performance without any\nparameter updates. Our method leverages the group relative semantic advantage\ninstead of numerical ones within each group of rollouts, iteratively distilling\nhigh-quality experiential knowledge during multi-epoch learning on a minimal\nground-truth data. Such knowledge serves as the learned token prior, which is\nseamlessly integrated during LLM API calls to guide model behavior. Experiments\non mathematical reasoning and web searching tasks demonstrate that\nTraining-Free GRPO, when applied to DeepSeek-V3.1-Terminus, significantly\nimproves out-of-domain performance. With just a few dozen training samples,\nTraining-Free GRPO outperforms fine-tuned small LLMs with marginal training\ndata and cost.",
+  "hf_url": "https://huggingface.co/papers/2510.08191",
+  "arxiv_url": "https://arxiv.org/abs/2510.08191",
+  "published_at": "2025-10-09T13:18:17.000Z",
+  "upvotes": 45,
+  "github_url": null,
+  "org": "tencent",
+  "tags": [
+    "Large Language Model (LLM)",
+    "agentic reinforcement learning",
+    "Supervised Fine-Tuning (SFT)",
+    "Reinforcement Learning (RL)",
+    "Group Relative Policy Optimization (GRPO)",
+    "token prior",
+    "Training-Free GRPO",
+    "group relative semantic advantage",
+    "multi-epoch learning",
+    "minimal ground-truth data",
+    "DeepSeek-V3.1-Terminus",
+    "mathematical reasoning",
+    "web searching tasks"
+  ],
+  "authors": [
+    "Yuzheng Cai",
+    "Siqi Cai",
+    "Yuchen Shi",
+    "Zihan Xu",
+    "Lichao Chen",
+    "Yulei Qin",
+    "Xiaoyu Tan",
+    "Gang Li",
+    "Zongyi Li",
+    "Haojia Lin",
+    "Yong Mao",
+    "Ke Li",
+    "Xing Sun"
+  ]
+}

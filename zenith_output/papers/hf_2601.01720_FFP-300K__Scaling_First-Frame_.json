@@ -1,0 +1,36 @@
+{
+  "id": "2601.01720",
+  "title": "FFP-300K: Scaling First-Frame Propagation for Generalizable Video Editing",
+  "abstract": "First-Frame Propagation (FFP) offers a promising paradigm for controllable video editing, but existing methods are hampered by a reliance on cumbersome run-time guidance. We identify the root cause of this limitation as the inadequacy of current training datasets, which are often too short, low-resolution, and lack the task diversity required to teach robust temporal priors. To address this foundational data gap, we first introduce FFP-300K, a new large-scale dataset comprising 300K high-fidelity video pairs at 720p resolution and 81 frames in length, constructed via a principled two-track pipeline for diverse local and global edits. Building on this dataset, we propose a novel framework designed for true guidance-free FFP that resolves the critical tension between maintaining first-frame appearance and preserving source video motion. Architecturally, we introduce Adaptive Spatio-Temporal RoPE (AST-RoPE), which dynamically remaps positional encodings to disentangle appearance and motion references. At the objective level, we employ a self-distillation strategy where an identity propagation task acts as a powerful regularizer, ensuring long-term temporal stability and preventing semantic drift. Comprehensive experiments on the EditVerseBench benchmark demonstrate that our method significantly outperforming existing academic and commercial models by receiving about 0.2 PickScore and 0.3 VLM score improvement against these competitors.",
+  "hf_url": "https://huggingface.co/papers/2601.01720",
+  "arxiv_url": "https://arxiv.org/abs/2601.01720",
+  "published_at": "2026-01-05T01:46:22.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "First-Frame Propagation",
+    "video editing",
+    "training datasets",
+    "temporal priors",
+    "FFP-300K",
+    "Adaptive Spatio-Temporal RoPE",
+    "AST-RoPE",
+    "self-distillation",
+    "identity propagation task",
+    "PickScore",
+    "VLM score",
+    "EditVerseBench"
+  ],
+  "authors": [
+    "Xijie Huang",
+    "Chengming Xu",
+    "Donghao Luo",
+    "Xiaobin Hu",
+    "Peng Tang",
+    "Xu Peng",
+    "Jiangning Zhang",
+    "Chengjie Wang",
+    "Yanwei Fu"
+  ]
+}

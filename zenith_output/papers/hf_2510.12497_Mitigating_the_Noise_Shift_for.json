@@ -1,0 +1,35 @@
+{
+  "id": "2510.12497",
+  "title": "Mitigating the Noise Shift for Denoising Generative Models via Noise\n  Awareness Guidance",
+  "abstract": "Existing denoising generative models rely on solving discretized reverse-time\nSDEs or ODEs. In this paper, we identify a long-overlooked yet pervasive issue\nin this family of models: a misalignment between the pre-defined noise level\nand the actual noise level encoded in intermediate states during sampling. We\nrefer to this misalignment as noise shift. Through empirical analysis, we\ndemonstrate that noise shift is widespread in modern diffusion models and\nexhibits a systematic bias, leading to sub-optimal generation due to both\nout-of-distribution generalization and inaccurate denoising updates. To address\nthis problem, we propose Noise Awareness Guidance (NAG), a simple yet effective\ncorrection method that explicitly steers sampling trajectories to remain\nconsistent with the pre-defined noise schedule. We further introduce a\nclassifier-free variant of NAG, which jointly trains a noise-conditional and a\nnoise-unconditional model via noise-condition dropout, thereby eliminating the\nneed for external classifiers. Extensive experiments, including ImageNet\ngeneration and various supervised fine-tuning tasks, show that NAG consistently\nmitigates noise shift and substantially improves the generation quality of\nmainstream diffusion models.",
+  "hf_url": "https://huggingface.co/papers/2510.12497",
+  "arxiv_url": "https://arxiv.org/abs/2510.12497",
+  "published_at": "2025-10-14T13:31:34.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": "thuml",
+  "tags": [
+    "denoising generative models",
+    "discretized reverse-time SDEs",
+    "ODEs",
+    "noise shift",
+    "pre-defined noise level",
+    "out-of-distribution generalization",
+    "inaccurate denoising updates",
+    "Noise Awareness Guidance",
+    "classifier-free variant",
+    "noise-conditional",
+    "noise-unconditional model",
+    "noise-condition dropout",
+    "ImageNet generation",
+    "supervised fine-tuning tasks"
+  ],
+  "authors": [
+    "Jincheng Zhong",
+    "Boyuan Jiang",
+    "Xin Tao",
+    "Pengfei Wan",
+    "Kun Gai",
+    "Mingsheng Long"
+  ]
+}

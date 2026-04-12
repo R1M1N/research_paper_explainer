@@ -1,0 +1,31 @@
+{
+  "id": "2505.23747",
+  "title": "Spatial-MLLM: Boosting MLLM Capabilities in Visual-based Spatial\n  Intelligence",
+  "abstract": "Recent advancements in Multimodal Large Language Models (MLLMs) have\nsignificantly enhanced performance on 2D visual tasks. However, improving their\nspatial intelligence remains a challenge. Existing 3D MLLMs always rely on\nadditional 3D or 2.5D data to incorporate spatial awareness, restricting their\nutility in scenarios with only 2D inputs, such as images or videos. In this\npaper, we present Spatial-MLLM, a novel framework for visual-based spatial\nreasoning from purely 2D observations. Unlike conventional video MLLMs which\nrely on CLIP-based visual encoders optimized for semantic understanding, our\nkey insight is to unleash the strong structure prior from the feed-forward\nvisual geometry foundation model. Specifically, we propose a dual-encoder\narchitecture: a pretrained 2D visual encoder to extract semantic features, and\na spatial encoder-initialized from the backbone of the visual geometry model-to\nextract 3D structure features. A connector then integrates both features into\nunified visual tokens for enhanced spatial understanding. Furthermore, we\npropose a space-aware frame sampling strategy at inference time, which selects\nthe spatially informative frames of a video sequence, ensuring that even under\nlimited token length, the model focuses on frames critical for spatial\nreasoning. Beyond architecture improvements, we construct the Spatial-MLLM-120k\ndataset and train the model on it using supervised fine-tuning and GRPO.\nExtensive experiments on various real-world datasets demonstrate that our\nspatial-MLLM achieves state-of-the-art performance in a wide range of\nvisual-based spatial understanding and reasoning tasks. Project page:\nhttps://diankun-wu.github.io/Spatial-MLLM/.",
+  "hf_url": "https://huggingface.co/papers/2505.23747",
+  "arxiv_url": "https://arxiv.org/abs/2505.23747",
+  "published_at": "2025-05-29T17:59:04.000Z",
+  "upvotes": 69,
+  "github_url": "https://github.com/diankun-wu/Spatial-MLLM",
+  "org": null,
+  "tags": [
+    "spatial-mllm",
+    "dual-encoder architecture",
+    "visual geometry foundation model",
+    "CLIP-based visual encoders",
+    "semantic features",
+    "3D structure features",
+    "unified visual tokens",
+    "space-aware frame sampling",
+    "supervised fine-tuning",
+    "GRPO",
+    "spatial understanding",
+    "spatial reasoning"
+  ],
+  "authors": [
+    "Diankun Wu",
+    "Fangfu Liu",
+    "Yi-Hsin Hung",
+    "Yueqi Duan"
+  ]
+}

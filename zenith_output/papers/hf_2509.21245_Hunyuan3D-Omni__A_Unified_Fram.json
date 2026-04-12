@@ -1,0 +1,43 @@
+{
+  "id": "2509.21245",
+  "title": "Hunyuan3D-Omni: A Unified Framework for Controllable Generation of 3D\n  Assets",
+  "abstract": "Recent advances in 3D-native generative models have accelerated asset\ncreation for games, film, and design. However, most methods still rely\nprimarily on image or text conditioning and lack fine-grained, cross-modal\ncontrols, which limits controllability and practical adoption. To address this\ngap, we present Hunyuan3D-Omni, a unified framework for fine-grained,\ncontrollable 3D asset generation built on Hunyuan3D 2.1. In addition to images,\nHunyuan3D-Omni accepts point clouds, voxels, bounding boxes, and skeletal pose\npriors as conditioning signals, enabling precise control over geometry,\ntopology, and pose. Instead of separate heads for each modality, our model\nunifies all signals in a single cross-modal architecture. We train with a\nprogressive, difficulty-aware sampling strategy that selects one control\nmodality per example and biases sampling toward harder signals (e.g., skeletal\npose) while downweighting easier ones (e.g., point clouds), encouraging robust\nmulti-modal fusion and graceful handling of missing inputs. Experiments show\nthat these additional controls improve generation accuracy, enable\ngeometry-aware transformations, and increase robustness for production\nworkflows.",
+  "hf_url": "https://huggingface.co/papers/2509.21245",
+  "arxiv_url": "https://arxiv.org/abs/2509.21245",
+  "published_at": "2025-09-25T14:39:17.000Z",
+  "upvotes": 39,
+  "github_url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-Omni",
+  "org": null,
+  "tags": [
+    "3D-native generative models",
+    "point clouds",
+    "voxels",
+    "bounding boxes",
+    "skeletal pose priors",
+    "cross-modal architecture",
+    "progressive sampling strategy",
+    "difficulty-aware sampling",
+    "multi-modal fusion"
+  ],
+  "authors": [
+    "Team Hunyuan3D",
+    "Bowen Zhang",
+    "Chunchao Guo",
+    "Haolin Liu",
+    "Hongyu Yan",
+    "Huiwen Shi",
+    "Jingwei Huang",
+    "Junlin Yu",
+    "Kunhong Li",
+    "Linus",
+    "Penghao Wang",
+    "Qingxiang Lin",
+    "Sicong Liu",
+    "Xianghui Yang",
+    "Yixuan Tang",
+    "Yunfei Zhao",
+    "Zeqiang Lai",
+    "Zhihao Liang",
+    "Zibo Zhao"
+  ]
+}

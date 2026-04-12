@@ -1,0 +1,27 @@
+{
+  "id": "2506.13752",
+  "title": "Steering LLM Thinking with Budget Guidance",
+  "abstract": "Recent deep-thinking large language models often reason extensively to\nimprove performance, but such lengthy reasoning is not always desirable, as it\nincurs excessive inference costs with disproportionate performance gains.\nControlling reasoning length without sacrificing performance is therefore\nimportant, but remains challenging, especially under tight thinking budgets. We\npropose budget guidance, a simple yet effective method for steering the\nreasoning process of LLMs toward a target budget without requiring any LLM\nfine-tuning. Our approach introduces a lightweight predictor that models a\nGamma distribution over the remaining thinking length during next-token\ngeneration. This signal is then used to guide generation in a soft, token-level\nmanner, ensuring that the overall reasoning trace adheres to the specified\nthinking budget. Budget guidance enables natural control of the thinking\nlength, along with significant token efficiency improvements over baseline\nmethods on challenging math benchmarks. For instance, it achieves up to a 26%\naccuracy gain on the MATH-500 benchmark under tight budgets compared to\nbaseline methods, while maintaining competitive accuracy with only 63% of the\nthinking tokens used by the full-thinking model. Budget guidance also\ngeneralizes to broader task domains and exhibits emergent capabilities, such as\nestimating question difficulty. The source code is available at:\nhttps://github.com/UMass-Embodied-AGI/BudgetGuidance.",
+  "hf_url": "https://huggingface.co/papers/2506.13752",
+  "arxiv_url": "https://arxiv.org/abs/2506.13752",
+  "published_at": "2025-06-16T17:57:05.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/umass-embodied-agi/budgetguidance",
+  "org": null,
+  "tags": [
+    "deep-thinking large language models",
+    "next-token generation",
+    "Gamma distribution",
+    "budget guidance",
+    "thinking budget",
+    "token efficiency",
+    "natural control",
+    "question difficulty estimation"
+  ],
+  "authors": [
+    "Junyan Li",
+    "Wenshuo Zhao",
+    "Yang Zhang",
+    "Chuang Gan"
+  ]
+}

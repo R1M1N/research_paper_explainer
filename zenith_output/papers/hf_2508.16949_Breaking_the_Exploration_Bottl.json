@@ -1,0 +1,41 @@
+{
+  "id": "2508.16949",
+  "title": "Breaking the Exploration Bottleneck: Rubric-Scaffolded Reinforcement\n  Learning for General LLM Reasoning",
+  "abstract": "Recent advances in Large Language Models (LLMs) have underscored the\npotential of Reinforcement Learning (RL) to facilitate the emergence of\nreasoning capabilities. Despite the encouraging results, a fundamental dilemma\npersists as RL improvement relies on learning from high-quality samples, yet\nthe exploration for such samples remains bounded by the inherent limitations of\nLLMs. This, in effect, creates an undesirable cycle in which what cannot be\nexplored cannot be learned. In this work, we propose Rubric-Scaffolded\nReinforcement Learning (RuscaRL), a novel instructional scaffolding framework\ndesigned to break the exploration bottleneck for general LLM reasoning.\nSpecifically, RuscaRL introduces checklist-style rubrics as (1) explicit\nscaffolding for exploration during rollout generation, where different rubrics\nare provided as external guidance within task instructions to steer diverse\nhigh-quality responses. This guidance is gradually decayed over time,\nencouraging the model to internalize the underlying reasoning patterns; (2)\nverifiable rewards for exploitation during model training, where we can obtain\nrobust LLM-as-a-Judge scores using rubrics as references, enabling effective RL\non general reasoning tasks. Extensive experiments demonstrate the superiority\nof the proposed RuscaRL across various benchmarks, effectively expanding\nreasoning boundaries under the best-of-N evaluation. Notably, RuscaRL\nsignificantly boosts Qwen-2.5-7B-Instruct from 23.6 to 50.3 on HealthBench-500,\nsurpassing GPT-4.1. Furthermore, our fine-tuned variant on\nQwen3-30B-A3B-Instruct achieves 61.1 on HealthBench-500, outperforming leading\nLLMs including OpenAI-o3.",
+  "hf_url": "https://huggingface.co/papers/2508.16949",
+  "arxiv_url": "https://arxiv.org/abs/2508.16949",
+  "published_at": "2025-08-23T08:47:31.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/IANNXANG/RuscaRL",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "Reinforcement Learning",
+    "Rubric-Scaffolded Reinforcement Learning",
+    "RuscaRL",
+    "checklist-style rubrics",
+    "rollout generation",
+    "LLM-as-a-Judge",
+    "best-of-N evaluation",
+    "HealthBench-500",
+    "Qwen-2.5-7B-Instruct",
+    "GPT-4.1",
+    "Qwen3-30B-A3B-Instruct",
+    "OpenAI-o3"
+  ],
+  "authors": [
+    "Yang Zhou",
+    "Sunzhu Li",
+    "Shunyu Liu",
+    "Wenkai Fang",
+    "Jiale Zhao",
+    "Jingwen Yang",
+    "Jianwei Lv",
+    "Kongcheng Zhang",
+    "Yihe Zhou",
+    "Hengtong Lu",
+    "Wei Chen",
+    "Yan Xie",
+    "Mingli Song"
+  ]
+}

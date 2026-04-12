@@ -1,0 +1,36 @@
+{
+  "id": "2508.18633",
+  "title": "ROSE: Remove Objects with Side Effects in Videos",
+  "abstract": "Video object removal has achieved advanced performance due to the recent\nsuccess of video generative models. However, when addressing the side effects\nof objects, e.g., their shadows and reflections, existing works struggle to\neliminate these effects for the scarcity of paired video data as supervision.\nThis paper presents ROSE, termed Remove Objects with Side Effects, a framework\nthat systematically studies the object's effects on environment, which can be\ncategorized into five common cases: shadows, reflections, light, translucency\nand mirror. Given the challenges of curating paired videos exhibiting the\naforementioned effects, we leverage a 3D rendering engine for synthetic data\ngeneration. We carefully construct a fully-automatic pipeline for data\npreparation, which simulates a large-scale paired dataset with diverse scenes,\nobjects, shooting angles, and camera trajectories. ROSE is implemented as an\nvideo inpainting model built on diffusion transformer. To localize all\nobject-correlated areas, the entire video is fed into the model for\nreference-based erasing. Moreover, additional supervision is introduced to\nexplicitly predict the areas affected by side effects, which can be revealed\nthrough the differential mask between the paired videos. To fully investigate\nthe model performance on various side effect removal, we presents a new\nbenchmark, dubbed ROSE-Bench, incorporating both common scenarios and the five\nspecial side effects for comprehensive evaluation. Experimental results\ndemonstrate that ROSE achieves superior performance compared to existing video\nobject erasing models and generalizes well to real-world video scenarios. The\nproject page is https://rose2025-inpaint.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2508.18633",
+  "arxiv_url": "https://arxiv.org/abs/2508.18633",
+  "published_at": "2025-08-26T03:18:31.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/Kunbyte-AI/ROSE",
+  "org": null,
+  "tags": [
+    "video generative models",
+    "shadows",
+    "reflections",
+    "light",
+    "translucency",
+    "mirror",
+    "3D rendering engine",
+    "diffusion transformer",
+    "video inpainting",
+    "differential mask",
+    "ROSE-Bench"
+  ],
+  "authors": [
+    "Chenxuan Miao",
+    "Yutong Feng",
+    "Jianshu Zeng",
+    "Zixiang Gao",
+    "Hantang Liu",
+    "Yunfeng Yan",
+    "Donglian Qi",
+    "Xi Chen",
+    "Bin Wang",
+    "Hengshuang Zhao"
+  ]
+}

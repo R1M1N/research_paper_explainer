@@ -1,0 +1,27 @@
+{
+  "id": "2510.07959",
+  "title": "DISCO: Diversifying Sample Condensation for Efficient Model Evaluation",
+  "abstract": "Evaluating modern machine learning models has become prohibitively expensive.\nBenchmarks such as LMMs-Eval and HELM demand thousands of GPU hours per model.\nCostly evaluation reduces inclusivity, slows the cycle of innovation, and\nworsens environmental impact. The typical approach follows two steps. First,\nselect an anchor subset of data. Second, train a mapping from the accuracy on\nthis subset to the final test result. The drawback is that anchor selection\ndepends on clustering, which can be complex and sensitive to design choices. We\nargue that promoting diversity among samples is not essential; what matters is\nto select samples that maximise diversity in model responses. Our\nmethod, Diversifying Sample Condensation (DISCO), selects the top-k\nsamples with the greatest model disagreements. This uses greedy, sample-wise\nstatistics rather than global clustering. The approach is conceptually simpler.\nFrom a theoretical view, inter-model disagreement provides an\ninformation-theoretically optimal rule for such greedy selection.\nDISCO shows empirical gains over prior methods, achieving\nstate-of-the-art results in performance prediction across MMLU, Hellaswag,\nWinogrande, and ARC. Code is available here:\nhttps://github.com/arubique/disco-public.",
+  "hf_url": "https://huggingface.co/papers/2510.07959",
+  "arxiv_url": "https://arxiv.org/abs/2510.07959",
+  "published_at": "2025-10-09T08:53:59.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/arubique/disco-public",
+  "org": "UniTuebingen",
+  "tags": [
+    "Diversifying Sample Condensation (DISCO)",
+    "model disagreements",
+    "greedy selection",
+    "information-theoretically optimal rule",
+    "MMLU",
+    "Hellaswag",
+    "Winogrande",
+    "ARC"
+  ],
+  "authors": [
+    "Alexander Rubinstein",
+    "Benjamin Raible",
+    "Martin Gubri",
+    "Seong Joon Oh"
+  ]
+}

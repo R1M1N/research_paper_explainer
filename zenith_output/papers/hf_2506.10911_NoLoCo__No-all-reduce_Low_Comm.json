@@ -1,0 +1,32 @@
+{
+  "id": "2506.10911",
+  "title": "NoLoCo: No-all-reduce Low Communication Training Method for Large Models",
+  "abstract": "Training large language models is generally done via optimization methods on\nclusters containing tens of thousands of accelerators, communicating over a\nhigh-bandwidth interconnect. Scaling up these clusters is expensive and can\nbecome impractical, imposing limits on the size of models that can be trained.\nSeveral recent studies have proposed training methods that are less\ncommunication intensive, avoiding the need for a highly connected compute\ncluster. These state-of-the-art low communication training methods still employ\na synchronization step for model parameters, which, when performed over all\nmodel replicas, can become costly on a low-bandwidth network.\n  In this work, we propose a novel optimization method, NoLoCo, that does not\nexplicitly synchronize all model parameters during training and, as a result,\ndoes not require any collective communication. NoLoCo implicitly synchronizes\nmodel weights via a novel variant of the Nesterov momentum optimizer by\npartially averaging model weights with a randomly selected other one. We\nprovide both a theoretical convergence analysis for our proposed optimizer as\nwell as empirical results from language model training.\n  We benchmark NoLoCo on a wide range of accelerator counts and model sizes,\nbetween 125M to 6.8B parameters. Our method requires significantly less\ncommunication overhead than fully sharded data parallel training or even widely\nused low communication training method, DiLoCo. The synchronization step itself\nis estimated to be one magnitude faster than the all-reduce used in DiLoCo for\nfew hundred accelerators training over the internet. We also do not have any\nglobal blocking communication that reduces accelerator idling time. Compared to\nDiLoCo, we also observe up to 4% faster convergence rate with wide range of\nmodel sizes and accelerator counts.",
+  "hf_url": "https://huggingface.co/papers/2506.10911",
+  "arxiv_url": "https://arxiv.org/abs/2506.10911",
+  "published_at": "2025-06-12T17:23:23.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/gensyn-ai/noloco",
+  "org": "Gensyn",
+  "tags": [
+    "NoLoCo",
+    "Nesterov momentum optimizer",
+    "parameter synchronization",
+    "collective communication",
+    "communication overhead",
+    "empirical results",
+    "language model training",
+    "theoretical convergence analysis",
+    "fully sharded data parallel training",
+    "DiLoCo",
+    "convergence rate",
+    "accelerator idling time"
+  ],
+  "authors": [
+    "Jari Kolehmainen",
+    "Nikolay Blagoev",
+    "John Donaghy",
+    "O\u011fuzhan Ersoy",
+    "Christopher Nies"
+  ]
+}

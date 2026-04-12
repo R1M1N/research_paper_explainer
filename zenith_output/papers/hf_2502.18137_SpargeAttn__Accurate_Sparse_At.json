@@ -1,0 +1,31 @@
+{
+  "id": "2502.18137",
+  "title": "SpargeAttn: Accurate Sparse Attention Accelerating Any Model Inference",
+  "abstract": "An efficient attention implementation is essential for large models due to\nits quadratic time complexity. Fortunately, attention commonly exhibits\nsparsity, i.e., many values in the attention map are near zero, allowing for\nthe omission of corresponding computations. Many studies have utilized the\nsparse pattern to accelerate attention. However, most existing works focus on\noptimizing attention within specific models by exploiting certain sparse\npatterns of the attention map. A universal sparse attention that guarantees\nboth the speedup and end-to-end performance of diverse models remains elusive.\nIn this paper, we propose SpargeAttn, a universal sparse and quantized\nattention for any model. Our method uses a two-stage online filter: in the\nfirst stage, we rapidly and accurately predict the attention map, enabling the\nskip of some matrix multiplications in attention. In the second stage, we\ndesign an online softmax-aware filter that incurs no extra overhead and further\nskips some matrix multiplications. Experiments show that our method\nsignificantly accelerates diverse models, including language, image, and video\ngeneration, without sacrificing end-to-end metrics. The codes are available at\nhttps://github.com/thu-ml/SpargeAttn.",
+  "hf_url": "https://huggingface.co/papers/2502.18137",
+  "arxiv_url": "https://arxiv.org/abs/2502.18137",
+  "published_at": "2025-02-25T12:02:17.000Z",
+  "upvotes": 60,
+  "github_url": "https://github.com/thu-ml/SpargeAttn",
+  "org": null,
+  "tags": [
+    "attention",
+    "sparse attention",
+    "quantized attention",
+    "matrix multiplications",
+    "online filter",
+    "softmax-aware filter",
+    "language generation",
+    "image generation",
+    "video generation"
+  ],
+  "authors": [
+    "Jintao Zhang",
+    "Chendong Xiang",
+    "Haofeng Huang",
+    "Jia Wei",
+    "Haocheng Xi",
+    "Jun Zhu",
+    "Jianfei Chen"
+  ]
+}

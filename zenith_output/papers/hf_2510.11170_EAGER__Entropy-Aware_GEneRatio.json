@@ -1,0 +1,28 @@
+{
+  "id": "2510.11170",
+  "title": "EAGER: Entropy-Aware GEneRation for Adaptive Inference-Time Scaling",
+  "abstract": "With the rise of reasoning language models and test-time scaling methods as a\nparadigm for improving model performance, substantial computation is often\nrequired to generate multiple candidate sequences from the same prompt. This\nenables exploration of different reasoning paths toward the correct solution,\nhowever, allocates the same compute budget for each prompt. Grounded on the\nassumption that different prompts carry different degrees of complexity, and\nthus different computation needs, we propose EAGer, a training-free generation\nmethod that leverages model uncertainty through token-wise entropy distribution\nto reduce redundant computation and concurrently improve overall performance.\nEAGer allows branching to multiple reasoning paths only in the presence of\nhigh-entropy tokens, and then reallocates the saved compute budget to the\ninstances where exploration of alternative paths is most needed. We find that\nacross multiple open-source models on complex reasoning benchmarks such as AIME\n2025, EAGer can reallocate the budget without accessing target labels,\nachieving the best efficiency-performance trade-off in terms of reasoning\nlength and Pass@k. When target labels are accessible, EAGer generates up to 65%\nfewer tokens (hence saving compute) and achieves up to 37% improvement in\nPass@k compared to the Full Parallel Sampling.",
+  "hf_url": "https://huggingface.co/papers/2510.11170",
+  "arxiv_url": "https://arxiv.org/abs/2510.11170",
+  "published_at": "2025-10-13T09:04:28.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/DanielSc4/EAGer",
+  "org": "CohereLabs",
+  "tags": [
+    "reasoning language models",
+    "test-time scaling",
+    "model uncertainty",
+    "token-wise entropy",
+    "high-entropy tokens",
+    "reasoning length",
+    "Pass@k",
+    "Full Parallel Sampling"
+  ],
+  "authors": [
+    "Daniel Scalena",
+    "Leonidas Zotos",
+    "Elisabetta Fersini",
+    "Malvina Nissim",
+    "Ahmet \u00dcst\u00fcn"
+  ]
+}

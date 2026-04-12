@@ -1,0 +1,37 @@
+{
+  "id": "2510.16449",
+  "title": "TrajSelector: Harnessing Latent Representations for Efficient and\n  Effective Best-of-N in Large Reasoning Model",
+  "abstract": "Large language models (LLMs) have shown remarkable progress in complex\nreasoning tasks, largely enabled by test-time scaling (TTS) paradigms that\nallocate additional compute during inference. Among these, external TTS\n(particularly the Best-of-N selection paradigm) yields scalable performance\nimprovements by selecting from multiple independently generated reasoning\ntrajectories. However, this approach faces key limitations: (i) the high\ncomputational overhead of deploying process reward models, (ii) the\nunderutilization of the LLM's intrinsic latent representations. We introduce\nTrajSelector, an efficient and effective Best-of-N framework that exploit the\nhidden states in the sampler LLM for process-level scoring. A lightweight\nverifier (with only 0.6B parameters) evaluates the quality of step-wise\ntrajectory, and then aggregates these scores to identify the optimal reasoning\ntrajectory. Our framework employs a fully data-driven, end-to-end training\nrecipe that eliminates reliance on massive step-level annotations. Experiential\nresults across five benchmarks demonstrate that TrajSelector delivers\nconsistent performance gains. In Best-of-32 settings, it surpasses majority\nvoting by 4.61% accuracy and outperforms existing process reward models by\n4.31% to 12.21%, all while maintaining lower inference costs.",
+  "hf_url": "https://huggingface.co/papers/2510.16449",
+  "arxiv_url": "https://arxiv.org/abs/2510.16449",
+  "published_at": "2025-10-18T11:01:39.000Z",
+  "upvotes": 35,
+  "github_url": null,
+  "org": "ZGCA",
+  "tags": [
+    "large language models",
+    "test-time scaling",
+    "external TTS",
+    "Best-of-N selection",
+    "process reward models",
+    "latent representations",
+    "hidden states",
+    "sampler LLM",
+    "lightweight verifier",
+    "data-driven training",
+    "step-wise trajectory",
+    "optimal reasoning trajectory",
+    "inference costs"
+  ],
+  "authors": [
+    "Bin Yu",
+    "Xinming Wang",
+    "Shijie Lian",
+    "Haotian Li",
+    "Changti Wu",
+    "Ruina Hu",
+    "Bailing Wang",
+    "Yuliang Wei",
+    "Kai Chen"
+  ]
+}

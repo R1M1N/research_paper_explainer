@@ -1,0 +1,28 @@
+{
+  "id": "2501.09433",
+  "title": "CaPa: Carve-n-Paint Synthesis for Efficient 4K Textured Mesh Generation",
+  "abstract": "The synthesis of high-quality 3D assets from textual or visual inputs has\nbecome a central objective in modern generative modeling. Despite the\nproliferation of 3D generation algorithms, they frequently grapple with\nchallenges such as multi-view inconsistency, slow generation times, low\nfidelity, and surface reconstruction problems. While some studies have\naddressed some of these issues, a comprehensive solution remains elusive. In\nthis paper, we introduce CaPa, a carve-and-paint framework that\ngenerates high-fidelity 3D assets efficiently. CaPa employs a two-stage\nprocess, decoupling geometry generation from texture synthesis. Initially, a 3D\nlatent diffusion model generates geometry guided by multi-view inputs, ensuring\nstructural consistency across perspectives. Subsequently, leveraging a novel,\nmodel-agnostic Spatially Decoupled Attention, the framework synthesizes\nhigh-resolution textures (up to 4K) for a given geometry. Furthermore, we\npropose a 3D-aware occlusion inpainting algorithm that fills untextured\nregions, resulting in cohesive results across the entire model. This pipeline\ngenerates high-quality 3D assets in less than 30 seconds, providing\nready-to-use outputs for commercial applications. Experimental results\ndemonstrate that CaPa excels in both texture fidelity and geometric stability,\nestablishing a new standard for practical, scalable 3D asset generation.",
+  "hf_url": "https://huggingface.co/papers/2501.09433",
+  "arxiv_url": "https://arxiv.org/abs/2501.09433",
+  "published_at": "2025-01-16T10:03:15.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/ncsoft/CaPa",
+  "org": null,
+  "tags": [
+    "3D latent diffusion model",
+    "Spatially Decoupled Attention",
+    "carve-and-paint framework",
+    "multi-view inputs",
+    "high-resolution textures",
+    "3D-aware occlusion inpainting",
+    "3D asset generation"
+  ],
+  "authors": [
+    "Hwan Heo",
+    "Jangyeong Kim",
+    "Seongyeong Lee",
+    "Jeong A Wi",
+    "Junyoung Choi",
+    "Sangjun Ahn"
+  ]
+}

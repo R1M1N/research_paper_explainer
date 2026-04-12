@@ -1,0 +1,42 @@
+{
+  "id": "2511.16528",
+  "title": "TurkColBERT: A Benchmark of Dense and Late-Interaction Models for Turkish Information Retrieval",
+  "abstract": "Neural information retrieval systems excel in high-resource languages but remain underexplored for morphologically rich, lower-resource languages such as Turkish. Dense bi-encoders currently dominate Turkish IR, yet late-interaction models -- which retain token-level representations for fine-grained matching -- have not been systematically evaluated. We introduce TurkColBERT, the first comprehensive benchmark comparing dense encoders and late-interaction models for Turkish retrieval. Our two-stage adaptation pipeline fine-tunes English and multilingual encoders on Turkish NLI/STS tasks, then converts them into ColBERT-style retrievers using PyLate trained on MS MARCO-TR. We evaluate 10 models across five Turkish BEIR datasets covering scientific, financial, and argumentative domains. Results show strong parameter efficiency: the 1.0M-parameter colbert-hash-nano-tr is 600times smaller than the 600M turkish-e5-large dense encoder while preserving over 71\\% of its average mAP. Late-interaction models that are 3--5times smaller than dense encoders significantly outperform them; ColmmBERT-base-TR yields up to +13.8\\% mAP on domain-specific tasks. For production-readiness, we compare indexing algorithms: MUVERA+Rerank is 3.33times faster than PLAID and offers +1.7\\% relative mAP gain. This enables low-latency retrieval, with ColmmBERT-base-TR achieving 0.54 ms query times under MUVERA. We release all checkpoints, configs, and evaluation scripts. Limitations include reliance on moderately sized datasets (leq50K documents) and translated benchmarks, which may not fully reflect real-world Turkish retrieval conditions; larger-scale MUVERA evaluations remain necessary.",
+  "hf_url": "https://huggingface.co/papers/2511.16528",
+  "arxiv_url": "https://arxiv.org/abs/2511.16528",
+  "published_at": "2025-11-20T16:42:21.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/ozayezerceli/TurkColBERT",
+  "org": null,
+  "tags": [
+    "dense bi-encoders",
+    "late-interaction models",
+    "token-level representations",
+    "fine-grained matching",
+    "TurkColBERT",
+    "Turkish NLI/STS tasks",
+    "ColBERT-style retrievers",
+    "PyLate",
+    "MS MARCO-TR",
+    "Turkish BEIR datasets",
+    "average mAP",
+    "parameter efficiency",
+    "colbert-hash-nano-tr",
+    "turkish-e5-large",
+    "ColmmBERT-base-TR",
+    "indexing algorithms",
+    "MUVERA+Rerank",
+    "PLAID",
+    "query times",
+    "MUVERA"
+  ],
+  "authors": [
+    "\u00d6zay Ezerceli",
+    "Mahmoud El Hussieni",
+    "Selva Ta\u015f",
+    "Reyhan Bayraktar",
+    "Fatma Bet\u00fcl Terzio\u011flu",
+    "Yusuf \u00c7elebi",
+    "Ya\u011f\u0131z Asker"
+  ]
+}

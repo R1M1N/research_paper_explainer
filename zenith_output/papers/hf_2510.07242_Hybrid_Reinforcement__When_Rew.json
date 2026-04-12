@@ -1,0 +1,34 @@
+{
+  "id": "2510.07242",
+  "title": "Hybrid Reinforcement: When Reward Is Sparse, It's Better to Be Dense",
+  "abstract": "Post-training for reasoning of large language models (LLMs) increasingly\nrelies on verifiable rewards: deterministic checkers that provide 0-1\ncorrectness signals. While reliable, such binary feedback is brittle--many\ntasks admit partially correct or alternative answers that verifiers\nunder-credit, and the resulting all-or-nothing supervision limits learning.\nReward models offer richer, continuous feedback, which can serve as a\ncomplementary supervisory signal to verifiers. We introduce HERO (Hybrid\nEnsemble Reward Optimization), a reinforcement learning framework that\nintegrates verifier signals with reward-model scores in a structured way. HERO\nemploys stratified normalization to bound reward-model scores within\nverifier-defined groups, preserving correctness while refining quality\ndistinctions, and variance-aware weighting to emphasize challenging prompts\nwhere dense signals matter most. Across diverse mathematical reasoning\nbenchmarks, HERO consistently outperforms RM-only and verifier-only baselines,\nwith strong gains on both verifiable and hard-to-verify tasks. Our results show\nthat hybrid reward design retains the stability of verifiers while leveraging\nthe nuance of reward models to advance reasoning.",
+  "hf_url": "https://huggingface.co/papers/2510.07242",
+  "arxiv_url": "https://arxiv.org/abs/2510.07242",
+  "published_at": "2025-10-08T17:09:41.000Z",
+  "upvotes": 30,
+  "github_url": null,
+  "org": "facebook",
+  "tags": [
+    "verifiable rewards",
+    "deterministic checkers",
+    "binary feedback",
+    "reward models",
+    "continuous feedback",
+    "reinforcement learning",
+    "HERO",
+    "Hybrid Ensemble Reward Optimization",
+    "stratified normalization",
+    "variance-aware weighting",
+    "mathematical reasoning benchmarks"
+  ],
+  "authors": [
+    "Leitian Tao",
+    "Ilia Kulikov",
+    "Swarnadeep Saha",
+    "Tianlu Wang",
+    "Jing Xu",
+    "Yixuan Li",
+    "Jason E Weston",
+    "Ping Yu"
+  ]
+}

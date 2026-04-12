@@ -1,0 +1,30 @@
+{
+  "id": "2508.16790",
+  "title": "TaDiCodec: Text-aware Diffusion Speech Tokenizer for Speech Language\n  Modeling",
+  "abstract": "Speech tokenizers serve as foundational components for speech language\nmodels, yet current designs exhibit several limitations, including: 1)\ndependence on multi-layer residual vector quantization structures or high frame\nrates, 2) reliance on auxiliary pre-trained models for semantic distillation,\nand 3) requirements for complex two-stage training processes. In this work, we\nintroduce the Text-aware Diffusion Transformer Speech Codec (TaDiCodec), a\nnovel approach designed to overcome these challenges. TaDiCodec employs\nend-to-end optimization for quantization and reconstruction through a diffusion\nautoencoder, while integrating text guidance into the diffusion decoder to\nenhance reconstruction quality and achieve optimal compression. TaDiCodec\nachieves an extremely low frame rate of 6.25 Hz and a corresponding bitrate of\n0.0875 kbps with a single-layer codebook for 24 kHz speech, while maintaining\nsuperior performance on critical speech generation evaluation metrics such as\nWord Error Rate (WER), speaker similarity (SIM), and speech quality (UTMOS).\nNotably, TaDiCodec employs a single-stage, end-to-end training paradigm, and\nobviating the need for auxiliary pre-trained models. We also validate the\ncompatibility of TaDiCodec in language model based zero-shot text-to-speech\nwith both autoregressive modeling and masked generative modeling, demonstrating\nits effectiveness and efficiency for speech language modeling, as well as a\nsignificantly small reconstruction-generation gap. We will open source our code\nand model checkpoints. Audio samples are are available at\nhttps:/tadicodec.github.io/. We release code and model checkpoints at\nhttps:/github.com/HeCheng0625/Diffusion-Speech-Tokenizer.",
+  "hf_url": "https://huggingface.co/papers/2508.16790",
+  "arxiv_url": "https://arxiv.org/abs/2508.16790",
+  "published_at": "2025-08-22T20:45:03.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/HeCheng0625/Diffusion-Speech-Tokenizer",
+  "org": null,
+  "tags": [
+    "diffusion autoencoder",
+    "text guidance",
+    "end-to-end optimization",
+    "Word Error Rate (WER)",
+    "speaker similarity (SIM)",
+    "speech quality (UTMOS)",
+    "zero-shot text-to-speech",
+    "autoregressive modeling",
+    "masked generative modeling"
+  ],
+  "authors": [
+    "Yuancheng Wang",
+    "Dekun Chen",
+    "Xueyao Zhang",
+    "Junan Zhang",
+    "Jiaqi Li",
+    "Zhizheng Wu"
+  ]
+}

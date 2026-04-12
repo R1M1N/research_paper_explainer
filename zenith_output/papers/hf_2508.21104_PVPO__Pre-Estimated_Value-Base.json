@@ -1,0 +1,33 @@
+{
+  "id": "2508.21104",
+  "title": "PVPO: Pre-Estimated Value-Based Policy Optimization for Agentic\n  Reasoning",
+  "abstract": "Critic-free reinforcement learning methods, particularly group policies, have\nattracted considerable attention for their efficiency in complex tasks.\nHowever, these methods rely heavily on multiple sampling and comparisons within\nthe policy to estimate advantage, which may cause the policy to fall into local\noptimum and increase computational cost. To address these issues, we propose\nPVPO, an efficient reinforcement learning method enhanced by an advantage\nreference anchor and data pre-sampling. Specifically, we use the reference\nmodel to rollout in advance and employ the calculated reward score as a\nreference anchor. Our approach effectively corrects the cumulative bias\nintroduced by intra-group comparisons and significantly reduces reliance on the\nnumber of rollouts during training. Meanwhile, the reference model can assess\nsample difficulty during data pre-sampling, enabling effective selection of\nhigh-gain data to improve training efficiency. Moreover, PVPO is orthogonal to\nother advanced critic-free RL algorithms, making it compatible with and\ncomplementary to these methods. Experiments conducted on nine datasets across\ntwo domains demonstrate that PVPO achieves State-Of-The-Art (SOTA) performance.\nOur approach not only demonstrates robust generalization across multiple tasks,\nbut also exhibits scalable performance across models of varying scales.",
+  "hf_url": "https://huggingface.co/papers/2508.21104",
+  "arxiv_url": "https://arxiv.org/abs/2508.21104",
+  "published_at": "2025-08-28T09:18:26.000Z",
+  "upvotes": 37,
+  "github_url": null,
+  "org": "ApsaraStackMaaS",
+  "tags": [
+    "critic-free reinforcement learning",
+    "group policies",
+    "advantage reference anchor",
+    "data pre-sampling",
+    "reference model",
+    "rollout",
+    "reward score",
+    "intra-group comparisons",
+    "cumulative bias",
+    "sample difficulty",
+    "high-gain data",
+    "scalable performance"
+  ],
+  "authors": [
+    "Wenfeng Feng",
+    "Penghong Zhao",
+    "Guochao Jiang",
+    "Chuzhan Hao",
+    "Yuewei Zhang",
+    "Hao Wang"
+  ]
+}

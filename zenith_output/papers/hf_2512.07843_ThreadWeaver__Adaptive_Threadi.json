@@ -1,0 +1,36 @@
+{
+  "id": "2512.07843",
+  "title": "ThreadWeaver: Adaptive Threading for Efficient Parallel Reasoning in Language Models",
+  "abstract": "Scaling inference-time computation has enabled Large Language Models (LLMs) to achieve strong reasoning performance, but inherently sequential decoding leads to substantial latency, especially on complex tasks. Recent work on adaptive parallel reasoning aims to improve inference efficiency by decomposing the problem-solving process into concurrent reasoning threads when beneficial. However, existing methods on realistic tasks are either limited to supervised behavior cloning or exhibit significant accuracy drops compared to widely-used sequential long chain-of-thought (CoT) baselines. Moreover, many require customized inference engines, complicating deployment. We introduce ThreadWeaver, a framework for adaptive parallel reasoning that achieves accuracy on par with popular sequential reasoning models of comparable size while significantly reducing inference latency. ThreadWeaver's performance stems from three key innovations: 1) a two-stage parallel trajectory generator that produces large-scale, high-quality CoT data with parallel annotations for supervised fine-tuning; 2) a trie-based training-inference co-design that enables parallel reasoning on any off-the-shelf autoregressive inference engine without modifying position embeddings or KV caches; and 3) a parallelization-aware reinforcement learning framework that teaches the model to balance accuracy with effective parallelization. Across six challenging mathematical reasoning benchmarks, ThreadWeaver trained atop Qwen3-8B achieves accuracy comparable to cutting-edge sequential reasoning models (71.9% on average and 79.9% on AIME24) while delivering up to 1.53x average speedup in token latency, establishing a new Pareto frontier between accuracy and efficiency.",
+  "hf_url": "https://huggingface.co/papers/2512.07843",
+  "arxiv_url": "https://arxiv.org/abs/2512.07843",
+  "published_at": "2025-11-24T18:55:59.000Z",
+  "upvotes": 22,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "sequential decoding",
+    "adaptive parallel reasoning",
+    "long chain-of-thought",
+    "CoT",
+    "ThreadWeaver",
+    "parallel trajectory generator",
+    "trie-based training-inference co-design",
+    "parallelization-aware reinforcement learning",
+    "Qwen3-8B",
+    "AIME24"
+  ],
+  "authors": [
+    "Long Lian",
+    "Sida Wang",
+    "Felix Juefei-Xu",
+    "Tsu-Jui Fu",
+    "Xiuyu Li",
+    "Adam Yala",
+    "Trevor Darrell",
+    "Alane Suhr",
+    "Yuandong Tian",
+    "Xi Victoria Lin"
+  ]
+}

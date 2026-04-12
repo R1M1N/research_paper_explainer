@@ -1,0 +1,28 @@
+{
+  "id": "2501.08292",
+  "title": "HALoGEN: Fantastic LLM Hallucinations and Where to Find Them",
+  "abstract": "Despite their impressive ability to generate high-quality and fluent text,\ngenerative large language models (LLMs) also produce hallucinations: statements\nthat are misaligned with established world knowledge or provided input context.\nHowever, measuring hallucination can be challenging, as having humans verify\nmodel generations on-the-fly is both expensive and time-consuming. In this\nwork, we release HALoGEN, a comprehensive hallucination benchmark consisting\nof: (1) 10,923 prompts for generative models spanning nine domains including\nprogramming, scientific attribution, and summarization, and (2) automatic\nhigh-precision verifiers for each use case that decompose LLM generations into\natomic units, and verify each unit against a high-quality knowledge source. We\nuse this framework to evaluate ~150,000 generations from 14 language models,\nfinding that even the best-performing models are riddled with hallucinations\n(sometimes up to 86% of generated atomic facts depending on the domain). We\nfurther define a novel error classification for LLM hallucinations based on\nwhether they likely stem from incorrect recollection of training data (Type A\nerrors), or incorrect knowledge in training data (Type B errors), or are\nfabrication (Type C errors). We hope our framework provides a foundation to\nenable the principled study of why generative models hallucinate, and advances\nthe development of trustworthy large language models.",
+  "hf_url": "https://huggingface.co/papers/2501.08292",
+  "arxiv_url": "https://arxiv.org/abs/2501.08292",
+  "published_at": "2025-01-14T18:13:08.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/AbhilashaRavichander/HALoGEN",
+  "org": null,
+  "tags": [
+    "generative large language models (LLMs)",
+    "hallucinations",
+    "HALoGEN",
+    "automatic verifiers",
+    "atomic units",
+    "knowledge source",
+    "Type A errors",
+    "Type B errors",
+    "Type C errors"
+  ],
+  "authors": [
+    "Abhilasha Ravichander",
+    "Shrusti Ghela",
+    "David Wadden",
+    "Yejin Choi"
+  ]
+}

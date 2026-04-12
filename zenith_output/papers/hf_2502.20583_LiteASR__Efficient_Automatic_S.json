@@ -1,0 +1,25 @@
+{
+  "id": "2502.20583",
+  "title": "LiteASR: Efficient Automatic Speech Recognition with Low-Rank\n  Approximation",
+  "abstract": "Modern automatic speech recognition (ASR) models, such as OpenAI's Whisper,\nrely on deep encoder-decoder architectures, and their encoders are a critical\nbottleneck for efficient deployment due to high computational intensity. We\nintroduce LiteASR, a low-rank compression scheme for ASR encoders that\nsignificantly reduces inference costs while maintaining transcription accuracy.\nOur approach leverages the strong low-rank properties observed in intermediate\nactivations: by applying principal component analysis (PCA) with a small\ncalibration dataset, we approximate linear transformations with a chain of\nlow-rank matrix multiplications, and further optimize self-attention to work in\nthe reduced dimension. Evaluation results show that our method can compress\nWhisper large-v3's encoder size by over 50%, matching Whisper medium's size\nwith better transcription accuracy, thereby establishing a new Pareto-optimal\nfrontier of efficiency and performance. The code of LiteASR is available at\nhttps://github.com/efeslab/LiteASR.",
+  "hf_url": "https://huggingface.co/papers/2502.20583",
+  "arxiv_url": "https://arxiv.org/abs/2502.20583",
+  "published_at": "2025-02-27T22:52:21.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/efeslab/LiteASR",
+  "org": null,
+  "tags": [
+    "encoder-decoder architectures",
+    "low-rank compression",
+    "principal component analysis",
+    "PCA",
+    "self-attention",
+    "Pareto-optimal frontier"
+  ],
+  "authors": [
+    "Keisuke Kamahori",
+    "Jungo Kasai",
+    "Noriyuki Kojima",
+    "Baris Kasikci"
+  ]
+}

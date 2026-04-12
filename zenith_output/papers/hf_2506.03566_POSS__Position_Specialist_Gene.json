@@ -1,0 +1,34 @@
+{
+  "id": "2506.03566",
+  "title": "POSS: Position Specialist Generates Better Draft for Speculative\n  Decoding",
+  "abstract": "Speculative decoding accelerates Large Language Model (LLM) inference by\nusing a small draft model to predict multiple tokens, and a large target model\nto verify these tokens in parallel. Recent studies leverage the hidden state of\nthe target model to enhance draft model prediction accuracy. However, existing\nmethods suffer from the degrading quality of draft token predictions at later\npositions, due to error accumulation in draft model generated features. In this\npaper, we propose Position Specialists (PosS), which consist of multiple\nposition-specialized draft layers to generate tokens at assigned position(s).\nPosition specialists greatly improve token acceptance rate at later positions\nper drafting round, as each specialist only needs to focus on handling a\ncertain level of draft model feature deviation. Experiment results on\nLlama-3-8B-Instruct and Llama-2-13B-chat across six datasets demonstrate that\nPosS effectively improves over baselines on average acceptance length and\nspeed-up ratio. Our codebase is available at https://github.com/shrango/PosS.",
+  "hf_url": "https://huggingface.co/papers/2506.03566",
+  "arxiv_url": "https://arxiv.org/abs/2506.03566",
+  "published_at": "2025-06-04T04:30:30.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/shrango/PosS",
+  "org": null,
+  "tags": [
+    "Speculative decoding",
+    "LLM",
+    "Large Language Model",
+    "draft model",
+    "target model",
+    "token prediction",
+    "Position Specialists",
+    "PosS",
+    "token acceptance rate",
+    "feature deviation",
+    "Llama-3-8B-Instruct",
+    "Llama-2-13B-chat",
+    "acceptance length",
+    "speed-up ratio"
+  ],
+  "authors": [
+    "Langlin Huang",
+    "Chengsong Huang",
+    "Jixuan Leng",
+    "Di Huang",
+    "Jiaxin Huang"
+  ]
+}

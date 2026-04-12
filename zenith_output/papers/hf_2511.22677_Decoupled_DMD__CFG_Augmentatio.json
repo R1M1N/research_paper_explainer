@@ -1,0 +1,34 @@
+{
+  "id": "2511.22677",
+  "title": "Decoupled DMD: CFG Augmentation as the Spear, Distribution Matching as the Shield",
+  "abstract": "Diffusion model distillation has emerged as a powerful technique for creating efficient few-step and single-step generators. Among these, Distribution Matching Distillation (DMD) and its variants stand out for their impressive performance, which is widely attributed to their core mechanism of matching the student's output distribution to that of a pre-trained teacher model. In this work, we challenge this conventional understanding. Through a rigorous decomposition of the DMD training objective, we reveal that in complex tasks like text-to-image generation, where CFG is typically required for desirable few-step performance, the primary driver of few-step distillation is not distribution matching, but a previously overlooked component we identify as CFG Augmentation (CA). We demonstrate that this term acts as the core ``engine'' of distillation, while the Distribution Matching (DM) term functions as a ``regularizer'' that ensures training stability and mitigates artifacts. We further validate this decoupling by demonstrating that while the DM term is a highly effective regularizer, it is not unique; simpler non-parametric constraints or GAN-based objectives can serve the same stabilizing function, albeit with different trade-offs. This decoupling of labor motivates a more principled analysis of the properties of both terms, leading to a more systematic and in-depth understanding. This new understanding further enables us to propose principled modifications to the distillation process, such as decoupling the noise schedules for the engine and the regularizer, leading to further performance gains. Notably, our method has been adopted by the Z-Image ( https://github.com/Tongyi-MAI/Z-Image ) project to develop a top-tier 8-step image generation model, empirically validating the generalization and robustness of our findings.",
+  "hf_url": "https://huggingface.co/papers/2511.22677",
+  "arxiv_url": "https://arxiv.org/abs/2511.22677",
+  "published_at": "2025-11-27T18:24:28.000Z",
+  "upvotes": 33,
+  "github_url": null,
+  "org": "Tongyi-MAI",
+  "tags": [
+    "diffusion model distillation",
+    "Distribution Matching Distillation (DMD)",
+    "CFG Augmentation (CA)",
+    "text-to-image generation",
+    "configuration (CFG)",
+    "distribution matching",
+    "noise schedules",
+    "Z-Image"
+  ],
+  "authors": [
+    "Dongyang Liu",
+    "Peng Gao",
+    "David Liu",
+    "Ruoyi Du",
+    "Zhen Li",
+    "Qilong Wu",
+    "Xin Jin",
+    "Sihan Cao",
+    "Shifeng Zhang",
+    "Hongsheng Li",
+    "Steven Hoi"
+  ]
+}

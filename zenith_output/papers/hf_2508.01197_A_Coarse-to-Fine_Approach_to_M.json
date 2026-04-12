@@ -1,0 +1,29 @@
+{
+  "id": "2508.01197",
+  "title": "A Coarse-to-Fine Approach to Multi-Modality 3D Occupancy Grounding",
+  "abstract": "Visual grounding aims to identify objects or regions in a scene based on\nnatural language descriptions, essential for spatially aware perception in\nautonomous driving. However, existing visual grounding tasks typically depend\non bounding boxes that often fail to capture fine-grained details. Not all\nvoxels within a bounding box are occupied, resulting in inaccurate object\nrepresentations. To address this, we introduce a benchmark for 3D occupancy\ngrounding in challenging outdoor scenes. Built on the nuScenes dataset, it\nintegrates natural language with voxel-level occupancy annotations, offering\nmore precise object perception compared to the traditional grounding task.\nMoreover, we propose GroundingOcc, an end-to-end model designed for 3D\noccupancy grounding through multi-modal learning. It combines visual, textual,\nand point cloud features to predict object location and occupancy information\nfrom coarse to fine. Specifically, GroundingOcc comprises a multimodal encoder\nfor feature extraction, an occupancy head for voxel-wise predictions, and a\ngrounding head to refine localization. Additionally, a 2D grounding module and\na depth estimation module enhance geometric understanding, thereby boosting\nmodel performance. Extensive experiments on the benchmark demonstrate that our\nmethod outperforms existing baselines on 3D occupancy grounding. The dataset is\navailable at https://github.com/RONINGOD/GroundingOcc.",
+  "hf_url": "https://huggingface.co/papers/2508.01197",
+  "arxiv_url": "https://arxiv.org/abs/2508.01197",
+  "published_at": "2025-08-02T05:05:50.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/RONINGOD/GroundingOcc",
+  "org": null,
+  "tags": [
+    "visual grounding",
+    "3D occupancy grounding",
+    "nuScenes dataset",
+    "voxel-level occupancy",
+    "multimodal learning",
+    "multimodal encoder",
+    "occupancy head",
+    "grounding head",
+    "2D grounding module",
+    "depth estimation module"
+  ],
+  "authors": [
+    "Zhan Shi",
+    "Song Wang",
+    "Junbo Chen",
+    "Jianke Zhu"
+  ]
+}

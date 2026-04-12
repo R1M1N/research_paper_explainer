@@ -1,0 +1,36 @@
+{
+  "id": "2501.09755",
+  "title": "Learnings from Scaling Visual Tokenizers for Reconstruction and\n  Generation",
+  "abstract": "Visual tokenization via auto-encoding empowers state-of-the-art image and\nvideo generative models by compressing pixels into a latent space. Although\nscaling Transformer-based generators has been central to recent advances, the\ntokenizer component itself is rarely scaled, leaving open questions about how\nauto-encoder design choices influence both its objective of reconstruction and\ndownstream generative performance. Our work aims to conduct an exploration of\nscaling in auto-encoders to fill in this blank. To facilitate this exploration,\nwe replace the typical convolutional backbone with an enhanced Vision\nTransformer architecture for Tokenization (ViTok). We train ViTok on\nlarge-scale image and video datasets far exceeding ImageNet-1K, removing data\nconstraints on tokenizer scaling. We first study how scaling the auto-encoder\nbottleneck affects both reconstruction and generation -- and find that while it\nis highly correlated with reconstruction, its relationship with generation is\nmore complex. We next explored the effect of separately scaling the\nauto-encoders' encoder and decoder on reconstruction and generation\nperformance. Crucially, we find that scaling the encoder yields minimal gains\nfor either reconstruction or generation, while scaling the decoder boosts\nreconstruction but the benefits for generation are mixed. Building on our\nexploration, we design ViTok as a lightweight auto-encoder that achieves\ncompetitive performance with state-of-the-art auto-encoders on ImageNet-1K and\nCOCO reconstruction tasks (256p and 512p) while outperforming existing\nauto-encoders on 16-frame 128p video reconstruction for UCF-101, all with 2-5x\nfewer FLOPs. When integrated with Diffusion Transformers, ViTok demonstrates\ncompetitive performance on image generation for ImageNet-1K and sets new\nstate-of-the-art benchmarks for class-conditional video generation on UCF-101.",
+  "hf_url": "https://huggingface.co/papers/2501.09755",
+  "arxiv_url": "https://arxiv.org/abs/2501.09755",
+  "published_at": "2025-01-16T18:59:04.000Z",
+  "upvotes": 35,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Visual tokenization",
+    "auto-encoding",
+    "latent space",
+    "Transformer-based generators",
+    "Vision Transformer",
+    "Tokenization ViTok",
+    "large-scale datasets",
+    "image reconstruction",
+    "video reconstruction",
+    "Diffusion Transformers",
+    "FLOPs"
+  ],
+  "authors": [
+    "Philippe Hansen-Estruch",
+    "David Yan",
+    "Ching-Yao Chung",
+    "Orr Zohar",
+    "Jialiang Wang",
+    "Tingbo Hou",
+    "Tao Xu",
+    "Sriram Vishwanath",
+    "Peter Vajda",
+    "Xinlei Chen"
+  ]
+}

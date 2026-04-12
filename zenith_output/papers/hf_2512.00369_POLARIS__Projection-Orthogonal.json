@@ -1,0 +1,35 @@
+{
+  "id": "2512.00369",
+  "title": "POLARIS: Projection-Orthogonal Least Squares for Robust and Adaptive Inversion in Diffusion Models",
+  "abstract": "The Inversion-Denoising Paradigm, which is based on diffusion models, excels in diverse image editing and restoration tasks. We revisit its mechanism and reveal a critical, overlooked factor in reconstruction degradation: the approximate noise error. This error stems from approximating the noise at step t with the prediction at step t-1, resulting in severe error accumulation throughout the inversion process. We introduce Projection-Orthogonal Least Squares for Robust and Adaptive Inversion (POLARIS), which reformulates inversion from an error-compensation problem into an error-origin problem. Rather than optimizing embeddings or latent codes to offset accumulated drift, POLARIS treats the guidance scale \u03c9 as a step-wise variable and derives a mathematically grounded formula to minimize inversion error at each step. Remarkably, POLARIS improves inversion latent quality with just one line of code. With negligible performance overhead, it substantially mitigates noise approximation errors and consistently improves the accuracy of downstream tasks.",
+  "hf_url": "https://huggingface.co/papers/2512.00369",
+  "arxiv_url": "https://arxiv.org/abs/2512.00369",
+  "published_at": "2025-11-29T07:35:20.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/Chatonz/POLARIS",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "Inversion-Denoising Paradigm",
+    "reconstruction degradation",
+    "approximate noise error",
+    "error-compensation problem",
+    "error-origin problem",
+    "Projection-Orthogonal Least Squares for Robust and Adaptive Inversion (POLARIS)",
+    "inversion latent quality",
+    "guidance scale",
+    "noise approximation errors",
+    "downstream tasks"
+  ],
+  "authors": [
+    "Wenshuo Chen",
+    "Haosen Li",
+    "Shaofeng Liang",
+    "Lei Wang",
+    "Haozhe Jia",
+    "Kaishen Yuan",
+    "Jieming Wu",
+    "Bowen Tian",
+    "Yutao Yue"
+  ]
+}

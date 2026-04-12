@@ -1,0 +1,32 @@
+{
+  "id": "2506.06266",
+  "title": "Cartridges: Lightweight and general-purpose long context representations\n  via self-study",
+  "abstract": "Large language models are often used to answer queries grounded in large text\ncorpora (e.g. codebases, legal documents, or chat histories) by placing the\nentire corpus in the context window and leveraging in-context learning (ICL).\nAlthough current models support contexts of 100K-1M tokens, this setup is\ncostly to serve because the memory consumption of the KV cache scales with\ninput length. We explore an alternative: training a smaller KV cache offline on\neach corpus. At inference time, we load this trained KV cache, which we call a\nCartridge, and decode a response. Critically, the cost of training a Cartridge\ncan be amortized across all the queries referencing the same corpus. However,\nwe find that the naive approach of training the Cartridge with next-token\nprediction on the corpus is not competitive with ICL. Instead, we propose\nself-study, a training recipe in which we generate synthetic conversations\nabout the corpus and train the Cartridge with a context-distillation objective.\nWe find that Cartridges trained with self-study replicate the functionality of\nICL, while being significantly cheaper to serve. On challenging long-context\nbenchmarks, Cartridges trained with self-study match ICL performance while\nusing 38.6x less memory and enabling 26.4x higher throughput. Self-study also\nextends the model's effective context length (e.g. from 128k to 484k tokens on\nMTOB) and surprisingly, leads to Cartridges that can be composed at inference\ntime without retraining.",
+  "hf_url": "https://huggingface.co/papers/2506.06266",
+  "arxiv_url": "https://arxiv.org/abs/2506.06266",
+  "published_at": "2025-06-06T17:48:23.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/HazyResearch/cartridges",
+  "org": null,
+  "tags": [
+    "KV cache",
+    "Cartridge",
+    "in-context learning (ICL)",
+    "self-study",
+    "context-distillation objective",
+    "MTOB"
+  ],
+  "authors": [
+    "Sabri Eyuboglu",
+    "Ryan Ehrlich",
+    "Simran Arora",
+    "Neel Guha",
+    "Dylan Zinsley",
+    "Emily Liu",
+    "Will Tennien",
+    "Atri Rudra",
+    "James Zou",
+    "Azalia Mirhoseini",
+    "Christopher Re"
+  ]
+}

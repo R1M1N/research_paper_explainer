@@ -1,0 +1,37 @@
+{
+  "id": "2502.19279",
+  "title": "CritiQ: Mining Data Quality Criteria from Human Preferences",
+  "abstract": "Language model heavily depends on high-quality data for optimal performance.\nExisting approaches rely on manually designed heuristics, the perplexity of\nexisting models, training classifiers, or careful prompt engineering, which\nrequire significant expert experience and human annotation effort while\nintroduce biases. We introduce CritiQ, a novel data selection method that\nautomatically mines criteria from human preferences for data quality with only\nsim30 human-annotated pairs and performs efficient data selection. The main\ncomponent, CritiQ Flow, employs a manager agent to evolve quality criteria and\nworker agents to make pairwise judgments. We build a knowledge base that\nextracts quality criteria from previous work to boost CritiQ Flow. Compared to\nperplexity- and classifier- based methods, verbal criteria are more\ninterpretable and possess reusable value. After deriving the criteria, we train\nthe CritiQ Scorer to give quality scores and perform efficient data selection.\nWe demonstrate the effectiveness of our method in the code, math, and logic\ndomains, achieving high accuracy on human-annotated test sets. To validate the\nquality of the selected data, we continually train Llama 3.1 models and observe\nimproved performance on downstream tasks compared to uniform sampling. Ablation\nstudies validate the benefits of the knowledge base and the reflection process.\nWe analyze how criteria evolve and the effectiveness of majority voting.",
+  "hf_url": "https://huggingface.co/papers/2502.19279",
+  "arxiv_url": "https://arxiv.org/abs/2502.19279",
+  "published_at": "2025-02-26T16:33:41.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/KYLN24/CritiQ",
+  "org": null,
+  "tags": [
+    "CritiQ",
+    "CritiQ Flow",
+    "manager agent",
+    "worker agents",
+    "quality criteria",
+    "knowledge base",
+    "CritiQ Scorer",
+    "data selection",
+    "Llama 3.1 models",
+    "downstream tasks",
+    "majority voting"
+  ],
+  "authors": [
+    "Honglin Guo",
+    "Kai Lv",
+    "Qipeng Guo",
+    "Tianyi Liang",
+    "Zhiheng Xi",
+    "Demin Song",
+    "Qiuyinzhe Zhang",
+    "Yu Sun",
+    "Kai Chen",
+    "Xipeng Qiu",
+    "Tao Gui"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2503.20641",
+  "title": "Unlocking Efficient Long-to-Short LLM Reasoning with Model Merging",
+  "abstract": "The transition from System 1 to System 2 reasoning in large language models\n(LLMs) has marked significant advancements in handling complex tasks through\ndeliberate, iterative thinking. However, this progress often comes at the cost\nof efficiency, as models tend to overthink, generating redundant reasoning\nsteps without proportional improvements in output quality. Long-to-Short (L2S)\nreasoning has emerged as a promising solution to this challenge, aiming to\nbalance reasoning depth with practical efficiency. While existing approaches,\nsuch as supervised fine-tuning (SFT), reinforcement learning (RL), and prompt\nengineering, have shown potential, they are either computationally expensive or\nunstable. Model merging, on the other hand, offers a cost-effective and robust\nalternative by integrating the quick-thinking capabilities of System 1 models\nwith the methodical reasoning of System 2 models. In this work, we present a\ncomprehensive empirical study on model merging for L2S reasoning, exploring\ndiverse methodologies, including task-vector-based, SVD-based, and\nactivation-informed merging. Our experiments reveal that model merging can\nreduce average response length by up to 55% while preserving or even improving\nbaseline performance. We also identify a strong correlation between model scale\nand merging efficacy with extensive evaluations on 1.5B/7B/14B/32B models.\nFurthermore, we investigate the merged model's ability to self-critique and\nself-correct, as well as its adaptive response length based on task complexity.\nOur findings highlight model merging as a highly efficient and effective\nparadigm for L2S reasoning, offering a practical solution to the overthinking\nproblem while maintaining the robustness of System 2 reasoning. This work can\nbe found on Github https://github.com/hahahawu/Long-to-Short-via-Model-Merging.",
+  "hf_url": "https://huggingface.co/papers/2503.20641",
+  "arxiv_url": "https://arxiv.org/abs/2503.20641",
+  "published_at": "2025-03-26T15:34:37.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/hahahawu/long-to-short-via-model-merging",
+  "org": null,
+  "tags": [
+    "System 1",
+    "System 2",
+    "L2S reasoning",
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "prompt engineering",
+    "task-vector-based merging",
+    "SVD-based merging",
+    "activation-informed merging",
+    "self-critique",
+    "self-correction"
+  ],
+  "authors": [
+    "Han Wu",
+    "Yuxuan Yao",
+    "Shuqi Liu",
+    "Zehua Liu",
+    "Xiaojin Fu",
+    "Xiongwei Han",
+    "Xing Li",
+    "Hui-Ling Zhen",
+    "Tao Zhong",
+    "Mingxuan Yuan"
+  ]
+}

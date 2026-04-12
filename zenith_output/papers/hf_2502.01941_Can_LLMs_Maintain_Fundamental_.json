@@ -1,0 +1,37 @@
+{
+  "id": "2502.01941",
+  "title": "Can LLMs Maintain Fundamental Abilities under KV Cache Compression?",
+  "abstract": "This paper investigates an under-explored challenge in large language models\n(LLMs): the impact of KV cache compression methods on LLMs' fundamental\ncapabilities. While existing methods achieve impressive compression ratios on\nlong-context benchmarks, their effects on core model capabilities remain\nunderstudied. We present a comprehensive empirical study evaluating prominent\nKV cache compression methods across diverse tasks, spanning world knowledge,\ncommonsense reasoning, arithmetic reasoning, code generation, safety, and\nlong-context understanding and generation.Our analysis reveals that KV cache\ncompression methods exhibit task-specific performance degradation. Arithmetic\nreasoning tasks prove particularly sensitive to aggressive compression, with\ndifferent methods showing performance drops of 17.4%-43.3%. Notably, the\nDeepSeek R1 Distill model exhibits more robust compression tolerance compared\nto instruction-tuned models, showing only 9.67%-25.53% performance\ndegradation. Based on our analysis of attention patterns and cross-task\ncompression performance, we propose ShotKV, a novel compression approach that\ndistinctly handles prefill and decoding phases while maintaining shot-level\nsemantic coherence. Empirical results show that ShotKV achieves 9%-18%\nperformance improvements on long-context generation tasks under aggressive\ncompression ratios.",
+  "hf_url": "https://huggingface.co/papers/2502.01941",
+  "arxiv_url": "https://arxiv.org/abs/2502.01941",
+  "published_at": "2025-02-04T02:23:06.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "KV cache compression",
+    "LLMs",
+    "world knowledge",
+    "commonsense reasoning",
+    "arithmetic reasoning",
+    "code generation",
+    "safety",
+    "long-context understanding",
+    "attention patterns",
+    "prefill",
+    "decoding",
+    "semantic coherence",
+    "ShotKV"
+  ],
+  "authors": [
+    "Xiang Liu",
+    "Zhenheng Tang",
+    "Hong Chen",
+    "Peijie Dong",
+    "Zeyu Li",
+    "Xiuze Zhou",
+    "Bo Li",
+    "Xuming Hu",
+    "Xiaowen Chu"
+  ]
+}

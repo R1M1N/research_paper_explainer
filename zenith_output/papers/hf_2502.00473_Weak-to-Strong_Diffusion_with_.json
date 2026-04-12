@@ -1,0 +1,37 @@
+{
+  "id": "2502.00473",
+  "title": "Weak-to-Strong Diffusion with Reflection",
+  "abstract": "The goal of diffusion generative models is to align the learned distribution\nwith the real data distribution through gradient score matching. However,\ninherent limitations in training data quality, modeling strategies, and\narchitectural design lead to inevitable gap between generated outputs and real\ndata. To reduce this gap, we propose Weak-to-Strong Diffusion (W2SD), a novel\nframework that utilizes the estimated difference between existing weak and\nstrong models (i.e., weak-to-strong difference) to approximate the gap between\nan ideal model and a strong model. By employing a reflective operation that\nalternates between denoising and inversion with weak-to-strong difference, we\ntheoretically understand that W2SD steers latent variables along sampling\ntrajectories toward regions of the real data distribution. W2SD is highly\nflexible and broadly applicable, enabling diverse improvements through the\nstrategic selection of weak-to-strong model pairs (e.g., DreamShaper vs. SD1.5,\ngood experts vs. bad experts in MoE). Extensive experiments demonstrate that\nW2SD significantly improves human preference, aesthetic quality, and prompt\nadherence, achieving SOTA performance across various modalities (e.g., image,\nvideo), architectures (e.g., UNet-based, DiT-based, MoE), and benchmarks. For\nexample, Juggernaut-XL with W2SD can improve with the HPSv2 winning rate up to\n90% over the original results. Moreover, the performance gains achieved by W2SD\nmarkedly outweigh its additional computational overhead, while the cumulative\nimprovements from different weak-to-strong difference further solidify its\npractical utility and deployability.",
+  "hf_url": "https://huggingface.co/papers/2502.00473",
+  "arxiv_url": "https://arxiv.org/abs/2502.00473",
+  "published_at": "2025-02-01T16:00:08.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/xie-lab-ml/Weak-to-Strong-Diffusion-with-Reflection",
+  "org": null,
+  "tags": [
+    "diffusion generative models",
+    "gradient score matching",
+    "weak-to-strong diffusion",
+    "W2SD",
+    "denoising",
+    "inversion",
+    "latent variables",
+    "ideal model",
+    "sampling trajectories",
+    "real data distribution",
+    "human preference",
+    "aesthetic quality",
+    "prompt adherence",
+    "SOTA performance",
+    "Juggernaut-XL",
+    "HPSv2",
+    "UNet-based",
+    "DiT-based",
+    "MoE"
+  ],
+  "authors": [
+    "Lichen Bai",
+    "Masashi Sugiyama",
+    "Zeke Xie"
+  ]
+}

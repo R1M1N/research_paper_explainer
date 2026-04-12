@@ -1,0 +1,36 @@
+{
+  "id": "2505.15612",
+  "title": "Learn to Reason Efficiently with Adaptive Length-based Reward Shaping",
+  "abstract": "Large Reasoning Models (LRMs) have shown remarkable capabilities in solving\ncomplex problems through reinforcement learning (RL), particularly by\ngenerating long reasoning traces. However, these extended outputs often exhibit\nsubstantial redundancy, which limits the efficiency of LRMs. In this paper, we\ninvestigate RL-based approaches to promote reasoning efficiency. Specifically,\nwe first present a unified framework that formulates various efficient\nreasoning methods through the lens of length-based reward shaping. Building on\nthis perspective, we propose a novel Length-bAsed StEp Reward shaping method\n(LASER), which employs a step function as the reward, controlled by a target\nlength. LASER surpasses previous methods, achieving a superior Pareto-optimal\nbalance between performance and efficiency. Next, we further extend LASER based\non two key intuitions: (1) The reasoning behavior of the model evolves during\ntraining, necessitating reward specifications that are also adaptive and\ndynamic; (2) Rather than uniformly encouraging shorter or longer chains of\nthought (CoT), we posit that length-based reward shaping should be\ndifficulty-aware i.e., it should penalize lengthy CoTs more for easy queries.\nThis approach is expected to facilitate a combination of fast and slow\nthinking, leading to a better overall tradeoff. The resulting method is termed\nLASER-D (Dynamic and Difficulty-aware). Experiments on\nDeepSeek-R1-Distill-Qwen-1.5B, DeepSeek-R1-Distill-Qwen-7B, and\nDeepSeek-R1-Distill-Qwen-32B show that our approach significantly enhances both\nreasoning performance and response length efficiency. For instance, LASER-D and\nits variant achieve a +6.1 improvement on AIME2024 while reducing token usage\nby 63%. Further analysis reveals our RL-based compression produces more concise\nreasoning patterns with less redundant \"self-reflections\". Resources are at\nhttps://github.com/hkust-nlp/Laser.",
+  "hf_url": "https://huggingface.co/papers/2505.15612",
+  "arxiv_url": "https://arxiv.org/abs/2505.15612",
+  "published_at": "2025-05-21T15:03:26.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/hkust-nlp/Laser",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "long reasoning traces",
+    "length-based reward shaping",
+    "LASER",
+    "LASER-D",
+    "reasoning behavior",
+    "target length",
+    "step function",
+    "adaptive",
+    "dynamic",
+    "difficulty-aware",
+    "chains of thought",
+    "self-reflections"
+  ],
+  "authors": [
+    "Wei Liu",
+    "Ruochen Zhou",
+    "Yiyun Deng",
+    "Yuzhen Huang",
+    "Junteng Liu",
+    "Yuntian Deng",
+    "Yizhe Zhang",
+    "Junxian He"
+  ]
+}

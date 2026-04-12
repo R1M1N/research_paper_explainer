@@ -1,0 +1,27 @@
+{
+  "id": "2502.20380",
+  "title": "Multi-Turn Code Generation Through Single-Step Rewards",
+  "abstract": "We address the problem of code generation from multi-turn execution feedback.\nExisting methods either generate code without feedback or use complex,\nhierarchical reinforcement learning to optimize multi-turn rewards. We propose\na simple yet scalable approach, muCode, that solves multi-turn code\ngeneration using only single-step rewards. Our key insight is that code\ngeneration is a one-step recoverable MDP, where the correct code can be\nrecovered from any intermediate code state in a single turn. muCode\niteratively trains both a generator to provide code solutions conditioned on\nmulti-turn execution feedback and a verifier to score the newly generated code.\nExperimental evaluations show that our approach achieves significant\nimprovements over the state-of-the-art baselines. We provide analysis of the\ndesign choices of the reward models and policy, and show the efficacy of\nmuCode at utilizing the execution feedback. Our code is available at\nhttps://github.com/portal-cornell/muCode.",
+  "hf_url": "https://huggingface.co/papers/2502.20380",
+  "arxiv_url": "https://arxiv.org/abs/2502.20380",
+  "published_at": "2025-02-27T18:55:05.000Z",
+  "upvotes": 32,
+  "github_url": "https://github.com/portal-cornell/muCode",
+  "org": null,
+  "tags": [
+    "MDP",
+    "$\\mu$Code",
+    "generator",
+    "verifier",
+    "reward models",
+    "policy"
+  ],
+  "authors": [
+    "Arnav Kumar Jain",
+    "Gonzalo Gonzalez-Pumariega",
+    "Wayne Chen",
+    "Alexander M Rush",
+    "Wenting Zhao",
+    "Sanjiban Choudhury"
+  ]
+}

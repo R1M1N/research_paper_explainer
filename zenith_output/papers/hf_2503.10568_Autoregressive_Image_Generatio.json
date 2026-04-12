@@ -1,0 +1,30 @@
+{
+  "id": "2503.10568",
+  "title": "Autoregressive Image Generation with Randomized Parallel Decoding",
+  "abstract": "We introduce ARPG, a novel visual autoregressive model that enables\nrandomized parallel generation, addressing the inherent limitations of\nconventional raster-order approaches, which hinder inference efficiency and\nzero-shot generalization due to their sequential, predefined token generation\norder. Our key insight is that effective random-order modeling necessitates\nexplicit guidance for determining the position of the next predicted token. To\nthis end, we propose a novel guided decoding framework that decouples\npositional guidance from content representation, encoding them separately as\nqueries and key-value pairs. By directly incorporating this guidance into the\ncausal attention mechanism, our approach enables fully random-order training\nand generation, eliminating the need for bidirectional attention. Consequently,\nARPG readily generalizes to zero-shot tasks such as image inpainting,\noutpainting, and resolution expansion. Furthermore, it supports parallel\ninference by concurrently processing multiple queries using a shared KV cache.\nOn the ImageNet-1K 256 benchmark, our approach attains an FID of 1.94 with only\n64 sampling steps, achieving over a 20-fold increase in throughput while\nreducing memory consumption by over 75% compared to representative recent\nautoregressive models at a similar scale.",
+  "hf_url": "https://huggingface.co/papers/2503.10568",
+  "arxiv_url": "https://arxiv.org/abs/2503.10568",
+  "published_at": "2025-03-13T17:19:51.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/hp-l33/ARPG",
+  "org": null,
+  "tags": [
+    "visual autoregressive model",
+    "randomized parallel generation",
+    "raster-order approaches",
+    "zero-shot generalization",
+    "guided decoding framework",
+    "causal attention mechanism",
+    "ImageNet-1K 256 benchmark",
+    "FID",
+    "sampling steps",
+    "throughput",
+    "memory consumption"
+  ],
+  "authors": [
+    "Haopeng Li",
+    "Jinyue Yang",
+    "Guoqi Li",
+    "Huan Wang"
+  ]
+}

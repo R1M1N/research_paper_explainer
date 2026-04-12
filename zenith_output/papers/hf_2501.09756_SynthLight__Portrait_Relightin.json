@@ -1,0 +1,29 @@
+{
+  "id": "2501.09756",
+  "title": "SynthLight: Portrait Relighting with Diffusion Model by Learning to\n  Re-render Synthetic Faces",
+  "abstract": "We introduce SynthLight, a diffusion model for portrait relighting. Our\napproach frames image relighting as a re-rendering problem, where pixels are\ntransformed in response to changes in environmental lighting conditions. Using\na physically-based rendering engine, we synthesize a dataset to simulate this\nlighting-conditioned transformation with 3D head assets under varying lighting.\nWe propose two training and inference strategies to bridge the gap between the\nsynthetic and real image domains: (1) multi-task training that takes advantage\nof real human portraits without lighting labels; (2) an inference time\ndiffusion sampling procedure based on classifier-free guidance that leverages\nthe input portrait to better preserve details. Our method generalizes to\ndiverse real photographs and produces realistic illumination effects, including\nspecular highlights and cast shadows, while preserving the subject's identity.\nOur quantitative experiments on Light Stage data demonstrate results comparable\nto state-of-the-art relighting methods. Our qualitative results on in-the-wild\nimages showcase rich and unprecedented illumination effects. Project Page:\nhttps://vrroom.github.io/synthlight/",
+  "hf_url": "https://huggingface.co/papers/2501.09756",
+  "arxiv_url": "https://arxiv.org/abs/2501.09756",
+  "published_at": "2025-01-16T18:59:48.000Z",
+  "upvotes": 20,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion model",
+    "image relighting",
+    "re-rendering problem",
+    "physically-based rendering engine",
+    "3D head assets",
+    "multi-task training",
+    "classifier-free guidance",
+    "Light Stage data"
+  ],
+  "authors": [
+    "Sumit Chaturvedi",
+    "Mengwei Ren",
+    "Yannick Hold-Geoffroy",
+    "Jingyuan Liu",
+    "Julie Dorsey",
+    "Zhixin Shu"
+  ]
+}

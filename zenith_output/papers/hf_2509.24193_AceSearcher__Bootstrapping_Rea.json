@@ -1,0 +1,33 @@
+{
+  "id": "2509.24193",
+  "title": "AceSearcher: Bootstrapping Reasoning and Search for LLMs via Reinforced\n  Self-Play",
+  "abstract": "Search-augmented LLMs often struggle with complex reasoning tasks due to\nineffective multi-hop retrieval and limited reasoning ability. We propose\nAceSearcher, a cooperative self-play framework that trains a single large\nlanguage model (LLM) to alternate between two roles: a decomposer that breaks\ndown complex queries and a solver that integrates retrieved contexts for answer\ngeneration. AceSearcher couples supervised fine-tuning on a diverse mixture of\nsearch, reasoning, and decomposition tasks with reinforcement fine-tuning\noptimized for final answer accuracy, eliminating the need for intermediate\nannotations. Extensive experiments on three reasoning-intensive tasks across 10\ndatasets show that AceSearcher outperforms state-of-the-art baselines,\nachieving an average exact match improvement of 7.6%. Remarkably, on\ndocument-level finance reasoning tasks, AceSearcher-32B matches the performance\nof the DeepSeek-V3 model using less than 5% of its parameters. Even at smaller\nscales (1.5B and 8B), AceSearcher often surpasses existing search-augmented\nLLMs with up to 9x more parameters, highlighting its exceptional efficiency and\neffectiveness in tackling complex reasoning tasks. Our code will be published\nat https://github.com/ritaranx/AceSearcher and\nhttps://huggingface.co/AceSearcher.",
+  "hf_url": "https://huggingface.co/papers/2509.24193",
+  "arxiv_url": "https://arxiv.org/abs/2509.24193",
+  "published_at": "2025-09-29T02:14:30.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/ritaranx/AceSearcher",
+  "org": null,
+  "tags": [
+    "large language model",
+    "decomposer",
+    "solver",
+    "supervised fine-tuning",
+    "reinforcement fine-tuning",
+    "exact match improvement",
+    "document-level finance reasoning",
+    "parameter efficiency"
+  ],
+  "authors": [
+    "Ran Xu",
+    "Yuchen Zhuang",
+    "Zihan Dong",
+    "Jonathan Wang",
+    "Yue Yu",
+    "Joyce C. Ho",
+    "Linjun Zhang",
+    "Haoyu Wang",
+    "Wenqi Shi",
+    "Carl Yang"
+  ]
+}

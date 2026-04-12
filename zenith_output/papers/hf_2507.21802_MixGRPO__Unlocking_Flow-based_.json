@@ -1,0 +1,31 @@
+{
+  "id": "2507.21802",
+  "title": "MixGRPO: Unlocking Flow-based GRPO Efficiency with Mixed ODE-SDE",
+  "abstract": "Although GRPO substantially enhances flow matching models in human preference\nalignment of image generation, methods such as FlowGRPO still exhibit\ninefficiency due to the necessity of sampling and optimizing over all denoising\nsteps specified by the Markov Decision Process (MDP). In this paper, we propose\nMixGRPO, a novel framework that leverages the flexibility of mixed\nsampling strategies through the integration of stochastic differential\nequations (SDE) and ordinary differential equations (ODE). This streamlines the\noptimization process within the MDP to improve efficiency and boost\nperformance. Specifically, MixGRPO introduces a sliding window mechanism, using\nSDE sampling and GRPO-guided optimization only within the window, while\napplying ODE sampling outside. This design confines sampling randomness to the\ntime-steps within the window, thereby reducing the optimization overhead, and\nallowing for more focused gradient updates to accelerate convergence.\nAdditionally, as time-steps beyond the sliding window are not involved in\noptimization, higher-order solvers are supported for sampling. So we present a\nfaster variant, termed MixGRPO-Flash, which further improves\ntraining efficiency while achieving comparable performance. MixGRPO exhibits\nsubstantial gains across multiple dimensions of human preference alignment,\noutperforming DanceGRPO in both effectiveness and efficiency, with nearly 50%\nlower training time. Notably, MixGRPO-Flash further reduces training time by\n71%. Codes and models are available at\nhttps://github.com/Tencent-Hunyuan/MixGRPO{MixGRPO}.",
+  "hf_url": "https://huggingface.co/papers/2507.21802",
+  "arxiv_url": "https://arxiv.org/abs/2507.21802",
+  "published_at": "2025-07-29T13:40:09.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/Tencent-Hunyuan/MixGRPO",
+  "org": null,
+  "tags": [
+    "flow matching models",
+    "human preference alignment",
+    "image generation",
+    "Markov Decision Process",
+    "stochastic differential equations",
+    "ordinary differential equations",
+    "sliding window mechanism",
+    "gradient updates",
+    "MixGRPO-Flash"
+  ],
+  "authors": [
+    "Junzhe Li",
+    "Yutao Cui",
+    "Tao Huang",
+    "Yinping Ma",
+    "Chun Fan",
+    "Miles Yang",
+    "Zhao Zhong"
+  ]
+}

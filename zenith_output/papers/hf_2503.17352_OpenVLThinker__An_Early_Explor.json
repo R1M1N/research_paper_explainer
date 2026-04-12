@@ -1,0 +1,33 @@
+{
+  "id": "2503.17352",
+  "title": "OpenVLThinker: An Early Exploration to Complex Vision-Language Reasoning\n  via Iterative Self-Improvement",
+  "abstract": "Recent advancements demonstrated by DeepSeek-R1 have shown that complex\nreasoning abilities in large language models (LLMs), including sophisticated\nbehaviors such as self-verification and self-correction, can be achieved by RL\nwith verifiable rewards and significantly improves model performance on\nchallenging tasks such as AIME. Motivated by these findings, our study\ninvestigates whether similar reasoning capabilities can be successfully\nintegrated into large vision-language models (LVLMs) and assesses their impact\non challenging multimodal reasoning tasks. We consider an approach that\niteratively leverages supervised fine-tuning (SFT) on lightweight training data\nand Reinforcement Learning (RL) to further improve model generalization.\nInitially, reasoning capabilities were distilled from pure-text R1 models by\ngenerating reasoning steps using high-quality captions of the images sourced\nfrom diverse visual datasets. Subsequently, iterative RL training further\nenhance reasoning skills, with each iteration's RL-improved model generating\nrefined SFT datasets for the next round. This iterative process yielded\nOpenVLThinker, a LVLM exhibiting consistently improved reasoning performance on\nchallenging benchmarks such as MathVista, MathVerse, and MathVision,\ndemonstrating the potential of our strategy for robust vision-language\nreasoning. The code, model and data are held at\nhttps://github.com/yihedeng9/OpenVLThinker.",
+  "hf_url": "https://huggingface.co/papers/2503.17352",
+  "arxiv_url": "https://arxiv.org/abs/2503.17352",
+  "published_at": "2025-03-21T17:52:43.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/yihedeng9/OpenVLThinker",
+  "org": null,
+  "tags": [
+    "DeepSeek-R1",
+    "reinforcement learning",
+    "verifiable rewards",
+    "large language models",
+    "large vision-language models",
+    "supervised fine-tuning",
+    "reasoning steps",
+    "high-quality captions",
+    "visual datasets",
+    "MathVista",
+    "MathVerse",
+    "MathVision"
+  ],
+  "authors": [
+    "Yihe Deng",
+    "Hritik Bansal",
+    "Fan Yin",
+    "Nanyun Peng",
+    "Wei Wang",
+    "Kai-Wei Chang"
+  ]
+}

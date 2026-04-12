@@ -1,0 +1,30 @@
+{
+  "id": "2505.12737",
+  "title": "Option-aware Temporally Abstracted Value for Offline Goal-Conditioned\n  Reinforcement Learning",
+  "abstract": "Offline goal-conditioned reinforcement learning (GCRL) offers a practical\nlearning paradigm where goal-reaching policies are trained from abundant\nunlabeled (reward-free) datasets without additional environment interaction.\nHowever, offline GCRL still struggles with long-horizon tasks, even with recent\nadvances that employ hierarchical policy structures, such as HIQL. By\nidentifying the root cause of this challenge, we observe the following\ninsights: First, performance bottlenecks mainly stem from the high-level\npolicy's inability to generate appropriate subgoals. Second, when learning the\nhigh-level policy in the long-horizon regime, the sign of the advantage signal\nfrequently becomes incorrect. Thus, we argue that improving the value function\nto produce a clear advantage signal for learning the high-level policy is\nessential. In this paper, we propose a simple yet effective solution:\nOption-aware Temporally Abstracted value learning, dubbed OTA, which\nincorporates temporal abstraction into the temporal-difference learning\nprocess. By modifying the value update to be option-aware, the proposed\nlearning scheme contracts the effective horizon length, enabling better\nadvantage estimates even in long-horizon regimes. We experimentally show that\nthe high-level policy extracted using the OTA value function achieves strong\nperformance on complex tasks from OGBench, a recently proposed offline GCRL\nbenchmark, including maze navigation and visual robotic manipulation\nenvironments.",
+  "hf_url": "https://huggingface.co/papers/2505.12737",
+  "arxiv_url": "https://arxiv.org/abs/2505.12737",
+  "published_at": "2025-05-19T05:51:11.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "goal-conditioned reinforcement learning",
+    "offline GCRL",
+    "high-level policy",
+    "subgoals",
+    "advantage signal",
+    "value function",
+    "temporal abstraction",
+    "temporal-difference learning",
+    "OGBench",
+    "maze navigation",
+    "visual robotic manipulation"
+  ],
+  "authors": [
+    "Hongjoon Ahn",
+    "Heewoong Choi",
+    "Jisu Han",
+    "Taesup Moon"
+  ]
+}

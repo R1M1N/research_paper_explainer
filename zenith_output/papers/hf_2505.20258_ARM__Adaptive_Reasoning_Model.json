@@ -1,0 +1,37 @@
+{
+  "id": "2505.20258",
+  "title": "ARM: Adaptive Reasoning Model",
+  "abstract": "While large reasoning models demonstrate strong performance on complex tasks,\nthey lack the ability to adjust reasoning token usage based on task difficulty.\nThis often leads to the \"overthinking\" problem -- excessive and unnecessary\nreasoning -- which, although potentially mitigated by human intervention to\ncontrol the token budget, still fundamentally contradicts the goal of achieving\nfully autonomous AI. In this work, we propose Adaptive Reasoning Model (ARM), a\nreasoning model capable of adaptively selecting appropriate reasoning formats\nbased on the task at hand. These formats include three efficient ones -- Direct\nAnswer, Short CoT, and Code -- as well as a more elaborate format, Long CoT. To\ntrain ARM, we introduce Ada-GRPO, an adaptation of Group Relative Policy\nOptimization (GRPO), which addresses the format collapse issue in traditional\nGRPO. Ada-GRPO enables ARM to achieve high token efficiency, reducing tokens by\nan average of 30%, and up to 70%, while maintaining performance comparable to\nthe model that relies solely on Long CoT. Furthermore, not only does it improve\ninference efficiency through reduced token generation, but it also brings a 2x\nspeedup in training. In addition to the default Adaptive Mode, ARM supports two\nadditional reasoning modes: 1) Instruction-Guided Mode, which allows users to\nexplicitly specify the reasoning format via special tokens -- ideal when the\nappropriate format is known for a batch of tasks. 2) Consensus-Guided Mode,\nwhich aggregates the outputs of the three efficient formats and resorts to Long\nCoT in case of disagreement, prioritizing performance with higher token usage.",
+  "hf_url": "https://huggingface.co/papers/2505.20258",
+  "arxiv_url": "https://arxiv.org/abs/2505.20258",
+  "published_at": "2025-05-26T17:38:50.000Z",
+  "upvotes": 45,
+  "github_url": "https://github.com/TEAM-ARM/arm",
+  "org": null,
+  "tags": [
+    "Adaptive Reasoning Model",
+    "ARM",
+    "Ada-GRPO",
+    "Group Relative Policy Optimization",
+    "GRPO",
+    "format collapse",
+    "token efficiency",
+    "inference efficiency",
+    "Direct Answer",
+    "Short CoT",
+    "Code",
+    "Long CoT",
+    "Adaptive Mode",
+    "Instruction-Guided Mode",
+    "Consensus-Guided Mode"
+  ],
+  "authors": [
+    "Siye Wu",
+    "Jian Xie",
+    "Yikai Zhang",
+    "Aili Chen",
+    "Kai Zhang",
+    "Yu Su",
+    "Yanghua Xiao"
+  ]
+}

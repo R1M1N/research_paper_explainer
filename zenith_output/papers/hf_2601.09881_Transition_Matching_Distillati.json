@@ -1,0 +1,31 @@
+{
+  "id": "2601.09881",
+  "title": "Transition Matching Distillation for Fast Video Generation",
+  "abstract": "Large video diffusion and flow models have achieved remarkable success in high-quality video generation, but their use in real-time interactive applications remains limited due to their inefficient multi-step sampling process. In this work, we present Transition Matching Distillation (TMD), a novel framework for distilling video diffusion models into efficient few-step generators. The central idea of TMD is to match the multi-step denoising trajectory of a diffusion model with a few-step probability transition process, where each transition is modeled as a lightweight conditional flow. To enable efficient distillation, we decompose the original diffusion backbone into two components: (1) a main backbone, comprising the majority of early layers, that extracts semantic representations at each outer transition step; and (2) a flow head, consisting of the last few layers, that leverages these representations to perform multiple inner flow updates. Given a pretrained video diffusion model, we first introduce a flow head to the model, and adapt it into a conditional flow map. We then apply distribution matching distillation to the student model with flow head rollout in each transition step. Extensive experiments on distilling Wan2.1 1.3B and 14B text-to-video models demonstrate that TMD provides a flexible and strong trade-off between generation speed and visual quality. In particular, TMD outperforms existing distilled models under comparable inference costs in terms of visual fidelity and prompt adherence. Project page: https://research.nvidia.com/labs/genair/tmd",
+  "hf_url": "https://huggingface.co/papers/2601.09881",
+  "arxiv_url": "https://arxiv.org/abs/2601.09881",
+  "published_at": "2026-01-14T21:30:03.000Z",
+  "upvotes": 33,
+  "github_url": null,
+  "org": "nvidia",
+  "tags": [
+    "video diffusion models",
+    "distillation",
+    "denoising trajectory",
+    "conditional flow",
+    "flow head",
+    "diffusion backbone",
+    "transition matching",
+    "video generation",
+    "semantic representations",
+    "distribution matching distillation"
+  ],
+  "authors": [
+    "Weili Nie",
+    "Julius Berner",
+    "Nanye Ma",
+    "Chao Liu",
+    "Saining Xie",
+    "Arash Vahdat"
+  ]
+}

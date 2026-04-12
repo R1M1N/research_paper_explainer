@@ -1,0 +1,28 @@
+{
+  "id": "2507.23785",
+  "title": "Gaussian Variation Field Diffusion for High-fidelity Video-to-4D\n  Synthesis",
+  "abstract": "In this paper, we present a novel framework for video-to-4D generation that\ncreates high-quality dynamic 3D content from single video inputs. Direct 4D\ndiffusion modeling is extremely challenging due to costly data construction and\nthe high-dimensional nature of jointly representing 3D shape, appearance, and\nmotion. We address these challenges by introducing a Direct 4DMesh-to-GS\nVariation Field VAE that directly encodes canonical Gaussian Splats (GS) and\ntheir temporal variations from 3D animation data without per-instance fitting,\nand compresses high-dimensional animations into a compact latent space.\nBuilding upon this efficient representation, we train a Gaussian Variation\nField diffusion model with temporal-aware Diffusion Transformer conditioned on\ninput videos and canonical GS. Trained on carefully-curated animatable 3D\nobjects from the Objaverse dataset, our model demonstrates superior generation\nquality compared to existing methods. It also exhibits remarkable\ngeneralization to in-the-wild video inputs despite being trained exclusively on\nsynthetic data, paving the way for generating high-quality animated 3D content.\nProject page: https://gvfdiffusion.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2507.23785",
+  "arxiv_url": "https://arxiv.org/abs/2507.23785",
+  "published_at": "2025-07-31T17:59:51.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/ForeverFancy/gvfdiffusion",
+  "org": null,
+  "tags": [
+    "Direct 4D diffusion modeling",
+    "Gaussian Splats (GS)",
+    "Direct 4DMesh-to-GS Variation Field VAE",
+    "Gaussian Variation Field diffusion model",
+    "Diffusion Transformer",
+    "Objaverse dataset"
+  ],
+  "authors": [
+    "Bowen Zhang",
+    "Sicheng Xu",
+    "Chuxin Wang",
+    "Jiaolong Yang",
+    "Feng Zhao",
+    "Dong Chen",
+    "Baining Guo"
+  ]
+}

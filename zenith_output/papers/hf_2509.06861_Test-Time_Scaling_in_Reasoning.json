@@ -1,0 +1,26 @@
+{
+  "id": "2509.06861",
+  "title": "Test-Time Scaling in Reasoning Models Is Not Effective for\n  Knowledge-Intensive Tasks Yet",
+  "abstract": "Test-time scaling increases inference-time computation by allowing models to\ngenerate long reasoning chains, and has shown strong performance across many\ndomains. However, in this work, we show that this approach is not yet effective\nfor knowledge-intensive tasks, where high factual accuracy and low\nhallucination rates are essential. We conduct a comprehensive evaluation of\ntest-time scaling using 12 reasoning models on two knowledge-intensive\nbenchmarks. Our results reveal that increasing test-time computation does not\nconsistently improve accuracy and, in many cases, it even leads to more\nhallucinations. We then analyze how extended reasoning affects hallucination\nbehavior. We find that reduced hallucinations often result from the model\nchoosing to abstain after thinking more, rather than from improved factual\nrecall. Conversely, for some models, longer reasoning encourages attempts on\npreviously unanswered questions, many of which result in hallucinations. Case\nstudies show that extended reasoning can induce confirmation bias, leading to\noverconfident hallucinations. Despite these limitations, we observe that\ncompared to non-thinking, enabling thinking remains beneficial. Code and data\nare available at https://github.com/XuZhao0/tts-knowledge",
+  "hf_url": "https://huggingface.co/papers/2509.06861",
+  "arxiv_url": "https://arxiv.org/abs/2509.06861",
+  "published_at": "2025-09-08T16:28:25.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/XuZhao0/tts-knowledge",
+  "org": null,
+  "tags": [
+    "test-time scaling",
+    "inference-time computation",
+    "reasoning chains",
+    "knowledge-intensive tasks",
+    "factual accuracy",
+    "hallucination rates",
+    "reasoning models",
+    "confirmation bias"
+  ],
+  "authors": [
+    "James Xu Zhao",
+    "Bryan Hooi",
+    "See-Kiong Ng"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2507.14111",
+  "title": "CUDA-L1: Improving CUDA Optimization via Contrastive Reinforcement\n  Learning",
+  "abstract": "The exponential growth in demand for GPU computing resources, driven by the\nrapid advancement of Large Language Models, has created an urgent need for\nautomated CUDA optimization strategies. While recent advances in LLMs show\npromise for code generation, current SOTA models (e.g. R1, o1) achieve low\nsuccess rates in improving CUDA speed. In this paper, we introduce CUDA-L1, an\nautomated reinforcement learning framework for CUDA optimization.\n  CUDA-L1 achieves performance improvements on the CUDA optimization task:\ntrained on NVIDIA A100, it delivers an average speedup of x17.7 across all 250\nCUDA kernels of KernelBench, with peak speedups reaching x449. Furthermore, the\nmodel also demonstrates excellent portability across GPU architectures,\nachieving average speedups of x17.8 on H100, x19.0 on RTX 3090, x16.5 on L40,\nx14.7 on H800, and x13.9 on H20 despite being optimized specifically for A100.\nBeyond these benchmark results, CUDA-L1 demonstrates several remarkable\nproperties: 1) Discovers a variety of CUDA optimization techniques and learns\nto combine them strategically to achieve optimal performance; 2) Uncovers\nfundamental principles of CUDA optimization; 3) Identifies non-obvious\nperformance bottlenecks and rejects seemingly beneficial optimizations that\nharm performance.\n  The capabilities of CUDA-L1 demonstrate that reinforcement learning can\ntransform an initially poor-performing LLM into an effective CUDA optimizer\nthrough speedup-based reward signals alone, without human expertise or domain\nknowledge. More importantly, the trained RL model extend the acquired reasoning\nabilities to new kernels. This paradigm opens possibilities for automated\noptimization of CUDA operations, and holds promise to substantially promote GPU\nefficiency and alleviate the rising pressure on GPU computing resources.",
+  "hf_url": "https://huggingface.co/papers/2507.14111",
+  "arxiv_url": "https://arxiv.org/abs/2507.14111",
+  "published_at": "2025-07-18T17:43:56.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/deepreinforce-ai/CUDA-L1",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "CUDA optimization",
+    "CUDA-L1",
+    "KernelBench",
+    "GPU architectures",
+    "NVIDIA A100",
+    "H100",
+    "RTX 3090",
+    "L40",
+    "H800",
+    "H20",
+    "speedup",
+    "performance bottlenecks"
+  ],
+  "authors": [
+    "Xiaoya Li",
+    "Xiaofei Sun",
+    "Albert Wang",
+    "Jiwei Li",
+    "Chris Shum"
+  ]
+}

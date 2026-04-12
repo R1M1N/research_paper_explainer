@@ -1,0 +1,32 @@
+{
+  "id": "2510.16276",
+  "title": "What Limits Agentic Systems Efficiency?",
+  "abstract": "Large Language Models (LLMs), such as OpenAI-o1 and DeepSeek-R1, have\ndemonstrated strong reasoning capabilities. To further enhance LLM\ncapabilities, recent agentic systems, such as Deep Research, incorporate web\ninteractions into LLM reasoning to mitigate uncertainties and reduce potential\nerrors. However, existing research predominantly focuses on reasoning\nperformance, often neglecting the efficiency of agentic systems. In this work,\nwe present a comprehensive empirical study that identifies efficiency\nbottlenecks in web-interactive agentic systems. We decompose end-to-end latency\ninto two primary components: LLM API latency and web environment latency. We\nconduct a comprehensive empirical study across 15 models and 5 providers to\ndemonstrate high variability in API-based agentic systems. We observe that web\nenvironment latency can contribute as much as 53.7% to the overall latency in a\nweb-based agentic system. To improve latency, we propose SpecCache, a caching\nframework augmented with speculative execution that can reduce web environment\noverhead. Extensive evaluations on two standard benchmarks show that our\napproach improves the cache hit rate by up to 58x compared to a random caching\nstrategy, while reducing web environment overhead by up to 3.2x, without\ndegrading agentic system performance.",
+  "hf_url": "https://huggingface.co/papers/2510.16276",
+  "arxiv_url": "https://arxiv.org/abs/2510.16276",
+  "published_at": "2025-10-18T00:21:45.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "Wisconsin",
+  "tags": [
+    "Large Language Models",
+    "LLM",
+    "agentic systems",
+    "web interactions",
+    "end-to-end latency",
+    "LLM API latency",
+    "web environment latency",
+    "SpecCache",
+    "caching framework",
+    "speculative execution",
+    "cache hit rate",
+    "web environment overhead"
+  ],
+  "authors": [
+    "Song Bian",
+    "Minghao Yan",
+    "Anand Jayarajan",
+    "Gennady Pekhimenko",
+    "Shivaram Venkataraman"
+  ]
+}

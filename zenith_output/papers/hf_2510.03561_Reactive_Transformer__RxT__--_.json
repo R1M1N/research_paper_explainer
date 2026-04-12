@@ -1,0 +1,28 @@
+{
+  "id": "2510.03561",
+  "title": "Reactive Transformer (RxT) -- Stateful Real-Time Processing for\n  Event-Driven Reactive Language Models",
+  "abstract": "The Transformer architecture has become the de facto standard for Large\nLanguage Models (LLMs), demonstrating remarkable capabilities in language\nunderstanding and generation. However, its application in conversational AI is\nfundamentally constrained by its stateless nature and the quadratic\ncomputational complexity (O(L^2)) with respect to sequence length L.\nCurrent models emulate memory by reprocessing an ever-expanding conversation\nhistory with each turn, leading to prohibitive costs and latency in long\ndialogues. This paper introduces the Reactive Transformer (RxT), a novel\narchitecture designed to overcome these limitations by shifting from a\ndata-driven to an event-driven paradigm. RxT processes each conversational turn\nas a discrete event in real-time, maintaining context in an integrated,\nfixed-size Short-Term Memory (STM) system. The architecture features a distinct\noperational cycle where a generator-decoder produces a response based on the\ncurrent query and the previous memory state, after which a memory-encoder and a\ndedicated Memory Attention network asynchronously update the STM with a\nrepresentation of the complete interaction. This design fundamentally alters\nthe scaling dynamics, reducing the total user-facing cost of a conversation\nfrom quadratic (O(N^2 cdot T)) to linear (O(N cdot T)) with respect to\nthe number of interactions N. By decoupling response generation from memory\nupdates, RxT achieves low latency, enabling truly real-time, stateful, and\neconomically viable long-form conversations. We validated our architecture with\na series of proof-of-concept experiments on synthetic data, demonstrating\nsuperior performance and constant-time inference latency compared to a baseline\nstateless model of comparable size.",
+  "hf_url": "https://huggingface.co/papers/2510.03561",
+  "arxiv_url": "https://arxiv.org/abs/2510.03561",
+  "published_at": "2025-10-03T23:18:07.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/RxAI-dev/rxlm",
+  "org": "ReactiveAI",
+  "tags": [
+    "Transformer architecture",
+    "Large Language Models (LLMs)",
+    "stateless nature",
+    "quadratic computational complexity",
+    "Reactive Transformer (RxT)",
+    "event-driven paradigm",
+    "Short-Term Memory (STM)",
+    "generator-decoder",
+    "memory-encoder",
+    "Memory Attention network",
+    "linear scaling",
+    "constant-time inference latency"
+  ],
+  "authors": [
+    "Adam Filipek"
+  ]
+}

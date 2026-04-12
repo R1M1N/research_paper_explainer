@@ -1,0 +1,28 @@
+{
+  "id": "2509.01363",
+  "title": "Reasoning Vectors: Transferring Chain-of-Thought Capabilities via Task\n  Arithmetic",
+  "abstract": "Large language models often require costly optimization, such as\nreinforcement learning, to master complex reasoning tasks. This work\ndemonstrates that reasoning ability, once learned, can be extracted and\ntransferred between models as a compact task vector. We source two publicly\navailable, identically initialized Qwen2.5 models, one fine-tuned with\nsupervised fine-tuning (SFT) and the other with group relative policy\noptimization (GRPO) on the same dataset. From these, we extract a reasoning\nvector: v_{reason} = theta_{GRPO} - theta_{SFT}. We\nhypothesize that this vector captures the reasoning capability instilled by\nreinforcement learning while factoring out shared knowledge from the SFT\nprocess. When added to compatible instruction-tuned models through simple\narithmetic, this vector consistently improves performance across diverse\nreasoning benchmarks: GSM8K (+4.9%), HumanEval (+4.3%), SciQ (+1.7%), and\nBigBenchHard (+12.3% for the 1.5B model). The performance improvements persist\nunder adversarial conditions. Conversely, subtracting the vector causes\nsignificant performance degradation (-11.8% on GSM8K), demonstrating the\nvector's strong contribution to the model's reasoning abilities. This work\nshows how reasoning capabilities, typically developed through expensive\ntraining, can be extracted from existing open-source models and reused through\nsimple tensor arithmetic, offering a practical way to enhance models by\nrecycling prior computational investments.",
+  "hf_url": "https://huggingface.co/papers/2509.01363",
+  "arxiv_url": "https://arxiv.org/abs/2509.01363",
+  "published_at": "2025-09-01T11:04:51.000Z",
+  "upvotes": 59,
+  "github_url": null,
+  "org": "IVUL-KAUST",
+  "tags": [
+    "reinforcement learning",
+    "supervised fine-tuning",
+    "group relative policy optimization",
+    "reasoning vector",
+    "instruction-tuned models",
+    "GSM8K",
+    "HumanEval",
+    "SciQ",
+    "BigBenchHard",
+    "adversarial conditions"
+  ],
+  "authors": [
+    "Mohammad Zbeeb",
+    "Hasan Abed Al Kader Hammoud",
+    "Bernard Ghanem"
+  ]
+}

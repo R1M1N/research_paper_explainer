@@ -1,0 +1,26 @@
+{
+  "id": "2509.10844",
+  "title": "GAPrune: Gradient-Alignment Pruning for Domain-Aware Embeddings",
+  "abstract": "Domain-specific embedding models have shown promise for applications that\nrequire specialized semantic understanding, such as coding agents and financial\nretrieval systems, often achieving higher performance gains than general\nmodels. However, state-of-the-art embedding models are typically based on LLMs,\nwhich contain billions of parameters, making deployment challenging in\nresource-constrained environments. Model compression through pruning offers a\npromising solution, but existing pruning methods treat all parameters\nuniformly, failing to distinguish between general semantic representations and\ndomain-specific patterns, leading to suboptimal pruning decisions. Thus, we\npropose GAPrune, a pruning framework that addresses this challenge by\nconsidering both domain importance and preserving general linguistic\nfoundation. Our method uses Fisher Information to measure importance and\ngeneral-domain gradient alignment to assess parameter behavior, then combines\nthese signals using our Domain Alignment Importance (DAI) scoring. Lower DAI\nscores indicate that the parameter is either less important for the domain task\nor creates conflicts between domain and general objectives. Experiments on two\ndomain benchmarks, FinMTEB and ChemTEB, show that GAPrune maintains performance\nwithin 2.5% of dense models in one-shot pruning at 50% sparsity, while\noutperforming all baselines. With retraining in 100 steps, GAPrune achieves\n+4.51% improvement on FinMTEB and +1.73% on ChemTEB, demonstrating that our\npruning strategy not only preserves but enhances domain-specific capabilities.\nOur findings demonstrate that principled pruning strategies can achieve model\ncompression and enhanced domain specialization, providing the research\ncommunity with a new approach for development.",
+  "hf_url": "https://huggingface.co/papers/2509.10844",
+  "arxiv_url": "https://arxiv.org/abs/2509.10844",
+  "published_at": "2025-09-13T15:03:37.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/yixuantt/GAPrune",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "pruning",
+    "Fisher Information",
+    "gradient alignment",
+    "Domain Alignment Importance (DAI)",
+    "FinMTEB",
+    "ChemTEB",
+    "one-shot pruning",
+    "retraining"
+  ],
+  "authors": [
+    "Yixuan Tang",
+    "Yi Yang"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2511.03001",
+  "title": "LEGO-Eval: Towards Fine-Grained Evaluation on Synthesizing 3D Embodied\n  Environments with Tool Augmentation",
+  "abstract": "Despite recent progress in using Large Language Models (LLMs) for\nautomatically generating 3D scenes, generated scenes often lack realistic\nspatial layouts and object attributes found in real-world environments. As this\nproblem stems from insufficiently detailed, coarse-grained instructions,\nadvancing 3D scene synthesis guided by more detailed, fine-grained instructions\nthat reflect real-world environments becomes crucial. Without such realistic\nscenes, training embodied agents in unrealistic environments can lead them to\nlearn priors that diverge significantly from real-world physics and semantics,\ndegrading their performance when deployed. Thus, verifying the alignment\nbetween the fine-grained instruction and the generated scene is essential for\neffective learning. However, current evaluation methods, such as CLIPScore and\nvision-language models (VLMs), often fail to reliably assess such alignment.\nThis shortcoming arises primarily from their shallow understanding of 3D\nscenes, which often leads to improperly grounded scene components. To address\nthis, we introduce LEGO-Eval, an evaluation framework equipped with diverse\ntools designed to explicitly ground scene components, enabling more accurate\nalignment assessments. We also present LEGO-Bench, a benchmark of detailed\ninstructions that specify complex layouts and attributes of real-world\nenvironments. Experiments demonstrate that LEGO-Eval outperforms VLM-as-a-judge\nby 0.41 F1 score in assessing scene-instruction alignment. Benchmarking with\nLEGO-Bench reveals significant limitations in current generation methods.\nAcross all evaluated approaches, success rates reached at most 10% in\ngenerating scenes that fully align with fine-grained instructions.",
+  "hf_url": "https://huggingface.co/papers/2511.03001",
+  "arxiv_url": "https://arxiv.org/abs/2511.03001",
+  "published_at": "2025-11-04T21:13:51.000Z",
+  "upvotes": 47,
+  "github_url": "https://github.com/gyeomh/LEGO-EVAL",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "3D scene synthesis",
+    "fine-grained instructions",
+    "real-world environments",
+    "CLIPScore",
+    "vision-language models",
+    "LEGO-Eval",
+    "LEGO-Bench",
+    "scene-instruction alignment",
+    "F1 score"
+  ],
+  "authors": [
+    "Gyeom Hwangbo",
+    "Hyungjoo Chae",
+    "Minseok Kang",
+    "Hyeonjong Ju",
+    "Soohyun Oh",
+    "Jinyoung Yeo"
+  ]
+}

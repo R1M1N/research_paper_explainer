@@ -1,0 +1,29 @@
+{
+  "id": "2506.20936",
+  "title": "PhysRig: Differentiable Physics-Based Skinning and Rigging Framework for\n  Realistic Articulated Object Modeling",
+  "abstract": "Skinning and rigging are fundamental components in animation, articulated\nobject reconstruction, motion transfer, and 4D generation. Existing approaches\npredominantly rely on Linear Blend Skinning (LBS), due to its simplicity and\ndifferentiability. However, LBS introduces artifacts such as volume loss and\nunnatural deformations, and it fails to model elastic materials like soft\ntissues, fur, and flexible appendages (e.g., elephant trunks, ears, and fatty\ntissues). In this work, we propose PhysRig: a differentiable physics-based\nskinning and rigging framework that overcomes these limitations by embedding\nthe rigid skeleton into a volumetric representation (e.g., a tetrahedral mesh),\nwhich is simulated as a deformable soft-body structure driven by the animated\nskeleton. Our method leverages continuum mechanics and discretizes the object\nas particles embedded in an Eulerian background grid to ensure\ndifferentiability with respect to both material properties and skeletal motion.\nAdditionally, we introduce material prototypes, significantly reducing the\nlearning space while maintaining high expressiveness. To evaluate our\nframework, we construct a comprehensive synthetic dataset using meshes from\nObjaverse, The Amazing Animals Zoo, and MixaMo, covering diverse object\ncategories and motion patterns. Our method consistently outperforms traditional\nLBS-based approaches, generating more realistic and physically plausible\nresults. Furthermore, we demonstrate the applicability of our framework in the\npose transfer task highlighting its versatility for articulated object\nmodeling.",
+  "hf_url": "https://huggingface.co/papers/2506.20936",
+  "arxiv_url": "https://arxiv.org/abs/2506.20936",
+  "published_at": "2025-06-26T01:58:09.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Linear Blend Skinning (LBS)",
+    "volumetric representation",
+    "tetrahedral mesh",
+    "deformable soft-body structure",
+    "continuum mechanics",
+    "particle-based simulation",
+    "Eulerian background grid",
+    "material prototypes",
+    "pose transfer"
+  ],
+  "authors": [
+    "Hao Zhang",
+    "Haolan Xu",
+    "Chun Feng",
+    "Varun Jampani",
+    "Narendra Ahuja"
+  ]
+}

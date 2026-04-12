@@ -1,0 +1,41 @@
+{
+  "id": "2505.21600",
+  "title": "R2R: Efficiently Navigating Divergent Reasoning Paths with Small-Large\n  Model Token Routing",
+  "abstract": "Large Language Models (LLMs) achieve impressive reasoning capabilities at the\ncost of substantial inference overhead, posing substantial deployment\nchallenges. Although distilled Small Language Models (SLMs) significantly\nenhance efficiency, their performance suffers as they fail to follow LLMs'\nreasoning paths. Luckily, we reveal that only a small fraction of tokens\ngenuinely diverge reasoning paths between LLMs and SLMs. Most generated tokens\nare either identical or exhibit neutral differences, such as minor variations\nin abbreviations or expressions. Leveraging this insight, we introduce **Roads\nto Rome (R2R)**, a neural token routing method that selectively utilizes LLMs\nonly for these critical, path-divergent tokens, while leaving the majority of\ntoken generation to the SLM. We also develop an automatic data generation\npipeline that identifies divergent tokens and generates token-level routing\nlabels to train the lightweight router. We apply R2R to combine R1-1.5B and\nR1-32B models from the DeepSeek family, and evaluate on challenging math,\ncoding, and QA benchmarks. With an average activated parameter size of 5.6B,\nR2R surpasses the average accuracy of R1-7B by 1.6x, outperforming even the\nR1-14B model. Compared to R1-32B, it delivers a 2.8x wall-clock speedup with\ncomparable performance, advancing the Pareto frontier of test-time scaling\nefficiency. Our code is available at https://github.com/thu-nics/R2R.",
+  "hf_url": "https://huggingface.co/papers/2505.21600",
+  "arxiv_url": "https://arxiv.org/abs/2505.21600",
+  "published_at": "2025-05-27T16:57:20.000Z",
+  "upvotes": 71,
+  "github_url": "https://github.com/thu-nics/R2R",
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "Small Language Models (SLMs)",
+    "token routing",
+    "neural token routing",
+    "token divergence",
+    "token generation",
+    "automatic data generation pipeline",
+    "token-level routing labels",
+    "R1-1.5B",
+    "R1-32B",
+    "math benchmarks",
+    "coding benchmarks",
+    "QA benchmarks",
+    "parameter size",
+    "activated parameters",
+    "test-time scaling efficiency",
+    "pareto frontier"
+  ],
+  "authors": [
+    "Tianyu Fu",
+    "Yi Ge",
+    "Yichen You",
+    "Enshu Liu",
+    "Zhihang Yuan",
+    "Guohao Dai",
+    "Shengen Yan",
+    "Huazhong Yang",
+    "Yu Wang"
+  ]
+}

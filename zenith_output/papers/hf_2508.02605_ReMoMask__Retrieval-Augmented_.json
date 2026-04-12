@@ -1,0 +1,29 @@
+{
+  "id": "2508.02605",
+  "title": "ReMoMask: Retrieval-Augmented Masked Motion Generation",
+  "abstract": "Text-to-Motion (T2M) generation aims to synthesize realistic and semantically\naligned human motion sequences from natural language descriptions. However,\ncurrent approaches face dual challenges: Generative models (e.g., diffusion\nmodels) suffer from limited diversity, error accumulation, and physical\nimplausibility, while Retrieval-Augmented Generation (RAG) methods exhibit\ndiffusion inertia, partial-mode collapse, and asynchronous artifacts. To\naddress these limitations, we propose ReMoMask, a unified framework integrating\nthree key innovations: 1) A Bidirectional Momentum Text-Motion Model decouples\nnegative sample scale from batch size via momentum queues, substantially\nimproving cross-modal retrieval precision; 2) A Semantic Spatio-temporal\nAttention mechanism enforces biomechanical constraints during part-level fusion\nto eliminate asynchronous artifacts; 3) RAG-Classier-Free Guidance incorporates\nminor unconditional generation to enhance generalization. Built upon MoMask's\nRVQ-VAE, ReMoMask efficiently generates temporally coherent motions in minimal\nsteps. Extensive experiments on standard benchmarks demonstrate the\nstate-of-the-art performance of ReMoMask, achieving a 3.88% and 10.97%\nimprovement in FID scores on HumanML3D and KIT-ML, respectively, compared to\nthe previous SOTA method RAG-T2M. Code:\nhttps://github.com/AIGeeksGroup/ReMoMask. Website:\nhttps://aigeeksgroup.github.io/ReMoMask.",
+  "hf_url": "https://huggingface.co/papers/2508.02605",
+  "arxiv_url": "https://arxiv.org/abs/2508.02605",
+  "published_at": "2025-08-04T16:56:35.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/AIGeeksGroup/ReMoMask",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "Retrieval-Augmented Generation (RAG)",
+    "Bidirectional Momentum Text-Motion Model",
+    "momentum queues",
+    "Semantic Spatio-temporal Attention",
+    "biomechanical constraints",
+    "RAG-Classier-Free Guidance",
+    "RVQ-VAE",
+    "temporally coherent motions",
+    "FID scores"
+  ],
+  "authors": [
+    "Zhengdao Li",
+    "Siheng Wang",
+    "Zeyu Zhang",
+    "Hao Tang"
+  ]
+}

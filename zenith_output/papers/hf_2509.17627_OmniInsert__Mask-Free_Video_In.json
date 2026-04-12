@@ -1,0 +1,35 @@
+{
+  "id": "2509.17627",
+  "title": "OmniInsert: Mask-Free Video Insertion of Any Reference via Diffusion\n  Transformer Models",
+  "abstract": "Recent advances in video insertion based on diffusion models are impressive.\nHowever, existing methods rely on complex control signals but struggle with\nsubject consistency, limiting their practical applicability. In this paper, we\nfocus on the task of Mask-free Video Insertion and aim to resolve three key\nchallenges: data scarcity, subject-scene equilibrium, and insertion\nharmonization. To address the data scarcity, we propose a new data pipeline\nInsertPipe, constructing diverse cross-pair data automatically. Building upon\nour data pipeline, we develop OmniInsert, a novel unified framework for\nmask-free video insertion from both single and multiple subject references.\nSpecifically, to maintain subject-scene equilibrium, we introduce a simple yet\neffective Condition-Specific Feature Injection mechanism to distinctly inject\nmulti-source conditions and propose a novel Progressive Training strategy that\nenables the model to balance feature injection from subjects and source video.\nMeanwhile, we design the Subject-Focused Loss to improve the detailed\nappearance of the subjects. To further enhance insertion harmonization, we\npropose an Insertive Preference Optimization methodology to optimize the model\nby simulating human preferences, and incorporate a Context-Aware Rephraser\nmodule during reference to seamlessly integrate the subject into the original\nscenes. To address the lack of a benchmark for the field, we introduce\nInsertBench, a comprehensive benchmark comprising diverse scenes with\nmeticulously selected subjects. Evaluation on InsertBench indicates OmniInsert\noutperforms state-of-the-art closed-source commercial solutions. The code will\nbe released.",
+  "hf_url": "https://huggingface.co/papers/2509.17627",
+  "arxiv_url": "https://arxiv.org/abs/2509.17627",
+  "published_at": "2025-09-22T11:35:55.000Z",
+  "upvotes": 66,
+  "github_url": "https://github.com/Phantom-video/OmniInsert",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "Mask-free Video Insertion",
+    "data scarcity",
+    "Condition-Specific Feature Injection",
+    "Progressive Training",
+    "Subject-Focused Loss",
+    "Insertive Preference Optimization",
+    "Context-Aware Rephraser",
+    "InsertBench"
+  ],
+  "authors": [
+    "Jinshu Chen",
+    "Xinghui Li",
+    "Xu Bai",
+    "Tianxiang Ma",
+    "Pengze Zhang",
+    "Zhuowei Chen",
+    "Gen Li",
+    "Lijie Liu",
+    "Songtao Zhao",
+    "Bingchuan Li",
+    "Qian He"
+  ]
+}

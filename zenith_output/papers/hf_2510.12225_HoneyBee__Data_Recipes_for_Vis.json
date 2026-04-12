@@ -1,0 +1,21 @@
+{
+  "id": "2510.12225",
+  "title": "HoneyBee: Data Recipes for Vision-Language Reasoners",
+  "abstract": "Recent advances in vision-language models (VLMs) have made them highly\neffective at reasoning tasks. However, the principles underlying the\nconstruction of performant VL reasoning training datasets remain poorly\nunderstood. In this work, we introduce several data curation approaches and\nstudy their impacts on VL reasoning capabilities by carefully controlling\ntraining and evaluation setups. We analyze the effects of context (image and\nquestion pair) sources, implement targeted data interventions, and explore\nscaling up images, questions, and chain-of-thought (CoT) solutions. Our\nfindings reveal that (a) context source strategies significantly affect VLM\nperformance, (b) interventions such as auxiliary signals from image captions\nand the inclusion of text-only reasoning yield substantial gains, and (c)\nscaling all data dimensions (e.g., unique questions per image and unique CoTs\nper image-question pair) consistently improves reasoning capability. Motivated\nby these insights, we introduce HoneyBee, a large-scale, high-quality CoT\nreasoning dataset with 2.5M examples consisting 350K image-question pairs. VLMs\ntrained with HoneyBee outperform state-of-the-art models across model sizes.\nFor instance, a HoneyBee-trained VLM with 3B parameters outperforms the SOTA\nmodel and the base model by 7.8% and 24.8%, respectively, on MathVerse.\nFurthermore, we propose a test-time scaling strategy that reduces decoding cost\nby 73% without sacrificing accuracy. Overall, this work presents improved\nstrategies for VL reasoning dataset curation research.",
+  "hf_url": "https://huggingface.co/papers/2510.12225",
+  "arxiv_url": "https://arxiv.org/abs/2510.12225",
+  "published_at": "2025-10-14T07:23:44.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/facebookresearch/HoneyBee_VLM",
+  "org": "facebook",
+  "tags": [],
+  "authors": [
+    "Hritik Bansal",
+    "Devandra Singh Sachan",
+    "Kai-Wei Chang",
+    "Aditya Grover",
+    "Gargi Ghosh",
+    "Wen-tau Yih",
+    "Ramakanth Pasunuru"
+  ]
+}

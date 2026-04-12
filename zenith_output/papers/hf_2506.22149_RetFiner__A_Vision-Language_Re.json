@@ -1,0 +1,27 @@
+{
+  "id": "2506.22149",
+  "title": "RetFiner: A Vision-Language Refinement Scheme for Retinal Foundation\n  Models",
+  "abstract": "The rise of imaging techniques such as optical coherence tomography (OCT) and\nadvances in deep learning (DL) have enabled clinicians and researchers to\nstreamline retinal disease staging. A popular DL approach is self-supervised\nlearning (SSL), where models learn from vast amounts of unlabeled data,\navoiding costly annotation. SSL has allowed the development of foundation\nmodels (FMs), large models that can be used for a variety of downstream tasks.\nHowever, existing FMs for OCT, trained solely on image data, lack a\ncomprehensive and robust semantic understanding of images, as evidenced by\ntheir downstream performance (especially for complex tasks), and thus require\nsupervised fine-tuning (which may be unfeasible) to better adapt to specific\napplications and populations. To address this, we propose RetFiner, an SSL\nvision-language refinement scheme that improves the representations of existing\nFMs and enables their efficient and direct adaptation to specific populations\nfor improved downstream performance. Our method uses a diverse set of training\nobjectives which take advantage of the rich supervisory signal found in textual\ndata. We tested RetFiner on the retinal FMs RETFound, UrFound, and VisionFM,\nshowing significant improvements in linear probing performance on seven highly\ndiverse OCT classification tasks, with an average increase of 5.8, 3.9, and 2.1\npercentage points over their baselines, respectively. Our code and model\nweights are publicly available at https://github.com/ronnief1/RetFiner.",
+  "hf_url": "https://huggingface.co/papers/2506.22149",
+  "arxiv_url": "https://arxiv.org/abs/2506.22149",
+  "published_at": "2025-06-27T11:53:54.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/ronnief1/RetFiner",
+  "org": null,
+  "tags": [
+    "optical coherence tomography (OCT)",
+    "deep learning (DL)",
+    "self-supervised learning (SSL)",
+    "foundation models (FMs)",
+    "supervised fine-tuning",
+    "RetFiner",
+    "vision-language refinement",
+    "linear probing performance"
+  ],
+  "authors": [
+    "Ronald Fecso",
+    "Jos\u00e9 Morano",
+    "Ursula Schmidt-Erfurth",
+    "Hrvoje Bogunovi\u0107"
+  ]
+}

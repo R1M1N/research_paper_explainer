@@ -1,0 +1,37 @@
+{
+  "id": "2506.18254",
+  "title": "RLPR: Extrapolating RLVR to General Domains without Verifiers",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) demonstrates promising\npotential in advancing the reasoning capabilities of LLMs. However, its success\nremains largely confined to mathematical and code domains. This primary\nlimitation stems from the heavy reliance on domain-specific verifiers, which\nresults in prohibitive complexity and limited scalability. To address the\nchallenge, our key observation is that LLM's intrinsic probability of\ngenerating a correct free-form answer directly indicates its own evaluation of\nthe reasoning reward (i.e., how well the reasoning process leads to the correct\nanswer). Building on this insight, we propose RLPR, a simple verifier-free\nframework that extrapolates RLVR to broader general domains. RLPR uses the\nLLM's own token probability scores for reference answers as the reward signal\nand maximizes the expected reward during training. We find that addressing the\nhigh variance of this noisy probability reward is crucial to make it work, and\npropose prob-to-reward and stabilizing methods to ensure a precise and stable\nreward from LLM intrinsic probabilities. Comprehensive experiments in four\ngeneral-domain benchmarks and three mathematical benchmarks show that RLPR\nconsistently improves reasoning capabilities in both areas for Gemma, Llama,\nand Qwen based models. Notably, RLPR outperforms concurrent VeriFree by 7.6\npoints on TheoremQA and 7.5 points on Minerva, and even surpasses strong\nverifier-model-dependent approaches General-Reasoner by 1.6 average points\nacross seven benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2506.18254",
+  "arxiv_url": "https://arxiv.org/abs/2506.18254",
+  "published_at": "2025-06-23T02:56:36.000Z",
+  "upvotes": 32,
+  "github_url": "https://github.com/OpenBMB/RLPR",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards (RLVR)",
+    "reasoning capabilities",
+    "LLM",
+    "RLPR",
+    "token probability scores",
+    "prob-to-reward",
+    "stabilizing methods",
+    "TheoremQA",
+    "Minerva",
+    "General-Reasoner"
+  ],
+  "authors": [
+    "Tianyu Yu",
+    "Bo Ji",
+    "Shouli Wang",
+    "Shu Yao",
+    "Zefan Wang",
+    "Ganqu Cui",
+    "Lifan Yuan",
+    "Ning Ding",
+    "Yuan Yao",
+    "Zhiyuan Liu",
+    "Maosong Sun",
+    "Tat-Seng Chua"
+  ]
+}

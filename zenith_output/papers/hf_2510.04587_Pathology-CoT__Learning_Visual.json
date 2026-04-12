@@ -1,0 +1,33 @@
+{
+  "id": "2510.04587",
+  "title": "Pathology-CoT: Learning Visual Chain-of-Thought Agent from Expert Whole\n  Slide Image Diagnosis Behavior",
+  "abstract": "Diagnosing a whole-slide image is an interactive, multi-stage process\ninvolving changes in magnification and movement between fields. Although recent\npathology foundation models are strong, practical agentic systems that decide\nwhat field to examine next, adjust magnification, and deliver explainable\ndiagnoses are still lacking. The blocker is data: scalable, clinically aligned\nsupervision of expert viewing behavior that is tacit and experience-based, not\nwritten in textbooks or online, and therefore absent from large language model\ntraining. We introduce the AI Session Recorder, which works with standard WSI\nviewers to unobtrusively record routine navigation and convert the viewer logs\ninto standardized behavioral commands (inspect or peek at discrete\nmagnifications) and bounding boxes. A lightweight human-in-the-loop review\nturns AI-drafted rationales into the Pathology-CoT dataset, a form of paired\n\"where to look\" and \"why it matters\" supervision produced at roughly six times\nlower labeling time. Using this behavioral data, we build Pathologist-o3, a\ntwo-stage agent that first proposes regions of interest and then performs\nbehavior-guided reasoning. On gastrointestinal lymph-node metastasis detection,\nit achieved 84.5% precision, 100.0% recall, and 75.4% accuracy, exceeding the\nstate-of-the-art OpenAI o3 model and generalizing across backbones. To our\nknowledge, this constitutes one of the first behavior-grounded agentic systems\nin pathology. Turning everyday viewer logs into scalable, expert-validated\nsupervision, our framework makes agentic pathology practical and establishes a\npath to human-aligned, upgradeable clinical AI.",
+  "hf_url": "https://huggingface.co/papers/2510.04587",
+  "arxiv_url": "https://arxiv.org/abs/2510.04587",
+  "published_at": "2025-10-06T08:44:04.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": "zhihuanglab",
+  "tags": [
+    "whole-slide image",
+    "AI Session Recorder",
+    "viewer logs",
+    "behavioral commands",
+    "bounding boxes",
+    "Pathology-CoT dataset",
+    "Pathologist-o3",
+    "regions of interest",
+    "behavior-guided reasoning",
+    "gastrointestinal lymph-node metastasis detection",
+    "OpenAI o3 model"
+  ],
+  "authors": [
+    "Sheng Wang",
+    "Ruiming Wu",
+    "Charles Herndon",
+    "Yihang Liu",
+    "Shunsuke Koga",
+    "Jeanne Shen",
+    "Zhi Huang"
+  ]
+}

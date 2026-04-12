@@ -1,0 +1,31 @@
+{
+  "id": "2512.17040",
+  "title": "Infinite-Homography as Robust Conditioning for Camera-Controlled Video Generation",
+  "abstract": "Recent progress in video diffusion models has spurred growing interest in camera-controlled novel-view video generation for dynamic scenes, aiming to provide creators with cinematic camera control capabilities in post-production. A key challenge in camera-controlled video generation is ensuring fidelity to the specified camera pose, while maintaining view consistency and reasoning about occluded geometry from limited observations. To address this, existing methods either train trajectory-conditioned video generation model on trajectory-video pair dataset, or estimate depth from the input video to reproject it along a target trajectory and generate the unprojected regions. Nevertheless, existing methods struggle to generate camera-pose-faithful, high-quality videos for two main reasons: (1) reprojection-based approaches are highly susceptible to errors caused by inaccurate depth estimation; and (2) the limited diversity of camera trajectories in existing datasets restricts learned models. To address these limitations, we present InfCam, a depth-free, camera-controlled video-to-video generation framework with high pose fidelity. The framework integrates two key components: (1) infinite homography warping, which encodes 3D camera rotations directly within the 2D latent space of a video diffusion model. Conditioning on this noise-free rotational information, the residual parallax term is predicted through end-to-end training to achieve high camera-pose fidelity; and (2) a data augmentation pipeline that transforms existing synthetic multiview datasets into sequences with diverse trajectories and focal lengths. Experimental results demonstrate that InfCam outperforms baseline methods in camera-pose accuracy and visual fidelity, generalizing well from synthetic to real-world data. Link to our project page:https://emjay73.github.io/InfCam/",
+  "hf_url": "https://huggingface.co/papers/2512.17040",
+  "arxiv_url": "https://arxiv.org/abs/2512.17040",
+  "published_at": "2025-12-18T20:03:05.000Z",
+  "upvotes": 28,
+  "github_url": "https://github.com/emjay73/InfCam",
+  "org": "kaist-ai",
+  "tags": [
+    "video diffusion models",
+    "camera-controlled video generation",
+    "trajectory-conditioned video generation",
+    "depth-free",
+    "infinite homography warping",
+    "3D camera rotations",
+    "2D latent space",
+    "residual parallax term",
+    "data augmentation pipeline",
+    "multiview datasets",
+    "focal lengths"
+  ],
+  "authors": [
+    "Min-Jung Kim",
+    "Jeongho Kim",
+    "Hoiyeong Jin",
+    "Junha Hyung",
+    "Jaegul Choo"
+  ]
+}

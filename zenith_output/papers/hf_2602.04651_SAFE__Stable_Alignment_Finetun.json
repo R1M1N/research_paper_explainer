@@ -1,0 +1,27 @@
+{
+  "id": "2602.04651",
+  "title": "SAFE: Stable Alignment Finetuning with Entropy-Aware Predictive Control for RLHF",
+  "abstract": "Optimization (PPO) has been positioned by recent literature as the canonical method for the RL part of RLHF. PPO performs well empirically but has a heuristic motivation and handles the KL-divergence constraint used in LM-RLHF in an ad-hoc manner and suffers form reward oscillations, entropy collapse, value function drift, and sudden policy divergence that require frequent restarts and extensive hyperparameter tuning. In this paper, we develop a new pure on policy actor-critic RL method for the LM-RLHF setting. We present SAFE (Stable Alignment Finetuning with Entropy-aware control),a novel RLHF algorithm that combines a Double Soft-Min Critic for pessimistic value estimation with a new multi-layer stabilization framework combining entropy-gated KL regulation, and PID-controlled adaptive thresholds. Unlike standard PPO's symmetric KL penalties, SAFE distinguishes high-entropy exploration from low-entropy mode collapse and adjusts penalties dynamically based on reward velocity. Experiments on a 3B parameter model show SAFE achieves +5.15\\% training-average reward than PPO (0.725 vs 0.689), negligible reward crashes, and superior KL control than ppo . Our method adds minimal computational overhead and provides an interpretable, crash-resistant RLHF framework that maintains aggressive learning speed while ensuring stable long-horizon optimization suitable for production deployment. Code is available at https://github.com/ryyzn9/SAFE",
+  "hf_url": "https://huggingface.co/papers/2602.04651",
+  "arxiv_url": "https://arxiv.org/abs/2602.04651",
+  "published_at": "2026-02-04T15:26:44.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "PPO",
+    "RLHF",
+    "actor-critic",
+    "Double Soft-Min Critic",
+    "entropy-gated KL regulation",
+    "PID-controlled adaptive thresholds",
+    "reward oscillations",
+    "entropy collapse",
+    "value function drift",
+    "policy divergence",
+    "training-average reward"
+  ],
+  "authors": [
+    "Dipan Maity"
+  ]
+}

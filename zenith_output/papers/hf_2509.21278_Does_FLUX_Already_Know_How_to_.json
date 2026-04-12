@@ -1,0 +1,35 @@
+{
+  "id": "2509.21278",
+  "title": "Does FLUX Already Know How to Perform Physically Plausible Image\n  Composition?",
+  "abstract": "Image composition aims to seamlessly insert a user-specified object into a\nnew scene, but existing models struggle with complex lighting (e.g., accurate\nshadows, water reflections) and diverse, high-resolution inputs. Modern\ntext-to-image diffusion models (e.g., SD3.5, FLUX) already encode essential\nphysical and resolution priors, yet lack a framework to unleash them without\nresorting to latent inversion, which often locks object poses into contextually\ninappropriate orientations, or brittle attention surgery. We propose SHINE, a\ntraining-free framework for Seamless, High-fidelity Insertion with Neutralized\nErrors. SHINE introduces manifold-steered anchor loss, leveraging pretrained\ncustomization adapters (e.g., IP-Adapter) to guide latents for faithful subject\nrepresentation while preserving background integrity. Degradation-suppression\nguidance and adaptive background blending are proposed to further eliminate\nlow-quality outputs and visible seams. To address the lack of rigorous\nbenchmarks, we introduce ComplexCompo, featuring diverse resolutions and\nchallenging conditions such as low lighting, strong illumination, intricate\nshadows, and reflective surfaces. Experiments on ComplexCompo and\nDreamEditBench show state-of-the-art performance on standard metrics (e.g.,\nDINOv2) and human-aligned scores (e.g., DreamSim, ImageReward, VisionReward).\nCode and benchmark will be publicly available upon publication.",
+  "hf_url": "https://huggingface.co/papers/2509.21278",
+  "arxiv_url": "https://arxiv.org/abs/2509.21278",
+  "published_at": "2025-09-25T15:01:49.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "text-to-image diffusion models",
+    "SD3.5",
+    "FLUX",
+    "manifold-steered anchor loss",
+    "pretrained customization adapters",
+    "IP-Adapter",
+    "degradation-suppression guidance",
+    "adaptive background blending",
+    "ComplexCompo",
+    "DreamEditBench",
+    "DINOv2",
+    "DreamSim",
+    "ImageReward",
+    "VisionReward"
+  ],
+  "authors": [
+    "Shilin Lu",
+    "Zhuming Lian",
+    "Zihan Zhou",
+    "Shaocong Zhang",
+    "Chen Zhao",
+    "Adams Wai-Kin Kong"
+  ]
+}

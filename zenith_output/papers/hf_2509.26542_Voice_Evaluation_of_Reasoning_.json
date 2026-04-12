@@ -1,0 +1,43 @@
+{
+  "id": "2509.26542",
+  "title": "Voice Evaluation of Reasoning Ability: Diagnosing the Modality-Induced\n  Performance Gap",
+  "abstract": "We present Voice Evaluation of Reasoning Ability (VERA), a benchmark for\nevaluating reasoning ability in voice-interactive systems under real-time\nconversational constraints. VERA comprises 2,931 voice-native episodes derived\nfrom established text benchmarks and organized into five tracks (Math, Web,\nScience, Long-Context, Factual). Each item is adapted for speech interaction\nwhile preserving reasoning difficulty. VERA enables direct text-voice\ncomparison within model families and supports analysis of how architectural\nchoices affect reliability. We assess 12 contemporary voice systems alongside\nstrong text baselines and observe large, consistent modality gaps: on\ncompetition mathematics a leading text model attains 74.8% accuracy while its\nvoice counterpart reaches 6.1%; macro-averaged across tracks the best text\nmodels achieve 54.0% versus 11.3% for voice. Latency-accuracy analyses reveal a\nlow-latency plateau, where fast voice systems cluster around ~10% accuracy,\nwhile approaching text performance requires sacrificing real-time interaction.\nDiagnostic experiments indicate that common mitigations are insufficient.\nIncreasing \"thinking time\" yields negligible gains; a decoupled cascade that\nseparates reasoning from narration improves accuracy but still falls well short\nof text and introduces characteristic grounding/consistency errors. Failure\nanalyses further show distinct error signatures across native streaming,\nend-to-end, and cascade designs. VERA provides a reproducible testbed and\ntargeted diagnostics for architectures that decouple thinking from speaking,\noffering a principled way to measure progress toward real-time voice assistants\nthat are both fluent and reliably reasoned.",
+  "hf_url": "https://huggingface.co/papers/2509.26542",
+  "arxiv_url": "https://arxiv.org/abs/2509.26542",
+  "published_at": "2025-09-30T17:17:09.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/linyueqian/VERA",
+  "org": "adobe",
+  "tags": [
+    "voice-interactive systems",
+    "reasoning ability",
+    "real-time conversational constraints",
+    "voice-native episodes",
+    "text benchmarks",
+    "speech interaction",
+    "text-voice comparison",
+    "architectural choices",
+    "reliability",
+    "latency-accuracy analyses",
+    "low-latency plateau",
+    "thinking time",
+    "decoupled cascade",
+    "error signatures",
+    "native streaming",
+    "end-to-end",
+    "cascade designs",
+    "real-time voice assistants",
+    "fluent reasoning"
+  ],
+  "authors": [
+    "Yueqian Lin",
+    "Zhengmian Hu",
+    "Qinsi Wang",
+    "Yudong Liu",
+    "Hengfan Zhang",
+    "Jayakumar Subramanian",
+    "Nikos Vlassis",
+    "Hai Helen Li",
+    "Yiran Chen"
+  ]
+}

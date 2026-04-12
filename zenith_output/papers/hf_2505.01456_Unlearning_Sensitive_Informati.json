@@ -1,0 +1,33 @@
+{
+  "id": "2505.01456",
+  "title": "Unlearning Sensitive Information in Multimodal LLMs: Benchmark and\n  Attack-Defense Evaluation",
+  "abstract": "LLMs trained on massive datasets may inadvertently acquire sensitive\ninformation such as personal details and potentially harmful content. This risk\nis further heightened in multimodal LLMs as they integrate information from\nmultiple modalities (image and text). Adversaries can exploit this knowledge\nthrough multimodal prompts to extract sensitive details. Evaluating how\neffectively MLLMs can forget such information (targeted unlearning)\nnecessitates the creation of high-quality, well-annotated image-text pairs.\nWhile prior work on unlearning has focused on text, multimodal unlearning\nremains underexplored. To address this gap, we first introduce a multimodal\nunlearning benchmark, UnLOK-VQA (Unlearning Outside Knowledge VQA), as well as\nan attack-and-defense framework to evaluate methods for deleting specific\nmultimodal knowledge from MLLMs. We extend a visual question-answering dataset\nusing an automated pipeline that generates varying-proximity samples for\ntesting generalization and specificity, followed by manual filtering for\nmaintaining high quality. We then evaluate six defense objectives against seven\nattacks (four whitebox, three blackbox), including a novel whitebox method\nleveraging interpretability of hidden states. Our results show multimodal\nattacks outperform text- or image-only ones, and that the most effective\ndefense removes answer information from internal model states. Additionally,\nlarger models exhibit greater post-editing robustness, suggesting that scale\nenhances safety. UnLOK-VQA provides a rigorous benchmark for advancing\nunlearning in MLLMs.",
+  "hf_url": "https://huggingface.co/papers/2505.01456",
+  "arxiv_url": "https://arxiv.org/abs/2505.01456",
+  "published_at": "2025-05-01T01:54:00.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/Vaidehi99/UnLOK-VQA",
+  "org": null,
+  "tags": [
+    "multimodal LLMs",
+    "unlearning",
+    "targeted unlearning",
+    "multimodal prompts",
+    "UnLOK-VQA",
+    "visual question-answering",
+    "defense objectives",
+    "attacks",
+    "whitebox",
+    "blackbox",
+    "interpretability",
+    "hidden states"
+  ],
+  "authors": [
+    "Vaidehi Patil",
+    "Yi-Lin Sung",
+    "Peter Hase",
+    "Jie Peng",
+    "Tianlong Chen",
+    "Mohit Bansal"
+  ]
+}

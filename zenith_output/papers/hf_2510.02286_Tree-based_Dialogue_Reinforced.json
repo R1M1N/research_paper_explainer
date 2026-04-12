@@ -1,0 +1,28 @@
+{
+  "id": "2510.02286",
+  "title": "Tree-based Dialogue Reinforced Policy Optimization for Red-Teaming\n  Attacks",
+  "abstract": "Despite recent rapid progress in AI safety, current large language models\nremain vulnerable to adversarial attacks in multi-turn interaction settings,\nwhere attackers strategically adapt their prompts across conversation turns and\npose a more critical yet realistic challenge. Existing approaches that discover\nsafety vulnerabilities either rely on manual red-teaming with human experts or\nemploy automated methods using pre-defined templates and human-curated attack\ndata, with most focusing on single-turn attacks. However, these methods did not\nexplore the vast space of possible multi-turn attacks, failing to consider\nnovel attack trajectories that emerge from complex dialogue dynamics and\nstrategic conversation planning. This gap is particularly critical given recent\nfindings that LLMs exhibit significantly higher vulnerability to multi-turn\nattacks compared to single-turn attacks. We propose DialTree-RPO, an on-policy\nreinforcement learning framework integrated with tree search that autonomously\ndiscovers diverse multi-turn attack strategies by treating the dialogue as a\nsequential decision-making problem, enabling systematic exploration without\nmanually curated data. Through extensive experiments, our approach not only\nachieves more than 25.9% higher ASR across 10 target models compared to\nprevious state-of-the-art approaches, but also effectively uncovers new attack\nstrategies by learning optimal dialogue policies that maximize attack success\nacross multiple turns.",
+  "hf_url": "https://huggingface.co/papers/2510.02286",
+  "arxiv_url": "https://arxiv.org/abs/2510.02286",
+  "published_at": "2025-10-02T17:57:05.000Z",
+  "upvotes": 29,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "adversarial attacks",
+    "multi-turn interaction",
+    "reinforcement learning",
+    "tree search",
+    "sequential decision-making",
+    "dialogue policies",
+    "attack success rate"
+  ],
+  "authors": [
+    "Ruohao Guo",
+    "Afshin Oroojlooy",
+    "Roshan Sridhar",
+    "Miguel Ballesteros",
+    "Alan Ritter",
+    "Dan Roth"
+  ]
+}

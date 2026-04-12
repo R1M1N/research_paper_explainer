@@ -1,0 +1,29 @@
+{
+  "id": "2501.19085",
+  "title": "Enhancing Code Generation for Low-Resource Languages: No Silver Bullet",
+  "abstract": "The advent of Large Language Models (LLMs) has significantly advanced the\nfield of automated code generation. LLMs rely on large and diverse datasets to\nlearn syntax, semantics, and usage patterns of programming languages. For\nlow-resource languages (i.e., niche programming languages characterized by the\nscarcity of training data), the limited availability of such data hampers the\nmodels' ability to generalize effectively, resulting in poorer code generation\nperformance as compared to high-resource languages. For this reason, there is a\nquest for techniques able to close this performance gap. We present an\nempirical study investigating the effectiveness of several approaches for\nboosting LLMs' performance on low-resource languages, namely: (i) a classic\nfine-tuning, which is however capped in size by the scarcity of training data;\n(ii) three variants of in-context learning, with prompts crafted to provide the\nLLM with additional information about the low-resource language (e.g., few-shot\nexamples showcasing features of the targeted language); and (iii) a\npre-training objective teaching the model how to translate between high- and\nlow-resource languages. The context of our study are two low-resource languages\n(R and Racket) and six LLMs having different architectures and sizes. Our\nfindings reveal that a fine-tuning is usually the best choice for smaller LLMs,\npossibly due to the fact that even a small dataset is sufficient to train their\nlimited number of parameters. With the increase in size of the models,\nin-context learning becomes more and more effective, representing a safe and\ncheap bet (i.e., it always helps, but with different magnitudes). Differently,\nvery large LLMs may deteriorate their performance on low-resource languages\nwhen fine-tuning is performed, possibly due to the lack of enough data needed\nto effectively update their weights.",
+  "hf_url": "https://huggingface.co/papers/2501.19085",
+  "arxiv_url": "https://arxiv.org/abs/2501.19085",
+  "published_at": "2025-01-31T12:23:28.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/Devy99/low-resource-study",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "low-resource languages",
+    "fine-tuning",
+    "in-context learning",
+    "few-shot examples",
+    "pre-training objective",
+    "R",
+    "Racket",
+    "parameter-efficient fine-tuning",
+    "model weights"
+  ],
+  "authors": [
+    "Alessandro Giagnorio",
+    "Alberto Martin-Lopez",
+    "Gabriele Bavota"
+  ]
+}

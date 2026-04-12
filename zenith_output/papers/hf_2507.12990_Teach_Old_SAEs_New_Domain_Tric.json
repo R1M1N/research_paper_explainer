@@ -1,0 +1,28 @@
+{
+  "id": "2507.12990",
+  "title": "Teach Old SAEs New Domain Tricks with Boosting",
+  "abstract": "Sparse Autoencoders have emerged as powerful tools for interpreting the\ninternal representations of Large Language Models, yet they often fail to\ncapture domain-specific features not prevalent in their training corpora. This\npaper introduces a residual learning approach that addresses this feature\nblindness without requiring complete retraining. We propose training a\nsecondary SAE specifically to model the reconstruction error of a pretrained\nSAE on domain-specific texts, effectively capturing features missed by the\nprimary model. By summing the outputs of both models during inference, we\ndemonstrate significant improvements in both LLM cross-entropy and explained\nvariance metrics across multiple specialized domains. Our experiments show that\nthis method efficiently incorporates new domain knowledge into existing SAEs\nwhile maintaining their performance on general tasks. This approach enables\nresearchers to selectively enhance SAE interpretability for specific domains of\ninterest, opening new possibilities for targeted mechanistic interpretability\nof LLMs.",
+  "hf_url": "https://huggingface.co/papers/2507.12990",
+  "arxiv_url": "https://arxiv.org/abs/2507.12990",
+  "published_at": "2025-07-17T10:57:49.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Sparse Autoencoders",
+    "residual learning",
+    "reconstruction error",
+    "cross-entropy",
+    "explained variance",
+    "targeted mechanistic interpretability",
+    "Large Language Models"
+  ],
+  "authors": [
+    "Nikita Koriagin",
+    "Yaroslav Aksenov",
+    "Daniil Laptev",
+    "Gleb Gerasimov",
+    "Nikita Balagansky",
+    "Daniil Gavrilov"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2506.21656",
+  "title": "Fine-Grained Preference Optimization Improves Spatial Reasoning in VLMs",
+  "abstract": "Current Vision-Language Models (VLMs) struggle with fine-grained spatial\nreasoning, particularly when multi-step logic and precise spatial alignment are\nrequired. In this work, we introduce SpatialReasoner-R1, a vision-language\nreasoning model designed to address these limitations. To construct\nhigh-quality supervision for spatial reasoning, we design a Multi-Model Monte\nCarlo Tree Search (M3CTS) method that generates diverse, logically consistent\nLong Chain-of-Thought (LongCoT) reasoning trajectories. In addition, we propose\nfine-grained Direct Preference Optimization (fDPO), which introduces\nsegment-specific preference granularity for descriptive grounding and logical\nreasoning, guided by a spatial reward mechanism that evaluates candidate\nresponses based on visual consistency, spatial grounding, and logical\ncoherence. Experimental results demonstrate that fDPO achieves an average\nimprovement of 4.1% over standard DPO across spatial quality tasks, and a 9.0%\ngain in spatial quantity tasks. SpatialReasoner-R1, trained with fDPO, sets a\nnew SoTA on SPATIALRGPT-Bench, outperforming the strongest baseline by 9.8% in\naverage accuracy, while maintaining competitive performance on general\nvision-language tasks.",
+  "hf_url": "https://huggingface.co/papers/2506.21656",
+  "arxiv_url": "https://arxiv.org/abs/2506.21656",
+  "published_at": "2025-06-26T18:00:00.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": "PLAN-Lab",
+  "tags": [
+    "vision-language models",
+    "SpatialReasoner-R1",
+    "Multi-Model Monte Carlo Tree Search",
+    "M3CTS",
+    "Long Chain-of-Thought",
+    "LongCoT",
+    "fine-grained Direct Preference Optimization",
+    "fDPO",
+    "segment-specific preference granularity",
+    "descriptive grounding",
+    "logical reasoning",
+    "spatial reward mechanism",
+    "visual consistency",
+    "spatial grounding",
+    "logical coherence",
+    "SPATIALRGPT-Bench"
+  ],
+  "authors": [
+    "Yifan Shen",
+    "Yuanzhe Liu",
+    "Jingyuan Zhu",
+    "Xu Cao",
+    "Xiaofeng Zhang",
+    "Yixiao He",
+    "Wenming Ye",
+    "James Matthew Rehg",
+    "Ismini Lourentzou"
+  ]
+}

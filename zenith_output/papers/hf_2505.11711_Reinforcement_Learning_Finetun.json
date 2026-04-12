@@ -1,0 +1,28 @@
+{
+  "id": "2505.11711",
+  "title": "Reinforcement Learning Finetunes Small Subnetworks in Large Language\n  Models",
+  "abstract": "Reinforcement learning (RL) yields substantial improvements in large language\nmodels (LLMs) downstream task performance and alignment with human values.\nSurprisingly, such large gains result from updating only a small subnetwork\ncomprising just 5 percent to 30 percent of the parameters, with the rest\neffectively unchanged. We refer to this phenomenon as parameter update sparsity\ninduced by RL. It is observed across all 7 widely used RL algorithms (e.g.,\nPPO, GRPO, DPO) and all 10 LLMs from different families in our experiments.\nThis sparsity is intrinsic and occurs without any explicit sparsity promoting\nregularizations or architectural constraints. Finetuning the subnetwork alone\nrecovers the test accuracy, and, remarkably, produces a model nearly identical\nto the one obtained via full finetuning. The subnetworks from different random\nseeds, training data, and even RL algorithms show substantially greater overlap\nthan expected by chance. Our analysis suggests that this sparsity is not due to\nupdating only a subset of layers, instead, nearly all parameter matrices\nreceive similarly sparse updates. Moreover, the updates to almost all parameter\nmatrices are nearly full-rank, suggesting RL updates a small subset of\nparameters that nevertheless span almost the full subspaces that the parameter\nmatrices can represent. We conjecture that the this update sparsity can be\nprimarily attributed to training on data that is near the policy distribution,\ntechniques that encourage the policy to remain close to the pretrained model,\nsuch as the KL regularization and gradient clipping, have limited impact.",
+  "hf_url": "https://huggingface.co/papers/2505.11711",
+  "arxiv_url": "https://arxiv.org/abs/2505.11711",
+  "published_at": "2025-05-16T21:42:28.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "parameter update sparsity",
+    "PPO",
+    "GRPO",
+    "DPO",
+    "policy distribution",
+    "KL regularization",
+    "gradient clipping"
+  ],
+  "authors": [
+    "Sagnik Mukherjee",
+    "Lifan Yuan",
+    "Dilek Hakkani-Tur",
+    "Hao Peng"
+  ]
+}

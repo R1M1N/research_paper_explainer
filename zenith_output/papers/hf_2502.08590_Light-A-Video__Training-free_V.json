@@ -1,0 +1,36 @@
+{
+  "id": "2502.08590",
+  "title": "Light-A-Video: Training-free Video Relighting via Progressive Light\n  Fusion",
+  "abstract": "Recent advancements in image relighting models, driven by large-scale\ndatasets and pre-trained diffusion models, have enabled the imposition of\nconsistent lighting. However, video relighting still lags, primarily due to the\nexcessive training costs and the scarcity of diverse, high-quality video\nrelighting datasets. A simple application of image relighting models on a\nframe-by-frame basis leads to several issues: lighting source inconsistency and\nrelighted appearance inconsistency, resulting in flickers in the generated\nvideos. In this work, we propose Light-A-Video, a training-free approach to\nachieve temporally smooth video relighting. Adapted from image relighting\nmodels, Light-A-Video introduces two key techniques to enhance lighting\nconsistency. First, we design a Consistent Light Attention (CLA) module, which\nenhances cross-frame interactions within the self-attention layers to stabilize\nthe generation of the background lighting source. Second, leveraging the\nphysical principle of light transport independence, we apply linear blending\nbetween the source video's appearance and the relighted appearance, using a\nProgressive Light Fusion (PLF) strategy to ensure smooth temporal transitions\nin illumination. Experiments show that Light-A-Video improves the temporal\nconsistency of relighted video while maintaining the image quality, ensuring\ncoherent lighting transitions across frames. Project page:\nhttps://bujiazi.github.io/light-a-video.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2502.08590",
+  "arxiv_url": "https://arxiv.org/abs/2502.08590",
+  "published_at": "2025-02-12T17:24:19.000Z",
+  "upvotes": 42,
+  "github_url": "https://github.com/bcmi/Light-A-Video",
+  "org": null,
+  "tags": [
+    "Consistent Light Attention",
+    "CLA",
+    "Progressive Light Fusion",
+    "PLF",
+    "image relighting models",
+    "self-attention layers",
+    "light transport independence",
+    "linear blending"
+  ],
+  "authors": [
+    "Yujie Zhou",
+    "Jiazi Bu",
+    "Pengyang Ling",
+    "Pan Zhang",
+    "Tong Wu",
+    "Qidong Huang",
+    "Jinsong Li",
+    "Xiaoyi Dong",
+    "Yuhang Zang",
+    "Yuhang Cao",
+    "Anyi Rao",
+    "Jiaqi Wang",
+    "Li Niu"
+  ]
+}

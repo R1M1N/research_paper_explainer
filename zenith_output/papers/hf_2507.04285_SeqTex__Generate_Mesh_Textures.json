@@ -1,0 +1,33 @@
+{
+  "id": "2507.04285",
+  "title": "SeqTex: Generate Mesh Textures in Video Sequence",
+  "abstract": "Training native 3D texture generative models remains a fundamental yet\nchallenging problem, largely due to the limited availability of large-scale,\nhigh-quality 3D texture datasets. This scarcity hinders generalization to\nreal-world scenarios. To address this, most existing methods finetune\nfoundation image generative models to exploit their learned visual priors.\nHowever, these approaches typically generate only multi-view images and rely on\npost-processing to produce UV texture maps -- an essential representation in\nmodern graphics pipelines. Such two-stage pipelines often suffer from error\naccumulation and spatial inconsistencies across the 3D surface. In this paper,\nwe introduce SeqTex, a novel end-to-end framework that leverages the visual\nknowledge encoded in pretrained video foundation models to directly generate\ncomplete UV texture maps. Unlike previous methods that model the distribution\nof UV textures in isolation, SeqTex reformulates the task as a sequence\ngeneration problem, enabling the model to learn the joint distribution of\nmulti-view renderings and UV textures. This design effectively transfers the\nconsistent image-space priors from video foundation models into the UV domain.\nTo further enhance performance, we propose several architectural innovations: a\ndecoupled multi-view and UV branch design, geometry-informed attention to guide\ncross-domain feature alignment, and adaptive token resolution to preserve fine\ntexture details while maintaining computational efficiency. Together, these\ncomponents allow SeqTex to fully utilize pretrained video priors and synthesize\nhigh-fidelity UV texture maps without the need for post-processing. Extensive\nexperiments show that SeqTex achieves state-of-the-art performance on both\nimage-conditioned and text-conditioned 3D texture generation tasks, with\nsuperior 3D consistency, texture-geometry alignment, and real-world\ngeneralization.",
+  "hf_url": "https://huggingface.co/papers/2507.04285",
+  "arxiv_url": "https://arxiv.org/abs/2507.04285",
+  "published_at": "2025-07-06T07:58:36.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "3D texture generative models",
+    "UV texture maps",
+    "pretrained video foundation models",
+    "sequence generation",
+    "decoupled multi-view and UV branch",
+    "geometry-informed attention",
+    "adaptive token resolution",
+    "image-conditioned",
+    "text-conditioned",
+    "3D consistency",
+    "texture-geometry alignment"
+  ],
+  "authors": [
+    "Ze Yuan",
+    "Xin Yu",
+    "Yangtian Sun",
+    "Yuan-Chen Guo",
+    "Yan-Pei Cao",
+    "Ding Liang",
+    "Xiaojuan Qi"
+  ]
+}

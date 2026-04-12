@@ -1,0 +1,33 @@
+{
+  "id": "2502.09604",
+  "title": "SelfCite: Self-Supervised Alignment for Context Attribution in Large\n  Language Models",
+  "abstract": "We introduce SelfCite, a novel self-supervised approach that aligns LLMs to\ngenerate high-quality, fine-grained, sentence-level citations for the\nstatements in their generated responses. Instead of only relying on costly and\nlabor-intensive annotations, SelfCite leverages a reward signal provided by the\nLLM itself through context ablation: If a citation is necessary, removing the\ncited text from the context should prevent the same response; if sufficient,\nretaining the cited text alone should preserve the same response. This reward\ncan guide the inference-time best-of-N sampling strategy to improve citation\nquality significantly, as well as be used in preference optimization to\ndirectly fine-tune the models for generating better citations. The\neffectiveness of SelfCite is demonstrated by increasing citation F1 up to 5.3\npoints on the LongBench-Cite benchmark across five long-form question answering\ntasks.",
+  "hf_url": "https://huggingface.co/papers/2502.09604",
+  "arxiv_url": "https://arxiv.org/abs/2502.09604",
+  "published_at": "2025-02-13T18:55:13.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/facebookresearch/SelfCite",
+  "org": null,
+  "tags": [
+    "self-supervised",
+    "LLMs",
+    "sentence-level citations",
+    "context ablation",
+    "reward signal",
+    "best-of-N sampling",
+    "preference optimization",
+    "citation F1",
+    "LongBench-Cite"
+  ],
+  "authors": [
+    "Yung-Sung Chuang",
+    "Benjamin Cohen-Wang",
+    "Shannon Zejiang Shen",
+    "Zhaofeng Wu",
+    "Hu Xu",
+    "Xi Victoria Lin",
+    "James Glass",
+    "Shang-Wen Li",
+    "Wen-tau Yih"
+  ]
+}

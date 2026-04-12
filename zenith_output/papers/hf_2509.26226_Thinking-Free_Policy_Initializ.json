@@ -1,0 +1,31 @@
+{
+  "id": "2509.26226",
+  "title": "Thinking-Free Policy Initialization Makes Distilled Reasoning Models\n  More Effective and Efficient Reasoners",
+  "abstract": "Reinforcement Learning with Verifiable Reward (RLVR) effectively solves\ncomplex tasks but demands extremely long context lengths during training,\nleading to substantial computational costs. While multi-stage training can\npartially mitigate this, starting with overly short contexts often causes\nirreversible performance degradation, ultimately failing to reduce overall\ntraining compute significantly. In this paper, we introduce\n**T**hinking-**F**ree **P**olicy **I**nitialization (**TFPI**), a simple yet\neffective adaptation to RLVR that bridges long Chain-of-Thought (CoT)\ndistillation and standard RLVR. TFPI employs a simple *ThinkFree* operation,\nexplicitly discarding the thinking content via a direct *</think>* append, to\nreduce token usage during inference. Training with *ThinkFree*-adapted inputs\nimproves performance and lowers token consumption, even in the original\nslow-thinking mode. Extensive experiments across various benchmarks have shown\nthat TFPI accelerates RL convergence, achieves a higher performance ceiling,\nand yields more token-efficient reasoning models without specialized rewards or\ncomplex training designs. With TFPI only, we train a 4B model to reach 89.0%\naccuracy on AIME24 and 65.5% on LiveCodeBench using less than 4K H20 hours.",
+  "hf_url": "https://huggingface.co/papers/2509.26226",
+  "arxiv_url": "https://arxiv.org/abs/2509.26226",
+  "published_at": "2025-09-30T13:25:00.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/XinXU-USTC/TFPI-temp",
+  "org": "tencent",
+  "tags": [
+    "Reinforcement Learning with Verifiable Reward (RLVR)",
+    "Chain-of-Thought (CoT) distillation",
+    "ThinkFree operation",
+    "token usage",
+    "RL convergence",
+    "performance ceiling",
+    "token-efficient reasoning models",
+    "AIME24",
+    "LiveCodeBench"
+  ],
+  "authors": [
+    "Xin Xu",
+    "Cliveb AI",
+    "Kai Yang",
+    "Tianhao Chen",
+    "Yang Wang",
+    "Saiyong Yang",
+    "Can Yang"
+  ]
+}

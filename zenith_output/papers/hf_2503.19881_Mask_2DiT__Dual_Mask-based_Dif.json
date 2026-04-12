@@ -1,0 +1,37 @@
+{
+  "id": "2503.19881",
+  "title": "Mask^2DiT: Dual Mask-based Diffusion Transformer for Multi-Scene Long\n  Video Generation",
+  "abstract": "Sora has unveiled the immense potential of the Diffusion Transformer (DiT)\narchitecture in single-scene video generation. However, the more challenging\ntask of multi-scene video generation, which offers broader applications,\nremains relatively underexplored. To bridge this gap, we propose Mask^2DiT, a\nnovel approach that establishes fine-grained, one-to-one alignment between\nvideo segments and their corresponding text annotations. Specifically, we\nintroduce a symmetric binary mask at each attention layer within the DiT\narchitecture, ensuring that each text annotation applies exclusively to its\nrespective video segment while preserving temporal coherence across visual\ntokens. This attention mechanism enables precise segment-level\ntextual-to-visual alignment, allowing the DiT architecture to effectively\nhandle video generation tasks with a fixed number of scenes. To further equip\nthe DiT architecture with the ability to generate additional scenes based on\nexisting ones, we incorporate a segment-level conditional mask, which\nconditions each newly generated segment on the preceding video segments,\nthereby enabling auto-regressive scene extension. Both qualitative and\nquantitative experiments confirm that Mask^2DiT excels in maintaining visual\nconsistency across segments while ensuring semantic alignment between each\nsegment and its corresponding text description. Our project page is\nhttps://tianhao-qi.github.io/Mask2DiTProject.",
+  "hf_url": "https://huggingface.co/papers/2503.19881",
+  "arxiv_url": "https://arxiv.org/abs/2503.19881",
+  "published_at": "2025-03-25T17:46:50.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/Tianhao-Qi/Mask2DiT",
+  "org": null,
+  "tags": [
+    "Diffusion Transformer",
+    "Mask$^2$DiT",
+    "attention layer",
+    "binary mask",
+    "symmetric binary mask",
+    "temporal coherence",
+    "textual-to-visual alignment",
+    "segment-level",
+    "scene extension",
+    "conditional mask",
+    "auto-regressive scene extension",
+    "visual consistency",
+    "semantic alignment"
+  ],
+  "authors": [
+    "Tianhao Qi",
+    "Jianlong Yuan",
+    "Wanquan Feng",
+    "Shancheng Fang",
+    "Jiawei Liu",
+    "SiYu Zhou",
+    "Qian He",
+    "Hongtao Xie",
+    "Yongdong Zhang"
+  ]
+}

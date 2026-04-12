@@ -1,0 +1,37 @@
+{
+  "id": "2602.02343",
+  "title": "Why Steering Works: Toward a Unified View of Language Model Parameter Dynamics",
+  "abstract": "Methods for controlling large language models (LLMs), including local weight fine-tuning, LoRA-based adaptation, and activation-based interventions, are often studied in isolation, obscuring their connections and making comparison difficult. In this work, we present a unified view that frames these interventions as dynamic weight updates induced by a control signal, placing them within a single conceptual framework. Building on this view, we propose a unified preference-utility analysis that separates control effects into preference, defined as the tendency toward a target concept, and utility, defined as coherent and task-valid generation, and measures both on a shared log-odds scale using polarity-paired contrastive examples. Across methods, we observe a consistent trade-off between preference and utility: stronger control increases preference while predictably reducing utility. We further explain this behavior through an activation manifold perspective, in which control shifts representations along target-concept directions to enhance preference, while utility declines primarily when interventions push representations off the model's valid-generation manifold. Finally, we introduce a new steering approach SPLIT guided by this analysis that improves preference while better preserving utility. Code is available at https://github.com/zjunlp/EasyEdit/blob/main/examples/SPLIT.md.",
+  "hf_url": "https://huggingface.co/papers/2602.02343",
+  "arxiv_url": "https://arxiv.org/abs/2602.02343",
+  "published_at": "2026-02-02T17:04:36.000Z",
+  "upvotes": 13,
+  "github_url": null,
+  "org": "alibabagroup",
+  "tags": [
+    "local weight fine-tuning",
+    "LoRA-based adaptation",
+    "activation-based interventions",
+    "dynamic weight updates",
+    "preference-utility analysis",
+    "control signal",
+    "polarity-paired contrastive examples",
+    "activation manifold",
+    "valid-generation manifold",
+    "SPLIT"
+  ],
+  "authors": [
+    "Ziwen Xu",
+    "Chenyan Wu",
+    "Hengyu Sun",
+    "Haiwen Hong",
+    "Mengru Wang",
+    "Yunzhi Yao",
+    "Longtao Huang",
+    "Hui Xue",
+    "Shumin Deng",
+    "Zhixuan Chu",
+    "Huajun Chen",
+    "Ningyu Zhang"
+  ]
+}

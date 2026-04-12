@@ -1,0 +1,42 @@
+{
+  "id": "2502.06781",
+  "title": "Exploring the Limit of Outcome Reward for Learning Mathematical\n  Reasoning",
+  "abstract": "Reasoning abilities, especially those for solving complex math problems, are\ncrucial components of general intelligence. Recent advances by proprietary\ncompanies, such as o-series models of OpenAI, have made remarkable progress on\nreasoning tasks. However, the complete technical details remain unrevealed, and\nthe techniques that are believed certainly to be adopted are only reinforcement\nlearning (RL) and the long chain of thoughts. This paper proposes a new RL\nframework, termed OREAL, to pursue the performance limit that can be achieved\nthrough Outcome REwArd-based reinforcement\nLearning for mathematical reasoning tasks, where only binary outcome\nrewards are easily accessible. We theoretically prove that behavior cloning on\npositive trajectories from best-of-N (BoN) sampling is sufficient to learn the\nKL-regularized optimal policy in binary feedback environments. This formulation\nfurther implies that the rewards of negative samples should be reshaped to\nensure the gradient consistency between positive and negative samples. To\nalleviate the long-existing difficulties brought by sparse rewards in RL, which\nare even exacerbated by the partial correctness of the long chain of thought\nfor reasoning tasks, we further apply a token-level reward model to sample\nimportant tokens in reasoning trajectories for learning. With OREAL, for the\nfirst time, a 7B model can obtain 94.0 pass@1 accuracy on MATH-500 through RL,\nbeing on par with 32B models. OREAL-32B also surpasses previous 32B models\ntrained by distillation with 95.0 pass@1 accuracy on MATH-500. Our\ninvestigation also indicates the importance of initial policy models and\ntraining queries for RL. Code, models, and data will be released to benefit\nfuture researchhttps://github.com/InternLM/OREAL.",
+  "hf_url": "https://huggingface.co/papers/2502.06781",
+  "arxiv_url": "https://arxiv.org/abs/2502.06781",
+  "published_at": "2025-02-10T18:57:29.000Z",
+  "upvotes": 58,
+  "github_url": "https://github.com/internlm/oreal",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "OREAL",
+    "Outcome REwArd-based reinforcement Learning",
+    "binary outcome rewards",
+    "behavior cloning",
+    "best-of-N",
+    "KL-regularized optimal policy",
+    "token-level reward model",
+    "MATH-500",
+    "pass@1 accuracy"
+  ],
+  "authors": [
+    "Chengqi Lyu",
+    "Songyang Gao",
+    "Yuzhe Gu",
+    "Wenwei Zhang",
+    "Jianfei Gao",
+    "Kuikun Liu",
+    "Ziyi Wang",
+    "Shuaibin Li",
+    "Qian Zhao",
+    "Haian Huang",
+    "Weihan Cao",
+    "Jiangning Liu",
+    "Hongwei Liu",
+    "Junnan Liu",
+    "Songyang Zhang",
+    "Dahua Lin",
+    "Kai Chen"
+  ]
+}

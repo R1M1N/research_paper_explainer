@@ -1,0 +1,28 @@
+{
+  "id": "2507.17745",
+  "title": "Ultra3D: Efficient and High-Fidelity 3D Generation with Part Attention",
+  "abstract": "Recent advances in sparse voxel representations have significantly improved\nthe quality of 3D content generation, enabling high-resolution modeling with\nfine-grained geometry. However, existing frameworks suffer from severe\ncomputational inefficiencies due to the quadratic complexity of attention\nmechanisms in their two-stage diffusion pipelines. In this work, we propose\nUltra3D, an efficient 3D generation framework that significantly accelerates\nsparse voxel modeling without compromising quality. Our method leverages the\ncompact VecSet representation to efficiently generate a coarse object layout in\nthe first stage, reducing token count and accelerating voxel coordinate\nprediction. To refine per-voxel latent features in the second stage, we\nintroduce Part Attention, a geometry-aware localized attention mechanism that\nrestricts attention computation within semantically consistent part regions.\nThis design preserves structural continuity while avoiding unnecessary global\nattention, achieving up to 6.7x speed-up in latent generation. To support this\nmechanism, we construct a scalable part annotation pipeline that converts raw\nmeshes into part-labeled sparse voxels. Extensive experiments demonstrate that\nUltra3D supports high-resolution 3D generation at 1024 resolution and achieves\nstate-of-the-art performance in both visual fidelity and user preference.",
+  "hf_url": "https://huggingface.co/papers/2507.17745",
+  "arxiv_url": "https://arxiv.org/abs/2507.17745",
+  "published_at": "2025-07-23T17:57:16.000Z",
+  "upvotes": 36,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "sparse voxel representations",
+    "diffusion pipelines",
+    "VecSet",
+    "Part Attention",
+    "geometry-aware localized attention",
+    "part-labeled sparse voxels"
+  ],
+  "authors": [
+    "Yiwen Chen",
+    "Zhihao Li",
+    "Yikai Wang",
+    "Hu Zhang",
+    "Qin Li",
+    "Chi Zhang",
+    "Guosheng Lin"
+  ]
+}

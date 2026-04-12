@@ -1,0 +1,29 @@
+{
+  "id": "2501.08319",
+  "title": "Enhancing Automated Interpretability with Output-Centric Feature\n  Descriptions",
+  "abstract": "Automated interpretability pipelines generate natural language descriptions\nfor the concepts represented by features in large language models (LLMs), such\nas plants or the first word in a sentence. These descriptions are derived using\ninputs that activate the feature, which may be a dimension or a direction in\nthe model's representation space. However, identifying activating inputs is\ncostly, and the mechanistic role of a feature in model behavior is determined\nboth by how inputs cause a feature to activate and by how feature activation\naffects outputs. Using steering evaluations, we reveal that current pipelines\nprovide descriptions that fail to capture the causal effect of the feature on\noutputs. To fix this, we propose efficient, output-centric methods for\nautomatically generating feature descriptions. These methods use the tokens\nweighted higher after feature stimulation or the highest weight tokens after\napplying the vocabulary \"unembedding\" head directly to the feature. Our\noutput-centric descriptions better capture the causal effect of a feature on\nmodel outputs than input-centric descriptions, but combining the two leads to\nthe best performance on both input and output evaluations. Lastly, we show that\noutput-centric descriptions can be used to find inputs that activate features\npreviously thought to be \"dead\".",
+  "hf_url": "https://huggingface.co/papers/2501.08319",
+  "arxiv_url": "https://arxiv.org/abs/2501.08319",
+  "published_at": "2025-01-14T18:53:00.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/yoavgur/feature-descriptions",
+  "org": null,
+  "tags": [
+    "automated interpretability pipelines",
+    "large language models (LLMs)",
+    "feature descriptions",
+    "steering evaluations",
+    "input-centric descriptions",
+    "output-centric descriptions",
+    "feature stimulation",
+    "vocabulary \"unembedding\" head",
+    "dead features"
+  ],
+  "authors": [
+    "Yoav Gur-Arieh",
+    "Roy Mayan",
+    "Chen Agassy",
+    "Atticus Geiger",
+    "Mor Geva"
+  ]
+}

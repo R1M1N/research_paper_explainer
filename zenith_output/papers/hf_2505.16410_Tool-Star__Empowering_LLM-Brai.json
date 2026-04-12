@@ -1,0 +1,35 @@
+{
+  "id": "2505.16410",
+  "title": "Tool-Star: Empowering LLM-Brained Multi-Tool Reasoner via Reinforcement\n  Learning",
+  "abstract": "Recently, large language models (LLMs) have shown remarkable reasoning\ncapabilities via large-scale reinforcement learning (RL). However, leveraging\nthe RL algorithm to empower effective multi-tool collaborative reasoning in\nLLMs remains an open challenge. In this paper, we introduce Tool-Star, an\nRL-based framework designed to empower LLMs to autonomously invoke multiple\nexternal tools during stepwise reasoning. Tool-Star integrates six types of\ntools and incorporates systematic designs in both data synthesis and training.\nTo address the scarcity of tool-use data, we propose a general tool-integrated\nreasoning data synthesis pipeline, which combines tool-integrated prompting\nwith hint-based sampling to automatically and scalably generate tool-use\ntrajectories. A subsequent quality normalization and difficulty-aware\nclassification process filters out low-quality samples and organizes the\ndataset from easy to hard. Furthermore, we propose a two-stage training\nframework to enhance multi-tool collaborative reasoning by: (1) cold-start\nfine-tuning, which guides LLMs to explore reasoning patterns via\ntool-invocation feedback; and (2) a multi-tool self-critic RL algorithm with\nhierarchical reward design, which reinforces reward understanding and promotes\neffective tool collaboration. Experimental analyses on over 10 challenging\nreasoning benchmarks highlight the effectiveness and efficiency of Tool-Star.\nThe code is available at https://github.com/dongguanting/Tool-Star.",
+  "hf_url": "https://huggingface.co/papers/2505.16410",
+  "arxiv_url": "https://arxiv.org/abs/2505.16410",
+  "published_at": "2025-05-22T09:00:19.000Z",
+  "upvotes": 58,
+  "github_url": "https://github.com/dongguanting/Tool-Star",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "large-scale reinforcement learning",
+    "RL",
+    "multi-tool collaborative reasoning",
+    "tool-use data",
+    "tool-integrated reasoning",
+    "tool-invocation feedback",
+    "multi-tool self-critic",
+    "hierarchical reward design"
+  ],
+  "authors": [
+    "Guanting Dong",
+    "Yifei Chen",
+    "Xiaoxi Li",
+    "Jiajie Jin",
+    "Hongjin Qian",
+    "Yutao Zhu",
+    "Hangyu Mao",
+    "Guorui Zhou",
+    "Zhicheng Dou",
+    "Ji-Rong Wen"
+  ]
+}

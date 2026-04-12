@@ -1,0 +1,25 @@
+{
+  "id": "2601.19949",
+  "title": "RIR-Mega-Speech: A Reverberant Speech Corpus with Comprehensive Acoustic Metadata and Reproducible Evaluation",
+  "abstract": "Despite decades of research on reverberant speech, comparing methods remains difficult because most corpora lack per-file acoustic annotations or provide limited documentation for reproduction. We present RIR-Mega-Speech, a corpus of approximately 117.5 hours created by convolving LibriSpeech utterances with roughly 5,000 simulated room impulse responses from the RIR-Mega collection. Every file includes RT60, direct-to-reverberant ratio (DRR), and clarity index (C_{50}) computed from the source RIR using clearly defined, reproducible procedures. We also provide scripts to rebuild the dataset and reproduce all evaluation results.\n  Using Whisper small on 1,500 paired utterances, we measure 5.20% WER (95% CI: 4.69--5.78) on clean speech and 7.70% (7.04--8.35) on reverberant versions, corresponding to a paired increase of 2.50 percentage points (2.06--2.98). This represents a 48% relative degradation. WER increases monotonically with RT60 and decreases with DRR, consistent with prior perceptual studies. While the core finding that reverberation harms recognition is well established, we aim to provide the community with a standardized resource where acoustic conditions are transparent and results can be verified independently. The repository includes one-command rebuild instructions for both Windows and Linux environments.",
+  "hf_url": "https://huggingface.co/papers/2601.19949",
+  "arxiv_url": "https://arxiv.org/abs/2601.19949",
+  "published_at": "2026-01-25T22:17:18.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/mandip42/rir-mega-speech",
+  "org": null,
+  "tags": [
+    "RIR-Mega-Speech",
+    "LibriSpeech",
+    "room impulse responses",
+    "RT60",
+    "direct-to-reverberant ratio",
+    "clarity index",
+    "C50",
+    "Whisper",
+    "WER"
+  ],
+  "authors": [
+    "Mandip Goswami"
+  ]
+}

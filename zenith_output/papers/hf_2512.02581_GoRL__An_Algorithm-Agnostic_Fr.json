@@ -1,0 +1,31 @@
+{
+  "id": "2512.02581",
+  "title": "GoRL: An Algorithm-Agnostic Framework for Online Reinforcement Learning with Generative Policies",
+  "abstract": "Reinforcement learning (RL) faces a persistent tension: policies that are stable to optimize are often too simple to represent the multimodal action distributions needed for complex control. Gaussian policies provide tractable likelihoods and smooth gradients, but their unimodal form limits expressiveness. Conversely, generative policies based on diffusion or flow matching can model rich multimodal behaviors; however, in online RL, they are frequently unstable due to intractable likelihoods and noisy gradients propagating through deep sampling chains. We address this tension with a key structural principle: decoupling optimization from generation. Building on this insight, we introduce GoRL (Generative Online Reinforcement Learning), a framework that optimizes a tractable latent policy while utilizing a conditional generative decoder to synthesize actions. A two-timescale update schedule enables the latent policy to learn stably while the decoder steadily increases expressiveness, without requiring tractable action likelihoods. Across a range of continuous-control tasks, GoRL consistently outperforms both Gaussian policies and recent generative-policy baselines. Notably, on the HopperStand task, it reaches a normalized return above 870, more than 3 times that of the strongest baseline. These results demonstrate that separating optimization from generation provides a practical path to policies that are both stable and highly expressive.",
+  "hf_url": "https://huggingface.co/papers/2512.02581",
+  "arxiv_url": "https://arxiv.org/abs/2512.02581",
+  "published_at": "2025-12-02T09:49:26.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/bennidict23/GoRL",
+  "org": "NanyangTechnologicalUniversity",
+  "tags": [
+    "Gaussian policies",
+    "diffusion",
+    "flow matching",
+    "generative policies",
+    "latent policy",
+    "conditional generative decoder",
+    "two-timescale update schedule",
+    "continuous-control tasks",
+    "HopperStand task",
+    "normalized return"
+  ],
+  "authors": [
+    "Chubin Zhang",
+    "Zhenglin Wan",
+    "Feng Chen",
+    "Xingrui Yu",
+    "Ivor Tsang",
+    "Bo An"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2503.06520",
+  "title": "Seg-Zero: Reasoning-Chain Guided Segmentation via Cognitive\n  Reinforcement",
+  "abstract": "Traditional methods for reasoning segmentation rely on supervised fine-tuning\nwith categorical labels and simple descriptions, limiting its out-of-domain\ngeneralization and lacking explicit reasoning processes. To address these\nlimitations, we propose Seg-Zero, a novel framework that demonstrates\nremarkable generalizability and derives explicit chain-of-thought reasoning\nthrough cognitive reinforcement. Seg-Zero introduces a decoupled architecture\nconsisting of a reasoning model and a segmentation model. The reasoning model\ninterprets user intentions, generates explicit reasoning chains, and produces\npositional prompts, which are subsequently used by the segmentation model to\ngenerate precious pixel-level masks. We design a sophisticated reward mechanism\nthat integrates both format and accuracy rewards to effectively guide\noptimization directions. Trained exclusively via reinforcement learning with\nGRPO and without explicit reasoning data, Seg-Zero achieves robust zero-shot\ngeneralization and exhibits emergent test-time reasoning capabilities.\nExperiments show that Seg-Zero-7B achieves a zero-shot performance of 57.5 on\nthe ReasonSeg benchmark, surpassing the prior LISA-7B by 18\\%. This significant\nimprovement highlights Seg-Zero's ability to generalize across domains while\npresenting an explicit reasoning process. Code is available at\nhttps://github.com/dvlab-research/Seg-Zero.",
+  "hf_url": "https://huggingface.co/papers/2503.06520",
+  "arxiv_url": "https://arxiv.org/abs/2503.06520",
+  "published_at": "2025-03-09T08:48:51.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/dvlab-research/Seg-Zero",
+  "org": null,
+  "tags": [
+    "reasoning segmentation",
+    "supervised fine-tuning",
+    "categorical labels",
+    "explicit reasoning processes",
+    "decoupled architecture",
+    "reasoning model",
+    "segmentation model",
+    "positional prompts",
+    "cognitive reinforcement",
+    "reward mechanism",
+    "reinforcement learning",
+    "GRPO",
+    "zero-shot performance",
+    "ReasonSeg benchmark"
+  ],
+  "authors": [
+    "Yuqi Liu",
+    "Bohao Peng",
+    "Zhisheng Zhong",
+    "Zihao Yue",
+    "Fanbin Lu",
+    "Bei Yu",
+    "Jiaya Jia"
+  ]
+}

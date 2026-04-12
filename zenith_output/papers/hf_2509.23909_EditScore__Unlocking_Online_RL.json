@@ -1,0 +1,30 @@
+{
+  "id": "2509.23909",
+  "title": "EditScore: Unlocking Online RL for Image Editing via High-Fidelity\n  Reward Modeling",
+  "abstract": "Instruction-guided image editing has achieved remarkable progress, yet\ncurrent models still face challenges with complex instructions and often\nrequire multiple samples to produce a desired result. Reinforcement Learning\n(RL) offers a promising solution, but its adoption in image editing has been\nseverely hindered by the lack of a high-fidelity, efficient reward signal. In\nthis work, we present a comprehensive methodology to overcome this barrier,\ncentered on the development of a state-of-the-art, specialized reward model. We\nfirst introduce EditReward-Bench, a comprehensive benchmark to systematically\nevaluate reward models on editing quality. Building on this benchmark, we\ndevelop EditScore, a series of reward models (7B-72B) for evaluating the\nquality of instruction-guided image editing. Through meticulous data curation\nand filtering, EditScore effectively matches the performance of learning\nproprietary VLMs. Furthermore, coupled with an effective self-ensemble strategy\ntailored for the generative nature of EditScore, our largest variant even\nsurpasses GPT-5 in the benchmark. We then demonstrate that a high-fidelity\nreward model is the key to unlocking online RL for image editing. Our\nexperiments show that, while even the largest open-source VLMs fail to provide\nan effective learning signal, EditScore enables efficient and robust policy\noptimization. Applying our framework to a strong base model, OmniGen2, results\nin a final model that shows a substantial and consistent performance uplift.\nOverall, this work provides the first systematic path from benchmarking to\nreward modeling to RL training in image editing, showing that a high-fidelity,\ndomain-specialized reward model is the key to unlocking the full potential of\nRL in this domain.",
+  "hf_url": "https://huggingface.co/papers/2509.23909",
+  "arxiv_url": "https://arxiv.org/abs/2509.23909",
+  "published_at": "2025-09-28T14:28:24.000Z",
+  "upvotes": 33,
+  "github_url": "https://github.com/VectorSpaceLab/EditScore",
+  "org": "BAAI",
+  "tags": [
+    "Reinforcement Learning",
+    "reward model",
+    "EditReward-Bench",
+    "EditScore",
+    "OmniGen2",
+    "policy optimization"
+  ],
+  "authors": [
+    "Xin Luo",
+    "Jiahao Wang",
+    "Chenyuan Wu",
+    "Shitao Xiao",
+    "Xiyan Jiang",
+    "Defu Lian",
+    "Jiajun Zhang",
+    "Dong Liu",
+    "Zheng liu"
+  ]
+}

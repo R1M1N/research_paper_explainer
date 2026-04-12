@@ -1,0 +1,16 @@
+{
+  "id": "2512.22431",
+  "title": "Monadic Context Engineering",
+  "abstract": "The proliferation of Large Language Models (LLMs) has catalyzed a shift towards autonomous agents capable of complex reasoning and tool use. However, current agent architectures are frequently constructed using imperative, ad hoc patterns. This results in brittle systems plagued by difficulties in state management, error handling, and concurrency. This paper introduces Monadic Context Engineering (MCE), a novel architectural paradigm leveraging the algebraic structures of Functors, Applicative Functors, and Monads to provide a formal foundation for agent design. MCE treats agent workflows as computational contexts where cross-cutting concerns, such as state propagation, short-circuiting error handling, and asynchronous execution, are managed intrinsically by the algebraic properties of the abstraction. We demonstrate how Monads enable robust sequential composition, how Applicatives provide a principled structure for parallel execution, and crucially, how Monad Transformers allow for the systematic composition of these capabilities. This layered approach enables developers to construct complex, resilient, and efficient AI agents from simple, independently verifiable components. We further extend this framework to describe Meta-Agents, which leverage MCE for generative orchestration, dynamically creating and managing sub-agent workflows through metaprogramming. Project Page: https://github.com/yifanzhang-pro/monadic-context-engineering.",
+  "hf_url": "https://huggingface.co/papers/2512.22431",
+  "arxiv_url": "https://arxiv.org/abs/2512.22431",
+  "published_at": "2025-12-27T01:52:06.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/iiis-ai/monadic-context-engineering",
+  "org": null,
+  "tags": [],
+  "authors": [
+    "Yifan Zhang",
+    "Mengdi Wang"
+  ]
+}

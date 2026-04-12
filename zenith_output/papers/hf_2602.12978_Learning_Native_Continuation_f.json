@@ -1,0 +1,36 @@
+{
+  "id": "2602.12978",
+  "title": "Learning Native Continuation for Action Chunking Flow Policies",
+  "abstract": "Action chunking enables Vision Language Action (VLA) models to run in real time, but naive chunked execution often exhibits discontinuities at chunk boundaries. Real-Time Chunking (RTC) alleviates this issue but is external to the policy, leading to spurious multimodal switching and trajectories that are not intrinsically smooth. We propose Legato, a training-time continuation method for action-chunked flow-based VLA policies. Specifically, Legato initializes denoising from a schedule-shaped mixture of known actions and noise, exposing the model to partial action information. Moreover, Legato reshapes the learned flow dynamics to ensure that the denoising process remains consistent between training and inference under per-step guidance. Legato further uses randomized schedule condition during training to support varying inference delays and achieve controllable smoothness. Empirically, Legato produces smoother trajectories and reduces spurious multimodal switching during execution, leading to less hesitation and shorter task completion time. Extensive real-world experiments show that Legato consistently outperforms RTC across five manipulation tasks, achieving approximately 10% improvements in both trajectory smoothness and task completion time.",
+  "hf_url": "https://huggingface.co/papers/2602.12978",
+  "arxiv_url": "https://arxiv.org/abs/2602.12978",
+  "published_at": "2026-02-13T14:56:06.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Vision Language Action models",
+    "action chunking",
+    "denoising",
+    "flow-based policies",
+    "schedule-shaped mixture",
+    "randomized schedule condition",
+    "trajectory smoothness",
+    "multimodal switching",
+    "task completion time"
+  ],
+  "authors": [
+    "Yufeng Liu",
+    "Hang Yu",
+    "Juntu Zhao",
+    "Bocheng Li",
+    "Di Zhang",
+    "Mingzhu Li",
+    "Wenxuan Wu",
+    "Yingdong Hu",
+    "Junyuan Xie",
+    "Junliang Guo",
+    "Dequan Wang",
+    "Yang Gao"
+  ]
+}

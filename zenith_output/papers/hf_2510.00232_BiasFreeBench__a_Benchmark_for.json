@@ -1,0 +1,31 @@
+{
+  "id": "2510.00232",
+  "title": "BiasFreeBench: a Benchmark for Mitigating Bias in Large Language Model\n  Responses",
+  "abstract": "Existing studies on bias mitigation methods for large language models (LLMs)\nuse diverse baselines and metrics to evaluate debiasing performance, leading to\ninconsistent comparisons among them. Moreover, their evaluations are mostly\nbased on the comparison between LLMs' probabilities of biased and unbiased\ncontexts, which ignores the gap between such evaluations and real-world use\ncases where users interact with LLMs by reading model responses and expect fair\nand safe outputs rather than LLMs' probabilities. To enable consistent\nevaluation across debiasing methods and bridge this gap, we introduce\nBiasFreeBench, an empirical benchmark that comprehensively compares eight\nmainstream bias mitigation techniques (covering four prompting-based and four\ntraining-based methods) on two test scenarios (multi-choice QA and open-ended\nmulti-turn QA) by reorganizing existing datasets into a unified query-response\nsetting. We further introduce a response-level metric, Bias-Free Score, to\nmeasure the extent to which LLM responses are fair, safe, and\nanti-stereotypical. Debiasing performances are systematically compared and\nanalyzed across key dimensions: the prompting vs. training paradigm, model\nsize, and generalization of different training strategies to unseen bias types.\nWe will publicly release our benchmark, aiming to establish a unified testbed\nfor bias mitigation research.",
+  "hf_url": "https://huggingface.co/papers/2510.00232",
+  "arxiv_url": "https://arxiv.org/abs/2510.00232",
+  "published_at": "2025-09-30T19:56:54.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/xxupiano/BiasFreeBench",
+  "org": "McAuley-Lab",
+  "tags": [
+    "large language models",
+    "bias mitigation",
+    "BiasFreeBench",
+    "prompting-based methods",
+    "training-based methods",
+    "multi-choice QA",
+    "open-ended multi-turn QA",
+    "Bias-Free Score",
+    "model size",
+    "generalization"
+  ],
+  "authors": [
+    "Xin Xu",
+    "Xunzhi He",
+    "Churan Zhi",
+    "Ruizhe Chen",
+    "Julian McAuley",
+    "Zexue He"
+  ]
+}

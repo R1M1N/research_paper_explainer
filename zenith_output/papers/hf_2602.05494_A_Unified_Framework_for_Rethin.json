@@ -1,0 +1,35 @@
+{
+  "id": "2602.05494",
+  "title": "A Unified Framework for Rethinking Policy Divergence Measures in GRPO",
+  "abstract": "Reinforcement Learning with Verified Reward (RLVR) has emerged as a critical paradigm for advancing the reasoning capabilities of Large Language Models (LLMs). Most existing RLVR methods, such as GRPO and its variants, ensure stable updates by constraining policy divergence through clipping likelihood ratios. This paper introduces a unified clipping framework that characterizes existing methods via a general notion of policy divergence, encompassing both likelihood ratios and Kullback-Leibler (KL) divergences and extending to alternative measures. The framework provides a principled foundation for systematically analyzing how different policy divergence measures affect exploration and performance. We further identify the KL3 estimator, a variance-reduced Monte Carlo estimator of the KL divergence, as a key policy divergence constraint. We theoretically demonstrate that the KL3-based constraint is mathematically equivalent to an asymmetric ratio-based clipping that reallocates probability mass toward high-confidence actions, promoting stronger exploration while retaining the simplicity of GRPO-style methods. Empirical results on mathematical reasoning benchmarks demonstrate that incorporating the KL3 estimator into GRPO improves both training stability and final performance, highlighting the importance of principled policy divergence constraints in policy optimization.",
+  "hf_url": "https://huggingface.co/papers/2602.05494",
+  "arxiv_url": "https://arxiv.org/abs/2602.05494",
+  "published_at": "2026-02-05T09:56:16.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verified Reward",
+    "GRPO",
+    "policy divergence",
+    "likelihood ratios",
+    "Kullback-Leibler divergence",
+    "KL3 estimator",
+    "variance-reduced Monte Carlo estimator",
+    "policy optimization",
+    "mathematical reasoning benchmarks",
+    "training stability",
+    "final performance"
+  ],
+  "authors": [
+    "Qingyuan Wu",
+    "Yuhui Wang",
+    "Simon Sinong Zhan",
+    "Yanning Dai",
+    "Shilong Deng",
+    "Sarra Habchi",
+    "Qi Zhu",
+    "Matthias Gall\u00e9",
+    "Chao Huang"
+  ]
+}

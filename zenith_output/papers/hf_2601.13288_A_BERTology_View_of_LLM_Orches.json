@@ -1,0 +1,26 @@
+{
+  "id": "2601.13288",
+  "title": "A BERTology View of LLM Orchestrations: Token- and Layer-Selective Probes for Efficient Single-Pass Classification",
+  "abstract": "Production LLM systems often rely on separate models for safety and other classification-heavy steps, increasing latency, VRAM footprint, and operational complexity. We instead reuse computation already paid for by the serving LLM: we train lightweight probes on its hidden states and predict labels in the same forward pass used for generation. We frame classification as representation selection over the full token-layer hidden-state tensor, rather than committing to a fixed token or fixed layer (e.g., first-token logits or final-layer pooling). To implement this, we introduce a two-stage aggregator that (i) summarizes tokens within each layer and (ii) aggregates across layer summaries to form a single representation for classification. We instantiate this template with direct pooling, a 100K-parameter scoring-attention gate, and a downcast multi-head self-attention (MHA) probe with up to 35M trainable parameters. Across safety and sentiment benchmarks our probes improve over logit-only reuse (e.g., MULI) and are competitive with substantially larger task-specific baselines, while preserving near-serving latency and avoiding the VRAM and latency costs of a separate guard-model pipeline.",
+  "hf_url": "https://huggingface.co/papers/2601.13288",
+  "arxiv_url": "https://arxiv.org/abs/2601.13288",
+  "published_at": "2026-01-19T18:40:29.000Z",
+  "upvotes": 13,
+  "github_url": null,
+  "org": "UdeSA",
+  "tags": [
+    "hidden states",
+    "token-layer hidden-state tensor",
+    "representation selection",
+    "two-stage aggregator",
+    "pooling",
+    "attention gate",
+    "multi-head self-attention",
+    "probes",
+    "classification"
+  ],
+  "authors": [
+    "Gonzalo Ariel Meyoyan",
+    "Luciano Del Corro"
+  ]
+}

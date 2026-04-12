@@ -1,0 +1,32 @@
+{
+  "id": "2505.22453",
+  "title": "Unsupervised Post-Training for Multi-Modal LLM Reasoning via GRPO",
+  "abstract": "Improving Multi-modal Large Language Models (MLLMs) in the post-training\nstage typically relies on supervised fine-tuning (SFT) or reinforcement\nlearning (RL). However, these supervised methods require expensive and manually\nannotated multi-modal data--an ultimately unsustainable resource. While recent\nefforts have explored unsupervised post-training, their methods are complex and\ndifficult to iterate. In this work, we are the first to investigate the use of\nGRPO, a stable and scalable online RL algorithm, for enabling continual\nself-improvement without any external supervision. We propose MM-UPT, a simple\nyet effective framework for unsupervised post-training of MLLMs. MM-UPT builds\nupon GRPO, replacing traditional reward signals with a self-rewarding mechanism\nbased on majority voting over multiple sampled responses. Our experiments\ndemonstrate that MM-UPT significantly improves the reasoning ability of\nQwen2.5-VL-7B (e.g., 66.3 %rightarrow72.9 % on MathVista, 62.9\n%rightarrow68.7 % on We-Math), using standard dataset without ground truth\nlabels. MM-UPT also outperforms prior unsupervised baselines and even\napproaches the results of supervised GRPO. Furthermore, we show that\nincorporating synthetic questions, generated solely by MLLM itself, can boost\nperformance as well, highlighting a promising approach for scalable\nself-improvement. Overall, MM-UPT offers a new paradigm for continual,\nautonomous enhancement of MLLMs in the absence of external supervision. Our\ncode is available at https://github.com/waltonfuture/MM-UPT.",
+  "hf_url": "https://huggingface.co/papers/2505.22453",
+  "arxiv_url": "https://arxiv.org/abs/2505.22453",
+  "published_at": "2025-05-28T15:11:16.000Z",
+  "upvotes": 46,
+  "github_url": "https://github.com/waltonfuture/MM-UPT",
+  "org": null,
+  "tags": [
+    "GRPO",
+    "MM-UPT",
+    "reinforcement learning",
+    "unsupervised post-training",
+    "multi-modal large language models",
+    "self-rewarding mechanism",
+    "majority voting",
+    "synthetic questions",
+    "MathVista",
+    "We-Math"
+  ],
+  "authors": [
+    "Lai Wei",
+    "Yuting Li",
+    "Chen Wang",
+    "Yue Wang",
+    "Linghe Kong",
+    "Weiran Huang",
+    "Lichao Sun"
+  ]
+}

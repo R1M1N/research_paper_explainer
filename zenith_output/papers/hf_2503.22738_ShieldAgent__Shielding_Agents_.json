@@ -1,0 +1,27 @@
+{
+  "id": "2503.22738",
+  "title": "ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning",
+  "abstract": "Autonomous agents powered by foundation models have seen widespread adoption\nacross various real-world applications. However, they remain highly vulnerable\nto malicious instructions and attacks, which can result in severe consequences\nsuch as privacy breaches and financial losses. More critically, existing\nguardrails for LLMs are not applicable due to the complex and dynamic nature of\nagents. To tackle these challenges, we propose ShieldAgent, the first guardrail\nagent designed to enforce explicit safety policy compliance for the action\ntrajectory of other protected agents through logical reasoning. Specifically,\nShieldAgent first constructs a safety policy model by extracting verifiable\nrules from policy documents and structuring them into a set of action-based\nprobabilistic rule circuits. Given the action trajectory of the protected\nagent, ShieldAgent retrieves relevant rule circuits and generates a shielding\nplan, leveraging its comprehensive tool library and executable code for formal\nverification. In addition, given the lack of guardrail benchmarks for agents,\nwe introduce ShieldAgent-Bench, a dataset with 3K safety-related pairs of agent\ninstructions and action trajectories, collected via SOTA attacks across 6 web\nenvironments and 7 risk categories. Experiments show that ShieldAgent achieves\nSOTA on ShieldAgent-Bench and three existing benchmarks, outperforming prior\nmethods by 11.3% on average with a high recall of 90.1%. Additionally,\nShieldAgent reduces API queries by 64.7% and inference time by 58.2%,\ndemonstrating its high precision and efficiency in safeguarding agents.",
+  "hf_url": "https://huggingface.co/papers/2503.22738",
+  "arxiv_url": "https://arxiv.org/abs/2503.22738",
+  "published_at": "2025-03-26T17:58:40.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/BillChan226/ShieldAgent",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "ShieldAgent",
+    "safety policy compliance",
+    "action trajectory",
+    "logical reasoning",
+    "probabilistic rule circuits",
+    "ShieldAgent-Bench",
+    "API queries",
+    "inference time"
+  ],
+  "authors": [
+    "Zhaorun Chen",
+    "Mintong Kang",
+    "Bo Li"
+  ]
+}

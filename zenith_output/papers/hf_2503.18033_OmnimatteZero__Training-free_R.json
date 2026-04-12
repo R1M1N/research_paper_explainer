@@ -1,0 +1,26 @@
+{
+  "id": "2503.18033",
+  "title": "OmnimatteZero: Training-free Real-time Omnimatte with Pre-trained Video\n  Diffusion Models",
+  "abstract": "Omnimatte aims to decompose a given video into semantically meaningful\nlayers, including the background and individual objects along with their\nassociated effects, such as shadows and reflections. Existing methods often\nrequire extensive training or costly self-supervised optimization. In this\npaper, we present OmnimatteZero, a training-free approach that leverages\noff-the-shelf pre-trained video diffusion models for omnimatte. It can remove\nobjects from videos, extract individual object layers along with their effects,\nand composite those objects onto new videos. We accomplish this by adapting\nzero-shot image inpainting techniques for video object removal, a task they\nfail to handle effectively out-of-the-box. We then show that self-attention\nmaps capture information about the object and its footprints and use them to\ninpaint the object's effects, leaving a clean background. Additionally, through\nsimple latent arithmetic, object layers can be isolated and recombined\nseamlessly with new video layers to produce new videos. Evaluations show that\nOmnimatteZero not only achieves superior performance in terms of background\nreconstruction but also sets a new record for the fastest Omnimatte approach,\nachieving real-time performance with minimal frame runtime.",
+  "hf_url": "https://huggingface.co/papers/2503.18033",
+  "arxiv_url": "https://arxiv.org/abs/2503.18033",
+  "published_at": "2025-03-23T11:26:48.000Z",
+  "upvotes": 30,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "video diffusion models",
+    "zero-shot image inpainting",
+    "self-attention maps",
+    "latent arithmetic",
+    "object removal",
+    "video compositing"
+  ],
+  "authors": [
+    "Dvir Samuel",
+    "Matan Levy",
+    "Nir Darshan",
+    "Gal Chechik",
+    "Rami Ben-Ari"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2508.04676",
+  "title": "GeRe: Towards Efficient Anti-Forgetting in Continual Learning of LLM via\n  General Samples Replay",
+  "abstract": "The continual learning capability of large language models (LLMs) is crucial\nfor advancing artificial general intelligence. However, continual fine-tuning\nLLMs across various domains often suffers from catastrophic forgetting,\ncharacterized by: 1) significant forgetting of their general capabilities, and\n2) sharp performance declines in previously learned tasks. To simultaneously\naddress both issues in a simple yet stable manner, we propose General Sample\nReplay (GeRe), a framework that use usual pretraining texts for efficient\nanti-forgetting. Beyond revisiting the most prevalent replay-based practices\nunder GeRe, we further leverage neural states to introduce a enhanced\nactivation states constrained optimization method using threshold-based margin\n(TM) loss, which maintains activation state consistency during replay learning.\nWe are the first to validate that a small, fixed set of pre-collected general\nreplay samples is sufficient to resolve both concerns--retaining general\ncapabilities while promoting overall performance across sequential tasks.\nIndeed, the former can inherently facilitate the latter. Through controlled\nexperiments, we systematically compare TM with different replay strategies\nunder the GeRe framework, including vanilla label fitting, logit imitation via\nKL divergence and feature imitation via L1/L2 losses. Results demonstrate that\nTM consistently improves performance and exhibits better robustness. Our work\npaves the way for efficient replay of LLMs for the future. Our code and data\nare available at https://github.com/Qznan/GeRe.",
+  "hf_url": "https://huggingface.co/papers/2508.04676",
+  "arxiv_url": "https://arxiv.org/abs/2508.04676",
+  "published_at": "2025-08-06T17:42:22.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/Qznan/GeRe",
+  "org": null,
+  "tags": [
+    "continual learning",
+    "large language models",
+    "catastrophic forgetting",
+    "General Sample Replay",
+    "GeRe",
+    "neural states",
+    "enhanced activation states constrained optimization",
+    "threshold-based margin",
+    "TM loss",
+    "replay learning",
+    "vanilla label fitting",
+    "logit imitation",
+    "feature imitation"
+  ],
+  "authors": [
+    "Yunan Zhang",
+    "Shuoran Jiang",
+    "Mengchen Zhao",
+    "Yuefeng Li",
+    "Yang Fan",
+    "Xiangping Wu",
+    "Qingcai Chen"
+  ]
+}

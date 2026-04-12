@@ -1,0 +1,40 @@
+{
+  "id": "2507.12566",
+  "title": "Mono-InternVL-1.5: Towards Cheaper and Faster Monolithic Multimodal\n  Large Language Models",
+  "abstract": "This paper focuses on monolithic Multimodal Large Language Models (MLLMs),\nwhich integrate visual encoding and language decoding into a single model.\nExisting structures and pre-training strategies for monolithic MLLMs often\nsuffer from unstable optimization and catastrophic forgetting. To address these\nchallenges, our key idea is to embed a new visual parameter space into a\npre-trained LLM, enabling stable learning of visual knowledge from noisy data\nvia delta tuning. Based on this principle, we first introduce Mono-InternVL, an\nadvanced monolithic MLLM that incorporates a set of visual experts through a\nmultimodal mixture-of-experts architecture. In addition, we design an\ninnovative Endogenous Visual Pre-training (EViP) for Mono-InternVL to maximize\nits visual capabilities via progressive learning. Mono-InternVL achieves\ncompetitive performance against existing MLLMs but also leads to relatively\nexpensive data cost. Therefore, we further present Mono-InternVL-1.5, a cheaper\nand stronger monolithic MLLM equipped with an improved EViP (EViP++). EViP++\nintroduces additional visual attention experts to Mono-InternVL-1.5 and\nre-organizes the pre-training process in an efficient manner. During inference,\nit includes a fused CUDA kernel to speed up its MoE operations. With these\ndesigns, Mono-InternVL-1.5 significantly reduces training and inference costs,\nwhile still maintaining competitive performance with Mono-InternVL. To evaluate\nour approach, we conduct extensive experiments across 15 benchmarks. Results\ndemonstrate that Mono-InternVL outperforms existing monolithic MLLMs on 12 out\nof 15 benchmarks, e.g., +114-point improvement over Emu3 on OCRBench. Compared\nto its modular counterpart, i.e., InternVL-1.5, Mono-InternVL-1.5 achieves\nsimilar multimodal performance while reducing first-token latency by up to 69%.\nCode and models are released at https://github.com/OpenGVLab/Mono-InternVL.",
+  "hf_url": "https://huggingface.co/papers/2507.12566",
+  "arxiv_url": "https://arxiv.org/abs/2507.12566",
+  "published_at": "2025-07-16T18:31:23.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/OpenGVLab/Mono-InternVL",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "monolithic MLLMs",
+    "visual parameter space",
+    "delta tuning",
+    "multimodal mixture-of-experts architecture",
+    "Endogenous Visual Pre-training",
+    "EViP",
+    "EViP++",
+    "visual attention experts",
+    "CUDA kernel",
+    "MoE operations",
+    "OCRBench",
+    "first-token latency"
+  ],
+  "authors": [
+    "Gen Luo",
+    "Wenhan Dou",
+    "Wenhao Li",
+    "Zhaokai Wang",
+    "Xue Yang",
+    "Changyao Tian",
+    "Hao Li",
+    "Weiyun Wang",
+    "Wenhai Wang",
+    "Xizhou Zhu",
+    "Yu Qiao",
+    "Jifeng Dai"
+  ]
+}

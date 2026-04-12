@@ -1,0 +1,29 @@
+{
+  "id": "2504.17069",
+  "title": "Distilling semantically aware orders for autoregressive image generation",
+  "abstract": "Autoregressive patch-based image generation has recently shown competitive\nresults in terms of image quality and scalability. It can also be easily\nintegrated and scaled within Vision-Language models. Nevertheless,\nautoregressive models require a defined order for patch generation. While a\nnatural order based on the dictation of the words makes sense for text\ngeneration, there is no inherent generation order that exists for image\ngeneration. Traditionally, a raster-scan order (from top-left to bottom-right)\nguides autoregressive image generation models. In this paper, we argue that\nthis order is suboptimal, as it fails to respect the causality of the image\ncontent: for instance, when conditioned on a visual description of a sunset, an\nautoregressive model may generate clouds before the sun, even though the color\nof clouds should depend on the color of the sun and not the inverse. In this\nwork, we show that first by training a model to generate patches in\nany-given-order, we can infer both the content and the location (order) of each\npatch during generation. Secondly, we use these extracted orders to finetune\nthe any-given-order model to produce better-quality images. Through our\nexperiments, we show on two datasets that this new generation method produces\nbetter images than the traditional raster-scan approach, with similar training\ncosts and no extra annotations.",
+  "hf_url": "https://huggingface.co/papers/2504.17069",
+  "arxiv_url": "https://arxiv.org/abs/2504.17069",
+  "published_at": "2025-04-23T19:33:58.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "autoregressive patch-based image generation",
+    "Vision-Language models",
+    "raster-scan order",
+    "causality of image content",
+    "any-given-order model",
+    "patch generation"
+  ],
+  "authors": [
+    "Rishav Pramanik",
+    "Antoine Poupon",
+    "Juan A. Rodriguez",
+    "Masih Aminbeidokhti",
+    "David Vazquez",
+    "Christopher Pal",
+    "Zhaozheng Yin",
+    "Marco Pedersoli"
+  ]
+}

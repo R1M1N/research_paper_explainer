@@ -1,0 +1,30 @@
+{
+  "id": "2502.05364",
+  "title": "Hypencoder: Hypernetworks for Information Retrieval",
+  "abstract": "The vast majority of retrieval models depend on vector inner products to\nproduce a relevance score between a query and a document. This naturally limits\nthe expressiveness of the relevance score that can be employed. We propose a\nnew paradigm, instead of producing a vector to represent the query we produce a\nsmall neural network which acts as a learned relevance function. This small\nneural network takes in a representation of the document, in this paper we use\na single vector, and produces a scalar relevance score. To produce the little\nneural network we use a hypernetwork, a network that produce the weights of\nother networks, as our query encoder or as we call it a Hypencoder. Experiments\non in-domain search tasks show that Hypencoder is able to significantly\noutperform strong dense retrieval models and has higher metrics then reranking\nmodels and models an order of magnitude larger. Hypencoder is also shown to\ngeneralize well to out-of-domain search tasks. To assess the extent of\nHypencoder's capabilities, we evaluate on a set of hard retrieval tasks\nincluding tip-of-the-tongue retrieval and instruction-following retrieval tasks\nand find that the performance gap widens substantially compared to standard\nretrieval tasks. Furthermore, to demonstrate the practicality of our method we\nimplement an approximate search algorithm and show that our model is able to\nsearch 8.8M documents in under 60ms.",
+  "hf_url": "https://huggingface.co/papers/2502.05364",
+  "arxiv_url": "https://arxiv.org/abs/2502.05364",
+  "published_at": "2025-02-07T22:31:38.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/jfkback/hypencoder-paper",
+  "org": null,
+  "tags": [
+    "retrieval models",
+    "vector inner products",
+    "relevance score",
+    "neural network",
+    "hypernetwork",
+    "Hypencoder",
+    "in-domain search tasks",
+    "reranking models",
+    "out-of-domain search tasks",
+    "tip-of-the-tongue retrieval",
+    "instruction-following retrieval tasks",
+    "approximate search algorithm"
+  ],
+  "authors": [
+    "Julian Killingback",
+    "Hansi Zeng",
+    "Hamed Zamani"
+  ]
+}

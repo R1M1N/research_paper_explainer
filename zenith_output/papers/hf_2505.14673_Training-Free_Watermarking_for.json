@@ -1,0 +1,32 @@
+{
+  "id": "2505.14673",
+  "title": "Training-Free Watermarking for Autoregressive Image Generation",
+  "abstract": "Invisible image watermarking can protect image ownership and prevent\nmalicious misuse of visual generative models. However, existing generative\nwatermarking methods are mainly designed for diffusion models while\nwatermarking for autoregressive image generation models remains largely\nunderexplored. We propose IndexMark, a training-free watermarking framework for\nautoregressive image generation models. IndexMark is inspired by the redundancy\nproperty of the codebook: replacing autoregressively generated indices with\nsimilar indices produces negligible visual differences. The core component in\nIndexMark is a simple yet effective match-then-replace method, which carefully\nselects watermark tokens from the codebook based on token similarity, and\npromotes the use of watermark tokens through token replacement, thereby\nembedding the watermark without affecting the image quality. Watermark\nverification is achieved by calculating the proportion of watermark tokens in\ngenerated images, with precision further improved by an Index Encoder.\nFurthermore, we introduce an auxiliary validation scheme to enhance robustness\nagainst cropping attacks. Experiments demonstrate that IndexMark achieves\nstate-of-the-art performance in terms of image quality and verification\naccuracy, and exhibits robustness against various perturbations, including\ncropping, noises, Gaussian blur, random erasing, color jittering, and JPEG\ncompression.",
+  "hf_url": "https://huggingface.co/papers/2505.14673",
+  "arxiv_url": "https://arxiv.org/abs/2505.14673",
+  "published_at": "2025-05-20T17:58:02.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/maifoundations/IndexMark",
+  "org": "HKBU",
+  "tags": [
+    "autoregressive image generation models",
+    "IndexMark",
+    "codebook",
+    "token similarity",
+    "watermark tokens",
+    "token replacement",
+    "Index Encoder",
+    "cropping attacks",
+    "verification accuracy",
+    "Gaussian blur",
+    "random erasing",
+    "color jittering",
+    "JPEG compression"
+  ],
+  "authors": [
+    "Yu Tong",
+    "Zihao Pan",
+    "Shuai Yang",
+    "Kaiyang Zhou"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2506.20480",
+  "title": "GPTailor: Large Language Model Pruning Through Layer Cutting and\n  Stitching",
+  "abstract": "Large language models (LLMs) have shown remarkable capabilities in language\nunderstanding and generation. However, such impressive capability typically\ncomes with a substantial model size, which presents significant challenges in\ndeployment and inference. While structured pruning of model parameters offers a\npromising way to reduce computational costs at deployment time, current methods\nprimarily focus on single model pruning. In this work, we develop a novel\nstrategy to compress models by strategically combining or merging layers from\nfinetuned model variants, which preserves the original model's abilities by\naggregating capabilities accentuated in different finetunes. We pose the\noptimal tailoring of these LLMs as a zero-order optimization problem, adopting\na search space that supports three different operations: (1) Layer removal, (2)\nLayer selection from different candidate models, and (3) Layer merging. Our\nexperiments demonstrate that this approach leads to competitive model pruning,\nfor example, for the Llama2-13B model families, our compressed models maintain\napproximately 97.3\\% of the original performance while removing sim25% of\nparameters, significantly outperforming previous state-of-the-art methods. The\ncode is available at https://github.com/Guinan-Su/auto-merge-llm.",
+  "hf_url": "https://huggingface.co/papers/2506.20480",
+  "arxiv_url": "https://arxiv.org/abs/2506.20480",
+  "published_at": "2025-06-25T14:24:59.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/Guinan-Su/auto-merge-llm",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "structured pruning",
+    "layer removal",
+    "layer selection",
+    "layer merging",
+    "zero-order optimization",
+    "Llama2-13B"
+  ],
+  "authors": [
+    "Guinan Su",
+    "Li Shen",
+    "Lu Yin",
+    "Shiwei Liu",
+    "Yanwu Yang",
+    "Jonas Geiping"
+  ]
+}

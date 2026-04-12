@@ -1,0 +1,31 @@
+{
+  "id": "2507.14295",
+  "title": "A Simple \"Try Again\" Can Elicit Multi-Turn LLM Reasoning",
+  "abstract": "Multi-turn problem solving is critical yet challenging for Large Reasoning\nModels (LRMs) to reflect on their reasoning and revise from feedback. Existing\nReinforcement Learning (RL) methods train large reasoning models on a\nsingle-turn paradigm with verifiable rewards. However, we observe that models\ntrained with existing RL paradigms often lose their ability to solve problems\nacross multiple turns and struggle to revise answers based on contextual\nfeedback, leading to repetitive responses. We ask: can LRMs learn to reflect\ntheir answers in a multi-turn context? In this work, we find that training\nmodels with multi-turn RL using only unary feedback (e.g., \"Let's try again\")\nafter wrong answers can improve both single-turn performance and multi-turn\nreasoning. We introduce Unary Feedback as Observation (UFO) for reinforcement\nlearning, which uses minimal yet common unary user feedback during iterative\nproblem solving. It can be easily applied to existing single-turn RL training\nsetups. Experimental results show that RL training with UFO keeps single-turn\nperformance and improves multi-turn reasoning accuracy by up to 14%, enabling\nlanguage models to better react to feedback in multi-turn problem solving. To\nfurther minimize the number of turns needed for a correct answer while\nencouraging diverse reasoning when mistakes occur, we design reward structures\nthat guide models to produce careful and deliberate answers in each turn. Code:\nhttps://github.com/lichengliu03/unary-feedback",
+  "hf_url": "https://huggingface.co/papers/2507.14295",
+  "arxiv_url": "https://arxiv.org/abs/2507.14295",
+  "published_at": "2025-07-18T18:07:38.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/lichengliu03/unary-feedback",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning",
+    "RL",
+    "multi-turn RL",
+    "unary feedback",
+    "single-turn performance",
+    "multi-turn reasoning",
+    "UFO",
+    "reward structures"
+  ],
+  "authors": [
+    "Licheng Liu",
+    "Zihan Wang",
+    "Linjie Li",
+    "Chenwei Xu",
+    "Yiping Lu",
+    "Han Liu",
+    "Avirup Sil",
+    "Manling Li"
+  ]
+}

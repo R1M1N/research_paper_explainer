@@ -1,0 +1,36 @@
+{
+  "id": "2510.27545",
+  "title": "EBT-Policy: Energy Unlocks Emergent Physical Reasoning Capabilities",
+  "abstract": "Implicit policies parameterized by generative models, such as Diffusion\nPolicy, have become the standard for policy learning and Vision-Language-Action\n(VLA) models in robotics. However, these approaches often suffer from high\ncomputational cost, exposure bias, and unstable inference dynamics, which lead\nto divergence under distribution shifts. Energy-Based Models (EBMs) address\nthese issues by learning energy landscapes end-to-end and modeling equilibrium\ndynamics, offering improved robustness and reduced exposure bias. Yet, policies\nparameterized by EBMs have historically struggled to scale effectively. Recent\nwork on Energy-Based Transformers (EBTs) demonstrates the scalability of EBMs\nto high-dimensional spaces, but their potential for solving core challenges in\nphysically embodied models remains underexplored. We introduce a new\nenergy-based architecture, EBT-Policy, that solves core issues in robotic and\nreal-world settings. Across simulated and real-world tasks, EBT-Policy\nconsistently outperforms diffusion-based policies, while requiring less\ntraining and inference computation. Remarkably, on some tasks it converges\nwithin just two inference steps, a 50x reduction compared to Diffusion Policy's\n100. Moreover, EBT-Policy exhibits emergent capabilities not seen in prior\nmodels, such as zero-shot recovery from failed action sequences using only\nbehavior cloning and without explicit retry training. By leveraging its scalar\nenergy for uncertainty-aware inference and dynamic compute allocation,\nEBT-Policy offers a promising path toward robust, generalizable robot behavior\nunder distribution shifts.",
+  "hf_url": "https://huggingface.co/papers/2510.27545",
+  "arxiv_url": "https://arxiv.org/abs/2510.27545",
+  "published_at": "2025-10-31T15:21:05.000Z",
+  "upvotes": 50,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Diffusion Policy",
+    "Energy-Based Models",
+    "EBMs",
+    "Energy-Based Transformers",
+    "EBTs",
+    "EBT-Policy",
+    "energy landscapes",
+    "equilibrium dynamics",
+    "distribution shifts",
+    "zero-shot recovery",
+    "behavior cloning",
+    "uncertainty-aware inference",
+    "dynamic compute allocation"
+  ],
+  "authors": [
+    "Travis Davies",
+    "Yiqi Huang",
+    "Alexi Gladstone",
+    "Yunxin Liu",
+    "Xiang Chen",
+    "Heng Ji",
+    "Huxian Liu",
+    "Luhui Hu"
+  ]
+}

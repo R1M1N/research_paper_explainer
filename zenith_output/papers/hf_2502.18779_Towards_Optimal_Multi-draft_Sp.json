@@ -1,0 +1,34 @@
+{
+  "id": "2502.18779",
+  "title": "Towards Optimal Multi-draft Speculative Decoding",
+  "abstract": "Large Language Models (LLMs) have become an indispensable part of natural\nlanguage processing tasks. However, autoregressive sampling has become an\nefficiency bottleneck. Multi-Draft Speculative Decoding (MDSD) is a recent\napproach where, when generating each token, a small draft model generates\nmultiple drafts, and the target LLM verifies them in parallel, ensuring that\nthe final output conforms to the target model distribution. The two main design\nchoices in MDSD are the draft sampling method and the verification algorithm.\nFor a fixed draft sampling method, the optimal acceptance rate is a solution to\nan optimal transport problem, but the complexity of this problem makes it\ndifficult to solve for the optimal acceptance rate and measure the gap between\nexisting verification algorithms and the theoretical upper bound. This paper\ndiscusses the dual of the optimal transport problem, providing a way to\nefficiently compute the optimal acceptance rate. For the first time, we measure\nthe theoretical upper bound of MDSD efficiency for vocabulary sizes in the\nthousands and quantify the gap between existing verification algorithms and\nthis bound. We also compare different draft sampling methods based on their\noptimal acceptance rates. Our results show that the draft sampling method\nstrongly influences the optimal acceptance rate, with sampling without\nreplacement outperforming sampling with replacement. Additionally, existing\nverification algorithms do not reach the theoretical upper bound for both\nwithout replacement and with replacement sampling. Our findings suggest that\ncarefully designed draft sampling methods can potentially improve the optimal\nacceptance rate and enable the development of verification algorithms that\nclosely match the theoretical upper bound.",
+  "hf_url": "https://huggingface.co/papers/2502.18779",
+  "arxiv_url": "https://arxiv.org/abs/2502.18779",
+  "published_at": "2025-02-26T03:22:44.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "autoregressive sampling",
+    "Multi-Draft Speculative Decoding",
+    "draft model",
+    "target LLM",
+    "draft sampling method",
+    "verification algorithm",
+    "optimal transport problem",
+    "optimal acceptance rate",
+    "theoretical upper bound",
+    "sampling without replacement",
+    "sampling with replacement"
+  ],
+  "authors": [
+    "Zhengmian Hu",
+    "Tong Zheng",
+    "Vignesh Viswanathan",
+    "Ziyi Chen",
+    "Ryan A. Rossi",
+    "Yihan Wu",
+    "Dinesh Manocha",
+    "Heng Huang"
+  ]
+}

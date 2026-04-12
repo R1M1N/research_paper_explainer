@@ -1,0 +1,31 @@
+{
+  "id": "2508.08940",
+  "title": "Train Long, Think Short: Curriculum Learning for Efficient Reasoning",
+  "abstract": "Recent work on enhancing the reasoning abilities of large language models\n(LLMs) has introduced explicit length control as a means of constraining\ncomputational cost while preserving accuracy. However, existing approaches rely\non fixed-length training budgets, which do not take advantage of the natural\nprogression from exploration to compression during learning. In this work, we\npropose a curriculum learning strategy for length-controlled reasoning using\nGroup Relative Policy Optimization (GRPO). Our method starts with generous\ntoken budgets and gradually tightens them over training, encouraging models to\nfirst discover effective solution strategies and then distill them into more\nconcise reasoning traces. We augment GRPO with a reward function that balances\nthree signals: task correctness (via verifier feedback), length efficiency, and\nformatting adherence (via structural tags). Experiments on GSM8K, MATH500,\nSVAMP, College Math, and GSM+ demonstrate that curriculum-based training\nconsistently outperforms fixed-budget baselines at the same final budget,\nachieving higher accuracy and significantly improved token efficiency. We\nfurther ablate the impact of reward weighting and decay schedule design,\nshowing that progressive constraint serves as a powerful inductive bias for\ntraining efficient reasoning models. Our code and checkpoints are released at:\nhttps://github.com/hammoudhasan/curriculum_grpo.",
+  "hf_url": "https://huggingface.co/papers/2508.08940",
+  "arxiv_url": "https://arxiv.org/abs/2508.08940",
+  "published_at": "2025-08-12T13:48:03.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/hammoudhasan/curriculum_grpo",
+  "org": null,
+  "tags": [
+    "Group Relative Policy Optimization (GRPO)",
+    "curriculum learning",
+    "token budgets",
+    "verifier feedback",
+    "structural tags",
+    "GSM8K",
+    "MATH500",
+    "SVAMP",
+    "College Math",
+    "GSM+"
+  ],
+  "authors": [
+    "Hasan Abed Al Kader Hammoud",
+    "Kumail Alhamoud",
+    "Abed Hammoud",
+    "Elie Bou-Zeid",
+    "Marzyeh Ghassemi",
+    "Bernard Ghanem"
+  ]
+}

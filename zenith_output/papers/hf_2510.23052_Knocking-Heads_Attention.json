@@ -1,0 +1,34 @@
+{
+  "id": "2510.23052",
+  "title": "Knocking-Heads Attention",
+  "abstract": "Multi-head attention (MHA) has become the cornerstone of modern large\nlanguage models, enhancing representational capacity through parallel attention\nheads. However, increasing the number of heads inherently weakens individual\nhead capacity, and existing attention mechanisms - whether standard MHA or its\nvariants like grouped-query attention (GQA) and grouped-tied attention (GTA) -\nsimply concatenate outputs from isolated heads without strong interaction. To\naddress this limitation, we propose knocking-heads attention (KHA), which\nenables attention heads to \"knock\" on each other - facilitating cross-head\nfeature-level interactions before the scaled dot-product attention. This is\nachieved by applying a shared, diagonally-initialized projection matrix across\nall heads. The diagonal initialization preserves head-specific specialization\nat the start of training while allowing the model to progressively learn\nintegrated cross-head representations. KHA adds only minimal parameters and\nFLOPs and can be seamlessly integrated into MHA, GQA, GTA, and other attention\nvariants. We validate KHA by training a 6.1B parameter MoE model (1.01B\nactivated) on 1T high-quality tokens. Compared to baseline attention\nmechanisms, KHA brings superior and more stable training dynamics, achieving\nbetter performance across downstream tasks.",
+  "hf_url": "https://huggingface.co/papers/2510.23052",
+  "arxiv_url": "https://arxiv.org/abs/2510.23052",
+  "published_at": "2025-10-27T06:28:58.000Z",
+  "upvotes": 30,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "multi-head attention",
+    "MHA",
+    "grouped-query attention",
+    "GQA",
+    "grouped-tied attention",
+    "GTA",
+    "knocking-heads attention",
+    "KHA",
+    "scaled dot-product attention",
+    "parameter-efficient",
+    "MoE",
+    "high-quality tokens",
+    "training dynamics",
+    "downstream tasks"
+  ],
+  "authors": [
+    "Zhanchao Zhou",
+    "Xiaodong Chen",
+    "Haoxing Chen",
+    "Zhenzhong Lan",
+    "Jianguo Li"
+  ]
+}

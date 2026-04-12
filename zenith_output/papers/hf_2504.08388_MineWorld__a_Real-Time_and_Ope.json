@@ -1,0 +1,30 @@
+{
+  "id": "2504.08388",
+  "title": "MineWorld: a Real-Time and Open-Source Interactive World Model on\n  Minecraft",
+  "abstract": "World modeling is a crucial task for enabling intelligent agents to\neffectively interact with humans and operate in dynamic environments. In this\nwork, we propose MineWorld, a real-time interactive world model on Minecraft,\nan open-ended sandbox game which has been utilized as a common testbed for\nworld modeling. MineWorld is driven by a visual-action autoregressive\nTransformer, which takes paired game scenes and corresponding actions as input,\nand generates consequent new scenes following the actions. Specifically, by\ntransforming visual game scenes and actions into discrete token ids with an\nimage tokenizer and an action tokenizer correspondingly, we consist the model\ninput with the concatenation of the two kinds of ids interleaved. The model is\nthen trained with next token prediction to learn rich representations of game\nstates as well as the conditions between states and actions simultaneously. In\ninference, we develop a novel parallel decoding algorithm that predicts the\nspatial redundant tokens in each frame at the same time, letting models in\ndifferent scales generate 4 to 7 frames per second and enabling real-time\ninteractions with game players. In evaluation, we propose new metrics to assess\nnot only visual quality but also the action following capacity when generating\nnew scenes, which is crucial for a world model. Our comprehensive evaluation\nshows the efficacy of MineWorld, outperforming SoTA open-sourced diffusion\nbased world models significantly. The code and model have been released.",
+  "hf_url": "https://huggingface.co/papers/2504.08388",
+  "arxiv_url": "https://arxiv.org/abs/2504.08388",
+  "published_at": "2025-04-11T09:41:04.000Z",
+  "upvotes": 42,
+  "github_url": "https://github.com/microsoft/MineWorld",
+  "org": null,
+  "tags": [
+    "visual-action autoregressive Transformer",
+    "image tokenizer",
+    "action tokenizer",
+    "next token prediction",
+    "parallel decoding algorithm",
+    "visual quality",
+    "action following capacity",
+    "world modeling"
+  ],
+  "authors": [
+    "Junliang Guo",
+    "Yang Ye",
+    "Tianyu He",
+    "Haoyu Wu",
+    "Yushu Jiang",
+    "Tim Pearce",
+    "Jiang Bian"
+  ]
+}

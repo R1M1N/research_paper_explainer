@@ -1,0 +1,29 @@
+{
+  "id": "2509.15123",
+  "title": "RGB-Only Supervised Camera Parameter Optimization in Dynamic Scenes",
+  "abstract": "Although COLMAP has long remained the predominant method for camera parameter\noptimization in static scenes, it is constrained by its lengthy runtime and\nreliance on ground truth (GT) motion masks for application to dynamic scenes.\nMany efforts attempted to improve it by incorporating more priors as\nsupervision such as GT focal length, motion masks, 3D point clouds, camera\nposes, and metric depth, which, however, are typically unavailable in casually\ncaptured RGB videos. In this paper, we propose a novel method for more accurate\nand efficient camera parameter optimization in dynamic scenes solely supervised\nby a single RGB video. Our method consists of three key components: (1)\nPatch-wise Tracking Filters, to establish robust and maximally sparse\nhinge-like relations across the RGB video. (2) Outlier-aware Joint\nOptimization, for efficient camera parameter optimization by adaptive\ndown-weighting of moving outliers, without reliance on motion priors. (3) A\nTwo-stage Optimization Strategy, to enhance stability and optimization speed by\na trade-off between the Softplus limits and convex minima in losses. We\nvisually and numerically evaluate our camera estimates. To further validate\naccuracy, we feed the camera estimates into a 4D reconstruction method and\nassess the resulting 3D scenes, and rendered 2D RGB and depth maps. We perform\nexperiments on 4 real-world datasets (NeRF-DS, DAVIS, iPhone, and TUM-dynamics)\nand 1 synthetic dataset (MPI-Sintel), demonstrating that our method estimates\ncamera parameters more efficiently and accurately with a single RGB video as\nthe only supervision.",
+  "hf_url": "https://huggingface.co/papers/2509.15123",
+  "arxiv_url": "https://arxiv.org/abs/2509.15123",
+  "published_at": "2025-09-18T16:29:07.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Patch-wise Tracking Filters",
+    "Outlier-aware Joint Optimization",
+    "Two-stage Optimization Strategy",
+    "Softplus limits",
+    "convex minima",
+    "4D reconstruction",
+    "NeRF-DS",
+    "DAVIS",
+    "iPhone",
+    "TUM-dynamics",
+    "MPI-Sintel"
+  ],
+  "authors": [
+    "Fang Li",
+    "Hao Zhang",
+    "Narendra Ahuja"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2508.13632",
+  "title": "OmniTry: Virtual Try-On Anything without Masks",
+  "abstract": "Virtual Try-ON (VTON) is a practical and widely-applied task, for which most\nof existing works focus on clothes. This paper presents OmniTry, a unified\nframework that extends VTON beyond garment to encompass any wearable objects,\ne.g., jewelries and accessories, with mask-free setting for more practical\napplication. When extending to various types of objects, data curation is\nchallenging for obtaining paired images, i.e., the object image and the\ncorresponding try-on result. To tackle this problem, we propose a two-staged\npipeline: For the first stage, we leverage large-scale unpaired images, i.e.,\nportraits with any wearable items, to train the model for mask-free\nlocalization. Specifically, we repurpose the inpainting model to automatically\ndraw objects in suitable positions given an empty mask. For the second stage,\nthe model is further fine-tuned with paired images to transfer the consistency\nof object appearance. We observed that the model after the first stage shows\nquick convergence even with few paired samples. OmniTry is evaluated on a\ncomprehensive benchmark consisting of 12 common classes of wearable objects,\nwith both in-shop and in-the-wild images. Experimental results suggest that\nOmniTry shows better performance on both object localization and\nID-preservation compared with existing methods. The code, model weights, and\nevaluation benchmark of OmniTry will be made publicly available at\nhttps://omnitry.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2508.13632",
+  "arxiv_url": "https://arxiv.org/abs/2508.13632",
+  "published_at": "2025-08-19T08:47:31.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/Kunbyte-AI/OmniTry",
+  "org": null,
+  "tags": [
+    "Virtual Try-ON",
+    "OmniTry",
+    "mask-free localization",
+    "inpainting model",
+    "fine-tuning",
+    "object localization",
+    "ID-preservation"
+  ],
+  "authors": [
+    "Yutong Feng",
+    "Linlin Zhang",
+    "Hengyuan Cao",
+    "Yiming Chen",
+    "Xiaoduan Feng",
+    "Jian Cao",
+    "Yuxiong Wu",
+    "Bin Wang"
+  ]
+}

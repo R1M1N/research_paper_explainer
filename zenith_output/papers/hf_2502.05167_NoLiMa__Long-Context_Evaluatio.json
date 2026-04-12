@@ -1,0 +1,28 @@
+{
+  "id": "2502.05167",
+  "title": "NoLiMa: Long-Context Evaluation Beyond Literal Matching",
+  "abstract": "Recent large language models (LLMs) support long contexts ranging from 128K\nto 1M tokens. A popular method for evaluating these capabilities is the\nneedle-in-a-haystack (NIAH) test, which involves retrieving a \"needle\"\n(relevant information) from a \"haystack\" (long irrelevant context). Extensions\nof this approach include increasing distractors, fact chaining, and in-context\nreasoning. However, in these benchmarks, models can exploit existing literal\nmatches between the needle and haystack to simplify the task. To address this,\nwe introduce NoLiMa, a benchmark extending NIAH with a carefully designed\nneedle set, where questions and needles have minimal lexical overlap, requiring\nmodels to infer latent associations to locate the needle within the haystack.\nWe evaluate 12 popular LLMs that claim to support contexts of at least 128K\ntokens. While they perform well in short contexts (<1K), performance degrades\nsignificantly as context length increases. At 32K, for instance, 10 models drop\nbelow 50% of their strong short-length baselines. Even GPT-4o, one of the\ntop-performing exceptions, experiences a reduction from an almost-perfect\nbaseline of 99.3% to 69.7%. Our analysis suggests these declines stem from the\nincreased difficulty the attention mechanism faces in longer contexts when\nliteral matches are absent, making it harder to retrieve relevant information.",
+  "hf_url": "https://huggingface.co/papers/2502.05167",
+  "arxiv_url": "https://arxiv.org/abs/2502.05167",
+  "published_at": "2025-02-07T18:49:46.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/adobe-research/NoLiMa",
+  "org": null,
+  "tags": [
+    "large language models",
+    "needle-in-a-haystack test",
+    "distractors",
+    "fact chaining",
+    "in-context reasoning",
+    "attention mechanism"
+  ],
+  "authors": [
+    "Ali Modarressi",
+    "Hanieh Deilamsalehy",
+    "Franck Dernoncourt",
+    "Trung Bui",
+    "Ryan A. Rossi",
+    "Seunghyun Yoon",
+    "Hinrich Sch\u00fctze"
+  ]
+}

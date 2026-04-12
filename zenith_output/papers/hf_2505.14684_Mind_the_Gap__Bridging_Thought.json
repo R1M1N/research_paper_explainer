@@ -1,0 +1,35 @@
+{
+  "id": "2505.14684",
+  "title": "Mind the Gap: Bridging Thought Leap for Improved Chain-of-Thought Tuning",
+  "abstract": "Large language models (LLMs) have achieved remarkable progress on\nmathematical tasks through Chain-of-Thought (CoT) reasoning. However, existing\nmathematical CoT datasets often suffer from Thought Leaps due to experts\nomitting intermediate steps, which negatively impacts model learning and\ngeneralization. We propose the CoT Thought Leap Bridge Task, which aims to\nautomatically detect leaps and generate missing intermediate reasoning steps to\nrestore the completeness and coherence of CoT. To facilitate this, we\nconstructed a specialized training dataset called ScaleQM+, based on the\nstructured ScaleQuestMath dataset, and trained CoT-Bridge to bridge thought\nleaps. Through comprehensive experiments on mathematical reasoning benchmarks,\nwe demonstrate that models fine-tuned on bridged datasets consistently\noutperform those trained on original datasets, with improvements of up to\n+5.87% on NuminaMath. Our approach effectively enhances distilled data (+3.02%)\nand provides better starting points for reinforcement learning (+3.1%),\nfunctioning as a plug-and-play module compatible with existing optimization\ntechniques. Furthermore, CoT-Bridge demonstrate improved generalization to\nout-of-domain logical reasoning tasks, confirming that enhancing reasoning\ncompleteness yields broadly applicable benefits.",
+  "hf_url": "https://huggingface.co/papers/2505.14684",
+  "arxiv_url": "https://arxiv.org/abs/2505.14684",
+  "published_at": "2025-05-20T17:59:31.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/ZJU-REAL/Mind-the-Gap",
+  "org": null,
+  "tags": [
+    "Chain-of-Thought",
+    "reasoning",
+    "thought leaps",
+    "ScaleQM+",
+    "ScaleQuestMath",
+    "NuminaMath",
+    "distilled data",
+    "reinforcement learning",
+    "generalization",
+    "logical reasoning tasks"
+  ],
+  "authors": [
+    "Haolei Xu",
+    "Yuchen Yan",
+    "Yongliang Shen",
+    "Wenqi Zhang",
+    "Guiyang Hou",
+    "Shengpei Jiang",
+    "Kaitao Song",
+    "Weiming Lu",
+    "Jun Xiao",
+    "Yueting Zhuang"
+  ]
+}

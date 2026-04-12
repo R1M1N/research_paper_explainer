@@ -1,0 +1,31 @@
+{
+  "id": "2510.09462",
+  "title": "Adaptive Attacks on Trusted Monitors Subvert AI Control Protocols",
+  "abstract": "AI control protocols serve as a defense mechanism to stop untrusted LLM\nagents from causing harm in autonomous settings. Prior work treats this as a\nsecurity problem, stress testing with exploits that use the deployment context\nto subtly complete harmful side tasks, such as backdoor insertion. In practice,\nmost AI control protocols are fundamentally based on LLM monitors, which can\nbecome a central point of failure. We study adaptive attacks by an untrusted\nmodel that knows the protocol and the monitor model, which is plausible if the\nuntrusted model was trained with a later knowledge cutoff or can search for\nthis information autonomously. We instantiate a simple adaptive attack vector\nby which the attacker embeds publicly known or zero-shot prompt injections in\nthe model outputs. Using this tactic, frontier models consistently evade\ndiverse monitors and complete malicious tasks on two main AI control\nbenchmarks. The attack works universally against current protocols that rely on\na monitor. Furthermore, the recent Defer-to-Resample protocol even backfires,\nas its resampling amplifies the prompt injection and effectively reframes it as\na best-of-n attack. In general, adaptive attacks on monitor models represent\na major blind spot in current control protocols and should become a standard\ncomponent of evaluations for future AI control mechanisms.",
+  "hf_url": "https://huggingface.co/papers/2510.09462",
+  "arxiv_url": "https://arxiv.org/abs/2510.09462",
+  "published_at": "2025-10-10T15:12:44.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "CLAIRE-Labo",
+  "tags": [
+    "LLM",
+    "AI control protocols",
+    "security problem",
+    "backdoor insertion",
+    "LLM monitors",
+    "adaptive attacks",
+    "prompt injections",
+    "Defer-to-Resample protocol",
+    "best-of-n attack"
+  ],
+  "authors": [
+    "Mikhail Terekhov",
+    "Alexander Panfilov",
+    "Daniil Dzenhaliou",
+    "Caglar Gulcehre",
+    "Maksym Andriushchenko",
+    "Ameya Prabhu",
+    "Jonas Geiping"
+  ]
+}

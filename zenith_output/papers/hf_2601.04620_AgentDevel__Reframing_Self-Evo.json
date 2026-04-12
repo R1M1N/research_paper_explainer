@@ -1,0 +1,25 @@
+{
+  "id": "2601.04620",
+  "title": "AgentDevel: Reframing Self-Evolving LLM Agents as Release Engineering",
+  "abstract": "Recent progress in large language model (LLM) agents has largely focused on embedding self-improvement mechanisms inside the agent or searching over many concurrent variants. While these approaches can raise aggregate scores, they often yield unstable and hard-to-audit improvement trajectories, making it difficult to guarantee non-regression or to reason about failures across versions. We reframe agent improvement as release engineering: agents are treated as shippable artifacts, and improvement is externalized into a regression-aware release pipeline. We introduce AgentDevel, a release engineering pipeline that iteratively runs the current agent, produces implementation-blind, symptom-level quality signals from execution traces, synthesizes a single release candidate (RC) via executable diagnosis, and promotes it under flip-centered gating. AgentDevel features three core designs: (i) an implementation-blind LLM critic that characterizes failure appearances without accessing agent internals, (ii) script-based executable diagnosis that aggregates dominant symptom patterns and produces auditable engineering specifications, and (iii) flip-centered gating that prioritizes pass to fail regressions and fail to pass fixes as first-class evidence. Unlike population-based search or in-agent self-refinement, AgentDevel maintains a single canonical version line and emphasizes non-regression as a primary objective. Experiments on execution-heavy benchmarks demonstrate that AgentDevel yields stable improvements with significantly fewer regressions while producing reproducible, auditable artifacts. Overall, AgentDevel provides a practical development discipline for building, debugging, and releasing LLM agents as software development.",
+  "hf_url": "https://huggingface.co/papers/2601.04620",
+  "arxiv_url": "https://arxiv.org/abs/2601.04620",
+  "published_at": "2026-01-08T05:49:01.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language model agents",
+    "release engineering",
+    "regression-aware release pipeline",
+    "implementation-blind LLM critic",
+    "executable diagnosis",
+    "flip-centered gating",
+    "canonical version line",
+    "auditability",
+    "reproducibility"
+  ],
+  "authors": [
+    "Di Zhang"
+  ]
+}

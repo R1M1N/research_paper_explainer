@@ -1,0 +1,34 @@
+{
+  "id": "2503.08619",
+  "title": "LightGen: Efficient Image Generation through Knowledge Distillation and\n  Direct Preference Optimization",
+  "abstract": "Recent advances in text-to-image generation have primarily relied on\nextensive datasets and parameter-heavy architectures. These requirements\nseverely limit accessibility for researchers and practitioners who lack\nsubstantial computational resources. In this paper, we introduce \\model, an\nefficient training paradigm for image generation models that uses knowledge\ndistillation (KD) and Direct Preference Optimization (DPO). Drawing inspiration\nfrom the success of data KD techniques widely adopted in Multi-Modal Large\nLanguage Models (MLLMs), LightGen distills knowledge from state-of-the-art\n(SOTA) text-to-image models into a compact Masked Autoregressive (MAR)\narchitecture with only 0.7B parameters. Using a compact synthetic dataset of\njust 2M high-quality images generated from varied captions, we demonstrate\nthat data diversity significantly outweighs data volume in determining model\nperformance. This strategy dramatically reduces computational demands and\nreduces pre-training time from potentially thousands of GPU-days to merely 88\nGPU-days. Furthermore, to address the inherent shortcomings of synthetic data,\nparticularly poor high-frequency details and spatial inaccuracies, we integrate\nthe DPO technique that refines image fidelity and positional accuracy.\nComprehensive experiments confirm that LightGen achieves image generation\nquality comparable to SOTA models while significantly reducing computational\nresources and expanding accessibility for resource-constrained environments.\nCode is available at https://github.com/XianfengWu01/LightGen",
+  "hf_url": "https://huggingface.co/papers/2503.08619",
+  "arxiv_url": "https://arxiv.org/abs/2503.08619",
+  "published_at": "2025-03-11T16:58:02.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/XianfengWu01/LightGen",
+  "org": null,
+  "tags": [
+    "knowledge distillation",
+    "Direct Preference Optimization",
+    "Masked Autoregressive",
+    "synthetic dataset",
+    "high-frequency details",
+    "spatial inaccuracies",
+    "image fidelity",
+    "positional accuracy"
+  ],
+  "authors": [
+    "Xianfeng Wu",
+    "Yajing Bai",
+    "Haoze Zheng",
+    "Harold Haodong Chen",
+    "Yexin Liu",
+    "Zihao Wang",
+    "Xuran Ma",
+    "Wen-Jie Shu",
+    "Xianzu Wu",
+    "Harry Yang",
+    "Ser-Nam Lim"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2501.13554",
+  "title": "One-Prompt-One-Story: Free-Lunch Consistent Text-to-Image Generation\n  Using a Single Prompt",
+  "abstract": "Text-to-image generation models can create high-quality images from input\nprompts. However, they struggle to support the consistent generation of\nidentity-preserving requirements for storytelling. Existing approaches to this\nproblem typically require extensive training in large datasets or additional\nmodifications to the original model architectures. This limits their\napplicability across different domains and diverse diffusion model\nconfigurations. In this paper, we first observe the inherent capability of\nlanguage models, coined context consistency, to comprehend identity through\ncontext with a single prompt. Drawing inspiration from the inherent context\nconsistency, we propose a novel training-free method for consistent\ntext-to-image (T2I) generation, termed \"One-Prompt-One-Story\" (1Prompt1Story).\nOur approach 1Prompt1Story concatenates all prompts into a single input for T2I\ndiffusion models, initially preserving character identities. We then refine the\ngeneration process using two novel techniques: Singular-Value Reweighting and\nIdentity-Preserving Cross-Attention, ensuring better alignment with the input\ndescription for each frame. In our experiments, we compare our method against\nvarious existing consistent T2I generation approaches to demonstrate its\neffectiveness through quantitative metrics and qualitative assessments. Code is\navailable at https://github.com/byliutao/1Prompt1Story.",
+  "hf_url": "https://huggingface.co/papers/2501.13554",
+  "arxiv_url": "https://arxiv.org/abs/2501.13554",
+  "published_at": "2025-01-23T10:57:22.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/byliutao/1prompt1story",
+  "org": null,
+  "tags": [
+    "text-to-image",
+    "T2I diffusion models",
+    "context consistency",
+    "Singular-Value Reweighting",
+    "Identity-Preserving Cross-Attention"
+  ],
+  "authors": [
+    "Tao Liu",
+    "Kai Wang",
+    "Senmao Li",
+    "Joost van de Weijer",
+    "Fahad Shahbaz Khan",
+    "Shiqi Yang",
+    "Yaxing Wang",
+    "Jian Yang",
+    "Ming-Ming Cheng"
+  ]
+}

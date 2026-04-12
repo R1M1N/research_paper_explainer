@@ -1,0 +1,30 @@
+{
+  "id": "2507.02856",
+  "title": "Answer Matching Outperforms Multiple Choice for Language Model\n  Evaluation",
+  "abstract": "Multiple choice benchmarks have long been the workhorse of language model\nevaluation because grading multiple choice is objective and easy to automate.\nHowever, we show multiple choice questions from popular benchmarks can often be\nanswered without even seeing the question. These shortcuts arise from a\nfundamental limitation of discriminative evaluation not shared by evaluations\nof the model's free-form, generative answers. Until recently, there appeared to\nbe no viable, scalable alternative to multiple choice--but, we show that this\nhas changed. We consider generative evaluation via what we call answer\nmatching: Give the candidate model the question without the options, have it\ngenerate a free-form response, then use a modern language model with the\nreference answer to determine if the response matches the reference. To compare\nthe validity of different evaluation strategies, we annotate MMLU-Pro and\nGPQA-Diamond to obtain human grading data, and measure the agreement of each\nevaluation approach. We find answer matching using recent models--even small\nones--achieves near-perfect agreement, in the range of inter-annotator\nagreement. In contrast, both multiple choice evaluation and using\nLLM-as-a-judge without reference answers aligns poorly with human grading.\nImproving evaluations via answer matching is not merely a conceptual concern:\nthe rankings of several models change significantly when evaluating their\nfree-form responses with answer matching. In light of these findings, we\ndiscuss how to move the evaluation ecosystem from multiple choice to answer\nmatching.",
+  "hf_url": "https://huggingface.co/papers/2507.02856",
+  "arxiv_url": "https://arxiv.org/abs/2507.02856",
+  "published_at": "2025-07-03T17:59:02.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/nikhilchandak/answer-matching",
+  "org": null,
+  "tags": [
+    "generative evaluation",
+    "answer matching",
+    "discriminative evaluation",
+    "free-form responses",
+    "language model",
+    "human grading",
+    "inter-annotator agreement",
+    "LLM-as-a-judge",
+    "MMLU-Pro",
+    "GPQA-Diamond"
+  ],
+  "authors": [
+    "Nikhil Chandak",
+    "Shashwat Goel",
+    "Ameya Prabhu",
+    "Moritz Hardt",
+    "Jonas Geiping"
+  ]
+}

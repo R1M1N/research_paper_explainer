@@ -1,0 +1,32 @@
+{
+  "id": "2506.14837",
+  "title": "Improved Iterative Refinement for Chart-to-Code Generation via\n  Structured Instruction",
+  "abstract": "Recently, multimodal large language models (MLLMs) have attracted increasing\nresearch attention due to their powerful visual understanding capabilities.\nWhile they have achieved impressive results on various vision tasks, their\nperformance on chart-to-code generation remains suboptimal. This task requires\nMLLMs to generate executable code that can reproduce a given chart, demanding\nnot only precise visual understanding but also accurate translation of visual\nelements into structured code. Directly prompting MLLMs to perform this complex\ntask often yields unsatisfactory results. To address this challenge, we propose\n{ChartIR}, an iterative refinement method based on structured instruction.\nFirst, we distinguish two tasks: visual understanding and code translation. To\naccomplish the visual understanding component, we design two types of\nstructured instructions: description and difference. The description\ninstruction captures the visual elements of the reference chart, while the\ndifference instruction characterizes the discrepancies between the reference\nchart and the generated chart. These instructions effectively transform visual\nfeatures into language representations, thereby facilitating the subsequent\ncode translation process. Second, we decompose the overall chart generation\npipeline into two stages: initial code generation and iterative refinement,\nenabling progressive enhancement of the final output. Experimental results show\nthat, compared to other method, our method achieves superior performance on\nboth the open-source model Qwen2-VL and the closed-source model GPT-4o.",
+  "hf_url": "https://huggingface.co/papers/2506.14837",
+  "arxiv_url": "https://arxiv.org/abs/2506.14837",
+  "published_at": "2025-06-15T14:10:16.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "MLLMs",
+    "visual understanding",
+    "code translation",
+    "structured instruction",
+    "description instruction",
+    "difference instruction",
+    "language representations",
+    "initial code generation",
+    "iterative refinement",
+    "Qwen2-VL",
+    "GPT-4o"
+  ],
+  "authors": [
+    "Chengzhi Xu",
+    "Yuyang Wang",
+    "Lai Wei",
+    "Lichao Sun",
+    "Weiran Huang"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2506.07833",
+  "title": "Improving large language models with concept-aware fine-tuning",
+  "abstract": "Large language models (LLMs) have become the cornerstone of modern AI.\nHowever, the existing paradigm of next-token prediction fundamentally limits\ntheir ability to form coherent, high-level concepts, making it a critical\nbarrier to human-like understanding and reasoning. Take the phrase \"ribonucleic\nacid\" as an example: an LLM will first decompose it into tokens, i.e.,\nartificial text fragments (\"rib\", \"on\", ...), then learn each token\nsequentially, rather than grasping the phrase as a unified, coherent semantic\nentity. This fragmented representation hinders deeper conceptual understanding\nand, ultimately, the development of truly intelligent systems. In response, we\nintroduce Concept-Aware Fine-Tuning (CAFT), a novel multi-token training method\nthat redefines how LLMs are fine-tuned. By enabling the learning of sequences\nthat span multiple tokens, this method fosters stronger concept-aware learning.\nOur experiments demonstrate significant improvements compared to conventional\nnext-token finetuning methods across diverse tasks, including traditional\napplications like text summarization and domain-specific ones like de novo\nprotein design. Multi-token prediction was previously only possible in the\nprohibitively expensive pretraining phase; CAFT, to our knowledge, is the first\nto bring the multi-token setting to the post-training phase, thus effectively\ndemocratizing its benefits for the broader community of practitioners and\nresearchers. Finally, the unexpected effectiveness of our proposed method\nsuggests wider implications for the machine learning research community. All\ncode and data are available at https://github.com/michaelchen-lab/caft-llm",
+  "hf_url": "https://huggingface.co/papers/2506.07833",
+  "arxiv_url": "https://arxiv.org/abs/2506.07833",
+  "published_at": "2025-06-09T14:55:00.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/michaelchen-lab/caft-llm",
+  "org": null,
+  "tags": [
+    "Concept-Aware Fine-Tuning",
+    "CAFT",
+    "multi-token training",
+    "next-token prediction",
+    "token representation",
+    "coherent semantic entity",
+    "concept-aware learning",
+    "text summarization",
+    "de novo protein design",
+    "multi-token prediction",
+    "pretraining phase",
+    "post-training phase"
+  ],
+  "authors": [
+    "Michael K. Chen",
+    "Xikun Zhang",
+    "Jiaxing Huang",
+    "Dacheng Tao"
+  ]
+}

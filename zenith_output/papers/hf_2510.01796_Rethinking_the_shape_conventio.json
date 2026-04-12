@@ -1,0 +1,32 @@
+{
+  "id": "2510.01796",
+  "title": "Rethinking the shape convention of an MLP",
+  "abstract": "Multi-layer perceptrons (MLPs) conventionally follow a narrow-wide-narrow\ndesign where skip connections operate at the input/output dimensions while\nprocessing occurs in expanded hidden spaces. We challenge this convention by\nproposing wide-narrow-wide (Hourglass) MLP blocks where skip connections\noperate at expanded dimensions while residual computation flows through narrow\nbottlenecks. This inversion leverages higher-dimensional spaces for incremental\nrefinement while maintaining computational efficiency through parameter-matched\ndesigns. Implementing Hourglass MLPs requires an initial projection to lift\ninput signals to expanded dimensions. We propose that this projection can\nremain fixed at random initialization throughout training, enabling efficient\ntraining and inference implementations. We evaluate both architectures on\ngenerative tasks over popular image datasets, characterizing\nperformance-parameter Pareto frontiers through systematic architectural search.\nResults show that Hourglass architectures consistently achieve superior Pareto\nfrontiers compared to conventional designs. As parameter budgets increase,\noptimal Hourglass configurations favor deeper networks with wider skip\nconnections and narrower bottlenecks-a scaling pattern distinct from\nconventional MLPs. Our findings suggest reconsidering skip connection placement\nin modern architectures, with potential applications extending to Transformers\nand other residual networks.",
+  "hf_url": "https://huggingface.co/papers/2510.01796",
+  "arxiv_url": "https://arxiv.org/abs/2510.01796",
+  "published_at": "2025-10-02T08:38:15.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": "MediaTek-Research",
+  "tags": [
+    "multi-layer perceptrons",
+    "MLPs",
+    "wide-narrow-wide",
+    "Hourglass",
+    "skip connections",
+    "residual computation",
+    "parameter-matched designs",
+    "random initialization",
+    "generative tasks",
+    "Pareto frontiers",
+    "architectural search",
+    "Transformers",
+    "residual networks"
+  ],
+  "authors": [
+    "Meng-Hsi Chen",
+    "Yu-Ang Lee",
+    "Feng-Ting Liao",
+    "Da-shan Shiu"
+  ]
+}

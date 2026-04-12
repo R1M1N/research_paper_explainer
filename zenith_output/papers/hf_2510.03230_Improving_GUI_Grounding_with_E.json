@@ -1,0 +1,30 @@
+{
+  "id": "2510.03230",
+  "title": "Improving GUI Grounding with Explicit Position-to-Coordinate Mapping",
+  "abstract": "GUI grounding, the task of mapping natural-language instructions to pixel\ncoordinates, is crucial for autonomous agents, yet remains difficult for\ncurrent VLMs. The core bottleneck is reliable patch-to-pixel mapping, which\nbreaks when extrapolating to high-resolution displays unseen during training.\nCurrent approaches generate coordinates as text tokens directly from visual\nfeatures, forcing the model to infer complex position-to-pixel mappings\nimplicitly; as a result, accuracy degrades and failures proliferate on new\nresolutions. We address this with two complementary innovations. First, RULER\ntokens serve as explicit coordinate markers, letting the model reference\npositions similar to gridlines on a map and adjust rather than generate\ncoordinates from scratch. Second, Interleaved MRoPE (I-MRoPE) improves spatial\nencoding by ensuring that width and height dimensions are represented equally,\naddressing the asymmetry of standard positional schemes. Experiments on\nScreenSpot, ScreenSpot-V2, and ScreenSpot-Pro show consistent gains in\ngrounding accuracy, with the largest improvements on high-resolution\ninterfaces. By providing explicit spatial guidance rather than relying on\nimplicit learning, our approach enables more reliable GUI automation across\ndiverse resolutions and platforms.",
+  "hf_url": "https://huggingface.co/papers/2510.03230",
+  "arxiv_url": "https://arxiv.org/abs/2510.03230",
+  "published_at": "2025-10-03T17:59:34.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "RULER tokens",
+    "Interleaved MRoPE",
+    "I-MRoPE",
+    "spatial encoding",
+    "GUI grounding",
+    "ScreenSpot",
+    "ScreenSpot-V2",
+    "ScreenSpot-Pro"
+  ],
+  "authors": [
+    "Suyuchen Wang",
+    "Tianyu Zhang",
+    "Ahmed Masry",
+    "Christopher Pal",
+    "Spandana Gella",
+    "Bang Liu",
+    "Perouz Taslakian"
+  ]
+}

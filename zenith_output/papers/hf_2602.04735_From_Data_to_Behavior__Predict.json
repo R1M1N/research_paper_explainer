@@ -1,0 +1,31 @@
+{
+  "id": "2602.04735",
+  "title": "From Data to Behavior: Predicting Unintended Model Behaviors Before Training",
+  "abstract": "Large Language Models (LLMs) can acquire unintended biases from seemingly benign training data even without explicit cues or malicious content. Existing methods struggle to detect such risks before fine-tuning, making post hoc evaluation costly and inefficient. To address this challenge, we introduce Data2Behavior, a new task for predicting unintended model behaviors prior to training. We also propose Manipulating Data Features (MDF), a lightweight approach that summarizes candidate data through their mean representations and injects them into the forward pass of a base model, allowing latent statistical signals in the data to shape model activations and reveal potential biases and safety risks without updating any parameters. MDF achieves reliable prediction while consuming only about 20% of the GPU resources required for fine-tuning. Experiments on Qwen3-14B, Qwen2.5-32B-Instruct, and Gemma-3-12b-it confirm that MDF can anticipate unintended behaviors and provide insight into pre-training vulnerabilities.",
+  "hf_url": "https://huggingface.co/papers/2602.04735",
+  "arxiv_url": "https://arxiv.org/abs/2602.04735",
+  "published_at": "2026-02-04T16:37:17.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/zjunlp/Data2Behavior",
+  "org": "ZhejiangUniversity",
+  "tags": [
+    "Large Language Models",
+    "unintended biases",
+    "Data2Behavior",
+    "Manipulating Data Features",
+    "mean representations",
+    "forward pass",
+    "latent statistical signals",
+    "model activations",
+    "pre-training vulnerabilities"
+  ],
+  "authors": [
+    "Mengru Wang",
+    "Zhenqian Xu",
+    "Junfeng Fang",
+    "Yunzhi Yao",
+    "Shumin Deng",
+    "Huajun Chen",
+    "Ningyu Zhang"
+  ]
+}

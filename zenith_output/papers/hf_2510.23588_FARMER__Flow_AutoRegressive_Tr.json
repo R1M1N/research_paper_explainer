@@ -1,0 +1,30 @@
+{
+  "id": "2510.23588",
+  "title": "FARMER: Flow AutoRegressive Transformer over Pixels",
+  "abstract": "Directly modeling the explicit likelihood of the raw data distribution is key\ntopic in the machine learning area, which achieves the scaling successes in\nLarge Language Models by autoregressive modeling. However, continuous AR\nmodeling over visual pixel data suffer from extremely long sequences and\nhigh-dimensional spaces. In this paper, we present FARMER, a novel end-to-end\ngenerative framework that unifies Normalizing Flows (NF) and Autoregressive\n(AR) models for tractable likelihood estimation and high-quality image\nsynthesis directly from raw pixels. FARMER employs an invertible autoregressive\nflow to transform images into latent sequences, whose distribution is modeled\nimplicitly by an autoregressive model. To address the redundancy and complexity\nin pixel-level modeling, we propose a self-supervised dimension reduction\nscheme that partitions NF latent channels into informative and redundant\ngroups, enabling more effective and efficient AR modeling. Furthermore, we\ndesign a one-step distillation scheme to significantly accelerate inference\nspeed and introduce a resampling-based classifier-free guidance algorithm to\nboost image generation quality. Extensive experiments demonstrate that FARMER\nachieves competitive performance compared to existing pixel-based generative\nmodels while providing exact likelihoods and scalable training.",
+  "hf_url": "https://huggingface.co/papers/2510.23588",
+  "arxiv_url": "https://arxiv.org/abs/2510.23588",
+  "published_at": "2025-10-27T17:54:08.000Z",
+  "upvotes": 59,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Normalizing Flows",
+    "Autoregressive models",
+    "invertible autoregressive flow",
+    "self-supervised dimension reduction",
+    "one-step distillation",
+    "resampling-based classifier-free guidance"
+  ],
+  "authors": [
+    "Guangting Zheng",
+    "Qinyu Zhao",
+    "Tao Yang",
+    "Fei Xiao",
+    "Zhijie Lin",
+    "Jie Wu",
+    "Jiajun Deng",
+    "Yanyong Zhang",
+    "Rui Zhu"
+  ]
+}

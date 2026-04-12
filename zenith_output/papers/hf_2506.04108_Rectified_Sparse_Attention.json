@@ -1,0 +1,32 @@
+{
+  "id": "2506.04108",
+  "title": "Rectified Sparse Attention",
+  "abstract": "Efficient long-sequence generation is a critical challenge for Large Language\nModels. While recent sparse decoding methods improve efficiency, they suffer\nfrom KV cache misalignment, where approximation errors accumulate and degrade\ngeneration quality. In this work, we propose Rectified Sparse Attention (ReSA),\na simple yet effective method that combines block-sparse attention with\nperiodic dense rectification. By refreshing the KV cache at fixed intervals\nusing a dense forward pass, ReSA bounds error accumulation and preserves\nalignment with the pretraining distribution. Experiments across math reasoning,\nlanguage modeling, and retrieval tasks demonstrate that ReSA achieves\nnear-lossless generation quality with significantly improved efficiency.\nNotably, ReSA delivers up to 2.42times end-to-end speedup under decoding at\n256K sequence length, making it a practical solution for scalable long-context\ninference. Code is available at https://aka.ms/ReSA-LM.",
+  "hf_url": "https://huggingface.co/papers/2506.04108",
+  "arxiv_url": "https://arxiv.org/abs/2506.04108",
+  "published_at": "2025-06-04T16:01:48.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "sparse decoding",
+    "KV cache misalignment",
+    "Rectified Sparse Attention",
+    "ReSA",
+    "block-sparse attention",
+    "dense rectification",
+    "pretraining distribution",
+    "long-context inference"
+  ],
+  "authors": [
+    "Yutao Sun",
+    "Tianzhu Ye",
+    "Li Dong",
+    "Yuqing Xia",
+    "Jian Chen",
+    "Yizhao Gao",
+    "Shijie Cao",
+    "Jianyong Wang",
+    "Furu Wei"
+  ]
+}

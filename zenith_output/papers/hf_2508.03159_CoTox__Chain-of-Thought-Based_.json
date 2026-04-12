@@ -1,0 +1,35 @@
+{
+  "id": "2508.03159",
+  "title": "CoTox: Chain-of-Thought-Based Molecular Toxicity Reasoning and\n  Prediction",
+  "abstract": "Drug toxicity remains a major challenge in pharmaceutical development. Recent\nmachine learning models have improved in silico toxicity prediction, but their\nreliance on annotated data and lack of interpretability limit their\napplicability. This limits their ability to capture organ-specific toxicities\ndriven by complex biological mechanisms. Large language models (LLMs) offer a\npromising alternative through step-by-step reasoning and integration of textual\ndata, yet prior approaches lack biological context and transparent rationale.\nTo address this issue, we propose CoTox, a novel framework that integrates LLM\nwith chain-of-thought (CoT) reasoning for multi-toxicity prediction. CoTox\ncombines chemical structure data, biological pathways, and gene ontology (GO)\nterms to generate interpretable toxicity predictions through step-by-step\nreasoning. Using GPT-4o, we show that CoTox outperforms both traditional\nmachine learning and deep learning model. We further examine its performance\nacross various LLMs to identify where CoTox is most effective. Additionally, we\nfind that representing chemical structures with IUPAC names, which are easier\nfor LLMs to understand than SMILES, enhances the model's reasoning ability and\nimproves predictive performance. To demonstrate its practical utility in drug\ndevelopment, we simulate the treatment of relevant cell types with drug and\nincorporated the resulting biological context into the CoTox framework. This\napproach allow CoTox to generate toxicity predictions aligned with\nphysiological responses, as shown in case study. This result highlights the\npotential of LLM-based frameworks to improve interpretability and support\nearly-stage drug safety assessment. The code and prompt used in this work are\navailable at https://github.com/dmis-lab/CoTox.",
+  "hf_url": "https://huggingface.co/papers/2508.03159",
+  "arxiv_url": "https://arxiv.org/abs/2508.03159",
+  "published_at": "2025-08-05T07:04:44.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/dmis-lab/CoTox",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLM",
+    "chain-of-thought",
+    "CoT reasoning",
+    "multi-toxicity prediction",
+    "chemical structure data",
+    "biological pathways",
+    "gene ontology",
+    "GPT-4o",
+    "IUPAC names",
+    "SMILES",
+    "toxicity predictions",
+    "physiological responses"
+  ],
+  "authors": [
+    "Jueon Park",
+    "Yein Park",
+    "Minju Song",
+    "Soyon Park",
+    "Donghyeon Lee",
+    "Seungheun Baek",
+    "Jaewoo Kang"
+  ]
+}

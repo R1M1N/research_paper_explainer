@@ -1,0 +1,34 @@
+{
+  "id": "2512.16921",
+  "title": "Differences That Matter: Auditing Models for Capability Gap Discovery and Rectification",
+  "abstract": "Conventional evaluation methods for multimodal LLMs (MLLMs) lack interpretability and are often insufficient to fully disclose significant capability gaps across models. To address this, we introduce AuditDM, an automated framework that actively discovers and rectifies MLLM failure modes by auditing their divergence. AuditDM fine-tunes an MLLM as an auditor via reinforcement learning to generate challenging questions and counterfactual images that maximize disagreement among target models. Once trained, the auditor uncovers diverse, interpretable exemplars that reveal model weaknesses and serve as annotation-free data for rectification. When applied to SoTA models like Gemma-3 and PaliGemma-2, AuditDM discovers more than 20 distinct failure types. Fine-tuning on these discoveries consistently improves all models across 16 benchmarks, and enables a 3B model to surpass its 28B counterpart. Our results suggest that as data scaling hits diminishing returns, targeted model auditing offers an effective path to model diagnosis and improvement.",
+  "hf_url": "https://huggingface.co/papers/2512.16921",
+  "arxiv_url": "https://arxiv.org/abs/2512.16921",
+  "published_at": "2025-12-18T18:59:57.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": "google",
+  "tags": [
+    "AuditDM",
+    "multimodal LLMs",
+    "reinforcement learning",
+    "challenging questions",
+    "counterfactual images",
+    "model weaknesses",
+    "annotation-free data",
+    "rectification",
+    "Gemma-3",
+    "PaliGemma-2",
+    "benchmark",
+    "model auditing",
+    "model diagnosis",
+    "improvement"
+  ],
+  "authors": [
+    "Qihao Liu",
+    "Chengzhi Mao",
+    "Yaojie Liu",
+    "Alan Yuille",
+    "Wen-Sheng Chu"
+  ]
+}

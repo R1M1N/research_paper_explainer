@@ -1,0 +1,34 @@
+{
+  "id": "2510.19278",
+  "title": "D2D: Detector-to-Differentiable Critic for Improved Numeracy in\n  Text-to-Image Generation",
+  "abstract": "Text-to-image (T2I) diffusion models have achieved strong performance in\nsemantic alignment, yet they still struggle with generating the correct number\nof objects specified in prompts. Existing approaches typically incorporate\nauxiliary counting networks as external critics to enhance numeracy. However,\nsince these critics must provide gradient guidance during generation, they are\nrestricted to regression-based models that are inherently differentiable, thus\nexcluding detector-based models with superior counting ability, whose\ncount-via-enumeration nature is non-differentiable. To overcome this\nlimitation, we propose Detector-to-Differentiable (D2D), a novel framework that\ntransforms non-differentiable detection models into differentiable critics,\nthereby leveraging their superior counting ability to guide numeracy\ngeneration. Specifically, we design custom activation functions to convert\ndetector logits into soft binary indicators, which are then used to optimize\nthe noise prior at inference time with pre-trained T2I models. Our extensive\nexperiments on SDXL-Turbo, SD-Turbo, and Pixart-DMD across four benchmarks of\nvarying complexity (low-density, high-density, and multi-object scenarios)\ndemonstrate consistent and substantial improvements in object counting accuracy\n(e.g., boosting up to 13.7% on D2D-Small, a 400-prompt, low-density benchmark),\nwith minimal degradation in overall image quality and computational overhead.",
+  "hf_url": "https://huggingface.co/papers/2510.19278",
+  "arxiv_url": "https://arxiv.org/abs/2510.19278",
+  "published_at": "2025-10-22T06:27:05.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "text-to-image (T2I) diffusion models",
+    "semantic alignment",
+    "auxiliary counting networks",
+    "gradient guidance",
+    "detector-based models",
+    "non-differentiable",
+    "Detector-to-Differentiable (D2D)",
+    "custom activation functions",
+    "soft binary indicators",
+    "noise prior",
+    "SDXL-Turbo",
+    "SD-Turbo",
+    "Pixart-DMD",
+    "object counting accuracy",
+    "image quality",
+    "computational overhead"
+  ],
+  "authors": [
+    "Nobline Yoo",
+    "Olga Russakovsky",
+    "Ye Zhu"
+  ]
+}

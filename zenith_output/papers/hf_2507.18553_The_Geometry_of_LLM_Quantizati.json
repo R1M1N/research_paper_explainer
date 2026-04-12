@@ -1,0 +1,29 @@
+{
+  "id": "2507.18553",
+  "title": "The Geometry of LLM Quantization: GPTQ as Babai's Nearest Plane\n  Algorithm",
+  "abstract": "Quantizing the weights of large language models (LLMs) from 16-bit to lower\nbitwidth is the de facto approach to deploy massive transformers onto more\naffordable accelerators. GPTQ emerged as one of the standard methods for\none-shot post-training quantization at LLM scale. Yet, its inner workings are\ndescribed as a sequence of ad-hoc algebraic updates that obscure any geometric\nmeaning or worst-case guarantees. In this work, we show that, when executed\nback-to-front (from the last to first dimension) for a linear layer, GPTQ is\nmathematically identical to Babai's nearest plane algorithm for the classical\nclosest vector problem (CVP) on a lattice defined by the Hessian matrix of the\nlayer's inputs. This equivalence is based on a sophisticated mathematical\nargument, and has two analytical consequences: (i) the GPTQ error propagation\nstep gains an intuitive geometric interpretation; (ii) GPTQ inherits the error\nupper bound of Babai's algorithm under the no-clipping condition. Taken\ntogether, these results place GPTQ on firm theoretical footing and open the\ndoor to importing decades of progress in lattice algorithms towards the design\nof future quantization algorithms for billion-parameter models.",
+  "hf_url": "https://huggingface.co/papers/2507.18553",
+  "arxiv_url": "https://arxiv.org/abs/2507.18553",
+  "published_at": "2025-07-24T16:22:18.000Z",
+  "upvotes": 41,
+  "github_url": "https://github.com/IST-DASLab/GPTQ-Babai",
+  "org": "ISTA-DASLab",
+  "tags": [
+    "GPTQ",
+    "post-training quantization",
+    "large language models",
+    "transformers",
+    "Babai's nearest plane algorithm",
+    "closest vector problem",
+    "CVP",
+    "Hessian matrix",
+    "error propagation",
+    "error upper bound",
+    "lattice algorithms"
+  ],
+  "authors": [
+    "Jiale Chen",
+    "Torsten Hoefler",
+    "Dan Alistarh"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2509.22622",
+  "title": "LongLive: Real-time Interactive Long Video Generation",
+  "abstract": "We present LongLive, a frame-level autoregressive (AR) framework for\nreal-time and interactive long video generation. Long video generation presents\nchallenges in both efficiency and quality. Diffusion and Diffusion-Forcing\nmodels can produce high-quality videos but suffer from low efficiency due to\nbidirectional attention. Causal attention AR models support KV caching for\nfaster inference, but often degrade in quality on long videos due to memory\nchallenges during long-video training. In addition, beyond static prompt-based\ngeneration, interactive capabilities, such as streaming prompt inputs, are\ncritical for dynamic content creation, enabling users to guide narratives in\nreal time. This interactive requirement significantly increases complexity,\nespecially in ensuring visual consistency and semantic coherence during prompt\ntransitions. To address these challenges, LongLive adopts a causal, frame-level\nAR design that integrates a KV-recache mechanism that refreshes cached states\nwith new prompts for smooth, adherent switches; streaming long tuning to enable\nlong video training and to align training and inference (train-long-test-long);\nand short window attention paired with a frame-level attention sink, shorten as\nframe sink, preserving long-range consistency while enabling faster generation.\nWith these key designs, LongLive fine-tunes a 1.3B-parameter short-clip model\nto minute-long generation in just 32 GPU-days. At inference, LongLive sustains\n20.7 FPS on a single NVIDIA H100, achieves strong performance on VBench in both\nshort and long videos. LongLive supports up to 240-second videos on a single\nH100 GPU. LongLive further supports INT8-quantized inference with only marginal\nquality loss.",
+  "hf_url": "https://huggingface.co/papers/2509.22622",
+  "arxiv_url": "https://arxiv.org/abs/2509.22622",
+  "published_at": "2025-09-26T17:48:24.000Z",
+  "upvotes": 188,
+  "github_url": "https://github.com/NVlabs/LongLive",
+  "org": "nvidia",
+  "tags": [
+    "frame-level autoregressive",
+    "diffusion models",
+    "diffusion-forcing models",
+    "bidirectional attention",
+    "causal attention",
+    "KV caching",
+    "interactive capabilities",
+    "streaming prompt inputs",
+    "KV-recache mechanism",
+    "streaming long tuning",
+    "short window attention",
+    "frame-level attention sink",
+    "frame sink",
+    "long-range consistency",
+    "VBench",
+    "INT8-quantized inference"
+  ],
+  "authors": [
+    "Shuai Yang",
+    "Wei Huang",
+    "Ruihang Chu",
+    "Yicheng Xiao",
+    "Yuyang Zhao",
+    "Xianbang Wang",
+    "Muyang Li",
+    "Enze Xie",
+    "Yingcong Chen",
+    "Yao Lu",
+    "Song Han",
+    "Yukang Chen"
+  ]
+}

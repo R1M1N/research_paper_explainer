@@ -1,0 +1,24 @@
+{
+  "id": "2511.19496",
+  "title": "Xmodel-2.5: 1.3B Data-Efficient Reasoning SLM",
+  "abstract": "Large language models deliver strong reasoning and tool-use skills, yet their computational demands make them impractical for edge or cost-sensitive deployments. We present Xmodel-2.5, a 1.3-billion-parameter small language model designed as a drop-in agent core. Training with maximal-update parameterization (\u03bcP) allows hyper-parameters tuned on a 20M-parameter proxy to transfer directly to the full model, even under the parameter-tied tie-word-embedding architecture. A 1.4T-token Warmup--Stable--Decay curriculum is used, and we further show that switching from AdamW to Muon during the decay phase improves the 13-task reasoning average by 4.58\\,\\% while keeping every other hyper-parameter fixed, verifying that early AdamW stability can be paired with late Muon sharpening for better downstream performance. FP8-mixed-precision training balances accuracy and throughput. All checkpoints, recipes, and evaluation code are released under the Apache-2.0 license.https://huggingface.co/XiaoduoAILab/Xmodel-2.5 and https://huggingface.co/XiaoduoAILab/Xmodel-2.5-history (training checkpoints). Training code and evaluation harness: https://github.com/XiaoduoAILab/Xmodel-2.5.",
+  "hf_url": "https://huggingface.co/papers/2511.19496",
+  "arxiv_url": "https://arxiv.org/abs/2511.19496",
+  "published_at": "2025-11-23T13:00:47.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/XiaoduoAILab/Xmodel-2.5",
+  "org": "XiaoduoAILab",
+  "tags": [
+    "maximal-update parameterization",
+    "tie-word-embedding",
+    "Warmup-Stable-Decay curriculum",
+    "AdamW",
+    "Muon",
+    "FP8-mixed-precision training"
+  ],
+  "authors": [
+    "Yang Liu",
+    "Xiaolong Zhong",
+    "Ling Jiang"
+  ]
+}

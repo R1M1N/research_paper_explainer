@@ -1,0 +1,31 @@
+{
+  "id": "2503.01307",
+  "title": "Cognitive Behaviors that Enable Self-Improving Reasoners, or, Four\n  Habits of Highly Effective STaRs",
+  "abstract": "Test-time inference has emerged as a powerful paradigm for enabling language\nmodels to ``think'' longer and more carefully about complex challenges, much\nlike skilled human experts. While reinforcement learning (RL) can drive\nself-improvement in language models on verifiable tasks, some models exhibit\nsubstantial gains while others quickly plateau. For instance, we find that\nQwen-2.5-3B far exceeds Llama-3.2-3B under identical RL training for the game\nof Countdown. This discrepancy raises a critical question: what intrinsic\nproperties enable effective self-improvement? We introduce a framework to\ninvestigate this question by analyzing four key cognitive behaviors --\nverification, backtracking, subgoal setting, and backward chaining -- that both\nexpert human problem solvers and successful language models employ. Our study\nreveals that Qwen naturally exhibits these reasoning behaviors, whereas Llama\ninitially lacks them. In systematic experimentation with controlled behavioral\ndatasets, we find that priming Llama with examples containing these reasoning\nbehaviors enables substantial improvements during RL, matching or exceeding\nQwen's performance. Importantly, the presence of reasoning behaviors, rather\nthan correctness of answers, proves to be the critical factor -- models primed\nwith incorrect solutions containing proper reasoning patterns achieve\ncomparable performance to those trained on correct solutions. Finally,\nleveraging continued pretraining with OpenWebMath data, filtered to amplify\nreasoning behaviors, enables the Llama model to match Qwen's self-improvement\ntrajectory. Our findings establish a fundamental relationship between initial\nreasoning behaviors and the capacity for improvement, explaining why some\nlanguage models effectively utilize additional computation while others\nplateau.",
+  "hf_url": "https://huggingface.co/papers/2503.01307",
+  "arxiv_url": "https://arxiv.org/abs/2503.01307",
+  "published_at": "2025-03-03T08:46:22.000Z",
+  "upvotes": 38,
+  "github_url": "https://github.com/kanishkg/cognitive-behaviors",
+  "org": null,
+  "tags": [
+    "test-time inference",
+    "reinforcement learning",
+    "Qwen-2.5-3B",
+    "Llama-3.2-3B",
+    "reasoning behaviors",
+    "verification",
+    "backtracking",
+    "subgoal setting",
+    "backward chaining",
+    "priming",
+    "OpenWebMath"
+  ],
+  "authors": [
+    "Kanishk Gandhi",
+    "Ayush Chakravarthy",
+    "Anikait Singh",
+    "Nathan Lile",
+    "Noah D. Goodman"
+  ]
+}

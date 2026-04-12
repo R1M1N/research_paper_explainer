@@ -1,0 +1,34 @@
+{
+  "id": "2510.23595",
+  "title": "Multi-Agent Evolve: LLM Self-Improve through Co-evolution",
+  "abstract": "Reinforcement Learning (RL) has demonstrated significant potential in\nenhancing the reasoning capabilities of large language models (LLMs). However,\nthe success of RL for LLMs heavily relies on human-curated datasets and\nverifiable rewards, which limit their scalability and generality. Recent\nSelf-Play RL methods, inspired by the success of the paradigm in games and Go,\naim to enhance LLM reasoning capabilities without human-annotated data.\nHowever, their methods primarily depend on a grounded environment for feedback\n(e.g., a Python interpreter or a game engine); extending them to general\ndomains remains challenging. To address these challenges, we propose\nMulti-Agent Evolve (MAE), a framework that enables LLMs to self-evolve in\nsolving diverse tasks, including mathematics, reasoning, and general knowledge\nQ&A. The core design of MAE is based on a triplet of interacting agents\n(Proposer, Solver, Judge) that are instantiated from a single LLM, and applies\nreinforcement learning to optimize their behaviors. The Proposer generates\nquestions, the Solver attempts solutions, and the Judge evaluates both while\nco-evolving. Experiments on Qwen2.5-3B-Instruct demonstrate that MAE achieves\nan average improvement of 4.54% on multiple benchmarks. These results highlight\nMAE as a scalable, data-efficient method for enhancing the general reasoning\nabilities of LLMs with minimal reliance on human-curated supervision.",
+  "hf_url": "https://huggingface.co/papers/2510.23595",
+  "arxiv_url": "https://arxiv.org/abs/2510.23595",
+  "published_at": "2025-10-27T17:58:02.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/ulab-uiuc/Multi-agent-evolve",
+  "org": "UIUC-CS",
+  "tags": [
+    "Reinforcement Learning (RL)",
+    "large language models (LLMs)",
+    "Self-Play RL",
+    "grounded environment",
+    "Multi-Agent Evolve (MAE)",
+    "Proposer",
+    "Solver",
+    "Judge",
+    "co-evolving",
+    "Qwen2.5-3B-Instruct",
+    "general reasoning abilities"
+  ],
+  "authors": [
+    "Yixing Chen",
+    "Yiding Wang",
+    "Siqi Zhu",
+    "Haofei Yu",
+    "Tao Feng",
+    "Muhan Zhan",
+    "Mostofa Patwary",
+    "Jiaxuan You"
+  ]
+}

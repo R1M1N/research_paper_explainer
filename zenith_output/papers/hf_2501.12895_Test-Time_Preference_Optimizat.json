@@ -1,0 +1,30 @@
+{
+  "id": "2501.12895",
+  "title": "Test-Time Preference Optimization: On-the-Fly Alignment via Iterative\n  Textual Feedback",
+  "abstract": "Large language models (LLMs) demonstrate impressive performance but lack the\nflexibility to adapt to human preferences quickly without retraining. In this\nwork, we introduce Test-time Preference Optimization (TPO), a framework that\naligns LLM outputs with human preferences during inference, removing the need\nto update model parameters. Rather than relying on purely numerical rewards,\nTPO translates reward signals into textual critiques and uses them as textual\nrewards to iteratively refine its response. Evaluations on benchmarks covering\ninstruction following, preference alignment, safety, and mathematics reveal\nthat TPO progressively improves alignment with human preferences. Notably,\nafter only a few TPO steps, the initially unaligned Llama-3.1-70B-SFT model can\nsurpass the aligned counterpart, Llama-3.1-70B-Instruct. Furthermore, TPO\nscales efficiently with both the search width and depth during inference.\nThrough case studies, we illustrate how TPO exploits the innate capacity of LLM\nto interpret and act upon reward signals. Our findings establish TPO as a\npractical, lightweight alternative for test-time preference optimization,\nachieving alignment on the fly. Our code is publicly available at\nhttps://github.com/yafuly/TPO.",
+  "hf_url": "https://huggingface.co/papers/2501.12895",
+  "arxiv_url": "https://arxiv.org/abs/2501.12895",
+  "published_at": "2025-01-22T14:15:46.000Z",
+  "upvotes": 61,
+  "github_url": "https://github.com/yafuly/tpo",
+  "org": null,
+  "tags": [
+    "Test-time Preference Optimization",
+    "TPO",
+    "Large language models",
+    "LLMs",
+    "instruction following",
+    "preference alignment",
+    "safety",
+    "mathematics",
+    "search width",
+    "search depth"
+  ],
+  "authors": [
+    "Yafu Li",
+    "Xuyang Hu",
+    "Xiaoye Qu",
+    "Linjie Li",
+    "Yu Cheng"
+  ]
+}

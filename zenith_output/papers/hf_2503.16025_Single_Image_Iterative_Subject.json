@@ -1,0 +1,27 @@
+{
+  "id": "2503.16025",
+  "title": "Single Image Iterative Subject-driven Generation and Editing",
+  "abstract": "Personalizing image generation and editing is particularly challenging when\nwe only have a few images of the subject, or even a single image. A common\napproach to personalization is concept learning, which can integrate the\nsubject into existing models relatively quickly, but produces images whose\nquality tends to deteriorate quickly when the number of subject images is\nsmall. Quality can be improved by pre-training an encoder, but training\nrestricts generation to the training distribution, and is time consuming. It is\nstill an open hard challenge to personalize image generation and editing from a\nsingle image without training. Here, we present SISO, a novel, training-free\napproach based on optimizing a similarity score with an input subject image.\nMore specifically, SISO iteratively generates images and optimizes the model\nbased on loss of similarity with the given subject image until a satisfactory\nlevel of similarity is achieved, allowing plug-and-play optimization to any\nimage generator. We evaluated SISO in two tasks, image editing and image\ngeneration, using a diverse data set of personal subjects, and demonstrate\nsignificant improvements over existing methods in image quality, subject\nfidelity, and background preservation.",
+  "hf_url": "https://huggingface.co/papers/2503.16025",
+  "arxiv_url": "https://arxiv.org/abs/2503.16025",
+  "published_at": "2025-03-20T10:45:04.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/yairshp/SISO",
+  "org": null,
+  "tags": [
+    "concept learning",
+    "encoder",
+    "iterative generation",
+    "similarity score",
+    "plug-and-play optimization",
+    "image editing",
+    "image quality",
+    "subject fidelity",
+    "background preservation"
+  ],
+  "authors": [
+    "Yair Shpitzer",
+    "Gal Chechik",
+    "Idan Schwartz"
+  ]
+}

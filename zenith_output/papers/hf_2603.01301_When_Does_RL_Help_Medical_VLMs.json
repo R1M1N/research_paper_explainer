@@ -1,0 +1,31 @@
+{
+  "id": "2603.01301",
+  "title": "When Does RL Help Medical VLMs? Disentangling Vision, SFT, and RL Gains",
+  "abstract": "Reinforcement learning (RL) is increasingly used to post-train medical Vision-Language Models (VLMs), yet it remains unclear whether RL improves medical visual reasoning or mainly sharpens behaviors already induced by supervised fine-tuning (SFT). We present a controlled study that disentangles these effects along three axes: vision, SFT, and RL. Using MedMNIST as a multi-modality testbed, we probe visual perception by benchmarking VLM vision towers against vision-only baselines, quantify reasoning support and sampling efficiency via Accuracy@1 versus Pass@K, and evaluate when RL closes the support gap and how gains transfer across modalities. We find that RL is most effective when the model already has non-trivial support (high Pass@K): it primarily sharpens the output distribution, improving Acc@1 and sampling efficiency, while SFT expands support and makes RL effective. Based on these findings, we propose a boundary-aware recipe and instantiate it by RL post-training an OctoMed-initialized model on a small, balanced subset of PMC multiple-choice VQA, achieving strong average performance across six medical VQA benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2603.01301",
+  "arxiv_url": "https://arxiv.org/abs/2603.01301",
+  "published_at": "2026-03-01T22:16:19.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/armenjeddi/medbridgerl",
+  "org": "vector-institute",
+  "tags": [
+    "Vision-Language Models",
+    "reinforcement learning",
+    "supervised fine-tuning",
+    "visual reasoning",
+    "MedMNIST",
+    "accuracy@1",
+    "pass@k",
+    "octomedi",
+    "multiple-choice VQA"
+  ],
+  "authors": [
+    "Ahmadreza Jeddi",
+    "Kimia Shaban",
+    "Negin Baghbanzadeh",
+    "Natasha Sharan",
+    "Abhishek Moturu",
+    "Elham Dolatabadi",
+    "Babak Taati"
+  ]
+}

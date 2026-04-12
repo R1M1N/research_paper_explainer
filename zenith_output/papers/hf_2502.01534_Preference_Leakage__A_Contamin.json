@@ -1,0 +1,32 @@
+{
+  "id": "2502.01534",
+  "title": "Preference Leakage: A Contamination Problem in LLM-as-a-judge",
+  "abstract": "Large Language Models (LLMs) as judges and LLM-based data synthesis have\nemerged as two fundamental LLM-driven data annotation methods in model\ndevelopment. While their combination significantly enhances the efficiency of\nmodel training and evaluation, little attention has been given to the potential\ncontamination brought by this new model development paradigm. In this work, we\nexpose preference leakage, a contamination problem in LLM-as-a-judge caused by\nthe relatedness between the synthetic data generators and LLM-based evaluators.\nTo study this issue, we first define three common relatednesses between data\ngenerator LLM and judge LLM: being the same model, having an inheritance\nrelationship, and belonging to the same model family. Through extensive\nexperiments, we empirically confirm the bias of judges towards their related\nstudent models caused by preference leakage across multiple LLM baselines and\nbenchmarks. Further analysis suggests that preference leakage is a pervasive\nissue that is harder to detect compared to previously identified biases in\nLLM-as-a-judge scenarios. All of these findings imply that preference leakage\nis a widespread and challenging problem in the area of LLM-as-a-judge. We\nrelease all codes and data at:\nhttps://github.com/David-Li0406/Preference-Leakage.",
+  "hf_url": "https://huggingface.co/papers/2502.01534",
+  "arxiv_url": "https://arxiv.org/abs/2502.01534",
+  "published_at": "2025-02-03T17:13:03.000Z",
+  "upvotes": 40,
+  "github_url": "https://github.com/david-li0406/preference-leakage",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "LLM-as-a-judge",
+    "LLM-based data synthesis",
+    "data annotation",
+    "preference leakage",
+    "relatedness",
+    "bias",
+    "benchmarks"
+  ],
+  "authors": [
+    "Dawei Li",
+    "Renliang Sun",
+    "Yue Huang",
+    "Ming Zhong",
+    "Bohan Jiang",
+    "Jiawei Han",
+    "Xiangliang Zhang",
+    "Wei Wang",
+    "Huan Liu"
+  ]
+}

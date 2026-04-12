@@ -1,0 +1,34 @@
+{
+  "id": "2505.15134",
+  "title": "The Unreasonable Effectiveness of Entropy Minimization in LLM Reasoning",
+  "abstract": "Entropy minimization (EM) trains the model to concentrate even more\nprobability mass on its most confident outputs. We show that this simple\nobjective alone, without any labeled data, can substantially improve large\nlanguage models' (LLMs) performance on challenging math, physics, and coding\ntasks. We explore three approaches: (1) EM-FT minimizes token-level entropy\nsimilarly to instruction finetuning, but on unlabeled outputs drawn from the\nmodel; (2) EM-RL: reinforcement learning with negative entropy as the only\nreward to maximize; (3) EM-INF: inference-time logit adjustment to reduce\nentropy without any training data or parameter updates. On Qwen-7B, EM-RL,\nwithout any labeled data, achieves comparable or better performance than strong\nRL baselines such as GRPO and RLOO that are trained on 60K labeled examples.\nFurthermore, EM-INF enables Qwen-32B to match or exceed the performance of\nproprietary models like GPT-4o, Claude 3 Opus, and Gemini 1.5 Pro on the\nchallenging SciCode benchmark, while being 3x more efficient than\nself-consistency and sequential refinement. Our findings reveal that many\npretrained LLMs possess previously underappreciated reasoning capabilities that\ncan be effectively elicited through entropy minimization alone, without any\nlabeled data or even any parameter updates.",
+  "hf_url": "https://huggingface.co/papers/2505.15134",
+  "arxiv_url": "https://arxiv.org/abs/2505.15134",
+  "published_at": "2025-05-21T05:39:11.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/shivamag125/EM_PT",
+  "org": null,
+  "tags": [
+    "entropy minimization",
+    "EM-FT",
+    "EM-RL",
+    "EM-INF",
+    "token-level entropy",
+    "instruction finetuning",
+    "reinforcement learning",
+    "logit adjustment",
+    "Qwen-7B",
+    "Qwen-32B",
+    "SciCode benchmark",
+    "self-consistency",
+    "sequential refinement",
+    "large language models"
+  ],
+  "authors": [
+    "Shivam Agarwal",
+    "Zimin Zhang",
+    "Lifan Yuan",
+    "Jiawei Han",
+    "Hao Peng"
+  ]
+}

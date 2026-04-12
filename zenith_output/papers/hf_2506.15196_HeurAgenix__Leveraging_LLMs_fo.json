@@ -1,0 +1,27 @@
+{
+  "id": "2506.15196",
+  "title": "HeurAgenix: Leveraging LLMs for Solving Complex Combinatorial\n  Optimization Challenges",
+  "abstract": "Heuristic algorithms play a vital role in solving combinatorial optimization\n(CO) problems, yet traditional designs depend heavily on manual expertise and\nstruggle to generalize across diverse instances. We introduce\nHeurAgenix, a two-stage hyper-heuristic framework powered by large\nlanguage models (LLMs) that first evolves heuristics and then selects among\nthem automatically. In the heuristic evolution phase, HeurAgenix leverages an\nLLM to compare seed heuristic solutions with higher-quality solutions and\nextract reusable evolution strategies. During problem solving, it dynamically\npicks the most promising heuristic for each problem state, guided by the LLM's\nperception ability. For flexibility, this selector can be either a\nstate-of-the-art LLM or a fine-tuned lightweight model with lower inference\ncost. To mitigate the scarcity of reliable supervision caused by CO complexity,\nwe fine-tune the lightweight heuristic selector with a dual-reward mechanism\nthat jointly exploits singals from selection preferences and state perception,\nenabling robust selection under noisy annotations. Extensive experiments on\ncanonical benchmarks show that HeurAgenix not only outperforms existing\nLLM-based hyper-heuristics but also matches or exceeds specialized solvers.\nCode is available at https://github.com/microsoft/HeurAgenix.",
+  "hf_url": "https://huggingface.co/papers/2506.15196",
+  "arxiv_url": "https://arxiv.org/abs/2506.15196",
+  "published_at": "2025-06-18T07:20:01.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/microsoft/HeurAgenix",
+  "org": null,
+  "tags": [
+    "hyper-heuristic framework",
+    "large language models (LLMs)",
+    "heuristic evolution",
+    "selection preferences",
+    "state perception",
+    "dual-reward mechanism",
+    "combinatorial optimization (CO)"
+  ],
+  "authors": [
+    "Xianliang Yang",
+    "Ling Zhang",
+    "Haolong Qian",
+    "Lei Song",
+    "Jiang Bian"
+  ]
+}

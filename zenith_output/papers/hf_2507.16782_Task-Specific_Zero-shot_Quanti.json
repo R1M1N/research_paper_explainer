@@ -1,0 +1,31 @@
+{
+  "id": "2507.16782",
+  "title": "Task-Specific Zero-shot Quantization-Aware Training for Object Detection",
+  "abstract": "Quantization is a key technique to reduce network size and computational\ncomplexity by representing the network parameters with a lower precision.\nTraditional quantization methods rely on access to original training data,\nwhich is often restricted due to privacy concerns or security challenges.\nZero-shot Quantization (ZSQ) addresses this by using synthetic data generated\nfrom pre-trained models, eliminating the need for real training data. Recently,\nZSQ has been extended to object detection. However, existing methods use\nunlabeled task-agnostic synthetic images that lack the specific information\nrequired for object detection, leading to suboptimal performance. In this\npaper, we propose a novel task-specific ZSQ framework for object detection\nnetworks, which consists of two main stages. First, we introduce a bounding box\nand category sampling strategy to synthesize a task-specific calibration set\nfrom the pre-trained network, reconstructing object locations, sizes, and\ncategory distributions without any prior knowledge. Second, we integrate\ntask-specific training into the knowledge distillation process to restore the\nperformance of quantized detection networks. Extensive experiments conducted on\nthe MS-COCO and Pascal VOC datasets demonstrate the efficiency and\nstate-of-the-art performance of our method. Our code is publicly available at:\nhttps://github.com/DFQ-Dojo/dfq-toolkit .",
+  "hf_url": "https://huggingface.co/papers/2507.16782",
+  "arxiv_url": "https://arxiv.org/abs/2507.16782",
+  "published_at": "2025-07-22T17:28:29.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/DFQ-Dojo/dfq-toolkit",
+  "org": null,
+  "tags": [
+    "quantization",
+    "zero-shot quantization",
+    "ZSQ",
+    "object detection",
+    "synthetic data",
+    "pre-trained models",
+    "bounding box",
+    "category sampling",
+    "knowledge distillation",
+    "MS-COCO",
+    "Pascal VOC"
+  ],
+  "authors": [
+    "Changhao Li",
+    "Xinrui Chen",
+    "Ji Wang",
+    "Kang Zhao",
+    "Jianfei Chen"
+  ]
+}

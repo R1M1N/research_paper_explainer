@@ -1,0 +1,34 @@
+{
+  "id": "2602.04581",
+  "title": "Trust The Typical",
+  "abstract": "Current approaches to LLM safety fundamentally rely on a brittle cat-and-mouse game of identifying and blocking known threats via guardrails. We argue for a fresh approach: robust safety comes not from enumerating what is harmful, but from deeply understanding what is safe. We introduce Trust The Typical (T3), a framework that operationalizes this principle by treating safety as an out-of-distribution (OOD) detection problem. T3 learns the distribution of acceptable prompts in a semantic space and flags any significant deviation as a potential threat. Unlike prior methods, it requires no training on harmful examples, yet achieves state-of-the-art performance across 18 benchmarks spanning toxicity, hate speech, jailbreaking, multilingual harms, and over-refusal, reducing false positive rates by up to 40x relative to specialized safety models. A single model trained only on safe English text transfers effectively to diverse domains and over 14 languages without retraining. Finally, we demonstrate production readiness by integrating a GPU-optimized version into vLLM, enabling continuous guardrailing during token generation with less than 6% overhead even under dense evaluation intervals on large-scale workloads.",
+  "hf_url": "https://huggingface.co/papers/2602.04581",
+  "arxiv_url": "https://arxiv.org/abs/2602.04581",
+  "published_at": "2026-02-04T14:06:46.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "out-of-distribution detection",
+    "guardrails",
+    "semantic space",
+    "false positive rates",
+    "multilingual harms",
+    "over-refusal",
+    "vLLM",
+    "GPU optimization"
+  ],
+  "authors": [
+    "Debargha Ganguly",
+    "Sreehari Sankar",
+    "Biyao Zhang",
+    "Vikash Singh",
+    "Kanan Gupta",
+    "Harshini Kavuru",
+    "Alan Luo",
+    "Weicong Chen",
+    "Warren Morningstar",
+    "Raghu Machiraju",
+    "Vipin Chaudhary"
+  ]
+}

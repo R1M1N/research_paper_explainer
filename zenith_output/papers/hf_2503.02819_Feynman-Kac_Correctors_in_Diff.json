@@ -1,0 +1,31 @@
+{
+  "id": "2503.02819",
+  "title": "Feynman-Kac Correctors in Diffusion: Annealing, Guidance, and Product of\n  Experts",
+  "abstract": "While score-based generative models are the model of choice across diverse\ndomains, there are limited tools available for controlling inference-time\nbehavior in a principled manner, e.g. for composing multiple pretrained models.\nExisting classifier-free guidance methods use a simple heuristic to mix\nconditional and unconditional scores to approximately sample from conditional\ndistributions. However, such methods do not approximate the intermediate\ndistributions, necessitating additional 'corrector' steps. In this work, we\nprovide an efficient and principled method for sampling from a sequence of\nannealed, geometric-averaged, or product distributions derived from pretrained\nscore-based models. We derive a weighted simulation scheme which we call\nFeynman-Kac Correctors (FKCs) based on the celebrated Feynman-Kac formula by\ncarefully accounting for terms in the appropriate partial differential\nequations (PDEs). To simulate these PDEs, we propose Sequential Monte Carlo\n(SMC) resampling algorithms that leverage inference-time scaling to improve\nsampling quality. We empirically demonstrate the utility of our methods by\nproposing amortized sampling via inference-time temperature annealing,\nimproving multi-objective molecule generation using pretrained models, and\nimproving classifier-free guidance for text-to-image generation. Our code is\navailable at https://github.com/martaskrt/fkc-diffusion.",
+  "hf_url": "https://huggingface.co/papers/2503.02819",
+  "arxiv_url": "https://arxiv.org/abs/2503.02819",
+  "published_at": "2025-03-04T17:46:51.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/martaskrt/fkc-diffusion",
+  "org": null,
+  "tags": [
+    "score-based generative models",
+    "classifier-free guidance",
+    "Feynman-Kac Correctors",
+    "Sequential Monte Carlo (SMC)",
+    "inference-time temperature annealing",
+    "multi-objective molecule generation",
+    "text-to-image generation"
+  ],
+  "authors": [
+    "Marta Skreta",
+    "Tara Akhound-Sadegh",
+    "Viktor Ohanesian",
+    "Roberto Bondesan",
+    "Al\u00e1n Aspuru-Guzik",
+    "Arnaud Doucet",
+    "Rob Brekelmans",
+    "Alexander Tong",
+    "Kirill Neklyudov"
+  ]
+}

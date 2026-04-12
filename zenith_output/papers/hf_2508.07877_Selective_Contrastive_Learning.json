@@ -1,0 +1,27 @@
+{
+  "id": "2508.07877",
+  "title": "Selective Contrastive Learning for Weakly Supervised Affordance\n  Grounding",
+  "abstract": "Facilitating an entity's interaction with objects requires accurately\nidentifying parts that afford specific actions. Weakly supervised affordance\ngrounding (WSAG) seeks to imitate human learning from third-person\ndemonstrations, where humans intuitively grasp functional parts without needing\npixel-level annotations. To achieve this, grounding is typically learned using\na shared classifier across images from different perspectives, along with\ndistillation strategies incorporating part discovery process. However, since\naffordance-relevant parts are not always easily distinguishable, models\nprimarily rely on classification, often focusing on common class-specific\npatterns that are unrelated to affordance. To address this limitation, we move\nbeyond isolated part-level learning by introducing selective prototypical and\npixel contrastive objectives that adaptively learn affordance-relevant cues at\nboth the part and object levels, depending on the granularity of the available\ninformation. Initially, we find the action-associated objects in both\negocentric (object-focused) and exocentric (third-person example) images by\nleveraging CLIP. Then, by cross-referencing the discovered objects of\ncomplementary views, we excavate the precise part-level affordance clues in\neach perspective. By consistently learning to distinguish affordance-relevant\nregions from affordance-irrelevant background context, our approach effectively\nshifts activation from irrelevant areas toward meaningful affordance cues.\nExperimental results demonstrate the effectiveness of our method. Codes are\navailable at github.com/hynnsk/SelectiveCL.",
+  "hf_url": "https://huggingface.co/papers/2508.07877",
+  "arxiv_url": "https://arxiv.org/abs/2508.07877",
+  "published_at": "2025-08-11T11:49:37.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/hynnsk/SelectiveCL",
+  "org": null,
+  "tags": [
+    "weakly supervised affordance grounding",
+    "WSAG",
+    "CLIP",
+    "prototypical objectives",
+    "pixel contrastive objectives",
+    "affordance-relevant cues",
+    "affordance-irrelevant background context",
+    "egocentric images",
+    "exocentric images"
+  ],
+  "authors": [
+    "WonJun Moon",
+    "Hyun Seok Seong",
+    "Jae-Pil Heo"
+  ]
+}

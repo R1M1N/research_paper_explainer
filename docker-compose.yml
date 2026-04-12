@@ -2,56 +2,49 @@ version: '3.8'
 
 services:
   backend:
-    build: .
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: paper-explainer-backend
     ports:
       - "8000:8000"
     environment:
-      - DEBUG=False
+      - PYTHONUNBUFFERED=1
       - LOG_LEVEL=INFO
-      - MAX_FILE_SIZE_MB=50
-      - VECTOR_DB_PATH=/app/data/vector_store
+      - REDIS_URL=redis://redis:6379
     volumes:
       - ./data:/app/data
       - ./logs:/app/logs
+    depends_on:
+      - redis
     restart: unless-stopped
     healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:8000/"]
+      test: [ "CMD", "curl", "-f", "http://localhost:8000/health" ]
       interval: 30s
       timeout: 10s
       retries: 3
-      start_period: 40s
 
   frontend:
     build:
       context: ./frontend
       dockerfile: Dockerfile
+    container_name: paper-explainer-frontend
     ports:
       - "3000:3000"
     environment:
-      - VITE_API_URL=http://localhost:8000
+      - VITE_API_URL=http://backend:8000
     depends_on:
       - backend
     restart: unless-stopped
 
-  # Optional: Add nginx for production
-  nginx:
-    image: nginx:alpine
+  redis:
+    image: redis:alpine
+    container_name: paper-explainer-redis
     ports:
-      - "80:80"
-      - "443:443"
+      - "6379:6379"
     volumes:
-      - ./nginx.conf:/etc/nginx/nginx.conf
-    depends_on:
-      - backend
-      - frontend
+      - redis_data:/data
     restart: unless-stopped
-    profiles:
-      - production
 
 volumes:
-  data:
-    driver: local
-
-networks:
-  default:
-    driver: bridge
+  redis_data:

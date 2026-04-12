@@ -1,0 +1,26 @@
+{
+  "id": "2508.18733",
+  "title": "Drawing2CAD: Sequence-to-Sequence Learning for CAD Generation from\n  Vector Drawings",
+  "abstract": "Computer-Aided Design (CAD) generative modeling is driving significant\ninnovations across industrial applications. Recent works have shown remarkable\nprogress in creating solid models from various inputs such as point clouds,\nmeshes, and text descriptions. However, these methods fundamentally diverge\nfrom traditional industrial workflows that begin with 2D engineering drawings.\nThe automatic generation of parametric CAD models from these 2D vector drawings\nremains underexplored despite being a critical step in engineering design. To\naddress this gap, our key insight is to reframe CAD generation as a\nsequence-to-sequence learning problem where vector drawing primitives directly\ninform the generation of parametric CAD operations, preserving geometric\nprecision and design intent throughout the transformation process. We propose\nDrawing2CAD, a framework with three key technical components: a\nnetwork-friendly vector primitive representation that preserves precise\ngeometric information, a dual-decoder transformer architecture that decouples\ncommand type and parameter generation while maintaining precise correspondence,\nand a soft target distribution loss function accommodating inherent flexibility\nin CAD parameters. To train and evaluate Drawing2CAD, we create CAD-VGDrawing,\na dataset of paired engineering drawings and parametric CAD models, and conduct\nthorough experiments to demonstrate the effectiveness of our method. Code and\ndataset are available at https://github.com/lllssc/Drawing2CAD.",
+  "hf_url": "https://huggingface.co/papers/2508.18733",
+  "arxiv_url": "https://arxiv.org/abs/2508.18733",
+  "published_at": "2025-08-26T07:01:58.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/lllssc/Drawing2CAD",
+  "org": null,
+  "tags": [
+    "sequence-to-sequence learning",
+    "vector primitive representation",
+    "dual-decoder transformer architecture",
+    "soft target distribution loss function",
+    "parametric CAD models"
+  ],
+  "authors": [
+    "Feiwei Qin",
+    "Shichao Lu",
+    "Junhao Hou",
+    "Changmiao Wang",
+    "Meie Fang",
+    "Ligang Liu"
+  ]
+}

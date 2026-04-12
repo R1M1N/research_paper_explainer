@@ -1,0 +1,39 @@
+{
+  "id": "2510.18313",
+  "title": "OmniNWM: Omniscient Driving Navigation World Models",
+  "abstract": "Autonomous driving world models are expected to work effectively across three\ncore dimensions: state, action, and reward. Existing models, however, are\ntypically restricted to limited state modalities, short video sequences,\nimprecise action control, and a lack of reward awareness. In this paper, we\nintroduce OmniNWM, an omniscient panoramic navigation world model that\naddresses all three dimensions within a unified framework. For state, OmniNWM\njointly generates panoramic videos of RGB, semantics, metric depth, and 3D\noccupancy. A flexible forcing strategy enables high-quality long-horizon\nauto-regressive generation. For action, we introduce a normalized panoramic\nPlucker ray-map representation that encodes input trajectories into pixel-level\nsignals, enabling highly precise and generalizable control over panoramic video\ngeneration. Regarding reward, we move beyond learning reward functions with\nexternal image-based models: instead, we leverage the generated 3D occupancy to\ndirectly define rule-based dense rewards for driving compliance and safety.\nExtensive experiments demonstrate that OmniNWM achieves state-of-the-art\nperformance in video generation, control accuracy, and long-horizon stability,\nwhile providing a reliable closed-loop evaluation framework through\noccupancy-grounded rewards. Project page is available at\nhttps://github.com/Arlo0o/OmniNWM.",
+  "hf_url": "https://huggingface.co/papers/2510.18313",
+  "arxiv_url": "https://arxiv.org/abs/2510.18313",
+  "published_at": "2025-10-21T05:49:01.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/Ma-Zhuang/OmniNWM",
+  "org": null,
+  "tags": [
+    "panoramic navigation world model",
+    "OmniNWM",
+    "panoramic videos",
+    "RGB",
+    "semantics",
+    "metric depth",
+    "3D occupancy",
+    "auto-regressive generation",
+    "normalized panoramic Plucker ray-map",
+    "rule-based dense rewards",
+    "driving compliance",
+    "safety",
+    "occupancy-grounded rewards"
+  ],
+  "authors": [
+    "Bohan Li",
+    "Zhuang Ma",
+    "Dalong Du",
+    "Baorui Peng",
+    "Zhujin Liang",
+    "Zhenqiang Liu",
+    "Chao Ma",
+    "Yueming Jin",
+    "Hao Zhao",
+    "Wenjun Zeng",
+    "Xin Jin"
+  ]
+}

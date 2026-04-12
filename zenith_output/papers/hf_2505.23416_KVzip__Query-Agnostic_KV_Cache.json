@@ -1,0 +1,37 @@
+{
+  "id": "2505.23416",
+  "title": "KVzip: Query-Agnostic KV Cache Compression with Context Reconstruction",
+  "abstract": "Transformer-based large language models (LLMs) cache context as key-value\n(KV) pairs during inference. As context length grows, KV cache sizes expand,\nleading to substantial memory overhead and increased attention latency. This\npaper introduces KVzip, a query-agnostic KV cache eviction method enabling\neffective reuse of compressed KV caches across diverse queries. KVzip\nquantifies the importance of a KV pair using the underlying LLM to reconstruct\noriginal contexts from cached KV pairs, subsequently evicting pairs with lower\nimportance. Extensive empirical evaluations demonstrate that KVzip reduces KV\ncache size by 3-4times and FlashAttention decoding latency by approximately\n2times, with negligible performance loss in question-answering, retrieval,\nreasoning, and code comprehension tasks. Evaluations include various models\nsuch as LLaMA3.1-8B, Qwen2.5-14B, and Gemma3-12B, with context lengths reaching\nup to 170K tokens. KVzip significantly outperforms existing query-aware KV\neviction methods, which suffer from performance degradation even at a 90% cache\nbudget ratio under multi-query scenarios.",
+  "hf_url": "https://huggingface.co/papers/2505.23416",
+  "arxiv_url": "https://arxiv.org/abs/2505.23416",
+  "published_at": "2025-05-29T13:05:47.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/snu-mllab/KVzip",
+  "org": null,
+  "tags": [
+    "Transformer-based large language models (LLMs)",
+    "KV cache",
+    "context length",
+    "query-agnostic",
+    "KVzip",
+    "query-aware",
+    "KV eviction",
+    "attention latency",
+    "FlashAttention",
+    "question-answering",
+    "retrieval",
+    "reasoning",
+    "code comprehension",
+    "LLaMA3.1-8B",
+    "Qwen2.5-14B",
+    "Gemma3-12B"
+  ],
+  "authors": [
+    "Jang-Hyun Kim",
+    "Jinuk Kim",
+    "Sangwoo Kwon",
+    "Jae W. Lee",
+    "Sangdoo Yun",
+    "Hyun Oh Song"
+  ]
+}

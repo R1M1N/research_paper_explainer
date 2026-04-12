@@ -1,0 +1,36 @@
+{
+  "id": "2510.15162",
+  "title": "Train a Unified Multimodal Data Quality Classifier with Synthetic Data",
+  "abstract": "The Multimodal Large Language Models (MLLMs) are continually pre-trained on a\nmixture of image-text caption data and interleaved document data, while the\nhigh-quality data filtering towards image-text interleaved document data is\nunder-explored. We propose to train an efficient MLLM as a Unified Mulitmodal\nData Quality Classifier to Filter both high-quality image-text caption and\ninterleaved data (UniFilter). To address the challenge of collecting diverse\nlabeled multimodal data, we introduce a semi-synthetic approach that leverages\nreadily available raw images and generates corresponding text across four\nquality levels. This method enables efficient creation of sample-score pairs\nfor both caption and interleaved document data to train UniFilter. We apply\nUniFilter to curate high-quality caption data from DataComp caption dataset and\ninterleaved data from the OBELICS image-text interleaved dataset. MLLMs\npre-trained on the filtered data demonstrate significantly enhanced\ncapabilities compared to those trained on baseline-filtered data, achieving\nstronger zero-shot reasoning and in-context learning capabilities. After visual\nsupervised fine-tuning, these UniFilter-induced MLLMs achieve stronger\nperformance on various benchmarks, highlighting the downstream benefits of\nhigh-quality multimodal pre-training. We release the synthetic training data\nused for training UniFilter, the UniFilter model checkpoints, and the\nhigh-quality interleaved document subset OBELICS-HQ, curated by UniFilter, to\nthe community for reproduction and further development.",
+  "hf_url": "https://huggingface.co/papers/2510.15162",
+  "arxiv_url": "https://arxiv.org/abs/2510.15162",
+  "published_at": "2025-10-16T21:53:28.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/Victorwz/UniFilter",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "MLLMs",
+    "Unified Multimodal Data Quality Classifier",
+    "UniFilter",
+    "semi-synthetic approach",
+    "zero-shot reasoning",
+    "in-context learning",
+    "visual supervised fine-tuning",
+    "DataComp caption dataset",
+    "OBELICS image-text interleaved dataset",
+    "OBELICS-HQ"
+  ],
+  "authors": [
+    "Weizhi Wang",
+    "Rongmei Lin",
+    "Shiyang Li",
+    "Colin Lockard",
+    "Ritesh Sarkhel",
+    "Sanket Lokegaonkar",
+    "Jingbo Shang",
+    "Xifeng Yan",
+    "Nasser Zalmout",
+    "Xian Li"
+  ]
+}

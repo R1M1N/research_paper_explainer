@@ -1,0 +1,41 @@
+{
+  "id": "2510.24699",
+  "title": "AgentFold: Long-Horizon Web Agents with Proactive Context Management",
+  "abstract": "LLM-based web agents show immense promise for information seeking, yet their\neffectiveness on long-horizon tasks is hindered by a fundamental trade-off in\ncontext management. Prevailing ReAct-based agents suffer from context\nsaturation as they accumulate noisy, raw histories, while methods that fixedly\nsummarize the full history at each step risk the irreversible loss of critical\ndetails. Addressing these, we introduce AgentFold, a novel agent paradigm\ncentered on proactive context management, inspired by the human cognitive\nprocess of retrospective consolidation. AgentFold treats its context as a\ndynamic cognitive workspace to be actively sculpted, rather than a passive log\nto be filled. At each step, it learns to execute a `folding' operation, which\nmanages its historical trajectory at multiple scales: it can perform granular\ncondensations to preserve vital, fine-grained details, or deep consolidations\nto abstract away entire multi-step sub-tasks. The results on prominent\nbenchmarks are striking: with simple supervised fine-tuning (without continual\npre-training or RL), our AgentFold-30B-A3B agent achieves 36.2% on BrowseComp\nand 47.3% on BrowseComp-ZH. Notably, this performance not only surpasses or\nmatches open-source models of a dramatically larger scale, such as the\nDeepSeek-V3.1-671B-A37B, but also surpasses leading proprietary agents like\nOpenAI's o4-mini.",
+  "hf_url": "https://huggingface.co/papers/2510.24699",
+  "arxiv_url": "https://arxiv.org/abs/2510.24699",
+  "published_at": "2025-10-28T17:51:50.000Z",
+  "upvotes": 71,
+  "github_url": null,
+  "org": "AlibabaTongyiLab",
+  "tags": [
+    "ReAct-based agents",
+    "context saturation",
+    "context management",
+    "cognitive workspace",
+    "folding operation",
+    "granular condensations",
+    "deep consolidations",
+    "BrowseComp",
+    "BrowseComp-ZH",
+    "DeepSeek-V3.1-671B-A37B",
+    "OpenAI's o4-mini"
+  ],
+  "authors": [
+    "Rui Ye",
+    "Zhongwang Zhang",
+    "Kuan Li",
+    "Huifeng Yin",
+    "Zhengwei Tao",
+    "Yida Zhao",
+    "Liangcai Su",
+    "Liwen Zhang",
+    "Zile Qiao",
+    "Xinyu Wang",
+    "Pengjun Xie",
+    "Fei Huang",
+    "Siheng Chen",
+    "Jingren Zhou",
+    "Yong Jiang"
+  ]
+}

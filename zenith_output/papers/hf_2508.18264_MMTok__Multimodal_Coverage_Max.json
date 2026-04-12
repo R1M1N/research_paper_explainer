@@ -1,0 +1,29 @@
+{
+  "id": "2508.18264",
+  "title": "MMTok: Multimodal Coverage Maximization for Efficient Inference of VLMs",
+  "abstract": "Vision-Language Models (VLMs) demonstrate impressive performance in\nunderstanding visual content with language instruction by converting visual\ninput to vision tokens. However, redundancy in vision tokens results in the\ndegenerated inference efficiency of VLMs. While many algorithms have been\nproposed to reduce the number of vision tokens, most of them apply only\nunimodal information (i.e., vision/text) for pruning and ignore the inherent\nmultimodal property of vision-language tasks. Moreover, it lacks a generic\ncriterion that can be applied to different modalities. To mitigate this\nlimitation, in this work, we propose to leverage both vision and text tokens to\nselect informative vision tokens by the criterion of coverage. We first\nformulate the subset selection problem as a maximum coverage problem.\nAfterward, a subset of vision tokens is optimized to cover the text tokens and\nthe original set of vision tokens, simultaneously. Finally, a VLM agent can be\nadopted to further improve the quality of text tokens for guiding vision\npruning. The proposed method MMTok is extensively evaluated on benchmark\ndatasets with different VLMs. The comparison illustrates that vision and text\ninformation are complementary, and combining multimodal information can surpass\nthe unimodal baseline with a clear margin. Moreover, under the maximum coverage\ncriterion on the POPE dataset, our method achieves a 1.87x speedup while\nmaintaining 98.7% of the original performance on LLaVA-NeXT-13B. Furthermore,\nwith only four vision tokens, it still preserves 87.7% of the original\nperformance on LLaVA-1.5-7B. These results highlight the effectiveness of\ncoverage in token selection.",
+  "hf_url": "https://huggingface.co/papers/2508.18264",
+  "arxiv_url": "https://arxiv.org/abs/2508.18264",
+  "published_at": "2025-08-25T17:57:49.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/Ironieser/MMTok",
+  "org": null,
+  "tags": [
+    "vision tokens",
+    "text tokens",
+    "multimodal property",
+    "maximum coverage problem",
+    "VLM agent",
+    "POPE dataset",
+    "LLaVA-NeXT-13B",
+    "LLaVA-1.5-7B"
+  ],
+  "authors": [
+    "Sixun Dong",
+    "Juhua Hu",
+    "Mian Zhang",
+    "Ming Yin",
+    "Yanjie Fu",
+    "Qi Qian"
+  ]
+}

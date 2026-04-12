@@ -1,0 +1,24 @@
+{
+  "id": "2507.01945",
+  "title": "LongAnimation: Long Animation Generation with Dynamic Global-Local\n  Memory",
+  "abstract": "Animation colorization is a crucial part of real animation industry\nproduction. Long animation colorization has high labor costs. Therefore,\nautomated long animation colorization based on the video generation model has\nsignificant research value. Existing studies are limited to short-term\ncolorization. These studies adopt a local paradigm, fusing overlapping features\nto achieve smooth transitions between local segments. However, the local\nparadigm neglects global information, failing to maintain long-term color\nconsistency. In this study, we argue that ideal long-term color consistency can\nbe achieved through a dynamic global-local paradigm, i.e., dynamically\nextracting global color-consistent features relevant to the current generation.\nSpecifically, we propose LongAnimation, a novel framework, which mainly\nincludes a SketchDiT, a Dynamic Global-Local Memory (DGLM), and a Color\nConsistency Reward. The SketchDiT captures hybrid reference features to support\nthe DGLM module. The DGLM module employs a long video understanding model to\ndynamically compress global historical features and adaptively fuse them with\nthe current generation features. To refine the color consistency, we introduce\na Color Consistency Reward. During inference, we propose a color consistency\nfusion to smooth the video segment transition. Extensive experiments on both\nshort-term (14 frames) and long-term (average 500 frames) animations show the\neffectiveness of LongAnimation in maintaining short-term and long-term color\nconsistency for open-domain animation colorization task. The code can be found\nat https://cn-makers.github.io/long_animation_web/.",
+  "hf_url": "https://huggingface.co/papers/2507.01945",
+  "arxiv_url": "https://arxiv.org/abs/2507.01945",
+  "published_at": "2025-07-02T17:55:50.000Z",
+  "upvotes": 76,
+  "github_url": "https://github.com/CN-makers/LongAnimation",
+  "org": null,
+  "tags": [
+    "SketchDiT",
+    "Dynamic Global-Local Memory (DGLM)",
+    "Color Consistency Reward",
+    "long video understanding model",
+    "color consistency fusion"
+  ],
+  "authors": [
+    "Nan Chen",
+    "Mengqi Huang",
+    "Yihao Meng",
+    "Zhendong Mao"
+  ]
+}

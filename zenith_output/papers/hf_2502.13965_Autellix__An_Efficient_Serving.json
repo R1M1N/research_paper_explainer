@@ -1,0 +1,34 @@
+{
+  "id": "2502.13965",
+  "title": "Autellix: An Efficient Serving Engine for LLM Agents as General Programs",
+  "abstract": "Large language model (LLM) applications are evolving beyond simple chatbots\ninto dynamic, general-purpose agentic programs, which scale LLM calls and\noutput tokens to help AI agents reason, explore, and solve complex tasks.\nHowever, existing LLM serving systems ignore dependencies between programs and\ncalls, missing significant opportunities for optimization. Our analysis reveals\nthat programs submitted to LLM serving engines experience long cumulative wait\ntimes, primarily due to head-of-line blocking at both the individual LLM\nrequest and the program. To address this, we introduce Autellix, an LLM serving\nsystem that treats programs as first-class citizens to minimize their\nend-to-end latencies. Autellix intercepts LLM calls submitted by programs,\nenriching schedulers with program-level context. We propose two scheduling\nalgorithms-for single-threaded and distributed programs-that preempt and\nprioritize LLM calls based on their programs' previously completed calls. Our\nevaluation demonstrates that across diverse LLMs and agentic workloads,\nAutellix improves throughput of programs by 4-15x at the same latency compared\nto state-of-the-art systems, such as vLLM.",
+  "hf_url": "https://huggingface.co/papers/2502.13965",
+  "arxiv_url": "https://arxiv.org/abs/2502.13965",
+  "published_at": "2025-02-19T18:59:30.000Z",
+  "upvotes": 19,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLM",
+    "large language model",
+    "agentic programs",
+    "cumulative wait times",
+    "head-of-line blocking",
+    "scheduling algorithms",
+    "preemptive scheduling",
+    "program-level context"
+  ],
+  "authors": [
+    "Michael Luo",
+    "Xiaoxiang Shi",
+    "Colin Cai",
+    "Tianjun Zhang",
+    "Justin Wong",
+    "Yichuan Wang",
+    "Chi Wang",
+    "Yanping Huang",
+    "Zhifeng Chen",
+    "Joseph E. Gonzalez",
+    "Ion Stoica"
+  ]
+}

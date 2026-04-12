@@ -1,0 +1,35 @@
+{
+  "id": "2508.04632",
+  "title": "IFDECORATOR: Wrapping Instruction Following Reinforcement Learning with\n  Verifiable Rewards",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) improves instruction\nfollowing capabilities of large language models (LLMs), but suffers from\ntraining inefficiency due to inadequate difficulty assessment. Moreover, RLVR\nis prone to over-optimization, where LLMs exploit verification shortcuts\nwithout aligning to the actual intent of user instructions. We introduce\nInstruction Following Decorator (IFDecorator}, a framework that wraps RLVR\ntraining into a robust and sample-efficient pipeline. It consists of three\ncomponents: (1) a cooperative-adversarial data flywheel that co-evolves\ninstructions and hybrid verifications, generating progressively more\nchallenging instruction-verification pairs; (2) IntentCheck, a bypass module\nenforcing intent alignment; and (3) trip wires, a diagnostic mechanism that\ndetects reward hacking via trap instructions, which trigger and capture\nshortcut exploitation behaviors. Our Qwen2.5-32B-Instruct-IFDecorator achieves\n87.43% accuracy on IFEval, outperforming larger proprietary models such as\nGPT-4o. Additionally, we demonstrate substantial improvements on FollowBench\nwhile preserving general capabilities. Our trip wires show significant\nreductions in reward hacking rates. We will release models, code, and data for\nfuture research.",
+  "hf_url": "https://huggingface.co/papers/2508.04632",
+  "arxiv_url": "https://arxiv.org/abs/2508.04632",
+  "published_at": "2025-08-06T17:00:54.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/guox18/IFDecorator",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "RLVR",
+    "large language models",
+    "LLMs",
+    "cooperative-adversarial data flywheel",
+    "hybrid verifications",
+    "IntentCheck",
+    "trip wires",
+    "reward hacking",
+    "IFEval",
+    "FollowBench"
+  ],
+  "authors": [
+    "Xu Guo",
+    "Tianyi Liang",
+    "Tong Jian",
+    "Xiaogui Yang",
+    "Ling-I Wu",
+    "Chenhui Li",
+    "Zhihui Lu",
+    "Qipeng Guo",
+    "Kai Chen"
+  ]
+}

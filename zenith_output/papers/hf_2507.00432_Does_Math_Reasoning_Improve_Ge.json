@@ -1,0 +1,31 @@
+{
+  "id": "2507.00432",
+  "title": "Does Math Reasoning Improve General LLM Capabilities? Understanding\n  Transferability of LLM Reasoning",
+  "abstract": "Math reasoning has become the poster child of progress in large language\nmodels (LLMs), with new models rapidly surpassing human-level performance on\nbenchmarks like MATH and AIME. But as math leaderboards improve week by week,\nit is worth asking: do these gains reflect broader problem-solving ability or\njust narrow overfitting? To answer this question, we evaluate over 20\nopen-weight reasoning-tuned models across a broad suite of tasks, including\nmath, scientific QA, agent planning, coding, and standard\ninstruction-following. We surprisingly find that most models that succeed in\nmath fail to transfer their gains to other domains. To rigorously study this\nphenomenon, we conduct controlled experiments on Qwen3-14B models using\nmath-only data but different tuning methods. We find that reinforcement\nlearning (RL)-tuned models generalize well across domains, while supervised\nfine-tuning (SFT)-tuned models often forget general capabilities. Latent-space\nrepresentation and token-space distribution shift analyses reveal that SFT\ninduces substantial representation and output drift, while RL preserves\ngeneral-domain structure. Our results suggest a need to rethink standard\npost-training recipes, particularly the reliance on SFT-distilled data for\nadvancing reasoning models.",
+  "hf_url": "https://huggingface.co/papers/2507.00432",
+  "arxiv_url": "https://arxiv.org/abs/2507.00432",
+  "published_at": "2025-07-01T05:23:05.000Z",
+  "upvotes": 79,
+  "github_url": "https://github.com/ReasoningTransfer/Transferability-of-LLM-Reasoning",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "supervised fine-tuning",
+    "latent-space representation",
+    "token-space distribution shift",
+    "representation drift",
+    "output drift",
+    "general-domain structure"
+  ],
+  "authors": [
+    "Maggie Huan",
+    "Yuetai Li",
+    "Tuney Zheng",
+    "Xiaoyu Xu",
+    "Seungone Kim",
+    "Minxin Du",
+    "Radha Poovendran",
+    "Graham Neubig",
+    "Xiang Yue"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2506.05523",
+  "title": "MORSE-500: A Programmatically Controllable Video Benchmark to\n  Stress-Test Multimodal Reasoning",
+  "abstract": "Despite rapid advances in vision-language models (VLMs), current benchmarks\nfor multimodal reasoning fall short in three key dimensions. First, they\noverwhelmingly rely on static images, failing to capture the temporal\ncomplexity of real-world environments. Second, they narrowly focus on\nmathematical problem-solving, neglecting the broader spectrum of reasoning\nskills -- including abstract, physical, planning, spatial, and temporal\ncapabilities -- required for robust multimodal intelligence. Third, many\nbenchmarks quickly saturate, offering limited headroom for diagnosing failure\nmodes or measuring continued progress. We introduce MORSE-500 (Multimodal\nReasoning Stress-test Environment), a video benchmark composed of 500 fully\nscripted clips with embedded questions spanning six complementary reasoning\ncategories. Each instance is programmatically generated using deterministic\nPython scripts (via Manim, Matplotlib, MoviePy), generative video models, and\ncurated real footage. This script-driven design allows fine-grained control\nover visual complexity, distractor density, and temporal dynamics -- enabling\ndifficulty to be scaled systematically as models improve. Unlike static\nbenchmarks that become obsolete once saturated, MORSE-500 is built to evolve:\nits controllable generation pipeline supports the creation of arbitrarily\nchallenging new instances, making it ideally suited for stress-testing\nnext-generation models. Initial experiments with state-of-the-art systems --\nincluding various Gemini 2.5 Pro and OpenAI o3 which represent the strongest\navailable at the time, alongside strong open-source models -- reveal\nsubstantial performance gaps across all categories, with particularly large\ndeficits in abstract and planning tasks. We release the full dataset,\ngeneration scripts, and evaluation harness to support transparent,\nreproducible, and forward-looking multimodal reasoning research.",
+  "hf_url": "https://huggingface.co/papers/2506.05523",
+  "arxiv_url": "https://arxiv.org/abs/2506.05523",
+  "published_at": "2025-06-05T19:12:45.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/morse-benchmark/morse-500",
+  "org": null,
+  "tags": [
+    "Vision-language models",
+    "MORSE-500",
+    "multimodal reasoning",
+    "video benchmark",
+    "scripted clips",
+    "reasoning categories",
+    "Manim",
+    "Matplotlib",
+    "MoviePy",
+    "generative video models",
+    "controllable generation",
+    "spatial capabilities",
+    "temporal capabilities",
+    "abstract reasoning",
+    "planning tasks"
+  ],
+  "authors": [
+    "Zikui Cai",
+    "Andrew Wang",
+    "Anirudh Satheesh",
+    "Ankit Nakhawa",
+    "Hyunwoo Jae",
+    "Keenan Powell",
+    "Minghui Liu",
+    "Neel Jay",
+    "Sungbin Oh",
+    "Xiyao Wang",
+    "Yongyuan Liang",
+    "Tom Goldstein",
+    "Furong Huang"
+  ]
+}

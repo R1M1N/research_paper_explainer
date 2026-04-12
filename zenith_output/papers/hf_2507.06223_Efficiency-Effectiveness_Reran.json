@@ -1,0 +1,36 @@
+{
+  "id": "2507.06223",
+  "title": "Efficiency-Effectiveness Reranking FLOPs for LLM-based Rerankers",
+  "abstract": "Large Language Models (LLMs) have recently been applied to reranking tasks in\ninformation retrieval, achieving strong performance. However, their high\ncomputational demands often hinder practical deployment. Existing studies\nevaluate the efficiency of LLM-based rerankers using proxy metrics such as\nlatency, the number of forward passes, input tokens, and output tokens.\nHowever, these metrics depend on hardware and running-time choices (\\eg\nparallel or not, batch size, etc), and often fail to account for model size,\nmaking it difficult to interpret and obscuring the evaluation of the\nefficiency-effectiveness tradeoff. To address this issue, we propose\nE2R-FLOPs, for LLM-based rerankers: ranking metrics per\nPetaFLOP (RPP) for relevance per compute and queries per PetaFLOP (QPP) for\nhardware-agnostic throughput. Companied with the new metrics, an interpretable\nFLOPs estimator is built to estimate the FLOPs of an LLM-based reranker even\nwithout running any experiments. Based on the proposed metrics, we conduct\ncomprehensive experiments to evaluate a wide range of LLM-based rerankers with\ndifferent architecture, studying the efficiency-effectiveness trade-off and\nbringing this issue to the attention of the research community.",
+  "hf_url": "https://huggingface.co/papers/2507.06223",
+  "arxiv_url": "https://arxiv.org/abs/2507.06223",
+  "published_at": "2025-07-08T17:56:28.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/zhiyuanpeng/eer-flops",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "reranking tasks",
+    "information retrieval",
+    "computational demands",
+    "proxy metrics",
+    "latency",
+    "forward passes",
+    "input tokens",
+    "output tokens",
+    "hardware choices",
+    "model size",
+    "efficiency-effectiveness tradeoff",
+    "E\\textsuperscript{2}R-FLOPs",
+    "ranking metrics per PetaFLOP",
+    "queries per PetaFLOP",
+    "FLOPs estimator"
+  ],
+  "authors": [
+    "Zhiyuan Peng",
+    "Ting-ruen Wei",
+    "Tingyu Song",
+    "Yilun Zhao",
+    "Yi Fang"
+  ]
+}

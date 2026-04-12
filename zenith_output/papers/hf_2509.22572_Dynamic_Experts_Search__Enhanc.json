@@ -1,0 +1,29 @@
+{
+  "id": "2509.22572",
+  "title": "Dynamic Experts Search: Enhancing Reasoning in Mixture-of-Experts LLMs\n  at Test Time",
+  "abstract": "Test-Time Scaling (TTS) enhances the reasoning ability of large language\nmodels (LLMs) by allocating additional computation during inference. However,\nexisting approaches primarily rely on output-level sampling while overlooking\nthe role of model architecture. In mainstream Mixture-of-Experts (MoE) LLMs, we\nobserve that varying the number of activated experts yields complementary\nsolution sets with stable accuracy, revealing a new and underexplored source of\ndiversity. Motivated by this observation, we propose Dynamic Experts Search\n(DES), a TTS strategy that elevates expert activation into a controllable\ndimension of the search space. DES integrates two key components: (1) Dynamic\nMoE, which enables direct control of expert counts during inference to generate\ndiverse reasoning trajectories without additional cost; and (2) Expert\nConfiguration Inheritance, which preserves consistent expert counts within a\nreasoning path while varying them across runs, thereby balancing stability and\ndiversity throughout the search. Extensive experiments across MoE\narchitectures, verifiers and reasoning benchmarks (i.e., math, code and\nknowledge) demonstrate that DES reliably outperforms TTS baselines, enhancing\naccuracy and stability without additional cost. These results highlight DES as\na practical and scalable form of architecture-aware TTS, illustrating how\nstructural flexibility in modern LLMs can advance reasoning.",
+  "hf_url": "https://huggingface.co/papers/2509.22572",
+  "arxiv_url": "https://arxiv.org/abs/2509.22572",
+  "published_at": "2025-09-26T16:49:10.000Z",
+  "upvotes": 13,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts (MoE)",
+    "Dynamic Experts Search (DES)",
+    "Dynamic MoE",
+    "Expert Configuration Inheritance",
+    "reasoning trajectories",
+    "verifiers",
+    "reasoning benchmarks",
+    "math",
+    "code",
+    "knowledge"
+  ],
+  "authors": [
+    "Yixuan Han",
+    "Fan Ma",
+    "Ruijie Quan",
+    "Yi Yang"
+  ]
+}

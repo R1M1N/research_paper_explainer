@@ -1,0 +1,36 @@
+{
+  "id": "2508.02807",
+  "title": "DreamVVT: Mastering Realistic Video Virtual Try-On in the Wild via a\n  Stage-Wise Diffusion Transformer Framework",
+  "abstract": "Video virtual try-on (VVT) technology has garnered considerable academic\ninterest owing to its promising applications in e-commerce advertising and\nentertainment. However, most existing end-to-end methods rely heavily on scarce\npaired garment-centric datasets and fail to effectively leverage priors of\nadvanced visual models and test-time inputs, making it challenging to\naccurately preserve fine-grained garment details and maintain temporal\nconsistency in unconstrained scenarios. To address these challenges, we propose\nDreamVVT, a carefully designed two-stage framework built upon Diffusion\nTransformers (DiTs), which is inherently capable of leveraging diverse unpaired\nhuman-centric data to enhance adaptability in real-world scenarios. To further\nleverage prior knowledge from pretrained models and test-time inputs, in the\nfirst stage, we sample representative frames from the input video and utilize a\nmulti-frame try-on model integrated with a vision-language model (VLM), to\nsynthesize high-fidelity and semantically consistent keyframe try-on images.\nThese images serve as complementary appearance guidance for subsequent video\ngeneration. In the second stage, skeleton maps together with\nfine-grained motion and appearance descriptions are extracted from the input\ncontent, and these along with the keyframe try-on images are then fed into a\npretrained video generation model enhanced with LoRA adapters. This ensures\nlong-term temporal coherence for unseen regions and enables highly plausible\ndynamic motions. Extensive quantitative and qualitative experiments demonstrate\nthat DreamVVT surpasses existing methods in preserving detailed garment content\nand temporal stability in real-world scenarios. Our project page\nhttps://virtu-lab.github.io/",
+  "hf_url": "https://huggingface.co/papers/2508.02807",
+  "arxiv_url": "https://arxiv.org/abs/2508.02807",
+  "published_at": "2025-08-04T18:27:55.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/Virtu-Lab/DreamVVT",
+  "org": null,
+  "tags": [
+    "Diffusion Transformers",
+    "DiTs",
+    "multi-frame try-on model",
+    "vision-language model",
+    "VLM",
+    "skeleton maps",
+    "fine-grained motion",
+    "appearance descriptions",
+    "pretrained video generation model",
+    "LoRA adapters",
+    "long-term temporal coherence"
+  ],
+  "authors": [
+    "Tongchun Zuo",
+    "Zaiyu Huang",
+    "Shuliang Ning",
+    "Ente Lin",
+    "Chao Liang",
+    "Zerong Zheng",
+    "Jianwen Jiang",
+    "Yuan Zhang",
+    "Mingyuan Gao",
+    "Xin Dong"
+  ]
+}

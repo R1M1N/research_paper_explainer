@@ -1,0 +1,40 @@
+{
+  "id": "2505.21784",
+  "title": "Towards Safety Reasoning in LLMs: AI-agentic Deliberation for\n  Policy-embedded CoT Data Creation",
+  "abstract": "Safety reasoning is a recent paradigm where LLMs reason over safety policies\nbefore generating responses, thereby mitigating limitations in existing safety\nmeasures such as over-refusal and jailbreak vulnerabilities. However,\nimplementing this paradigm is challenging due to the resource-intensive process\nof creating high-quality policy-embedded chain-of-thought (CoT) datasets while\nensuring reasoning remains accurate and free from hallucinations or policy\nconflicts. To tackle this, we propose AIDSAFE: Agentic Iterative Deliberation\nfor Safety Reasoning, a novel data generation recipe that leverages multi-agent\ndeliberation to iteratively expand reasoning on safety policies. A data refiner\nstage in AIDSAFE ensures high-quality outputs by eliminating repetitive,\nredundant, and deceptive thoughts. AIDSAFE-generated CoTs provide a strong\nfoundation for supervised fine-tuning (SFT)-based safety training.\nAdditionally, to address the need of preference data in alignment stages, such\nas DPO training, we introduce a supplemental recipe that uses belief\naugmentation to create distinct selected and rejected CoT samples. Our\nevaluations demonstrate that AIDSAFE-generated CoTs achieve superior policy\nadherence and reasoning quality. Consequently, we show that fine-tuning\nopen-source LLMs on these CoTs can significantly improve safety generalization\nand jailbreak robustness while maintaining acceptable utility and over-refusal\naccuracy. AIDSAFE-generated CoT datasets can be found here:\nhttps://huggingface.co/datasets/AmazonScience/AIDSAFE",
+  "hf_url": "https://huggingface.co/papers/2505.21784",
+  "arxiv_url": "https://arxiv.org/abs/2505.21784",
+  "published_at": "2025-05-27T21:34:40.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/mlcommons/croissant",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "safety reasoning",
+    "policy-embedded chain-of-thought",
+    "CoT",
+    "data generation",
+    "multi-agent deliberation",
+    "data refiner",
+    "supervised fine-tuning",
+    "belief augmentation",
+    "DPO training",
+    "policy adherence",
+    "reasoning quality",
+    "safety generalization",
+    "jailbreak robustness",
+    "utility",
+    "over-refusal accuracy"
+  ],
+  "authors": [
+    "Tharindu Kumarage",
+    "Ninareh Mehrabi",
+    "Anil Ramakrishna",
+    "Xinyan Zhao",
+    "Richard Zemel",
+    "Kai-Wei Chang",
+    "Aram Galstyan",
+    "Rahul Gupta",
+    "Charith Peris"
+  ]
+}

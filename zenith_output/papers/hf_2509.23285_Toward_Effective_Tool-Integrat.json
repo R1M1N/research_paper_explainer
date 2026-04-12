@@ -1,0 +1,28 @@
+{
+  "id": "2509.23285",
+  "title": "Toward Effective Tool-Integrated Reasoning via Self-Evolved Preference\n  Learning",
+  "abstract": "Tool-Integrated Reasoning (TIR) enables large language models (LLMs) to\nimprove their internal reasoning ability by integrating external tools.\nHowever, models employing TIR often display suboptimal behaviors, such as\ninsufficient or excessive tool usage and overthinking after tool calls. The\nchallenge of incentivizing LLMs to perform TIR efficiently and accurately,\nwhile stabilizing the reasoning process, remains an open question. In this\npaper, we start by exploring the impact of tool calls on model reasoning from\nthe perspective of information entropy. Our findings indicate that tool call\nresults lead to a distinct change in the information entropy of subsequent\nreasoning, with the overall entropy of the reasoning chain varying based on the\nnumber of tool calls. Building on these insights, we propose Tool-Light, a\nframework designed to encourage LLMs to perform TIR efficiently and accurately.\nOur framework includes dataset construction and multi-stage fine-tuning. For\ndataset construction, we employ continuous self-evolved sampling using the\nfine-tuned model, integrating both vanilla sampling and entropy-guided\nsampling. Besides, we establish strict criteria for selecting positive-negative\npairs during sampling. The training process involves a two-stage approach,\ncomprising Supervised Fine-Tuning (SFT) and Self-Evolved Direct Preference\nOptimization (DPO). Experimental results on 10 datasets demonstrate the\neffectiveness of Tool-Light, significantly improving the model's efficiency in\nexecuting TIR tasks.",
+  "hf_url": "https://huggingface.co/papers/2509.23285",
+  "arxiv_url": "https://arxiv.org/abs/2509.23285",
+  "published_at": "2025-09-27T12:53:37.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/asilverlight/Tool-Light",
+  "org": "RUC",
+  "tags": [
+    "Tool-Integrated Reasoning",
+    "large language models",
+    "information entropy",
+    "Tool-Light",
+    "dataset construction",
+    "continuous self-evolved sampling",
+    "entropy-guided sampling",
+    "positive-negative pairs",
+    "Supervised Fine-Tuning",
+    "Self-Evolved Direct Preference Optimization"
+  ],
+  "authors": [
+    "Yifei Chen",
+    "Guanting Dong",
+    "Zhicheng Dou"
+  ]
+}

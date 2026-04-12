@@ -1,0 +1,35 @@
+{
+  "id": "2509.22653",
+  "title": "See, Point, Fly: A Learning-Free VLM Framework for Universal Unmanned\n  Aerial Navigation",
+  "abstract": "We present See, Point, Fly (SPF), a training-free aerial vision-and-language\nnavigation (AVLN) framework built atop vision-language models (VLMs). SPF is\ncapable of navigating to any goal based on any type of free-form instructions\nin any kind of environment. In contrast to existing VLM-based approaches that\ntreat action prediction as a text generation task, our key insight is to\nconsider action prediction for AVLN as a 2D spatial grounding task. SPF\nharnesses VLMs to decompose vague language instructions into iterative\nannotation of 2D waypoints on the input image. Along with the predicted\ntraveling distance, SPF transforms predicted 2D waypoints into 3D displacement\nvectors as action commands for UAVs. Moreover, SPF also adaptively adjusts the\ntraveling distance to facilitate more efficient navigation. Notably, SPF\nperforms navigation in a closed-loop control manner, enabling UAVs to follow\ndynamic targets in dynamic environments. SPF sets a new state of the art in DRL\nsimulation benchmark, outperforming the previous best method by an absolute\nmargin of 63%. In extensive real-world evaluations, SPF outperforms strong\nbaselines by a large margin. We also conduct comprehensive ablation studies to\nhighlight the effectiveness of our design choice. Lastly, SPF shows remarkable\ngeneralization to different VLMs. Project page: https://spf-web.pages.dev",
+  "hf_url": "https://huggingface.co/papers/2509.22653",
+  "arxiv_url": "https://arxiv.org/abs/2509.22653",
+  "published_at": "2025-09-26T17:59:59.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/Hu-chih-yao/see-point-fly",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "VLMs",
+    "action prediction",
+    "2D spatial grounding",
+    "2D waypoints",
+    "3D displacement vectors",
+    "UAVs",
+    "closed-loop control",
+    "DRL simulation benchmark",
+    "ablation studies"
+  ],
+  "authors": [
+    "Chih Yao Hu",
+    "Yang-Sen Lin",
+    "Yuna Lee",
+    "Chih-Hai Su",
+    "Jie-Ying Lee",
+    "Shr-Ruei Tsai",
+    "Chin-Yang Lin",
+    "Kuan-Wen Chen",
+    "Tsung-Wei Ke",
+    "Yu-Lun Liu"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2505.22664",
+  "title": "Zero-Shot Vision Encoder Grafting via LLM Surrogates",
+  "abstract": "Vision language models (VLMs) typically pair a modestly sized vision encoder\nwith a large language model (LLM), e.g., Llama-70B, making the decoder the\nprimary computational burden during training. To reduce costs, a potential\npromising strategy is to first train the vision encoder using a small language\nmodel before transferring it to the large one. We construct small \"surrogate\nmodels\" that share the same embedding space and representation language as the\nlarge target LLM by directly inheriting its shallow layers. Vision encoders\ntrained on the surrogate can then be directly transferred to the larger model,\na process we call zero-shot grafting -- when plugged directly into the\nfull-size target LLM, the grafted pair surpasses the encoder-surrogate pair\nand, on some benchmarks, even performs on par with full decoder training with\nthe target LLM. Furthermore, our surrogate training approach reduces overall\nVLM training costs by ~45% when using Llama-70B as the decoder.",
+  "hf_url": "https://huggingface.co/papers/2505.22664",
+  "arxiv_url": "https://arxiv.org/abs/2505.22664",
+  "published_at": "2025-05-28T17:59:59.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/facebookresearch/zero",
+  "org": null,
+  "tags": [
+    "vision language models",
+    "vision encoder",
+    "large language model",
+    "small language model",
+    "surrogate models",
+    "embedding space",
+    "representation language",
+    "zero-shot grafting"
+  ],
+  "authors": [
+    "Kaiyu Yue",
+    "Vasu Singla",
+    "Menglin Jia",
+    "John Kirchenbauer",
+    "Rifaa Qadri",
+    "Zikui Cai",
+    "Abhinav Bhatele",
+    "Furong Huang",
+    "Tom Goldstein"
+  ]
+}

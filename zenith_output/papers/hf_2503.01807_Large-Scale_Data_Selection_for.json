@@ -1,0 +1,27 @@
+{
+  "id": "2503.01807",
+  "title": "Large-Scale Data Selection for Instruction Tuning",
+  "abstract": "Selecting high-quality training data from a larger pool is a crucial step\nwhen instruction-tuning language models, as carefully curated datasets often\nproduce models that outperform those trained on much larger, noisier datasets.\nAutomated data selection approaches for instruction-tuning are typically tested\nby selecting small datasets (roughly 10k samples) from small pools (100-200k\nsamples). However, popular deployed instruction-tuned models often train on\nhundreds of thousands to millions of samples, subsampled from even larger data\npools. We present a systematic study of how well data selection methods scale\nto these settings, selecting up to 2.5M samples from pools of up to 5.8M\nsamples and evaluating across 7 diverse tasks. We show that many recently\nproposed methods fall short of random selection in this setting (while using\nmore compute), and even decline in performance when given access to larger\npools of data to select over. However, we find that a variant of\nrepresentation-based data selection (RDS+), which uses weighted mean pooling of\npretrained LM hidden states, consistently outperforms more complex methods\nacross all settings tested -- all whilst being more compute-efficient. Our\nfindings highlight that the scaling properties of proposed automated selection\nmethods should be more closely examined. We release our code, data, and models\nat https://github.com/hamishivi/automated-instruction-selection.",
+  "hf_url": "https://huggingface.co/papers/2503.01807",
+  "arxiv_url": "https://arxiv.org/abs/2503.01807",
+  "published_at": "2025-03-03T18:37:26.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/hamishivi/automated-instruction-selection",
+  "org": null,
+  "tags": [
+    "instruction-tuning",
+    "language models",
+    "automated data selection",
+    "representation-based data selection",
+    "pretrained LM hidden states",
+    "weighted mean pooling",
+    "compute-efficiency"
+  ],
+  "authors": [
+    "Hamish Ivison",
+    "Muru Zhang",
+    "Faeze Brahman",
+    "Pang Wei Koh",
+    "Pradeep Dasigi"
+  ]
+}

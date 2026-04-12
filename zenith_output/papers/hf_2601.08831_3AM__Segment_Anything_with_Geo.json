@@ -1,0 +1,34 @@
+{
+  "id": "2601.08831",
+  "title": "3AM: Segment Anything with Geometric Consistency in Videos",
+  "abstract": "Video object segmentation methods like SAM2 achieve strong performance through memory-based architectures but struggle under large viewpoint changes due to reliance on appearance features. Traditional 3D instance segmentation methods address viewpoint consistency but require camera poses, depth maps, and expensive preprocessing. We introduce 3AM, a training-time enhancement that integrates 3D-aware features from MUSt3R into SAM2. Our lightweight Feature Merger fuses multi-level MUSt3R features that encode implicit geometric correspondence. Combined with SAM2's appearance features, the model achieves geometry-consistent recognition grounded in both spatial position and visual similarity. We propose a field-of-view aware sampling strategy ensuring frames observe spatially consistent object regions for reliable 3D correspondence learning. Critically, our method requires only RGB input at inference, with no camera poses or preprocessing. On challenging datasets with wide-baseline motion (ScanNet++, Replica), 3AM substantially outperforms SAM2 and extensions, achieving 90.6% IoU and 71.7% Positive IoU on ScanNet++'s Selected Subset, improving over state-of-the-art VOS methods by +15.9 and +30.4 points. Project page: https://jayisaking.github.io/3AM-Page/",
+  "hf_url": "https://huggingface.co/papers/2601.08831",
+  "arxiv_url": "https://arxiv.org/abs/2601.08831",
+  "published_at": "2026-01-13T18:59:54.000Z",
+  "upvotes": 34,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "SAM2",
+    "MUSt3R",
+    "3D-aware features",
+    "Feature Merger",
+    "multi-level features",
+    "geometric correspondence",
+    "spatial position",
+    "visual similarity",
+    "field-of-view aware sampling",
+    "wide-baseline motion",
+    "IoU",
+    "Positive IoU"
+  ],
+  "authors": [
+    "Yang-Che Sun",
+    "Cheng Sun",
+    "Chin-Yang Lin",
+    "Fu-En Yang",
+    "Min-Hung Chen",
+    "Yen-Yu Lin",
+    "Yu-Lun Liu"
+  ]
+}

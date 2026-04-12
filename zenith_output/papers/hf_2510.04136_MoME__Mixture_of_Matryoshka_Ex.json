@@ -1,0 +1,35 @@
+{
+  "id": "2510.04136",
+  "title": "MoME: Mixture of Matryoshka Experts for Audio-Visual Speech Recognition",
+  "abstract": "Large language models (LLMs) have recently shown strong potential in\naudio-visual speech recognition (AVSR), but their high computational demands\nand sensitivity to token granularity limit their practicality in\nresource-constrained settings. Token compression methods can reduce inference\ncost, but they require fixing a compression rate in advance and produce a\nsingle fixed-length output, offering no flexibility to balance information\ndensity and efficiency at inference time. Matryoshka representation learning\n(MRL) addresses this by enabling a single model to operate across multiple\ntoken granularities, allowing compression rates to be adjusted dynamically.\nHowever, current MRL-based methods treat each scale independently during\ntraining, limiting cross-scale generalization, robustness at high compression,\nand interpretability. To overcome these limitations, we propose MoME (Mixture\nof Matryoshka Experts), a novel framework that integrates sparse\nMixture-of-Experts (MoE) into MRL-based LLMs for AVSR. MoME augments a frozen\nLLM with top-k routed and shared experts, allowing dynamic capacity allocation\nacross scales and modalities. A shared router promotes consistent expert\nactivation across granularities, enabling compressed sequences to benefit from\nrepresentations learned at lower compression. Experiments on LRS2 and LRS3\ndemonstrate that MoME achieves state-of-the-art performance across AVSR, ASR,\nand VSR tasks, while requiring significantly fewer parameters and maintaining\nrobustness under noise. MoME unifies the adaptability of MRL with the\nefficiency of MoE, offering a scalable and interpretable solution for\nresource-aware speech recognition.",
+  "hf_url": "https://huggingface.co/papers/2510.04136",
+  "arxiv_url": "https://arxiv.org/abs/2510.04136",
+  "published_at": "2025-10-05T10:34:34.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "ImperialCollegeLondon",
+  "tags": [
+    "large language models",
+    "audio-visual speech recognition",
+    "token compression",
+    "Matryoshka representation learning",
+    "Mixture-of-Experts",
+    "MoME",
+    "LRS2",
+    "LRS3",
+    "ASR",
+    "VSR",
+    "parameter-efficient",
+    "robustness",
+    "noise"
+  ],
+  "authors": [
+    "Umberto Cappellazzo",
+    "Minsu Kim",
+    "Pingchuan Ma",
+    "Honglie Chen",
+    "Xubo Liu",
+    "Stavros Petridis",
+    "Maja Pantic"
+  ]
+}

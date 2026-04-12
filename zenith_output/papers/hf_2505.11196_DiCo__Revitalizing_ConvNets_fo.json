@@ -1,0 +1,32 @@
+{
+  "id": "2505.11196",
+  "title": "DiCo: Revitalizing ConvNets for Scalable and Efficient Diffusion\n  Modeling",
+  "abstract": "Diffusion Transformer (DiT), a promising diffusion model for visual\ngeneration, demonstrates impressive performance but incurs significant\ncomputational overhead. Intriguingly, analysis of pre-trained DiT models\nreveals that global self-attention is often redundant, predominantly capturing\nlocal patterns-highlighting the potential for more efficient alternatives. In\nthis paper, we revisit convolution as an alternative building block for\nconstructing efficient and expressive diffusion models. However, naively\nreplacing self-attention with convolution typically results in degraded\nperformance. Our investigations attribute this performance gap to the higher\nchannel redundancy in ConvNets compared to Transformers. To resolve this, we\nintroduce a compact channel attention mechanism that promotes the activation of\nmore diverse channels, thereby enhancing feature diversity. This leads to\nDiffusion ConvNet (DiCo), a family of diffusion models built entirely from\nstandard ConvNet modules, offering strong generative performance with\nsignificant efficiency gains. On class-conditional ImageNet benchmarks, DiCo\noutperforms previous diffusion models in both image quality and generation\nspeed. Notably, DiCo-XL achieves an FID of 2.05 at 256x256 resolution and 2.53\nat 512x512, with a 2.7x and 3.1x speedup over DiT-XL/2, respectively.\nFurthermore, our largest model, DiCo-H, scaled to 1B parameters, reaches an FID\nof 1.90 on ImageNet 256x256-without any additional supervision during training.\nCode: https://github.com/shallowdream204/DiCo.",
+  "hf_url": "https://huggingface.co/papers/2505.11196",
+  "arxiv_url": "https://arxiv.org/abs/2505.11196",
+  "published_at": "2025-05-16T12:54:04.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/shallowdream204/DiCo",
+  "org": null,
+  "tags": [
+    "diffusion model",
+    "visual generation",
+    "global self-attention",
+    "convolution",
+    "performance gap",
+    "channel redundancy",
+    "channel attention mechanism",
+    "Diffusion ConvNet",
+    "class-conditional ImageNet benchmarks",
+    "FID",
+    "speedup"
+  ],
+  "authors": [
+    "Yuang Ai",
+    "Qihang Fan",
+    "Xuefeng Hu",
+    "Zhenheng Yang",
+    "Ran He",
+    "Huaibo Huang"
+  ]
+}

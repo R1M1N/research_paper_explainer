@@ -1,0 +1,41 @@
+{
+  "id": "2501.02423",
+  "title": "Scaling Laws for Floating Point Quantization Training",
+  "abstract": "Low-precision training is considered an effective strategy for reducing both\ntraining and downstream inference costs. Previous scaling laws for precision\nmainly focus on integer quantization, which pay less attention to the\nconstituents in floating-point quantization and thus cannot well fit the LLM\nlosses in this scenario. In contrast, while floating-point quantization\ntraining is more commonly implemented in production, the research on it has\nbeen relatively superficial. In this paper, we thoroughly explore the effects\nof floating-point quantization targets, exponent bits, mantissa bits, and the\ncalculation granularity of the scaling factor in floating-point quantization\ntraining performance of LLM models. While presenting an accurate floating-point\nquantization unified scaling law, we also provide valuable suggestions for the\ncommunity: (1) Exponent bits contribute slightly more to the model performance\nthan mantissa bits. We provide the optimal exponent-mantissa bit ratio for\ndifferent bit numbers, which is available for future reference by hardware\nmanufacturers; (2) We discover the formation of the critical data size in\nlow-precision LLM training. Too much training data exceeding the critical data\nsize will inversely bring in degradation of LLM performance; (3) The optimal\nfloating-point quantization precision is directly proportional to the\ncomputational power, but within a wide computational power range, we estimate\nthat the best cost-performance precision lies between 4-8 bits.",
+  "hf_url": "https://huggingface.co/papers/2501.02423",
+  "arxiv_url": "https://arxiv.org/abs/2501.02423",
+  "published_at": "2025-01-05T02:30:41.000Z",
+  "upvotes": 26,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "floating-point quantization",
+    "low-precision training",
+    "scaling law",
+    "exponent bits",
+    "mantissa bits",
+    "calculation granularity",
+    "scaling factor",
+    "critical data size",
+    "computational power",
+    "cost-performance precision"
+  ],
+  "authors": [
+    "Xingwu Sun",
+    "Shuaipeng Li",
+    "Ruobing Xie",
+    "Weidong Han",
+    "Kan Wu",
+    "Zhen Yang",
+    "Yixing Li",
+    "An Wang",
+    "Shuai Li",
+    "Jinbao Xue",
+    "Yu Cheng",
+    "Yangyu Tao",
+    "Zhanhui Kang",
+    "Chengzhong Xu",
+    "Di Wang",
+    "Jie Jiang"
+  ]
+}

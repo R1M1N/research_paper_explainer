@@ -1,0 +1,31 @@
+{
+  "id": "2503.11579",
+  "title": "Vamba: Understanding Hour-Long Videos with Hybrid Mamba-Transformers",
+  "abstract": "State-of-the-art transformer-based large multimodal models (LMMs) struggle to\nhandle hour-long video inputs due to the quadratic complexity of the causal\nself-attention operations, leading to high computational costs during training\nand inference. Existing token compression-based methods reduce the number of\nvideo tokens but often incur information loss and remain inefficient for\nextremely long sequences. In this paper, we explore an orthogonal direction to\nbuild a hybrid Mamba-Transformer model (VAMBA) that employs Mamba-2 blocks to\nencode video tokens with linear complexity. Without any token reduction, VAMBA\ncan encode more than 1024 frames (640times360) on a single GPU, while\ntransformer-based models can only encode 256 frames. On long video input, VAMBA\nachieves at least 50% reduction in GPU memory usage during training and\ninference, and nearly doubles the speed per training step compared to\ntransformer-based LMMs. Our experimental results demonstrate that VAMBA\nimproves accuracy by 4.3% on the challenging hour-long video understanding\nbenchmark LVBench over prior efficient video LMMs, and maintains strong\nperformance on a broad spectrum of long and short video understanding tasks.",
+  "hf_url": "https://huggingface.co/papers/2503.11579",
+  "arxiv_url": "https://arxiv.org/abs/2503.11579",
+  "published_at": "2025-03-14T16:45:23.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/TIGER-AI-Lab/Vamba",
+  "org": null,
+  "tags": [
+    "transformer-based large multimodal models",
+    "causal self-attention",
+    "token compression",
+    "Mamba-2 blocks",
+    "VAMBA",
+    "GPU memory usage",
+    "training step speed",
+    "hour-long video understanding",
+    "LVBench",
+    "video understanding tasks"
+  ],
+  "authors": [
+    "Weiming Ren",
+    "Wentao Ma",
+    "Huan Yang",
+    "Cong Wei",
+    "Ge Zhang",
+    "Wenhu Chen"
+  ]
+}

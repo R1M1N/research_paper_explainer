@@ -1,0 +1,30 @@
+{
+  "id": "2509.15178",
+  "title": "Unleashing the Potential of Multimodal LLMs for Zero-Shot\n  Spatio-Temporal Video Grounding",
+  "abstract": "Spatio-temporal video grounding (STVG) aims at localizing the spatio-temporal\ntube of a video, as specified by the input text query. In this paper, we\nutilize multimodal large language models (MLLMs) to explore a zero-shot\nsolution in STVG. We reveal two key insights about MLLMs: (1) MLLMs tend to\ndynamically assign special tokens, referred to as grounding tokens,\nfor grounding the text query; and (2) MLLMs often suffer from suboptimal\ngrounding due to the inability to fully integrate the cues in the text query\n(e.g., attributes, actions) for inference. Based on these insights, we\npropose a MLLM-based zero-shot framework for STVG, which includes novel\ndecomposed spatio-temporal highlighting (DSTH) and temporal-augmented\nassembling (TAS) strategies to unleash the reasoning ability of MLLMs. The DSTH\nstrategy first decouples the original query into attribute and action\nsub-queries for inquiring the existence of the target both spatially and\ntemporally. It then uses a novel logit-guided re-attention (LRA) module to\nlearn latent variables as spatial and temporal prompts, by regularizing token\npredictions for each sub-query. These prompts highlight attribute and action\ncues, respectively, directing the model's attention to reliable spatial and\ntemporal related visual regions. In addition, as the spatial grounding by the\nattribute sub-query should be temporally consistent, we introduce the TAS\nstrategy to assemble the predictions using the original video frames and the\ntemporal-augmented frames as inputs to help improve temporal consistency. We\nevaluate our method on various MLLMs, and show that it outperforms SOTA methods\non three common STVG benchmarks.\n  The code will be available at https://github.com/zaiquanyang/LLaVA_Next_STVG.",
+  "hf_url": "https://huggingface.co/papers/2509.15178",
+  "arxiv_url": "https://arxiv.org/abs/2509.15178",
+  "published_at": "2025-09-18T17:35:50.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/zaiquanyang/LLaVA_Next_STVG",
+  "org": null,
+  "tags": [
+    "spatio-temporal video grounding",
+    "multimodal large language models",
+    "zero-shot solution",
+    "grounding tokens",
+    "decomposed spatio-temporal highlighting",
+    "temporal-augmented assembling",
+    "logit-guided re-attention",
+    "latent variables",
+    "spatial prompts",
+    "temporal prompts",
+    "temporal consistency"
+  ],
+  "authors": [
+    "Zaiquan Yang",
+    "Yuhao Liu",
+    "Gerhard Hancke",
+    "Rynson W. H. Lau"
+  ]
+}

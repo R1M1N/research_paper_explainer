@@ -1,0 +1,41 @@
+{
+  "id": "2509.22646",
+  "title": "Learning Human-Perceived Fakeness in AI-Generated Videos via Multimodal\n  LLMs",
+  "abstract": "Can humans identify AI-generated (fake) videos and provide grounded reasons?\nWhile video generation models have advanced rapidly, a critical dimension --\nwhether humans can detect deepfake traces within a generated video, i.e.,\nspatiotemporal grounded visual artifacts that reveal a video as machine\ngenerated -- has been largely overlooked. We introduce DeeptraceReward, the\nfirst fine-grained, spatially- and temporally- aware benchmark that annotates\nhuman-perceived fake traces for video generation reward. The dataset comprises\n4.3K detailed annotations across 3.3K high-quality generated videos. Each\nannotation provides a natural-language explanation, pinpoints a bounding-box\nregion containing the perceived trace, and marks precise onset and offset\ntimestamps. We consolidate these annotations into 9 major categories of\ndeepfake traces that lead humans to identify a video as AI-generated, and train\nmultimodal language models (LMs) as reward models to mimic human judgments and\nlocalizations. On DeeptraceReward, our 7B reward model outperforms GPT-5 by\n34.7% on average across fake clue identification, grounding, and explanation.\nInterestingly, we observe a consistent difficulty gradient: binary fake v.s.\nreal classification is substantially easier than fine-grained deepfake trace\ndetection; within the latter, performance degrades from natural language\nexplanations (easiest), to spatial grounding, to temporal labeling (hardest).\nBy foregrounding human-perceived deepfake traces, DeeptraceReward provides a\nrigorous testbed and training signal for socially aware and trustworthy video\ngeneration.",
+  "hf_url": "https://huggingface.co/papers/2509.22646",
+  "arxiv_url": "https://arxiv.org/abs/2509.22646",
+  "published_at": "2025-09-26T17:59:54.000Z",
+  "upvotes": 17,
+  "github_url": null,
+  "org": "PrincetonUniversity",
+  "tags": [
+    "deepfake traces",
+    "spatiotemporal grounded visual artifacts",
+    "fine-grained",
+    "spatially- and temporally- aware benchmark",
+    "multimodal language models",
+    "reward models",
+    "binary fake v.s. real classification",
+    "natural language explanations",
+    "spatial grounding",
+    "temporal labeling"
+  ],
+  "authors": [
+    "Xingyu Fu",
+    "Siyi Liu",
+    "Yinuo Xu",
+    "Pan Lu",
+    "Guangqiuse Hu",
+    "Tianbo Yang",
+    "Taran Anantasagar",
+    "Christopher Shen",
+    "Yikai Mao",
+    "Yuanzhe Liu",
+    "Keyush Shah",
+    "Chung Un Lee",
+    "Yejin Choi",
+    "James Zou",
+    "Dan Roth",
+    "Chris Callison-Burch"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2503.18783",
+  "title": "Frequency Dynamic Convolution for Dense Image Prediction",
+  "abstract": "While Dynamic Convolution (DY-Conv) has shown promising performance by\nenabling adaptive weight selection through multiple parallel weights combined\nwith an attention mechanism, the frequency response of these weights tends to\nexhibit high similarity, resulting in high parameter costs but limited\nadaptability. In this work, we introduce Frequency Dynamic Convolution\n(FDConv), a novel approach that mitigates these limitations by learning a fixed\nparameter budget in the Fourier domain. FDConv divides this budget into\nfrequency-based groups with disjoint Fourier indices, enabling the construction\nof frequency-diverse weights without increasing the parameter cost. To further\nenhance adaptability, we propose Kernel Spatial Modulation (KSM) and Frequency\nBand Modulation (FBM). KSM dynamically adjusts the frequency response of each\nfilter at the spatial level, while FBM decomposes weights into distinct\nfrequency bands in the frequency domain and modulates them dynamically based on\nlocal content. Extensive experiments on object detection, segmentation, and\nclassification validate the effectiveness of FDConv. We demonstrate that when\napplied to ResNet-50, FDConv achieves superior performance with a modest\nincrease of +3.6M parameters, outperforming previous methods that require\nsubstantial increases in parameter budgets (e.g., CondConv +90M, KW +76.5M).\nMoreover, FDConv seamlessly integrates into a variety of architectures,\nincluding ConvNeXt, Swin-Transformer, offering a flexible and efficient\nsolution for modern vision tasks. The code is made publicly available at\nhttps://github.com/Linwei-Chen/FDConv.",
+  "hf_url": "https://huggingface.co/papers/2503.18783",
+  "arxiv_url": "https://arxiv.org/abs/2503.18783",
+  "published_at": "2025-03-24T15:32:06.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/linwei-chen/fdconv",
+  "org": null,
+  "tags": [
+    "Dynamic Convolution",
+    "DY-Conv",
+    "Frequency Dynamic Convolution",
+    "FDConv",
+    "Fourier domain",
+    "frequency-based groups",
+    "Kernel Spatial Modulation",
+    "KSM",
+    "Frequency Band Modulation",
+    "FBM",
+    "object detection",
+    "segmentation",
+    "classification",
+    "ResNet-50",
+    "ConvNeXt",
+    "Swin-Transformer"
+  ],
+  "authors": [
+    "Linwei Chen",
+    "Lin Gu",
+    "Liang Li",
+    "Chenggang Yan",
+    "Ying Fu"
+  ]
+}

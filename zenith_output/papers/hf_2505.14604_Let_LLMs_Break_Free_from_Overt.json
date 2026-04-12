@@ -1,0 +1,32 @@
+{
+  "id": "2505.14604",
+  "title": "Let LLMs Break Free from Overthinking via Self-Braking Tuning",
+  "abstract": "Large reasoning models (LRMs), such as OpenAI o1 and DeepSeek-R1, have\nsignificantly enhanced their reasoning capabilities by generating longer chains\nof thought, demonstrating outstanding performance across a variety of tasks.\nHowever, this performance gain comes at the cost of a substantial increase in\nredundant reasoning during the generation process, leading to high\ncomputational overhead and exacerbating the issue of overthinking. Although\nnumerous existing approaches aim to address the problem of overthinking, they\noften rely on external interventions. In this paper, we propose a novel\nframework, Self-Braking Tuning (SBT), which tackles overthinking from the\nperspective of allowing the model to regulate its own reasoning process, thus\neliminating the reliance on external control mechanisms. We construct a set of\noverthinking identification metrics based on standard answers and design a\nsystematic method to detect redundant reasoning. This method accurately\nidentifies unnecessary steps within the reasoning trajectory and generates\ntraining signals for learning self-regulation behaviors. Building on this\nfoundation, we develop a complete strategy for constructing data with adaptive\nreasoning lengths and introduce an innovative braking prompt mechanism that\nenables the model to naturally learn when to terminate reasoning at an\nappropriate point. Experiments across mathematical benchmarks (AIME, AMC,\nMATH500, GSM8K) demonstrate that our method reduces token consumption by up to\n60% while maintaining comparable accuracy to unconstrained models.",
+  "hf_url": "https://huggingface.co/papers/2505.14604",
+  "arxiv_url": "https://arxiv.org/abs/2505.14604",
+  "published_at": "2025-05-20T16:53:40.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/ZJU-REAL/Self-Braking-Tuning",
+  "org": null,
+  "tags": [
+    "large reasoning models",
+    "self-braking tuning",
+    "overthinking",
+    "reasoning capabilities",
+    "mathematical benchmarks",
+    "adaptive reasoning lengths",
+    "braking prompt mechanism"
+  ],
+  "authors": [
+    "Haoran Zhao",
+    "Yuchen Yan",
+    "Yongliang Shen",
+    "Haolei Xu",
+    "Wenqi Zhang",
+    "Kaitao Song",
+    "Jian Shao",
+    "Weiming Lu",
+    "Jun Xiao",
+    "Yueting Zhuang"
+  ]
+}

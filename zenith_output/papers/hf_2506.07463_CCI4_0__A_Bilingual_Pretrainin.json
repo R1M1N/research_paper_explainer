@@ -1,0 +1,40 @@
+{
+  "id": "2506.07463",
+  "title": "CCI4.0: A Bilingual Pretraining Dataset for Enhancing Reasoning in Large\n  Language Models",
+  "abstract": "We introduce CCI4.0, a large-scale bilingual pre-training dataset engineered\nfor superior data quality and diverse human-like reasoning trajectory. CCI4.0\noccupies roughly 35 TB of disk space and comprises two sub-datasets:\nCCI4.0-M2-Base and CCI4.0-M2-CoT. CCI4.0-M2-Base combines a 5.2 TB carefully\ncurated Chinese web corpus, a 22.5 TB English subset from Nemotron-CC, and\ndiverse sources from math, wiki, arxiv, and code. Although these data are\nmostly sourced from well-processed datasets, the quality standards of various\ndomains are dynamic and require extensive expert experience and labor to\nprocess. So, we propose a novel pipeline justifying data quality mainly based\non models through two-stage deduplication, multiclassifier quality scoring, and\ndomain-aware fluency filtering. We extract 4.5 billion pieces of\nCoT(Chain-of-Thought) templates, named CCI4.0-M2-CoT. Differing from the\ndistillation of CoT from larger models, our proposed staged CoT extraction\nexemplifies diverse reasoning patterns and significantly decreases the\npossibility of hallucination. Empirical evaluations demonstrate that LLMs\npre-trained in CCI4.0 benefit from cleaner, more reliable training signals,\nyielding consistent improvements in downstream tasks, especially in math and\ncode reflection tasks. Our results underscore the critical role of rigorous\ndata curation and human thinking templates in advancing LLM performance,\nshedding some light on automatically processing pretraining corpora.",
+  "hf_url": "https://huggingface.co/papers/2506.07463",
+  "arxiv_url": "https://arxiv.org/abs/2506.07463",
+  "published_at": "2025-06-09T06:14:19.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/FlagAI-Open/OpenSeek",
+  "org": null,
+  "tags": [
+    "pre-training dataset",
+    "bilingual pre-training",
+    "data quality",
+    "reasoning trajectory",
+    "deduplication",
+    "multiclassifier quality scoring",
+    "domain-aware fluency filtering",
+    "Chain-of-Thought",
+    "CoT extraction",
+    "language models",
+    "LLMs",
+    "downstream tasks",
+    "math tasks",
+    "code reflection tasks",
+    "data curation",
+    "human thinking templates"
+  ],
+  "authors": [
+    "Guang Liu",
+    "Liangdong Wang",
+    "Jijie Li",
+    "Yang Yu",
+    "Yao Xu",
+    "Jiabei Chen",
+    "Yu Bai",
+    "Feng Liao",
+    "Yonghua Lin"
+  ]
+}

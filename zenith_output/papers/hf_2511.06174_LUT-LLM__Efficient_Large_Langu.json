@@ -1,0 +1,34 @@
+{
+  "id": "2511.06174",
+  "title": "LUT-LLM: Efficient Large Language Model Inference with Memory-based\n  Computations on FPGAs",
+  "abstract": "The rapid progress of large language models (LLMs) has advanced numerous\napplications, yet efficient single-batch inference remains vital for on-device\nintelligence. While FPGAs offer fine-grained data control and high energy\nefficiency, recent GPU optimizations have narrowed their advantage, especially\nunder arithmetic-based computation. To overcome this, we leverage FPGAs'\nabundant on-chip memory to shift LLM inference from arithmetic- to memory-based\ncomputation through table lookups. We present LUT-LLM, the first FPGA\naccelerator enabling 1B+ LLM inference via vector-quantized memory operations.\nOur analysis identifies activation-weight co-quantization as the most effective\nscheme, supported by (1) bandwidth-aware parallel centroid search, (2)\nefficient 2D table lookups, and (3) a spatial-temporal hybrid design minimizing\ndata caching. Implemented on an AMD V80 FPGA for a customized Qwen 3 1.7B\nmodel, LUT-LLM achieves 1.66x lower latency than AMD MI210 and 1.72x higher\nenergy efficiency than NVIDIA A100, scaling to 32B models with 2.16x efficiency\ngain over A100.",
+  "hf_url": "https://huggingface.co/papers/2511.06174",
+  "arxiv_url": "https://arxiv.org/abs/2511.06174",
+  "published_at": "2025-11-09T01:17:08.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLMs",
+    "FPGAs",
+    "memory-based computation",
+    "table lookups",
+    "LUT-LLM",
+    "vector-quantized memory operations",
+    "activation-weight co-quantization",
+    "bandwidth-aware parallel centroid search",
+    "efficient 2D table lookups",
+    "spatial-temporal hybrid design",
+    "Qwen 3 1.7B",
+    "AMD V80 FPGA",
+    "AMD MI210",
+    "NVIDIA A100"
+  ],
+  "authors": [
+    "Zifan He",
+    "Shengyu Ye",
+    "Rui Ma",
+    "Yang Wang",
+    "Jason Cong"
+  ]
+}

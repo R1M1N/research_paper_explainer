@@ -1,0 +1,32 @@
+{
+  "id": "2503.22675",
+  "title": "Think Before Recommend: Unleashing the Latent Reasoning Power for\n  Sequential Recommendation",
+  "abstract": "Sequential Recommendation (SeqRec) aims to predict the next item by capturing\nsequential patterns from users' historical interactions, playing a crucial role\nin many real-world recommender systems. However, existing approaches\npredominantly adopt a direct forward computation paradigm, where the final\nhidden state of the sequence encoder serves as the user representation. We\nargue that this inference paradigm, due to its limited computational depth,\nstruggles to model the complex evolving nature of user preferences and lacks a\nnuanced understanding of long-tail items, leading to suboptimal performance. To\naddress this issue, we propose ReaRec, the first inference-time\ncomputing framework for recommender systems, which enhances user\nrepresentations through implicit multi-step reasoning. Specifically, ReaRec\nautoregressively feeds the sequence's last hidden state into the sequential\nrecommender while incorporating special reasoning position embeddings to\ndecouple the original item encoding space from the multi-step reasoning space.\nMoreover, we introduce two lightweight reasoning-based learning methods,\nEnsemble Reasoning Learning (ERL) and Progressive Reasoning Learning (PRL), to\nfurther effectively exploit ReaRec's reasoning potential. Extensive experiments\non five public real-world datasets and different SeqRec architectures\ndemonstrate the generality and effectiveness of our proposed ReaRec.\nRemarkably, post-hoc analyses reveal that ReaRec significantly elevates the\nperformance ceiling of multiple sequential recommendation backbones by\napproximately 30\\%-50\\%. Thus, we believe this work can open a new and\npromising avenue for future research in inference-time computing for sequential\nrecommendation.",
+  "hf_url": "https://huggingface.co/papers/2503.22675",
+  "arxiv_url": "https://arxiv.org/abs/2503.22675",
+  "published_at": "2025-03-28T17:59:03.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/TangJiakai/ReaRec",
+  "org": null,
+  "tags": [
+    "Sequential Recommendation",
+    "SeqRec",
+    "inference-time computing framework",
+    "user representation",
+    "sequence encoder",
+    "autoregressive",
+    "reasoning position embeddings",
+    "Ensemble Reasoning Learning",
+    "Progressive Reasoning Learning"
+  ],
+  "authors": [
+    "Jiakai Tang",
+    "Sunhao Dai",
+    "Teng Shi",
+    "Jun Xu",
+    "Xu Chen",
+    "Wen Chen",
+    "Wu Jian",
+    "Yuning Jiang"
+  ]
+}

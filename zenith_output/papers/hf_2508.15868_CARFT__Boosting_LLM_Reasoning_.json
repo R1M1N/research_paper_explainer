@@ -1,0 +1,27 @@
+{
+  "id": "2508.15868",
+  "title": "CARFT: Boosting LLM Reasoning via Contrastive Learning with Annotated\n  Chain-of-Thought-based Reinforced Fine-Tuning",
+  "abstract": "Reasoning capability plays a significantly critical role in the the broad\napplications of Large Language Models (LLMs). To enhance the reasoning\nperformance of LLMs, diverse Reinforcement Learning (RL)-based fine-tuning\napproaches have been proposed to address the limited generalization capability\nof LLMs trained solely via Supervised Fine-Tuning (SFT). Despite their\neffectiveness, two major limitations hinder the advancement of LLMs. First,\nvanilla RL-based approaches ignore annotated Chain-of-Thought (CoT) and\nincorporate unstable reasoning path sampling, which typically results in model\ncollapse, unstable training process, and suboptimal performance. Second,\nexisting SFT approaches generally overemphasize the annotated CoT, potentially\nleading to performance degradation due to insufficient exploitation of\npotential CoT. In this paper, we propose a Contrastive learning with annotated\nCoT-based Reinforced Fine-Tuning approach, i.e., , to enhance the\nreasoning performance of LLMs while addressing the aforementioned limitations.\nSpecifically, we propose learning a representation for each CoT. Based on this\nrepresentation, we design novel contrastive signals to guide the fine-tuning\nprocess. Our approach not only fully exploits the available annotated CoT but\nalso stabilizes the fine-tuning procedure by incorporating an additional\nunsupervised learning signal. We conduct comprehensive experiments and in-depth\nanalysis with three baseline approaches, two foundation models, and two\ndatasets to demonstrate significant advantages of  in terms of\nrobustness, performance (up to 10.15\\%), and efficiency (up to 30.62\\%). Code\nis available at https://github.com/WNQzhu/CARFT.",
+  "hf_url": "https://huggingface.co/papers/2508.15868",
+  "arxiv_url": "https://arxiv.org/abs/2508.15868",
+  "published_at": "2025-08-21T00:20:47.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/WNQzhu/CARFT",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning",
+    "Supervised Fine-Tuning",
+    "Chain-of-Thought",
+    "model collapse",
+    "contrastive learning",
+    "contrastive signals",
+    "unsupervised learning"
+  ],
+  "authors": [
+    "Wenqiao Zhu",
+    "Ji Liu",
+    "Rongjuncheng Zhang",
+    "Haipang Wu",
+    "Yulun Zhang"
+  ]
+}

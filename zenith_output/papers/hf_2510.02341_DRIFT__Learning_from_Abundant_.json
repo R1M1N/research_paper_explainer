@@ -1,0 +1,34 @@
+{
+  "id": "2510.02341",
+  "title": "DRIFT: Learning from Abundant User Dissatisfaction in Real-World\n  Preference Learning",
+  "abstract": "Real-world large language model deployments (e.g., conversational AI systems,\ncode generation assistants) naturally generate abundant implicit user\ndissatisfaction (DSAT) signals, as users iterate toward better answers through\nrefinements, corrections, and expressed preferences, while explicit\nsatisfaction (SAT) feedback is scarce. Existing preference learning approaches\nare poorly aligned with this data profile, as they rely on costly human\nannotations or assume plentiful positive responses. In this paper, we introduce\nDRIFT (Dissatisfaction-Refined Iterative\npreFerence Training), which anchors training on real-world\nDSAT signals and samples positives dynamically from the evolving policy.\nEmpirically, DRIFT models trained on real-world WildFeedback datasets\nand synthetic UltraFeedback datasets achieve up to +6.23\\% (7B) /\n+7.61\\% (14B) on WildBench Task Score and up to +8.95\\% (7B) / +12.29\\% (14B)\non AlpacaEval2 win rate over base models, outperforming strong baseline methods\nsuch as iterative DPO and SPIN. At larger scales, the improvements are\nparticularly pronounced: 14B models trained with DRIFT surpass GPT-4o-mini on\nWildBench. Further analysis shows that DRIFT also preserves exploratory\ncapacity, yielding more diverse high-reward solutions rather than collapsing to\nnarrow subsets. Theoretically, we demonstrate that this design preserves\npreference margins and avoids the gradient degeneration. These results show\nthat DRIFT is an effective and scalable recipe for real-world post-training\nthat leverages the most abundant and informative signal. The code and data are\navailable at https://github.com/cacayaya/DRIFT.git.",
+  "hf_url": "https://huggingface.co/papers/2510.02341",
+  "arxiv_url": "https://arxiv.org/abs/2510.02341",
+  "published_at": "2025-09-27T03:06:27.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/cacayaya/DRIFT",
+  "org": null,
+  "tags": [
+    "DRIFT",
+    "Dissatisfaction-Refined Iterative Preference Training",
+    "WildFeedback",
+    "UltraFeedback",
+    "WildBench Task Score",
+    "AlpacaEval2 win rate",
+    "iterative DPO",
+    "SPIN",
+    "gradient degeneration",
+    "preference margins",
+    "exploratory capacity"
+  ],
+  "authors": [
+    "Yifan Wang",
+    "Bolian Li",
+    "Junlin Wu",
+    "Zhaoxuan Tan",
+    "Zheli Liu",
+    "Ruqi Zhang",
+    "Ananth Grama",
+    "Qingkai Zeng"
+  ]
+}

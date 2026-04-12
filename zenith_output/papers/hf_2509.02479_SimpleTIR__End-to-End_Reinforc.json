@@ -1,0 +1,36 @@
+{
+  "id": "2509.02479",
+  "title": "SimpleTIR: End-to-End Reinforcement Learning for Multi-Turn\n  Tool-Integrated Reasoning",
+  "abstract": "Large Language Models (LLMs) can significantly improve their reasoning\ncapabilities by interacting with external tools, a paradigm known as\nTool-Integrated Reasoning (TIR). However, extending TIR to multi-turn scenarios\nusing Reinforcement Learning (RL) is often hindered by training instability and\nperformance collapse. We identify that such instability is primarily caused by\na distributional drift from external tool feedback, leading to the generation\nof low-probability tokens. This issue compounds over successive turns, causing\ncatastrophic gradient norm explosions that derail the training process. To\naddress this challenge, we introduce SimpleTIR , a plug-and-play algorithm that\nstabilizes multi-turn TIR training. Its core strategy is to identify and filter\nout trajectories containing void turns, i.e., turns that yield neither a code\nblock nor a final answer. By removing these problematic trajectories from the\npolicy update, SimpleTIR effectively blocks the harmful, high-magnitude\ngradients, thus stabilizing the learning dynamics. Extensive experiments show\nthat SimpleTIR achieves state-of-the-art performance on challenging math\nreasoning benchmarks, notably elevating the AIME24 score from a text-only\nbaseline of 22.1 to 50.5 when starting from the Qwen2.5-7B base model.\nFurthermore, by avoiding the constraints of supervised fine-tuning, SimpleTIR\nencourages the model to discover diverse and sophisticated reasoning patterns,\nsuch as self-correction and cross-validation.",
+  "hf_url": "https://huggingface.co/papers/2509.02479",
+  "arxiv_url": "https://arxiv.org/abs/2509.02479",
+  "published_at": "2025-09-02T16:30:19.000Z",
+  "upvotes": 84,
+  "github_url": "https://github.com/ltzheng/SimpleTIR",
+  "org": null,
+  "tags": [
+    "Tool-Integrated Reasoning",
+    "TIR",
+    "Reinforcement Learning",
+    "RL",
+    "distributional drift",
+    "low-probability tokens",
+    "gradient norm explosions",
+    "SimpleTIR",
+    "void turns",
+    "policy update",
+    "AIME24",
+    "Qwen2.5-7B",
+    "self-correction",
+    "cross-validation"
+  ],
+  "authors": [
+    "Zhenghai Xue",
+    "Longtao Zheng",
+    "Qian Liu",
+    "Yingru Li",
+    "Xiaosen Zheng",
+    "Zejun Ma",
+    "Bo An"
+  ]
+}

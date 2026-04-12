@@ -1,0 +1,43 @@
+{
+  "id": "2505.23419",
+  "title": "SWE-bench Goes Live!",
+  "abstract": "The issue-resolving task, where a model generates patches to fix real-world\nbugs, has emerged as a critical benchmark for evaluating the capabilities of\nlarge language models (LLMs). While SWE-bench and its variants have become\nstandard in this domain, they suffer from key limitations: they have not been\nupdated since their initial releases, cover a narrow set of repositories, and\ndepend heavily on manual effort for instance construction and environment\nsetup. These factors hinder scalability and introduce risks of overfitting and\ndata contamination. In this work, we present SWE-bench-Live, a\nlive-updatable benchmark designed to overcome these challenges. Our\ninitial release consists of 1,319 tasks derived from real GitHub issues created\nsince 2024, spanning 93 repositories. Each task is accompanied by a dedicated\nDocker image to ensure reproducible execution. Central to our benchmark is\n\\method, an automated curation pipeline that streamlines the entire process\nfrom instance creation to environment setup, removing manual bottlenecks and\nenabling scalability and continuous updates. We evaluate a range of\nstate-of-the-art agent frameworks and LLMs on SWE-bench-Live, revealing a\nsubstantial performance gap compared to static benchmarks like SWE-bench, even\nunder controlled evaluation conditions. To better understand this discrepancy,\nwe perform detailed analyses across repository origin, issue recency, and task\ndifficulty. By providing a fresh, diverse, and executable benchmark grounded in\nlive repository activity, SWE-bench-Live facilitates rigorous,\ncontamination-resistant evaluation of LLMs and agents in dynamic, real-world\nsoftware development settings.",
+  "hf_url": "https://huggingface.co/papers/2505.23419",
+  "arxiv_url": "https://arxiv.org/abs/2505.23419",
+  "published_at": "2025-05-29T13:09:44.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/microsoft/SWE-bench-Live",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "SWE-bench",
+    "SWE-bench-Live",
+    "live-updatable benchmark",
+    "GitHub issues",
+    "Docker image",
+    "automated curation pipeline",
+    "reproducible execution",
+    "performance evaluation",
+    "repository origin",
+    "issue recency",
+    "task difficulty"
+  ],
+  "authors": [
+    "Linghao Zhang",
+    "Shilin He",
+    "Chaoyun Zhang",
+    "Yu Kang",
+    "Bowen Li",
+    "Chengxing Xie",
+    "Junhao Wang",
+    "Maoquan Wang",
+    "Yufan Huang",
+    "Shengyu Fu",
+    "Elsie Nallipogu",
+    "Qingwei Lin",
+    "Yingnong Dang",
+    "Saravan Rajmohan",
+    "Dongmei Zhang"
+  ]
+}

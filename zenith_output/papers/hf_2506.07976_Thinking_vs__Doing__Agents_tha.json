@@ -1,0 +1,39 @@
+{
+  "id": "2506.07976",
+  "title": "Thinking vs. Doing: Agents that Reason by Scaling Test-Time Interaction",
+  "abstract": "The current paradigm of test-time scaling relies on generating long reasoning\ntraces (\"thinking\" more) before producing a response. In agent problems that\nrequire interaction, this can be done by generating thinking traces before\nacting in the world. However, this process does not allow agents to acquire new\ninformation from the environment or adapt their behavior over time. In this\nwork, we propose to scale test-time interaction, an untapped dimension of\ntest-time scaling that increases the agent's interaction horizon to enable\nrunning rich behaviors such as exploration, backtracking, and dynamic\nre-planning within a single rollout. To demonstrate the promise of this scaling\ndimension, we study the domain of web agents. We first show that even\nprompting-based interaction scaling without any training can improve task\nsuccess on web benchmarks non-trivially. Building on this, we introduce TTI\n(Test-Time Interaction), a curriculum-based online reinforcement learning (RL)\napproach that trains agents by adaptively adjusting their rollout lengths.\nUsing a Gemma 3 12B model, TTI produces state-of-the-art open-source, open-data\nweb agents on WebVoyager and WebArena benchmarks. We further show that TTI\nenables agents to balance exploration and exploitation adaptively. Our results\nestablish interaction scaling as a powerful, complementary axis to scaling\nper-step compute, offering new avenues for training adaptive agents.",
+  "hf_url": "https://huggingface.co/papers/2506.07976",
+  "arxiv_url": "https://arxiv.org/abs/2506.07976",
+  "published_at": "2025-06-09T17:50:02.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/test-time-interaction/tti",
+  "org": null,
+  "tags": [
+    "test-time scaling",
+    "thinking traces",
+    "agent interaction",
+    "interaction horizon",
+    "exploration",
+    "backtracking",
+    "dynamic re-planning",
+    "rollout",
+    "curriculum-based online reinforcement learning (RL)",
+    "Gemma 3 12B model",
+    "WebVoyager",
+    "WebArena",
+    "adaptive agents"
+  ],
+  "authors": [
+    "Junhong Shen",
+    "Hao Bai",
+    "Lunjun Zhang",
+    "Yifei Zhou",
+    "Amrith Setlur",
+    "Shengbang Tong",
+    "Diego Caples",
+    "Nan Jiang",
+    "Tong Zhang",
+    "Ameet Talwalkar",
+    "Aviral Kumar"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2510.14961",
+  "title": "Efficient Parallel Samplers for Recurrent-Depth Models and Their\n  Connection to Diffusion Language Models",
+  "abstract": "Language models with recurrent depth, also referred to as universal or looped\nwhen considering transformers, are defined by the capacity to increase their\ncomputation through the repetition of layers. Recent efforts in pretraining\nhave demonstrated that these architectures can scale to modern language\nmodeling tasks while exhibiting advantages in reasoning tasks. In this work, we\nexamine the relationship between recurrent-depth models and diffusion language\nmodels. Building on their similarities, we develop a new diffusion forcing\nsampler for these models to accelerate generation. The sampler advances by\ndecoding new tokens at every forward pass of the model, while the latent states\nof these tokens can be further refined in parallel through recurrence.\nTheoretically, generation with our sampler is strictly more expressive than the\nbaseline autoregressive generation using the same time budget on modern\nhardware. Moreover, this sampler, based on principles from diffusion\nliterature, can be directly applied to existing 3.5B recurrent-depth\ntransformers without any tuning, leading to up to a 5x speedup. Consequently,\nour findings not only provide an efficient mechanism for parallelizing the\nextra computation in recurrent-depth models at inference, but also suggest that\nsuch models can be naturally viewed as strong continuous, though causal,\ndiffusion language models.",
+  "hf_url": "https://huggingface.co/papers/2510.14961",
+  "arxiv_url": "https://arxiv.org/abs/2510.14961",
+  "published_at": "2025-10-16T17:59:07.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": "ELLIS-Institute-Tuebingen",
+  "tags": [
+    "recurrent depth",
+    "universal",
+    "looped",
+    "transformers",
+    "diffusion language models",
+    "diffusion forcing sampler",
+    "autoregressive generation",
+    "latent states",
+    "parallelizing",
+    "continuous",
+    "causal"
+  ],
+  "authors": [
+    "Jonas Geiping",
+    "Xinyu Yang",
+    "Guinan Su"
+  ]
+}

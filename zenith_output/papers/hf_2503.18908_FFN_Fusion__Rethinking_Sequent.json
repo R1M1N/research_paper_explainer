@@ -1,0 +1,41 @@
+{
+  "id": "2503.18908",
+  "title": "FFN Fusion: Rethinking Sequential Computation in Large Language Models",
+  "abstract": "We introduce FFN Fusion, an architectural optimization technique that reduces\nsequential computation in large language models by identifying and exploiting\nnatural opportunities for parallelization. Our key insight is that sequences of\nFeed-Forward Network (FFN) layers, particularly those remaining after the\nremoval of specific attention layers, can often be parallelized with minimal\naccuracy impact. We develop a principled methodology for identifying and fusing\nsuch sequences, transforming them into parallel operations that significantly\nreduce inference latency while preserving model behavior. Applying these\ntechniques to Llama-3.1-405B-Instruct, we create Llama-Nemotron-Ultra-253B-Base\n(Ultra-253B-Base), an efficient and soon-to-be publicly available model that\nachieves a 1.71X speedup in inference latency and 35X lower per-token cost\nwhile maintaining strong performance across benchmarks. Through extensive\nexperiments on models from 49B to 253B parameters, we demonstrate that FFN\nFusion becomes increasingly effective at larger scales and can complement\nexisting optimization techniques like quantization and pruning. Most\nintriguingly, we find that even full transformer blocks containing both\nattention and FFN layers can sometimes be parallelized, suggesting new\ndirections for neural architecture design.",
+  "hf_url": "https://huggingface.co/papers/2503.18908",
+  "arxiv_url": "https://arxiv.org/abs/2503.18908",
+  "published_at": "2025-03-24T17:20:35.000Z",
+  "upvotes": 19,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "FFN Fusion",
+    "Feed-Forward Network",
+    "inference latency",
+    "parameter-efficient",
+    "quantization",
+    "pruning",
+    "full transformer blocks",
+    "parallelization"
+  ],
+  "authors": [
+    "Akhiad Bercovich",
+    "Mohammad Dabbah",
+    "Omri Puny",
+    "Ido Galil",
+    "Amnon Geifman",
+    "Yonatan Geifman",
+    "Izhak Golan",
+    "Ehud Karpas",
+    "Itay Levy",
+    "Zach Moshe",
+    "Najeeb Nabwani",
+    "Tomer Ronen",
+    "Itamar Schen",
+    "Elad Segal",
+    "Ido Shahaf",
+    "Oren Tropp",
+    "Ran Zilberstein",
+    "Ran El-Yaniv"
+  ]
+}

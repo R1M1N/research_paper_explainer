@@ -1,0 +1,32 @@
+{
+  "id": "2505.21178",
+  "title": "Walk Before You Run! Concise LLM Reasoning via Reinforcement Learning",
+  "abstract": "As test-time scaling becomes a pivotal research frontier in Large Language\nModels (LLMs) development, contemporary and advanced post-training\nmethodologies increasingly focus on extending the generation length of long\nChain-of-Thought (CoT) responses to enhance reasoning capabilities toward\nDeepSeek R1-like performance. However, recent studies reveal a persistent\noverthinking phenomenon in state-of-the-art reasoning models, manifesting as\nexcessive redundancy or repetitive thinking patterns in long CoT responses. To\naddress this issue, in this paper, we propose a simple yet effective two-stage\nreinforcement learning framework for achieving concise reasoning in LLMs, named\nConciseR. Specifically, the first stage, using more training steps, aims to\nincentivize the model's reasoning capabilities via Group Relative Policy\nOptimization with clip-higher and dynamic sampling components (GRPO++), and the\nsecond stage, using fewer training steps, explicitly enforces conciseness and\nimproves efficiency via Length-aware Group Relative Policy Optimization\n(L-GRPO). Significantly, ConciseR only optimizes response length once all\nrollouts of a sample are correct, following the \"walk before you run\"\nprinciple. Extensive experimental results demonstrate that our ConciseR model,\nwhich generates more concise CoT reasoning responses, outperforms recent\nstate-of-the-art reasoning models with zero RL paradigm across AIME 2024,\nMATH-500, AMC 2023, Minerva, and Olympiad benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2505.21178",
+  "arxiv_url": "https://arxiv.org/abs/2505.21178",
+  "published_at": "2025-05-27T13:29:51.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/nick7nlp/ConciseR",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "Chain-of-Thought",
+    "DeepSeek R1",
+    "reinforcement learning",
+    "Group Relative Policy Optimization",
+    "clip-higher",
+    "dynamic sampling",
+    "Length-aware Group Relative Policy Optimization",
+    "concise reasoning",
+    "rollouts",
+    "AIME 2024",
+    "MATH-500",
+    "AMC 2023",
+    "Minerva",
+    "Olympiad benchmarks"
+  ],
+  "authors": [
+    "Mingyang Song",
+    "Mao Zheng"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2503.16302",
+  "title": "Unleashing Vecset Diffusion Model for Fast Shape Generation",
+  "abstract": "3D shape generation has greatly flourished through the development of\nso-called \"native\" 3D diffusion, particularly through the Vecset Diffusion\nModel (VDM). While recent advancements have shown promising results in\ngenerating high-resolution 3D shapes, VDM still struggles with high-speed\ngeneration. Challenges exist because of difficulties not only in accelerating\ndiffusion sampling but also VAE decoding in VDM, areas under-explored in\nprevious works. To address these challenges, we present FlashVDM, a systematic\nframework for accelerating both VAE and DiT in VDM. For DiT, FlashVDM enables\nflexible diffusion sampling with as few as 5 inference steps and comparable\nquality, which is made possible by stabilizing consistency distillation with\nour newly introduced Progressive Flow Distillation. For VAE, we introduce a\nlightning vecset decoder equipped with Adaptive KV Selection, Hierarchical\nVolume Decoding, and Efficient Network Design. By exploiting the locality of\nthe vecset and the sparsity of shape surface in the volume, our decoder\ndrastically lowers FLOPs, minimizing the overall decoding overhead. We apply\nFlashVDM to Hunyuan3D-2 to obtain Hunyuan3D-2 Turbo. Through systematic\nevaluation, we show that our model significantly outperforms existing fast 3D\ngeneration methods, achieving comparable performance to the state-of-the-art\nwhile reducing inference time by over 45x for reconstruction and 32x for\ngeneration. Code and models are available at\nhttps://github.com/Tencent/FlashVDM.",
+  "hf_url": "https://huggingface.co/papers/2503.16302",
+  "arxiv_url": "https://arxiv.org/abs/2503.16302",
+  "published_at": "2025-03-20T16:23:44.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/Tencent/FlashVDM",
+  "org": null,
+  "tags": [
+    "3D diffusion",
+    "Vecset Diffusion Model",
+    "VDM",
+    "diffusion sampling",
+    "VAE decoding",
+    "FlashVDM",
+    "DiT",
+    "Progressive Flow Distillation",
+    "lightning vecset decoder",
+    "Adaptive KV Selection",
+    "Hierarchical Volume Decoding",
+    "Efficient Network Design",
+    "FLOPs",
+    "Hunyuan3D-2",
+    "Hunyuan3D-2 Turbo"
+  ],
+  "authors": [
+    "Zeqiang Lai",
+    "Yunfei Zhao",
+    "Zibo Zhao",
+    "Haolin Liu",
+    "Fuyun Wang",
+    "Huiwen Shi",
+    "Xianghui Yang",
+    "Qinxiang Lin",
+    "Jinwei Huang",
+    "Yuhong Liu",
+    "Jie Jiang",
+    "Chunchao Guo",
+    "Xiangyu Yue"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2505.16186",
+  "title": "SafeKey: Amplifying Aha-Moment Insights for Safety Reasoning",
+  "abstract": "Large Reasoning Models (LRMs) introduce a new generation paradigm of\nexplicitly reasoning before answering, leading to remarkable improvements in\ncomplex tasks. However, they pose great safety risks against harmful queries\nand adversarial attacks. While recent mainstream safety efforts on LRMs,\nsupervised fine-tuning (SFT), improve safety performance, we find that\nSFT-aligned models struggle to generalize to unseen jailbreak prompts. After\nthorough investigation of LRMs' generation, we identify a safety aha moment\nthat can activate safety reasoning and lead to a safe response. This aha moment\ntypically appears in the `key sentence', which follows models' query\nunderstanding process and can indicate whether the model will proceed safely.\nBased on these insights, we propose SafeKey, including two complementary\nobjectives to better activate the safety aha moment in the key sentence: (1) a\nDual-Path Safety Head to enhance the safety signal in the model's internal\nrepresentations before the key sentence, and (2) a Query-Mask Modeling\nobjective to improve the models' attention on its query understanding, which\nhas important safety hints. Experiments across multiple safety benchmarks\ndemonstrate that our methods significantly improve safety generalization to a\nwide range of jailbreak attacks and out-of-distribution harmful prompts,\nlowering the average harmfulness rate by 9.6\\%, while maintaining general\nabilities. Our analysis reveals how SafeKey enhances safety by reshaping\ninternal attention and improving the quality of hidden representations.",
+  "hf_url": "https://huggingface.co/papers/2505.16186",
+  "arxiv_url": "https://arxiv.org/abs/2505.16186",
+  "published_at": "2025-05-22T03:46:03.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/eric-ai-lab/SafeKey",
+  "org": null,
+  "tags": [
+    "Large Reasoning Models",
+    "LRMs",
+    "explicit reasoning",
+    "safety risks",
+    "adversarial attacks",
+    "supervised fine-tuning",
+    "SFT",
+    "safety aha moment",
+    "key sentence",
+    "query understanding process",
+    "Dual-Path Safety Head",
+    "Query-Mask Modeling",
+    "safety generalization",
+    "jailbreak attacks",
+    "out-of-distribution harmful prompts",
+    "average harmfulness rate",
+    "hidden representations"
+  ],
+  "authors": [
+    "Kaiwen Zhou",
+    "Xuandong Zhao",
+    "Gaowen Liu",
+    "Jayanth Srinivasa",
+    "Aosong Feng",
+    "Dawn Song",
+    "Xin Eric Wang"
+  ]
+}

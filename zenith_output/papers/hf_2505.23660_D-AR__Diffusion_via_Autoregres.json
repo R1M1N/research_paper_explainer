@@ -1,0 +1,28 @@
+{
+  "id": "2505.23660",
+  "title": "D-AR: Diffusion via Autoregressive Models",
+  "abstract": "This paper presents Diffusion via Autoregressive models (D-AR), a new\nparadigm recasting the image diffusion process as a vanilla autoregressive\nprocedure in the standard next-token-prediction fashion. We start by designing\nthe tokenizer that converts images into sequences of discrete tokens, where\ntokens in different positions can be decoded into different diffusion denoising\nsteps in the pixel space. Thanks to the diffusion properties, these tokens\nnaturally follow a coarse-to-fine order, which directly lends itself to\nautoregressive modeling. Therefore, we apply standard next-token prediction on\nthese tokens, without modifying any underlying designs (either causal masks or\ntraining/inference strategies), and such sequential autoregressive token\ngeneration directly mirrors the diffusion procedure in image space. That is,\nonce the autoregressive model generates an increment of tokens, we can directly\ndecode these tokens into the corresponding diffusion denoising step in the\nstreaming manner. Our pipeline naturally reveals several intriguing properties,\nfor example, it supports consistent previews when generating only a subset of\ntokens and enables zero-shot layout-controlled synthesis. On the standard\nImageNet benchmark, our method achieves 2.09 FID using a 775M Llama backbone\nwith 256 discrete tokens. We hope our work can inspire future research on\nunified autoregressive architectures of visual synthesis, especially with large\nlanguage models. Code and models will be available at\nhttps://github.com/showlab/D-AR",
+  "hf_url": "https://huggingface.co/papers/2505.23660",
+  "arxiv_url": "https://arxiv.org/abs/2505.23660",
+  "published_at": "2025-05-29T17:09:25.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/showlab/D-AR",
+  "org": null,
+  "tags": [
+    "Diffusion via Autoregressive models",
+    "autoregressive procedure",
+    "next-token-prediction",
+    "tokenizer",
+    "discrete tokens",
+    "diffusion denoising",
+    "coarse-to-fine order",
+    "autoregressive modeling",
+    "autoregressive token generation",
+    "FID",
+    "Llama backbone"
+  ],
+  "authors": [
+    "Ziteng Gao",
+    "Mike Zheng Shou"
+  ]
+}

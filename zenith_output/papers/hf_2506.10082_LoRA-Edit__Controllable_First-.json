@@ -1,0 +1,29 @@
+{
+  "id": "2506.10082",
+  "title": "LoRA-Edit: Controllable First-Frame-Guided Video Editing via Mask-Aware\n  LoRA Fine-Tuning",
+  "abstract": "Video editing using diffusion models has achieved remarkable results in\ngenerating high-quality edits for videos. However, current methods often rely\non large-scale pretraining, limiting flexibility for specific edits.\nFirst-frame-guided editing provides control over the first frame, but lacks\nflexibility over subsequent frames. To address this, we propose a mask-based\nLoRA (Low-Rank Adaptation) tuning method that adapts pretrained Image-to-Video\n(I2V) models for flexible video editing. Our approach preserves background\nregions while enabling controllable edits propagation. This solution offers\nefficient and adaptable video editing without altering the model architecture.\nTo better steer this process, we incorporate additional references, such as\nalternate viewpoints or representative scene states, which serve as visual\nanchors for how content should unfold. We address the control challenge using a\nmask-driven LoRA tuning strategy that adapts a pre-trained image-to-video model\nto the editing context. The model must learn from two distinct sources: the\ninput video provides spatial structure and motion cues, while reference images\noffer appearance guidance. A spatial mask enables region-specific learning by\ndynamically modulating what the model attends to, ensuring that each area draws\nfrom the appropriate source. Experimental results show our method achieves\nsuperior video editing performance compared to state-of-the-art methods.",
+  "hf_url": "https://huggingface.co/papers/2506.10082",
+  "arxiv_url": "https://arxiv.org/abs/2506.10082",
+  "published_at": "2025-06-11T18:03:55.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/cjeen/LoRAEdit",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "mask-basedLoRA tuning",
+    "Image-to-Video (I2V) models",
+    "first-frame-guided editing",
+    "spatial structure",
+    "motion cues",
+    "appearance guidance",
+    "spatial mask"
+  ],
+  "authors": [
+    "Chenjian Gao",
+    "Lihe Ding",
+    "Xin Cai",
+    "Zhanpeng Huang",
+    "Zibin Wang",
+    "Tianfan Xue"
+  ]
+}

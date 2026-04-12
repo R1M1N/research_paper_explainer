@@ -1,0 +1,30 @@
+{
+  "id": "2503.05447",
+  "title": "Linear-MoE: Linear Sequence Modeling Meets Mixture-of-Experts",
+  "abstract": "Linear Sequence Modeling (LSM) like linear attention, state space models and\nlinear RNNs, and Mixture-of-Experts (MoE) have recently emerged as significant\narchitectural improvements. In this paper, we introduce Linear-MoE, a\nproduction-level system for modeling and training large-scale models that\nintegrate LSM with MoE. Linear-MoE leverages the advantages of both LSM modules\nfor linear-complexity sequence modeling and MoE layers for sparsely activation,\naiming to offer high performance with efficient training. The Linear-MoE system\ncomprises: 1) Modeling subsystem, which provides a unified framework supporting\nall instances of LSM. and 2) Training subsystem, which facilitates efficient\ntraining by incorporating various advanced parallelism technologies,\nparticularly Sequence Parallelism designed for Linear-MoE models. Additionally,\nwe explore hybrid models that combine Linear-MoE layers with standard\nTransformer-MoE layers with its Sequence Parallelism to further enhance model\nflexibility and performance. Evaluations on two model series, A0.3B-2B and\nA1B-7B, demonstrate Linear-MoE achieves efficiency gains while maintaining\ncompetitive performance on various benchmarks, showcasing its potential as a\nnext-generation foundational model architecture. Code:\nhttps://github.com/OpenSparseLLMs/Linear-MoE.",
+  "hf_url": "https://huggingface.co/papers/2503.05447",
+  "arxiv_url": "https://arxiv.org/abs/2503.05447",
+  "published_at": "2025-03-07T14:17:45.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "linear attention",
+    "state space models",
+    "linear RNNs",
+    "Mixture-of-Experts",
+    "Linear-MoE",
+    "Linear Sequence Modeling",
+    "Sequence Parallelism",
+    "Transformer-MoE",
+    "Sequence Parallelism",
+    "foundational model architecture"
+  ],
+  "authors": [
+    "Weigao Sun",
+    "Disen Lan",
+    "Tong Zhu",
+    "Xiaoye Qu",
+    "Yu Cheng"
+  ]
+}

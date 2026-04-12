@@ -1,0 +1,42 @@
+{
+  "id": "2512.10927",
+  "title": "FoundationMotion: Auto-Labeling and Reasoning about Spatial Movement in Videos",
+  "abstract": "Motion understanding is fundamental to physical reasoning, enabling models to infer dynamics and predict future states. However, state-of-the-art models still struggle on recent motion benchmarks, primarily due to the scarcity of large-scale, fine-grained motion datasets. Existing motion datasets are often constructed from costly manual annotation, severely limiting scalability. To address this challenge, we introduce FoundationMotion, a fully automated data curation pipeline that constructs large-scale motion datasets. Our approach first detects and tracks objects in videos to extract their trajectories, then leverages these trajectories and video frames with Large Language Models (LLMs) to generate fine-grained captions and diverse question-answer pairs about motion and spatial reasoning. Using datasets produced by this pipeline, we fine-tune open-source models including NVILA-Video-15B and Qwen2.5-7B, achieving substantial improvements in motion understanding without compromising performance on other tasks. Notably, our models outperform strong closed-source baselines like Gemini-2.5 Flash and large open-source models such as Qwen2.5-VL-72B across diverse motion understanding datasets and benchmarks. FoundationMotion thus provides a scalable solution for curating fine-grained motion datasets that enable effective fine-tuning of diverse models to enhance motion understanding and spatial reasoning capabilities.",
+  "hf_url": "https://huggingface.co/papers/2512.10927",
+  "arxiv_url": "https://arxiv.org/abs/2512.10927",
+  "published_at": "2025-12-11T18:53:15.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/Wolfv0/FoundationMotion",
+  "org": "MIT",
+  "tags": [
+    "motion understanding",
+    "state-of-the-art models",
+    "motion benchmarks",
+    "motion datasets",
+    "manual annotation",
+    "data curation pipeline",
+    "object detection",
+    "trajectory extraction",
+    "Large Language Models",
+    "fine-grained captions",
+    "question-answer pairs",
+    "NVILA-Video-15B",
+    "Qwen2.5-7B",
+    "Gemini-2.5 Flash",
+    "Qwen2.5-VL-72B",
+    "spatial reasoning"
+  ],
+  "authors": [
+    "Yulu Gan",
+    "Ligeng Zhu",
+    "Dandan Shan",
+    "Baifeng Shi",
+    "Hongxu Yin",
+    "Boris Ivanovic",
+    "Song Han",
+    "Trevor Darrell",
+    "Jitendra Malik",
+    "Marco Pavone",
+    "Boyi Li"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2509.02722",
+  "title": "Planning with Reasoning using Vision Language World Model",
+  "abstract": "Effective planning requires strong world models, but high-level world models\nthat can understand and reason about actions with semantic and temporal\nabstraction remain largely underdeveloped. We introduce the Vision Language\nWorld Model (VLWM), a foundation model trained for language-based world\nmodeling on natural videos. Given visual observations, the VLWM first infers\nthe overall goal achievements then predicts a trajectory composed of\ninterleaved actions and world state changes. Those targets are extracted by\niterative LLM Self-Refine conditioned on compressed future observations\nrepresented by Tree of Captions. The VLWM learns both an action policy and a\ndynamics model, which respectively facilitates reactive system-1 plan decoding\nand reflective system-2 planning via cost minimization. The cost evaluates the\nsemantic distance between the hypothetical future states given by VLWM\nroll-outs and the expected goal state, and is measured by a critic model that\nwe trained in a self-supervised manner. The VLWM achieves state-of-the-art\nVisual Planning for Assistance (VPA) performance on both benchmark evaluations\nand our proposed PlannerArena human evaluations, where system-2 improves the\nElo score by +27% upon system-1. The VLWM models also outperforms strong VLM\nbaselines on RoboVQA and WorldPrediction benchmark.",
+  "hf_url": "https://huggingface.co/papers/2509.02722",
+  "arxiv_url": "https://arxiv.org/abs/2509.02722",
+  "published_at": "2025-09-02T18:18:57.000Z",
+  "upvotes": 24,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Vision Language World Model",
+    "VLWM",
+    "language-based world modeling",
+    "natural videos",
+    "iterative LLM Self-Refine",
+    "Tree of Captions",
+    "action policy",
+    "dynamics model",
+    "system-1 plan decoding",
+    "system-2 planning",
+    "cost minimization",
+    "semantic distance",
+    "critic model",
+    "self-supervised manner",
+    "Visual Planning for Assistance",
+    "VPA",
+    "PlannerArena",
+    "Elo score",
+    "RoboVQA",
+    "WorldPrediction benchmark"
+  ],
+  "authors": [
+    "Delong Chen",
+    "Theo Moutakanni",
+    "Willy Chung",
+    "Yejin Bang",
+    "Ziwei Ji",
+    "Allen Bolourchi",
+    "Pascale Fung"
+  ]
+}

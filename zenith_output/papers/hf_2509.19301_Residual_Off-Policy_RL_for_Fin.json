@@ -1,0 +1,31 @@
+{
+  "id": "2509.19301",
+  "title": "Residual Off-Policy RL for Finetuning Behavior Cloning Policies",
+  "abstract": "Recent advances in behavior cloning (BC) have enabled impressive visuomotor\ncontrol policies. However, these approaches are limited by the quality of human\ndemonstrations, the manual effort required for data collection, and the\ndiminishing returns from increasing offline data. In comparison, reinforcement\nlearning (RL) trains an agent through autonomous interaction with the\nenvironment and has shown remarkable success in various domains. Still,\ntraining RL policies directly on real-world robots remains challenging due to\nsample inefficiency, safety concerns, and the difficulty of learning from\nsparse rewards for long-horizon tasks, especially for high-degree-of-freedom\n(DoF) systems. We present a recipe that combines the benefits of BC and RL\nthrough a residual learning framework. Our approach leverages BC policies as\nblack-box bases and learns lightweight per-step residual corrections via\nsample-efficient off-policy RL. We demonstrate that our method requires only\nsparse binary reward signals and can effectively improve manipulation policies\non high-degree-of-freedom (DoF) systems in both simulation and the real world.\nIn particular, we demonstrate, to the best of our knowledge, the first\nsuccessful real-world RL training on a humanoid robot with dexterous hands. Our\nresults demonstrate state-of-the-art performance in various vision-based tasks,\npointing towards a practical pathway for deploying RL in the real world.\nProject website: https://residual-offpolicy-rl.github.io",
+  "hf_url": "https://huggingface.co/papers/2509.19301",
+  "arxiv_url": "https://arxiv.org/abs/2509.19301",
+  "published_at": "2025-09-23T17:59:46.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/amazon-far/residual-offpolicy-rl",
+  "org": null,
+  "tags": [
+    "behavior cloning",
+    "reinforcement learning",
+    "residual learning",
+    "sample-efficient off-policy RL",
+    "sparse binary reward signals",
+    "manipulation policies",
+    "high-degree-of-freedom systems",
+    "humanoid robot",
+    "dexterous hands",
+    "vision-based tasks"
+  ],
+  "authors": [
+    "Lars Ankile",
+    "Zhenyu Jiang",
+    "Rocky Duan",
+    "Guanya Shi",
+    "Pieter Abbeel",
+    "Anusha Nagabandi"
+  ]
+}

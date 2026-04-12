@@ -1,0 +1,30 @@
+{
+  "id": "2508.08134",
+  "title": "Follow-Your-Shape: Shape-Aware Image Editing via Trajectory-Guided\n  Region Control",
+  "abstract": "While recent flow-based image editing models demonstrate general-purpose\ncapabilities across diverse tasks, they often struggle to specialize in\nchallenging scenarios -- particularly those involving large-scale shape\ntransformations. When performing such structural edits, these methods either\nfail to achieve the intended shape change or inadvertently alter non-target\nregions, resulting in degraded background quality. We propose\nFollow-Your-Shape, a training-free and mask-free framework that supports\nprecise and controllable editing of object shapes while strictly preserving\nnon-target content. Motivated by the divergence between inversion and editing\ntrajectories, we compute a Trajectory Divergence Map (TDM) by comparing\ntoken-wise velocity differences between the inversion and denoising paths. The\nTDM enables precise localization of editable regions and guides a Scheduled KV\nInjection mechanism that ensures stable and faithful editing. To facilitate a\nrigorous evaluation, we introduce ReShapeBench, a new benchmark comprising 120\nnew images and enriched prompt pairs specifically curated for shape-aware\nediting. Experiments demonstrate that our method achieves superior editability\nand visual fidelity, particularly in tasks requiring large-scale shape\nreplacement.",
+  "hf_url": "https://huggingface.co/papers/2508.08134",
+  "arxiv_url": "https://arxiv.org/abs/2508.08134",
+  "published_at": "2025-08-11T16:10:00.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/mayuelala/FollowYourShape",
+  "org": null,
+  "tags": [
+    "flow-based image editing",
+    "Trajectory Divergence Map",
+    "token-wise velocity differences",
+    "Scheduled KV Injection",
+    "ReShapeBench",
+    "shape-aware editing"
+  ],
+  "authors": [
+    "Zeqian Long",
+    "Mingzhe Zheng",
+    "Kunyu Feng",
+    "Xinhua Zhang",
+    "Hongyu Liu",
+    "Harry Yang",
+    "Linfeng Zhang",
+    "Qifeng Chen",
+    "Yue Ma"
+  ]
+}

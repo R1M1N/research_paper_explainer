@@ -1,0 +1,35 @@
+{
+  "id": "2509.03646",
+  "title": "Emergent Hierarchical Reasoning in LLMs through Reinforcement Learning",
+  "abstract": "Reinforcement Learning (RL) has proven highly effective at enhancing the\ncomplex reasoning abilities of Large Language Models (LLMs), yet underlying\nmechanisms driving this success remain largely opaque. Our analysis reveals\nthat puzzling phenomena like ``aha moments\", ``length-scaling'' and entropy\ndynamics are not disparate occurrences but hallmarks of an emergent reasoning\nhierarchy, akin to the separation of high-level strategic planning from\nlow-level procedural execution in human cognition. We uncover a compelling\ntwo-phase dynamic: initially, a model is constrained by procedural correctness\nand must improve its low-level skills. The learning bottleneck then decisively\nshifts, with performance gains being driven by the exploration and mastery of\nhigh-level strategic planning. This insight exposes a core inefficiency in\nprevailing RL algorithms like GRPO, which apply optimization pressure\nagnostically and dilute the learning signal across all tokens. To address this,\nwe propose HIerarchy-Aware Credit Assignment (HICRA), an algorithm that\nconcentrates optimization efforts on high-impact planning tokens. HICRA\nsignificantly outperforms strong baselines, demonstrating that focusing on this\nstrategic bottleneck is key to unlocking advanced reasoning. Furthermore, we\nvalidate semantic entropy as a superior compass for measuring strategic\nexploration over misleading metrics such as token-level entropy.",
+  "hf_url": "https://huggingface.co/papers/2509.03646",
+  "arxiv_url": "https://arxiv.org/abs/2509.03646",
+  "published_at": "2025-09-03T18:52:49.000Z",
+  "upvotes": 33,
+  "github_url": "https://github.com/TIGER-AI-Lab/Hierarchical-Reasoner",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning",
+    "Large Language Models",
+    "aha moments",
+    "length-scaling",
+    "entropy dynamics",
+    "reasoning hierarchy",
+    "procedural correctness",
+    "high-level strategic planning",
+    "low-level procedural execution",
+    "GRPO",
+    "HIerarchy-Aware Credit Assignment",
+    "HICRA",
+    "semantic entropy",
+    "token-level entropy"
+  ],
+  "authors": [
+    "Haozhe Wang",
+    "Qixin Xu",
+    "Che Liu",
+    "Junhong Wu",
+    "Fangzhen Lin",
+    "Wenhu Chen"
+  ]
+}

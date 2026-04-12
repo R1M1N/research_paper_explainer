@@ -1,0 +1,28 @@
+{
+  "id": "2508.16292",
+  "title": "Do What? Teaching Vision-Language-Action Models to Reject the Impossible",
+  "abstract": "Recently, Vision-Language-Action (VLA) models have demonstrated strong\nperformance on a range of robotic tasks. These models rely on multimodal\ninputs, with language instructions playing a crucial role -- not only in\npredicting actions, but also in robustly interpreting user intent, even when\nthe requests are impossible to fulfill. In this work, we investigate how VLAs\ncan recognize, interpret, and respond to false-premise instructions: natural\nlanguage commands that reference objects or conditions absent from the\nenvironment. We propose Instruct-Verify-and-Act (IVA), a unified framework that\n(i) detects when an instruction cannot be executed due to a false premise, (ii)\nengages in language-based clarification or correction, and (iii) grounds\nplausible alternatives in perception and action. Towards this end, we construct\na large-scale instruction tuning setup with structured language prompts and\ntrain a VLA model capable of handling both accurate and erroneous requests. Our\napproach leverages a contextually augmented, semi-synthetic dataset containing\npaired positive and false-premise instructions, enabling robust detection and\nnatural language correction. Our experiments show that IVA improves false\npremise detection accuracy by 97.56% over baselines, while increasing\nsuccessful responses in false-premise scenarios by 50.78%.",
+  "hf_url": "https://huggingface.co/papers/2508.16292",
+  "arxiv_url": "https://arxiv.org/abs/2508.16292",
+  "published_at": "2025-08-22T10:54:33.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Vision-Language-Action models",
+    "multimodal inputs",
+    "language instructions",
+    "false-premise instructions",
+    "Instruct-Verify-and-Act",
+    "contextually augmented",
+    "semi-synthetic dataset"
+  ],
+  "authors": [
+    "Wen-Han Hsieh",
+    "Elvis Hsieh",
+    "Dantong Niu",
+    "Trevor Darrell",
+    "Roei Herzig",
+    "David M. Chan"
+  ]
+}

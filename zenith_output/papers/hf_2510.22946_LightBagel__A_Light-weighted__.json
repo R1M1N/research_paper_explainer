@@ -1,0 +1,31 @@
+{
+  "id": "2510.22946",
+  "title": "LightBagel: A Light-weighted, Double Fusion Framework for Unified\n  Multimodal Understanding and Generation",
+  "abstract": "Unified multimodal models have recently shown remarkable gains in both\ncapability and versatility, yet most leading systems are still trained from\nscratch and require substantial computational resources. In this paper, we show\nthat competitive performance can be obtained far more efficiently by\nstrategically fusing publicly available models specialized for either\ngeneration or understanding. Our key design is to retain the original blocks\nwhile additionally interleaving multimodal self-attention blocks throughout the\nnetworks. This double fusion mechanism (1) effectively enables rich multi-modal\nfusion while largely preserving the original strengths of the base models, and\n(2) catalyzes synergistic fusion of high-level semantic representations from\nthe understanding encoder with low-level spatial signals from the generation\nencoder. By training with only ~ 35B tokens, this approach achieves strong\nresults across multiple benchmarks: 0.91 on GenEval for compositional\ntext-to-image generation, 82.16 on DPG-Bench for complex text-to-image\ngeneration, 6.06 on GEditBench, and 3.77 on ImgEdit-Bench for image editing. By\nfully releasing the entire suite of code, model weights, and datasets, we hope\nto support future research on unified multimodal modeling.",
+  "hf_url": "https://huggingface.co/papers/2510.22946",
+  "arxiv_url": "https://arxiv.org/abs/2510.22946",
+  "published_at": "2025-10-27T02:59:57.000Z",
+  "upvotes": 18,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "multimodal models",
+    "self-attention blocks",
+    "compositional text-to-image generation",
+    "complex text-to-image generation",
+    "image editing"
+  ],
+  "authors": [
+    "Zeyu Wang",
+    "Zilong Chen",
+    "Chenhui Gou",
+    "Feng Li",
+    "Chaorui Deng",
+    "Deyao Zhu",
+    "Kunchang Li",
+    "Weihao Yu",
+    "Haoqin Tu",
+    "Haoqi Fan",
+    "Cihang Xie"
+  ]
+}

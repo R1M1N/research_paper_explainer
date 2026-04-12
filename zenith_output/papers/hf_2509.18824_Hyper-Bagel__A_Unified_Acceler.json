@@ -1,0 +1,30 @@
+{
+  "id": "2509.18824",
+  "title": "Hyper-Bagel: A Unified Acceleration Framework for Multimodal\n  Understanding and Generation",
+  "abstract": "Unified multimodal models have recently attracted considerable attention for\ntheir remarkable abilities in jointly understanding and generating diverse\ncontent. However, as contexts integrate increasingly numerous interleaved\nmultimodal tokens, the iterative processes of diffusion denoising and\nautoregressive decoding impose significant computational overhead. To address\nthis, we propose Hyper-Bagel, a unified acceleration framework designed to\nsimultaneously speed up both multimodal understanding and generation tasks. Our\napproach uses a divide-and-conquer strategy, employing speculative decoding for\nnext-token prediction and a multi-stage distillation process for diffusion\ndenoising. The framework delivers substantial performance gains, achieving over\na 2x speedup in multimodal understanding. For generative tasks, our resulting\nlossless 6-NFE model yields a 16.67x speedup in text-to-image generation and a\n22x speedup in image editing, all while preserving the high-quality output of\nthe original model. We further develop a highly efficient 1-NFE model that\nenables near real-time interactive editing and generation. By combining\nadvanced adversarial distillation with human feedback learning, this model\nachieves ultimate cost-effectiveness and responsiveness, making complex\nmultimodal interactions seamless and instantaneous.",
+  "hf_url": "https://huggingface.co/papers/2509.18824",
+  "arxiv_url": "https://arxiv.org/abs/2509.18824",
+  "published_at": "2025-09-23T09:12:46.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/hyperbagel/hyperbagel",
+  "org": null,
+  "tags": [
+    "diffusion denoising",
+    "autoregressive decoding",
+    "speculative decoding",
+    "multi-stage distillation",
+    "text-to-image generation",
+    "image editing",
+    "adversarial distillation",
+    "human feedback learning"
+  ],
+  "authors": [
+    "Yanzuo Lu",
+    "Xin Xia",
+    "Manlin Zhang",
+    "Huafeng Kuang",
+    "Jianbin Zheng",
+    "Yuxi Ren",
+    "Xuefeng Xiao"
+  ]
+}

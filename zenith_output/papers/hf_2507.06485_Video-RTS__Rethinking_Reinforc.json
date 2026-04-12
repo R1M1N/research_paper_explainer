@@ -1,0 +1,32 @@
+{
+  "id": "2507.06485",
+  "title": "Video-RTS: Rethinking Reinforcement Learning and Test-Time Scaling for\n  Efficient and Enhanced Video Reasoning",
+  "abstract": "Despite advances in reinforcement learning (RL)-based video reasoning with\nlarge language models (LLMs), data collection and finetuning remain significant\nchallenges. These methods often rely on large-scale supervised fine-tuning\n(SFT) with extensive video data and long Chain-of-Thought (CoT) annotations,\nmaking them costly and hard to scale. To address this, we present Video-RTS, a\nnew approach to improve video reasoning capability with drastically improved\ndata efficiency by combining data-efficient RL with a video-adaptive test-time\nscaling (TTS) strategy. Based on observations about the data scaling of RL\nsamples, we skip the resource-intensive SFT step and employ efficient pure-RL\ntraining with output-based rewards, requiring no additional annotations or\nextensive fine-tuning. Furthermore, to utilize computational resources more\nefficiently, we introduce a sparse-to-dense video TTS strategy that improves\ninference by iteratively adding frames based on output consistency. We validate\nour approach on multiple video reasoning benchmarks, showing that Video-RTS\nsurpasses existing video reasoning models by an average of 2.4% in accuracy\nusing only 3.6% training samples. For example, Video-RTS achieves a 4.2%\nimprovement on Video-Holmes, a recent and challenging video reasoning\nbenchmark, and a 2.6% improvement on MMVU. Notably, our pure RL training and\nadaptive video TTS offer complementary strengths, enabling Video-RTS's strong\nreasoning performance.",
+  "hf_url": "https://huggingface.co/papers/2507.06485",
+  "arxiv_url": "https://arxiv.org/abs/2507.06485",
+  "published_at": "2025-07-09T02:06:13.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/Ziyang412/Video-RTS",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "supervised fine-tuning",
+    "Chain-of-Thought",
+    "pure-RL training",
+    "output-based rewards",
+    "video-adaptive test-time scaling",
+    "sparse-to-dense video TTS",
+    "video reasoning benchmarks",
+    "Video-Holmes",
+    "MMVU"
+  ],
+  "authors": [
+    "Ziyang Wang",
+    "Jaehong Yoon",
+    "Shoubin Yu",
+    "Md Mohaiminul Islam",
+    "Gedas Bertasius",
+    "Mohit Bansal"
+  ]
+}

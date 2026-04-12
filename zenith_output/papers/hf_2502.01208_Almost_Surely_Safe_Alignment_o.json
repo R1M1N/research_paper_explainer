@@ -1,0 +1,32 @@
+{
+  "id": "2502.01208",
+  "title": "Almost Surely Safe Alignment of Large Language Models at Inference-Time",
+  "abstract": "Even highly capable large language models (LLMs) can produce biased or unsafe\nresponses, and alignment techniques, such as RLHF, aimed at mitigating this\nissue, are expensive and prone to overfitting as they retrain the LLM. This\npaper introduces a novel inference-time alignment approach that ensures LLMs\ngenerate safe responses almost surely, i.e., with a probability approaching\none. We achieve this by framing the safe generation of inference-time responses\nas a constrained Markov decision process within the LLM's latent space.\nCrucially, we augment a safety state that tracks the evolution of safety\nconstraints and enables us to demonstrate formal safety guarantees upon solving\nthe MDP in the latent space. Building on this foundation, we propose\nInferenceGuard, a practical implementation that safely aligns LLMs without\nmodifying the model weights. Empirically, we demonstrate InferenceGuard\neffectively balances safety and task performance, outperforming existing\ninference-time alignment methods in generating safe and aligned responses.",
+  "hf_url": "https://huggingface.co/papers/2502.01208",
+  "arxiv_url": "https://arxiv.org/abs/2502.01208",
+  "published_at": "2025-02-03T09:59:32.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "alignment techniques",
+    "RLHF",
+    "inference-time alignment",
+    "constrained Markov decision process",
+    "latent space",
+    "safety state",
+    "safety constraints",
+    "formal safety guarantees",
+    "InferenceGuard"
+  ],
+  "authors": [
+    "Xiaotong Ji",
+    "Shyam Sundhar Ramesh",
+    "Matthieu Zimmer",
+    "Ilija Bogunovic",
+    "Jun Wang",
+    "Haitham Bou Ammar"
+  ]
+}

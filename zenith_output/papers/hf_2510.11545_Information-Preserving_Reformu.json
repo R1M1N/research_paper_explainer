@@ -1,0 +1,30 @@
+{
+  "id": "2510.11545",
+  "title": "Information-Preserving Reformulation of Reasoning Traces for\n  Antidistillation",
+  "abstract": "Recent advances in Large Language Models (LLMs) show that extending the\nlength of reasoning chains significantly improves performance on complex tasks.\nWhile revealing these reasoning traces helps users better follow, verify, and\nlearn from the model's problem-solving process, it also makes them highly\nvulnerable to unauthorized distillation. To mitigate this risk, proprietary\nmodel providers often adopt aggressive protection strategies, such as replacing\ndetailed reasoning with brief summaries, which deprive users of valuable\nintermediate information. To address this trade-off, we propose PART, an\ninformation-preserving antidistillation reformulation of reasoning traces.\nMotivated by the difference between how humans understand reasoning traces and\nhow LLMs exploit them for supervised fine-tuning, we design a simple but\neffective two-step reformulation: removing self-talk behaviors and reordering\nsub-conclusions. A small auxiliary model is trained to perform this\nreformulation, incurring minimal computational overhead. Extensive experiments\ndemonstrate that PART consistently disrupts distillation across student models\nof different sizes and types on various reasoning benchmarks. For instance,\nwhen training on reformulated traces, even the performance of a large 32B\nstudent model decreases from 54.17 to 46.88 on AIME 2024, corresponding to a\n13.5% degradation.",
+  "hf_url": "https://huggingface.co/papers/2510.11545",
+  "arxiv_url": "https://arxiv.org/abs/2510.11545",
+  "published_at": "2025-10-13T15:42:11.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": "microsoft",
+  "tags": [
+    "Large Language Models",
+    "reasoning chains",
+    "reasoning traces",
+    "unauthorized distillation",
+    "information-preserving antidistillation",
+    "self-talk behaviors",
+    "sub-conclusions",
+    "auxiliary model",
+    "reasoning benchmarks",
+    "AIME 2024"
+  ],
+  "authors": [
+    "Jiayu Ding",
+    "Lei Cui",
+    "Li Dong",
+    "Nanning Zheng",
+    "Furu Wei"
+  ]
+}

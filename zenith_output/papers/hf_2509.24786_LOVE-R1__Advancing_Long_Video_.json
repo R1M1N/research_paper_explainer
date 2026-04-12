@@ -1,0 +1,30 @@
+{
+  "id": "2509.24786",
+  "title": "LOVE-R1: Advancing Long Video Understanding with an Adaptive Zoom-in\n  Mechanism via Multi-Step Reasoning",
+  "abstract": "Long video understanding is still challenging for recent Large Video-Language\nModels (LVLMs) due to the conflict between long-form temporal understanding and\ndetailed spatial perception. LVLMs with a uniform frame sampling mechanism,\nwhich samples frames with an equal frame size and fixed sampling rate,\ninevitably sacrifice either temporal clues or spatial details, resulting in\nsuboptimal solutions. To mitigate this dilemma, we propose LOVE-R1, a model\nthat can adaptively zoom in on a video clip. The model is first provided with\ndensely sampled frames but in a small resolution. If some spatial details are\nneeded, the model can zoom in on a clip of interest with a large frame\nresolution based on its reasoning until key visual information is obtained. The\nwhole process is implemented as a multi-step reasoning process. To train the\nreasoning ability, we first finetune the model on our collected 38k\nhigh-quality CoT data and enhance it with decoupled reinforcement finetuning.\nAs outcome rewards can not provide fine-grained process supervision, we\ndecouple multi-step reasoning into multiple single-step reasoning and optimize\nthe internal zoom-in ability explicitly. Experiments on long video\nunderstanding benchmarks show that our model with the slow-fast adaptive frame\nsampling mechanism achieves a great trade-off between sampling density and\nframe resolutions, and LOVE-R1 outperforms our baseline Qwen2.5-VL by an\naverage of 3.1% points across 4 common long video understanding benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2509.24786",
+  "arxiv_url": "https://arxiv.org/abs/2509.24786",
+  "published_at": "2025-09-29T13:43:55.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/HumanMLLM/LOVE-R1",
+  "org": "AlibabaTongyiLab",
+  "tags": [
+    "Large Video-Language Models",
+    "LVLMs",
+    "uniform frame sampling",
+    "adaptive zoom",
+    "densely sampled frames",
+    "large frame resolution",
+    "multi-step reasoning",
+    "decoupled reinforcement finetuning",
+    "slow-fast adaptive frame sampling"
+  ],
+  "authors": [
+    "Shenghao Fu",
+    "Qize Yang",
+    "Yuan-Ming Li",
+    "Xihan Wei",
+    "Xiaohua Xie",
+    "Wei-Shi Zheng"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2512.18542",
+  "title": "SecureCode v2.0: A Production-Grade Dataset for Training Security-Aware Code Generation Models",
+  "abstract": "AI assistants produce vulnerable code in 45% of security-relevant scenarios, introducing flaws into production systems at scale. Yet existing secure coding datasets fall short. They lack incident grounding, don't provide the scale modern training requires, and miss the operational security context developers need for production deployments. We present SecureCode v2.0, a production-grade dataset of 1,215 security-focused coding examples that passed structural validation and expert security review. Every example ties to actual documented security incidents with CVE references, provides vulnerable and secure implementations, demonstrates concrete attacks, and includes defense-in-depth operational guidance. The dataset covers 11 vulnerability categories (complete OWASP Top 10:2025 plus AI/ML Security Threats) across 11 languages (Python, JavaScript, Java, Go, PHP, C#, TypeScript, Ruby, Rust, Kotlin, and YAML for infrastructure-as-code).\n  Our quality assurance framework ensures complete incident grounding. Each example includes SIEM integration strategies, infrastructure hardening recommendations (Docker, AppArmor, WAF configurations), and testing approaches using language-appropriate frameworks. The dataset uses a 4-turn conversational structure mirroring actual developer-AI interactions, escalating from basic implementations to advanced security considerations and defense-in-depth guidance.\n  Our contributions: (1) 1,215 rigorously validated examples split into 989 training, 122 validation, and 104 test sets, (2) an automated validation framework ensuring dataset consistency, (3) a 4-turn conversational structure capturing realistic security workflows, (4) comprehensive operational security guidance with SIEM integration strategies, (5) complete language-specific implementation fidelity, and (6) open-source release of data, validation tools, and benchmarking protocols.",
+  "hf_url": "https://huggingface.co/papers/2512.18542",
+  "arxiv_url": "https://arxiv.org/abs/2512.18542",
+  "published_at": "2025-12-20T23:52:12.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/scthornton/securecode-v2",
+  "org": null,
+  "tags": [
+    "SecureCode v2.0",
+    "structural validation",
+    "expert security review",
+    "CVE references",
+    "defense-in-depth",
+    "OWASP Top 10:2025",
+    "AI/ML Security Threats",
+    "SIEM integration",
+    "infrastructure hardening",
+    "Docker",
+    "AppArmor",
+    "WAF configurations",
+    "language-appropriate frameworks",
+    "conversational structure"
+  ],
+  "authors": [
+    "Scott Thornton"
+  ]
+}

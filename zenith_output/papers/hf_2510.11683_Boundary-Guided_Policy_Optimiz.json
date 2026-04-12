@@ -1,0 +1,28 @@
+{
+  "id": "2510.11683",
+  "title": "Boundary-Guided Policy Optimization for Memory-efficient RL of Diffusion\n  Large Language Models",
+  "abstract": "A key challenge in applying reinforcement learning (RL) to diffusion large\nlanguage models (dLLMs) lies in the intractability of their likelihood\nfunctions, which are essential for the RL objective, necessitating\ncorresponding approximation in each training step. While existing methods\napproximate the log-likelihoods by their evidence lower bounds (ELBOs) via\ncustomized Monte Carlo (MC) sampling, the forward computational graphs of all\nMC samples need to be retained for the gradient computation of non-linear terms\nin the RL objective, resulting in significant memory overhead. This constraint\nrestricts feasible sample sizes, leading to imprecise likelihood approximations\nand ultimately distorting the RL objective. To overcome this limitation, we\npropose Boundary-Guided Policy Optimization (BGPO), a memory-efficient\nRL algorithm that maximizes a specially constructed lower bound of the\nELBO-based objective. This lower bound is carefully designed to satisfy two key\nproperties: (1) Linearity: it is formulated in a linear sum where each term\ndepends only on a single MC sample, thereby enabling gradient accumulation\nacross samples and ensuring constant memory usage; (2) Equivalence: Both the\nvalue and gradient of this lower bound are equal to those of the ELBO-based\nobjective in on-policy training, making it also an effective approximation for\nthe original RL objective. These properties allow BGPO to adopt a large MC\nsample size, resulting in more accurate likelihood approximations and improved\nRL objective estimation, which in turn leads to enhanced performance.\nExperiments show that BGPO significantly outperforms previous RL algorithms for\ndLLMs in math problem solving, code generation, and planning tasks.",
+  "hf_url": "https://huggingface.co/papers/2510.11683",
+  "arxiv_url": "https://arxiv.org/abs/2510.11683",
+  "published_at": "2025-10-13T17:47:50.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/THU-KEG/BGPO",
+  "org": "zai-org",
+  "tags": [
+    "reinforcement learning",
+    "diffusion large language models",
+    "likelihood functions",
+    "evidence lower bounds",
+    "Monte Carlo sampling",
+    "gradient computation",
+    "memory overhead",
+    "Boundary-Guided Policy Optimization",
+    "on-policy training"
+  ],
+  "authors": [
+    "Nianyi Lin",
+    "Jiajie Zhang",
+    "Lei Hou",
+    "Juanzi Li"
+  ]
+}

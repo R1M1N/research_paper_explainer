@@ -1,0 +1,36 @@
+{
+  "id": "2512.04784",
+  "title": "PaCo-RL: Advancing Reinforcement Learning for Consistent Image Generation with Pairwise Reward Modeling",
+  "abstract": "Consistent image generation requires faithfully preserving identities, styles, and logical coherence across multiple images, which is essential for applications such as storytelling and character design. Supervised training approaches struggle with this task due to the lack of large-scale datasets capturing visual consistency and the complexity of modeling human perceptual preferences. In this paper, we argue that reinforcement learning (RL) offers a promising alternative by enabling models to learn complex and subjective visual criteria in a data-free manner. To achieve this, we introduce PaCo-RL, a comprehensive framework that combines a specialized consistency reward model with an efficient RL algorithm. The first component, PaCo-Reward, is a pairwise consistency evaluator trained on a large-scale dataset constructed via automated sub-figure pairing. It evaluates consistency through a generative, autoregressive scoring mechanism enhanced by task-aware instructions and CoT reasons. The second component, PaCo-GRPO, leverages a novel resolution-decoupled optimization strategy to substantially reduce RL cost, alongside a log-tamed multi-reward aggregation mechanism that ensures balanced and stable reward optimization. Extensive experiments across the two representative subtasks show that PaCo-Reward significantly improves alignment with human perceptions of visual consistency, and PaCo-GRPO achieves state-of-the-art consistency performance with improved training efficiency and stability. Together, these results highlight the promise of PaCo-RL as a practical and scalable solution for consistent image generation. The project page is available at https://x-gengroup.github.io/HomePage_PaCo-RL/.",
+  "hf_url": "https://huggingface.co/papers/2512.04784",
+  "arxiv_url": "https://arxiv.org/abs/2512.04784",
+  "published_at": "2025-12-02T13:39:03.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/X-GenGroup/PaCo-RL",
+  "org": "X-GenGroup",
+  "tags": [
+    "reinforcement learning",
+    "PaCo-RL",
+    "PaCo-Reward",
+    "pairwise consistency evaluator",
+    "generative scoring mechanism",
+    "autoregressive scoring mechanism",
+    "task-aware instructions",
+    "CoT reasons",
+    "PaCo-GRPO",
+    "resolution-decoupled optimization",
+    "log-tamed multi-reward aggregation",
+    "consistency performance",
+    "training efficiency",
+    "stability"
+  ],
+  "authors": [
+    "Bowen Ping",
+    "Chengyou Jia",
+    "Minnan Luo",
+    "Changliang Xia",
+    "Xin Shen",
+    "Zhuohang Dang",
+    "Hangwei Qian"
+  ]
+}

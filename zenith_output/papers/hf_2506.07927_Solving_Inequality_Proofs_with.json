@@ -1,0 +1,28 @@
+{
+  "id": "2506.07927",
+  "title": "Solving Inequality Proofs with Large Language Models",
+  "abstract": "Inequality proving, crucial across diverse scientific and mathematical\nfields, tests advanced reasoning skills such as discovering tight bounds and\nstrategic theorem application. This makes it a distinct, demanding frontier for\nlarge language models (LLMs), offering insights beyond general mathematical\nproblem-solving. Progress in this area is hampered by existing datasets that\nare often scarce, synthetic, or rigidly formal. We address this by proposing an\ninformal yet verifiable task formulation, recasting inequality proving into two\nautomatically checkable subtasks: bound estimation and relation prediction.\nBuilding on this, we release IneqMath, an expert-curated dataset of\nOlympiad-level inequalities, including a test set and training corpus enriched\nwith step-wise solutions and theorem annotations. We also develop a novel\nLLM-as-judge evaluation framework, combining a final-answer judge with four\nstep-wise judges designed to detect common reasoning flaws. A systematic\nevaluation of 29 leading LLMs on IneqMath reveals a surprising reality: even\ntop models like o1 achieve less than 10% overall accuracy under step-wise\nscrutiny; this is a drop of up to 65.5% from their accuracy considering only\nfinal answer equivalence. This discrepancy exposes fragile deductive chains and\na critical gap for current LLMs between merely finding an answer and\nconstructing a rigorous proof. Scaling model size and increasing test-time\ncomputation yield limited gains in overall proof correctness. Instead, our\nfindings highlight promising research directions such as theorem-guided\nreasoning and self-refinement. Code and data are available at\nhttps://ineqmath.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2506.07927",
+  "arxiv_url": "https://arxiv.org/abs/2506.07927",
+  "published_at": "2025-06-09T16:43:38.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/lupantech/ineqmath",
+  "org": "Stanford",
+  "tags": [
+    "LLMs",
+    "IneqMath",
+    "bound estimation",
+    "relation prediction",
+    "theorem-guided reasoning",
+    "self-refinement"
+  ],
+  "authors": [
+    "Jiayi Sheng",
+    "Luna Lyu",
+    "Jikai Jin",
+    "Tony Xia",
+    "Alex Gu",
+    "James Zou",
+    "Pan Lu"
+  ]
+}

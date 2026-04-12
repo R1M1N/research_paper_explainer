@@ -1,0 +1,26 @@
+{
+  "id": "2506.14205",
+  "title": "AgentSynth: Scalable Task Generation for Generalist Computer-Use Agents",
+  "abstract": "We introduce AgentSynth, a scalable and cost-efficient pipeline for\nautomatically synthesizing high-quality tasks and trajectory datasets for\ngeneralist computer-use agents. Leveraging information asymmetry, AgentSynth\nconstructs subtasks that are simple during generation but significantly more\nchallenging when composed into long-horizon tasks, enabling the creation of\nover 6,000 diverse and realistic tasks. Our pipeline begins with an LLM-based\ntask proposer guided by a persona, followed by an execution agent that\ncompletes the task and logs the trajectory. This process is repeated\niteratively to form a sequence of subtasks, which are then summarized by a\nseparate agent into a composite task of controllable difficulty. A key strength\nof AgentSynth is its ability to precisely modulate task complexity by varying\nthe number of subtasks. Empirical evaluations show that state-of-the-art LLM\nagents suffer a steep performance drop, from 18% success at difficulty level 1\nto just 4% at level 6, highlighting the benchmark's difficulty and\ndiscriminative power. Moreover, our pipeline achieves a low average cost of\n\\$0.60 per trajectory, orders of magnitude cheaper than human annotations. Our\ncode and data are publicly available at\nhttps://github.com/sunblaze-ucb/AgentSynth",
+  "hf_url": "https://huggingface.co/papers/2506.14205",
+  "arxiv_url": "https://arxiv.org/abs/2506.14205",
+  "published_at": "2025-06-17T05:46:52.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/sunblaze-ucb/agentsynth",
+  "org": null,
+  "tags": [
+    "LLM-based task proposer",
+    "execution agent",
+    "composite task",
+    "subtasks",
+    "state-of-the-art LLM agents",
+    "performance drop",
+    "human annotations"
+  ],
+  "authors": [
+    "Jingxu Xie",
+    "Dylan Xu",
+    "Xuandong Zhao",
+    "Dawn Song"
+  ]
+}

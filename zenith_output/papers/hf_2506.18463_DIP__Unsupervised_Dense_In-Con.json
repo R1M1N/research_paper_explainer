@@ -1,0 +1,28 @@
+{
+  "id": "2506.18463",
+  "title": "DIP: Unsupervised Dense In-Context Post-training of Visual\n  Representations",
+  "abstract": "We introduce DIP, a novel unsupervised post-training method designed to\nenhance dense image representations in large-scale pretrained vision encoders\nfor in-context scene understanding. Unlike prior approaches that rely on\ncomplex self-distillation architectures, our method trains the vision encoder\nusing pseudo-tasks that explicitly simulate downstream in-context scenarios,\ninspired by meta-learning principles. To enable post-training on unlabeled\ndata, we propose an automatic mechanism for generating in-context tasks that\ncombines a pretrained diffusion model and the vision encoder itself. DIP is\nsimple, unsupervised, and computationally efficient, requiring less than 9\nhours on a single A100 GPU. By learning dense representations through pseudo\nin-context tasks, it achieves strong performance across a wide variety of\ndownstream real-world in-context scene understanding tasks. It outperforms both\nthe initial vision encoder and prior methods, offering a practical and\neffective solution for improving dense representations. Code available here:\nhttps://github.com/sirkosophia/DIP",
+  "hf_url": "https://huggingface.co/papers/2506.18463",
+  "arxiv_url": "https://arxiv.org/abs/2506.18463",
+  "published_at": "2025-06-23T10:01:14.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/sirkosophia/dip",
+  "org": null,
+  "tags": [
+    "DIP",
+    "vision encoders",
+    "self-distillation",
+    "diffusion model",
+    "in-context tasks",
+    "meta-learning",
+    "dense representations",
+    "scene understanding"
+  ],
+  "authors": [
+    "Sophia Sirko-Galouchenko",
+    "Spyros Gidaris",
+    "Antonin Vobecky",
+    "Andrei Bursuc",
+    "Nicolas Thome"
+  ]
+}

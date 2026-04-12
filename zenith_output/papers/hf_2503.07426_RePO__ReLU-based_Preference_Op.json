@@ -1,0 +1,35 @@
+{
+  "id": "2503.07426",
+  "title": "RePO: ReLU-based Preference Optimization",
+  "abstract": "Aligning large language models (LLMs) with human preferences is critical for\nreal-world deployment, yet existing methods like RLHF face computational and\nstability challenges. While DPO establishes an offline paradigm with single\nhyperparameter beta, subsequent methods like SimPO reintroduce complexity\nthrough dual parameters (beta, gamma). We propose {ReLU-based Preference\nOptimization (RePO)}, a streamlined algorithm that eliminates beta via two\nadvances: (1) retaining SimPO's reference-free margins but removing beta\nthrough gradient analysis, and (2) adopting a ReLU-based max-margin loss that\nnaturally filters trivial pairs. Theoretically, RePO is characterized as\nSimPO's limiting case (beta to infty), where the logistic weighting\ncollapses to binary thresholding, forming a convex envelope of the 0-1 loss.\nEmpirical results on AlpacaEval 2 and Arena-Hard show that RePO outperforms DPO\nand SimPO across multiple base models, requiring only one hyperparameter to\ntune.",
+  "hf_url": "https://huggingface.co/papers/2503.07426",
+  "arxiv_url": "https://arxiv.org/abs/2503.07426",
+  "published_at": "2025-03-10T15:11:07.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/junkangwu/repo",
+  "org": null,
+  "tags": [
+    "RLHF",
+    "DPO",
+    "SimPO",
+    "ReLU-based Preference Optimization",
+    "reference-free margins",
+    "max-margin loss",
+    "ReLU",
+    "convex envelope",
+    "0-1 loss",
+    "hyperparameter",
+    "AlpacaEval",
+    "Arena-Hard"
+  ],
+  "authors": [
+    "Junkang Wu",
+    "Kexin Huang",
+    "Xue Wang",
+    "Jinyang Gao",
+    "Bolin Ding",
+    "Jiancan Wu",
+    "Xiangnan He",
+    "Xiang Wang"
+  ]
+}

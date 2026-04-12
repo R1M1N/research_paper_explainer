@@ -1,0 +1,33 @@
+{
+  "id": "2505.19788",
+  "title": "Done Is Better than Perfect: Unlocking Efficient Reasoning by Structured\n  Multi-Turn Decomposition",
+  "abstract": "Large Reasoning Models (LRMs) are criticized for the excessively lengthy\nChain-of-Thought (CoT) to derive the final answer, suffering from high\nfirst-token and overall latency. Typically, the CoT of LRMs mixes multiple\nthinking units; each unit attempts to produce a candidate answer to the\noriginal query. Hence, a natural idea to improve efficiency is to reduce the\nunit number. Yet, the fact that the thinking units in vanilla CoT cannot be\nexplicitly managed renders doing so challenging. This paper introduces\nMulti-Turn Decomposition (MinD) to decode conventional CoT into a sequence of\nexplicit, structured, and turn-wise interactions to bridge the gap. In MinD,\nthe model provides a multi-turn response to the query, where each turn embraces\na thinking unit and yields a corresponding answer. The subsequent turns can\nreflect, verify, revise, or explore alternative approaches to both the thinking\nand answer parts of earlier ones. This not only makes the answer delivered more\nswiftly, but also enables explicit controls over the iterative reasoning\nprocess (i.e., users may halt or continue at any turn). We follow a supervised\nfine-tuning (SFT) then reinforcement learning (RL) paradigm to realize MinD. We\nfirst rephrase the outputs of an LRM into multi-turn formats by prompting\nanother LLM, and then tune the LRM with such data. Observing that the tuned\nmodel tends to consume even more tokens than the original one (probably due to\nthat the multi-turn formats introduce additional answer tokens), we advocate\nleveraging RL algorithms like GRPO to prioritize correct outputs with fewer\nturns. Trained on the MATH dataset using R1-Distill models, MinD can achieve up\nto ~70% reduction in both output token usage and time to first token (TTFT),\nwhile maintaining competitive performance on reasoning benchmarks such as\nMATH-500, AIME24, AMC23, and GPQA-Diamond.",
+  "hf_url": "https://huggingface.co/papers/2505.19788",
+  "arxiv_url": "https://arxiv.org/abs/2505.19788",
+  "published_at": "2025-05-26T10:18:57.000Z",
+  "upvotes": 13,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Chain-of-Thought",
+    "large reasoning models",
+    "multi-turn decomposition",
+    "thinking units",
+    "iterative reasoning process",
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "MATH dataset",
+    "R1-Distill models",
+    "MATH-500",
+    "AIME24",
+    "AMC23",
+    "GPQA-Diamond"
+  ],
+  "authors": [
+    "Zihao Zeng",
+    "Xuyao Huang",
+    "Boxiu Li",
+    "Hao Zhang",
+    "Zhijie Deng"
+  ]
+}

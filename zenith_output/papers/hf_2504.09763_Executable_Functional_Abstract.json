@@ -1,0 +1,30 @@
+{
+  "id": "2504.09763",
+  "title": "Executable Functional Abstractions: Inferring Generative Programs for\n  Advanced Math Problems",
+  "abstract": "Scientists often infer abstract procedures from specific instances of\nproblems and use the abstractions to generate new, related instances. For\nexample, programs encoding the formal rules and properties of a system have\nbeen useful in fields ranging from RL (procedural environments) to physics\n(simulation engines). These programs can be seen as functions which execute to\ndifferent outputs based on their parameterizations (e.g., gridworld\nconfiguration or initial physical conditions). We introduce the term EFA\n(Executable Functional Abstraction) to denote such programs for math problems.\nEFA-like constructs have been shown to be useful for math reasoning as problem\ngenerators for stress-testing models. However, prior work has been limited to\nabstractions for grade-school math (whose simple rules are easy to encode in\nprograms), while generating EFAs for advanced math has thus far required human\nengineering. We explore the automatic construction of EFAs for advanced math\nproblems. We operationalize the task of automatically constructing EFAs as a\nprogram synthesis task, and develop EFAGen, which conditions an LLM on a seed\nmath problem and its step-by-step solution to generate candidate EFA programs\nthat are faithful to the generalized problem and solution class underlying the\nseed problem. Furthermore, we formalize properties any valid EFA must possess\nin terms of executable unit tests, and show how the tests can be used as\nverifiable rewards to train LLMs to become better writers of EFAs. We\ndemonstrate that EFAs constructed by EFAGen behave rationally by remaining\nfaithful to seed problems, produce learnable problem variations, and that\nEFAGen can infer EFAs across multiple diverse sources of competition-level math\nproblems. Finally, we show downstream uses of model-written EFAs e.g. finding\nproblem variations that are harder or easier for a learner to solve, as well as\ndata generation.",
+  "hf_url": "https://huggingface.co/papers/2504.09763",
+  "arxiv_url": "https://arxiv.org/abs/2504.09763",
+  "published_at": "2025-04-14T00:06:48.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Executable Functional Abstraction",
+    "EFA",
+    "program synthesis",
+    "LLM",
+    "candidate EFA programs",
+    "executable unit tests",
+    "verifiable rewards",
+    "seed problems",
+    "problem variations",
+    "data generation"
+  ],
+  "authors": [
+    "Zaid Khan",
+    "Elias Stengel-Eskin",
+    "Archiki Prasad",
+    "Jaemin Cho",
+    "Mohit Bansal"
+  ]
+}

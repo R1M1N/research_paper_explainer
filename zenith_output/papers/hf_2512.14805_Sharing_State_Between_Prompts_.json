@@ -1,0 +1,26 @@
+{
+  "id": "2512.14805",
+  "title": "Sharing State Between Prompts and Programs",
+  "abstract": "The rise of large language models (LLMs) has introduced a new type of programming: natural language programming. By writing prompts that direct LLMs to perform natural language processing, code generation, reasoning, etc., users are writing code in natural language -- natural language code -- for the LLM to execute.\n  An emerging area of research enables interoperability between natural language code and formal languages such as Python. We present a novel programming abstraction, shared program state, that removes the manual work required to enable interoperability between natural language code and program state. With shared program state, programmers can write natural code that directly writes program variables, computes with program objects, and implements control flow in the program. We present a schema for specifying natural function interfaces that extend programming systems to support natural code and leverage this schema to specify shared program state as a natural function interface.\n  We implement shared program state in the Nightjar programming system. Nightjar enables programmers to write Python programs that contain natural code that shares the Python program state. We show that Nightjar programs achieve comparable or higher task accuracy than manually written implementations (+4-19%), while decreasing the lines of code by 39.6% on average. The tradeoff to using Nightjar is that it may incur runtime overhead (0.4-4.3x runtime of manual implementations).",
+  "hf_url": "https://huggingface.co/papers/2512.14805",
+  "arxiv_url": "https://arxiv.org/abs/2512.14805",
+  "published_at": "2025-12-16T18:41:50.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/psg-mit/nightjarpy",
+  "org": null,
+  "tags": [
+    "large language models",
+    "natural language programming",
+    "natural language code",
+    "programming abstraction",
+    "shared program state",
+    "natural function interfaces",
+    "interoperability"
+  ],
+  "authors": [
+    "Ellie Y. Cheng",
+    "Logan Weber",
+    "Tian Jin",
+    "Michael Carbin"
+  ]
+}

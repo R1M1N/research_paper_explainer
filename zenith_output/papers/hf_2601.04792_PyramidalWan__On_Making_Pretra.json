@@ -1,0 +1,29 @@
+{
+  "id": "2601.04792",
+  "title": "PyramidalWan: On Making Pretrained Video Model Pyramidal for Efficient Inference",
+  "abstract": "Recently proposed pyramidal models decompose the conventional forward and backward diffusion processes into multiple stages operating at varying resolutions. These models handle inputs with higher noise levels at lower resolutions, while less noisy inputs are processed at higher resolutions. This hierarchical approach significantly reduces the computational cost of inference in multi-step denoising models. However, existing open-source pyramidal video models have been trained from scratch and tend to underperform compared to state-of-the-art systems in terms of visual plausibility. In this work, we present a pipeline that converts a pretrained diffusion model into a pyramidal one through low-cost finetuning, achieving this transformation without degradation in quality of output videos. Furthermore, we investigate and compare various strategies for step distillation within pyramidal models, aiming to further enhance the inference efficiency. Our results are available at https://qualcomm-ai-research.github.io/PyramidalWan.",
+  "hf_url": "https://huggingface.co/papers/2601.04792",
+  "arxiv_url": "https://arxiv.org/abs/2601.04792",
+  "published_at": "2026-01-08T10:16:06.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "qualcomm",
+  "tags": [
+    "pyramidal models",
+    "diffusion models",
+    "forward diffusion process",
+    "backward diffusion process",
+    "multi-step denoising models",
+    "inference efficiency",
+    "step distillation",
+    "pretrained diffusion model",
+    "low-cost fine-tuning"
+  ],
+  "authors": [
+    "Denis Korzhenkov",
+    "Adil Karjauv",
+    "Animesh Karnewar",
+    "Mohsen Ghafoorian",
+    "Amirhossein Habibian"
+  ]
+}

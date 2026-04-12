@@ -1,0 +1,31 @@
+{
+  "id": "2512.00425",
+  "title": "What about gravity in video generation? Post-Training Newton's Laws with Verifiable Rewards",
+  "abstract": "Recent video diffusion models can synthesize visually compelling clips, yet often violate basic physical laws-objects float, accelerations drift, and collisions behave inconsistently-revealing a persistent gap between visual realism and physical realism. We propose NewtonRewards, the first physics-grounded post-training framework for video generation based on verifiable rewards. Instead of relying on human or VLM feedback, NewtonRewards extracts measurable proxies from generated videos using frozen utility models: optical flow serves as a proxy for velocity, while high-level appearance features serve as a proxy for mass. These proxies enable explicit enforcement of Newtonian structure through two complementary rewards: a Newtonian kinematic constraint enforcing constant-acceleration dynamics, and a mass conservation reward preventing trivial, degenerate solutions. We evaluate NewtonRewards on five Newtonian Motion Primitives (free fall, horizontal/parabolic throw, and ramp sliding down/up) using our newly constructed large-scale benchmark, NewtonBench-60K. Across all primitives in visual and physics metrics, NewtonRewards consistently improves physical plausibility, motion smoothness, and temporal coherence over prior post-training methods. It further maintains strong performance under out-of-distribution shifts in height, speed, and friction. Our results show that physics-grounded verifiable rewards offer a scalable path toward physics-aware video generation.",
+  "hf_url": "https://huggingface.co/papers/2512.00425",
+  "arxiv_url": "https://arxiv.org/abs/2512.00425",
+  "published_at": "2025-11-29T10:04:50.000Z",
+  "upvotes": 51,
+  "github_url": "https://github.com/cvlab-stonybrook/NewtonRewards",
+  "org": "StonyBrook-CVLab",
+  "tags": [
+    "video diffusion models",
+    "NewtonRewards",
+    "verifiable rewards",
+    "optical flow",
+    "high-level appearance features",
+    "Newtonian kinematic constraint",
+    "mass conservation reward",
+    "Newtonian Motion Primitives",
+    "NewtonBench-60K",
+    "physics plausibility",
+    "motion smoothness",
+    "temporal coherence"
+  ],
+  "authors": [
+    "Minh-Quan Le",
+    "Yuanzhi Zhu",
+    "Vicky Kalogeiton",
+    "Dimitris Samaras"
+  ]
+}

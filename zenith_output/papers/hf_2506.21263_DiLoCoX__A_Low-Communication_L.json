@@ -1,0 +1,33 @@
+{
+  "id": "2506.21263",
+  "title": "DiLoCoX: A Low-Communication Large-Scale Training Framework for\n  Decentralized Cluster",
+  "abstract": "The distributed training of foundation models, particularly large language\nmodels (LLMs), demands a high level of communication. Consequently, it is\nhighly dependent on a centralized cluster with fast and reliable interconnects.\nCan we conduct training on slow networks and thereby unleash the power of\ndecentralized clusters when dealing with models exceeding 100 billion\nparameters? In this paper, we propose DiLoCoX, a low-communication large-scale\ndecentralized cluster training framework. It combines Pipeline Parallelism with\nDual Optimizer Policy, One-Step-Delay Overlap of Communication and Local\nTraining, and an Adaptive Gradient Compression Scheme. This combination\nsignificantly improves the scale of parameters and the speed of model\npre-training. We justify the benefits of one-step-delay overlap of\ncommunication and local training, as well as the adaptive gradient compression\nscheme, through a theoretical analysis of convergence. Empirically, we\ndemonstrate that DiLoCoX is capable of pre-training a 107B foundation model\nover a 1Gbps network. Compared to vanilla AllReduce, DiLoCoX can achieve a 357x\nspeedup in distributed training while maintaining negligible degradation in\nmodel convergence. To the best of our knowledge, this is the first\ndecentralized training framework successfully applied to models with over 100\nbillion parameters.",
+  "hf_url": "https://huggingface.co/papers/2506.21263",
+  "arxiv_url": "https://arxiv.org/abs/2506.21263",
+  "published_at": "2025-06-26T13:45:04.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Pipeline Parallelism",
+    "Dual Optimizer Policy",
+    "One-Step-Delay Overlap",
+    "Adaptive Gradient Compression Scheme",
+    "decentralized training",
+    "large-scale models",
+    "gradient compression",
+    "model convergence",
+    "AllReduce"
+  ],
+  "authors": [
+    "Ji Qi",
+    "WenPeng Zhu",
+    "Li Li",
+    "Ming Wu",
+    "YingJun Wu",
+    "Wu He",
+    "Xun Gao",
+    "Jason Zeng",
+    "Michael Heinrich"
+  ]
+}

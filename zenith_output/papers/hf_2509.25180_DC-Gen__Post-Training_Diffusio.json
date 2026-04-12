@@ -1,0 +1,37 @@
+{
+  "id": "2509.25180",
+  "title": "DC-Gen: Post-Training Diffusion Acceleration with Deeply Compressed\n  Latent Space",
+  "abstract": "Existing text-to-image diffusion models excel at generating high-quality\nimages, but face significant efficiency challenges when scaled to high\nresolutions, like 4K image generation. While previous research accelerates\ndiffusion models in various aspects, it seldom handles the inherent redundancy\nwithin the latent space. To bridge this gap, this paper introduces DC-Gen, a\ngeneral framework that accelerates text-to-image diffusion models by leveraging\na deeply compressed latent space. Rather than a costly training-from-scratch\napproach, DC-Gen uses an efficient post-training pipeline to preserve the\nquality of the base model. A key challenge in this paradigm is the\nrepresentation gap between the base model's latent space and a deeply\ncompressed latent space, which can lead to instability during direct\nfine-tuning. To overcome this, DC-Gen first bridges the representation gap with\na lightweight embedding alignment training. Once the latent embeddings are\naligned, only a small amount of LoRA fine-tuning is needed to unlock the base\nmodel's inherent generation quality. We verify DC-Gen's effectiveness on SANA\nand FLUX.1-Krea. The resulting DC-Gen-SANA and DC-Gen-FLUX models achieve\nquality comparable to their base models but with a significant speedup.\nSpecifically, DC-Gen-FLUX reduces the latency of 4K image generation by 53x on\nthe NVIDIA H100 GPU. When combined with NVFP4 SVDQuant, DC-Gen-FLUX generates a\n4K image in just 3.5 seconds on a single NVIDIA 5090 GPU, achieving a total\nlatency reduction of 138x compared to the base FLUX.1-Krea model. Code:\nhttps://github.com/dc-ai-projects/DC-Gen.",
+  "hf_url": "https://huggingface.co/papers/2509.25180",
+  "arxiv_url": "https://arxiv.org/abs/2509.25180",
+  "published_at": "2025-09-29T17:59:25.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/dc-ai-projects/DC-Gen",
+  "org": "nvidia",
+  "tags": [
+    "diffusion models",
+    "latent space",
+    "DC-Gen",
+    "embedding alignment",
+    "LoRA fine-tuning",
+    "SANA",
+    "FLUX.1-Krea",
+    "NVFP4 SVDQuant"
+  ],
+  "authors": [
+    "Wenkun He",
+    "Yuchao Gu",
+    "Junyu Chen",
+    "Dongyun Zou",
+    "Yujun Lin",
+    "Zhekai Zhang",
+    "Haocheng Xi",
+    "Muyang Li",
+    "Ligeng Zhu",
+    "Jincheng Yu",
+    "Junsong Chen",
+    "Enze Xie",
+    "Song Han",
+    "Han Cai"
+  ]
+}

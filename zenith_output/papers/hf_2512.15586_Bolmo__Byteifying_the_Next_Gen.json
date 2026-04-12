@@ -1,0 +1,32 @@
+{
+  "id": "2512.15586",
+  "title": "Bolmo: Byteifying the Next Generation of Language Models",
+  "abstract": "We introduce Bolmo, the first family of competitive fully open byte-level language models (LMs) at the 1B and 7B parameter scales. In contrast to prior research on byte-level LMs, which focuses predominantly on training from scratch, we train Bolmo by byteifying existing subword-level LMs. Byteification enables overcoming the limitations of subword tokenization - such as insufficient character understanding and efficiency constraints due to the fixed subword vocabulary - while performing at the level of leading subword-level LMs. Bolmo is specifically designed for byteification: our architecture resolves a mismatch between the expressivity of prior byte-level architectures and subword-level LMs, which makes it possible to employ an effective exact distillation objective between Bolmo and the source subword model. This allows for converting a subword-level LM to a byte-level LM by investing less than 1\\% of a typical pretraining token budget. Bolmo substantially outperforms all prior byte-level LMs of comparable size, and outperforms the source subword-level LMs on character understanding and, in some cases, coding, while coming close to matching the original LMs' performance on other tasks. Furthermore, we show that Bolmo can achieve inference speeds competitive with subword-level LMs by training with higher token compression ratios, and can be cheaply and effectively post-trained by leveraging the existing ecosystem around the source subword-level LM. Our results finally make byte-level LMs a practical choice competitive with subword-level LMs across a wide set of use cases.",
+  "hf_url": "https://huggingface.co/papers/2512.15586",
+  "arxiv_url": "https://arxiv.org/abs/2512.15586",
+  "published_at": "2025-12-17T16:46:11.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/allenai/bolmo-core",
+  "org": "allenai",
+  "tags": [
+    "byte-level language models",
+    "subword-level LMs",
+    "byteification",
+    "character understanding",
+    "exact distillation objective",
+    "post-training",
+    "token budget",
+    "token compression ratios"
+  ],
+  "authors": [
+    "Benjamin Minixhofer",
+    "Tyler Murray",
+    "Tomasz Limisiewicz",
+    "Anna Korhonen",
+    "Luke Zettlemoyer",
+    "Noah A. Smith",
+    "Edoardo M. Ponti",
+    "Luca Soldaini",
+    "Valentin Hofmann"
+  ]
+}

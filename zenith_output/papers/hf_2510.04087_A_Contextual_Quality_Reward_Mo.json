@@ -1,0 +1,25 @@
+{
+  "id": "2510.04087",
+  "title": "A Contextual Quality Reward Model for Reliable and Efficient Best-of-N\n  Sampling",
+  "abstract": "Modern preference alignment techniques, such as Best-of-N (BoN) sampling,\nrely on reward models trained with pairwise comparison data. While effective at\nlearning relative preferences, this paradigm fails to capture a signal of\nresponse acceptability, leaving systems vulnerable to selecting the least bad\nof many unacceptable options. This is particularly problematic for hard\nprompts, where the risk of such false acceptances increases with the number of\nsamples. In this paper, we address this critical reliability gap by introducing\na new data collection and modeling framework. By augmenting preference data\nwith an outside option, inspired by discrete choice models, we train a reward\nmodel that can distinguish not just what is better, but what is\ngood enough. We leverage this capability to create an adaptive\ninference strategy, best of mini-N in-loop, which partitions the generation\nbudget into sequential loops with a calibrated, early-exit condition. Our\nexperiments show that when tuned as an alignment guardrail, it reduces\nreliability failures by 70\\%, and when tuned as an inference accelerator, it\nimproves average inference speed by over 22\\% in IMDB-sentiment setting. We\nthus provide a principled and flexible framework for practitioners to\nexplicitly manage the trade-off between reliability and computational\nefficiency.",
+  "hf_url": "https://huggingface.co/papers/2510.04087",
+  "arxiv_url": "https://arxiv.org/abs/2510.04087",
+  "published_at": "2025-10-05T08:23:08.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Best-of-N (BoN) sampling",
+    "reward models",
+    "pairwise comparison data",
+    "discrete choice models",
+    "adaptive inference strategy",
+    "best of mini-N in-loop",
+    "reliability failures",
+    "inference speed",
+    "IMDB-sentiment setting"
+  ],
+  "authors": [
+    "Hyung Gyu Rho"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2503.09443",
+  "title": "Florenz: Scaling Laws for Systematic Generalization in Vision-Language\n  Models",
+  "abstract": "Cross-lingual transfer enables vision-language models (VLMs) to perform\nvision tasks in various languages with training data only in one language.\nCurrent approaches rely on large pre-trained multilingual language models.\nHowever, they face the curse of multilinguality, sacrificing downstream task\nperformance for multilingual capabilities, struggling with lexical ambiguities,\nand falling behind recent advances. In this work, we study the scaling laws of\nsystematic generalization with monolingual VLMs for multilingual tasks,\nfocusing on the impact of model size and seen training samples. We propose\nFlorenz, a monolingual encoder-decoder VLM with 0.4B to 11.2B parameters\ncombining the pre-trained VLM Florence-2 and the large language model Gemma-2.\nFlorenz is trained with varying compute budgets on a synthetic dataset that\nfeatures intentionally incomplete language coverage for image captioning, thus,\ntesting generalization from the fully covered translation task. We show that\nnot only does indirectly learning unseen task-language pairs adhere to a\nscaling law, but also that with our data generation pipeline and the proposed\nFlorenz model family, image captioning abilities can emerge in a specific\nlanguage even when only data for the translation task is available. Fine-tuning\non a mix of downstream datasets yields competitive performance and demonstrates\npromising scaling trends in multimodal machine translation (Multi30K, CoMMuTE),\nlexical disambiguation (CoMMuTE), and image captioning (Multi30K, XM3600, COCO\nKarpathy).",
+  "hf_url": "https://huggingface.co/papers/2503.09443",
+  "arxiv_url": "https://arxiv.org/abs/2503.09443",
+  "published_at": "2025-03-12T14:41:10.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/spravil/caption-via-translation",
+  "org": null,
+  "tags": [
+    "cross-lingual transfer",
+    "vision-language models",
+    "multilingual language models",
+    "monolingual encoder-decoder VLMs",
+    "systematic generalization",
+    "pre-trained VLM",
+    "large language model",
+    "synthetic dataset",
+    "image captioning",
+    "scaling law",
+    "fine-tuning",
+    "multimodal machine translation",
+    "lexical disambiguation"
+  ],
+  "authors": [
+    "Julian Spravil",
+    "Sebastian Houben",
+    "Sven Behnke"
+  ]
+}

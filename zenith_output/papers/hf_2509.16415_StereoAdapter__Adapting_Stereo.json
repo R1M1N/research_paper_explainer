@@ -1,0 +1,32 @@
+{
+  "id": "2509.16415",
+  "title": "StereoAdapter: Adapting Stereo Depth Estimation to Underwater Scenes",
+  "abstract": "Underwater stereo depth estimation provides accurate 3D geometry for robotics\ntasks such as navigation, inspection, and mapping, offering metric depth from\nlow-cost passive cameras while avoiding the scale ambiguity of monocular\nmethods. However, existing approaches face two critical challenges: (i)\nparameter-efficiently adapting large vision foundation encoders to the\nunderwater domain without extensive labeled data, and (ii) tightly fusing\nglobally coherent but scale-ambiguous monocular priors with locally metric yet\nphotometrically fragile stereo correspondences. To address these challenges, we\npropose StereoAdapter, a parameter-efficient self-supervised framework that\nintegrates a LoRA-adapted monocular foundation encoder with a recurrent stereo\nrefinement module. We further introduce dynamic LoRA adaptation for efficient\nrank selection and pre-training on the synthetic UW-StereoDepth-40K dataset to\nenhance robustness under diverse underwater conditions. Comprehensive\nevaluations on both simulated and real-world benchmarks show improvements of\n6.11% on TartanAir and 5.12% on SQUID compared to state-of-the-art methods,\nwhile real-world deployment with the BlueROV2 robot further demonstrates the\nconsistent robustness of our approach. Code:\nhttps://github.com/AIGeeksGroup/StereoAdapter. Website:\nhttps://aigeeksgroup.github.io/StereoAdapter.",
+  "hf_url": "https://huggingface.co/papers/2509.16415",
+  "arxiv_url": "https://arxiv.org/abs/2509.16415",
+  "published_at": "2025-09-19T20:57:03.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/AIGeeksGroup/StereoAdapter",
+  "org": "PekingUniversity",
+  "tags": [
+    "stereo depth estimation",
+    "parameter-efficient",
+    "self-supervised framework",
+    "LoRA-adapted",
+    "monocular foundation encoder",
+    "recurrent stereo refinement module",
+    "dynamic LoRA adaptation",
+    "UW-StereoDepth-40K dataset",
+    "TartanAir",
+    "SQUID",
+    "BlueROV2"
+  ],
+  "authors": [
+    "Zhengri Wu",
+    "Yiran Wang",
+    "Yu Wen",
+    "Zeyu Zhang",
+    "Biao Wu",
+    "Hao Tang"
+  ]
+}

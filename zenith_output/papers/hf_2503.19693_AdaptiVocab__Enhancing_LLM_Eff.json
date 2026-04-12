@@ -1,0 +1,30 @@
+{
+  "id": "2503.19693",
+  "title": "AdaptiVocab: Enhancing LLM Efficiency in Focused Domains through\n  Lightweight Vocabulary Adaptation",
+  "abstract": "Large Language Models (LLMs) have shown impressive versatility as general\npurpose models. However, their broad applicability comes at a high-cost\ncomputational overhead, particularly in auto-regressive decoding where each\nstep requires a forward pass. In domain-specific settings, general-purpose\ncapabilities are unnecessary and can be exchanged for efficiency. In this work,\nwe take a novel perspective on domain adaptation, reducing latency and\ncomputational costs by adapting the vocabulary to focused domains of interest.\nWe introduce AdaptiVocab, an end-to-end approach for vocabulary adaptation,\ndesigned to enhance LLM efficiency in low-resource domains. AdaptiVocab can be\napplied to any tokenizer and architecture, modifying the vocabulary by\nreplacing tokens with domain-specific n-gram-based tokens, thereby reducing the\nnumber of tokens required for both input processing and output generation.\nAdaptiVocab initializes new n-token embeddings using an exponentially weighted\ncombination of existing embeddings and employs a lightweight fine-tuning phase\nthat can be efficiently performed on a single GPU. We evaluate two 7B LLMs\nacross three niche domains, assessing efficiency, generation quality, and\nend-task performance. Our results show that AdaptiVocab reduces token usage by\nover 25% without compromising performance",
+  "hf_url": "https://huggingface.co/papers/2503.19693",
+  "arxiv_url": "https://arxiv.org/abs/2503.19693",
+  "published_at": "2025-03-25T14:18:21.000Z",
+  "upvotes": 76,
+  "github_url": "https://github.com/itay-nakash/AdaptiVocab",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "domain adaptation",
+    "auto-regressive decoding",
+    "vocabulary adaptation",
+    "AdaptiVocab",
+    "n-gram-based tokens",
+    "token embeddings",
+    "fine-tuning",
+    "end-to-end approach"
+  ],
+  "authors": [
+    "Itay Nakash",
+    "Nitay Calderon",
+    "Eyal Ben David",
+    "Elad Hoffer",
+    "Roi Reichart"
+  ]
+}

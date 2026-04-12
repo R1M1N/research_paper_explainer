@@ -1,0 +1,37 @@
+{
+  "id": "2509.21789",
+  "title": "Visual Multi-Agent System: Mitigating Hallucination Snowballing via\n  Visual Flow",
+  "abstract": "Multi-Agent System (MAS) powered by Visual Language Models (VLMs) enables\nchallenging tasks but suffers from a novel failure term, multi-agent visual\nhallucination snowballing, where hallucinations are seeded in a single agent\nand amplified by following ones due to the over-reliance on textual flow to\nrelay visual information. Through turn-, layer-, and token-wise attention\nanalyses, we provide detailed insights into the essence of hallucination\nsnowballing regarding the reduction of visual attention allocation. It leads us\nto identify a subset of vision tokens with a unimodal attention peak in middle\nlayers that best preserve visual evidence but gradually diminish in deeper\nagent turns, resulting in the visual hallucination snowballing in MAS. Thus, we\npropose ViF, a lightweight, plug-and-play mitigation paradigm that relays\ninter-agent messages with Visual Flow powered by the selected visual relay\ntokens and applies attention reallocation to amplify this pattern. The\nexperiment results demonstrate that our method markedly reduces hallucination\nsnowballing, consistently improving the performance across eight benchmarks\nbased on four common MAS structures and ten base models. The source code will\nbe available at: https://github.com/YU-deep/ViF.git.",
+  "hf_url": "https://huggingface.co/papers/2509.21789",
+  "arxiv_url": "https://arxiv.org/abs/2509.21789",
+  "published_at": "2025-09-26T02:43:24.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/YU-deep/ViF",
+  "org": null,
+  "tags": [
+    "Multi-Agent System",
+    "Visual Language Models",
+    "visual hallucination snowballing",
+    "turn-wise attention",
+    "layer-wise attention",
+    "token-wise attention",
+    "visual attention allocation",
+    "vision tokens",
+    "unimodal attention peak",
+    "Visual Flow",
+    "attention reallocation"
+  ],
+  "authors": [
+    "Xinlei Yu",
+    "Chengming Xu",
+    "Guibin Zhang",
+    "Yongbo He",
+    "Zhangquan Chen",
+    "Zhucun Xue",
+    "Jiangning Zhang",
+    "Yue Liao",
+    "Xiaobin Hu",
+    "Yu-Gang Jiang",
+    "Shuicheng Yan"
+  ]
+}

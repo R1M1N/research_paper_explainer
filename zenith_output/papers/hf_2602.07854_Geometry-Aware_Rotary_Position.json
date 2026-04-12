@@ -1,0 +1,33 @@
+{
+  "id": "2602.07854",
+  "title": "Geometry-Aware Rotary Position Embedding for Consistent Video World Model",
+  "abstract": "Predictive world models that simulate future observations under explicit camera control are fundamental to interactive AI. Despite rapid advances, current systems lack spatial persistence: they fail to maintain stable scene structures over long trajectories, frequently hallucinating details when cameras revisit previously observed locations. We identify that this geometric drift stems from reliance on screen-space positional embeddings, which conflict with the projective geometry required for 3D consistency. We introduce ViewRope, a geometry-aware encoding that injects camera-ray directions directly into video transformer self-attention layers. By parameterizing attention with relative ray geometry rather than pixel locality, ViewRope provides a model-native inductive bias for retrieving 3D-consistent content across temporal gaps. We further propose Geometry-Aware Frame-Sparse Attention, which exploits these geometric cues to selectively attend to relevant historical frames, improving efficiency without sacrificing memory consistency. We also present ViewBench, a diagnostic suite measuring loop-closure fidelity and geometric drift. Our results demonstrate that ViewRope substantially improves long-term consistency while reducing computational costs.",
+  "hf_url": "https://huggingface.co/papers/2602.07854",
+  "arxiv_url": "https://arxiv.org/abs/2602.07854",
+  "published_at": "2026-02-08T08:01:16.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "Tsinghua",
+  "tags": [
+    "predictive world models",
+    "screen-space positional embeddings",
+    "projective geometry",
+    "video transformer self-attention layers",
+    "relative ray geometry",
+    "frame-sparse attention",
+    "loop-closure fidelity",
+    "geometric drift"
+  ],
+  "authors": [
+    "Chendong Xiang",
+    "Jiajun Liu",
+    "Jintao Zhang",
+    "Xiao Yang",
+    "Zhengwei Fang",
+    "Shizun Wang",
+    "Zijun Wang",
+    "Yingtian Zou",
+    "Hang Su",
+    "Jun Zhu"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2510.24940",
+  "title": "SemCoT: Accelerating Chain-of-Thought Reasoning through\n  Semantically-Aligned Implicit Tokens",
+  "abstract": "The verbosity of Chain-of-Thought (CoT) reasoning hinders its mass deployment\nin efficiency-critical applications. Recently, implicit CoT approaches have\nemerged, which encode reasoning steps within LLM's hidden embeddings (termed\n``implicit reasoning'') rather than explicit tokens. This approach accelerates\nCoT by reducing the reasoning length and bypassing some LLM components.\nHowever, existing implicit CoT methods face two significant challenges: (1)\nthey fail to preserve the semantic alignment between the implicit reasoning\n(when transformed to natural language) and the ground-truth reasoning,\nresulting in a significant CoT performance degradation, and (2) they focus on\nreducing the length of the implicit reasoning; however, they neglect the\nconsiderable time cost for an LLM to generate one individual implicit reasoning\ntoken. To tackle these challenges, we propose a novel semantically-aligned\nimplicit CoT framework termed SemCoT. In particular, for the first challenge,\nwe design a contrastively trained sentence transformer that evaluates semantic\nalignment between implicit and explicit reasoning, which is used to enforce\nsemantic preservation during implicit reasoning optimization. To address the\nsecond challenge, we introduce an efficient implicit reasoning generator by\nfinetuning a lightweight language model using knowledge distillation. This\ngenerator is guided by our sentence transformer to distill ground-truth\nreasoning into semantically aligned implicit reasoning, while also optimizing\nfor accuracy. SemCoT is the first approach that enhances CoT efficiency by\njointly optimizing token-level generation speed and preserving semantic\nalignment with ground-truth reasoning. Extensive experiments demonstrate the\nsuperior performance of SemCoT compared to state-of-the-art methods in both\nefficiency and effectiveness. Our code can be found at\nhttps://github.com/YinhanHe123/SemCoT/.",
+  "hf_url": "https://huggingface.co/papers/2510.24940",
+  "arxiv_url": "https://arxiv.org/abs/2510.24940",
+  "published_at": "2025-10-28T20:11:54.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/YinhanHe123/SemCoT",
+  "org": "LinkedIn",
+  "tags": [
+    "Chain-of-Thought",
+    "CoT reasoning",
+    "implicit CoT",
+    "LLM",
+    "hidden embeddings",
+    "implicit reasoning",
+    "explicit tokens",
+    "semantic alignment",
+    "sentence transformer",
+    "knowledge distillation",
+    "SemCoT"
+  ],
+  "authors": [
+    "Yinhan He",
+    "Wendy Zheng",
+    "Yaochen Zhu",
+    "Zaiyi Zheng",
+    "Lin Su",
+    "Sriram Vasudevan",
+    "Qi Guo",
+    "Liangjie Hong",
+    "Jundong Li"
+  ]
+}

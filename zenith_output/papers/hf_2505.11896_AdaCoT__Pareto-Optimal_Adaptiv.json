@@ -1,0 +1,30 @@
+{
+  "id": "2505.11896",
+  "title": "AdaCoT: Pareto-Optimal Adaptive Chain-of-Thought Triggering via\n  Reinforcement Learning",
+  "abstract": "Large Language Models (LLMs) have demonstrated remarkable capabilities but\noften face challenges with tasks requiring sophisticated reasoning. While\nChain-of-Thought (CoT) prompting significantly enhances reasoning, it\nindiscriminately generates lengthy reasoning steps for all queries, leading to\nsubstantial computational costs and inefficiency, especially for simpler\ninputs. To address this critical issue, we introduce AdaCoT (Adaptive\nChain-of-Thought), a novel framework enabling LLMs to adaptively decide when to\ninvoke CoT. AdaCoT framed adaptive reasoning as a Pareto optimization problem\nthat seeks to balance model performance with the costs associated with CoT\ninvocation (both frequency and computational overhead). We propose a\nreinforcement learning (RL) based method, specifically utilizing Proximal\nPolicy Optimization (PPO), to dynamically control the CoT triggering decision\nboundary by adjusting penalty coefficients, thereby allowing the model to\ndetermine CoT necessity based on implicit query complexity. A key technical\ncontribution is Selective Loss Masking (SLM), designed to counteract decision\nboundary collapse during multi-stage RL training, ensuring robust and stable\nadaptive triggering. Experimental results demonstrate that AdaCoT successfully\nnavigates the Pareto frontier, achieving substantial reductions in CoT usage\nfor queries not requiring elaborate reasoning. For instance, on our production\ntraffic testset, AdaCoT reduced CoT triggering rates to as low as 3.18\\% and\ndecreased average response tokens by 69.06%, while maintaining high performance\non complex tasks.",
+  "hf_url": "https://huggingface.co/papers/2505.11896",
+  "arxiv_url": "https://arxiv.org/abs/2505.11896",
+  "published_at": "2025-05-17T08:27:00.000Z",
+  "upvotes": 58,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Chain-of-Thought",
+    "AdaCoT",
+    "Pareto optimization",
+    "reinforcement learning",
+    "Proximal Policy Optimization",
+    "Selective Loss Masking"
+  ],
+  "authors": [
+    "Chenwei Lou",
+    "Zewei Sun",
+    "Xinnian Liang",
+    "Meng Qu",
+    "Wei Shen",
+    "Wenqi Wang",
+    "Yuntao Li",
+    "Qingping Yang",
+    "Shuangzhi Wu"
+  ]
+}

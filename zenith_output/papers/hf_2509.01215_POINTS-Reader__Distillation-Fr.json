@@ -1,0 +1,32 @@
+{
+  "id": "2509.01215",
+  "title": "POINTS-Reader: Distillation-Free Adaptation of Vision-Language Models\n  for Document Conversion",
+  "abstract": "High-quality labeled data is essential for training accurate document\nconversion models, particularly in domains with complex formats such as tables,\nformulas, and multi-column text. However, manual annotation is both costly and\ntime-consuming, while automatic labeling using existing models often lacks\naccuracy in handling such challenging scenarios. Consequently, training student\nmodels by distilling outputs from teacher models can significantly limit their\nperformance in real-world applications. In this paper, we propose a fully\nautomated, distillation-free framework comprising two stages for constructing\nhigh-quality document extraction datasets and models capable of handling\ndiverse document formats and layouts. In the first stage, we introduce a method\nfor generating large-scale, diverse synthetic data, which enables a model to\nextract key elements in a unified format with strong initial performance. In\nthe second stage, we present a self-improvement approach that further adapts\nthe model, initially trained on synthetic data, to real-world documents.\nSpecifically, we first use the fine-tuned model to annotate real documents,\nthen apply a suite of filtering strategies to verify annotation quality, and\nfinally retrain the model on the verified dataset. By iteratively repeating\nthis process, we progressively enhance both the model's conversion capabilities\nand the quality of the generated data. We train a public POINTS-1.5 model to\nobtain POINTS-Reader, which surpasses many existing public and proprietary\nmodels of comparable or larger size. Our model is available at\nhttps://github.com/Tencent/POINTS-Reader.",
+  "hf_url": "https://huggingface.co/papers/2509.01215",
+  "arxiv_url": "https://arxiv.org/abs/2509.01215",
+  "published_at": "2025-09-01T07:54:18.000Z",
+  "upvotes": 51,
+  "github_url": "https://github.com/Tencent/POINTS-Reader",
+  "org": "tencent",
+  "tags": [
+    "document conversion models",
+    "synthetic data",
+    "self-improvement",
+    "annotation quality",
+    "POINTS-1.5",
+    "POINTS-Reader"
+  ],
+  "authors": [
+    "Yuan Liu",
+    "Zhongyin Zhao",
+    "Le Tian",
+    "Haicheng Wang",
+    "Xubing Ye",
+    "Yangxiu You",
+    "Zilin Yu",
+    "Chuhan Wu",
+    "Xiao Zhou",
+    "Yang Yu",
+    "Jie Zhou"
+  ]
+}

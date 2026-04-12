@@ -1,0 +1,43 @@
+{
+  "id": "2509.09595",
+  "title": "Kling-Avatar: Grounding Multimodal Instructions for Cascaded\n  Long-Duration Avatar Animation Synthesis",
+  "abstract": "Recent advances in audio-driven avatar video generation have significantly\nenhanced audio-visual realism. However, existing methods treat instruction\nconditioning merely as low-level tracking driven by acoustic or visual cues,\nwithout modeling the communicative purpose conveyed by the instructions. This\nlimitation compromises their narrative coherence and character expressiveness.\nTo bridge this gap, we introduce Kling-Avatar, a novel cascaded framework that\nunifies multimodal instruction understanding with photorealistic portrait\ngeneration. Our approach adopts a two-stage pipeline. In the first stage, we\ndesign a multimodal large language model (MLLM) director that produces a\nblueprint video conditioned on diverse instruction signals, thereby governing\nhigh-level semantics such as character motion and emotions. In the second\nstage, guided by blueprint keyframes, we generate multiple sub-clips in\nparallel using a first-last frame strategy. This global-to-local framework\npreserves fine-grained details while faithfully encoding the high-level intent\nbehind multimodal instructions. Our parallel architecture also enables fast and\nstable generation of long-duration videos, making it suitable for real-world\napplications such as digital human livestreaming and vlogging. To\ncomprehensively evaluate our method, we construct a benchmark of 375 curated\nsamples covering diverse instructions and challenging scenarios. Extensive\nexperiments demonstrate that Kling-Avatar is capable of generating vivid,\nfluent, long-duration videos at up to 1080p and 48 fps, achieving superior\nperformance in lip synchronization accuracy, emotion and dynamic\nexpressiveness, instruction controllability, identity preservation, and\ncross-domain generalization. These results establish Kling-Avatar as a new\nbenchmark for semantically grounded, high-fidelity audio-driven avatar\nsynthesis.",
+  "hf_url": "https://huggingface.co/papers/2509.09595",
+  "arxiv_url": "https://arxiv.org/abs/2509.09595",
+  "published_at": "2025-09-11T16:34:57.000Z",
+  "upvotes": 48,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "multimodal large language model",
+    "blueprint video",
+    "high-level semantics",
+    "character motion",
+    "emotions",
+    "blueprint keyframes",
+    "first-last frame strategy",
+    "global-to-local framework",
+    "parallel architecture",
+    "lip synchronization accuracy",
+    "emotion and dynamic expressiveness",
+    "instruction controllability",
+    "identity preservation",
+    "cross-domain generalization"
+  ],
+  "authors": [
+    "Yikang Ding",
+    "Jiwen Liu",
+    "Wenyuan Zhang",
+    "Zekun Wang",
+    "Wentao Hu",
+    "Liyuan Cui",
+    "Mingming Lao",
+    "Yingchao Shao",
+    "Hui Liu",
+    "Xiaohan Li",
+    "Ming Chen",
+    "Xiaoqiang Liu",
+    "Yu-Shen Liu",
+    "Pengfei Wan"
+  ]
+}

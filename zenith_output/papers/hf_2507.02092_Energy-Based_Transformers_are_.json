@@ -1,0 +1,34 @@
+{
+  "id": "2507.02092",
+  "title": "Energy-Based Transformers are Scalable Learners and Thinkers",
+  "abstract": "Inference-time computation techniques, analogous to human System 2 Thinking,\nhave recently become popular for improving model performances. However, most\nexisting approaches suffer from several limitations: they are modality-specific\n(e.g., working only in text), problem-specific (e.g., verifiable domains like\nmath and coding), or require additional supervision/training on top of\nunsupervised pretraining (e.g., verifiers or verifiable rewards). In this\npaper, we ask the question \"Is it possible to generalize these System 2\nThinking approaches, and develop models that learn to think solely from\nunsupervised learning?\" Interestingly, we find the answer is yes, by learning\nto explicitly verify the compatibility between inputs and\ncandidate-predictions, and then re-framing prediction problems as optimization\nwith respect to this verifier. Specifically, we train Energy-Based Transformers\n(EBTs) -- a new class of Energy-Based Models (EBMs) -- to assign an energy\nvalue to every input and candidate-prediction pair, enabling predictions\nthrough gradient descent-based energy minimization until convergence. Across\nboth discrete (text) and continuous (visual) modalities, we find EBTs scale\nfaster than the dominant Transformer++ approach during training, achieving an\nup to 35% higher scaling rate with respect to data, batch size, parameters,\nFLOPs, and depth. During inference, EBTs improve performance with System 2\nThinking by 29% more than the Transformer++ on language tasks, and EBTs\noutperform Diffusion Transformers on image denoising while using fewer forward\npasses. Further, we find that EBTs achieve better results than existing models\non most downstream tasks given the same or worse pretraining performance,\nsuggesting that EBTs generalize better than existing approaches. Consequently,\nEBTs are a promising new paradigm for scaling both the learning and thinking\ncapabilities of models.",
+  "hf_url": "https://huggingface.co/papers/2507.02092",
+  "arxiv_url": "https://arxiv.org/abs/2507.02092",
+  "published_at": "2025-07-02T19:17:29.000Z",
+  "upvotes": 69,
+  "github_url": "https://github.com/alexiglad/ebt",
+  "org": null,
+  "tags": [
+    "Energy-Based Transformers",
+    "Energy-Based Models",
+    "gradient descent-based energy minimization",
+    "System 2 Thinking",
+    "Transformer++",
+    "Diffusion Transformers",
+    "image denoising",
+    "downstream tasks",
+    "pretraining performance"
+  ],
+  "authors": [
+    "Alexi Gladstone",
+    "Ganesh Nanduru",
+    "Md Mofijul Islam",
+    "Peixuan Han",
+    "Hyeonjeong Ha",
+    "Aman Chadha",
+    "Yilun Du",
+    "Heng Ji",
+    "Jundong Li",
+    "Tariq Iqbal"
+  ]
+}

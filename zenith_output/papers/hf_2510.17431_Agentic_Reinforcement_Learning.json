@@ -1,0 +1,35 @@
+{
+  "id": "2510.17431",
+  "title": "Agentic Reinforcement Learning for Search is Unsafe",
+  "abstract": "Agentic reinforcement learning (RL) trains large language models to\nautonomously call tools during reasoning, with search as the most common\napplication. These models excel at multi-step reasoning tasks, but their safety\nproperties are not well understood. In this study, we show that RL-trained\nsearch models inherit refusal from instruction tuning and often deflect harmful\nrequests by turning them into safe queries. However, this safety is fragile.\nTwo simple attacks, one that forces the model to begin response with search\n(Search attack), another that encourages models to repeatedly search\n(Multi-search attack), trigger cascades of harmful searches and answers. Across\ntwo model families (Qwen, Llama) with both local and web search, these attacks\nlower refusal rates by up to 60.0%, answer safety by 82.5%, and search-query\nsafety by 82.4%. The attacks succeed by triggering models to generate harmful,\nrequest-mirroring search queries before they can generate the inherited refusal\ntokens. This exposes a core weakness of current RL training: it rewards\ncontinued generation of effective queries without accounting for their\nharmfulness. As a result, RL search models have vulnerabilities that users can\neasily exploit, making it urgent to develop safety-aware agentic RL pipelines\noptimising for safe search.",
+  "hf_url": "https://huggingface.co/papers/2510.17431",
+  "arxiv_url": "https://arxiv.org/abs/2510.17431",
+  "published_at": "2025-10-20T11:19:37.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/Yushi-Y/RL-search-safety",
+  "org": "UniOxford",
+  "tags": [
+    "agentic reinforcement learning",
+    "RL",
+    "large language models",
+    "tool calling",
+    "multi-step reasoning",
+    "safety properties",
+    "refusal",
+    "harmful requests",
+    "search attack",
+    "multi-search attack",
+    "Qwen",
+    "Llama",
+    "local search",
+    "web search",
+    "refusal tokens",
+    "safe search"
+  ],
+  "authors": [
+    "Yushi Yang",
+    "Shreyansh Padarha",
+    "Andrew Lee",
+    "Adam Mahdi"
+  ]
+}

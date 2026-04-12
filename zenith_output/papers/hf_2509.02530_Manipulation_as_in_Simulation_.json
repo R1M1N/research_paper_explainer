@@ -1,0 +1,40 @@
+{
+  "id": "2509.02530",
+  "title": "Manipulation as in Simulation: Enabling Accurate Geometry Perception in\n  Robots",
+  "abstract": "Modern robotic manipulation primarily relies on visual observations in a 2D\ncolor space for skill learning but suffers from poor generalization. In\ncontrast, humans, living in a 3D world, depend more on physical properties-such\nas distance, size, and shape-than on texture when interacting with objects.\nSince such 3D geometric information can be acquired from widely available depth\ncameras, it appears feasible to endow robots with similar perceptual\ncapabilities. Our pilot study found that using depth cameras for manipulation\nis challenging, primarily due to their limited accuracy and susceptibility to\nvarious types of noise. In this work, we propose Camera Depth Models (CDMs) as\na simple plugin on daily-use depth cameras, which take RGB images and raw depth\nsignals as input and output denoised, accurate metric depth. To achieve this,\nwe develop a neural data engine that generates high-quality paired data from\nsimulation by modeling a depth camera's noise pattern. Our results show that\nCDMs achieve nearly simulation-level accuracy in depth prediction, effectively\nbridging the sim-to-real gap for manipulation tasks. Notably, our experiments\ndemonstrate, for the first time, that a policy trained on raw simulated depth,\nwithout the need for adding noise or real-world fine-tuning, generalizes\nseamlessly to real-world robots on two challenging long-horizon tasks involving\narticulated, reflective, and slender objects, with little to no performance\ndegradation. We hope our findings will inspire future research in utilizing\nsimulation data and 3D information in general robot policies.",
+  "hf_url": "https://huggingface.co/papers/2509.02530",
+  "arxiv_url": "https://arxiv.org/abs/2509.02530",
+  "published_at": "2025-09-02T17:29:38.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/ByteDance-Seed/manip-as-in-sim-suite",
+  "org": "ByteDance-Seed",
+  "tags": [
+    "Camera Depth Models",
+    "neural data engine",
+    "depth camera",
+    "noise pattern",
+    "depth prediction",
+    "sim-to-real gap",
+    "robotic manipulation",
+    "articulated objects",
+    "reflective objects",
+    "slender objects"
+  ],
+  "authors": [
+    "Minghuan Liu",
+    "Zhengbang Zhu",
+    "Xiaoshen Han",
+    "Peng Hu",
+    "Haotong Lin",
+    "Xinyao Li",
+    "Jingxiao Chen",
+    "Jiafeng Xu",
+    "Yichu Yang",
+    "Yunfeng Lin",
+    "Xinghang Li",
+    "Yong Yu",
+    "Weinan Zhang",
+    "Tao Kong",
+    "Bingyi Kang"
+  ]
+}

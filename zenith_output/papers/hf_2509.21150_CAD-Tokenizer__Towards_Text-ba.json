@@ -1,0 +1,24 @@
+{
+  "id": "2509.21150",
+  "title": "CAD-Tokenizer: Towards Text-based CAD Prototyping via Modality-Specific\n  Tokenization",
+  "abstract": "Computer-Aided Design (CAD) is a foundational component of industrial\nprototyping, where models are defined not by raw coordinates but by\nconstruction sequences such as sketches and extrusions. This sequential\nstructure enables both efficient prototype initialization and subsequent\nediting. Text-guided CAD prototyping, which unifies Text-to-CAD generation and\nCAD editing, has the potential to streamline the entire design pipeline.\nHowever, prior work has not explored this setting, largely because standard\nlarge language model (LLM) tokenizers decompose CAD sequences into\nnatural-language word pieces, failing to capture primitive-level CAD semantics\nand hindering attention modules from modeling geometric structure. We\nconjecture that a multimodal tokenization strategy, aligned with CAD's\nprimitive and structural nature, can provide more effective representations. To\nthis end, we propose CAD-Tokenizer, a framework that represents CAD data with\nmodality-specific tokens using a sequence-based VQ-VAE with primitive-level\npooling and constrained decoding. This design produces compact, primitive-aware\nrepresentations that align with CAD's structural nature. Applied to unified\ntext-guided CAD prototyping, CAD-Tokenizer significantly improves instruction\nfollowing and generation quality, achieving better quantitative and qualitative\nperformance over both general-purpose LLMs and task-specific baselines.",
+  "hf_url": "https://huggingface.co/papers/2509.21150",
+  "arxiv_url": "https://arxiv.org/abs/2509.21150",
+  "published_at": "2025-09-25T13:38:36.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "microsoft",
+  "tags": [
+    "VQ-VAE",
+    "multimodal tokenization",
+    "primitive-level pooling",
+    "constrained decoding",
+    "text-guided CAD prototyping"
+  ],
+  "authors": [
+    "Ruiyu Wang",
+    "Shizhao Sun",
+    "Weijian Ma",
+    "Jiang Bian"
+  ]
+}

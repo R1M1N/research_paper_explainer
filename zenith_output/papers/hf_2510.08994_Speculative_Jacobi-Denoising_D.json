@@ -1,0 +1,36 @@
+{
+  "id": "2510.08994",
+  "title": "Speculative Jacobi-Denoising Decoding for Accelerating Autoregressive\n  Text-to-image Generation",
+  "abstract": "As a new paradigm of visual content generation, autoregressive text-to-image\nmodels suffer from slow inference due to their sequential token-by-token\ndecoding process, often requiring thousands of model forward passes to generate\na single image. To address this inefficiency, we propose Speculative\nJacobi-Denoising Decoding (SJD2), a framework that incorporates the denoising\nprocess into Jacobi iterations to enable parallel token generation in\nautoregressive models. Our method introduces a next-clean-token prediction\nparadigm that enables the pre-trained autoregressive models to accept\nnoise-perturbed token embeddings and predict the next clean tokens through\nlow-cost fine-tuning. This denoising paradigm guides the model towards more\nstable Jacobi trajectories. During inference, our method initializes token\nsequences with Gaussian noise and performs iterative\nnext-clean-token-prediction in the embedding space. We employ a probabilistic\ncriterion to verify and accept multiple tokens in parallel, and refine the\nunaccepted tokens for the next iteration with the denoising trajectory.\nExperiments show that our method can accelerate generation by reducing model\nforward passes while maintaining the visual quality of generated images.",
+  "hf_url": "https://huggingface.co/papers/2510.08994",
+  "arxiv_url": "https://arxiv.org/abs/2510.08994",
+  "published_at": "2025-10-10T04:30:45.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "autoregressive text-to-image models",
+    "Speculative Jacobi-Denoising Decoding",
+    "denoising process",
+    "Jacobi iterations",
+    "next-clean-token prediction",
+    "token embeddings",
+    "low-cost fine-tuning",
+    "Gaussian noise",
+    "next-clean-token-prediction",
+    "probabilistic criterion",
+    "visual quality"
+  ],
+  "authors": [
+    "Yao Teng",
+    "Fuyun Wang",
+    "Xian Liu",
+    "Zhekai Chen",
+    "Han Shi",
+    "Yu Wang",
+    "Zhenguo Li",
+    "Weiyang Liu",
+    "Difan Zou",
+    "Xihui Liu"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2502.10391",
+  "title": "MM-RLHF: The Next Step Forward in Multimodal LLM Alignment",
+  "abstract": "Despite notable advancements in Multimodal Large Language Models (MLLMs),\nmost state-of-the-art models have not undergone thorough alignment with human\npreferences. This gap exists because current alignment research has primarily\nachieved progress in specific areas (e.g., hallucination reduction), while the\nbroader question of whether aligning models with human preferences can\nsystematically enhance MLLM capability remains largely unexplored. To this end,\nwe introduce MM-RLHF, a dataset containing 120k fine-grained,\nhuman-annotated preference comparison pairs. This dataset represents a\nsubstantial advancement over existing resources, offering superior size,\ndiversity, annotation granularity, and quality. Leveraging this dataset, we\npropose several key innovations to improve both the quality of reward models\nand the efficiency of alignment algorithms. Notably, we introduce a\nCritique-Based Reward Model, which generates critiques of model outputs before\nassigning scores, offering enhanced interpretability and more informative\nfeedback compared to traditional scalar reward mechanisms. Additionally, we\npropose Dynamic Reward Scaling, a method that adjusts the loss weight of each\nsample according to the reward signal, thereby optimizing the use of\nhigh-quality comparison pairs. Our approach is rigorously evaluated across\n10 distinct dimensions and 27 benchmarks, with results\ndemonstrating significant and consistent improvements in model performance.\nSpecifically, fine-tuning LLaVA-ov-7B with MM-RLHF and our alignment algorithm\nleads to a 19.5% increase in conversational abilities and a\n60% improvement in safety.\n  We have open-sourced the preference dataset, reward model, training and\nevaluation code, as well as reward modeling and safety benchmarks. For more\ndetails, please visit our project page: https://mm-rlhf.github.io.",
+  "hf_url": "https://huggingface.co/papers/2502.10391",
+  "arxiv_url": "https://arxiv.org/abs/2502.10391",
+  "published_at": "2025-02-14T18:59:51.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/yfzhang114/MM-RLHF",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "MM-RLHF",
+    "preference comparison pairs",
+    "reward models",
+    "Critique-Based Reward Model",
+    "Dynamic Reward Scaling",
+    "conversational abilities",
+    "safety"
+  ],
+  "authors": [
+    "Yi-Fan Zhang",
+    "Tao Yu",
+    "Haochen Tian",
+    "Chaoyou Fu",
+    "Peiyan Li",
+    "Jianshu Zeng",
+    "Wulin Xie",
+    "Yang Shi",
+    "Huanyu Zhang",
+    "Junkang Wu",
+    "Xue Wang",
+    "Yibo Hu",
+    "Bin Wen",
+    "Fan Yang",
+    "Zhang Zhang",
+    "Tingting Gao",
+    "Di Zhang",
+    "Liang Wang",
+    "Rong Jin",
+    "Tieniu Tan"
+  ]
+}

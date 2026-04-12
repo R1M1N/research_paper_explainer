@@ -1,0 +1,27 @@
+{
+  "id": "2510.10868",
+  "title": "FastHMR: Accelerating Human Mesh Recovery via Token and Layer Merging\n  with Diffusion Decoding",
+  "abstract": "Recent transformer-based models for 3D Human Mesh Recovery (HMR) have\nachieved strong performance but often suffer from high computational cost and\ncomplexity due to deep transformer architectures and redundant tokens. In this\npaper, we introduce two HMR-specific merging strategies: Error-Constrained\nLayer Merging (ECLM) and Mask-guided Token Merging (Mask-ToMe). ECLM\nselectively merges transformer layers that have minimal impact on the Mean Per\nJoint Position Error (MPJPE), while Mask-ToMe focuses on merging background\ntokens that contribute little to the final prediction. To further address the\npotential performance drop caused by merging, we propose a diffusion-based\ndecoder that incorporates temporal context and leverages pose priors learned\nfrom large-scale motion capture datasets. Experiments across multiple\nbenchmarks demonstrate that our method achieves up to 2.3x speed-up while\nslightly improving performance over the baseline.",
+  "hf_url": "https://huggingface.co/papers/2510.10868",
+  "arxiv_url": "https://arxiv.org/abs/2510.10868",
+  "published_at": "2025-10-13T00:23:17.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/TaatiTeam/FastHMR",
+  "org": "vector-institute",
+  "tags": [
+    "transformer-based models",
+    "3D Human Mesh Recovery",
+    "Error-Constrained Layer Merging",
+    "Mask-guided Token Merging",
+    "Mean Per Joint Position Error",
+    "diffusion-based decoder",
+    "temporal context",
+    "pose priors",
+    "motion capture datasets"
+  ],
+  "authors": [
+    "Soroush Mehraban",
+    "Andrea Iaboni",
+    "Babak Taati"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2502.13581",
+  "title": "ActionPiece: Contextually Tokenizing Action Sequences for Generative\n  Recommendation",
+  "abstract": "Generative recommendation (GR) is an emerging paradigm where user actions are\ntokenized into discrete token patterns and autoregressively generated as\npredictions. However, existing GR models tokenize each action independently,\nassigning the same fixed tokens to identical actions across all sequences\nwithout considering contextual relationships. This lack of context-awareness\ncan lead to suboptimal performance, as the same action may hold different\nmeanings depending on its surrounding context. To address this issue, we\npropose ActionPiece to explicitly incorporate context when tokenizing action\nsequences. In ActionPiece, each action is represented as a set of item\nfeatures, which serve as the initial tokens. Given the action sequence corpora,\nwe construct the vocabulary by merging feature patterns as new tokens, based on\ntheir co-occurrence frequency both within individual sets and across adjacent\nsets. Considering the unordered nature of feature sets, we further introduce\nset permutation regularization, which produces multiple segmentations of action\nsequences with the same semantics. Experiments on public datasets demonstrate\nthat ActionPiece consistently outperforms existing action tokenization methods,\nimproving NDCG@10 by 6.00% to 12.82%.",
+  "hf_url": "https://huggingface.co/papers/2502.13581",
+  "arxiv_url": "https://arxiv.org/abs/2502.13581",
+  "published_at": "2025-02-19T09:45:29.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/google-deepmind/action_piece",
+  "org": null,
+  "tags": [
+    "autoregressive generation",
+    "tokenization",
+    "GR models",
+    "ActionPiece",
+    "feature patterns",
+    "co-occurrence frequency",
+    "set permutation regularization",
+    "NDCG@$10$"
+  ],
+  "authors": [
+    "Yupeng Hou",
+    "Jianmo Ni",
+    "Zhankui He",
+    "Noveen Sachdeva",
+    "Wang-Cheng Kang",
+    "Ed H. Chi",
+    "Julian McAuley",
+    "Derek Zhiyuan Cheng"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2510.11330",
+  "title": "Diffusion-Link: Diffusion Probabilistic Model for Bridging the\n  Audio-Text Modality Gap",
+  "abstract": "Contrastive audio-language pretraining yields powerful joint representations,\nyet a persistent audio-text modality gap limits the benefits of coupling\nmultimodal encoders with large language models (LLMs). We present\nDiffusion-Link, a diffusion-based modality-bridging module that generatively\nmaps audio embeddings into the text-embedding distribution. The module is\ntrained at the output embedding from the frozen multimodal encoder and\nimplemented as a lightweight network with three residual MLP blocks. To assess\nthe effect of Diffusion-Link on multimodal encoder-LLM coupling, we evaluate on\nAutomatic Audio Captioning (AAC); to our knowledge, this is the first\napplication of diffusion-based modality bridging to AAC. We report two results.\n(1) Modality-gap analysis: on similarity and geometric criteria, Diffusion-Link\nreduces the modality gap the most among prior diffusion-based methods and shows\na collective migration of audio embeddings toward the text distribution. (2)\nDownstream AAC: attaching Diffusion-Link to the same multimodal LLM baseline\nachieves state-of-the-art on AudioCaps in both zero-shot and fully supervised\ncaptioning without external knowledge, with relative gains up to 52.5% and\n7.5%, respectively. These findings show that closing the modality gap is\npivotal for effective coupling between multimodal encoders and LLMs, and\ndiffusion-based modality bridging offers a promising direction beyond\nknowledge-retrieval-centric designs. Code will be released upon acceptance\nhttps://github.com/DevKiHyun/Diffusion-Link",
+  "hf_url": "https://huggingface.co/papers/2510.11330",
+  "arxiv_url": "https://arxiv.org/abs/2510.11330",
+  "published_at": "2025-10-13T12:25:33.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/DevKiHyun/Diffusion-Link",
+  "org": null,
+  "tags": [
+    "contrastive audio-language pretraining",
+    "diffusion-based modality-bridging",
+    "audio embeddings",
+    "text-embedding distribution",
+    "residual MLP blocks",
+    "Automatic Audio Captioning",
+    "modality-gap analysis",
+    "similarity criteria",
+    "geometric criteria",
+    "zero-shot captioning",
+    "fully supervised captioning",
+    "AudioCaps"
+  ],
+  "authors": [
+    "KiHyun Nam",
+    "Jongmin Choi",
+    "Hyeongkeun Lee",
+    "Jungwoo Heo",
+    "Joon Son Chung"
+  ]
+}

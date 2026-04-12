@@ -1,0 +1,32 @@
+{
+  "id": "2506.04755",
+  "title": "Truth in the Few: High-Value Data Selection for Efficient Multi-Modal\n  Reasoning",
+  "abstract": "While multi-modal large language models (MLLMs) have made significant\nprogress in complex reasoning tasks via reinforcement learning, it is commonly\nbelieved that extensive training data is necessary for improving multi-modal\nreasoning ability, inevitably leading to data redundancy and substantial\ncomputational costs. However, can smaller high-value datasets match or\noutperform full corpora for multi-modal reasoning in MLLMs? In this work, we\nchallenge this assumption through a key observation: meaningful multi-modal\nreasoning is triggered by only a sparse subset of training samples, termed\ncognitive samples, whereas the majority contribute marginally. Building on this\ninsight, we propose a novel data selection paradigm termed Reasoning Activation\nPotential (RAP), which identifies cognitive samples by estimating each sample's\npotential to stimulate genuine multi-modal reasoning by two complementary\nestimators: 1) Causal Discrepancy Estimator (CDE) based on the potential\noutcome model principle, eliminates samples that overly rely on language priors\nby comparing outputs between multi-modal and text-only inputs; 2) Attention\nConfidence Estimator (ACE), which exploits token-level self-attention to\ndiscard samples dominated by irrelevant but over-emphasized tokens in\nintermediate reasoning stages. Moreover, we introduce a Difficulty-aware\nReplacement Module (DRM) to substitute trivial instances with cognitively\nchallenging ones, thereby ensuring complexity for robust multi-modal reasoning.\nExperiments on six datasets show that our RAP method consistently achieves\nsuperior performance using only 9.3% of the training data, while reducing\ncomputational costs by over 43%. Our code is available at\nhttps://github.com/Leo-ssl/RAP.",
+  "hf_url": "https://huggingface.co/papers/2506.04755",
+  "arxiv_url": "https://arxiv.org/abs/2506.04755",
+  "published_at": "2025-06-05T08:40:24.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/Leo-ssl/RAP",
+  "org": null,
+  "tags": [
+    "multi-modal large language models (MLLMs)",
+    "reinforcement learning",
+    "cognitive samples",
+    "Reasoning Activation Potential (RAP)",
+    "Causal Discrepancy Estimator (CDE)",
+    "Attention Confidence Estimator (ACE)",
+    "token-level self-attention",
+    "Difficulty-aware Replacement Module (DRM)"
+  ],
+  "authors": [
+    "Shenshen Li",
+    "Kaiyuan Deng",
+    "Lei Wang",
+    "Hao Yang",
+    "Chong Peng",
+    "Peng Yan",
+    "Fumin Shen",
+    "Heng Tao Shen",
+    "Xing Xu"
+  ]
+}

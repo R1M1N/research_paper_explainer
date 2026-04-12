@@ -1,0 +1,27 @@
+{
+  "id": "2508.20766",
+  "title": "Turning the Spell Around: Lightweight Alignment Amplification via\n  Rank-One Safety Injection",
+  "abstract": "Safety alignment in Large Language Models (LLMs) often involves mediating\ninternal representations to refuse harmful requests. Recent research has\ndemonstrated that these safety mechanisms can be bypassed by ablating or\nremoving specific representational directions within the model. In this paper,\nwe propose the opposite approach: Rank-One Safety Injection (ROSI), a white-box\nmethod that amplifies a model's safety alignment by permanently steering its\nactivations toward the refusal-mediating subspace. ROSI operates as a simple,\nfine-tuning-free rank-one weight modification applied to all residual stream\nwrite matrices. The required safety direction can be computed from a small set\nof harmful and harmless instruction pairs. We show that ROSI consistently\nincreases safety refusal rates - as evaluated by Llama Guard 3 - while\npreserving the utility of the model on standard benchmarks such as MMLU,\nHellaSwag, and Arc. Furthermore, we show that ROSI can also re-align\n'uncensored' models by amplifying their own latent safety directions,\ndemonstrating its utility as an effective last-mile safety procedure. Our\nresults suggest that targeted, interpretable weight steering is a cheap and\npotent mechanism to improve LLM safety, complementing more resource-intensive\nfine-tuning paradigms.",
+  "hf_url": "https://huggingface.co/papers/2508.20766",
+  "arxiv_url": "https://arxiv.org/abs/2508.20766",
+  "published_at": "2025-08-28T13:22:33.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Rank-One Safety Injection",
+    "ROSI",
+    "residual stream write matrices",
+    "Llama Guard 3",
+    "MMLU",
+    "HellaSwag",
+    "Arc",
+    "latent safety directions"
+  ],
+  "authors": [
+    "Harethah Abu Shairah",
+    "Hasan Abed Al Kader Hammoud",
+    "George Turkiyyah",
+    "Bernard Ghanem"
+  ]
+}

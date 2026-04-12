@@ -1,0 +1,43 @@
+{
+  "id": "2504.08635",
+  "title": "Latent Diffusion Autoencoders: Toward Efficient and Meaningful\n  Unsupervised Representation Learning in Medical Imaging",
+  "abstract": "This study presents Latent Diffusion Autoencoder (LDAE), a novel\nencoder-decoder diffusion-based framework for efficient and meaningful\nunsupervised learning in medical imaging, focusing on Alzheimer disease (AD)\nusing brain MR from the ADNI database as a case study. Unlike conventional\ndiffusion autoencoders operating in image space, LDAE applies the diffusion\nprocess in a compressed latent representation, improving computational\nefficiency and making 3D medical imaging representation learning tractable. To\nvalidate the proposed approach, we explore two key hypotheses: (i) LDAE\neffectively captures meaningful semantic representations on 3D brain MR\nassociated with AD and ageing, and (ii) LDAE achieves high-quality image\ngeneration and reconstruction while being computationally efficient.\nExperimental results support both hypotheses: (i) linear-probe evaluations\ndemonstrate promising diagnostic performance for AD (ROC-AUC: 90%, ACC: 84%)\nand age prediction (MAE: 4.1 years, RMSE: 5.2 years); (ii) the learned semantic\nrepresentations enable attribute manipulation, yielding anatomically plausible\nmodifications; (iii) semantic interpolation experiments show strong\nreconstruction of missing scans, with SSIM of 0.969 (MSE: 0.0019) for a 6-month\ngap. Even for longer gaps (24 months), the model maintains robust performance\n(SSIM > 0.93, MSE < 0.004), indicating an ability to capture temporal\nprogression trends; (iv) compared to conventional diffusion autoencoders, LDAE\nsignificantly increases inference throughput (20x faster) while also enhancing\nreconstruction quality. These findings position LDAE as a promising framework\nfor scalable medical imaging applications, with the potential to serve as a\nfoundation model for medical image analysis. Code available at\nhttps://github.com/GabrieleLozupone/LDAE",
+  "hf_url": "https://huggingface.co/papers/2504.08635",
+  "arxiv_url": "https://arxiv.org/abs/2504.08635",
+  "published_at": "2025-04-11T15:37:46.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/GabrieleLozupone/LDAE",
+  "org": null,
+  "tags": [
+    "Latent Diffusion Autoencoder",
+    "LDAE",
+    "diffusion-based framework",
+    "unsupervised learning",
+    "medical imaging",
+    "Alzheimer disease",
+    "brain MR",
+    "ADNI database",
+    "diffusion process",
+    "latent representation",
+    "linear-probe evaluations",
+    "ROC-AUC",
+    "ACC",
+    "MAE",
+    "RMSE",
+    "attribute manipulation",
+    "semantic interpolation",
+    "SSIM",
+    "MSE",
+    "inference throughput",
+    "reconstruction quality",
+    "foundation model"
+  ],
+  "authors": [
+    "Gabriele Lozupone",
+    "Alessandro Bria",
+    "Francesco Fontanella",
+    "Frederick J. A. Meijer",
+    "Claudio De Stefano",
+    "Henkjan Huisman"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2510.22264",
+  "title": "PatenTEB: A Comprehensive Benchmark and Model Family for Patent Text\n  Embedding",
+  "abstract": "Patent text embeddings enable prior art search, technology landscaping, and\npatent analysis, yet existing benchmarks inadequately capture patent-specific\nchallenges. We introduce PatenTEB, a comprehensive benchmark comprising 15\ntasks across retrieval, classification, paraphrase, and clustering, with 2.06\nmillion examples. PatenTEB employs domain-stratified splits, domain specific\nhard negative mining, and systematic coverage of asymmetric\nfragment-to-document matching scenarios absent from general embedding\nbenchmarks. We develop the patembed model family through multi-task training,\nspanning 67M to 344M parameters with context lengths up to 4096 tokens.\nExternal validation shows strong generalization: patembed-base achieves\nstate-of-the-art on MTEB BigPatentClustering.v2 (0.494 V-measure vs. 0.445\nprevious best), while patembed-large achieves 0.377 NDCG@100 on DAPFAM.\nSystematic ablations reveal that multi-task training improves external\ngeneralization despite minor benchmark costs, and that domain-pretrained\ninitialization provides consistent advantages across task families. All\nresources will be made available at https://github.com/iliass-y/patenteb.\nKeywords: patent retrieval, sentence embeddings, multi-task learning,\nasymmetric retrieval, benchmark evaluation, contrastive learning.",
+  "hf_url": "https://huggingface.co/papers/2510.22264",
+  "arxiv_url": "https://arxiv.org/abs/2510.22264",
+  "published_at": "2025-10-25T12:01:46.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/iliass-y/patenteb",
+  "org": null,
+  "tags": [
+    "domain-stratified splits",
+    "domain specific hard negative mining",
+    "asymmetric fragment-to-document matching",
+    "multi-task training",
+    "span",
+    "context lengths",
+    "V-measure",
+    "NDCG@100",
+    "domain-pretrained initialization"
+  ],
+  "authors": [
+    "Iliass Ayaou",
+    "Denis Cavallucci"
+  ]
+}

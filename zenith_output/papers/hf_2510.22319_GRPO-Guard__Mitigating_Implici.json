@@ -1,0 +1,43 @@
+{
+  "id": "2510.22319",
+  "title": "GRPO-Guard: Mitigating Implicit Over-Optimization in Flow Matching via\n  Regulated Clipping",
+  "abstract": "Recently, GRPO-based reinforcement learning has shown remarkable progress in\noptimizing flow-matching models, effectively improving their alignment with\ntask-specific rewards. Within these frameworks, the policy update relies on\nimportance-ratio clipping to constrain overconfident positive and negative\ngradients. However, in practice, we observe a systematic shift in the\nimportance-ratio distribution-its mean falls below 1 and its variance differs\nsubstantially across timesteps. This left-shifted and inconsistent distribution\nprevents positive-advantage samples from entering the clipped region, causing\nthe mechanism to fail in constraining overconfident positive updates. As a\nresult, the policy model inevitably enters an implicit over-optimization\nstage-while the proxy reward continues to increase, essential metrics such as\nimage quality and text-prompt alignment deteriorate sharply, ultimately making\nthe learned policy impractical for real-world use. To address this issue, we\nintroduce GRPO-Guard, a simple yet effective enhancement to existing GRPO\nframeworks. Our method incorporates ratio normalization, which restores a\nbalanced and step-consistent importance ratio, ensuring that PPO clipping\nproperly constrains harmful updates across denoising timesteps. In addition, a\ngradient reweighting strategy equalizes policy gradients over noise conditions,\npreventing excessive updates from particular timestep regions. Together, these\ndesigns act as a regulated clipping mechanism, stabilizing optimization and\nsubstantially mitigating implicit over-optimization without relying on heavy KL\nregularization. Extensive experiments on multiple diffusion backbones (e.g.,\nSD3.5M, Flux.1-dev) and diverse proxy tasks demonstrate that GRPO-Guard\nsignificantly reduces over-optimization while maintaining or even improving\ngeneration quality.",
+  "hf_url": "https://huggingface.co/papers/2510.22319",
+  "arxiv_url": "https://arxiv.org/abs/2510.22319",
+  "published_at": "2025-10-25T14:51:17.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "GRPO",
+    "reinforcement learning",
+    "flow-matching models",
+    "importance-ratio clipping",
+    "policy update",
+    "left-shifted distribution",
+    "positive-advantage samples",
+    "implicit over-optimization",
+    "ratio normalization",
+    "gradient reweighting",
+    "diffusion backbones",
+    "SD3.5M",
+    "Flux.1-dev",
+    "proxy tasks",
+    "generation quality"
+  ],
+  "authors": [
+    "Jing Wang",
+    "Jiajun Liang",
+    "Jie Liu",
+    "Henglin Liu",
+    "Gongye Liu",
+    "Jun Zheng",
+    "Wanyuan Pang",
+    "Ao Ma",
+    "Zhenyu Xie",
+    "Xintao Wang",
+    "Meng Wang",
+    "Pengfei Wan",
+    "Xiaodan Liang"
+  ]
+}

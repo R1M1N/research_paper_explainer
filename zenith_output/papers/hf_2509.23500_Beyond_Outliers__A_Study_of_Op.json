@@ -1,0 +1,30 @@
+{
+  "id": "2509.23500",
+  "title": "Beyond Outliers: A Study of Optimizers Under Quantization",
+  "abstract": "As new optimizers gain traction and model quantization becomes standard for\nefficient deployment, a key question arises: how does the choice of optimizer\naffect model performance in the presence of quantization? Despite progress in\nboth areas, systematic evidence on optimizer-quantization interactions remains\nlimited. To fill this gap, we study the impact of optimizer choice on model\nrobustness under quantization, considering both post-training quantization\n(PTQ), and quantization-aware training (QAT). We first train full-precision\nmodels, ranging from 50M to 1.5B parameters, with six optimizers, to explore\nthe hyperparameter landscape, and establish well-tuned baselines. We then apply\nPTQ to evaluate how model performance degrades when trained with different\noptimizers. We find that outlier-related metrics, such as the max-to-mean ratio\n(MMR) and Kurtosis, fail to predict the PTQ performance across different\noptimizers. We show analytically that this is due to the MMR capturing only\nisolated layer errors, while ignoring how quantization errors accumulate and\npropagate through the network. To study the QAT degradation, we train quantized\nmodels from scratch and compare them to our original-precision baselines. We\nfind that optimizers performing well in the original pretraining setup may not\nremain optimal under QAT, and that models trained with Shampoo show the lowest\naccuracy degradation. Finally, we derive scaling laws for quantization-aware\ntraining under different optimizers, showing that Shampoo achieves the highest\nparameter efficiency of all tested optimizers.",
+  "hf_url": "https://huggingface.co/papers/2509.23500",
+  "arxiv_url": "https://arxiv.org/abs/2509.23500",
+  "published_at": "2025-09-27T21:15:22.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": "SPCL",
+  "tags": [
+    "optimizers",
+    "model quantization",
+    "post-training quantization",
+    "quantization-aware training",
+    "hyperparameter landscape",
+    "max-to-mean ratio",
+    "Kurtosis",
+    "Shampoo",
+    "scaling laws",
+    "parameter efficiency"
+  ],
+  "authors": [
+    "Georgios Vlassis",
+    "Saleh Ashkboos",
+    "Alexandra Volkova",
+    "Torsten Hoefler",
+    "Dan Alistarh"
+  ]
+}

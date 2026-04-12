@@ -1,0 +1,39 @@
+{
+  "id": "2506.18879",
+  "title": "CommVQ: Commutative Vector Quantization for KV Cache Compression",
+  "abstract": "Large Language Models (LLMs) are increasingly used in applications requiring\nlong context lengths, but the key-value (KV) cache often becomes a memory\nbottleneck on GPUs as context grows. To address this, we propose Commutative\nVector Quantization (CommVQ) to significantly reduce memory usage for\nlong-context LLM inference. We first introduce additive quantization with a\nlightweight encoder and codebook to compress the KV cache, which can be decoded\nvia simple matrix multiplication. To further reduce computational costs during\ndecoding, we design the codebook to be commutative with Rotary Position\nEmbedding (RoPE) and train it using an Expectation-Maximization (EM) algorithm.\nThis enables efficient integration of decoding into the self-attention\nmechanism. Our approach achieves high accuracy with additive quantization and\nlow overhead via the RoPE-commutative codebook. Experiments on long-context\nbenchmarks and GSM8K show that our method reduces FP16 KV cache size by 87.5%\nwith 2-bit quantization, while outperforming state-of-the-art KV cache\nquantization methods. Notably, it enables 1-bit KV cache quantization with\nminimal accuracy loss, allowing a LLaMA-3.1 8B model to run with a 128K context\nlength on a single RTX 4090 GPU. The source code is available at:\nhttps://github.com/UMass-Embodied-AGI/CommVQ.",
+  "hf_url": "https://huggingface.co/papers/2506.18879",
+  "arxiv_url": "https://arxiv.org/abs/2506.18879",
+  "published_at": "2025-06-23T17:50:11.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/umass-embodied-agi/commvq",
+  "org": null,
+  "tags": [
+    "Commutative Vector Quantization",
+    "CommVQ",
+    "additive quantization",
+    "codebook",
+    "Rotary Position Embedding",
+    "RoPE",
+    "Expectation-Maximization",
+    "self-attention",
+    "FP16",
+    "KV cache quantization",
+    "GSM8K",
+    "LLaMA-3.1 8B model",
+    "RTX 4090 GPU"
+  ],
+  "authors": [
+    "Junyan Li",
+    "Yang Zhang",
+    "Muhammad Yusuf Hassan",
+    "Talha Chafekar",
+    "Tianle Cai",
+    "Zhile Ren",
+    "Pengsheng Guo",
+    "Foroozan Karimzadeh",
+    "Colorado Reed",
+    "Chong Wang",
+    "Chuang Gan"
+  ]
+}

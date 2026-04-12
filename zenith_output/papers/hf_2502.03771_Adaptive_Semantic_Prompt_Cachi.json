@@ -1,0 +1,36 @@
+{
+  "id": "2502.03771",
+  "title": "Adaptive Semantic Prompt Caching with VectorQ",
+  "abstract": "Semantic prompt caches reduce the latency and cost of large language model\n(LLM) inference by reusing cached LLM-generated responses for semantically\nsimilar prompts. Vector similarity metrics assign a numerical score to quantify\nthe similarity between an embedded prompt and its nearest neighbor in the\ncache. Existing systems rely on a static threshold to classify whether the\nsimilarity score is sufficiently high to result in a cache hit. We show that\nthis one-size-fits-all threshold is insufficient across different prompts. We\npropose VectorQ, a framework to learn embedding-specific threshold regions that\nadapt to the complexity and uncertainty of an embedding. Through evaluations on\na combination of four diverse datasets, we show that VectorQ consistently\noutperforms state-of-the-art systems across all static thresholds, achieving up\nto 12x increases in cache hit rate and error rate reductions up to 92%.",
+  "hf_url": "https://huggingface.co/papers/2502.03771",
+  "arxiv_url": "https://arxiv.org/abs/2502.03771",
+  "published_at": "2025-02-06T04:16:20.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "semantic prompt caches",
+    "latency",
+    "cost",
+    "large language models",
+    "LLM inference",
+    "vector similarity metrics",
+    "cache hit",
+    "embedding-specific threshold regions",
+    "complexity",
+    "uncertainty",
+    "embedding",
+    "cache hit rate",
+    "error rate"
+  ],
+  "authors": [
+    "Luis Gaspar Schroeder",
+    "Shu Liu",
+    "Alejandro Cuadron",
+    "Mark Zhao",
+    "Stephan Krusche",
+    "Alfons Kemper",
+    "Matei Zaharia",
+    "Joseph E. Gonzalez"
+  ]
+}

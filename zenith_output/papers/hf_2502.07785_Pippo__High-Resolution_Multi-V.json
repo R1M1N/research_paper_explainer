@@ -1,0 +1,40 @@
+{
+  "id": "2502.07785",
+  "title": "Pippo: High-Resolution Multi-View Humans from a Single Image",
+  "abstract": "We present Pippo, a generative model capable of producing 1K resolution dense\nturnaround videos of a person from a single casually clicked photo. Pippo is a\nmulti-view diffusion transformer and does not require any additional inputs -\ne.g., a fitted parametric model or camera parameters of the input image. We\npre-train Pippo on 3B human images without captions, and conduct multi-view\nmid-training and post-training on studio captured humans. During mid-training,\nto quickly absorb the studio dataset, we denoise several (up to 48) views at\nlow-resolution, and encode target cameras coarsely using a shallow MLP. During\npost-training, we denoise fewer views at high-resolution and use pixel-aligned\ncontrols (e.g., Spatial anchor and Plucker rays) to enable 3D consistent\ngenerations. At inference, we propose an attention biasing technique that\nallows Pippo to simultaneously generate greater than 5 times as many views as\nseen during training. Finally, we also introduce an improved metric to evaluate\n3D consistency of multi-view generations, and show that Pippo outperforms\nexisting works on multi-view human generation from a single image.",
+  "hf_url": "https://huggingface.co/papers/2502.07785",
+  "arxiv_url": "https://arxiv.org/abs/2502.07785",
+  "published_at": "2025-02-11T18:59:59.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/facebookresearch/pippo",
+  "org": null,
+  "tags": [
+    "generative model",
+    "diffusion transformer",
+    "denoising",
+    "multi-view",
+    "camera parameters",
+    "pre-training",
+    "studio captured",
+    "shallow MLP",
+    "low-resolution",
+    "high-resolution",
+    "pixel-aligned controls",
+    "Spatial anchor",
+    "Plucker rays",
+    "3D consistent generations",
+    "attention biasing",
+    "3D consistency metric"
+  ],
+  "authors": [
+    "Yash Kant",
+    "Ethan Weber",
+    "Jin Kyu Kim",
+    "Rawal Khirodkar",
+    "Su Zhaoen",
+    "Julieta Martinez",
+    "Igor Gilitschenski",
+    "Shunsuke Saito",
+    "Timur Bagautdinov"
+  ]
+}

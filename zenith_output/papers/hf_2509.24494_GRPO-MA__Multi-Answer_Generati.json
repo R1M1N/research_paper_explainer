@@ -1,0 +1,32 @@
+{
+  "id": "2509.24494",
+  "title": "GRPO-MA: Multi-Answer Generation in GRPO for Stable and Efficient\n  Chain-of-Thought Training",
+  "abstract": "Recent progress, such as DeepSeek-R1, has shown that the GRPO algorithm, a\nReinforcement Learning (RL) approach, can effectively train Chain-of-Thought\n(CoT) reasoning in Large Language Models (LLMs) and Vision-Language Models\n(VLMs). In this paper, we analyze three challenges of GRPO: gradient coupling\nbetween thoughts and answers, sparse reward signals caused by limited parallel\nsampling, and unstable advantage estimation. To mitigate these challenges, we\npropose GRPO-MA, a simple yet theoretically grounded method that leverages\nmulti-answer generation from each thought process, enabling more robust and\nefficient optimization. Theoretically, we show that the variance of thought\nadvantage decreases as the number of answers per thought increases.\nEmpirically, our gradient analysis confirms this effect, showing that GRPO-MA\nreduces gradient spikes compared to GRPO. Experiments on math, code, and\ndiverse multimodal tasks demonstrate that GRPO-MA substantially improves\nperformance and training efficiency. Our ablation studies further reveal that\nincreasing the number of answers per thought consistently enhances model\nperformance.",
+  "hf_url": "https://huggingface.co/papers/2509.24494",
+  "arxiv_url": "https://arxiv.org/abs/2509.24494",
+  "published_at": "2025-09-29T09:07:45.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "GRPO",
+    "Reinforcement Learning",
+    "Chain-of-Thought",
+    "Large Language Models",
+    "Vision-Language Models",
+    "gradient coupling",
+    "sparse reward signals",
+    "unstable advantage estimation",
+    "GRPO-MA",
+    "multi-answer generation",
+    "thought advantage",
+    "gradient spikes"
+  ],
+  "authors": [
+    "Hongcheng Wang",
+    "Yinuo Huang",
+    "Sukai Wang",
+    "Guanghui Ren",
+    "Hao Dong"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2507.07104",
+  "title": "Vision-Language-Vision Auto-Encoder: Scalable Knowledge Distillation\n  from Diffusion Models",
+  "abstract": "Building state-of-the-art Vision-Language Models (VLMs) with strong\ncaptioning capabilities typically necessitates training on billions of\nhigh-quality image-text pairs, requiring millions of GPU hours. This paper\nintroduces the Vision-Language-Vision (VLV) auto-encoder framework, which\nstrategically leverages key pretrained components: a vision encoder, the\ndecoder of a Text-to-Image (T2I) diffusion model, and subsequently, a Large\nLanguage Model (LLM). Specifically, we establish an information bottleneck by\nregularizing the language representation space, achieved through freezing the\npretrained T2I diffusion decoder. Our VLV pipeline effectively distills\nknowledge from the text-conditioned diffusion model using continuous\nembeddings, demonstrating comprehensive semantic understanding via high-quality\nreconstructions. Furthermore, by fine-tuning a pretrained LLM to decode the\nintermediate language representations into detailed descriptions, we construct\na state-of-the-art (SoTA) captioner comparable to leading models like GPT-4o\nand Gemini 2.0 Flash. Our method demonstrates exceptional cost-efficiency and\nsignificantly reduces data requirements; by primarily utilizing single-modal\nimages for training and maximizing the utility of existing pretrained models\n(image encoder, T2I diffusion model, and LLM), it circumvents the need for\nmassive paired image-text datasets, keeping the total training expenditure\nunder $1,000 USD.",
+  "hf_url": "https://huggingface.co/papers/2507.07104",
+  "arxiv_url": "https://arxiv.org/abs/2507.07104",
+  "published_at": "2025-07-09T17:59:04.000Z",
+  "upvotes": 46,
+  "github_url": "https://github.com/Tiezheng11/Vision-Language-Vision",
+  "org": null,
+  "tags": [
+    "Vision-Language Models",
+    "VLV auto-encoder",
+    "vision encoder",
+    "Text-to-Image diffusion model",
+    "Large Language Model",
+    "information bottleneck",
+    "language representation space",
+    "continuous embeddings",
+    "semantic understanding",
+    "high-quality reconstructions",
+    "fine-tuning",
+    "captioner",
+    "GPT-4o",
+    "Gemini 2.0 Flash"
+  ],
+  "authors": [
+    "Tiezheng Zhang",
+    "Yitong Li",
+    "Yu-cheng Chou",
+    "Jieneng Chen",
+    "Alan Yuille",
+    "Chen Wei",
+    "Junfei Xiao"
+  ]
+}

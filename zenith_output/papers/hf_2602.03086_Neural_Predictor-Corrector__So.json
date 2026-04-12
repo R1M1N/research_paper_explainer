@@ -1,0 +1,32 @@
+{
+  "id": "2602.03086",
+  "title": "Neural Predictor-Corrector: Solving Homotopy Problems with Reinforcement Learning",
+  "abstract": "The Homotopy paradigm, a general principle for solving challenging problems, appears across diverse domains such as robust optimization, global optimization, polynomial root-finding, and sampling. Practical solvers for these problems typically follow a predictor-corrector (PC) structure, but rely on hand-crafted heuristics for step sizes and iteration termination, which are often suboptimal and task-specific. To address this, we unify these problems under a single framework, which enables the design of a general neural solver. Building on this unified view, we propose Neural Predictor-Corrector (NPC), which replaces hand-crafted heuristics with automatically learned policies. NPC formulates policy selection as a sequential decision-making problem and leverages reinforcement learning to automatically discover efficient strategies. To further enhance generalization, we introduce an amortized training mechanism, enabling one-time offline training for a class of problems and efficient online inference on new instances. Experiments on four representative homotopy problems demonstrate that our method generalizes effectively to unseen instances. It consistently outperforms classical and specialized baselines in efficiency while demonstrating superior stability across tasks, highlighting the value of unifying homotopy methods into a single neural framework.",
+  "hf_url": "https://huggingface.co/papers/2602.03086",
+  "arxiv_url": "https://arxiv.org/abs/2602.03086",
+  "published_at": "2026-02-03T04:19:48.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "predictor-corrector",
+    "reinforcement learning",
+    "sequential decision-making",
+    "amortized training",
+    "neural solver",
+    "homotopy paradigm",
+    "optimization",
+    "sampling"
+  ],
+  "authors": [
+    "Jiayao Mai",
+    "Bangyan Liao",
+    "Zhenjun Zhao",
+    "Yingping Zeng",
+    "Haoang Li",
+    "Javier Civera",
+    "Tailin Wu",
+    "Yi Zhou",
+    "Peidong Liu"
+  ]
+}

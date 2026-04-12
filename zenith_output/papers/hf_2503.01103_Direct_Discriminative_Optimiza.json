@@ -1,0 +1,37 @@
+{
+  "id": "2503.01103",
+  "title": "Direct Discriminative Optimization: Your Likelihood-Based Visual\n  Generative Model is Secretly a GAN Discriminator",
+  "abstract": "While likelihood-based generative models, particularly diffusion and\nautoregressive models, have achieved remarkable fidelity in visual generation,\nthe maximum likelihood estimation (MLE) objective inherently suffers from a\nmode-covering tendency that limits the generation quality under limited model\ncapacity. In this work, we propose Direct Discriminative Optimization (DDO) as\na unified framework that bridges likelihood-based generative training and the\nGAN objective to bypass this fundamental constraint. Our key insight is to\nparameterize a discriminator implicitly using the likelihood ratio between a\nlearnable target model and a fixed reference model, drawing parallels with the\nphilosophy of Direct Preference Optimization (DPO). Unlike GANs, this\nparameterization eliminates the need for joint training of generator and\ndiscriminator networks, allowing for direct, efficient, and effective\nfinetuning of a well-trained model to its full potential beyond the limits of\nMLE. DDO can be performed iteratively in a self-play manner for progressive\nmodel refinement, with each round requiring less than 1% of pretraining epochs.\nOur experiments demonstrate the effectiveness of DDO by significantly advancing\nthe previous SOTA diffusion model EDM, reducing FID scores from 1.79/1.58 to\nnew records of 1.30/0.97 on CIFAR-10/ImageNet-64 datasets, and by consistently\nimproving both guidance-free and CFG-enhanced FIDs of visual autoregressive\nmodels on ImageNet 256times256.",
+  "hf_url": "https://huggingface.co/papers/2503.01103",
+  "arxiv_url": "https://arxiv.org/abs/2503.01103",
+  "published_at": "2025-03-03T02:06:22.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "likelihood-based generative models",
+    "diffusion models",
+    "autoregressive models",
+    "maximum likelihood estimation (MLE)",
+    "Direct Discriminative Optimization (DDO)",
+    "discriminator",
+    "likelihood ratio",
+    "Direct Preference Optimization (DPO)",
+    "generator",
+    "SOTA diffusion model EDM",
+    "FID scores",
+    "guidance-free",
+    "CFG-enhanced",
+    "ImageNet-64",
+    "ImageNet 256$\\times$256"
+  ],
+  "authors": [
+    "Kaiwen Zheng",
+    "Yongxin Chen",
+    "Huayu Chen",
+    "Guande He",
+    "Ming-Yu Liu",
+    "Jun Zhu",
+    "Qinsheng Zhang"
+  ]
+}

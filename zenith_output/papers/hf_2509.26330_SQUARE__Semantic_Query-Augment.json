@@ -1,0 +1,30 @@
+{
+  "id": "2509.26330",
+  "title": "SQUARE: Semantic Query-Augmented Fusion and Efficient Batch Reranking\n  for Training-free Zero-Shot Composed Image Retrieval",
+  "abstract": "Composed Image Retrieval (CIR) aims to retrieve target images that preserve\nthe visual content of a reference image while incorporating user-specified\ntextual modifications. Training-free zero-shot CIR (ZS-CIR) approaches, which\nrequire no task-specific training or labeled data, are highly desirable, yet\naccurately capturing user intent remains challenging. In this paper, we present\nSQUARE, a novel two-stage training-free framework that leverages Multimodal\nLarge Language Models (MLLMs) to enhance ZS-CIR. In the Semantic\nQuery-Augmented Fusion (SQAF) stage, we enrich the query embedding derived from\na vision-language model (VLM) such as CLIP with MLLM-generated captions of the\ntarget image. These captions provide high-level semantic guidance, enabling the\nquery to better capture the user's intent and improve global retrieval quality.\nIn the Efficient Batch Reranking (EBR) stage, top-ranked candidates are\npresented as an image grid with visual marks to the MLLM, which performs joint\nvisual-semantic reasoning across all candidates. Our reranking strategy\noperates in a single pass and yields more accurate rankings. Experiments show\nthat SQUARE, with its simplicity and effectiveness, delivers strong performance\non four standard CIR benchmarks. Notably, it maintains high performance even\nwith lightweight pre-trained, demonstrating its potential applicability.",
+  "hf_url": "https://huggingface.co/papers/2509.26330",
+  "arxiv_url": "https://arxiv.org/abs/2509.26330",
+  "published_at": "2025-09-30T14:41:24.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/whats2000/SQUARE",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "MLLMs",
+    "vision-language model",
+    "VLM",
+    "CLIP",
+    "Semantic Query-Augmented Fusion",
+    "SQAF",
+    "Efficient Batch Reranking",
+    "EBR",
+    "joint visual-semantic reasoning",
+    "Composed Image Retrieval",
+    "CIR"
+  ],
+  "authors": [
+    "Ren-Di Wu",
+    "Yu-Yen Lin",
+    "Huei-Fang Yang"
+  ]
+}

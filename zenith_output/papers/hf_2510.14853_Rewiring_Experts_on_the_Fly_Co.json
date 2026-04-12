@@ -1,0 +1,33 @@
+{
+  "id": "2510.14853",
+  "title": "Rewiring Experts on the Fly:Continuous Rerouting for Better Online\n  Adaptation in Mixture-of-Expert models",
+  "abstract": "Mixture-of-Experts (MoE) models achieve efficient scaling through sparse\nexpert activation, but often suffer from suboptimal routing decisions due to\ndistribution shifts in deployment. While existing test-time adaptation methods\ncould potentially address these issues, they primarily focus on dense models\nand require access to external data, limiting their practical applicability to\nMoE architectures. However, we find that, instead of relying on reference data,\nwe can optimize MoE expert selection on-the-fly based only on input context. As\nsuch, we propose a data-free, online test-time framework that\ncontinuously adapts MoE routing decisions during text generation without\nexternal supervision or data. Our method cycles between two phases: During the\nprefill stage, and later in regular intervals, we optimize the routing\ndecisions of the model using self-supervision based on the already generated\nsequence. Then, we generate text as normal, maintaining the modified router\nuntil the next adaption. We implement this through lightweight additive vectors\nthat only update router logits in selected layers, maintaining computational\nefficiency while preventing over-adaptation. The experimental results show\nconsistent performance gains on challenging reasoning tasks while maintaining\nrobustness to context shifts. For example, our method achieves a 5.5\\%\nimprovement on HumanEval with OLMoE. Furthermore, owing to its plug-and-play\nproperty, our method naturally complements existing test-time scaling\ntechniques, e.g., achieving 6\\% average gains when incorporated with\nself-consistency on DeepSeek-V2-Lite.",
+  "hf_url": "https://huggingface.co/papers/2510.14853",
+  "arxiv_url": "https://arxiv.org/abs/2510.14853",
+  "published_at": "2025-10-16T16:24:36.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/Guinan-Su/rewiring-moe",
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts",
+    "MoE",
+    "sparse expert activation",
+    "test-time adaptation",
+    "self-supervision",
+    "router logits",
+    "prefill stage",
+    "context shifts",
+    "HumanEval",
+    "OLMoE",
+    "self-consistency",
+    "DeepSeek-V2-Lite"
+  ],
+  "authors": [
+    "Guinan Su",
+    "Yanwu Yang",
+    "Li Shen",
+    "Lu Yin",
+    "Shiwei Liu",
+    "Jonas Geiping"
+  ]
+}

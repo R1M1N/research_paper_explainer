@@ -1,0 +1,34 @@
+{
+  "id": "2512.12880",
+  "title": "Improving Recursive Transformers with Mixture of LoRAs",
+  "abstract": "Parameter sharing in recursive transformers reduces model size but collapses layer-wise expressivity. We propose Mixture of LoRAs (MoL), a lightweight conditional-computation mechanism that inserts Low-Rank Adaptation (LoRA) experts inside a shared feed-forward network (FFN). MoL enables token-conditional weight-space modulation of the shared FFN without untying backbone parameters, unlike prior approaches that add fixed or externally attached adapters. We pretrain a modernised recursive architecture, ModernALBERT, integrating rotary embeddings, GeGLU, FlashAttention, and a distillation-based initialisation. Across GLUE, SQuAD-v2, and BEIR, ModernALBERT (50M--120M) achieves state-of-the-art performance among compact models and surpasses larger fully parameterised baselines. We also propose an expert-merging procedure that compresses MoL into a single adapter at inference while preserving accuracy, enabling efficient deployment. Our results show that conditional weight-space modulation effectively restores the expressivity lost under aggressive parameter sharing in recursive transformers.",
+  "hf_url": "https://huggingface.co/papers/2512.12880",
+  "arxiv_url": "https://arxiv.org/abs/2512.12880",
+  "published_at": "2025-12-14T23:39:30.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "nlpie",
+  "tags": [
+    "parameter sharing",
+    "recursive transformers",
+    "Mixture of LoRAs",
+    "LoRA",
+    "feed-forward network",
+    "token-conditional weight-space modulation",
+    "backbone parameters",
+    "ModernALBERT",
+    "rotary embeddings",
+    "GeGLU",
+    "FlashAttention",
+    "distillation-based initialisation",
+    "GLUE",
+    "SQuAD-v2",
+    "BEIR",
+    "expert-merging procedure"
+  ],
+  "authors": [
+    "Mohammadmahdi Nouriborji",
+    "Morteza Rohanian",
+    "Omid Rohanian"
+  ]
+}

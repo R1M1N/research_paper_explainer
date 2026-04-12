@@ -1,0 +1,38 @@
+{
+  "id": "2512.13077",
+  "title": "LikeBench: Evaluating Subjective Likability in LLMs for Personalization",
+  "abstract": "A personalized LLM should remember user facts, apply them correctly, and adapt over time to provide responses that the user prefers. Existing LLM personalization benchmarks are largely centered on two axes: accurately recalling user information and accurately applying remembered information in downstream tasks. We argue that a third axis, likability, is both subjective and central to user experience, yet under-measured by current benchmarks. To measure likability holistically, we introduce LikeBench, a multi-session, dynamic evaluation framework that measures likability across multiple dimensions by how much an LLM can adapt over time to a user's preferences to provide more likable responses. In LikeBench, the LLMs engage in conversation with a simulated user and learn preferences only from the ongoing dialogue. As the interaction unfolds, models try to adapt to responses, and after each turn, they are evaluated for likability across seven dimensions by the same simulated user. To the best of our knowledge, we are the first to decompose likability into multiple diagnostic metrics: emotional adaptation, formality matching, knowledge adaptation, reference understanding, conversation length fit, humor fit, and callback, which makes it easier to pinpoint where a model falls short. To make the simulated user more realistic and discriminative, LikeBench uses fine-grained, psychologically grounded descriptive personas rather than the coarse high/low trait rating based personas used in prior work. Our benchmark shows that strong memory performance does not guarantee high likability: DeepSeek R1, with lower memory accuracy (86%, 17 facts/profile), outperformed Qwen3 by 28% on likability score despite Qwen3's higher memory accuracy (93%, 43 facts/profile). Even SOTA models like GPT-5 adapt well in short exchanges but show only limited robustness in longer, noisier interactions.",
+  "hf_url": "https://huggingface.co/papers/2512.13077",
+  "arxiv_url": "https://arxiv.org/abs/2512.13077",
+  "published_at": "2025-12-15T08:18:42.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "amazon",
+  "tags": [
+    "LLM",
+    "LikeBench",
+    "multi-session",
+    "dynamic evaluation",
+    "emotional adaptation",
+    "formality matching",
+    "knowledge adaptation",
+    "reference understanding",
+    "conversation length fit",
+    "humor fit",
+    "callback",
+    "simulated user",
+    "fine-grained",
+    "psychologically grounded personas",
+    "DeepSeek R1",
+    "Qwen3",
+    "GPT-5"
+  ],
+  "authors": [
+    "Md Awsafur Rahman",
+    "Adam Gabrys",
+    "Doug Kang",
+    "Jingjing Sun",
+    "Tian Tan",
+    "Ashwin Chandramouli"
+  ]
+}

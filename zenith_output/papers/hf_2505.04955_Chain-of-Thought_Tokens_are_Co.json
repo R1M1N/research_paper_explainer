@@ -1,0 +1,27 @@
+{
+  "id": "2505.04955",
+  "title": "Chain-of-Thought Tokens are Computer Program Variables",
+  "abstract": "Chain-of-thoughts (CoT) requires large language models (LLMs) to generate\nintermediate steps before reaching the final answer, and has been proven\neffective to help LLMs solve complex reasoning tasks. However, the inner\nmechanism of CoT still remains largely unclear. In this paper, we empirically\nstudy the role of CoT tokens in LLMs on two compositional tasks: multi-digit\nmultiplication and dynamic programming. While CoT is essential for solving\nthese problems, we find that preserving only tokens that store intermediate\nresults would achieve comparable performance. Furthermore, we observe that\nstoring intermediate results in an alternative latent form will not affect\nmodel performance. We also randomly intervene some values in CoT, and notice\nthat subsequent CoT tokens and the final answer would change correspondingly.\nThese findings suggest that CoT tokens may function like variables in computer\nprograms but with potential drawbacks like unintended shortcuts and\ncomputational complexity limits between tokens. The code and data are available\nat https://github.com/solitaryzero/CoTs_are_Variables.",
+  "hf_url": "https://huggingface.co/papers/2505.04955",
+  "arxiv_url": "https://arxiv.org/abs/2505.04955",
+  "published_at": "2025-05-08T05:32:36.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/solitaryzero/CoTs_are_Variables",
+  "org": null,
+  "tags": [
+    "chain-of-thought",
+    "LLMs",
+    "compositional tasks",
+    "multi-digit multiplication",
+    "dynamic programming",
+    "intermediate result tokens",
+    "latent form",
+    "unintended shortcuts",
+    "computational complexity"
+  ],
+  "authors": [
+    "Fangwei Zhu",
+    "Peiyi Wang",
+    "Zhifang Sui"
+  ]
+}

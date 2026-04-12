@@ -1,0 +1,29 @@
+{
+  "id": "2509.19284",
+  "title": "What Characterizes Effective Reasoning? Revisiting Length, Review, and\n  Structure of CoT",
+  "abstract": "Large reasoning models (LRMs) spend substantial test-time compute on long\nchain-of-thought (CoT) traces, but what *characterizes* an effective CoT\nremains unclear. While prior work reports gains from lengthening CoTs and\nincreasing review (revisiting earlier steps) via appended *wait* tokens, recent\nstudies suggest that shorter thinking can outperform longer traces. We\ntherefore conduct a systematic evaluation across ten LRMs on math and\nscientific reasoning. Contrary to the \"longer-is-better\" narrative, we find\nthat both naive CoT lengthening and increased review are associated with\n*lower* accuracy.\n  As CoT unfolds step by step, token-level metrics can conflate verbosity with\nprocess quality. We introduce a graph view of CoT to extract structure and\nidentify a single statistic-the *Failed-Step Fraction (FSF)*, the fraction of\nsteps in abandoned branches-that consistently outpredicts length and review\nratio for correctness across models. To probe causality, we design two\ninterventions. First, we rank candidate CoTs by each metric at test time, where\nFSF yields the largest pass@1 gains; second, we edit CoTs to remove failed\nbranches, which significantly improves accuracy, indicating that failed\nbranches bias subsequent reasoning. Taken together, these results characterize\neffective CoTs as those that *fail less* and support *structure-aware*\ntest-time scaling over indiscriminately generating long CoT.",
+  "hf_url": "https://huggingface.co/papers/2509.19284",
+  "arxiv_url": "https://arxiv.org/abs/2509.19284",
+  "published_at": "2025-09-23T17:50:54.000Z",
+  "upvotes": 23,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "chain-of-thought",
+    "CoT",
+    "large reasoning models",
+    "LRMs",
+    "wait tokens",
+    "Failed-Step Fraction",
+    "FSF",
+    "structure-aware",
+    "test-time scaling"
+  ],
+  "authors": [
+    "Yunzhen Feng",
+    "Julia Kempe",
+    "Cheng Zhang",
+    "Parag Jain",
+    "Anthony Hartshorn"
+  ]
+}

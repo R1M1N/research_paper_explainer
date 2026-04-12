@@ -1,0 +1,28 @@
+{
+  "id": "2506.07795",
+  "title": "LLM Unlearning Should Be Form-Independent",
+  "abstract": "Large Language Model (LLM) unlearning aims to erase or suppress undesirable\nknowledge within the model, offering promise for controlling harmful or private\ninformation to prevent misuse. However, recent studies highlight its limited\nefficacy in real-world scenarios, hindering practical adoption. In this study,\nwe identify a pervasive issue underlying many downstream failures: the\neffectiveness of existing unlearning methods heavily depends on the form of\ntraining samples and frequently fails to generalize to alternate expressions of\nthe same knowledge. We formally characterize this problem as Form-Dependent\nBias and systematically investigate its specific manifestation patterns across\nvarious downstream tasks. To quantify its prevalence and support future\nresearch, we introduce ORT, a novel benchmark designed to evaluate the\nrobustness of unlearning methods against variations in knowledge expression.\nResults reveal that Form-Dependent Bias is both widespread and severe among\ncurrent techniques.\n  We argue that LLM unlearning should be form-independent to address the\nendless forms of downstream tasks encountered in real-world security-critical\nscenarios. Towards this goal, we introduce Rank-one Concept Redirection (ROCR),\na novel training-free method, as a promising solution path. ROCR performs\nunlearning by targeting the invariants in downstream tasks, specifically the\nactivated dangerous concepts. It is capable of modifying model parameters\nwithin seconds to redirect the model's perception of a specific unlearning\ntarget concept to another harmless concept. Extensive experiments demonstrate\nthat ROCR significantly improves unlearning effectiveness compared to\ntraditional methods while generating highly natural outputs.",
+  "hf_url": "https://huggingface.co/papers/2506.07795",
+  "arxiv_url": "https://arxiv.org/abs/2506.07795",
+  "published_at": "2025-06-09T14:21:25.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Model (LLM)",
+    "unlearning",
+    "Form-Dependent Bias",
+    "ORT",
+    "Rank-one Concept Redirection (ROCR)",
+    "downstream tasks",
+    "unlearning methods",
+    "concept redirection",
+    "model parameters",
+    "activated dangerous concepts"
+  ],
+  "authors": [
+    "Xiaotian Ye",
+    "Mengqi Zhang",
+    "Shu Wu"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2602.19672",
+  "title": "SkillOrchestra: Learning to Route Agents via Skill Transfer",
+  "abstract": "Compound AI systems promise capabilities beyond those of individual models, yet their success depends critically on effective orchestration. Existing routing approaches face two limitations: (1) input-level routers make coarse query-level decisions that ignore evolving task requirements; (2) RL-trained orchestrators are expensive to adapt and often suffer from routing collapse, repeatedly invoking one strong but costly option in multi-turn scenarios. We introduce SkillOrchestra, a framework for skill-aware orchestration. Instead of directly learning a routing policy end-to-end, SkillOrchestra learns fine-grained skills from execution experience and models agent-specific competence and cost under those skills. At deployment, the orchestrator infers the skill demands of the current interaction and selects agents that best satisfy them under an explicit performance-cost trade-off. Extensive experiments across ten benchmarks demonstrate that SkillOrchestra outperforms SoTA RL-based orchestrators by up to 22.5% with 700x and 300x learning cost reduction compared to Router-R1 and ToolOrchestra, respectively. These results show that explicit skill modeling enables scalable, interpretable, and sample-efficient orchestration, offering a principled alternative to data-intensive RL-based approaches. The code is available at: https://github.com/jiayuww/SkillOrchestra.",
+  "hf_url": "https://huggingface.co/papers/2602.19672",
+  "arxiv_url": "https://arxiv.org/abs/2602.19672",
+  "published_at": "2026-02-23T10:17:25.000Z",
+  "upvotes": 33,
+  "github_url": null,
+  "org": "uw-madison",
+  "tags": [
+    "compound AI systems",
+    "orchestration",
+    "routing policy",
+    "reinforcement learning",
+    "skill modeling",
+    "agent-specific competence",
+    "performance-cost trade-off",
+    "multi-turn scenarios",
+    "routing collapse",
+    "end-to-end learning"
+  ],
+  "authors": [
+    "Jiayu Wang",
+    "Yifei Ming",
+    "Zixuan Ke",
+    "Shafiq Joty",
+    "Aws Albarghouthi",
+    "Frederic Sala"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2512.11130",
+  "title": "Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching",
+  "abstract": "Stereo foundation models achieve strong zero-shot generalization but remain computationally prohibitive for real-time applications. Efficient stereo architectures, on the other hand, sacrifice robustness for speed and require costly per-domain fine-tuning. To bridge this gap, we present Fast-FoundationStereo, a family of architectures that achieve, for the first time, strong zero-shot generalization at real-time frame rate. We employ a divide-and-conquer acceleration strategy with three components: (1) knowledge distillation to compress the hybrid backbone into a single efficient student; (2) blockwise neural architecture search for automatically discovering optimal cost filtering designs under latency budgets, reducing search complexity exponentially; and (3) structured pruning for eliminating redundancy in the iterative refinement module. Furthermore, we introduce an automatic pseudo-labeling pipeline used to curate 1.4M in-the-wild stereo pairs to supplement synthetic training data and facilitate knowledge distillation. The resulting model can run over 10x faster than FoundationStereo while closely matching its zero-shot accuracy, thus establishing a new state-of-the-art among real-time methods. Project page: https://nvlabs.github.io/Fast-FoundationStereo/",
+  "hf_url": "https://huggingface.co/papers/2512.11130",
+  "arxiv_url": "https://arxiv.org/abs/2512.11130",
+  "published_at": "2025-12-11T21:36:29.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/NVlabs/Fast-FoundationStereo",
+  "org": "nvidia",
+  "tags": [
+    "stereo foundation models",
+    "zero-shot generalization",
+    "real-time frame rate",
+    "knowledge distillation",
+    "neural architecture search",
+    "structured pruning",
+    "stereo matching",
+    "hybrid backbone",
+    "iterative refinement module"
+  ],
+  "authors": [
+    "Bowen Wen",
+    "Shaurya Dewan",
+    "Stan Birchfield"
+  ]
+}

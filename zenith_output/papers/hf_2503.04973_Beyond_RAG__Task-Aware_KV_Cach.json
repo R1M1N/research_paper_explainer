@@ -1,0 +1,27 @@
+{
+  "id": "2503.04973",
+  "title": "Beyond RAG: Task-Aware KV Cache Compression for Comprehensive Knowledge\n  Reasoning",
+  "abstract": "Incorporating external knowledge in large language models (LLMs) enhances\ntheir utility across diverse applications, but existing methods have\ntrade-offs. Retrieval-Augmented Generation (RAG) fetches evidence via\nsimilarity search, but key information may fall outside top ranked results.\nLong-context models can process multiple documents but are computationally\nexpensive and limited by context window size. Inspired by students condensing\nstudy material for open-book exams, we propose task-aware key-value (KV) cache\ncompression, which compresses external knowledge in a zero- or few-shot setup.\nThis enables LLMs to reason efficiently over a compacted representation of all\nrelevant information. Experiments show our approach outperforms both RAG and\ntask-agnostic compression methods. On LongBench v2, it improves accuracy by up\nto 7 absolute points over RAG with a 30x compression rate, while reducing\ninference latency from 0.43s to 0.16s. A synthetic dataset highlights that RAG\nperforms well when sparse evidence suffices, whereas task-aware compression is\nsuperior for broad knowledge tasks.",
+  "hf_url": "https://huggingface.co/papers/2503.04973",
+  "arxiv_url": "https://arxiv.org/abs/2503.04973",
+  "published_at": "2025-03-06T21:07:41.000Z",
+  "upvotes": 26,
+  "github_url": null,
+  "org": "SAP",
+  "tags": [
+    "Retrieval-Augmented Generation (RAG)",
+    "long-context models",
+    "key-value (KV) cache compression",
+    "open-book exams",
+    "LongBench v2",
+    "inference latency",
+    "synthetic dataset",
+    "broad knowledge tasks"
+  ],
+  "authors": [
+    "Giulio Corallo",
+    "Orion Weller",
+    "Fabio Petroni",
+    "Paolo Papotti"
+  ]
+}

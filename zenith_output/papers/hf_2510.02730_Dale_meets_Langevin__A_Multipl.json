@@ -1,0 +1,29 @@
+{
+  "id": "2510.02730",
+  "title": "Dale meets Langevin: A Multiplicative Denoising Diffusion Model",
+  "abstract": "Gradient descent has proven to be a powerful and effective technique for\noptimization in numerous machine learning applications. Recent advances in\ncomputational neuroscience have shown that learning in standard gradient\ndescent optimization formulation is not consistent with learning in biological\nsystems. This has opened up interesting avenues for building biologically\ninspired learning techniques. One such approach is inspired by Dale's law,\nwhich states that inhibitory and excitatory synapses do not swap roles during\nthe course of learning. The resulting exponential gradient descent optimization\nscheme leads to log-normally distributed synaptic weights. Interestingly, the\ndensity that satisfies the Fokker-Planck equation corresponding to the\nstochastic differential equation (SDE) with geometric Brownian motion (GBM) is\nthe log-normal density. Leveraging this connection, we start with the SDE\ngoverning geometric Brownian motion, and show that discretizing the\ncorresponding reverse-time SDE yields a multiplicative update rule, which\nsurprisingly, coincides with the sampling equivalent of the exponential\ngradient descent update founded on Dale's law. Furthermore, we propose a new\nformalism for multiplicative denoising score-matching, subsuming the loss\nfunction proposed by Hyvaerinen for non-negative data. Indeed, log-normally\ndistributed data is positive and the proposed score-matching formalism turns\nout to be a natural fit. This allows for training of score-based models for\nimage data and results in a novel multiplicative update scheme for sample\ngeneration starting from a log-normal density. Experimental results on MNIST,\nFashion MNIST, and Kuzushiji datasets demonstrate generative capability of the\nnew scheme. To the best of our knowledge, this is the first instance of a\nbiologically inspired generative model employing multiplicative updates,\nfounded on geometric Brownian motion.",
+  "hf_url": "https://huggingface.co/papers/2510.02730",
+  "arxiv_url": "https://arxiv.org/abs/2510.02730",
+  "published_at": "2025-10-03T05:23:33.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "IISc",
+  "tags": [
+    "gradient descent",
+    "exponential gradient descent",
+    "Dale's law",
+    "synaptic weights",
+    "Fokker-Planck equation",
+    "stochastic differential equation",
+    "geometric Brownian motion",
+    "multiplicative update rule",
+    "denoising score-matching",
+    "score-based models",
+    "log-normal density"
+  ],
+  "authors": [
+    "Nishanth Shetty",
+    "Madhava Prasath",
+    "Chandra Sekhar Seelamantula"
+  ]
+}

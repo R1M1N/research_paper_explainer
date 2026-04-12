@@ -1,0 +1,35 @@
+{
+  "id": "2508.07981",
+  "title": "Omni-Effects: Unified and Spatially-Controllable Visual Effects\n  Generation",
+  "abstract": "Visual effects (VFX) are essential visual enhancements fundamental to modern\ncinematic production. Although video generation models offer cost-efficient\nsolutions for VFX production, current methods are constrained by per-effect\nLoRA training, which limits generation to single effects. This fundamental\nlimitation impedes applications that require spatially controllable composite\neffects, i.e., the concurrent generation of multiple effects at designated\nlocations. However, integrating diverse effects into a unified framework faces\nmajor challenges: interference from effect variations and spatial\nuncontrollability during multi-VFX joint training. To tackle these challenges,\nwe propose Omni-Effects, a first unified framework capable of generating\nprompt-guided effects and spatially controllable composite effects. The core of\nour framework comprises two key innovations: (1) LoRA-based Mixture of Experts\n(LoRA-MoE), which employs a group of expert LoRAs, integrating diverse effects\nwithin a unified model while effectively mitigating cross-task interference.\n(2) Spatial-Aware Prompt (SAP) incorporates spatial mask information into the\ntext token, enabling precise spatial control. Furthermore, we introduce an\nIndependent-Information Flow (IIF) module integrated within the SAP, isolating\nthe control signals corresponding to individual effects to prevent any unwanted\nblending. To facilitate this research, we construct a comprehensive VFX dataset\nOmni-VFX via a novel data collection pipeline combining image editing and\nFirst-Last Frame-to-Video (FLF2V) synthesis, and introduce a dedicated VFX\nevaluation framework for validating model performance. Extensive experiments\ndemonstrate that Omni-Effects achieves precise spatial control and diverse\neffect generation, enabling users to specify both the category and location of\ndesired effects.",
+  "hf_url": "https://huggingface.co/papers/2508.07981",
+  "arxiv_url": "https://arxiv.org/abs/2508.07981",
+  "published_at": "2025-08-11T13:41:24.000Z",
+  "upvotes": 63,
+  "github_url": "https://github.com/AMAP-ML/Omni-Effects",
+  "org": null,
+  "tags": [
+    "LoRA",
+    "Mixture of Experts",
+    "LoRA-MoE",
+    "Spatial-Aware Prompt",
+    "SAP",
+    "Independent-Information Flow",
+    "IIF",
+    "Omni-VFX",
+    "First-Last Frame-to-Video",
+    "FLF2V"
+  ],
+  "authors": [
+    "Fangyuan Mao",
+    "Aiming Hao",
+    "Jintao Chen",
+    "Dongxia Liu",
+    "Xiaokun Feng",
+    "Jiashu Zhu",
+    "Meiqi Wu",
+    "Chubin Chen",
+    "Jiahong Wu",
+    "Xiangxiang Chu"
+  ]
+}

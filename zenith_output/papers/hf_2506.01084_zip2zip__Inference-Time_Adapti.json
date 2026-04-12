@@ -1,0 +1,27 @@
+{
+  "id": "2506.01084",
+  "title": "zip2zip: Inference-Time Adaptive Vocabularies for Language Models via\n  Token Compression",
+  "abstract": "Tokenization efficiency plays a critical role in the performance and cost of\nlarge language models (LLMs), yet most models rely on static tokenizers\noptimized for general-purpose corpora. These tokenizers' fixed vocabularies\noften fail to adapt to domain- or language-specific inputs, leading to longer\ntoken sequences and higher computational costs. We introduce zip2zip, a\nframework that enables LLMs to dynamically adjust token vocabulary at inference\ntime, allowing for fewer generated tokens and thus faster inference. zip2zip\nconsists of three key components: (1) a tokenizer based on Lempel-Ziv-Welch\n(LZW) compression that incrementally compresses tokens into reusable\n\"hypertokens\" on the fly; (2) an embedding layer that computes embeddings for\nnewly formed hypertokens at runtime; and (3) a causal language modeling variant\nthat trains the model to operate on hypertokenized, compressed sequences. We\nshow that an existing LLM can be zip2zip-fied in 10 GPU-hours via\nparameter-efficient finetuning. The resulting zip2zip LLMs effectively learn to\nuse hypertokens at inference time, reducing input and output sequence length by\n20-60\\%, with significant improvements in inference latency.",
+  "hf_url": "https://huggingface.co/papers/2506.01084",
+  "arxiv_url": "https://arxiv.org/abs/2506.01084",
+  "published_at": "2025-06-01T17:03:02.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/epfl-dlab/zip2zip",
+  "org": null,
+  "tags": [
+    "LZW compression",
+    "hypertokens",
+    "embedding layer",
+    "causal language modeling",
+    "parameter-efficient finetuning"
+  ],
+  "authors": [
+    "Saibo Geng",
+    "Nathan Ranchin",
+    "Yunzhen yao",
+    "Maxime Peyrard",
+    "Chris Wendler",
+    "Michael Gastpar",
+    "Robert West"
+  ]
+}

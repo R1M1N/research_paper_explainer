@@ -1,0 +1,40 @@
+{
+  "id": "2510.12402",
+  "title": "Cautious Weight Decay",
+  "abstract": "We introduce Cautious Weight Decay (CWD), a one-line, optimizer-agnostic\nmodification that applies weight decay only to parameter coordinates whose\nsigns align with the optimizer update. Unlike standard decoupled decay, which\nimplicitly optimizes a regularized or constrained objective, CWD preserves the\noriginal loss and admits a bilevel interpretation: it induces sliding-mode\nbehavior upon reaching the stationary manifold, allowing it to search for\nlocally Pareto-optimal stationary points of the unmodified objective. In\npractice, CWD is a drop-in change for optimizers such as AdamW, Lion, and Muon,\nrequiring no new hyperparameters or additional tuning. For language model\npre-training and ImageNet classification, CWD consistently improves final loss\nand accuracy at million- to billion-parameter scales.",
+  "hf_url": "https://huggingface.co/papers/2510.12402",
+  "arxiv_url": "https://arxiv.org/abs/2510.12402",
+  "published_at": "2025-10-14T11:32:55.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/google-deepmind/simply",
+  "org": "google",
+  "tags": [
+    "Cautious Weight Decay",
+    "CWD",
+    "optimizer-agnostic",
+    "weight decay",
+    "parameter coordinates",
+    "optimizer update",
+    "standard decoupled decay",
+    "bilevel interpretation",
+    "sliding-mode behavior",
+    "stationary manifold",
+    "locally Pareto-optimal",
+    "AdamW",
+    "Lion",
+    "Muon",
+    "language model pre-training",
+    "ImageNet classification"
+  ],
+  "authors": [
+    "Lizhang Chen",
+    "Jonathan Li",
+    "Kaizhao Liang",
+    "Baiyu Su",
+    "Cong Xie",
+    "Nuo Wang Pierse",
+    "Chen Liang",
+    "Ni Lao",
+    "Qiang Liu"
+  ]
+}

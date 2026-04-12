@@ -1,0 +1,36 @@
+{
+  "id": "2506.01265",
+  "title": "Beyond In-Context Learning: Aligning Long-form Generation of Large\n  Language Models via Task-Inherent Attribute Guidelines",
+  "abstract": "In-context learning (ICL) is an important yet not fully understood ability of\npre-trained large language models (LLMs). It can greatly enhance task\nperformance using a few examples, termed demonstrations, without fine-tuning.\nAlthough effective in question answering, ICL often underperforms in long-form\ngeneration tasks such as summarization. Under appropriately realistic\nassumptions, we empirically and theoretically show that ICL demonstrations\nalone are insufficient to teach LLMs the task language and format distributions\nfor generation. We argue for explicit exposure to the task distributions and\nhypothesize that defining them by prompting enhances model performance. To this\nend, we present LongGuide, which efficiently generates two parallel streams of\nguidelines capturing task language and format properties: (i) Metric Guidelines\n(MGs) that instruct models to optimize self-evaluated metrics; and (ii) Output\nConstraint Guidelines (OCGs) that constrain generation at both token and\nsentence levels. LongGuide automatically selects the best combination of\nguidelines, improving both strong open- and closed-source LLMs by over 5% in\nboth zero- and few-shot settings. We show that LongGuide is generalizable,\nlearnable by weak models to enhance strong ones, and integrates synergistically\nwith automatic prompt optimizers.",
+  "hf_url": "https://huggingface.co/papers/2506.01265",
+  "arxiv_url": "https://arxiv.org/abs/2506.01265",
+  "published_at": "2025-06-02T02:35:24.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/dxlong2000/LongGuide",
+  "org": null,
+  "tags": [
+    "in-context learning",
+    "pre-trained large language models",
+    "task performance",
+    "demonstrations",
+    "long-form generation",
+    "summarization",
+    "ICL",
+    "task language",
+    "format distributions",
+    "Metric Guidelines",
+    "Output Constraint Guidelines",
+    "zero-shot",
+    "few-shot"
+  ],
+  "authors": [
+    "Do Xuan Long",
+    "Duong Ngoc Yen",
+    "Do Xuan Trong",
+    "Luu Anh Tuan",
+    "Kenji Kawaguchi",
+    "Shafiq Joty",
+    "Min-Yen Kan",
+    "Nancy F. Chen"
+  ]
+}

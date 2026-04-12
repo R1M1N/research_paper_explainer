@@ -1,0 +1,39 @@
+{
+  "id": "2505.19716",
+  "title": "Concise Reasoning, Big Gains: Pruning Long Reasoning Trace with\n  Difficulty-Aware Prompting",
+  "abstract": "Existing chain-of-thought (CoT) distillation methods can effectively transfer\nreasoning abilities to base models but suffer from two major limitations:\nexcessive verbosity of reasoning traces and inadequate adaptability to problem\ndifficulty. Long reasoning traces significantly increase inference costs, and\nuniform-length solutions prevent base models from learning adaptive reasoning\nstrategies. To address these issues, we propose a difficulty-aware prompting\n(DAP) method to dynamically shorten reasoning traces without performance loss.\nIn our approach, a large teacher model first judges each problem's difficulty\nand then rewrites its reasoning traces to an appropriate shorter length,\nyielding concise yet complete reasoning traces. Leveraging the DAP pipeline, we\ncurate a distilled dataset called LiteCoT consisting of 100K concise reasoning\nexamples, with solutions averaging only 720 tokens (an order of magnitude\nshorter than typical CoTs). Using LiteCoT, we distilled a new family of\nreasoning models called Liter (1.5B, 7B, and 32B) based on the Qwen2.5\narchitecture. Experiments show that a student model fine-tuned on just 100K of\nthese difficulty-pruned CoT samples outperforms a model distilled on 800K\noriginal Long CoT samples, while significantly reducing training and inference\ncosts. Our method also generalizes well: across 11 diverse benchmarks, the\nshorter difficulty-aware CoTs achieve equal or better accuracy than Long\nchains, using far fewer tokens. For example, on the challenging AIME24 exam,\nour approach reaches 74.2% Pass@1 using only about 5K inference tokens,\nsurpassing other methods that consume many more tokens. Our code and data are\navailable at https://github.com/Evanwu1125/LiteCoT.",
+  "hf_url": "https://huggingface.co/papers/2505.19716",
+  "arxiv_url": "https://arxiv.org/abs/2505.19716",
+  "published_at": "2025-05-26T09:04:44.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/evanwu1125/litecot",
+  "org": null,
+  "tags": [
+    "chain-of-thought distillation",
+    "reasoning traces",
+    "inference costs",
+    "adaptive reasoning strategies",
+    "difficulty-aware prompting",
+    "teacher model",
+    "distilled dataset",
+    "LiteCoT",
+    "reasoning models",
+    "Liter",
+    "Qwen2.5 architecture",
+    "fine-tuned",
+    "student model",
+    "training costs",
+    "accuracy",
+    "AIME24 exam",
+    "Pass@1"
+  ],
+  "authors": [
+    "Yifan Wu",
+    "Jingze Shi",
+    "Bingheng Wu",
+    "Jiayi Zhang",
+    "Xiaotian Lin",
+    "Nan Tang",
+    "Yuyu Luo"
+  ]
+}

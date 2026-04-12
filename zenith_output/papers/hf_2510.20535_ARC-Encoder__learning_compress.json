@@ -1,0 +1,30 @@
+{
+  "id": "2510.20535",
+  "title": "ARC-Encoder: learning compressed text representations for large language\n  models",
+  "abstract": "Recent techniques such as retrieval-augmented generation or chain-of-thought\nreasoning have led to longer contexts and increased inference costs. Context\ncompression techniques can reduce these costs, but the most effective\napproaches require fine-tuning the target model or even modifying its\narchitecture. This can degrade its general abilities when not used for this\nspecific purpose. Here we explore an alternative approach: an encoder that\ncompresses the context into continuous representations which replace token\nembeddings in decoder LLMs. First, we perform a systematic study of training\nstrategies and architecture choices for the encoder. Our findings led to the\ndesign of an Adaptable text Representations Compressor, named ARC-Encoder,\nwhich outputs x-times fewer continuous representations (typically\nx!in!{4,8}) than text tokens. We evaluate ARC-Encoder across a variety\nof LLM usage scenarios, ranging from in-context learning to context window\nextension, on both instruct and base decoders. Results show that ARC-Encoder\nachieves state-of-the-art performance on several benchmarks while improving\ncomputational efficiency at inference. Finally, we demonstrate that our models\ncan be adapted to multiple decoders simultaneously, allowing a single encoder\nto generalize across different decoder LLMs. This makes ARC-Encoder a flexible\nand efficient solution for portable encoders that work seamlessly with multiple\nLLMs. We release a training code at https://github.com/kyutai-labs/ARC-Encoder\n, fine-tuning dataset and pretrained models are available at\nhttps://huggingface.co/collections/kyutai/arc-encoders-68ee18787301407d60a57047 .",
+  "hf_url": "https://huggingface.co/papers/2510.20535",
+  "arxiv_url": "https://arxiv.org/abs/2510.20535",
+  "published_at": "2025-10-23T13:20:57.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/kyutai-labs/ARC-Encoder",
+  "org": "kyutai",
+  "tags": [
+    "retrieval-augmented generation",
+    "chain-of-thought reasoning",
+    "context compression",
+    "token embeddings",
+    "decoder LLMs",
+    "Adaptable text Representations Compressor",
+    "ARC-Encoder",
+    "in-context learning",
+    "context window extension",
+    "instruct decoders",
+    "base decoders",
+    "pretrained models"
+  ],
+  "authors": [
+    "Hippolyte Pilchen",
+    "Edouard Grave",
+    "Patrick P\u00e9rez"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2512.06628",
+  "title": "MIND-V: Hierarchical Video Generation for Long-Horizon Robotic Manipulation with RL-based Physical Alignment",
+  "abstract": "Embodied imitation learning is constrained by the scarcity of diverse, long-horizon robotic manipulation data. Existing video generation models for this domain are limited to synthesizing short clips of simple actions and often rely on manually defined trajectories. To this end, we introduce MIND-V, a hierarchical framework designed to synthesize physically plausible and logically coherent videos of long-horizon robotic manipulation. Inspired by cognitive science, MIND-V bridges high-level reasoning with pixel-level synthesis through three core components: a Semantic Reasoning Hub (SRH) that leverages a pre-trained vision-language model for task planning; a Behavioral Semantic Bridge (BSB) that translates abstract instructions into domain-invariant representations; and a Motor Video Generator (MVG) for conditional video rendering. MIND-V employs Staged Visual Future Rollouts, a test-time optimization strategy to enhance long-horizon robustness. To align the generated videos with physical laws, we introduce a GRPO reinforcement learning post-training phase guided by a novel Physical Foresight Coherence (PFC) reward. PFC leverages the V-JEPA world model to enforce physical plausibility by aligning the predicted and actual dynamic evolutions in the feature space. MIND-V demonstrates state-of-the-art performance in long-horizon robotic manipulation video generation, establishing a scalable and controllable paradigm for embodied data synthesis.",
+  "hf_url": "https://huggingface.co/papers/2512.06628",
+  "arxiv_url": "https://arxiv.org/abs/2512.06628",
+  "published_at": "2025-12-07T02:28:06.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/Richard-Zhang-AI/MIND-V",
+  "org": "Tsinghua",
+  "tags": [
+    "Semantic Reasoning Hub",
+    "Behavioral Semantic Bridge",
+    "Motor Video Generator",
+    "Staged Visual Future Rollouts",
+    "GRPO reinforcement learning",
+    "Physical Foresight Coherence",
+    "V-JEPA world model"
+  ],
+  "authors": [
+    "Ruicheng Zhang",
+    "Mingyang Zhang",
+    "Jun Zhou",
+    "Zhangrui Guo",
+    "Xiaofan Liu",
+    "Zunnan Xu",
+    "Zhizhou Zhong",
+    "Puxin Yan",
+    "Haocheng Luo",
+    "Xiu Li"
+  ]
+}

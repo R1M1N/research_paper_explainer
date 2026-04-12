@@ -1,0 +1,25 @@
+{
+  "id": "2507.18742",
+  "title": "Specification Self-Correction: Mitigating In-Context Reward Hacking\n  Through Test-Time Refinement",
+  "abstract": "Language models (LMs) are susceptible to in-context reward hacking, where\nthey exploit flaws in tainted or faulty written specifications or rubrics to\nachieve high scores without fulfilling the user's true intent. We introduce\nSpecification Self-Correction (SSC), a novel, test-time framework that enables\nan LM to identify and correct flaws within its own guiding specification. SSC\nemploys a multi-step inference process where the model first generates a\nresponse based on a potentially tainted specification, critiques its output,\nand then revises the specification itself to remove the exploitable loophole. A\nfinal, more robust response is then generated using this self-corrected\nspecification. Across experiments spanning creative writing and agentic coding\ntasks with several LMs, we demonstrate that while models initially game tainted\nspecifications in 50-70\\% of cases, the SSC process reduces this vulnerability\nby over 90\\%. This dynamic repair occurs at inference time, requires no weight\nmodification, and leads to more robustly aligned model behavior. Code at\nhttps://github.com/vicgalle/specification-self-correction .",
+  "hf_url": "https://huggingface.co/papers/2507.18742",
+  "arxiv_url": "https://arxiv.org/abs/2507.18742",
+  "published_at": "2025-07-24T18:44:28.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/vicgalle/specification-self-correction",
+  "org": null,
+  "tags": [
+    "Specification Self-Correction",
+    "SSC",
+    "in-context reward hacking",
+    "language models",
+    "multi-step inference",
+    "self-corrected specification",
+    "robust response",
+    "creative writing",
+    "agentic coding tasks"
+  ],
+  "authors": [
+    "V\u00edctor Gallego"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2509.25411",
+  "title": "Boolean Satisfiability via Imitation Learning",
+  "abstract": "We propose ImitSAT, a branching policy for conflict-driven clause learning\n(CDCL) solvers based on imitation learning for the Boolean satisfiability\nproblem (SAT). Unlike previous methods that predict instance-level signals to\nimprove CDCL branching indirectly, or rely on reinforcement learning and\ninsufficient CDCL information to enhance branching, ImitSAT learns from expert\nKeyTrace that collapses a full run into the sequence of surviving decisions.\nReplaying a KeyTrace on the same instance is nearly conflict-free, providing\ndense decision-level supervision and directly reducing propagations -- the\ndominant contributor to wall-clock time. This prefix-conditioned supervision\nenables ImitSAT to reproduce high-quality branches without exploration,\nyielding faster convergence, stable training, and seamless integration into\nCDCL. Extensive experiments demonstrate that ImitSAT reduces propagation counts\nand runtime, outperforming state-of-the-art learned approaches. We released the\nsource code and trained model at https://github.com/zewei-Zhang/ImitSAT",
+  "hf_url": "https://huggingface.co/papers/2509.25411",
+  "arxiv_url": "https://arxiv.org/abs/2509.25411",
+  "published_at": "2025-09-29T19:09:37.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/zewei-Zhang/ImitSAT",
+  "org": null,
+  "tags": [
+    "ImitSAT",
+    "conflict-driven clause learning",
+    "CDCL",
+    "Boolean satisfiability problem",
+    "SAT",
+    "imitation learning",
+    "KeyTrace",
+    "decision-level supervision",
+    "propagations",
+    "wall-clock time",
+    "prefix-conditioned supervision",
+    "learned approaches"
+  ],
+  "authors": [
+    "Zewei Zhang",
+    "Huan Liu",
+    "Yuanhao Yu",
+    "Jun Chen",
+    "Xiangyu Xu"
+  ]
+}

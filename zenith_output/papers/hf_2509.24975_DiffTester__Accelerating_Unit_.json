@@ -1,0 +1,28 @@
+{
+  "id": "2509.24975",
+  "title": "DiffTester: Accelerating Unit Test Generation for Diffusion LLMs via\n  Repetitive Pattern",
+  "abstract": "Software development relies heavily on extensive unit testing, which makes\nthe efficiency of automated Unit Test Generation (UTG) particularly important.\nHowever, most existing LLMs generate test cases one token at a time in each\nforward pass, which leads to inefficient UTG. Recently, diffusion LLMs (dLLMs)\nhave emerged, offering promising parallel generation capabilities and showing\nstrong potential for efficient UTG. Despite this advantage, their application\nto UTG is still constrained by a clear trade-off between efficiency and test\nquality, since increasing the number of tokens generated in each step often\ncauses a sharp decline in the quality of test cases. To overcome this\nlimitation, we present DiffTester, an acceleration framework specifically\ntailored for dLLMs in UTG. The key idea of DiffTester is that unit tests\ntargeting the same focal method often share repetitive structural patterns. By\ndynamically identifying these common patterns through abstract syntax tree\nanalysis during generation, DiffTester adaptively increases the number of\ntokens produced at each step without compromising the quality of the output. To\nenable comprehensive evaluation, we extend the original TestEval benchmark,\nwhich was limited to Python, by introducing additional programming languages\nincluding Java and C++. Extensive experiments on three benchmarks with two\nrepresentative models show that DiffTester delivers significant acceleration\nwhile preserving test coverage. Moreover, DiffTester generalizes well across\ndifferent dLLMs and programming languages, providing a practical and scalable\nsolution for efficient UTG in software development. Code and data are publicly\navailable at https://github.com/wellbeingyang/DLM4UTG-open .",
+  "hf_url": "https://huggingface.co/papers/2509.24975",
+  "arxiv_url": "https://arxiv.org/abs/2509.24975",
+  "published_at": "2025-09-29T16:04:18.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/wellbeingyang/DLM4UTG-open",
+  "org": null,
+  "tags": [
+    "diffusion LLMs",
+    "dLLMs",
+    "unit test generation",
+    "UTG",
+    "abstract syntax tree analysis",
+    "test coverage",
+    "TestEval benchmark",
+    "Java",
+    "C++"
+  ],
+  "authors": [
+    "Lekang Yang",
+    "Yuetong Liu",
+    "Yitong Zhang",
+    "Jia Li"
+  ]
+}

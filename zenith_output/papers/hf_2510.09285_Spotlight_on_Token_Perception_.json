@@ -1,0 +1,32 @@
+{
+  "id": "2510.09285",
+  "title": "Spotlight on Token Perception for Multimodal Reinforcement Learning",
+  "abstract": "While Reinforcement Learning with Verifiable Rewards (RLVR) has advanced the\nreasoning capabilities of Large Vision-Language Models (LVLMs), most existing\nmethods in multimodal reasoning neglect the critical role of visual perception\nwithin the RLVR optimization process. In this paper, we undertake a pioneering\nexploration of multimodal RLVR through the novel perspective of token\nperception, which measures the visual dependency of each generated token. With\na granular analysis of Chain-of-Thought (CoT) processes, we uncover two key\ninsights: first, token perception in a rollout trajectory is sparsely\ndistributed, where only a small fraction of tokens have high visual dependency\nfor visually-grounded reasoning; second, different trajectories exhibit\nsignificant divergence in their overall visual dependency. Based on these\nobservations, we propose Visually-Perceptive Policy Optimization (VPPO), a\nnovel policy gradient algorithm that explicitly leverages token perception to\nrefine the learning signal. Specifically, VPPO achieves this through a dual\nmechanism: it reweights a trajectory's advantage by its overall visual\ndependency, and focuses policy updates exclusively on perceptually pivotal\ntokens. On a comprehensive suite of eight perception and reasoning benchmarks,\nVPPO demonstrates substantial gains over leading open-source RL-tuned models,\nwith its effectiveness consistently validated across 7B and 32B model scales.\nOur findings not only establish a new token-level perceptual perspective for\nanalyzing multimodal RLVR but also present a novel and effective optimization\nstrategy to significantly enhance the multimodal reasoning capabilities of\nLVLMs.",
+  "hf_url": "https://huggingface.co/papers/2510.09285",
+  "arxiv_url": "https://arxiv.org/abs/2510.09285",
+  "published_at": "2025-10-10T11:25:33.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/huaixuheqing/VPPO-RL",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "Large Vision-Language Models",
+    "multimodal reasoning",
+    "token perception",
+    "Chain-of-Thought",
+    "rollout trajectory",
+    "visual dependency",
+    "Visually-Perceptive Policy Optimization",
+    "policy gradient algorithm",
+    "perceptually pivotal tokens"
+  ],
+  "authors": [
+    "Siyuan Huang",
+    "Xiaoye Qu",
+    "Yafu Li",
+    "Yun Luo",
+    "Zefeng He",
+    "Daizong Liu",
+    "Yu Cheng"
+  ]
+}

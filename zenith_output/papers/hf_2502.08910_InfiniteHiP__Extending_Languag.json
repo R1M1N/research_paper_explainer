@@ -1,0 +1,27 @@
+{
+  "id": "2502.08910",
+  "title": "InfiniteHiP: Extending Language Model Context Up to 3 Million Tokens on\n  a Single GPU",
+  "abstract": "In modern large language models (LLMs), handling very long context lengths\npresents significant challenges as it causes slower inference speeds and\nincreased memory costs. Additionally, most existing pre-trained LLMs fail to\ngeneralize beyond their original training sequence lengths. To enable efficient\nand practical long-context utilization, we introduce InfiniteHiP, a novel, and\npractical LLM inference framework that accelerates processing by dynamically\neliminating irrelevant context tokens through a modular hierarchical token\npruning algorithm. Our method also allows generalization to longer sequences by\nselectively applying various RoPE adjustment methods according to the internal\nattention patterns within LLMs. Furthermore, we offload the key-value cache to\nhost memory during inference, significantly reducing GPU memory pressure. As a\nresult, InfiniteHiP enables the processing of up to 3 million tokens on a\nsingle L40s 48GB GPU -- 3x larger -- without any permanent loss of context\ninformation. Our framework achieves an 18.95x speedup in attention decoding for\na 1 million token context without requiring additional training. We implement\nour method in the SGLang framework and demonstrate its effectiveness and\npracticality through extensive evaluations.",
+  "hf_url": "https://huggingface.co/papers/2502.08910",
+  "arxiv_url": "https://arxiv.org/abs/2502.08910",
+  "published_at": "2025-02-13T02:52:01.000Z",
+  "upvotes": 148,
+  "github_url": "https://github.com/Deepauto-AI/hip-attention",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "InfiniteHiP",
+    "token pruning",
+    "hierarchical token pruning algorithm",
+    "RoPE adjustment",
+    "key-value cache",
+    "host memory",
+    "GPU memory pressure"
+  ],
+  "authors": [
+    "Heejun Lee",
+    "Geon Park",
+    "Jaduk Suh",
+    "Sung Ju Hwang"
+  ]
+}

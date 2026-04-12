@@ -1,0 +1,26 @@
+{
+  "id": "2511.04217",
+  "title": "The Strong Lottery Ticket Hypothesis for Multi-Head Attention Mechanisms",
+  "abstract": "The strong lottery ticket hypothesis (SLTH) conjectures that high-performing\nsubnetworks, called strong lottery tickets (SLTs), are hidden in randomly\ninitialized neural networks. Although recent theoretical studies have\nestablished the SLTH across various neural architectures, the SLTH for\ntransformer architectures still lacks theoretical understanding. In particular,\nthe current theory of the SLTH does not yet account for the multi-head\nattention (MHA) mechanism, a core component of transformers. To address this\ngap, we introduce a theoretical analysis of the existence of SLTs within MHAs.\nWe prove that, if a randomly initialized MHA of H heads and input dimension\nd has the hidden dimension O(dlog(Hd^{3/2})) for the key and value, it\ncontains an SLT that approximates an arbitrary MHA with the same input\ndimension with high probability. Furthermore, by leveraging this theory for\nMHAs, we extend the SLTH to transformers without normalization layers. We\nempirically validate our theoretical findings, demonstrating that the\napproximation error between the SLT within a source model (MHA and transformer)\nand an approximate target counterpart decreases exponentially by increasing the\nhidden dimension of the source model.",
+  "hf_url": "https://huggingface.co/papers/2511.04217",
+  "arxiv_url": "https://arxiv.org/abs/2511.04217",
+  "published_at": "2025-11-06T09:29:58.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/Hikari43/SLTH-for-MHAs",
+  "org": null,
+  "tags": [
+    "strong lottery ticket hypothesis",
+    "strong lottery tickets",
+    "multi-head attention",
+    "transformers",
+    "normalization layers"
+  ],
+  "authors": [
+    "Hikari Otsuka",
+    "Daiki Chijiwa",
+    "Yasuyuki Okoshi",
+    "Daichi Fujiki",
+    "Susumu Takeuchi",
+    "Masato Motomura"
+  ]
+}

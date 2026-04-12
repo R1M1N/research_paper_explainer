@@ -1,0 +1,28 @@
+{
+  "id": "2501.14912",
+  "title": "Feasible Learning",
+  "abstract": "We introduce Feasible Learning (FL), a sample-centric learning paradigm where\nmodels are trained by solving a feasibility problem that bounds the loss for\neach training sample. In contrast to the ubiquitous Empirical Risk Minimization\n(ERM) framework, which optimizes for average performance, FL demands\nsatisfactory performance on every individual data point. Since any model that\nmeets the prescribed performance threshold is a valid FL solution, the choice\nof optimization algorithm and its dynamics play a crucial role in shaping the\nproperties of the resulting solutions. In particular, we study a primal-dual\napproach which dynamically re-weights the importance of each sample during\ntraining. To address the challenge of setting a meaningful threshold in\npractice, we introduce a relaxation of FL that incorporates slack variables of\nminimal norm. Our empirical analysis, spanning image classification, age\nregression, and preference optimization in large language models, demonstrates\nthat models trained via FL can learn from data while displaying improved tail\nbehavior compared to ERM, with only a marginal impact on average performance.",
+  "hf_url": "https://huggingface.co/papers/2501.14912",
+  "arxiv_url": "https://arxiv.org/abs/2501.14912",
+  "published_at": "2025-01-24T20:39:38.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/juan43ramirez/feasible-learning",
+  "org": null,
+  "tags": [
+    "Feasible Learning",
+    "sample-centric learning",
+    "feasibility problem",
+    "Empirical Risk Minimization",
+    "primal-dual approach",
+    "slack variables"
+  ],
+  "authors": [
+    "Juan Ramirez",
+    "Ignacio Hounie",
+    "Juan Elenter",
+    "Jose Gallego-Posada",
+    "Meraj Hashemizadeh",
+    "Alejandro Ribeiro",
+    "Simon Lacoste-Julien"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2501.14723",
+  "title": "CodeMonkeys: Scaling Test-Time Compute for Software Engineering",
+  "abstract": "Scaling test-time compute is a promising axis for improving LLM capabilities.\nHowever, test-time compute can be scaled in a variety of ways, and effectively\ncombining different approaches remains an active area of research. Here, we\nexplore this problem in the context of solving real-world GitHub issues from\nthe SWE-bench dataset. Our system, named CodeMonkeys, allows models to\niteratively edit a codebase by jointly generating and running a testing script\nalongside their draft edit. We sample many of these multi-turn trajectories for\nevery issue to generate a collection of candidate edits. This approach lets us\nscale \"serial\" test-time compute by increasing the number of iterations per\ntrajectory and \"parallel\" test-time compute by increasing the number of\ntrajectories per problem. With parallel scaling, we can amortize up-front costs\nacross multiple downstream samples, allowing us to identify relevant codebase\ncontext using the simple method of letting an LLM read every file. In order to\nselect between candidate edits, we combine voting using model-generated tests\nwith a final multi-turn trajectory dedicated to selection. Overall, CodeMonkeys\nresolves 57.4% of issues from SWE-bench Verified using a budget of\napproximately 2300 USD. Our selection method can also be used to combine\ncandidates from different sources. Selecting over an ensemble of edits from\nexisting top SWE-bench Verified submissions obtains a score of 66.2% and\noutperforms the best member of the ensemble on its own. We fully release our\ncode and data at https://scalingintelligence.stanford.edu/pubs/codemonkeys.",
+  "hf_url": "https://huggingface.co/papers/2501.14723",
+  "arxiv_url": "https://arxiv.org/abs/2501.14723",
+  "published_at": "2025-01-24T18:58:40.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/ScalingIntelligence/codemonkeys",
+  "org": null,
+  "tags": [
+    "test-time compute",
+    "LLM capabilities",
+    "iterative editing",
+    "test-time compute scaling",
+    "multi-turn trajectories",
+    "candidate edits",
+    "parallel scaling",
+    "up-front costs",
+    "model-generated tests",
+    "SWE-bench",
+    "CodeMonkeys"
+  ],
+  "authors": [
+    "Ryan Ehrlich",
+    "Bradley Brown",
+    "Jordan Juravsky",
+    "Ronald Clark",
+    "Christopher R\u00e9",
+    "Azalia Mirhoseini"
+  ]
+}

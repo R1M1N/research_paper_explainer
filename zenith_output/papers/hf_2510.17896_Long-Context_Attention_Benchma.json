@@ -1,0 +1,38 @@
+{
+  "id": "2510.17896",
+  "title": "Long-Context Attention Benchmark: From Kernel Efficiency to Distributed\n  Context Parallelism",
+  "abstract": "Transformer-based large language models (LLMs) have achieved remarkable\nsuccess, yet their standard attention mechanism incurs quadratic computation\nand memory costs with respect to sequence length, posing a major bottleneck for\nlong-context training. Prior work tackles this challenge along two directions:\n(1) kernel-level optimizations, which accelerate dense and sparse attention\noperators; and (2) module-level strategies, often referred to as distributed\nattention or context parallel training, which scale attention across multiple\ndevices. However, systematic evaluation still remains limited: operator-level\ncomparisons are often incomplete, while context parallel strategies are\ntypically framework-specific, with unclear performance analysis across\ncontexts. To address these gaps, we propose a unified benchmark that integrates\nrepresentative attention kernels and context parallel mechanisms with a modular\nand extensible interface for evaluation. The benchmark evaluates methods along\ntwo critical dimensions: (1) attention mask patterns, which strongly affect\nefficiency, scalability, and usability, and (2) sequence length and distributed\nscale, which determine performance under extreme long-context training. Through\ncomprehensive experiments on the cluster of up to 96 GPUs, our benchmark\nenables reproducible comparisons, highlights method-specific trade-offs, and\nprovides practical guidance for designing and deploying attention mechanisms in\nlong-context LLM training.",
+  "hf_url": "https://huggingface.co/papers/2510.17896",
+  "arxiv_url": "https://arxiv.org/abs/2510.17896",
+  "published_at": "2025-10-19T07:07:37.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Transformer-based large language models",
+    "attention mechanism",
+    "quadratic computation",
+    "memory costs",
+    "sequence length",
+    "kernel-level optimizations",
+    "dense attention",
+    "sparse attention",
+    "distributed attention",
+    "context parallel training",
+    "attention mask patterns",
+    "sequence length",
+    "distributed scale",
+    "long-context training",
+    "reproducible comparisons",
+    "method-specific trade-offs"
+  ],
+  "authors": [
+    "Tao Bu",
+    "Qiangang Wang",
+    "Bowen Zeng",
+    "Hanwen Sun",
+    "Yunpeng Huang",
+    "Chun Cao",
+    "Jingwei Xu"
+  ]
+}

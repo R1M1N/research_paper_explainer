@@ -1,0 +1,33 @@
+{
+  "id": "2601.18217",
+  "title": "Paying Less Generalization Tax: A Cross-Domain Generalization Study of RL Training for LLM Agents",
+  "abstract": "Generalist LLM agents are often post-trained on a narrow set of environments but deployed across far broader, unseen domains. In this work, we investigate the challenge of agentic post-training when the eventual test domains are unknown. Specifically, we analyze which properties of reinforcement learning (RL) environments and modeling choices have the greatest influence on out-of-domain performance. First, we identify two environment axes that strongly correlate with cross-domain generalization: (i) state information richness, i.e., the amount of information for the agent to process from the state, and (ii) planning complexity, estimated via goal reachability and trajectory length under a base policy. Notably, domain realism and text-level similarity are not the primary factors; for instance, the simple grid-world domain Sokoban leads to even stronger generalization in SciWorld than the more realistic ALFWorld. Motivated by these findings, we further show that increasing state information richness alone can already effectively improve cross-domain robustness. We propose a randomization technique, which is low-overhead and broadly applicable: add small amounts of distractive goal-irrelevant features to the state to make it richer without altering the task. Beyond environment-side properties, we also examine several modeling choices: (a) SFT warmup or mid-training helps prevent catastrophic forgetting during RL but undermines generalization to domains that are not included in the mid-training datamix; and (b) turning on step-by-step thinking during RL, while not always improving in-domain performance, plays a crucial role in preserving generalization.",
+  "hf_url": "https://huggingface.co/papers/2601.18217",
+  "arxiv_url": "https://arxiv.org/abs/2601.18217",
+  "published_at": "2026-01-26T07:07:03.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": "metaresearch",
+  "tags": [
+    "reinforcement learning",
+    "out-of-domain performance",
+    "state information richness",
+    "planning complexity",
+    "goal reachability",
+    "trajectory length",
+    "catastrophic forgetting",
+    "step-by-step thinking",
+    "randomization technique"
+  ],
+  "authors": [
+    "Zhihan Liu",
+    "Lin Guan",
+    "Yixin Nie",
+    "Kai Zhang",
+    "Zhuoqun Hao",
+    "Lin Chen",
+    "Asli Celikyilmaz",
+    "Zhaoran Wang",
+    "Na Zhang"
+  ]
+}

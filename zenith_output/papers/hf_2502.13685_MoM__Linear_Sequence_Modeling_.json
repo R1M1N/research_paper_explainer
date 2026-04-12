@@ -1,0 +1,32 @@
+{
+  "id": "2502.13685",
+  "title": "MoM: Linear Sequence Modeling with Mixture-of-Memories",
+  "abstract": "Linear sequence modeling methods, such as linear attention, state space\nmodeling, and linear RNNs, offer significant efficiency improvements by\nreducing the complexity of training and inference. However, these methods\ntypically compress the entire input sequence into a single fixed-size memory\nstate, which leads to suboptimal performance on recall-intensive downstream\ntasks. Drawing inspiration from neuroscience, particularly the brain's ability\nto maintain robust long-term memory while mitigating \"memory interference\", we\nintroduce a novel architecture called Mixture-of-Memories (MoM). MoM utilizes\nmultiple independent memory states, with a router network directing input\ntokens to specific memory states. This approach greatly enhances the overall\nmemory capacity while minimizing memory interference. As a result, MoM performs\nexceptionally well on recall-intensive tasks, surpassing existing linear\nsequence modeling techniques. Despite incorporating multiple memory states, the\ncomputation of each memory state remains linear in complexity, allowing MoM to\nretain the linear-complexity advantage during training, while\nconstant-complexity during inference. Our experimental results show that MoM\nsignificantly outperforms current linear sequence models on downstream language\ntasks, particularly recall-intensive tasks, and even achieves performance\ncomparable to Transformer models. The code is released at\nhttps://github.com/OpenSparseLLMs/MoM and is also released as a part of\nhttps://github.com/OpenSparseLLMs/Linear-MoE.",
+  "hf_url": "https://huggingface.co/papers/2502.13685",
+  "arxiv_url": "https://arxiv.org/abs/2502.13685",
+  "published_at": "2025-02-19T12:53:55.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/OpenSparseLLMs/MoM",
+  "org": null,
+  "tags": [
+    "linear attention",
+    "state space modeling",
+    "linear RNNs",
+    "Mixture-of-Memories",
+    "MoM",
+    "memory states",
+    "router network",
+    "memory interference",
+    "computational complexity",
+    "linear-complexity",
+    "constant-complexity",
+    "downstream language tasks"
+  ],
+  "authors": [
+    "Jusen Du",
+    "Weigao Sun",
+    "Disen Lan",
+    "Jiaxi Hu",
+    "Yu Cheng"
+  ]
+}

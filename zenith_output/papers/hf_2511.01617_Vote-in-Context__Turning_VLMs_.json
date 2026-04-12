@@ -1,0 +1,37 @@
+{
+  "id": "2511.01617",
+  "title": "Vote-in-Context: Turning VLMs into Zero-Shot Rank Fusers",
+  "abstract": "In the retrieval domain, candidates' fusion from heterogeneous retrievers is\na long-standing challenge, particularly for complex, multi-modal data such as\nvideos. While typical fusion techniques are training-free, they rely solely on\nrank or score signals, disregarding candidates' representations. This work\nintroduces Vote-in-Context (ViC), a generalized, training-free framework that\nre-thinks list-wise reranking and fusion as a zero-shot reasoning task for a\nVision-Language Model (VLM). The core insight is to serialize both content\nevidence and retriever metadata directly within the VLM's prompt, allowing the\nmodel to adaptively weigh retriever consensus against visual-linguistic\ncontent. We demonstrate the generality of this framework by applying it to the\nchallenging domain of cross-modal video retrieval. To this end, we introduce\nthe S-Grid, a compact serialization map that represents each video as an image\ngrid, optionally paired with subtitles to enable list-wise reasoning over video\ncandidates. ViC is evaluated both as a single-list reranker, where it\ndramatically improves the precision of individual retrievers, and as an\nensemble fuser, where it consistently outperforms strong baselines like\nCombSUM. Across video retrieval benchmarks including ActivityNet and VATEX, the\nframework establishes new state-of-the-art zero-shot retrieval performance,\ndemonstrating its effectiveness in handling complex visual and temporal signals\nalongside text. In zero-shot settings, ViC achieves Recall@1 scores of 87.1%\n(t2v) / 89.0% (v2t) on MSR-VTT and 99.6% (v2t) on VATEX, representing massive\ngains of up to +40 Recall@1 over previous state-of-the-art baselines. We\npresent ViC as a simple, reproducible, and highly effective recipe for turning\nmodern VLMs into powerful zero-shot rerankers and fusers. Code and resources\nare publicly available at: https://github.com/mohammad2012191/ViC",
+  "hf_url": "https://huggingface.co/papers/2511.01617",
+  "arxiv_url": "https://arxiv.org/abs/2511.01617",
+  "published_at": "2025-11-03T14:25:12.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/mohammad2012191/ViC",
+  "org": "KAUST",
+  "tags": [
+    "Vote-in-Context",
+    "ViC",
+    "Vision-Language Model",
+    "VLM",
+    "list-wise reranking",
+    "fusion",
+    "zero-shot reasoning",
+    "S-Grid",
+    "image grid",
+    "subtitles",
+    "list-wise reasoning",
+    "ensemble fuser",
+    "CombSUM",
+    "ActivityNet",
+    "VATEX",
+    "Recall@1",
+    "zero-shot retrieval"
+  ],
+  "authors": [
+    "Mohamed Eltahir",
+    "Ali Habibullah",
+    "Lama Ayash",
+    "Tanveer Hussain",
+    "Naeemullah Khan"
+  ]
+}

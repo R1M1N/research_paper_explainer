@@ -1,0 +1,38 @@
+{
+  "id": "2504.14239",
+  "title": "InfiGUI-R1: Advancing Multimodal GUI Agents from Reactive Actors to\n  Deliberative Reasoners",
+  "abstract": "Multimodal Large Language Models (MLLMs) have powered Graphical User\nInterface (GUI) Agents, showing promise in automating tasks on computing\ndevices. Recent works have begun exploring reasoning in GUI tasks with\nencouraging results. However, many current approaches rely on manually designed\nreasoning templates, which may result in reasoning that is not sufficiently\nrobust and adaptive for complex GUI environments. Meanwhile, some existing\nagents continue to operate as Reactive Actors, relying primarily on implicit\nreasoning that may lack sufficient depth for GUI tasks demanding planning and\nerror recovery. We argue that advancing these agents requires a shift from\nreactive acting towards acting based on deliberate reasoning. To facilitate\nthis transformation, we introduce InfiGUI-R1, an MLLM-based GUI agent developed\nthrough our Actor2Reasoner framework, a reasoning-centric, two-stage training\napproach designed to progressively evolve agents from Reactive Actors to\nDeliberative Reasoners. The first stage, Reasoning Injection, focuses on\nestablishing a basic reasoner. We employ Spatial Reasoning Distillation to\ntransfer cross-modal spatial reasoning capabilities from teacher models to\nMLLMs through trajectories with explicit reasoning steps, enabling models to\nintegrate GUI visual-spatial information with logical reasoning before action\ngeneration. The second stage, Deliberation Enhancement, refines the basic\nreasoner into a deliberative one using Reinforcement Learning. This stage\nintroduces two approaches: Sub-goal Guidance, which rewards models for\ngenerating accurate intermediate sub-goals, and Error Recovery Scenario\nConstruction, which creates failure-and-recovery training scenarios from\nidentified prone-to-error steps. Experimental results show InfiGUI-R1 achieves\nstrong performance in GUI grounding and trajectory tasks. Resources at\nhttps://github.com/Reallm-Labs/InfiGUI-R1.",
+  "hf_url": "https://huggingface.co/papers/2504.14239",
+  "arxiv_url": "https://arxiv.org/abs/2504.14239",
+  "published_at": "2025-04-19T09:25:55.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/reallm-labs/infigui-r1",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "MLLMs",
+    "Graphical User Interface",
+    "GUI",
+    "GUI Agents",
+    "Reactive Actors",
+    "Deliberative Reasoners",
+    "Actor2Reasoner",
+    "Reasoning Injection",
+    "Spatial Reasoning Distillation",
+    "Reinforcement Learning",
+    "Sub-goal Guidance",
+    "Error Recovery Scenario Construction",
+    "GUI grounding",
+    "trajectory tasks"
+  ],
+  "authors": [
+    "Yuhang Liu",
+    "Pengxiang Li",
+    "Congkai Xie",
+    "Xavier Hu",
+    "Xiaotian Han",
+    "Shengyu Zhang",
+    "Hongxia Yang",
+    "Fei Wu"
+  ]
+}

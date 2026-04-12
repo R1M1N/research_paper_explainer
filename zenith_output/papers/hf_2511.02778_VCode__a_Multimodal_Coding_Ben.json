@@ -1,0 +1,34 @@
+{
+  "id": "2511.02778",
+  "title": "VCode: a Multimodal Coding Benchmark with SVG as Symbolic Visual\n  Representation",
+  "abstract": "Code has emerged as a precise and executable medium for reasoning and action\nin the agent era. Yet, progress has largely focused on language-centric tasks\nsuch as program synthesis and debugging, leaving visual-centric coding\nunderexplored. Inspired by how humans reason over sketches, we advocate SVG\ncode as a compact, interpretable, and executable visual representation. We\nintroduce VCode, a benchmark that reframes multimodal understanding as code\ngeneration: given an image, a model must produce SVG that preserves symbolic\nmeaning for downstream reasoning. VCode covers three domains - general\ncommonsense (MM-Vet), professional disciplines (MMMU), and visual-centric\nperception (CV-Bench). To assess symbolic fidelity, we propose CodeVQA, a novel\nevaluation protocol in which a policy model answers questions over rendered\nSVGs; correct answers indicate faithful symbolic preservation. Empirically,\nfrontier VLMs struggle to generate faithful SVGs, revealing a persistent gap\nbetween language-centric and visual-centric coding. To close this gap, we\nintroduce VCoder, an agentic framework that augments VLMs along two axes: (i)\nThinking with Revision, which iteratively analyzes discrepancies and refines\nSVG code; and (ii) Acting with Visual Tools, where detectors and parsers supply\nstructured cues such as objects, shapes, and text beyond the model's intrinsic\ncapacity. Across benchmarks, frontier VLMs with strong reasoning capabilities\nscore well overall yet remain limited in professional knowledge and 3D\nreasoning. VCoder delivers a 12.3-point overall gain over the top-performing\nClaude-4-Opus. Human studies show that both humans and VLMs perform worse on\nrendered SVGs, their consistency reveals the promise of symbolic visual\nrepresentation. The benchmark and code are available at\nhttps://github.com/CSU-JPG/VCode.",
+  "hf_url": "https://huggingface.co/papers/2511.02778",
+  "arxiv_url": "https://arxiv.org/abs/2511.02778",
+  "published_at": "2025-11-04T18:00:18.000Z",
+  "upvotes": 102,
+  "github_url": "https://github.com/CSU-JPG/VCode",
+  "org": "CSU-JPG",
+  "tags": [
+    "SVG",
+    "VCode",
+    "multimodal understanding",
+    "code generation",
+    "CodeVQA",
+    "VLMs",
+    "Thinking with Revision",
+    "Acting with Visual Tools",
+    "professional knowledge",
+    "3D reasoning",
+    "VCoder"
+  ],
+  "authors": [
+    "Kevin Qinghong Lin",
+    "Yuhao Zheng",
+    "Hangyu Ran",
+    "Dantong Zhu",
+    "Dongxing Mao",
+    "Linjie Li",
+    "Philip Torr",
+    "Alex Jinpeng Wang"
+  ]
+}

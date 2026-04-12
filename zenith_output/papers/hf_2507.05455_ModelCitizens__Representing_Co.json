@@ -1,0 +1,31 @@
+{
+  "id": "2507.05455",
+  "title": "ModelCitizens: Representing Community Voices in Online Safety",
+  "abstract": "Automatic toxic language detection is critical for creating safe, inclusive\nonline spaces. However, it is a highly subjective task, with perceptions of\ntoxic language shaped by community norms and lived experience. Existing\ntoxicity detection models are typically trained on annotations that collapse\ndiverse annotator perspectives into a single ground truth, erasing important\ncontext-specific notions of toxicity such as reclaimed language. To address\nthis, we introduce MODELCITIZENS, a dataset of 6.8K social media posts and 40K\ntoxicity annotations across diverse identity groups. To capture the role of\nconversational context on toxicity, typical of social media posts, we augment\nMODELCITIZENS posts with LLM-generated conversational scenarios.\nState-of-the-art toxicity detection tools (e.g. OpenAI Moderation API,\nGPT-o4-mini) underperform on MODELCITIZENS, with further degradation on\ncontext-augmented posts. Finally, we release LLAMACITIZEN-8B and\nGEMMACITIZEN-12B, LLaMA- and Gemma-based models finetuned on MODELCITIZENS,\nwhich outperform GPT-o4-mini by 5.5% on in-distribution evaluations. Our\nfindings highlight the importance of community-informed annotation and modeling\nfor inclusive content moderation. The data, models and code are available at\nhttps://github.com/asuvarna31/modelcitizens.",
+  "hf_url": "https://huggingface.co/papers/2507.05455",
+  "arxiv_url": "https://arxiv.org/abs/2507.05455",
+  "published_at": "2025-07-07T20:15:18.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/asuvarna31/modelcitizens",
+  "org": null,
+  "tags": [
+    "MODELCITIZENS",
+    "LLM-generated conversational scenarios",
+    "OpenAI Moderation API",
+    "GPT-o4-mini",
+    "LLAMACITIZEN-8B",
+    "GEMMACITIZEN-12B",
+    "LLaMA",
+    "Gemma",
+    "in-distribution evaluations"
+  ],
+  "authors": [
+    "Ashima Suvarna",
+    "Christina Chance",
+    "Karolina Naranjo",
+    "Hamid Palangi",
+    "Sophie Hao",
+    "Thomas Hartvigsen",
+    "Saadia Gabriel"
+  ]
+}

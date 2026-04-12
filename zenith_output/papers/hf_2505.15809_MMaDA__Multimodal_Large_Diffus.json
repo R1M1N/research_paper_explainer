@@ -1,0 +1,35 @@
+{
+  "id": "2505.15809",
+  "title": "MMaDA: Multimodal Large Diffusion Language Models",
+  "abstract": "We introduce MMaDA, a novel class of multimodal diffusion foundation models\ndesigned to achieve superior performance across diverse domains such as textual\nreasoning, multimodal understanding, and text-to-image generation. The approach\nis distinguished by three key innovations: (i) MMaDA adopts a unified diffusion\narchitecture with a shared probabilistic formulation and a modality-agnostic\ndesign, eliminating the need for modality-specific components. This\narchitecture ensures seamless integration and processing across different data\ntypes. (ii) We implement a mixed long chain-of-thought (CoT) fine-tuning\nstrategy that curates a unified CoT format across modalities. By aligning\nreasoning processes between textual and visual domains, this strategy\nfacilitates cold-start training for the final reinforcement learning (RL)\nstage, thereby enhancing the model's ability to handle complex tasks from the\noutset. (iii) We propose UniGRPO, a unified policy-gradient-based RL algorithm\nspecifically tailored for diffusion foundation models. Utilizing diversified\nreward modeling, UniGRPO unifies post-training across both reasoning and\ngeneration tasks, ensuring consistent performance improvements. Experimental\nresults demonstrate that MMaDA-8B exhibits strong generalization capabilities\nas a unified multimodal foundation model. It surpasses powerful models like\nLLaMA-3-7B and Qwen2-7B in textual reasoning, outperforms Show-o and SEED-X in\nmultimodal understanding, and excels over SDXL and Janus in text-to-image\ngeneration. These achievements highlight MMaDA's effectiveness in bridging the\ngap between pretraining and post-training within unified diffusion\narchitectures, providing a comprehensive framework for future research and\ndevelopment. We open-source our code and trained models at:\nhttps://github.com/Gen-Verse/MMaDA",
+  "hf_url": "https://huggingface.co/papers/2505.15809",
+  "arxiv_url": "https://arxiv.org/abs/2505.15809",
+  "published_at": "2025-05-21T17:59:05.000Z",
+  "upvotes": 98,
+  "github_url": "https://github.com/Gen-Verse/MMaDA",
+  "org": null,
+  "tags": [
+    "multimodal diffusion foundation models",
+    "unified diffusion architecture",
+    "modality-agnostic design",
+    "mixed long chain-of-thought fine-tuning",
+    "cold-start training",
+    "reinforcement learning",
+    "UniGRPO",
+    "policy-gradient-based RL algorithm",
+    "diversified reward modeling",
+    "generalization capabilities",
+    "textual reasoning",
+    "multimodal understanding",
+    "text-to-image generation"
+  ],
+  "authors": [
+    "Ling Yang",
+    "Ye Tian",
+    "Bowen Li",
+    "Xinchen Zhang",
+    "Ke Shen",
+    "Yunhai Tong",
+    "Mengdi Wang"
+  ]
+}

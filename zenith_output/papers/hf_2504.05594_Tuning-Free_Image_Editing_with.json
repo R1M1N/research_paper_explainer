@@ -1,0 +1,30 @@
+{
+  "id": "2504.05594",
+  "title": "Tuning-Free Image Editing with Fidelity and Editability via Unified\n  Latent Diffusion Model",
+  "abstract": "Balancing fidelity and editability is essential in text-based image editing\n(TIE), where failures commonly lead to over- or under-editing issues. Existing\nmethods typically rely on attention injections for structure preservation and\nleverage the inherent text alignment capabilities of pre-trained text-to-image\n(T2I) models for editability, but they lack explicit and unified mechanisms to\nproperly balance these two objectives. In this work, we introduce UnifyEdit, a\ntuning-free method that performs diffusion latent optimization to enable a\nbalanced integration of fidelity and editability within a unified framework.\nUnlike direct attention injections, we develop two attention-based constraints:\na self-attention (SA) preservation constraint for structural fidelity, and a\ncross-attention (CA) alignment constraint to enhance text alignment for\nimproved editability. However, simultaneously applying both constraints can\nlead to gradient conflicts, where the dominance of one constraint results in\nover- or under-editing. To address this challenge, we introduce an adaptive\ntime-step scheduler that dynamically adjusts the influence of these\nconstraints, guiding the diffusion latent toward an optimal balance. Extensive\nquantitative and qualitative experiments validate the effectiveness of our\napproach, demonstrating its superiority in achieving a robust balance between\nstructure preservation and text alignment across various editing tasks,\noutperforming other state-of-the-art methods. The source code will be available\nat https://github.com/CUC-MIPG/UnifyEdit.",
+  "hf_url": "https://huggingface.co/papers/2504.05594",
+  "arxiv_url": "https://arxiv.org/abs/2504.05594",
+  "published_at": "2025-04-08T01:02:50.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/CUC-MIPG/UnifyEdit",
+  "org": "CUC-MIPG",
+  "tags": [
+    "diffusion latent optimization",
+    "self-attention",
+    "cross-attention",
+    "adaptive time-step scheduler",
+    "structure preservation",
+    "text alignment",
+    "text-based image editing",
+    "T2I models",
+    "over-editing",
+    "under-editing"
+  ],
+  "authors": [
+    "Qi Mao",
+    "Lan Chen",
+    "Yuchao Gu",
+    "Mike Zheng Shou",
+    "Ming-Hsuan Yang"
+  ]
+}

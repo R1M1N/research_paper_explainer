@@ -1,0 +1,27 @@
+{
+  "id": "2601.03926",
+  "title": "Doc-PP: Document Policy Preservation Benchmark for Large Vision-Language Models",
+  "abstract": "The deployment of Large Vision-Language Models (LVLMs) for real-world document question answering is often constrained by dynamic, user-defined policies that dictate information disclosure based on context. While ensuring adherence to these explicit constraints is critical, existing safety research primarily focuses on implicit social norms or text-only settings, overlooking the complexities of multimodal documents. In this paper, we introduce Doc-PP (Document Policy Preservation Benchmark), a novel benchmark constructed from real-world reports requiring reasoning across heterogeneous visual and textual elements under strict non-disclosure policies. Our evaluation highlights a systemic Reasoning-Induced Safety Gap: models frequently leak sensitive information when answers must be inferred through complex synthesis or aggregated across modalities, effectively circumventing existing safety constraints. Furthermore, we identify that providing extracted text improves perception but inadvertently facilitates leakage. To address these vulnerabilities, we propose DVA (Decompose-Verify-Aggregation), a structural inference framework that decouples reasoning from policy verification. Experimental results demonstrate that DVA significantly outperforms standard prompting defenses, offering a robust baseline for policy-compliant document understanding",
+  "hf_url": "https://huggingface.co/papers/2601.03926",
+  "arxiv_url": "https://arxiv.org/abs/2601.03926",
+  "published_at": "2026-01-07T13:45:39.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/hwanchang00/doc-pp",
+  "org": null,
+  "tags": [
+    "Large Vision-Language Models",
+    "Document Policy Preservation Benchmark",
+    "Reasoning-Induced Safety Gap",
+    "Decompose-Verify-Aggregation",
+    "policy compliance",
+    "information leakage",
+    "multimodal documents",
+    "visual reasoning",
+    "textual elements"
+  ],
+  "authors": [
+    "Haeun Jang",
+    "Hwan Chang",
+    "Hwanhee Lee"
+  ]
+}

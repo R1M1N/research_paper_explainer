@@ -1,0 +1,30 @@
+{
+  "id": "2503.16188",
+  "title": "CLS-RL: Image Classification with Rule-Based Reinforcement Learning",
+  "abstract": "Classification is a core task in machine learning. Recent research has shown\nthat although Multimodal Large Language Models (MLLMs) are initially poor at\nimage classification, fine-tuning them with an adequate amount of data can\nsignificantly enhance their performance, making them comparable to SOTA\nclassification models. However, acquiring large-scale labeled data is\nexpensive. In this paper, we explore few-shot MLLM classification fine-tuning.\nWe found that SFT can cause severe overfitting issues and may even degrade\nperformance over the zero-shot approach. To address this challenge, inspired by\nthe recent successes in rule-based reinforcement learning, we propose CLS-RL,\nwhich uses verifiable signals as reward to fine-tune MLLMs. We discovered that\nCLS-RL outperforms SFT in most datasets and has a much higher average accuracy\non both base-to-new and few-shot learning setting. Moreover, we observed a\nfree-lunch phenomenon for CLS-RL; when models are fine-tuned on a particular\ndataset, their performance on other distinct datasets may also improve over\nzero-shot models, even if those datasets differ in distribution and class\nnames. This suggests that RL-based methods effectively teach models the\nfundamentals of classification. Lastly, inspired by recent works in inference\ntime thinking, we re-examine the `thinking process' during fine-tuning, a\ncritical aspect of RL-based methods, in the context of visual classification.\nWe question whether such tasks require extensive thinking process during\nfine-tuning, proposing that this may actually detract from performance. Based\non this premise, we introduce the No-Thinking-CLS-RL method, which minimizes\nthinking processes during training by setting an equality accuracy reward. Our\nfindings indicate that, with much less fine-tuning time, No-Thinking-CLS-RL\nmethod achieves superior in-domain performance and generalization capabilities\nthan CLS-RL.",
+  "hf_url": "https://huggingface.co/papers/2503.16188",
+  "arxiv_url": "https://arxiv.org/abs/2503.16188",
+  "published_at": "2025-03-20T14:37:45.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/minglllli/CLS-RL",
+  "org": null,
+  "tags": [
+    "Multimodal Large Language Models",
+    "few-shot fine-tuning",
+    "SFT",
+    "rule-based reinforcement learning",
+    "CLS-RL",
+    "few-shot learning",
+    "zero-shot models",
+    "free-lunch phenomenon",
+    "inference time thinking",
+    "No-Thinking-CLS-RL"
+  ],
+  "authors": [
+    "Ming Li",
+    "Shitian Zhao",
+    "Jike Zhong",
+    "Yuxiang Lai",
+    "Kaipeng Zhang"
+  ]
+}

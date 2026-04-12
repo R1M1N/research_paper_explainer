@@ -1,0 +1,33 @@
+{
+  "id": "2509.01644",
+  "title": "OpenVision 2: A Family of Generative Pretrained Visual Encoders for\n  Multimodal Learning",
+  "abstract": "This paper provides a simplification on OpenVision's architecture and loss\ndesign for enhancing its training efficiency. Following the prior\nvision-language pretraining works CapPa and AIMv2, as well as modern multimodal\ndesigns like LLaVA, our changes are straightforward: we remove the text encoder\n(and therefore the contrastive loss), retaining only the captioning loss as a\npurely generative training signal. We name this new version OpenVision 2. The\ninitial results are promising: despite this simplification, OpenVision 2\ncompetitively matches the original model's performance on a broad set of\nmultimodal benchmarks while substantially cutting both training time and memory\nconsumption. For example, with ViT-L/14, it reduces training time by about 1.5x\n(from 83h to 57h), and memory usage by about 1.8x (from 24.5GB to 13.8GB,\nequivalently allowing the maximum batch size to grow from 2k to 8k). This\nsuperior training efficiency also allows us to scale far beyond the largest\nvision encoder used in OpenVision, reaching more than 1 billion parameters. We\nhold a strong belief that this lightweight, generative-only paradigm is\ncompelling for future vision encoder development in multimodal foundation\nmodels.",
+  "hf_url": "https://huggingface.co/papers/2509.01644",
+  "arxiv_url": "https://arxiv.org/abs/2509.01644",
+  "published_at": "2025-09-01T17:38:21.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/UCSC-VLAA/OpenVision",
+  "org": null,
+  "tags": [
+    "OpenVision",
+    "text encoder",
+    "contrastive loss",
+    "captioning loss",
+    "multimodal benchmarks",
+    "training time",
+    "memory consumption",
+    "ViT-L/14",
+    "batch size",
+    "vision encoder",
+    "multimodal foundation models"
+  ],
+  "authors": [
+    "Yanqing Liu",
+    "Xianhang Li",
+    "Letian Zhang",
+    "Zirui Wang",
+    "Zeyu Zheng",
+    "Yuyin Zhou",
+    "Cihang Xie"
+  ]
+}

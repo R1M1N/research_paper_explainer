@@ -1,0 +1,32 @@
+{
+  "id": "2506.00996",
+  "title": "Temporal In-Context Fine-Tuning for Versatile Control of Video Diffusion\n  Models",
+  "abstract": "Recent advances in text-to-video diffusion models have enabled high-quality\nvideo synthesis, but controllable generation remains challenging, particularly\nunder limited data and compute. Existing fine-tuning methods for conditional\ngeneration often rely on external encoders or architectural modifications,\nwhich demand large datasets and are typically restricted to spatially aligned\nconditioning, limiting flexibility and scalability. In this work, we introduce\nTemporal In-Context Fine-Tuning (TIC-FT), an efficient and versatile approach\nfor adapting pretrained video diffusion models to diverse conditional\ngeneration tasks. Our key idea is to concatenate condition and target frames\nalong the temporal axis and insert intermediate buffer frames with\nprogressively increasing noise levels. These buffer frames enable smooth\ntransitions, aligning the fine-tuning process with the pretrained model's\ntemporal dynamics. TIC-FT requires no architectural changes and achieves strong\nperformance with as few as 10-30 training samples. We validate our method\nacross a range of tasks, including image-to-video and video-to-video\ngeneration, using large-scale base models such as CogVideoX-5B and Wan-14B.\nExtensive experiments show that TIC-FT outperforms existing baselines in both\ncondition fidelity and visual quality, while remaining highly efficient in both\ntraining and inference. For additional results, visit\nhttps://kinam0252.github.io/TIC-FT/",
+  "hf_url": "https://huggingface.co/papers/2506.00996",
+  "arxiv_url": "https://arxiv.org/abs/2506.00996",
+  "published_at": "2025-06-01T12:57:43.000Z",
+  "upvotes": 40,
+  "github_url": "https://github.com/kinam0252/TIC-FT",
+  "org": null,
+  "tags": [
+    "text-to-video diffusion models",
+    "fine-tuning",
+    "external encoders",
+    "architectural modifications",
+    "Temporal In-Context Fine-Tuning",
+    "condition and target frames",
+    "buffer frames",
+    "noise levels",
+    "smooth transitions",
+    "pretrained video diffusion models",
+    "image-to-video generation",
+    "video-to-video generation",
+    "CogVideoX-5B",
+    "Wan-14B"
+  ],
+  "authors": [
+    "Kinam Kim",
+    "Junha Hyung",
+    "Jaegul Choo"
+  ]
+}

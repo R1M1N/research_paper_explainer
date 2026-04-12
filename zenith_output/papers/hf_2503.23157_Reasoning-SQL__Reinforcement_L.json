@@ -1,0 +1,34 @@
+{
+  "id": "2503.23157",
+  "title": "Reasoning-SQL: Reinforcement Learning with SQL Tailored Partial Rewards\n  for Reasoning-Enhanced Text-to-SQL",
+  "abstract": "Text-to-SQL is a challenging task involving multiple reasoning-intensive\nsubtasks, including natural language understanding, database schema\ncomprehension, and precise SQL query formulation. Existing approaches often\nrely on handcrafted reasoning paths with inductive biases that can limit their\noverall effectiveness. Motivated by the recent success of reasoning-enhanced\nmodels such as DeepSeek R1 and OpenAI o1, which effectively leverage\nreward-driven self-exploration to enhance reasoning capabilities and\ngeneralization, we propose a novel set of partial rewards tailored specifically\nfor the Text-to-SQL task. Our reward set includes schema-linking, AI feedback,\nn-gram similarity, and syntax check, explicitly designed to address the reward\nsparsity issue prevalent in reinforcement learning (RL). Leveraging group\nrelative policy optimization (GRPO), our approach explicitly encourages large\nlanguage models (LLMs) to develop intrinsic reasoning skills necessary for\naccurate SQL query generation. With models of different sizes, we demonstrate\nthat RL-only training with our proposed rewards consistently achieves higher\naccuracy and superior generalization compared to supervised fine-tuning (SFT).\nRemarkably, our RL-trained 14B-parameter model significantly outperforms larger\nproprietary models, e.g. o3-mini by 4% and Gemini-1.5-Pro-002 by 3% on the BIRD\nbenchmark. These highlight the efficacy of our proposed RL-training framework\nwith partial rewards for enhancing both accuracy and reasoning capabilities in\nText-to-SQL tasks.",
+  "hf_url": "https://huggingface.co/papers/2503.23157",
+  "arxiv_url": "https://arxiv.org/abs/2503.23157",
+  "published_at": "2025-03-29T17:29:30.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Text-to-SQL",
+    "natural language understanding",
+    "database schema comprehension",
+    "SQL query formulation",
+    "reward-driven self-exploration",
+    "reinforcement learning",
+    "reward sparsity",
+    "group relative policy optimization",
+    "large language models",
+    "intrinsic reasoning skills",
+    "BIRD benchmark"
+  ],
+  "authors": [
+    "Mohammadreza Pourreza",
+    "Shayan Talaei",
+    "Ruoxi Sun",
+    "Xingchen Wan",
+    "Hailong Li",
+    "Azalia Mirhoseini",
+    "Amin Saberi",
+    "Sercan \"O. Arik"
+  ]
+}

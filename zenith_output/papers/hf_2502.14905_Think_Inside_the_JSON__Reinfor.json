@@ -1,0 +1,31 @@
+{
+  "id": "2502.14905",
+  "title": "Think Inside the JSON: Reinforcement Strategy for Strict LLM Schema\n  Adherence",
+  "abstract": "In this paper, we address the challenge of enforcing strict schema adherence\nin large language model (LLM) generation by leveraging LLM reasoning\ncapabilities. Building on the DeepSeek R1 reinforcement learning framework, our\napproach trains structured reasoning skills of a 1.5B parameter model through a\nnovel pipeline that combines synthetic reasoning dataset construction with\ncustom reward functions under Group Relative Policy Optimization (GRPO).\nSpecifically, we first perform R1 reinforcement learning on a 20K sample\nunstructured-to-structured dataset, mirroring the original DeepSeek R1 methods,\nto establish core reasoning abilities. Subsequently, we performed supervised\nfine-tuning on a separate 10K reasoning sample dataset, focusing on refining\nschema adherence for downstream tasks. Despite the relatively modest training\nscope, requiring approximately 20 hours on an 8xH100 GPU cluster for GRPO\ntraining and 3 hours on 1xA100 for SFT, our model demonstrates robust\nperformance in enforcing schema consistency. We compare our ThinkJSON approach\nagainst the original DeepSeek R1 (671B), distilled versions of DeepSeek R1\n(Qwen-1.5B and Qwen-7B), and Gemini 2.0 Flash (70B), showcasing its\neffectiveness in real-world applications. Our results underscore the practical\nutility of a resource-efficient framework for schema-constrained text\ngeneration.",
+  "hf_url": "https://huggingface.co/papers/2502.14905",
+  "arxiv_url": "https://arxiv.org/abs/2502.14905",
+  "published_at": "2025-02-18T16:44:55.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "DeepSeek R1",
+    "reinforcement learning",
+    "structured reasoning",
+    "synthetic reasoning dataset",
+    "custom reward functions",
+    "Group Relative Policy Optimization (GRPO)",
+    "supervised fine-tuning",
+    "schema adherence",
+    "ThinkJSON",
+    "DeepSeek R1",
+    "Qwen-1.5B",
+    "Qwen-7B",
+    "Gemini 2.0 Flash"
+  ],
+  "authors": [
+    "Bhavik Agarwal",
+    "Ishan Joshi",
+    "Viktoria Rojkova"
+  ]
+}

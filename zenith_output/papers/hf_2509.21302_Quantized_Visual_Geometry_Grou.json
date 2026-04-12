@@ -1,0 +1,36 @@
+{
+  "id": "2509.21302",
+  "title": "Quantized Visual Geometry Grounded Transformer",
+  "abstract": "Learning-based 3D reconstruction models, represented by Visual Geometry\nGrounded Transformers (VGGTs), have made remarkable progress with the use of\nlarge-scale transformers. Their prohibitive computational and memory costs\nseverely hinder real-world deployment. Post-Training Quantization (PTQ) has\nbecome a common practice for compressing and accelerating models. However, we\nempirically observe that PTQ faces unique obstacles when compressing\nbillion-scale VGGTs: the data-independent special tokens induce heavy-tailed\nactivation distributions, while the multi-view nature of 3D data makes\ncalibration sample selection highly unstable. This paper proposes the first\nQuantization framework for VGGTs, namely QuantVGGT. This mainly relies on two\ntechnical contributions: First, we introduce Dual-Smoothed Fine-Grained\nQuantization, which integrates pre-global Hadamard rotation and post-local\nchannel smoothing to mitigate heavy-tailed distributions and inter-channel\nvariance robustly. Second, we design Noise-Filtered Diverse Sampling, which\nfilters outliers via deep-layer statistics and constructs frame-aware diverse\ncalibration clusters to ensure stable quantization ranges. Comprehensive\nexperiments demonstrate that QuantVGGT achieves the state-of-the-art results\nacross different benchmarks and bit-width, surpassing the previous\nstate-of-the-art generic quantization method with a great margin. We highlight\nthat our 4-bit QuantVGGT can deliver a 3.7times memory reduction and\n2.5times acceleration in real-hardware inference, while maintaining\nreconstruction accuracy above 98\\% of its full-precision counterpart. This\ndemonstrates the vast advantages and practicality of QuantVGGT in\nresource-constrained scenarios. Our code is released in\nhttps://github.com/wlfeng0509/QuantVGGT.",
+  "hf_url": "https://huggingface.co/papers/2509.21302",
+  "arxiv_url": "https://arxiv.org/abs/2509.21302",
+  "published_at": "2025-09-25T15:17:11.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/wlfeng0509/QuantVGGT",
+  "org": null,
+  "tags": [
+    "Visual Geometry Grounded Transformers",
+    "VGGTs",
+    "Post-Training Quantization",
+    "PTQ",
+    "Dual-Smoothed Fine-Grained Quantization",
+    "Hadamard rotation",
+    "channel smoothing",
+    "Noise-Filtered Diverse Sampling",
+    "frame-aware diverse calibration clusters",
+    "real-hardware inference"
+  ],
+  "authors": [
+    "Weilun Feng",
+    "Haotong Qin",
+    "Mingqiang Wu",
+    "Chuanguang Yang",
+    "Yuqi Li",
+    "Xiangqi Li",
+    "Zhulin An",
+    "Libo Huang",
+    "Yulun Zhang",
+    "Michele Magno",
+    "Yongjun Xu"
+  ]
+}

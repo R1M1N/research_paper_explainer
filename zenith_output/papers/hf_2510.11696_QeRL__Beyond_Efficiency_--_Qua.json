@@ -1,0 +1,40 @@
+{
+  "id": "2510.11696",
+  "title": "QeRL: Beyond Efficiency -- Quantization-enhanced Reinforcement Learning\n  for LLMs",
+  "abstract": "We propose QeRL, a Quantization-enhanced Reinforcement Learning framework for\nlarge language models (LLMs). While RL is essential for LLMs' reasoning\ncapabilities, it is resource-intensive, requiring substantial GPU memory and\nlong rollout durations. QeRL addresses these issues by combining NVFP4\nquantization with Low-Rank Adaptation (LoRA), accelerating rollout phase of RL\nwhile reducing memory overhead. Beyond efficiency, our findings show that\nquantization noise increases policy entropy, enhancing exploration, and\nenabling the discovery of better strategies during RL. To further optimize\nexploration, QeRL introduces an Adaptive Quantization Noise (AQN) mechanism,\nwhich dynamically adjusts noise during training. Experiments demonstrate that\nQeRL delivers over 1.5 times speedup in the rollout phase. Moreover, this is\nthe first framework to enable RL training of a 32B LLM on a single H100 80GB\nGPU, while delivering overall speedups for RL training. It also achieves faster\nreward growth and higher final accuracy than 16-bit LoRA and QLoRA, while\nmatching the performance of full-parameter fine-tuning on mathematical\nbenchmarks such as GSM8K (90.8%) and MATH 500 (77.4%) in the 7B model. These\nresults establish QeRL as an efficient and effective framework for RL training\nin LLMs.",
+  "hf_url": "https://huggingface.co/papers/2510.11696",
+  "arxiv_url": "https://arxiv.org/abs/2510.11696",
+  "published_at": "2025-10-13T17:55:09.000Z",
+  "upvotes": 181,
+  "github_url": "https://github.com/NVlabs/QeRL",
+  "org": "nvidia",
+  "tags": [
+    "NVFP4 quantization",
+    "Low-Rank Adaptation (LoRA)",
+    "Adaptive Quantization Noise (AQN)",
+    "reinforcement learning",
+    "large language models (LLMs)",
+    "rollout phase",
+    "policy entropy",
+    "exploration",
+    "reward growth",
+    "GSM8K",
+    "MATH 500"
+  ],
+  "authors": [
+    "Wei Huang",
+    "Yi Ge",
+    "Shuai Yang",
+    "Yicheng Xiao",
+    "Huizi Mao",
+    "Yujun Lin",
+    "Hanrong Ye",
+    "Sifei Liu",
+    "Ka Chun Cheung",
+    "Hongxu Yin",
+    "Yao Lu",
+    "Xiaojuan Qi",
+    "Song Han",
+    "Yukang Chen"
+  ]
+}

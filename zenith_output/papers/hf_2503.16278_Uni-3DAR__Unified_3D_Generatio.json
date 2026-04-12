@@ -1,0 +1,31 @@
+{
+  "id": "2503.16278",
+  "title": "Uni-3DAR: Unified 3D Generation and Understanding via Autoregression on\n  Compressed Spatial Tokens",
+  "abstract": "Recent advancements in large language models and their multi-modal extensions\nhave demonstrated the effectiveness of unifying generation and understanding\nthrough autoregressive next-token prediction. However, despite the critical\nrole of 3D structural generation and understanding ({3D GU}) in AI for science,\nthese tasks have largely evolved independently, with autoregressive methods\nremaining underexplored. To bridge this gap, we introduce Uni-3DAR, a unified\nframework that seamlessly integrates {3D GU} tasks via autoregressive\nprediction. At its core, Uni-3DAR employs a novel hierarchical tokenization\nthat compresses 3D space using an octree, leveraging the inherent sparsity of\n3D structures. It then applies an additional tokenization for fine-grained\nstructural details, capturing key attributes such as atom types and precise\nspatial coordinates in microscopic 3D structures. We further propose two\noptimizations to enhance efficiency and effectiveness. The first is a two-level\nsubtree compression strategy, which reduces the octree token sequence by up to\n8x. The second is a masked next-token prediction mechanism tailored for\ndynamically varying token positions, significantly boosting model performance.\nBy combining these strategies, Uni-3DAR successfully unifies diverse {3D GU}\ntasks within a single autoregressive framework. Extensive experiments across\nmultiple microscopic {3D GU} tasks, including molecules, proteins, polymers,\nand crystals, validate its effectiveness and versatility. Notably, Uni-3DAR\nsurpasses previous state-of-the-art diffusion models by a substantial margin,\nachieving up to 256\\% relative improvement while delivering inference speeds up\nto 21.8x faster. The code is publicly available at\nhttps://github.com/dptech-corp/Uni-3DAR.",
+  "hf_url": "https://huggingface.co/papers/2503.16278",
+  "arxiv_url": "https://arxiv.org/abs/2503.16278",
+  "published_at": "2025-03-20T16:07:04.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/dptech-corp/Uni-3DAR",
+  "org": null,
+  "tags": [
+    "unified framework",
+    "3D GU",
+    "autoregressive next-token prediction",
+    "hierarchical tokenization",
+    "octree",
+    "subtree compression",
+    "masked next-token prediction",
+    "diffusion models"
+  ],
+  "authors": [
+    "Shuqi Lu",
+    "Haowei Lin",
+    "Lin Yao",
+    "Zhifeng Gao",
+    "Xiaohong Ji",
+    "Weinan E",
+    "Linfeng Zhang",
+    "Guolin Ke"
+  ]
+}

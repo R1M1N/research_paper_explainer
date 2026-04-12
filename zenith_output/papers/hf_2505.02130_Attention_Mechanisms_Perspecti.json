@@ -1,0 +1,29 @@
+{
+  "id": "2505.02130",
+  "title": "Attention Mechanisms Perspective: Exploring LLM Processing of\n  Graph-Structured Data",
+  "abstract": "Attention mechanisms are critical to the success of large language models\n(LLMs), driving significant advancements in multiple fields. However, for\ngraph-structured data, which requires emphasis on topological connections, they\nfall short compared to message-passing mechanisms on fixed links, such as those\nemployed by Graph Neural Networks (GNNs). This raises a question: ``Does\nattention fail for graphs in natural language settings?'' Motivated by these\nobservations, we embarked on an empirical study from the perspective of\nattention mechanisms to explore how LLMs process graph-structured data. The\ngoal is to gain deeper insights into the attention behavior of LLMs over graph\nstructures. We uncovered unique phenomena regarding how LLMs apply attention to\ngraph-structured data and analyzed these findings to improve the modeling of\nsuch data by LLMs. The primary findings of our research are: 1) While LLMs can\nrecognize graph data and capture text-node interactions, they struggle to model\ninter-node relationships within graph structures due to inherent architectural\nconstraints. 2) The attention distribution of LLMs across graph nodes does not\nalign with ideal structural patterns, indicating a failure to adapt to graph\ntopology nuances. 3) Neither fully connected attention nor fixed connectivity\nis optimal; each has specific limitations in its application scenarios.\nInstead, intermediate-state attention windows improve LLM training performance\nand seamlessly transition to fully connected windows during inference. Source\ncode: https://github.com/millioniron/LLM_exploration{LLM4Exploration}",
+  "hf_url": "https://huggingface.co/papers/2505.02130",
+  "arxiv_url": "https://arxiv.org/abs/2505.02130",
+  "published_at": "2025-05-04T14:40:31.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/millioniron/llm_exploration",
+  "org": null,
+  "tags": [
+    "attention mechanisms",
+    "large language models",
+    "graph-structured data",
+    "message-passing mechanisms",
+    "Graph Neural Networks",
+    "GNNs",
+    "inter-node relationships",
+    "attention distribution",
+    "intermediate-state attention windows"
+  ],
+  "authors": [
+    "Zhong Guan",
+    "Likang Wu",
+    "Hongke Zhao",
+    "Ming He",
+    "Jianpin Fan"
+  ]
+}

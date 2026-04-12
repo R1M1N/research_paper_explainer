@@ -1,0 +1,39 @@
+{
+  "id": "2505.21494",
+  "title": "Adversarial Attacks against Closed-Source MLLMs via Feature Optimal\n  Alignment",
+  "abstract": "Multimodal large language models (MLLMs) remain vulnerable to transferable\nadversarial examples. While existing methods typically achieve targeted attacks\nby aligning global features-such as CLIP's [CLS] token-between adversarial and\ntarget samples, they often overlook the rich local information encoded in patch\ntokens. This leads to suboptimal alignment and limited transferability,\nparticularly for closed-source models. To address this limitation, we propose a\ntargeted transferable adversarial attack method based on feature optimal\nalignment, called FOA-Attack, to improve adversarial transfer capability.\nSpecifically, at the global level, we introduce a global feature loss based on\ncosine similarity to align the coarse-grained features of adversarial samples\nwith those of target samples. At the local level, given the rich local\nrepresentations within Transformers, we leverage clustering techniques to\nextract compact local patterns to alleviate redundant local features. We then\nformulate local feature alignment between adversarial and target samples as an\noptimal transport (OT) problem and propose a local clustering optimal transport\nloss to refine fine-grained feature alignment. Additionally, we propose a\ndynamic ensemble model weighting strategy to adaptively balance the influence\nof multiple models during adversarial example generation, thereby further\nimproving transferability. Extensive experiments across various models\ndemonstrate the superiority of the proposed method, outperforming\nstate-of-the-art methods, especially in transferring to closed-source MLLMs.\nThe code is released at https://github.com/jiaxiaojunQAQ/FOA-Attack.",
+  "hf_url": "https://huggingface.co/papers/2505.21494",
+  "arxiv_url": "https://arxiv.org/abs/2505.21494",
+  "published_at": "2025-05-27T17:56:57.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/jiaxiaojunQAQ/FOA-Attack",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "MLLMs",
+    "adversarial examples",
+    "CLIP's [CLS] token",
+    "patch tokens",
+    "feature optimal alignment",
+    "FOA-Attack",
+    "global feature loss",
+    "cosine similarity",
+    "local feature alignment",
+    "clustering techniques",
+    "optimal transport",
+    "OT",
+    "dynamic ensemble model weighting strategy"
+  ],
+  "authors": [
+    "Xiaojun Jia",
+    "Sensen Gao",
+    "Simeng Qin",
+    "Tianyu Pang",
+    "Chao Du",
+    "Yihao Huang",
+    "Xinfeng Li",
+    "Yiming Li",
+    "Bo Li",
+    "Yang Liu"
+  ]
+}

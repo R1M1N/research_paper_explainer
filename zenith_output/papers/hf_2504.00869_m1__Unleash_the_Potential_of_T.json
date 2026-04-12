@@ -1,0 +1,29 @@
+{
+  "id": "2504.00869",
+  "title": "m1: Unleash the Potential of Test-Time Scaling for Medical Reasoning\n  with Large Language Models",
+  "abstract": "Test-time scaling has emerged as a powerful technique for enhancing the\nreasoning capabilities of large language models. However, its effectiveness in\nmedical reasoning remains uncertain, as the medical domain fundamentally\ndiffers from mathematical tasks in terms of knowledge representation and\ndecision-making processes. In this paper, we provide the first comprehensive\ninvestigation of test-time scaling for medical reasoning and present m1, a\nsimple yet effective approach that increases a model's medical reasoning\ncapability at inference. Our evaluation across diverse medical tasks\ndemonstrates that test-time scaling consistently enhances medical reasoning,\nenabling lightweight fine-tuned models under 10B parameters to establish new\nstate-of-the-art performance, while our 32B model rivals previous 70B-scale\nmedical LLMs. However, we identify an optimal reasoning token budget of\napproximately 4K, beyond which performance may degrade due to overthinking.\nBudget forcing, which extends test-time computation through iterative prompts,\nhelps models double-check answers but does not necessarily improve the overall\nmedical QA performance and, in some cases, even introduces errors into\npreviously correct responses. Our case-by-case analysis identifies insufficient\nmedical knowledge as a key bottleneck that prevents further performance gains\nthrough test-time scaling. We find that increasing data scale, improving data\nquality, and expanding model capacity consistently enhance medical knowledge\ngrounding, enabling continued performance improvements, particularly on\nchallenging medical benchmarks where smaller models reach saturation. These\nfindings underscore fundamental differences between medical and mathematical\nreasoning in LLMs, highlighting that enriched medical knowledge, other than\nincreased reasoning depth alone, is essential for realizing the benefits of\ntest-time scaling.",
+  "hf_url": "https://huggingface.co/papers/2504.00869",
+  "arxiv_url": "https://arxiv.org/abs/2504.00869",
+  "published_at": "2025-04-01T14:57:43.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/UCSC-VLAA/m1",
+  "org": null,
+  "tags": [
+    "test-time scaling",
+    "medical reasoning",
+    "knowledge grounding",
+    "medical knowledge",
+    "reasoning token budget",
+    "iterative prompts",
+    "budget forcing",
+    "medical QA",
+    "medical benchmarks"
+  ],
+  "authors": [
+    "Xiaoke Huang",
+    "Juncheng Wu",
+    "Hui Liu",
+    "Xianfeng Tang",
+    "Yuyin Zhou"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2507.07129",
+  "title": "Growing Transformers: Modular Composition and Layer-wise Expansion on a\n  Frozen Substrate",
+  "abstract": "The prevailing paradigm for scaling large language models (LLMs) involves\nmonolithic, end-to-end training, a resource-intensive process that lacks\nflexibility. This paper explores an alternative, constructive approach to model\ndevelopment, built upon the foundation of non-trainable, deterministic input\nembeddings. In prior [1], we established that high-level semantic reasoning can\nemerge in Transformers using frozen embeddings derived from the visual\nstructure of Unicode glyphs. Here, we demonstrate that this fixed\nrepresentational substrate acts as a universal \"docking port,\" enabling two\npowerful and efficient scaling paradigms: seamless modular composition and\nprogressive layer-wise growth.\n  First, we show that specialist models trained on disparate datasets (e.g.,\nRussian and Chinese text) can be merged into a single, more capable\nMixture-of-Experts (MoE) model, post-training, with zero architectural\nmodification. This is achieved by simply averaging their output logits. The\nresulting MoE model exhibits immediate performance improvements on reasoning\nbenchmarks like MMLU, surpassing its constituent experts without catastrophic\nforgetting. Second, we introduce a layer-wise constructive training\nmethodology, where a deep Transformer is \"grown\" by progressively stacking and\ntraining one layer at a time. This method demonstrates stable convergence and a\nclear correlation between model depth and the emergence of complex reasoning\nabilities, such as those required for SQuAD.\n  Our findings suggest a paradigm shift from monolithic optimization towards a\nmore biological or constructive model of AI development, where complexity is\nbuilt incrementally and modules can be composed freely. This opens new avenues\nfor resource-efficient scaling, continual learning, and a more democratized\necosystem for building powerful AI systems. We release all code and models to\nfacilitate further research.",
+  "hf_url": "https://huggingface.co/papers/2507.07129",
+  "arxiv_url": "https://arxiv.org/abs/2507.07129",
+  "published_at": "2025-07-08T20:01:15.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/AVBochkov/PGT",
+  "org": null,
+  "tags": [
+    "Transformers",
+    "frozen embeddings",
+    "Mixture-of-Experts (MoE)",
+    "modular composition",
+    "layer-wise growth",
+    "SQuAD",
+    "MMLU",
+    "catastrophic forgetting"
+  ],
+  "authors": [
+    "A. Bochkov"
+  ]
+}

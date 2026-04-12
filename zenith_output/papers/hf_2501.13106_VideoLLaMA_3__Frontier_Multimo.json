@@ -1,0 +1,38 @@
+{
+  "id": "2501.13106",
+  "title": "VideoLLaMA 3: Frontier Multimodal Foundation Models for Image and Video\n  Understanding",
+  "abstract": "In this paper, we propose VideoLLaMA3, a more advanced multimodal foundation\nmodel for image and video understanding. The core design philosophy of\nVideoLLaMA3 is vision-centric. The meaning of \"vision-centric\" is two-fold: the\nvision-centric training paradigm and vision-centric framework design. The key\ninsight of our vision-centric training paradigm is that high-quality image-text\ndata is crucial for both image and video understanding. Instead of preparing\nmassive video-text datasets, we focus on constructing large-scale and\nhigh-quality image-text datasets. VideoLLaMA3 has four training stages: 1)\nvision-centric alignment stage, which warms up the vision encoder and\nprojector; 2) vision-language pretraining stage, which jointly tunes the vision\nencoder, projector, and LLM with large-scale image-text data covering multiple\ntypes (including scene images, documents, charts) as well as text-only data. 3)\nmulti-task fine-tuning stage, which incorporates image-text SFT data for\ndownstream tasks and video-text data to establish a foundation for video\nunderstanding. 4) video-centric fine-tuning, which further improves the model's\ncapability in video understanding. As for the framework design, to better\ncapture fine-grained details in images, the pretrained vision encoder is\nadapted to encode images of varying sizes into vision tokens with corresponding\nnumbers, rather than a fixed number of tokens. For video inputs, we reduce the\nnumber of vision tokens according to their similarity so that the\nrepresentation of videos will be more precise and compact. Benefit from\nvision-centric designs, VideoLLaMA3 achieves compelling performances in both\nimage and video understanding benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2501.13106",
+  "arxiv_url": "https://arxiv.org/abs/2501.13106",
+  "published_at": "2025-01-22T18:59:46.000Z",
+  "upvotes": 90,
+  "github_url": "https://github.com/DAMO-NLP-SG/VideoLLaMA3",
+  "org": null,
+  "tags": [
+    "vision-centric training paradigm",
+    "vision-centric framework design",
+    "vision-centric alignment stage",
+    "vision-language pretraining stage",
+    "multi-task fine-tuning stage",
+    "video-centric fine-tuning",
+    "vision tokens",
+    "adaptive vision encoder"
+  ],
+  "authors": [
+    "Boqiang Zhang",
+    "Kehan Li",
+    "Zesen Cheng",
+    "Zhiqiang Hu",
+    "Yuqian Yuan",
+    "Guanzheng Chen",
+    "Sicong Leng",
+    "Yuming Jiang",
+    "Hang Zhang",
+    "Xin Li",
+    "Peng Jin",
+    "Wenqi Zhang",
+    "Fan Wang",
+    "Lidong Bing",
+    "Deli Zhao"
+  ]
+}

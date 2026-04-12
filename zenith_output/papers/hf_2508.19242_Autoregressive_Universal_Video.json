@@ -1,0 +1,31 @@
+{
+  "id": "2508.19242",
+  "title": "Autoregressive Universal Video Segmentation Model",
+  "abstract": "Recent video foundation models such as SAM2 excel at prompted video\nsegmentation by treating masks as a general-purpose primitive. However, many\nreal-world settings require unprompted segmentation that aims to detect and\ntrack all objects in a video without external cues, leaving today's landscape\nfragmented across task-specific models and pipelines. We recast streaming video\nsegmentation as sequential mask prediction, analogous to language modeling, and\nintroduce the Autoregressive Universal Segmentation Model (AUSM), a single\narchitecture that unifies both prompted and unprompted video segmentation.\nBuilt on recent state-space models, AUSM maintains a fixed-size spatial state\nand scales to video streams of arbitrary length. Furthermore, all components of\nAUSM are designed for parallel training across frames, yielding substantial\nspeedups over iterative training. On standard benchmarks (DAVIS17, YouTube-VOS\n2018 & 2019, MOSE, YouTube-VIS 2019 & 2021, and OVIS) AUSM outperforms prior\nuniversal streaming video segmentation methods and achieves up to 2.5x faster\ntraining on 16-frame sequences.",
+  "hf_url": "https://huggingface.co/papers/2508.19242",
+  "arxiv_url": "https://arxiv.org/abs/2508.19242",
+  "published_at": "2025-08-26T17:59:13.000Z",
+  "upvotes": 29,
+  "github_url": null,
+  "org": "nvidia",
+  "tags": [
+    "sequential mask prediction",
+    "language modeling",
+    "state-space models",
+    "parallel training",
+    "DAVIS17",
+    "YouTube-VOS 2018 & 2019",
+    "MOSE",
+    "YouTube-VIS 2019 & 2021",
+    "OVIS"
+  ],
+  "authors": [
+    "Miran Heo",
+    "Sukjun Hwang",
+    "Min-Hung Chen",
+    "Yu-Chiang Frank Wang",
+    "Albert Gu",
+    "Seon Joo Kim",
+    "Ryo Hachiuma"
+  ]
+}

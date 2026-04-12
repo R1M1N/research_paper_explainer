@@ -1,0 +1,28 @@
+{
+  "id": "2507.09404",
+  "title": "Scaling Laws for Optimal Data Mixtures",
+  "abstract": "Large foundation models are typically trained on data from multiple domains,\nwith the data mixture--the proportion of each domain used--playing a critical\nrole in model performance. The standard approach to selecting this mixture\nrelies on trial and error, which becomes impractical for large-scale\npretraining. We propose a systematic method to determine the optimal data\nmixture for any target domain using scaling laws. Our approach accurately\npredicts the loss of a model of size N trained with D tokens and a specific\ndomain weight vector h. We validate the universality of these scaling laws by\ndemonstrating their predictive power in three distinct and large-scale\nsettings: large language model (LLM), native multimodal model (NMM), and large\nvision models (LVM) pretraining. We further show that these scaling laws can\nextrapolate to new data mixtures and across scales: their parameters can be\naccurately estimated using a few small-scale training runs, and used to\nestimate the performance at larger scales and unseen domain weights. The\nscaling laws allow to derive the optimal domain weights for any target domain\nunder a given training budget (N,D), providing a principled alternative to\ncostly trial-and-error methods.",
+  "hf_url": "https://huggingface.co/papers/2507.09404",
+  "arxiv_url": "https://arxiv.org/abs/2507.09404",
+  "published_at": "2025-07-12T21:16:08.000Z",
+  "upvotes": 37,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "scaling laws",
+    "large language model",
+    "native multimodal model",
+    "large vision models",
+    "domain weights",
+    "training budget"
+  ],
+  "authors": [
+    "Mustafa Shukor",
+    "Louis Bethune",
+    "Dan Busbridge",
+    "David Grangier",
+    "Enrico Fini",
+    "Alaaeldin El-Nouby",
+    "Pierre Ablin"
+  ]
+}

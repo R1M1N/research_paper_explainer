@@ -1,0 +1,29 @@
+{
+  "id": "2507.07996",
+  "title": "Skip a Layer or Loop it? Test-Time Depth Adaptation of Pretrained LLMs",
+  "abstract": "Can a pretrained neural network adapt its architecture to different inputs\nwithout any finetuning? Do we need all layers for simple tasks, and are they\nadequate for challenging tasks? We found that the layers of a pretrained large\nlanguage model (LLM) can be manipulated as separate modules to build a better\nand even shallower model customized for each test sample. In particular, each\nlayer from the pretrained model can be skipped/pruned or repeated multiple\ntimes as recurrent neural networks (RNN), and stacked with others in arbitrary\norders, yielding a chain-of-layers (CoLa) per sample. This compositional space\ngreatly expands the scope of existing works on looped/recurrent pretrained\nmodules, layer pruning, or early-exit networks. We develop a Monte Carlo Tree\nSearch (MCTS) protocol to explore and identify the optimal CoLa for each sample\nfrom math and commonsense reasoning benchmarks. Compared to a static model of a\nfixed depth, CoLa allows shortcut paths (fast thinking), recurrence of the same\nlayer(s) (slow thinking), and combining both, offering more flexible, dynamic\narchitectures for different inputs. We conduct an extensive analysis of the\nMCTS-optimized CoLa, which leads to two key findings: (1) For >75% of samples\nwith correct predictions by the original LLM, we can find shorter CoLa,\nsuggesting a large space for improving inference efficiency; (2) For >60% of\nsamples with originally incorrect predictions, we can identify CoLa achieving\ncorrect predictions, suggesting a large space of performance enhancement. Our\nresults highlight the shortcomings of using a fixed architecture of pre-trained\nLLMs for inference on different samples and pave the way to unlock the\ngeneralization power of test-time depth adaptation.",
+  "hf_url": "https://huggingface.co/papers/2507.07996",
+  "arxiv_url": "https://arxiv.org/abs/2507.07996",
+  "published_at": "2025-07-10T17:59:53.000Z",
+  "upvotes": 36,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "pretrained large language model",
+    "chain-of-layers",
+    "CoLa",
+    "Monte Carlo Tree Search",
+    "MCTS",
+    "looped/recurrent pretrained modules",
+    "layer pruning",
+    "early-exit networks",
+    "shortcut paths",
+    "recurrence",
+    "test-time depth adaptation"
+  ],
+  "authors": [
+    "Ziyue Li",
+    "Yang Li",
+    "Tianyi Zhou"
+  ]
+}

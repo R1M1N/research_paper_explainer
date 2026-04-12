@@ -1,0 +1,32 @@
+{
+  "id": "2507.03336",
+  "title": "Disambiguation-Centric Finetuning Makes Enterprise Tool-Calling LLMs\n  More Realistic and Less Risky",
+  "abstract": "Large language models (LLMs) are increasingly tasked with invoking enterprise\nAPIs, yet they routinely falter when near-duplicate tools vie for the same user\nintent or when required arguments are left underspecified. We introduce\nDiaFORGE (Dialogue Framework for Organic Response Generation & Evaluation), a\ndisambiguation-centric, three-stage pipeline that (i) synthesizes\npersona-driven, multi-turn dialogues in which the assistant must distinguish\namong highly similar tools, (ii) performs supervised fine-tuning of open-source\nmodels with reasoning traces across 3B - 70B parameters, and (iii) evaluates\nreal-world readiness via a dynamic suite that redeploys each model in a live\nagentic loop and reports end-to-end goal completion alongside conventional\nstatic metrics. On our dynamic benchmark DiaBENCH, models trained with DiaFORGE\nraise tool-invocation success by 27 pp over GPT-4o and by 49 pp over\nClaude-3.5-Sonnet, both under optimized prompting. To spur further research, we\nrelease an open corpus of 5000 production-grade enterprise API specifications\npaired with rigorously validated, disambiguation-focused dialogues, offering a\npractical blueprint for building reliable, enterprise-ready tool-calling\nagents.",
+  "hf_url": "https://huggingface.co/papers/2507.03336",
+  "arxiv_url": "https://arxiv.org/abs/2507.03336",
+  "published_at": "2025-07-04T06:49:02.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLMs",
+    "enterprise APIs",
+    "DiaFORGE",
+    "persona-driven",
+    "multi-turn dialogues",
+    "supervised fine-tuning",
+    "reasoning traces",
+    "dynamic benchmark",
+    "DiaBENCH",
+    "tool-invocation success",
+    "GPT-4o",
+    "Claude-3.5-Sonnet",
+    "production-grade enterprise API specifications",
+    "disambiguation-focused dialogues"
+  ],
+  "authors": [
+    "Ashutosh Hathidara",
+    "Julien Yu",
+    "Sebastian Schreiber"
+  ]
+}

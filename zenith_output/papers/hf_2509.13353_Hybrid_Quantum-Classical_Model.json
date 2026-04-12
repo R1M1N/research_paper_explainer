@@ -1,0 +1,28 @@
+{
+  "id": "2509.13353",
+  "title": "Hybrid Quantum-Classical Model for Image Classification",
+  "abstract": "This study presents a systematic comparison between hybrid quantum-classical\nneural networks and purely classical models across three benchmark datasets\n(MNIST, CIFAR100, and STL10) to evaluate their performance, efficiency, and\nrobustness. The hybrid models integrate parameterized quantum circuits with\nclassical deep learning architectures, while the classical counterparts use\nconventional convolutional neural networks (CNNs). Experiments were conducted\nover 50 training epochs for each dataset, with evaluations on validation\naccuracy, test accuracy, training time, computational resource usage, and\nadversarial robustness (tested with epsilon=0.1 perturbations).Key findings\ndemonstrate that hybrid models consistently outperform classical models in\nfinal accuracy, achieving {99.38\\% (MNIST), 41.69\\% (CIFAR100), and 74.05\\%\n(STL10) validation accuracy, compared to classical benchmarks of 98.21\\%,\n32.25\\%, and 63.76\\%, respectively. Notably, the hybrid advantage scales with\ndataset complexity, showing the most significant gains on CIFAR100 (+9.44\\%)\nand STL10 (+10.29\\%). Hybrid models also train 5--12times faster (e.g.,\n21.23s vs. 108.44s per epoch on MNIST) and use 6--32\\% fewer parameters} while\nmaintaining superior generalization to unseen test data.Adversarial robustness\ntests reveal that hybrid models are significantly more resilient on simpler\ndatasets (e.g., 45.27\\% robust accuracy on MNIST vs. 10.80\\% for classical) but\nshow comparable fragility on complex datasets like CIFAR100 (sim1\\%\nrobustness for both). Resource efficiency analyses indicate that hybrid models\nconsume less memory (4--5GB vs. 5--6GB for classical) and lower CPU utilization\n(9.5\\% vs. 23.2\\% on average).These results suggest that hybrid\nquantum-classical architectures offer compelling advantages in accuracy,\ntraining efficiency, and parameter scalability, particularly for complex vision\ntasks.",
+  "hf_url": "https://huggingface.co/papers/2509.13353",
+  "arxiv_url": "https://arxiv.org/abs/2509.13353",
+  "published_at": "2025-09-14T09:55:00.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/adnanphp/Hybrid-Quantum-Classical",
+  "org": null,
+  "tags": [
+    "hybrid quantum-classical neural networks",
+    "parameterized quantum circuits",
+    "classical deep learning architectures",
+    "convolutional neural networks",
+    "validation accuracy",
+    "test accuracy",
+    "training time",
+    "computational resource usage",
+    "adversarial robustness",
+    "MNIST",
+    "CIFAR100",
+    "STL10"
+  ],
+  "authors": [
+    "Muhammad Adnan Shahzad"
+  ]
+}

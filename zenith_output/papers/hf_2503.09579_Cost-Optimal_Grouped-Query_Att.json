@@ -1,0 +1,28 @@
+{
+  "id": "2503.09579",
+  "title": "Cost-Optimal Grouped-Query Attention for Long-Context LLMs",
+  "abstract": "Building effective and efficient Transformer-based large language models\n(LLMs) has recently become a research focus, requiring maximizing model\nlanguage capabilities and minimizing training and deployment costs. Existing\nefforts have primarily described complex relationships among model performance,\nparameter size, and data size, as well as searched for the optimal compute\nallocation to train LLMs. However, they overlook the impacts of context length\nand attention head configuration (the number of query and key-value heads in\ngrouped-query attention) on training and inference. In this paper, we\nsystematically compare models with different parameter sizes, context lengths,\nand attention head configurations in terms of model performance, computational\ncost, and memory cost. Then, we extend the existing scaling methods, which are\nbased solely on parameter size and training compute, to guide the construction\nof cost-optimal LLMs during both training and inference. Our quantitative\nscaling studies show that, when processing sufficiently long sequences, a\nlarger model with fewer attention heads can achieve a lower loss while\nincurring lower computational and memory costs. Our findings provide valuable\ninsights for developing practical LLMs, especially in long-context processing\nscenarios. We will publicly release our code and data.",
+  "hf_url": "https://huggingface.co/papers/2503.09579",
+  "arxiv_url": "https://arxiv.org/abs/2503.09579",
+  "published_at": "2025-03-12T17:50:42.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/thunlp/cost-optimal-gqa",
+  "org": null,
+  "tags": [
+    "Transformer-based large language models",
+    "context length",
+    "attention head configuration",
+    "model performance",
+    "computational cost",
+    "memory cost",
+    "parameter size",
+    "grouped-query attention"
+  ],
+  "authors": [
+    "Yingfa Chen",
+    "Yutong Wu",
+    "Xu Han",
+    "Zhiyuan Liu",
+    "Maosong Sun"
+  ]
+}

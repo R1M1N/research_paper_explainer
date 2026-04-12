@@ -1,0 +1,34 @@
+{
+  "id": "2507.18537",
+  "title": "TTS-VAR: A Test-Time Scaling Framework for Visual Auto-Regressive\n  Generation",
+  "abstract": "Scaling visual generation models is essential for real-world content\ncreation, yet requires substantial training and computational expenses.\nAlternatively, test-time scaling has garnered growing attention due to resource\nefficiency and promising performance. In this work, we present TTS-VAR, the\nfirst general test-time scaling framework for visual auto-regressive (VAR)\nmodels, modeling the generation process as a path searching problem. To\ndynamically balance computational efficiency with exploration capacity, we\nfirst introduce an adaptive descending batch size schedule throughout the\ncausal generation process. Besides, inspired by VAR's hierarchical\ncoarse-to-fine multi-scale generation, our framework integrates two key\ncomponents: (i) At coarse scales, we observe that generated tokens are hard for\nevaluation, possibly leading to erroneous acceptance of inferior samples or\nrejection of superior samples. Noticing that the coarse scales contain\nsufficient structural information, we propose clustering-based diversity\nsearch. It preserves structural variety through semantic feature clustering,\nenabling later selection on samples with higher potential. (ii) In fine scales,\nresampling-based potential selection prioritizes promising candidates using\npotential scores, which are defined as reward functions incorporating\nmulti-scale generation history. Experiments on the powerful VAR model Infinity\nshow a notable 8.7% GenEval score improvement (from 0.69 to 0.75). Key insights\nreveal that early-stage structural features effectively influence final\nquality, and resampling efficacy varies across generation scales. Code is\navailable at https://github.com/ali-vilab/TTS-VAR.",
+  "hf_url": "https://huggingface.co/papers/2507.18537",
+  "arxiv_url": "https://arxiv.org/abs/2507.18537",
+  "published_at": "2025-07-24T16:04:55.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/ali-vilab/TTS-VAR",
+  "org": null,
+  "tags": [
+    "test-time scaling",
+    "visual auto-regressive models",
+    "path searching problem",
+    "adaptive descending batch size schedule",
+    "causal generation process",
+    "clustering-based diversity search",
+    "semantic feature clustering",
+    "resampling-based potential selection",
+    "potential scores",
+    "reward functions",
+    "multi-scale generation history",
+    "GenEval score improvement"
+  ],
+  "authors": [
+    "Zhekai Chen",
+    "Ruihang Chu",
+    "Yukang Chen",
+    "Shiwei Zhang",
+    "Yujie Wei",
+    "Yingya Zhang",
+    "Xihui Liu"
+  ]
+}

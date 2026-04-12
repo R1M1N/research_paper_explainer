@@ -1,0 +1,38 @@
+{
+  "id": "2506.24119",
+  "title": "SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via\n  Multi-Agent Multi-Turn Reinforcement Learning",
+  "abstract": "Recent advances in reinforcement learning have shown that language models can\ndevelop sophisticated reasoning through training on tasks with verifiable\nrewards, but these approaches depend on human-curated problem-answer pairs and\ndomain-specific reward engineering. We introduce SPIRAL, a self-play framework\nwhere models learn by playing multi-turn, zero-sum games against continuously\nimproving versions of themselves, eliminating the need for human supervision.\nThrough self-play, SPIRAL generates an infinite curriculum of progressively\nchallenging problems as models must constantly adapt to stronger opponents. To\nenable this self-play training at scale, We implement a fully online,\nmulti-turn, multi-agent reinforcement learning system for LLMs and propose\nrole-conditioned advantage estimation (RAE) to stabilize multi-agent training.\nUsing SPIRAL, self-play on zero-sum games produces reasoning capabilities that\ntransfer broadly. Training Qwen3-4B-Base on Kuhn Poker alone achieves 8.6%\nimprovement on math and 8.4% on general reasoning, outperforming SFT on 25,000\nexpert game trajectories. Analysis reveals that this transfer occurs through\nthree cognitive patterns: systematic decomposition, expected value calculation,\nand case-by-case analysis. Multi-game training (TicTacToe, Kuhn Poker, Simple\nNegotiation) further enhances performance as each game develops distinct\nreasoning strengths. Applying SPIRAL to a strong reasoning model\n(DeepSeek-R1-Distill-Qwen-7B) can still lead to 2.0% average improvement. These\nresults demonstrate that zero-sum games naturally develop transferable\nreasoning capabilities, highlighting a promising direction for autonomous\nreasoning development.",
+  "hf_url": "https://huggingface.co/papers/2506.24119",
+  "arxiv_url": "https://arxiv.org/abs/2506.24119",
+  "published_at": "2025-06-30T17:58:13.000Z",
+  "upvotes": 50,
+  "github_url": "https://github.com/spiral-rl/spiral",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "self-play",
+    "multi-turn",
+    "zero-sum games",
+    "role-conditioned advantage estimation",
+    "RAE",
+    "multi-agent reinforcement learning",
+    "Kuhn Poker",
+    "TicTacToe",
+    "Simple Negotiation",
+    "DeepSeek-R1-Distill-Qwen-7B"
+  ],
+  "authors": [
+    "Bo Liu",
+    "Leon Guertler",
+    "Simon Yu",
+    "Zichen Liu",
+    "Penghui Qi",
+    "Daniel Balcells",
+    "Mickel Liu",
+    "Cheston Tan",
+    "Weiyan Shi",
+    "Min Lin",
+    "Wee Sun Lee",
+    "Natasha Jaques"
+  ]
+}

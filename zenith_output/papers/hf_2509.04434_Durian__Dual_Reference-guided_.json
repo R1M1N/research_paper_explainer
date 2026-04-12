@@ -1,0 +1,26 @@
+{
+  "id": "2509.04434",
+  "title": "Durian: Dual Reference-guided Portrait Animation with Attribute Transfer",
+  "abstract": "We present Durian, the first method for generating portrait animation videos\nwith facial attribute transfer from a given reference image to a target\nportrait in a zero-shot manner. To enable high-fidelity and spatially\nconsistent attribute transfer across frames, we introduce dual reference\nnetworks that inject spatial features from both the portrait and attribute\nimages into the denoising process of a diffusion model. We train the model\nusing a self-reconstruction formulation, where two frames are sampled from the\nsame portrait video: one is treated as the attribute reference and the other as\nthe target portrait, and the remaining frames are reconstructed conditioned on\nthese inputs and their corresponding masks. To support the transfer of\nattributes with varying spatial extent, we propose a mask expansion strategy\nusing keypoint-conditioned image generation for training. In addition, we\nfurther augment the attribute and portrait images with spatial and\nappearance-level transformations to improve robustness to positional\nmisalignment between them. These strategies allow the model to effectively\ngeneralize across diverse attributes and in-the-wild reference combinations,\ndespite being trained without explicit triplet supervision. Durian achieves\nstate-of-the-art performance on portrait animation with attribute transfer, and\nnotably, its dual reference design enables multi-attribute composition in a\nsingle generation pass without additional training.",
+  "hf_url": "https://huggingface.co/papers/2509.04434",
+  "arxiv_url": "https://arxiv.org/abs/2509.04434",
+  "published_at": "2025-09-04T17:53:03.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/snuvclab/durian",
+  "org": null,
+  "tags": [
+    "dual reference networks",
+    "denoising process",
+    "diffusion model",
+    "self-reconstruction formulation",
+    "mask expansion strategy",
+    "keypoint-conditioned image generation",
+    "spatial and appearance-level transformations",
+    "multi-attribute composition"
+  ],
+  "authors": [
+    "Hyunsoo Cha",
+    "Byungjun Kim",
+    "Hanbyul Joo"
+  ]
+}

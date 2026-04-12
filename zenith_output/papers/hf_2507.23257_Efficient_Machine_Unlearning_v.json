@@ -1,0 +1,25 @@
+{
+  "id": "2507.23257",
+  "title": "Efficient Machine Unlearning via Influence Approximation",
+  "abstract": "Due to growing privacy concerns, machine unlearning, which aims at enabling\nmachine learning models to ``forget\" specific training data, has received\nincreasing attention. Among existing methods, influence-based unlearning has\nemerged as a prominent approach due to its ability to estimate the impact of\nindividual training samples on model parameters without retraining. However,\nthis approach suffers from prohibitive computational overhead arising from the\nnecessity to compute the Hessian matrix and its inverse across all training\nsamples and parameters, rendering it impractical for large-scale models and\nscenarios involving frequent data deletion requests. This highlights the\ndifficulty of forgetting. Inspired by cognitive science, which suggests that\nmemorizing is easier than forgetting, this paper establishes a theoretical link\nbetween memorizing (incremental learning) and forgetting (unlearning). This\nconnection allows machine unlearning to be addressed from the perspective of\nincremental learning. Unlike the time-consuming Hessian computations in\nunlearning (forgetting), incremental learning (memorizing) typically relies on\nmore efficient gradient optimization, which supports the aforementioned\ncognitive theory. Based on this connection, we introduce the Influence\nApproximation Unlearning (IAU) algorithm for efficient machine unlearning from\nthe incremental perspective. Extensive empirical evaluations demonstrate that\nIAU achieves a superior balance among removal guarantee, unlearning efficiency,\nand comparable model utility, while outperforming state-of-the-art methods\nacross diverse datasets and model architectures. Our code is available at\nhttps://github.com/Lolo1222/IAU.",
+  "hf_url": "https://huggingface.co/papers/2507.23257",
+  "arxiv_url": "https://arxiv.org/abs/2507.23257",
+  "published_at": "2025-07-31T05:34:27.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/Lolo1222/IAU",
+  "org": null,
+  "tags": [
+    "machine unlearning",
+    "influence-based unlearning",
+    "Hessian matrix",
+    "incremental learning",
+    "gradient optimization",
+    "Influence Approximation Unlearning (IAU)"
+  ],
+  "authors": [
+    "Jiawei Liu",
+    "Chenwang Wu",
+    "Defu Lian",
+    "Enhong Chen"
+  ]
+}

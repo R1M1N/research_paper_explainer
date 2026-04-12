@@ -1,0 +1,23 @@
+{
+  "id": "2509.25085",
+  "title": "jina-reranker-v3: Last but Not Late Interaction for Document Reranking",
+  "abstract": "jina-reranker-v3 is a 0.6B parameter multilingual document reranker that\nintroduces a novel last but not late interaction. Unlike late interaction\nmodels such as ColBERT that perform separate encoding followed by multi-vector\nmatching, our approach conducts causal self-attention between query and\ndocuments within the same context window, enabling rich cross-document\ninteractions before extracting contextual embeddings from the last token of\neach document. This compact architecture achieves state-of-the-art BEIR\nperformance with 61.94 nDCG@10 while being ten times smaller than generative\nlistwise rerankers.",
+  "hf_url": "https://huggingface.co/papers/2509.25085",
+  "arxiv_url": "https://arxiv.org/abs/2509.25085",
+  "published_at": "2025-09-29T17:23:54.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": "jinaai",
+  "tags": [
+    "multilingual document reranker",
+    "causal self-attention",
+    "BEIR",
+    "nDCG@10",
+    "generative listwise rerankers"
+  ],
+  "authors": [
+    "Feng Wang",
+    "Yuqing Li",
+    "Han Xiao"
+  ]
+}

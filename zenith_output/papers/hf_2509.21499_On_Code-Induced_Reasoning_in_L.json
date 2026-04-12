@@ -1,0 +1,32 @@
+{
+  "id": "2509.21499",
+  "title": "On Code-Induced Reasoning in LLMs",
+  "abstract": "Code data has been shown to enhance the reasoning capabilities of large\nlanguage models (LLMs), but it remains unclear which aspects of code are most\nresponsible. We investigate this question with a systematic, data-centric\nframework. We construct parallel instruction datasets in ten programming\nlanguages and apply controlled perturbations that selectively disrupt\nstructural or semantic properties of code. We then finetune LLMs from five\nmodel families and eight scales on each variant and evaluate their performance\non natural language, math, and code tasks. Across 3,331 experiments, our\nresults show that LLMs are more vulnerable to structural perturbations than\nsemantic ones, particularly on math and code tasks. Appropriate abstractions\nlike pseudocode and flowcharts can be as effective as code, while encoding the\nsame information with fewer tokens without adhering to original syntax can\noften retain or even improve performance. Remarkably, even corrupted code with\nmisleading signals remains competitive when surface-level regularities persist.\nFinally, syntactic styles also shape task-specific gains with Python favoring\nnatural language reasoning and lower-level languages such as Java and Rust\nfavoring math. Through our systematic framework, we aim to provide insight into\nhow different properties of code influence reasoning and inform the design of\ntraining data for enhancing LLM reasoning capabilities.",
+  "hf_url": "https://huggingface.co/papers/2509.21499",
+  "arxiv_url": "https://arxiv.org/abs/2509.21499",
+  "published_at": "2025-09-25T19:57:36.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": "CarnegieMellonCS",
+  "tags": [
+    "large language models",
+    "LLMs",
+    "instruction datasets",
+    "programming languages",
+    "controlled perturbations",
+    "structural perturbations",
+    "semantic perturbations",
+    "pseudocode",
+    "flowcharts",
+    "token encoding",
+    "syntactic styles",
+    "natural language reasoning",
+    "math reasoning"
+  ],
+  "authors": [
+    "Abdul Waheed",
+    "Zhen Wu",
+    "Carolyn Ros\u00e9",
+    "Daphne Ippolito"
+  ]
+}

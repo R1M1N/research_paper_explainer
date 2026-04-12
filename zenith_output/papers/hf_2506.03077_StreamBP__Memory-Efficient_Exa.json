@@ -1,0 +1,37 @@
+{
+  "id": "2506.03077",
+  "title": "StreamBP: Memory-Efficient Exact Backpropagation for Long Sequence\n  Training of LLMs",
+  "abstract": "Training language models on long sequence data is a demanding requirement for\nenhancing the model's capability on complex tasks, e.g., long-chain reasoning.\nHowever, as the sequence length scales up, the memory cost for storing\nactivation values becomes huge during the Backpropagation (BP) process, even\nwith the application of gradient checkpointing technique. To tackle this\nchallenge, we propose a memory-efficient and exact BP method called StreamBP,\nwhich performs a linear decomposition of the chain rule along the sequence\ndimension in a layer-wise manner, significantly reducing the memory cost of\nactivation values and logits. The proposed method is applicable to common\nobjectives such as SFT, GRPO, and DPO. From an implementation perspective,\nStreamBP achieves less computational FLOPs and faster BP speed by leveraging\nthe causal structure of the language model. Compared to gradient checkpointing,\nStreamBP scales up the maximum sequence length of BP by 2.8-5.5 times larger,\nwhile using comparable or even less BP time. Note that StreamBP's sequence\nlength scaling ability can be directly transferred to batch size scaling for\naccelerating training. We further develop a communication-efficient distributed\nStreamBP to effectively support multi-GPU training and broaden its\napplicability. Our code can be easily integrated into the training pipeline of\nany transformer models and is available at https://github.com/Ledzy/StreamBP.",
+  "hf_url": "https://huggingface.co/papers/2506.03077",
+  "arxiv_url": "https://arxiv.org/abs/2506.03077",
+  "published_at": "2025-06-03T16:54:15.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/Ledzy/StreamBP",
+  "org": null,
+  "tags": [
+    "backpropagation (BP)",
+    "memory-efficient",
+    "exact BP",
+    "gradient checkpointing",
+    "chain rule",
+    "sequence dimension",
+    "layer-wise",
+    "activation values",
+    "logits",
+    "SFT",
+    "GRPO",
+    "DPO",
+    "computational FLOPs",
+    "BP speed",
+    "causal structure",
+    "language model",
+    "multi-GPU training",
+    "distributed StreamBP"
+  ],
+  "authors": [
+    "Qijun Luo",
+    "Mengqi Li",
+    "Lei Zhao",
+    "Xiao Li"
+  ]
+}

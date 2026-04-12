@@ -1,0 +1,33 @@
+{
+  "id": "2509.26313",
+  "title": "One-Token Rollout: Guiding Supervised Fine-Tuning of LLMs with Policy\n  Gradient",
+  "abstract": "Supervised fine-tuning (SFT) is the predominant method for adapting large\nlanguage models (LLMs), yet it often struggles with generalization compared to\nreinforcement learning (RL). In this work, we posit that this performance\ndisparity stems not just from the loss function, but from a more fundamental\ndifference: SFT learns from a fixed, pre-collected dataset, whereas RL utilizes\non-policy data sampled from the current policy. Building on this hypothesis, we\nintroduce one-token rollout (OTR), a novel fine-tuning algorithm that guides\nSFT with the policy gradient method. OTR reframes the autoregressive learning\nprocess by treating each token generation as a single-step reinforcement\nlearning trajectory. At each step, it performs a Monte Carlo ``rollout'' by\nsampling multiple candidate tokens from the current policy's distribution. The\nground-truth token from the supervised data is then used to provide a reward\nsignal to these samples. Guided by policy gradient, our algorithm repurposes\nstatic, off-policy supervised data into a dynamic, on-policy signal at the\ntoken level, capturing the generalization benefits of on-policy learning while\nbypassing the costly overhead of full sentence generation. Through extensive\nexperiments on a diverse suite of challenging benchmarks spanning mathematical\nreasoning, code generation, and general domain reasoning, we demonstrate that\nOTR consistently outperforms standard SFT. Our findings establish OTR as a\npowerful and practical alternative for fine-tuning LLMs and provide compelling\nevidence that the on-policy nature of data is a critical driver of\ngeneralization, offering a promising new direction for fine-tuning LLMs.",
+  "hf_url": "https://huggingface.co/papers/2509.26313",
+  "arxiv_url": "https://arxiv.org/abs/2509.26313",
+  "published_at": "2025-09-30T14:25:56.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "supervised fine-tuning",
+    "large language models",
+    "reinforcement learning",
+    "one-token rollout",
+    "policy gradient method",
+    "autoregressive learning",
+    "Monte Carlo rollout",
+    "on-policy data",
+    "off-policy data",
+    "generalization",
+    "mathematical reasoning",
+    "code generation",
+    "domain reasoning"
+  ],
+  "authors": [
+    "Rui Ming",
+    "Haoyuan Wu",
+    "Shoubo Hu",
+    "Zhuolun He",
+    "Bei Yu"
+  ]
+}

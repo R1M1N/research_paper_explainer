@@ -1,0 +1,29 @@
+{
+  "id": "2510.15262",
+  "title": "Robust Layerwise Scaling Rules by Proper Weight Decay Tuning",
+  "abstract": "Empirical scaling laws prescribe how to allocate parameters, data, and\ncompute, while maximal-update parameterization (muP) enables learning-rate\ntransfer across widths by equalizing early-time update magnitudes. However, in\nmodern scale-invariant architectures, training quickly enters an\noptimizer-governed steady state where normalization layers create backward\nscale sensitivity and the effective learning rate becomes width dependent,\ndegrading muP transfer. We address this by introducing a weight-decay\nscaling rule for AdamW that preserves sublayer gain across widths. Empirically,\nthe singular-value spectrum of each matrix parameter scales in norm as\neta/lambda with an approximately invariant shape; under width\nscaling d, we observe that the top singular value scales approximately as\neta/lambdacdot d^{0.75}. Combining this observation with the muP\nlearning-rate rule eta_2propto d^{-1} for matrix-like parameters implies an\nempirical weight-decay scaling rule lambda_2propto d that\napproximately keeps sublayer gains width invariant. Together with vector-like\nparameters trained at eta_1=Theta_d(1) and lambda_1=0, this yields\nzero-shot transfer of both learning rate and weight decay from proxy to\ntarget widths, removing per-width sweeps. We validate the rule on LLaMA-style\nTransformers and in a minimal synthetic setting, and we provide a simple\ndiagnostic, matching top singular values, to check sublayer-gain invariance.\nOur results extend muP beyond the near-init regime by explicitly controlling\nsteady-state scales set by the optimizer, offering a practical recipe for\nwidth-robust hyperparameter transfer under AdamW.",
+  "hf_url": "https://huggingface.co/papers/2510.15262",
+  "arxiv_url": "https://arxiv.org/abs/2510.15262",
+  "published_at": "2025-10-17T02:58:35.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "MIT",
+  "tags": [
+    "maximal-update parameterization",
+    "$\\mu$P",
+    "optimizer-governed steady state",
+    "normalization layers",
+    "weight-decay scaling rule",
+    "AdamW",
+    "singular-value spectrum",
+    "sublayer gain",
+    "LLaMA-style Transformers"
+  ],
+  "authors": [
+    "Zhiyuan Fan",
+    "Yifeng Liu",
+    "Qingyue Zhao",
+    "Angela Yuan",
+    "Quanquan Gu"
+  ]
+}

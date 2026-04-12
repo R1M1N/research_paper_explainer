@@ -1,0 +1,34 @@
+{
+  "id": "2507.15974",
+  "title": "Does More Inference-Time Compute Really Help Robustness?",
+  "abstract": "Recently, Zaremba et al. demonstrated that increasing inference-time\ncomputation improves robustness in large proprietary reasoning LLMs. In this\npaper, we first show that smaller-scale, open-source models (e.g., DeepSeek R1,\nQwen3, Phi-reasoning) can also benefit from inference-time scaling using a\nsimple budget forcing strategy. More importantly, we reveal and critically\nexamine an implicit assumption in prior work: intermediate reasoning steps are\nhidden from adversaries. By relaxing this assumption, we identify an important\nsecurity risk, intuitively motivated and empirically verified as an inverse\nscaling law: if intermediate reasoning steps become explicitly accessible,\nincreased inference-time computation consistently reduces model robustness.\nFinally, we discuss practical scenarios where models with hidden reasoning\nchains are still vulnerable to attacks, such as models with tool-integrated\nreasoning and advanced reasoning extraction attacks. Our findings collectively\ndemonstrate that the robustness benefits of inference-time scaling depend\nheavily on the adversarial setting and deployment context. We urge\npractitioners to carefully weigh these subtle trade-offs before applying\ninference-time scaling in security-sensitive, real-world applications.",
+  "hf_url": "https://huggingface.co/papers/2507.15974",
+  "arxiv_url": "https://arxiv.org/abs/2507.15974",
+  "published_at": "2025-07-21T18:08:38.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "inference-time scaling",
+    "robustness",
+    "LLMs",
+    "DeepSeek R1",
+    "Qwen3",
+    "Phi-reasoning",
+    "budget forcing strategy",
+    "intermediate reasoning steps",
+    "adversarial setting",
+    "deployment context",
+    "tool-integrated reasoning",
+    "reasoning extraction attacks"
+  ],
+  "authors": [
+    "Tong Wu",
+    "Chong Xiang",
+    "Jiachen T. Wang",
+    "Weichen Yu",
+    "Chawin Sitawarin",
+    "Vikash Sehwag",
+    "Prateek Mittal"
+  ]
+}

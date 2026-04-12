@@ -1,0 +1,28 @@
+{
+  "id": "2506.07240",
+  "title": "Overclocking LLM Reasoning: Monitoring and Controlling Thinking Path\n  Lengths in LLMs",
+  "abstract": "Recently, techniques such as explicit structured reasoning have demonstrated\nstrong test-time scaling behavior by enforcing a separation between the model's\ninternal \"thinking\" process and the final response. A key factor influencing\nanswer quality in this setting is the length of the thinking stage. When the\nreasoning is too short, the model may fail to capture the complexity of the\ntask. Conversely, when it is too long, the model may overthink, leading to\nunnecessary computation and degraded performance. This paper explores and\nexploits the underlying mechanisms by which LLMs understand and regulate the\nlength of their reasoning during explicit thought processes. First, we show\nthat LLMs encode their progress through the reasoning process and introduce an\ninteractive progress bar visualization, which is then used to reveal insights\non the model's planning dynamics. Second, we manipulate the internal progress\nencoding during inference to reduce unnecessary steps and generate a more\nconcise and decisive chain of thoughts. Our empirical results demonstrate that\nthis \"overclocking\" method mitigates overthinking, improves answer accuracy,\nand reduces inference latency. Our code is publicly available.",
+  "hf_url": "https://huggingface.co/papers/2506.07240",
+  "arxiv_url": "https://arxiv.org/abs/2506.07240",
+  "published_at": "2025-06-08T17:54:33.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/royeisen/reasoning_loading_bar",
+  "org": null,
+  "tags": [
+    "explicit structured reasoning",
+    "LLMs",
+    "reasoning process",
+    "progress bar visualization",
+    "progress encoding",
+    "inference",
+    "overclocking",
+    "overthinking",
+    "answer accuracy",
+    "inference latency"
+  ],
+  "authors": [
+    "Roy Eisenstadt",
+    "Itamar Zimerman",
+    "Lior Wolf"
+  ]
+}

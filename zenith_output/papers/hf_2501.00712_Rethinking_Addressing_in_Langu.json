@@ -1,0 +1,35 @@
+{
+  "id": "2501.00712",
+  "title": "Rethinking Addressing in Language Models via Contexualized Equivariant\n  Positional Encoding",
+  "abstract": "Transformers rely on both content-based and position-based addressing\nmechanisms to make predictions, but existing positional encoding techniques\noften diminish the effectiveness of position-based addressing. Many current\nmethods enforce rigid patterns in attention maps, limiting the ability to model\nlong-range dependencies and adapt to diverse tasks. Additionally, most\npositional encodings are learned as general biases, lacking the specialization\nrequired for different instances within a dataset. To address this, we propose\nconTextualized equivariAnt Position\nEmbedding (TAPE), a novel framework that enhances\npositional embeddings by incorporating sequence content across layers. TAPE\nintroduces dynamic, context-aware positional encodings, overcoming the\nconstraints of traditional fixed patterns. By enforcing permutation and\northogonal equivariance, TAPE ensures the stability of positional encodings\nduring updates, improving robustness and adaptability. Our method can be easily\nintegrated into pre-trained transformers, offering parameter-efficient\nfine-tuning with minimal overhead. Extensive experiments shows that TAPE\nachieves superior performance in language modeling, arithmetic reasoning, and\nlong-context retrieval tasks compared to existing positional embedding\ntechniques.",
+  "hf_url": "https://huggingface.co/papers/2501.00712",
+  "arxiv_url": "https://arxiv.org/abs/2501.00712",
+  "published_at": "2025-01-01T03:23:00.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/vita-group/tape",
+  "org": null,
+  "tags": [
+    "Transformers",
+    "content-based addressing",
+    "position-based addressing",
+    "positional encoding",
+    "attention maps",
+    "long-range dependencies",
+    "dynamic positional encodings",
+    "context-aware positional encodings",
+    "permutation equivariance",
+    "orthogonal equivariance",
+    "parameter-efficient fine-tuning",
+    "language modeling",
+    "arithmetic reasoning",
+    "long-context retrieval tasks"
+  ],
+  "authors": [
+    "Jiajun Zhu",
+    "Peihao Wang",
+    "Ruisi Cai",
+    "Jason D. Lee",
+    "Pan Li",
+    "Zhangyang Wang"
+  ]
+}

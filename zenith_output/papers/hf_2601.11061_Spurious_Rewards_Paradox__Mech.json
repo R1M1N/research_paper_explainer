@@ -1,0 +1,36 @@
+{
+  "id": "2601.11061",
+  "title": "Spurious Rewards Paradox: Mechanistically Understanding How RLVR Activates Memorization Shortcuts in LLMs",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) is highly effective for enhancing LLM reasoning, yet recent evidence shows models like Qwen 2.5 achieve significant gains even with spurious or incorrect rewards. We investigate this phenomenon and identify a \"Perplexity Paradox\": spurious RLVR triggers a divergence where answer-token perplexity drops while prompt-side coherence degrades, suggesting the model is bypassing reasoning in favor of memorization. Using Path Patching, Logit Lens, JSD analysis, and Neural Differential Equations, we uncover a hidden Anchor-Adapter circuit that facilitates this shortcut. We localize a Functional Anchor in the middle layers (L18-20) that triggers the retrieval of memorized solutions, followed by Structural Adapters in later layers (L21+) that transform representations to accommodate the shortcut signal. Finally, we demonstrate that scaling specific MLP keys within this circuit allows for bidirectional causal steering-artificially amplifying or suppressing contamination-driven performance. Our results provide a mechanistic roadmap for identifying and mitigating data contamination in RLVR-tuned models. Code is available at https://github.com/idwts/How-RLVR-Activates-Memorization-Shortcuts.",
+  "hf_url": "https://huggingface.co/papers/2601.11061",
+  "arxiv_url": "https://arxiv.org/abs/2601.11061",
+  "published_at": "2026-01-16T07:55:38.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/idwts/How-RLVR-Activates-Memorization-Shortcuts",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "perplexity",
+    "answer-token perplexity",
+    "prompt-side coherence",
+    "Path Patching",
+    "Logit Lens",
+    "JSD analysis",
+    "Neural Differential Equations",
+    "Anchor-Adapter circuit",
+    "Functional Anchor",
+    "Structural Adapters",
+    "MLP keys",
+    "causal steering"
+  ],
+  "authors": [
+    "Lecheng Yan",
+    "Ruizhe Li",
+    "Guanhua Chen",
+    "Qing Li",
+    "Jiahui Geng",
+    "Wenxi Li",
+    "Vincent Wang",
+    "Chris Lee"
+  ]
+}

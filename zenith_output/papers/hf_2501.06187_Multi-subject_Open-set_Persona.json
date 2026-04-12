@@ -1,0 +1,30 @@
+{
+  "id": "2501.06187",
+  "title": "Multi-subject Open-set Personalization in Video Generation",
+  "abstract": "Video personalization methods allow us to synthesize videos with specific\nconcepts such as people, pets, and places. However, existing methods often\nfocus on limited domains, require time-consuming optimization per subject, or\nsupport only a single subject. We present Video Alchemist - a video model\nwith built-in multi-subject, open-set personalization capabilities for both\nforeground objects and background, eliminating the need for time-consuming\ntest-time optimization. Our model is built on a new Diffusion Transformer\nmodule that fuses each conditional reference image and its corresponding\nsubject-level text prompt with cross-attention layers. Developing such a large\nmodel presents two main challenges: dataset and evaluation. First, as paired\ndatasets of reference images and videos are extremely hard to collect, we\nsample selected video frames as reference images and synthesize a clip of the\ntarget video. However, while models can easily denoise training videos given\nreference frames, they fail to generalize to new contexts. To mitigate this\nissue, we design a new automatic data construction pipeline with extensive\nimage augmentations. Second, evaluating open-set video personalization is a\nchallenge in itself. To address this, we introduce a personalization benchmark\nthat focuses on accurate subject fidelity and supports diverse personalization\nscenarios. Finally, our extensive experiments show that our method\nsignificantly outperforms existing personalization methods in both quantitative\nand qualitative evaluations.",
+  "hf_url": "https://huggingface.co/papers/2501.06187",
+  "arxiv_url": "https://arxiv.org/abs/2501.06187",
+  "published_at": "2025-01-10T18:59:54.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/snap-research/MSRVTT-Personalization",
+  "org": null,
+  "tags": [
+    "Diffusion Transformer",
+    "cross-attention",
+    "video personalization",
+    "subject fidelity",
+    "automatic data construction pipeline"
+  ],
+  "authors": [
+    "Tsai-Shien Chen",
+    "Aliaksandr Siarohin",
+    "Willi Menapace",
+    "Yuwei Fang",
+    "Kwot Sin Lee",
+    "Ivan Skorokhodov",
+    "Kfir Aberman",
+    "Jun-Yan Zhu",
+    "Ming-Hsuan Yang",
+    "Sergey Tulyakov"
+  ]
+}

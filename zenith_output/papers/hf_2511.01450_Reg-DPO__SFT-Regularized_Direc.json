@@ -1,0 +1,33 @@
+{
+  "id": "2511.01450",
+  "title": "Reg-DPO: SFT-Regularized Direct Preference Optimization with GT-Pair for\n  Improving Video Generation",
+  "abstract": "Recent studies have identified Direct Preference Optimization (DPO) as an\nefficient and reward-free approach to improving video generation quality.\nHowever, existing methods largely follow image-domain paradigms and are mainly\ndeveloped on small-scale models (approximately 2B parameters), limiting their\nability to address the unique challenges of video tasks, such as costly data\nconstruction, unstable training, and heavy memory consumption. To overcome\nthese limitations, we introduce a GT-Pair that automatically builds\nhigh-quality preference pairs by using real videos as positives and\nmodel-generated videos as negatives, eliminating the need for any external\nannotation. We further present Reg-DPO, which incorporates the SFT loss as a\nregularization term into the DPO objective to enhance training stability and\ngeneration fidelity. Additionally, by combining the FSDP framework with\nmultiple memory optimization techniques, our approach achieves nearly three\ntimes higher training capacity than using FSDP alone. Extensive experiments on\nboth I2V and T2V tasks across multiple datasets demonstrate that our method\nconsistently outperforms existing approaches, delivering superior video\ngeneration quality.",
+  "hf_url": "https://huggingface.co/papers/2511.01450",
+  "arxiv_url": "https://arxiv.org/abs/2511.01450",
+  "published_at": "2025-11-03T11:04:22.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Direct Preference Optimization",
+    "DPO",
+    "GT-Pair",
+    "Reg-DPO",
+    "SFT loss",
+    "FSDP framework",
+    "I2V tasks",
+    "T2V tasks"
+  ],
+  "authors": [
+    "Jie Du",
+    "Xinyu Gong",
+    "Qingshan Tan",
+    "Wen Li",
+    "Yangming Cheng",
+    "Weitao Wang",
+    "Chenlu Zhan",
+    "Suhui Wu",
+    "Hao Zhang",
+    "Jun Zhang"
+  ]
+}

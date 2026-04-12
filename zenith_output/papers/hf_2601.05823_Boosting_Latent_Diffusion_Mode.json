@@ -1,0 +1,28 @@
+{
+  "id": "2601.05823",
+  "title": "Boosting Latent Diffusion Models via Disentangled Representation Alignment",
+  "abstract": "Latent Diffusion Models (LDMs) generate high-quality images by operating in a compressed latent space, typically obtained through image tokenizers such as Variational Autoencoders (VAEs). In pursuit of a generation-friendly VAE, recent studies have explored leveraging Vision Foundation Models (VFMs) as representation alignment targets for VAEs, mirroring the approach commonly adopted for LDMs. Although this yields certain performance gains, using the same alignment target for both VAEs and LDMs overlooks their fundamentally different representational requirements. We advocate that while LDMs benefit from latents retaining high-level semantic concepts, VAEs should excel in semantic disentanglement, enabling encoding of attribute-level information in a structured way. To address this, we propose the Semantic disentangled VAE (Send-VAE), explicitly optimized for disentangled representation learning through aligning its latent space with the semantic hierarchy of pre-trained VFMs. Our approach employs a non-linear mapper network to transform VAE latents, aligning them with VFMs to bridge the gap between attribute-level disentanglement and high-level semantics, facilitating effective guidance for VAE learning. We evaluate semantic disentanglement via linear probing on attribute prediction tasks, showing strong correlation with improved generation performance. Finally, using Send-VAE, we train flow-based transformers SiTs; experiments show Send-VAE significantly speeds up training and achieves a state-of-the-art FID of 1.21 and 1.75 with and without classifier-free guidance on ImageNet 256x256.",
+  "hf_url": "https://huggingface.co/papers/2601.05823",
+  "arxiv_url": "https://arxiv.org/abs/2601.05823",
+  "published_at": "2026-01-09T14:54:30.000Z",
+  "upvotes": 17,
+  "github_url": null,
+  "org": "Kwai-Kolors",
+  "tags": [
+    "Latent Diffusion Models",
+    "Variational Autoencoders",
+    "Vision Foundation Models",
+    "semantic disentanglement",
+    "non-linear mapper network",
+    "flow-based transformers",
+    "classifier-free guidance",
+    "FID",
+    "ImageNet"
+  ],
+  "authors": [
+    "John Page",
+    "Xuesong Niu",
+    "Kai Wu",
+    "Kun Gai"
+  ]
+}

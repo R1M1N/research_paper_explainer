@@ -1,0 +1,35 @@
+{
+  "id": "2601.08763",
+  "title": "Rewarding the Rare: Uniqueness-Aware RL for Creative Problem Solving in LLMs",
+  "abstract": "Reinforcement learning (RL) has become a central paradigm for post-training large language models (LLMs), particularly for complex reasoning tasks, yet it often suffers from exploration collapse: policies prematurely concentrate on a small set of dominant reasoning patterns, improving pass@1 while limiting rollout-level diversity and gains in pass@k. We argue that this failure stems from regularizing local token behavior rather than diversity over sets of solutions. To address this, we propose Uniqueness-Aware Reinforcement Learning, a rollout-level objective that explicitly rewards correct solutions that exhibit rare high-level strategies. Our method uses an LLM-based judge to cluster rollouts for the same problem according to their high-level solution strategies, ignoring superficial variations, and reweights policy advantages inversely with cluster size. As a result, correct but novel strategies receive higher rewards than redundant ones. Across mathematics, physics, and medical reasoning benchmarks, our approach consistently improves pass@k across large sampling budgets and increases the area under the pass@k curve (AUC@K) without sacrificing pass@1, while sustaining exploration and uncovering more diverse solution strategies at scale.",
+  "hf_url": "https://huggingface.co/papers/2601.08763",
+  "arxiv_url": "https://arxiv.org/abs/2601.08763",
+  "published_at": "2026-01-13T17:48:43.000Z",
+  "upvotes": 148,
+  "github_url": "https://github.com/zhiyuanhubj/Uniqueness-Aware-RL",
+  "org": "MIT",
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "exploration collapse",
+    "pass@k",
+    "pass@1",
+    "rollout-level objective",
+    "high-level solution strategies",
+    "clustering",
+    "policy advantages",
+    "AUC@K"
+  ],
+  "authors": [
+    "Zhiyuan Hu",
+    "Yucheng Wang",
+    "Yufei He",
+    "Jiaying Wu",
+    "Yilun Zhao",
+    "See-Kiong Ng",
+    "Cynthia Breazeal",
+    "Anh Tuan Luu",
+    "Hae Won Park",
+    "Bryan Hooi"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2505.20650",
+  "title": "FinTagging: An LLM-ready Benchmark for Extracting and Structuring\n  Financial Information",
+  "abstract": "We introduce FinTagging, the first full-scope, table-aware XBRL benchmark\ndesigned to evaluate the structured information extraction and semantic\nalignment capabilities of large language models (LLMs) in the context of\nXBRL-based financial reporting. Unlike prior benchmarks that oversimplify XBRL\ntagging as flat multi-class classification and focus solely on narrative text,\nFinTagging decomposes the XBRL tagging problem into two subtasks: FinNI for\nfinancial entity extraction and FinCL for taxonomy-driven concept alignment. It\nrequires models to jointly extract facts and align them with the full 10k+\nUS-GAAP taxonomy across both unstructured text and structured tables, enabling\nrealistic, fine-grained evaluation. We assess a diverse set of LLMs under\nzero-shot settings, systematically analyzing their performance on both subtasks\nand overall tagging accuracy. Our results reveal that, while LLMs demonstrate\nstrong generalization in information extraction, they struggle with\nfine-grained concept alignment, particularly in disambiguating closely related\ntaxonomy entries. These findings highlight the limitations of existing LLMs in\nfully automating XBRL tagging and underscore the need for improved semantic\nreasoning and schema-aware modeling to meet the demands of accurate financial\ndisclosure. Code is available at our GitHub repository and data is at our\nHugging Face repository.",
+  "hf_url": "https://huggingface.co/papers/2505.20650",
+  "arxiv_url": "https://arxiv.org/abs/2505.20650",
+  "published_at": "2025-05-27T02:55:53.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/The-FinAI/FinTagging",
+  "org": "TheFinAI",
+  "tags": [
+    "FinTagging",
+    "XBRL",
+    "structured information extraction",
+    "semantic alignment",
+    "large language models",
+    "FinNI",
+    "FinCL",
+    "US-GAAP taxonomy",
+    "zero-shot settings"
+  ],
+  "authors": [
+    "Yan Wang",
+    "Yang Ren",
+    "Lingfei Qian",
+    "Xueqing Peng",
+    "Keyi Wang",
+    "Yi Han",
+    "Dongji Feng",
+    "Xiao-Yang Liu",
+    "Jimin Huang",
+    "Qianqian Xie"
+  ]
+}

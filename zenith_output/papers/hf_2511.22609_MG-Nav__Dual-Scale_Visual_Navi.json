@@ -1,0 +1,38 @@
+{
+  "id": "2511.22609",
+  "title": "MG-Nav: Dual-Scale Visual Navigation via Sparse Spatial Memory",
+  "abstract": "We present MG-Nav (Memory-Guided Navigation), a dual-scale framework for zero-shot visual navigation that unifies global memory-guided planning with local geometry-enhanced control. At its core is the Sparse Spatial Memory Graph (SMG), a compact, region-centric memory where each node aggregates multi-view keyframe and object semantics, capturing both appearance and spatial structure while preserving viewpoint diversity. At the global level, the agent is localized on SMG and a goal-conditioned node path is planned via an image-to-instance hybrid retrieval, producing a sequence of reachable waypoints for long-horizon guidance. At the local level, a navigation foundation policy executes these waypoints in point-goal mode with obstacle-aware control, and switches to image-goal mode when navigating from the final node towards the visual target. To further enhance viewpoint alignment and goal recognition, we introduce VGGT-adapter, a lightweight geometric module built on the pre-trained VGGT model, which aligns observation and goal features in a shared 3D-aware space. MG-Nav operates global planning and local control at different frequencies, using periodic re-localization to correct errors. Experiments on HM3D Instance-Image-Goal and MP3D Image-Goal benchmarks demonstrate that MG-Nav achieves state-of-the-art zero-shot performance and remains robust under dynamic rearrangements and unseen scene conditions.",
+  "hf_url": "https://huggingface.co/papers/2511.22609",
+  "arxiv_url": "https://arxiv.org/abs/2511.22609",
+  "published_at": "2025-11-27T16:43:21.000Z",
+  "upvotes": 49,
+  "github_url": null,
+  "org": "TheHKU",
+  "tags": [
+    "Sparse Spatial Memory Graph",
+    "SMG",
+    "keyframe",
+    "object semantics",
+    "image-to-instance hybrid retrieval",
+    "waypoint",
+    "point-goal mode",
+    "image-goal mode",
+    "obstacle-aware control",
+    "VGGT-adapter",
+    "3D-aware space",
+    "HM3D",
+    "MP3D",
+    "zero-shot performance",
+    "dynamic rearrangements"
+  ],
+  "authors": [
+    "Bo Wang",
+    "Jiehong Lin",
+    "Chenzhi Liu",
+    "Xinting Hu",
+    "Yifei Yu",
+    "Tianjia Liu",
+    "Zhongrui Wang",
+    "Xiaojuan Qi"
+  ]
+}

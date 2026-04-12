@@ -1,0 +1,32 @@
+{
+  "id": "2503.10630",
+  "title": "UniGoal: Towards Universal Zero-shot Goal-oriented Navigation",
+  "abstract": "In this paper, we propose a general framework for universal zero-shot\ngoal-oriented navigation. Existing zero-shot methods build inference framework\nupon large language models (LLM) for specific tasks, which differs a lot in\noverall pipeline and fails to generalize across different types of goal.\nTowards the aim of universal zero-shot navigation, we propose a uniform graph\nrepresentation to unify different goals, including object category, instance\nimage and text description. We also convert the observation of agent into an\nonline maintained scene graph. With this consistent scene and goal\nrepresentation, we preserve most structural information compared with pure text\nand are able to leverage LLM for explicit graph-based reasoning. Specifically,\nwe conduct graph matching between the scene graph and goal graph at each time\ninstant and propose different strategies to generate long-term goal of\nexploration according to different matching states. The agent first iteratively\nsearches subgraph of goal when zero-matched. With partial matching, the agent\nthen utilizes coordinate projection and anchor pair alignment to infer the goal\nlocation. Finally scene graph correction and goal verification are applied for\nperfect matching. We also present a blacklist mechanism to enable robust switch\nbetween stages. Extensive experiments on several benchmarks show that our\nUniGoal achieves state-of-the-art zero-shot performance on three studied\nnavigation tasks with a single model, even outperforming task-specific\nzero-shot methods and supervised universal methods.",
+  "hf_url": "https://huggingface.co/papers/2503.10630",
+  "arxiv_url": "https://arxiv.org/abs/2503.10630",
+  "published_at": "2025-03-13T17:59:48.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/bagh2178/UniGoal",
+  "org": null,
+  "tags": [
+    "zero-shot goal-oriented navigation",
+    "large language models (LLM)",
+    "uniform graph representation",
+    "scene graph",
+    "graph matching",
+    "subgraph search",
+    "coordinate projection",
+    "anchor pair alignment",
+    "scene graph correction",
+    "goal verification",
+    "blacklist mechanism"
+  ],
+  "authors": [
+    "Hang Yin",
+    "Xiuwei Xu",
+    "Lingqing Zhao",
+    "Ziwei Wang",
+    "Jie Zhou",
+    "Jiwen Lu"
+  ]
+}

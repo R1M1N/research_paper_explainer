@@ -1,0 +1,36 @@
+{
+  "id": "2509.13232",
+  "title": "Single-stream Policy Optimization",
+  "abstract": "We revisit policy-gradient optimization for Large Language Models (LLMs) from\na single-stream perspective. Prevailing group-based methods like GRPO reduce\nvariance with on-the-fly baselines but suffer from critical flaws: frequent\ndegenerate groups erase learning signals, and synchronization barriers hinder\nscalability. We introduce Single-stream Policy Optimization (SPO), which\neliminates these issues by design. SPO replaces per-group baselines with a\npersistent, KL-adaptive value tracker and normalizes advantages globally across\nthe batch, providing a stable, low-variance learning signal for every sample.\nBeing group-free, SPO enables higher throughput and scales effectively in\nlong-horizon or tool-integrated settings where generation times vary.\nFurthermore, the persistent value tracker naturally enables an adaptive\ncurriculum via prioritized sampling. Experiments using Qwen3-8B show that SPO\nconverges more smoothly and attains higher accuracy than GRPO, while\neliminating computation wasted on degenerate groups. Ablation studies confirm\nthat SPO's gains stem from its principled approach to baseline estimation and\nadvantage normalization, offering a more robust and efficient path for LLM\nreasoning. Across five hard math benchmarks with Qwen3 8B, SPO improves the\naverage maj@32 by +3.4 percentage points (pp) over GRPO, driven by substantial\nabsolute point gains on challenging datasets, including +7.3 pp on BRUMO 25,\n+4.4 pp on AIME 25, +3.3 pp on HMMT 25, and achieves consistent relative gain\nin pass@k across the evaluated k values. SPO's success challenges the\nprevailing trend of adding incidental complexity to RL algorithms, highlighting\na path where fundamental principles, not architectural workarounds, drive the\nnext wave of progress in LLM reasoning.",
+  "hf_url": "https://huggingface.co/papers/2509.13232",
+  "arxiv_url": "https://arxiv.org/abs/2509.13232",
+  "published_at": "2025-09-16T16:39:11.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/volcengine/verl",
+  "org": "tencent",
+  "tags": [
+    "policy-gradient optimization",
+    "Large Language Models (LLMs)",
+    "GRPO",
+    "variance reduction",
+    "on-the-fly baselines",
+    "degenerate groups",
+    "synchronization barriers",
+    "Single-stream Policy Optimization (SPO)",
+    "KL-adaptive value tracker",
+    "advantage normalization",
+    "adaptive curriculum",
+    "prioritized sampling",
+    "Qwen3-8B",
+    "hard math benchmarks",
+    "maj@32",
+    "BRUMO 25",
+    "AIME 25",
+    "HMMT 25",
+    "pass@$k$"
+  ],
+  "authors": [
+    "Zhongwen Xu",
+    "Zihan Ding"
+  ]
+}

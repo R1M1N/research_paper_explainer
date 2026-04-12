@@ -1,0 +1,27 @@
+{
+  "id": "2502.09614",
+  "title": "DexTrack: Towards Generalizable Neural Tracking Control for Dexterous\n  Manipulation from Human References",
+  "abstract": "We address the challenge of developing a generalizable neural tracking\ncontroller for dexterous manipulation from human references. This controller\naims to manage a dexterous robot hand to manipulate diverse objects for various\npurposes defined by kinematic human-object interactions. Developing such a\ncontroller is complicated by the intricate contact dynamics of dexterous\nmanipulation and the need for adaptivity, generalizability, and robustness.\nCurrent reinforcement learning and trajectory optimization methods often fall\nshort due to their dependence on task-specific rewards or precise system\nmodels. We introduce an approach that curates large-scale successful robot\ntracking demonstrations, comprising pairs of human references and robot\nactions, to train a neural controller. Utilizing a data flywheel, we\niteratively enhance the controller's performance, as well as the number and\nquality of successful tracking demonstrations. We exploit available tracking\ndemonstrations and carefully integrate reinforcement learning and imitation\nlearning to boost the controller's performance in dynamic environments. At the\nsame time, to obtain high-quality tracking demonstrations, we individually\noptimize per-trajectory tracking by leveraging the learned tracking controller\nin a homotopy optimization method. The homotopy optimization, mimicking\nchain-of-thought, aids in solving challenging trajectory tracking problems to\nincrease demonstration diversity. We showcase our success by training a\ngeneralizable neural controller and evaluating it in both simulation and real\nworld. Our method achieves over a 10% improvement in success rates compared to\nleading baselines. The project website with animated results is available at\nhttps://meowuu7.github.io/DexTrack/.",
+  "hf_url": "https://huggingface.co/papers/2502.09614",
+  "arxiv_url": "https://arxiv.org/abs/2502.09614",
+  "published_at": "2025-02-13T18:59:13.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/meowuu7/dextrack",
+  "org": null,
+  "tags": [
+    "neural tracking controller",
+    "dexterous manipulation",
+    "kinematic human-object interactions",
+    "reinforcement learning",
+    "trajectory optimization",
+    "imitation learning",
+    "homotopy optimization"
+  ],
+  "authors": [
+    "Xueyi Liu",
+    "Jianibieke Adalibieke",
+    "Qianwei Han",
+    "Yuzhe Qin",
+    "Li Yi"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2509.14476",
+  "title": "AToken: A Unified Tokenizer for Vision",
+  "abstract": "We present AToken, the first unified visual tokenizer that achieves both\nhigh-fidelity reconstruction and semantic understanding across images, videos,\nand 3D assets. Unlike existing tokenizers that specialize in either\nreconstruction or understanding for single modalities, AToken encodes these\ndiverse visual inputs into a shared 4D latent space, unifying both tasks and\nmodalities in a single framework. Specifically, we introduce a pure transformer\narchitecture with 4D rotary position embeddings to process visual inputs of\narbitrary resolutions and temporal durations. To ensure stable training, we\nintroduce an adversarial-free training objective that combines perceptual and\nGram matrix losses, achieving state-of-the-art reconstruction quality. By\nemploying a progressive training curriculum, AToken gradually expands from\nsingle images, videos, and 3D, and supports both continuous and discrete latent\ntokens. AToken achieves 0.21 rFID with 82.2% ImageNet accuracy for images, 3.01\nrFVD with 32.6% MSRVTT retrieval for videos, and 28.19 PSNR with 90.9%\nclassification accuracy for 3D. In downstream applications, AToken enables both\nvisual generation tasks (e.g., image generation with continuous and discrete\ntokens, text-to-video generation, image-to-3D synthesis) and understanding\ntasks (e.g., multimodal LLMs), achieving competitive performance across all\nbenchmarks. These results shed light on the next-generation multimodal AI\nsystems built upon unified visual tokenization.",
+  "hf_url": "https://huggingface.co/papers/2509.14476",
+  "arxiv_url": "https://arxiv.org/abs/2509.14476",
+  "published_at": "2025-09-17T23:11:18.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/apple/ml-atoken",
+  "org": null,
+  "tags": [
+    "unified visual tokenizer",
+    "4D latent space",
+    "pure transformer architecture",
+    "4D rotary position embeddings",
+    "adversarial-free training objective",
+    "perceptual loss",
+    "Gram matrix loss",
+    "progressive training curriculum",
+    "continuous latent tokens",
+    "discrete latent tokens",
+    "rFID",
+    "ImageNet accuracy",
+    "rFVD",
+    "MSRVTT retrieval",
+    "PSNR",
+    "classification accuracy",
+    "visual generation tasks",
+    "text-to-video generation",
+    "image-to-3D synthesis",
+    "multimodal LLMs"
+  ],
+  "authors": [
+    "Jiasen Lu",
+    "Liangchen Song",
+    "Mingze Xu",
+    "Byeongjoo Ahn",
+    "Yanjun Wang",
+    "Chen Chen",
+    "Afshin Dehghan",
+    "Yinfei Yang"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2602.00682",
+  "title": "RecGOAT: Graph Optimal Adaptive Transport for LLM-Enhanced Multimodal Recommendation with Dual Semantic Alignment",
+  "abstract": "Multimodal recommendation systems typically integrates user behavior with multimodal data from items, thereby capturing more accurate user preferences. Concurrently, with the rise of large models (LMs), multimodal recommendation is increasingly leveraging their strengths in semantic understanding and contextual reasoning. However, LM representations are inherently optimized for general semantic tasks, while recommendation models rely heavily on sparse user/item unique identity (ID) features. Existing works overlook the fundamental representational divergence between large models and recommendation systems, resulting in incompatible multimodal representations and suboptimal recommendation performance. To bridge this gap, we propose RecGOAT, a novel yet simple dual semantic alignment framework for LLM-enhanced multimodal recommendation, which offers theoretically guaranteed alignment capability. RecGOAT first employs graph attention networks to enrich collaborative semantics by modeling item-item, user-item, and user-user relationships, leveraging user/item LM representations and interaction history. Furthermore, we design a dual-granularity progressive multimodality-ID alignment framework, which achieves instance-level and distribution-level semantic alignment via cross-modal contrastive learning (CMCL) and optimal adaptive transport (OAT), respectively. Theoretically, we demonstrate that the unified representations derived from our alignment framework exhibit superior semantic consistency and comprehensiveness. Extensive experiments on three public benchmarks show that our RecGOAT achieves state-of-the-art performance, empirically validating our theoretical insights. Additionally, the deployment on a large-scale online advertising platform confirms the model's effectiveness and scalability in industrial recommendation scenarios. Code available at https://github.com/6lyc/RecGOAT-LLM4Rec.",
+  "hf_url": "https://huggingface.co/papers/2602.00682",
+  "arxiv_url": "https://arxiv.org/abs/2602.00682",
+  "published_at": "2026-01-31T11:58:38.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/6lyc/RecGOAT-LLM4Rec",
+  "org": null,
+  "tags": [
+    "multimodal recommendation",
+    "large models",
+    "semantic understanding",
+    "contextual reasoning",
+    "representational divergence",
+    "graph attention networks",
+    "collaborative semantics",
+    "cross-modal contrastive learning",
+    "optimal adaptive transport",
+    "instance-level alignment",
+    "distribution-level alignment"
+  ],
+  "authors": [
+    "Yuecheng Li",
+    "Hengwei Ju",
+    "Zeyu Song",
+    "Wei Yang",
+    "Chi Lu",
+    "Peng Jiang",
+    "Kun Gai"
+  ]
+}

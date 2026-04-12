@@ -1,0 +1,33 @@
+{
+  "id": "2507.14137",
+  "title": "Franca: Nested Matryoshka Clustering for Scalable Visual Representation\n  Learning",
+  "abstract": "We present Franca (pronounced Fran-ka): free one; the first fully open-source\n(data, code, weights) vision foundation model that matches and in many cases\nsurpasses the performance of state-of-the-art proprietary models, e.g., DINOv2,\nCLIP, SigLIPv2, etc. Our approach is grounded in a transparent training\npipeline inspired by Web-SSL and uses publicly available data: ImageNet-21K and\na subset of ReLAION-2B. Beyond model release, we tackle critical limitations in\nSSL clustering methods. While modern models rely on assigning image features to\nlarge codebooks via clustering algorithms like Sinkhorn-Knopp, they fail to\naccount for the inherent ambiguity in clustering semantics. To address this, we\nintroduce a parameter-efficient, multi-head clustering projector based on\nnested Matryoshka representations. This design progressively refines features\ninto increasingly fine-grained clusters without increasing the model size,\nenabling both performance and memory efficiency. Additionally, we propose a\nnovel positional disentanglement strategy that explicitly removes positional\nbiases from dense representations, thereby improving the encoding of semantic\ncontent. This leads to consistent gains on several downstream benchmarks,\ndemonstrating the utility of cleaner feature spaces. Our contributions\nestablish a new standard for transparent, high-performance vision models and\nopen a path toward more reproducible and generalizable foundation models for\nthe broader AI community. The code and model checkpoints are available at\nhttps://github.com/valeoai/Franca.",
+  "hf_url": "https://huggingface.co/papers/2507.14137",
+  "arxiv_url": "https://arxiv.org/abs/2507.14137",
+  "published_at": "2025-07-18T17:59:55.000Z",
+  "upvotes": 35,
+  "github_url": "https://github.com/valeoai/Franca",
+  "org": null,
+  "tags": [
+    "Web-SSL",
+    "ImageNet-21K",
+    "ReLAION-2B",
+    "Sinkhorn-Knopp",
+    "parameter-efficient",
+    "multi-head clustering projector",
+    "nested Matryoshka representations",
+    "positional disentanglement strategy",
+    "semantic content",
+    "downstream benchmarks"
+  ],
+  "authors": [
+    "Shashanka Venkataramanan",
+    "Valentinos Pariza",
+    "Mohammadreza Salehi",
+    "Lukas Knobel",
+    "Spyros Gidaris",
+    "Elias Ramzi",
+    "Andrei Bursuc",
+    "Yuki M. Asano"
+  ]
+}

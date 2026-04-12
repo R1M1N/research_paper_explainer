@@ -1,0 +1,32 @@
+{
+  "id": "2510.17498",
+  "title": "Deep Self-Evolving Reasoning",
+  "abstract": "Long-form chain-of-thought reasoning has become a cornerstone of advanced\nreasoning in large language models. While recent verification-refinement\nframeworks have enabled proprietary models to solve Olympiad-level problems,\ntheir effectiveness hinges on strong, reliable verification and correction\ncapabilities, which remain fragile in open-weight, smaller-scale models. This\nwork demonstrates that even with weak verification and refinement capabilities\non hard tasks, the reasoning limits of such models can be substantially\nextended through a probabilistic paradigm we call Deep Self-Evolving Reasoning\n(DSER). We conceptualize iterative reasoning as a Markov chain, where each step\nrepresents a stochastic transition in the solution space. The key insight is\nthat convergence to a correct solution is guaranteed as long as the probability\nof improvement marginally exceeds that of degradation. By running multiple\nlong-horizon, self-evolving processes in parallel, DSER amplifies these small\npositive tendencies, enabling the model to asymptotically approach correct\nanswers. Empirically, we apply DSER to the DeepSeek-R1-0528-Qwen3-8B model. On\nthe challenging AIME 2024-2025 benchmark, DSER solves 5 out of 9 previously\nunsolvable problems and boosts overall performance, enabling this compact model\nto surpass the single-turn accuracy of its 600B-parameter teacher through\nmajority voting. Beyond its immediate utility for test-time scaling, the DSER\nframework serves to diagnose the fundamental limitations of current open-weight\nreasoners. By clearly delineating their shortcomings in self-verification,\nrefinement, and stability, our findings establish a clear research agenda for\ndeveloping next-generation models with powerful, intrinsic self-evolving\ncapabilities.",
+  "hf_url": "https://huggingface.co/papers/2510.17498",
+  "arxiv_url": "https://arxiv.org/abs/2510.17498",
+  "published_at": "2025-10-20T12:51:42.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": "microsoft",
+  "tags": [
+    "Deep Self-Evolving Reasoning",
+    "DSER",
+    "Markov chain",
+    "iterative reasoning",
+    "probabilistic paradigm",
+    "self-evolving processes",
+    "AIME 2024-2025 benchmark",
+    "majority voting",
+    "self-verification",
+    "refinement",
+    "stability"
+  ],
+  "authors": [
+    "Zihan Liu",
+    "Shun Zheng",
+    "Xumeng Wen",
+    "Yang Wang",
+    "Jiang Bian",
+    "Mao Yang"
+  ]
+}

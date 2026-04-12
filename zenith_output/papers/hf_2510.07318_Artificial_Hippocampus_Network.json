@@ -1,0 +1,34 @@
+{
+  "id": "2510.07318",
+  "title": "Artificial Hippocampus Networks for Efficient Long-Context Modeling",
+  "abstract": "Long-sequence modeling faces a fundamental trade-off between the efficiency\nof compressive fixed-size memory in RNN-like models and the fidelity of\nlossless growing memory in attention-based Transformers. Inspired by the\nMulti-Store Model in cognitive science, we introduce a memory framework of\nartificial neural networks. Our method maintains a sliding window of the\nTransformer's KV cache as lossless short-term memory, while a learnable module\ntermed Artificial Hippocampus Network (AHN) recurrently compresses\nout-of-window information into a fixed-size compact long-term memory. To\nvalidate this framework, we instantiate AHNs using modern RNN-like\narchitectures, including Mamba2, DeltaNet, and Gated DeltaNet. Extensive\nexperiments on long-context benchmarks LV-Eval and InfiniteBench demonstrate\nthat AHN-augmented models consistently outperform sliding window baselines and\nachieve performance comparable or even superior to full-attention models, while\nsubstantially reducing computational and memory requirements. For instance,\naugmenting the Qwen2.5-3B-Instruct with AHNs reduces inference FLOPs by 40.5%\nand memory cache by 74.0%, while improving its average score on LV-Eval (128k\nsequence length) from 4.41 to 5.88. Code is available at:\nhttps://github.com/ByteDance-Seed/AHN.",
+  "hf_url": "https://huggingface.co/papers/2510.07318",
+  "arxiv_url": "https://arxiv.org/abs/2510.07318",
+  "published_at": "2025-10-08T17:59:55.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/ByteDance-Seed/AHN",
+  "org": "ByteDance-Seed",
+  "tags": [
+    "RNN-like models",
+    "attention-based Transformers",
+    "Multi-Store Model",
+    "sliding window",
+    "KV cache",
+    "Artificial Hippocampus Network (AHN)",
+    "Mamba2",
+    "DeltaNet",
+    "Gated DeltaNet",
+    "LV-Eval",
+    "InfiniteBench",
+    "inference FLOPs",
+    "memory cache"
+  ],
+  "authors": [
+    "Yunhao Fang",
+    "Weihao Yu",
+    "Shu Zhong",
+    "Qinghao Ye",
+    "Xuehan Xiong",
+    "Lai Wei"
+  ]
+}

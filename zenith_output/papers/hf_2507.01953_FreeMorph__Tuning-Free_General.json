@@ -1,0 +1,24 @@
+{
+  "id": "2507.01953",
+  "title": "FreeMorph: Tuning-Free Generalized Image Morphing with Diffusion Model",
+  "abstract": "We present FreeMorph, the first tuning-free method for image morphing that\naccommodates inputs with different semantics or layouts. Unlike existing\nmethods that rely on finetuning pre-trained diffusion models and are limited by\ntime constraints and semantic/layout discrepancies, FreeMorph delivers\nhigh-fidelity image morphing without requiring per-instance training. Despite\ntheir efficiency and potential, tuning-free methods face challenges in\nmaintaining high-quality results due to the non-linear nature of the multi-step\ndenoising process and biases inherited from the pre-trained diffusion model. In\nthis paper, we introduce FreeMorph to address these challenges by integrating\ntwo key innovations. 1) We first propose a guidance-aware spherical\ninterpolation design that incorporates explicit guidance from the input images\nby modifying the self-attention modules, thereby addressing identity loss and\nensuring directional transitions throughout the generated sequence. 2) We\nfurther introduce a step-oriented variation trend that blends self-attention\nmodules derived from each input image to achieve controlled and consistent\ntransitions that respect both inputs. Our extensive evaluations demonstrate\nthat FreeMorph outperforms existing methods, being 10x ~ 50x faster and\nestablishing a new state-of-the-art for image morphing.",
+  "hf_url": "https://huggingface.co/papers/2507.01953",
+  "arxiv_url": "https://arxiv.org/abs/2507.01953",
+  "published_at": "2025-07-02T17:58:20.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/yukangcao/FreeMorph",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "self-attention modules",
+    "guidance-aware spherical interpolation",
+    "step-oriented variation trend",
+    "image morphing"
+  ],
+  "authors": [
+    "Yukang Cao",
+    "Chenyang Si",
+    "Jinghao Wang",
+    "Ziwei Liu"
+  ]
+}

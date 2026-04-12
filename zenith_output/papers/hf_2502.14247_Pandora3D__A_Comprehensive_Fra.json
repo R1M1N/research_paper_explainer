@@ -1,0 +1,32 @@
+{
+  "id": "2502.14247",
+  "title": "Pandora3D: A Comprehensive Framework for High-Quality 3D Shape and\n  Texture Generation",
+  "abstract": "This report presents a comprehensive framework for generating high-quality 3D\nshapes and textures from diverse input prompts, including single images,\nmulti-view images, and text descriptions. The framework consists of 3D shape\ngeneration and texture generation. (1). The 3D shape generation pipeline\nemploys a Variational Autoencoder (VAE) to encode implicit 3D geometries into a\nlatent space and a diffusion network to generate latents conditioned on input\nprompts, with modifications to enhance model capacity. An alternative\nArtist-Created Mesh (AM) generation approach is also explored, yielding\npromising results for simpler geometries. (2). Texture generation involves a\nmulti-stage process starting with frontal images generation followed by\nmulti-view images generation, RGB-to-PBR texture conversion, and\nhigh-resolution multi-view texture refinement. A consistency scheduler is\nplugged into every stage, to enforce pixel-wise consistency among multi-view\ntextures during inference, ensuring seamless integration.\n  The pipeline demonstrates effective handling of diverse input formats,\nleveraging advanced neural architectures and novel methodologies to produce\nhigh-quality 3D content. This report details the system architecture,\nexperimental results, and potential future directions to improve and expand the\nframework. The source code and pretrained weights are released at:\nhttps://github.com/Tencent/Tencent-XR-3DGen.",
+  "hf_url": "https://huggingface.co/papers/2502.14247",
+  "arxiv_url": "https://arxiv.org/abs/2502.14247",
+  "published_at": "2025-02-20T04:22:30.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/tencent/tencent-xr-3dgen",
+  "org": null,
+  "tags": [
+    "Variational Autoencoder",
+    "VAE",
+    "diffusion network",
+    "Artist-Created Mesh",
+    "AM",
+    "RGB-to-PBR",
+    "consistency scheduler"
+  ],
+  "authors": [
+    "Jiayu Yang",
+    "Taizhang Shang",
+    "Weixuan Sun",
+    "Xibin Song",
+    "Ziang Cheng",
+    "Senbo Wang",
+    "Shenzhou Chen",
+    "Weizhe Liu",
+    "Hongdong Li",
+    "Pan Ji"
+  ]
+}

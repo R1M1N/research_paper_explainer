@@ -1,0 +1,42 @@
+{
+  "id": "2509.09372",
+  "title": "VLA-Adapter: An Effective Paradigm for Tiny-Scale Vision-Language-Action\n  Model",
+  "abstract": "Vision-Language-Action (VLA) models typically bridge the gap between\nperceptual and action spaces by pre-training a large-scale Vision-Language\nModel (VLM) on robotic data. While this approach greatly enhances performance,\nit also incurs significant training costs. In this paper, we investigate how to\neffectively bridge vision-language (VL) representations to action (A). We\nintroduce VLA-Adapter, a novel paradigm designed to reduce the reliance of VLA\nmodels on large-scale VLMs and extensive pre-training. To this end, we first\nsystematically analyze the effectiveness of various VL conditions and present\nkey findings on which conditions are essential for bridging perception and\naction spaces. Based on these insights, we propose a lightweight Policy module\nwith Bridge Attention, which autonomously injects the optimal condition into\nthe action space. In this way, our method achieves high performance using only\na 0.5B-parameter backbone, without any robotic data pre-training. Extensive\nexperiments on both simulated and real-world robotic benchmarks demonstrate\nthat VLA-Adapter not only achieves state-of-the-art level performance, but also\noffers the fast inference speed reported to date. Furthermore, thanks to the\nproposed advanced bridging paradigm, VLA-Adapter enables the training of a\npowerful VLA model in just 8 hours on a single consumer-grade GPU, greatly\nlowering the barrier to deploying the VLA model. Project page:\nhttps://vla-adapter.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2509.09372",
+  "arxiv_url": "https://arxiv.org/abs/2509.09372",
+  "published_at": "2025-09-11T11:42:21.000Z",
+  "upvotes": 246,
+  "github_url": "https://github.com/OpenHelix-Team/VLA-Adapter",
+  "org": null,
+  "tags": [
+    "VLA models",
+    "Vision-Language Model (VLM)",
+    "robotic data",
+    "VL conditions",
+    "Policy module",
+    "Bridge Attention",
+    "parameter backbone",
+    "simulated benchmarks",
+    "real-world benchmarks",
+    "inference speed",
+    "consumer-grade GPU"
+  ],
+  "authors": [
+    "Yihao Wang",
+    "Pengxiang Ding",
+    "Lingxiao Li",
+    "Can Cui",
+    "Zirui Ge",
+    "Xinyang Tong",
+    "Wenxuan Song",
+    "Han Zhao",
+    "Wei Zhao",
+    "Pengxu Hou",
+    "Siteng Huang",
+    "Yifan Tang",
+    "Wenhui Wang",
+    "Ru Zhang",
+    "Jianyi Liu",
+    "Donglin Wang"
+  ]
+}

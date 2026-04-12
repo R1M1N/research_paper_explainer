@@ -1,0 +1,35 @@
+{
+  "id": "2505.20561",
+  "title": "Beyond Markovian: Reflective Exploration via Bayes-Adaptive RL for LLM\n  Reasoning",
+  "abstract": "Large Language Models (LLMs) trained via Reinforcement Learning (RL) have\nexhibited strong reasoning capabilities and emergent reflective behaviors, such\nas backtracking and error correction. However, conventional Markovian RL\nconfines exploration to the training phase to learn an optimal deterministic\npolicy and depends on the history contexts only through the current state.\nTherefore, it remains unclear whether reflective reasoning will emerge during\nMarkovian RL training, or why they are beneficial at test time. To remedy this,\nwe recast reflective exploration within the Bayes-Adaptive RL framework, which\nexplicitly optimizes the expected return under a posterior distribution over\nMarkov decision processes. This Bayesian formulation inherently incentivizes\nboth reward-maximizing exploitation and information-gathering exploration via\nbelief updates. Our resulting algorithm, BARL, instructs the LLM to stitch and\nswitch strategies based on the observed outcomes, offering principled guidance\non when and how the model should reflectively explore. Empirical results on\nboth synthetic and mathematical reasoning tasks demonstrate that BARL\noutperforms standard Markovian RL approaches at test time, achieving superior\ntoken efficiency with improved exploration effectiveness. Our code is available\nat https://github.com/shenao-zhang/BARL.",
+  "hf_url": "https://huggingface.co/papers/2505.20561",
+  "arxiv_url": "https://arxiv.org/abs/2505.20561",
+  "published_at": "2025-05-26T22:51:00.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/shenao-zhang/BARL",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning (RL)",
+    "backtracking",
+    "error correction",
+    "Markovian RL",
+    "Bayes-Adaptive RL",
+    "expected return",
+    "posterior distribution",
+    "Markov decision processes",
+    "belief updates",
+    "BARL",
+    "token efficiency",
+    "exploration effectiveness"
+  ],
+  "authors": [
+    "Shenao Zhang",
+    "Yaqing Wang",
+    "Yinxiao Liu",
+    "Tianqi Liu",
+    "Peter Grabowski",
+    "Eugene Ie",
+    "Zhaoran Wang",
+    "Yunxuan Li"
+  ]
+}

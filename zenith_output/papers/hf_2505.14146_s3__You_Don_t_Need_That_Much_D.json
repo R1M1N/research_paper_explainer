@@ -1,0 +1,31 @@
+{
+  "id": "2505.14146",
+  "title": "s3: You Don't Need That Much Data to Train a Search Agent via RL",
+  "abstract": "Retrieval-augmented generation (RAG) systems empower large language models\n(LLMs) to access external knowledge during inference. Recent advances have\nenabled LLMs to act as search agents via reinforcement learning (RL), improving\ninformation acquisition through multi-turn interactions with retrieval engines.\nHowever, existing approaches either optimize retrieval using search-only\nmetrics (e.g., NDCG) that ignore downstream utility or fine-tune the entire LLM\nto jointly reason and retrieve-entangling retrieval with generation and\nlimiting the real search utility and compatibility with frozen or proprietary\nmodels. In this work, we propose s3, a lightweight, model-agnostic framework\nthat decouples the searcher from the generator and trains the searcher using a\nGain Beyond RAG reward: the improvement in generation accuracy over naive RAG.\ns3 requires only 2.4k training samples to outperform baselines trained on over\n70x more data, consistently delivering stronger downstream performance across\nsix general QA and five medical QA benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2505.14146",
+  "arxiv_url": "https://arxiv.org/abs/2505.14146",
+  "published_at": "2025-05-20T09:53:56.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/pat-jj/s3",
+  "org": null,
+  "tags": [
+    "Retrieval-augmented generation (RAG)",
+    "large language models (LLMs)",
+    "reinforcement learning (RL)",
+    "retrieval engines",
+    "NDCG",
+    "Gain Beyond RAG",
+    "search utility",
+    "model-agnostic framework",
+    "QA benchmarks"
+  ],
+  "authors": [
+    "Pengcheng Jiang",
+    "Xueqiang Xu",
+    "Jiacheng Lin",
+    "Jinfeng Xiao",
+    "Zifeng Wang",
+    "Jimeng Sun",
+    "Jiawei Han"
+  ]
+}

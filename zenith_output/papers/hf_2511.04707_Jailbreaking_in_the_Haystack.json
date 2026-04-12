@@ -1,0 +1,29 @@
+{
+  "id": "2511.04707",
+  "title": "Jailbreaking in the Haystack",
+  "abstract": "Recent advances in long-context language models (LMs) have enabled\nmillion-token inputs, expanding their capabilities across complex tasks like\ncomputer-use agents. Yet, the safety implications of these extended contexts\nremain unclear. To bridge this gap, we introduce NINJA (short for\nNeedle-in-haystack jailbreak attack), a method that jailbreaks aligned LMs by\nappending benign, model-generated content to harmful user goals. Critical to\nour method is the observation that the position of harmful goals play an\nimportant role in safety. Experiments on standard safety benchmark, HarmBench,\nshow that NINJA significantly increases attack success rates across\nstate-of-the-art open and proprietary models, including LLaMA, Qwen, Mistral,\nand Gemini. Unlike prior jailbreaking methods, our approach is low-resource,\ntransferable, and less detectable. Moreover, we show that NINJA is\ncompute-optimal -- under a fixed compute budget, increasing context length can\noutperform increasing the number of trials in best-of-N jailbreak. These\nfindings reveal that even benign long contexts -- when crafted with careful\ngoal positioning -- introduce fundamental vulnerabilities in modern LMs.",
+  "hf_url": "https://huggingface.co/papers/2511.04707",
+  "arxiv_url": "https://arxiv.org/abs/2511.04707",
+  "published_at": "2025-11-05T01:12:50.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/AR-FORUM/NINJA_Attack",
+  "org": null,
+  "tags": [
+    "long-context language models",
+    "HarmBench",
+    "NINJA",
+    "jailbreak attack",
+    "model-generated content",
+    "position of harmful goals",
+    "compute-optimal",
+    "best-of-N jailbreak"
+  ],
+  "authors": [
+    "Rishi Rajesh Shah",
+    "Chen Henry Wu",
+    "Shashwat Saxena",
+    "Ziqian Zhong",
+    "Alexander Robey",
+    "Aditi Raghunathan"
+  ]
+}

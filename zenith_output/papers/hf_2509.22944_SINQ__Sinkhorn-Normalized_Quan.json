@@ -1,0 +1,34 @@
+{
+  "id": "2509.22944",
+  "title": "SINQ: Sinkhorn-Normalized Quantization for Calibration-Free\n  Low-Precision LLM Weights",
+  "abstract": "Post-training quantization has emerged as the most widely used strategy for\ndeploying large language models at low precision. Still, current methods show\nperplexity degradation at bit-widths less than or equal to 4, partly because\nrepresenting outliers causes precision issues in parameters that share the same\nscales as these outliers. This problem is especially pronounced for\ncalibration-free, uniform quantization methods. We introduce SINQ to augment\nexisting post-training quantizers with an additional second-axis scale factor\nand a fast Sinkhorn-Knopp-style algorithm that finds scales to normalize\nper-row and per-column variances, thereby minimizing a novel per-matrix proxy\ntarget for quantization: the matrix imbalance. Our method has no interactions\nbetween layers and can be trivially applied to new architectures to quantize\nany linear layers. We evaluate our method on the Qwen3 model family and\nDeepSeek-V2.5. SINQ improves WikiText2 and C4 perplexity significantly against\nuncalibrated uniform quantization baselines and can be further enhanced by\ncombining it with calibration and non-uniform quantization levels. Code to\nreproduce the results of this work and to easily quantize models using SINQ is\navailable at https://github.com/huawei-csl/SINQ.",
+  "hf_url": "https://huggingface.co/papers/2509.22944",
+  "arxiv_url": "https://arxiv.org/abs/2509.22944",
+  "published_at": "2025-09-26T21:22:54.000Z",
+  "upvotes": 80,
+  "github_url": "https://github.com/huawei-csl/SINQ",
+  "org": "huawei-csl",
+  "tags": [
+    "post-training quantization",
+    "large language models",
+    "perplexity",
+    "calibration-free",
+    "uniform quantization",
+    "second-axis scale factor",
+    "Sinkhorn-Knopp-style algorithm",
+    "matrix imbalance",
+    "Qwen3",
+    "DeepSeek-V2.5",
+    "WikiText2",
+    "C4",
+    "non-uniform quantization levels"
+  ],
+  "authors": [
+    "Lorenz K. M\u00fcller",
+    "Philippe Bich",
+    "Jiawei Zhuang",
+    "Ahmet \u00c7elik",
+    "Luca Benfenati",
+    "Lukas Cavigelli"
+  ]
+}

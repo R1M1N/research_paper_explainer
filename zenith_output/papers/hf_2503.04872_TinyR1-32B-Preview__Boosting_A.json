@@ -1,0 +1,41 @@
+{
+  "id": "2503.04872",
+  "title": "TinyR1-32B-Preview: Boosting Accuracy with Branch-Merge Distillation",
+  "abstract": "The challenge of reducing the size of Large Language Models (LLMs) while\nmaintaining their performance has gained significant attention. However,\nexisting methods, such as model distillation and transfer learning, often fail\nto achieve high accuracy. To address this limitation, we introduce the\nBranch-Merge distillation approach, which enhances model compression through\ntwo phases: (1) the Branch Phase, where knowledge from a large teacher model is\nselectively distilled into specialized student models via\ndomain-specific supervised fine-tuning (SFT); And (2) the Merge Phase, where\nthese student models are merged to enable cross-domain knowledge transfer and\nimprove generalization. We validate our distillation approach using DeepSeek-R1\nas the teacher and DeepSeek-R1-Distill-Qwen-32B as the student. The resulting\nmerged model, TinyR1-32B-Preview, outperforms its counterpart\nDeepSeek-R1-Distill-Qwen-32B across multiple benchmarks, including Mathematics\n(+5.5 points), Coding (+4.4 points) and Science (+2.9 points), while achieving\nnear-equal performance to DeepSeek-R1 on AIME 2024. The Branch-Merge\ndistillation approach provides a scalable solution for creating smaller,\nhigh-performing LLMs with reduced computational cost and time.",
+  "hf_url": "https://huggingface.co/papers/2503.04872",
+  "arxiv_url": "https://arxiv.org/abs/2503.04872",
+  "published_at": "2025-03-06T16:25:53.000Z",
+  "upvotes": 15,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Branch-Merge distillation",
+    "DeepSeek-R1",
+    "DeepSeek-R1-Distill-Qwen-32B",
+    "TinyR1-32B-Preview",
+    "domain-specific supervised fine-tuning",
+    "knowledge distillation",
+    "transfer learning",
+    "cross-domain knowledge transfer",
+    "model compression"
+  ],
+  "authors": [
+    "Lin Sun",
+    "Guangxiang Zhao",
+    "Xiaoqi Jian",
+    "Yuhan Wu",
+    "Weihong Lin",
+    "Yongfu Zhu",
+    "Change Jia",
+    "Linglin Zhang",
+    "Jinzhu Wu",
+    "Junfeng Ran",
+    "Sai-er Hu",
+    "Zihan Jiang",
+    "Junting Zhou",
+    "Wenrui Liu",
+    "Bin Cui",
+    "Tong Yang",
+    "Xiangzheng Zhang"
+  ]
+}

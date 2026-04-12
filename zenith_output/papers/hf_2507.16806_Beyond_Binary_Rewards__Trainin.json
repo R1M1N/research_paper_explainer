@@ -1,0 +1,33 @@
+{
+  "id": "2507.16806",
+  "title": "Beyond Binary Rewards: Training LMs to Reason About Their Uncertainty",
+  "abstract": "When language models (LMs) are trained via reinforcement learning (RL) to\ngenerate natural language \"reasoning chains\", their performance improves on a\nvariety of difficult question answering tasks. Today, almost all successful\napplications of RL for reasoning use binary reward functions that evaluate the\ncorrectness of LM outputs. Because such reward functions do not penalize\nguessing or low-confidence outputs, they often have the unintended side-effect\nof degrading calibration and increasing the rate at which LMs generate\nincorrect responses (or \"hallucinate\") in other problem domains. This paper\ndescribes RLCR (Reinforcement Learning with Calibration Rewards), an approach\nto training reasoning models that jointly improves accuracy and calibrated\nconfidence estimation. During RLCR, LMs generate both predictions and numerical\nconfidence estimates after reasoning. They are trained to optimize a reward\nfunction that augments a binary correctness score with a Brier score -- a\nscoring rule for confidence estimates that incentivizes calibrated prediction.\nWe first prove that this reward function (or any analogous reward function that\nuses a bounded, proper scoring rule) yields models whose predictions are both\naccurate and well-calibrated. We next show that across diverse datasets, RLCR\nsubstantially improves calibration with no loss in accuracy, on both in-domain\nand out-of-domain evaluations -- outperforming both ordinary RL training and\nclassifiers trained to assign post-hoc confidence scores. While ordinary RL\nhurts calibration, RLCR improves it. Finally, we demonstrate that verbalized\nconfidence can be leveraged at test time to improve accuracy and calibration\nvia confidence-weighted scaling methods. Our results show that explicitly\noptimizing for calibration can produce more generally reliable reasoning\nmodels.",
+  "hf_url": "https://huggingface.co/papers/2507.16806",
+  "arxiv_url": "https://arxiv.org/abs/2507.16806",
+  "published_at": "2025-07-22T17:56:01.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "reasoning chains",
+    "binary reward functions",
+    "calibration",
+    "confidence estimation",
+    "Brier score",
+    "bounded",
+    "proper scoring rule",
+    "in-domain",
+    "out-of-domain",
+    "confidence-weighted scaling"
+  ],
+  "authors": [
+    "Mehul Damani",
+    "Isha Puri",
+    "Stewart Slocum",
+    "Idan Shenfeld",
+    "Leshem Choshen",
+    "Yoon Kim",
+    "Jacob Andreas"
+  ]
+}

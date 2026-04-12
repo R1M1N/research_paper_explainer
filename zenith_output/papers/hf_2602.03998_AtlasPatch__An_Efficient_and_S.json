@@ -1,0 +1,37 @@
+{
+  "id": "2602.03998",
+  "title": "AtlasPatch: An Efficient and Scalable Tool for Whole Slide Image Preprocessing in Computational Pathology",
+  "abstract": "Whole-slide image (WSI) preprocessing, typically comprising tissue detection followed by patch extraction, is foundational to AI-driven computational pathology workflows. This remains a major computational bottleneck as existing tools either rely on inaccurate heuristic thresholding for tissue detection, or adopt AI-based approaches trained on limited-diversity data that operate at the patch level, incurring substantial computational complexity. We present AtlasPatch, an efficient and scalable slide preprocessing framework for accurate tissue detection and high-throughput patch extraction with minimal computational overhead. AtlasPatch's tissue detection module is trained on a heterogeneous and semi-manually annotated dataset of ~30,000 WSI thumbnails, using efficient fine-tuning of the Segment-Anything model. The tool extrapolates tissue masks from thumbnails to full-resolution slides to extract patch coordinates at user-specified magnifications, with options to stream patches directly into common image encoders for embedding or store patch images, all efficiently parallelized across CPUs and GPUs. We assess AtlasPatch across segmentation precision, computational complexity, and downstream multiple-instance learning, matching state-of-the-art performance while operating at a fraction of their computational cost. AtlasPatch is open-source and available at https://github.com/AtlasAnalyticsLab/AtlasPatch.",
+  "hf_url": "https://huggingface.co/papers/2602.03998",
+  "arxiv_url": "https://arxiv.org/abs/2602.03998",
+  "published_at": "2026-02-03T20:32:07.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": "AtlasAnalyticsLab",
+  "tags": [
+    "Segment-Anything model",
+    "tissue detection",
+    "patch extraction",
+    "whole-slide image",
+    "multiple-instance learning",
+    "fine-tuning",
+    "computational pathology"
+  ],
+  "authors": [
+    "Ahmed Alagha",
+    "Christopher Leclerc",
+    "Yousef Kotp",
+    "Omar Metwally",
+    "Calvin Moras",
+    "Peter Rentopoulos",
+    "Ghodsiyeh Rostami",
+    "Bich Ngoc Nguyen",
+    "Jumanah Baig",
+    "Abdelhakim Khellaf",
+    "Vincent Quoc-Huy Trinh",
+    "Rabeb Mizouni",
+    "Hadi Otrok",
+    "Jamal Bentahar",
+    "Mahdi S. Hosseini"
+  ]
+}

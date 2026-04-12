@@ -1,0 +1,39 @@
+{
+  "id": "2512.06609",
+  "title": "Vector Quantization using Gaussian Variational Autoencoder",
+  "abstract": "Vector quantized variational autoencoder (VQ-VAE) is a discrete auto-encoder that compresses images into discrete tokens. It is difficult to train due to discretization. In this paper, we propose a simple yet effective technique, dubbed Gaussian Quant (GQ), that converts a Gaussian VAE with certain constraint into a VQ-VAE without training. GQ generates random Gaussian noise as a codebook and finds the closest noise to the posterior mean. Theoretically, we prove that when the logarithm of the codebook size exceeds the bits-back coding rate of the Gaussian VAE, a small quantization error is guaranteed. Practically, we propose a heuristic to train Gaussian VAE for effective GQ, named target divergence constraint (TDC). Empirically, we show that GQ outperforms previous VQ-VAEs, such as VQGAN, FSQ, LFQ, and BSQ, on both UNet and ViT architectures. Furthermore, TDC also improves upon previous Gaussian VAE discretization methods, such as TokenBridge. The source code is provided in https://github.com/tongdaxu/VQ-VAE-from-Gaussian-VAE.",
+  "hf_url": "https://huggingface.co/papers/2512.06609",
+  "arxiv_url": "https://arxiv.org/abs/2512.06609",
+  "published_at": "2025-12-07T00:57:58.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/tongdaxu/VQ-VAE-from-Gaussian-VAE",
+  "org": null,
+  "tags": [
+    "Vector quantized variational autoencoder",
+    "VQ-VAE",
+    "Gaussian VAE",
+    "Gaussian Quant",
+    "GQ",
+    "codebook",
+    "posterior mean",
+    "bits-back coding rate",
+    "target divergence constraint",
+    "TDC",
+    "VQGAN",
+    "FSQ",
+    "LFQ",
+    "BSQ",
+    "TokenBridge",
+    "UNet",
+    "ViT"
+  ],
+  "authors": [
+    "Tongda Xu",
+    "Wendi Zheng",
+    "Jiajun He",
+    "Jose Miguel Hernandez-Lobato",
+    "Yan Wang",
+    "Ya-Qin Zhang",
+    "Jie Tang"
+  ]
+}

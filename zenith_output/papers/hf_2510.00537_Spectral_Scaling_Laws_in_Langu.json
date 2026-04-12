@@ -1,0 +1,30 @@
+{
+  "id": "2510.00537",
+  "title": "Spectral Scaling Laws in Language Models: How Effectively Do\n  Feed-Forward Networks Use Their Latent Space?",
+  "abstract": "As large language models (LLMs) scale, the question is not only how large\nthey become, but how much of their capacity is effectively utilized. Existing\nscaling laws relate model size to loss, yet overlook how components exploit\ntheir latent space. We study feed-forward networks (FFNs) and recast width\nselection as a spectral utilization problem. Using a lightweight diagnostic\nsuite -- Hard Rank (participation ratio), Soft Rank (Shannon rank), Spectral\nConcentration, and the composite Spectral Utilization Index (SUI) -- we\nquantify how many latent directions are meaningfully activated across LLaMA,\nGPT-2, and nGPT families. Our key finding is an asymmetric spectral scaling\nlaw: soft rank follows an almost perfect power law with FFN width, while hard\nrank grows only sublinearly and with high variance. This asymmetry suggests\nthat widening FFNs mostly adds low-energy tail directions, while dominant-mode\nsubspaces saturate early. Moreover, at larger widths, variance further\ncollapses into a narrow subspace, leaving much of the latent space\nunder-utilized. These results recast FFN width selection as a principled\ntrade-off between tail capacity and dominant-mode capacity, offering concrete\nguidance for inference-efficient LLM design.",
+  "hf_url": "https://huggingface.co/papers/2510.00537",
+  "arxiv_url": "https://arxiv.org/abs/2510.00537",
+  "published_at": "2025-10-01T05:38:21.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": "nyuniversity",
+  "tags": [
+    "feed-forward networks",
+    "FFNs",
+    "Hard Rank",
+    "Soft Rank",
+    "Spectral Concentration",
+    "Spectral Utilization Index",
+    "SUI",
+    "latent space",
+    "spectral scaling law",
+    "dominant-mode subspaces",
+    "tail capacity",
+    "dominant-mode capacity",
+    "inference-efficient LLM design"
+  ],
+  "authors": [
+    "Nandan Kumar Jha",
+    "Brandon Reagen"
+  ]
+}

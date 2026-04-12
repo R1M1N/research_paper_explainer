@@ -1,0 +1,30 @@
+{
+  "id": "2601.13697",
+  "title": "Uncertainty-Aware Gradient Signal-to-Noise Data Selection for Instruction Tuning",
+  "abstract": "Instruction tuning is a standard paradigm for adapting large language models (LLMs), but modern instruction datasets are large, noisy, and redundant, making full-data fine-tuning costly and often unnecessary. Existing data selection methods either build expensive gradient datastores or assign static scores from a weak proxy, largely ignoring evolving uncertainty, and thus missing a key source of LLM interpretability. We propose GRADFILTERING, an objective-agnostic, uncertainty-aware data selection framework that utilizes a small GPT-2 proxy with a LoRA ensemble and aggregates per-example gradients into a Gradient Signal-to-Noise Ratio (G-SNR) utility. Our method matches or surpasses random subsets and strong baselines in most LLM-as-a-judge evaluations as well as in human assessment. Moreover, GRADFILTERING-selected subsets converge faster than competitive filters under the same compute budget, reflecting the benefit of uncertainty-aware scoring.",
+  "hf_url": "https://huggingface.co/papers/2601.13697",
+  "arxiv_url": "https://arxiv.org/abs/2601.13697",
+  "published_at": "2026-01-20T07:51:32.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "alibaba-inc",
+  "tags": [
+    "instruction tuning",
+    "large language models",
+    "data selection",
+    "gradient datastore",
+    "LoRA ensemble",
+    "Gradient Signal-to-Noise Ratio",
+    "G-SNR",
+    "uncertainty-aware scoring",
+    "objective-agnostic",
+    "LLM-as-a-judge evaluations"
+  ],
+  "authors": [
+    "Zhihang Yuan",
+    "Chengyu Yue",
+    "Long Huang",
+    "Litu Ou",
+    "Lei Shi"
+  ]
+}

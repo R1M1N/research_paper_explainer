@@ -1,0 +1,31 @@
+{
+  "id": "2510.08047",
+  "title": "Pseudo2Real: Task Arithmetic for Pseudo-Label Correction in Automatic\n  Speech Recognition",
+  "abstract": "Robust ASR under domain shift is crucial because real-world systems encounter\nunseen accents and domains with limited labeled data. Although pseudo-labeling\noffers a practical workaround, it often introduces systematic, accent-specific\nerrors that filtering fails to fix. We ask: How can we correct these recurring\nbiases without target ground truth? We propose a simple parameter-space\ncorrection: in a source domain containing both real and pseudo-labeled data,\ntwo ASR models are fine-tuned from the same initialization, one on ground-truth\nlabels and the other on pseudo-labels, and their weight difference forms a\ncorrection vector that captures pseudo-label biases. When applied to a\npseudo-labeled target model, this vector enhances recognition, achieving up to\na 35% relative Word Error Rate (WER) reduction on AfriSpeech-200 across ten\nAfrican accents with the Whisper tiny model.",
+  "hf_url": "https://huggingface.co/papers/2510.08047",
+  "arxiv_url": "https://arxiv.org/abs/2510.08047",
+  "published_at": "2025-10-09T10:31:47.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "ASR",
+    "domain shift",
+    "pseudo-labeling",
+    "parameter-space correction",
+    "fine-tuning",
+    "correction vector",
+    "Word Error Rate (WER)",
+    "AfriSpeech-200",
+    "Whisper tiny model"
+  ],
+  "authors": [
+    "Yi-Cheng Lin",
+    "Yu-Hsuan Li Liang",
+    "Hsuan Su",
+    "Tzu-Quan Lin",
+    "Shang-Tse Chen",
+    "Yun-Nung Chen",
+    "Hung-yi Lee"
+  ]
+}

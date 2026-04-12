@@ -1,0 +1,31 @@
+{
+  "id": "2512.08153",
+  "title": "TreeGRPO: Tree-Advantage GRPO for Online RL Post-Training of Diffusion Models",
+  "abstract": "Reinforcement learning (RL) post-training is crucial for aligning generative models with human preferences, but its prohibitive computational cost remains a major barrier to widespread adoption. We introduce TreeGRPO, a novel RL framework that dramatically improves training efficiency by recasting the denoising process as a search tree. From shared initial noise samples, TreeGRPO strategically branches to generate multiple candidate trajectories while efficiently reusing their common prefixes. This tree-structured approach delivers three key advantages: (1) High sample efficiency, achieving better performance under same training samples (2) Fine-grained credit assignment via reward backpropagation that computes step-specific advantages, overcoming the uniform credit assignment limitation of trajectory-based methods, and (3) Amortized computation where multi-child branching enables multiple policy updates per forward pass. Extensive experiments on both diffusion and flow-based models demonstrate that TreeGRPO achieves 2.4times faster training while establishing a superior Pareto frontier in the efficiency-reward trade-off space. Our method consistently outperforms GRPO baselines across multiple benchmarks and reward models, providing a scalable and effective pathway for RL-based visual generative model alignment. The project website is available at treegrpo.github.io.",
+  "hf_url": "https://huggingface.co/papers/2512.08153",
+  "arxiv_url": "https://arxiv.org/abs/2512.08153",
+  "published_at": "2025-12-09T01:17:34.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement learning",
+    "TreeGRPO",
+    "denoising process",
+    "search tree",
+    "candidate trajectories",
+    "sample efficiency",
+    "fine-grained credit assignment",
+    "reward backpropagation",
+    "amortized computation",
+    "diffusion models",
+    "flow-based models",
+    "training efficiency",
+    "Pareto frontier",
+    "efficiency-reward trade-off"
+  ],
+  "authors": [
+    "Zheng Ding",
+    "Weirui Ye"
+  ]
+}

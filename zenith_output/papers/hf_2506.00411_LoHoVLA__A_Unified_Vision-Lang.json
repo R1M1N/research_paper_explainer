@@ -1,0 +1,34 @@
+{
+  "id": "2506.00411",
+  "title": "LoHoVLA: A Unified Vision-Language-Action Model for Long-Horizon\n  Embodied Tasks",
+  "abstract": "Real-world embodied agents face long-horizon tasks, characterized by\nhigh-level goals demanding multi-step solutions beyond single actions.\nSuccessfully navigating these requires both high-level task planning (i.e.,\ndecomposing goals into sub-tasks) and low-level motion control (i.e.,\ngenerating precise robot actions). While existing vision language action (VLA)\nmodels and hierarchical architectures offer potential in embodied tasks, the\nformer often falter in planning, and the latter can suffer from coordination\nissues, both hampering performance. We introduce a new unified VLA framework\nfor long-horizon tasks, dubbed LoHoVLA, to overcome these limitations. LoHoVLA\nleverages a large pretrained vision language model (VLM) as the backbone to\njointly generate language and action tokens for sub-task generation and robot\naction prediction, respectively. This shared representation promotes better\ngeneralization across tasks. Additionally, LoHoVLA embraces a hierarchical\nclosed-loop control mechanism to mitigate errors originating from both\nhigh-level planning and low-level control. To train LoHoVLA, we introduce\nLoHoSet, a dataset built on the Ravens simulator, containing 20 long-horizon\ntasks, each with 1,000 expert demonstrations composed of visual observations,\nlinguistic goals, sub-tasks, and robot actions. Experimental results show that\nLoHoVLA significantly surpasses both hierarchical and standard VLA approaches\non long-horizon embodied tasks in the Ravens simulator. These findings\nunderscore the promise of unified architectures for advancing generalizable\nembodied intelligence.",
+  "hf_url": "https://huggingface.co/papers/2506.00411",
+  "arxiv_url": "https://arxiv.org/abs/2506.00411",
+  "published_at": "2025-05-31T06:01:03.000Z",
+  "upvotes": 31,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "vision language action models",
+    "hierarchical architectures",
+    "high-level task planning",
+    "low-level motion control",
+    "LoHoVLA",
+    "large pretrained vision language model",
+    "shared representation",
+    "hierarchical closed-loop control",
+    "LoHoSet",
+    "Ravens simulator",
+    "long-horizon tasks",
+    "sub-task generation",
+    "robot action prediction",
+    "embodied intelligence"
+  ],
+  "authors": [
+    "Yi Yang",
+    "Jiaxuan Sun",
+    "Siqi Kou",
+    "Yihan Wang",
+    "Zhijie Deng"
+  ]
+}

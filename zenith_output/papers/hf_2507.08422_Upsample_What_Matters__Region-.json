@@ -1,0 +1,37 @@
+{
+  "id": "2507.08422",
+  "title": "Upsample What Matters: Region-Adaptive Latent Sampling for Accelerated\n  Diffusion Transformers",
+  "abstract": "Diffusion transformers have emerged as an alternative to U-net-based\ndiffusion models for high-fidelity image and video generation, offering\nsuperior scalability. However, their heavy computation remains a major obstacle\nto real-world deployment. Existing acceleration methods primarily exploit the\ntemporal dimension such as reusing cached features across diffusion timesteps.\nHere, we propose Region-Adaptive Latent Upsampling (RALU), a training-free\nframework that accelerates inference along spatial dimension. RALU performs\nmixed-resolution sampling across three stages: 1) low-resolution denoising\nlatent diffusion to efficiently capture global semantic structure, 2)\nregion-adaptive upsampling on specific regions prone to artifacts at\nfull-resolution, and 3) all latent upsampling at full-resolution for detail\nrefinement. To stabilize generations across resolution transitions, we leverage\nnoise-timestep rescheduling to adapt the noise level across varying\nresolutions. Our method significantly reduces computation while preserving\nimage quality by achieving up to 7.0times speed-up on FLUX and 3.0times\non Stable Diffusion 3 with minimal degradation. Furthermore, RALU is\ncomplementary to existing temporal accelerations such as caching methods, thus\ncan be seamlessly integrated to further reduce inference latency without\ncompromising generation quality.",
+  "hf_url": "https://huggingface.co/papers/2507.08422",
+  "arxiv_url": "https://arxiv.org/abs/2507.08422",
+  "published_at": "2025-07-11T09:07:43.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/ignoww/RALU",
+  "org": null,
+  "tags": [
+    "diffusion transformers",
+    "U-net-based diffusion models",
+    "high-fidelity image and video generation",
+    "scalability",
+    "temporal dimension",
+    "cached features",
+    "diffusion timesteps",
+    "Region-Adaptive Latent Upsampling",
+    "mixed-resolution sampling",
+    "low-resolution denoising",
+    "latent diffusion",
+    "region-adaptive upsampling",
+    "full-resolution",
+    "detail refinement",
+    "noise-timestep rescheduling",
+    "FLUX",
+    "Stable Diffusion 3",
+    "inference latency"
+  ],
+  "authors": [
+    "Wongi Jeong",
+    "Kyungryeol Lee",
+    "Hoigi Seo",
+    "Se Young Chun"
+  ]
+}

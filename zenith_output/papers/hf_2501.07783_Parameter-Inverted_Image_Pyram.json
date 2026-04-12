@@ -1,0 +1,38 @@
+{
+  "id": "2501.07783",
+  "title": "Parameter-Inverted Image Pyramid Networks for Visual Perception and\n  Multimodal Understanding",
+  "abstract": "Image pyramids are widely adopted in top-performing methods to obtain\nmulti-scale features for precise visual perception and understanding. However,\ncurrent image pyramids use the same large-scale model to process multiple\nresolutions of images, leading to significant computational cost. To address\nthis challenge, we propose a novel network architecture, called\nParameter-Inverted Image Pyramid Networks (PIIP). Specifically, PIIP uses\npretrained models (ViTs or CNNs) as branches to process multi-scale images,\nwhere images of higher resolutions are processed by smaller network branches to\nbalance computational cost and performance. To integrate information from\ndifferent spatial scales, we further propose a novel cross-branch feature\ninteraction mechanism. To validate PIIP, we apply it to various perception\nmodels and a representative multimodal large language model called LLaVA, and\nconduct extensive experiments on various tasks such as object detection,\nsegmentation, image classification and multimodal understanding. PIIP achieves\nsuperior performance compared to single-branch and existing multi-resolution\napproaches with lower computational cost. When applied to InternViT-6B, a\nlarge-scale vision foundation model, PIIP can improve its performance by 1%-2%\non detection and segmentation with only 40%-60% of the original computation,\nfinally achieving 60.0 box AP on MS COCO and 59.7 mIoU on ADE20K. For\nmultimodal understanding, our PIIP-LLaVA achieves 73.0% accuracy on TextVQA and\n74.5% on MMBench with only 2.8M training data. Our code is released at\nhttps://github.com/OpenGVLab/PIIP.",
+  "hf_url": "https://huggingface.co/papers/2501.07783",
+  "arxiv_url": "https://arxiv.org/abs/2501.07783",
+  "published_at": "2025-01-14T01:57:41.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/opengvlab/piip",
+  "org": null,
+  "tags": [
+    "Parameter-Inverted Image Pyramid Networks",
+    "PIIP",
+    "ViTs",
+    "CNNs",
+    "cross-branch feature interaction",
+    "InternViT-6B",
+    "MS COCO",
+    "ADE20K",
+    "TextVQA",
+    "MMBench",
+    "box AP",
+    "mIoU"
+  ],
+  "authors": [
+    "Zhaokai Wang",
+    "Xizhou Zhu",
+    "Xue Yang",
+    "Gen Luo",
+    "Hao Li",
+    "Changyao Tian",
+    "Wenhan Dou",
+    "Junqi Ge",
+    "Lewei Lu",
+    "Yu Qiao",
+    "Jifeng Dai"
+  ]
+}

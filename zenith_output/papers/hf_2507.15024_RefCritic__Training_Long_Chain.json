@@ -1,0 +1,36 @@
+{
+  "id": "2507.15024",
+  "title": "RefCritic: Training Long Chain-of-Thought Critic Models with Refinement\n  Feedback",
+  "abstract": "With the rapid advancement of Large Language Models (LLMs), developing\neffective critic modules for precise guidance has become crucial yet\nchallenging. In this paper, we initially demonstrate that supervised\nfine-tuning for building critic modules (which is widely adopted in current\nsolutions) fails to genuinely enhance models' critique abilities, producing\nsuperficial critiques with insufficient reflections and verifications. To\nunlock the unprecedented critique capabilities, we propose RefCritic, a\nlong-chain-of-thought critic module based on reinforcement learning with dual\nrule-based rewards: (1) instance-level correctness of solution judgments and\n(2) refinement accuracies of the policy model based on critiques, aiming to\ngenerate high-quality evaluations with actionable feedback that effectively\nguides model refinement. We evaluate RefCritic on Qwen2.5-14B-Instruct and\nDeepSeek-R1-Distill-Qwen-14B across five benchmarks. On critique and refinement\nsettings, RefCritic demonstrates consistent advantages across all benchmarks,\ne.g., 6.8\\% and 7.2\\% gains on AIME25 for the respective base models. Notably,\nunder majority voting, policy models filtered by RefCritic show superior\nscaling with increased voting numbers. Moreover, despite training on\nsolution-level supervision, RefCritic outperforms step-level supervised\napproaches on ProcessBench, a benchmark to identify erroneous steps in\nmathematical reasoning.",
+  "hf_url": "https://huggingface.co/papers/2507.15024",
+  "arxiv_url": "https://arxiv.org/abs/2507.15024",
+  "published_at": "2025-07-20T16:19:51.000Z",
+  "upvotes": 14,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "critic modules",
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "rule-based rewards",
+    "instance-level correctness",
+    "refinement accuracies",
+    "Qwen2.5-14B-Instruct",
+    "DeepSeek-R1-Distill-Qwen-14B",
+    "AIME25",
+    "ProcessBench",
+    "majority voting"
+  ],
+  "authors": [
+    "Qiaoyu Tang",
+    "Hao Xiang",
+    "Le Yu",
+    "Bowen Yu",
+    "Hongyu Lin",
+    "Yaojie Lu",
+    "Xianpei Han",
+    "Le Sun",
+    "Junyang Lin"
+  ]
+}

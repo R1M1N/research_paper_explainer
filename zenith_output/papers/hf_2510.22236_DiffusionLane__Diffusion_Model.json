@@ -1,0 +1,38 @@
+{
+  "id": "2510.22236",
+  "title": "DiffusionLane: Diffusion Model for Lane Detection",
+  "abstract": "In this paper, we present a novel diffusion-based model for lane detection,\ncalled DiffusionLane, which treats the lane detection task as a denoising\ndiffusion process in the parameter space of the lane. Firstly, we add the\nGaussian noise to the parameters (the starting point and the angle) of ground\ntruth lanes to obtain noisy lane anchors, and the model learns to refine the\nnoisy lane anchors in a progressive way to obtain the target lanes. Secondly,\nwe propose a hybrid decoding strategy to address the poor feature\nrepresentation of the encoder, resulting from the noisy lane anchors.\nSpecifically, we design a hybrid diffusion decoder to combine global-level and\nlocal-level decoders for high-quality lane anchors. Then, to improve the\nfeature representation of the encoder, we employ an auxiliary head in the\ntraining stage to adopt the learnable lane anchors for enriching the\nsupervision on the encoder. Experimental results on four benchmarks, Carlane,\nTusimple, CULane, and LLAMAS, show that DiffusionLane possesses a strong\ngeneralization ability and promising detection performance compared to the\nprevious state-of-the-art methods. For example, DiffusionLane with ResNet18\nsurpasses the existing methods by at least 1\\% accuracy on the domain\nadaptation dataset Carlane. Besides, DiffusionLane with MobileNetV4 gets\n81.32\\% F1 score on CULane, 96.89\\% accuracy on Tusimple with ResNet34, and\n97.59\\% F1 score on LLAMAS with ResNet101. Code will be available at\nhttps://github.com/zkyntu/UnLanedet.",
+  "hf_url": "https://huggingface.co/papers/2510.22236",
+  "arxiv_url": "https://arxiv.org/abs/2510.22236",
+  "published_at": "2025-10-25T09:42:49.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/zkyntu/UnLanedet",
+  "org": "NanTongUniversity",
+  "tags": [
+    "diffusion-based model",
+    "denoising diffusion process",
+    "parameter space",
+    "Gaussian noise",
+    "noisy lane anchors",
+    "hybrid decoding strategy",
+    "global-level decoders",
+    "local-level decoders",
+    "high-quality lane anchors",
+    "feature representation",
+    "encoder",
+    "auxiliary head",
+    "domain adaptation",
+    "Carlane",
+    "Tusimple",
+    "CULane",
+    "LLAMAS",
+    "ResNet18",
+    "MobileNetV4",
+    "ResNet34",
+    "ResNet101"
+  ],
+  "authors": [
+    "Kunyang Zhou",
+    "Yeqin Shao"
+  ]
+}

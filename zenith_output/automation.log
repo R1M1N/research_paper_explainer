@@ -1,0 +1,1710 @@
+🌅 [Fri Feb 20 09:00:01 IST 2026] Starting Morning Intelligence Loop...
+/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+[2m2026-02-20T03:30:09.079033[0m [[32m[1minfo     [0m] [1mDeleted old log file: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-18_23-35-56.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-20T03:30:10.559936[0m [[33m[1mwarning  [0m] [1mFrom version 0.5.0 onwards, Cognee will run with multi-user access control mode set to on by default. Data isolation between different users and datasets will be enforced and data created before multi-user access control mode was turned on won't be accessible by default. To disable multi-user access control mode and regain access to old data set the environment variable ENABLE_BACKEND_ACCESS_CONTROL to false before starting Cognee. For more information, please refer to the Cognee documentation.[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-20T03:30:10.560105[0m [[32m[1minfo     [0m] [1mLog file created at: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-20_09-00-08.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mlog_file[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-20_09-00-08.log[0m
+
+[2m2026-02-20T03:30:10.560221[0m [[32m[1minfo     [0m] [1mLogging initialized           [0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mcognee_version[0m=[35m0.5.2[0m [36mdatabase_path[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [36mgraph_database_name[0m=[35m[0m [36mos_info[0m=[35m'Linux 6.17.0-14-generic (#14-Ubuntu SMP PREEMPT_DYNAMIC Fri Jan  9 17:01:16 UTC 2026)'[0m [36mpython_version[0m=[35m3.11.14[0m [36mrelational_config[0m=[35mcognee_db[0m [36mstructlog_version[0m=[35m25.5.0[0m [36mvector_config[0m=[35mlancedb[0m
+
+[2m2026-02-20T03:30:10.560326[0m [[32m[1minfo     [0m] [1mDatabase storage: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-20T03:30:10.580087[0m [[33m[1mwarning  [0m] [1mFailed to import protego, make sure to install using pip install protego>=0.1[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[1m🏛️  Evidence Vault initialized at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output (53657 records)[0m
+
+[1mInitialized Ollama Embedding Engine with model: qwen3-embedding:0.6b[0m
+
+[1mCreating new Hot Memory (FAISS)...[0m
+
+[1mConnecting to Cold Memory (LanceDB) at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/memory/cold_db[0m
+
+[1mSystem Resources Detected:    [0m
+
+[1m  GPU: NVIDIA GeForce RTX 4080 Laptop GPU[0m
+
+[1m  VRAM: 11.60GB / 11.60GB     [0m
+
+[1m  RAM: 15.41GB / 30.55GB      [0m
+
+[1mNo model selected for ocr     [0m
+
+[1mSelected MiniCPM-o-4.5 (HF) for vision_understanding[0m
+
+[1mSelected GLM-4.7-Flash (Ollama) for text_generation[0m
+
+[1mSelected Qwen3-VL-Embedding-2B (HF) for embeddings[0m
+
+[1mSelected AgentCPM-Explore (HF) for reasoning[0m
+
+[1mSelected AgentCPM-Report-Synthesis (HF) for synthesis[0m
+
+[1mSelected Qwen3-VL-Reranker-2B (HF) for reranking[0m
+
+[1mSelected UI-TARS-7B (HF) for agentic_browsing[0m
+
+[1mSelected OpenThinker-Agent-v1 (HF) for coding[0m
+
+[1mSelected ReaderLM-v2 (HF) for html_parsing[0m
+
+[1m🌅 Starting Zenith Morning Intelligence Loop...[0m
+
+[1m🔍 Checking Trending Models Page 1: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=0[0m
+
+[1m🔍 Checking Trending Models Page 2: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=1[0m
+
+[1m🔍 Checking Trending Models Page 3: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=2[0m
+
+[1m🔍 Checking Trending Models Page 4: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=3[0m
+
+[1m🔍 Checking Trending Models Page 5: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=4[0m
+
+[1m🔍 Checking Trending Models Page 6: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=5[0m
+
+[1m🔍 Checking Trending Models Page 7: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=6[0m
+
+[1m🔍 Checking Trending Models Page 8: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=7[0m
+
+[1m🔍 Checking Trending Models Page 9: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=8[0m
+
+[1m🔍 Checking Trending Models Page 10: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=9[0m
+
+[1m📈 Analyzed 10 pages of trending models. Discovered 300 candidates.[0m
+
+[1m📄 Fetching papers for 2026-02-19...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-02-19[0m
+
+[1m✅ Found 21 papers.            [0m
+
+[1m✅ Found 21 papers from yesterday.[0m
+
+[1m🧠 Synthesizing digest using huihui_ai/deepseek-r1-abliterated:8b-0528-qwen3...[0m
+
+[1m🏁 Morning Intelligence Digest complete: /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/reports/digests/digest_2026-02-19.md[0m
+🏁 [Fri Feb 20 09:01:12 IST 2026] Morning Intelligence Loop Complete.
+🌅 [Sat Feb 21 09:00:01 IST 2026] Starting Morning Intelligence Loop...
+/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+[2m2026-02-21T03:30:10.620017[0m [[32m[1minfo     [0m] [1mDeleted old log file: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-18_23-50-01.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-21T03:30:11.871815[0m [[33m[1mwarning  [0m] [1mFrom version 0.5.0 onwards, Cognee will run with multi-user access control mode set to on by default. Data isolation between different users and datasets will be enforced and data created before multi-user access control mode was turned on won't be accessible by default. To disable multi-user access control mode and regain access to old data set the environment variable ENABLE_BACKEND_ACCESS_CONTROL to false before starting Cognee. For more information, please refer to the Cognee documentation.[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-21T03:30:11.871990[0m [[32m[1minfo     [0m] [1mLog file created at: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-21_09-00-10.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mlog_file[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-21_09-00-10.log[0m
+
+[2m2026-02-21T03:30:11.872078[0m [[32m[1minfo     [0m] [1mLogging initialized           [0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mcognee_version[0m=[35m0.5.2[0m [36mdatabase_path[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [36mgraph_database_name[0m=[35m[0m [36mos_info[0m=[35m'Linux 6.17.0-14-generic (#14-Ubuntu SMP PREEMPT_DYNAMIC Fri Jan  9 17:01:16 UTC 2026)'[0m [36mpython_version[0m=[35m3.11.14[0m [36mrelational_config[0m=[35mcognee_db[0m [36mstructlog_version[0m=[35m25.5.0[0m [36mvector_config[0m=[35mlancedb[0m
+
+[2m2026-02-21T03:30:11.872163[0m [[32m[1minfo     [0m] [1mDatabase storage: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-21T03:30:11.893046[0m [[33m[1mwarning  [0m] [1mFailed to import protego, make sure to install using pip install protego>=0.1[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[1m🏛️  Evidence Vault initialized at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output (55427 records)[0m
+
+[1mInitialized Ollama Embedding Engine with model: qwen3-embedding:0.6b[0m
+
+[1mCreating new Hot Memory (FAISS)...[0m
+
+[1mConnecting to Cold Memory (LanceDB) at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/memory/cold_db[0m
+
+[1mSystem Resources Detected:    [0m
+
+[1m  GPU: NVIDIA GeForce RTX 4080 Laptop GPU[0m
+
+[1m  VRAM: 11.60GB / 11.60GB     [0m
+
+[1m  RAM: 19.92GB / 30.55GB      [0m
+
+[1mNo model selected for ocr     [0m
+
+[1mSelected MiniCPM-o-4.5 (HF) for vision_understanding[0m
+
+[1mSelected GLM-4.7-Flash (Ollama) for text_generation[0m
+
+[1mSelected Qwen3-VL-Embedding-2B (HF) for embeddings[0m
+
+[1mSelected AgentCPM-Explore (HF) for reasoning[0m
+
+[1mSelected AgentCPM-Report-Synthesis (HF) for synthesis[0m
+
+[1mSelected Qwen3-VL-Reranker-2B (HF) for reranking[0m
+
+[1mSelected UI-TARS-7B (HF) for agentic_browsing[0m
+
+[1mSelected OpenThinker-Agent-v1 (HF) for coding[0m
+
+[1mSelected ReaderLM-v2 (HF) for html_parsing[0m
+
+[1m🌅 Starting Zenith Morning Intelligence Loop...[0m
+
+[1m🔍 Checking Trending Models Page 1: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=0[0m
+
+[1m🔍 Checking Trending Models Page 2: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=1[0m
+
+[1m🔍 Checking Trending Models Page 3: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=2[0m
+
+[1m🔍 Checking Trending Models Page 4: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=3[0m
+
+[1m🔍 Checking Trending Models Page 5: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=4[0m
+
+[1m🔍 Checking Trending Models Page 6: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=5[0m
+
+[1m🔍 Checking Trending Models Page 7: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=6[0m
+
+[1m🔍 Checking Trending Models Page 8: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=7[0m
+
+[1m🔍 Checking Trending Models Page 9: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=8[0m
+
+[1m🔍 Checking Trending Models Page 10: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=9[0m
+
+[1m📈 Analyzed 10 pages of trending models. Discovered 300 candidates.[0m
+
+[1m📄 Fetching papers for 2026-02-20...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-02-20[0m
+
+[1m✅ Found 3 papers.             [0m
+
+[1m✅ Found 3 papers for 2026-02-20.[0m
+
+[1m📄 Fetching papers for 2026-02-21...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-02-21[0m
+
+[1m📚 Total papers collected for analysis: 3[0m
+
+[1m💾 Persisting 3 unique papers to Zenith Vault...[0m
+
+[1m🏛️  Stored [papers] hf_2602.15823_CrispEdit__Low-Curvature_Proje.json (2,153 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 1[0m
+
+[1m🏛️  Stored [papers] hf_2602.17588_Modeling_Distinct_Human_Intera.json (1,996 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 2[0m
+
+[1m🏛️  Stored [papers] hf_2602.10377_Hardware_Co-Design_Scaling_Law.json (2,642 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 3[0m
+
+[1mSaved citation graph to zenith_output/memory/citation_graph[0m
+
+[1m🏛️  Stored [reports] hf_stealth_harvest_2026-02-21.json (7,272 bytes)[0m
+
+[1m🏛️  Database Sync Complete. 3 papers integrated.[0m
+
+[1m🧠 Synthesizing digest using huihui_ai/deepseek-r1-abliterated:8b-0528-qwen3...[0m
+
+[1m🏁 Morning Intelligence Digest complete: /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/reports/digests/digest_2026-02-21.md[0m
+🏁 [Sat Feb 21 09:01:36 IST 2026] Morning Intelligence Loop Complete.
+🌅 [Sun Feb 22 09:00:01 IST 2026] Starting Morning Intelligence Loop...
+/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+[2m2026-02-22T03:30:13.265316[0m [[32m[1minfo     [0m] [1mDeleted old log file: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-18_23-55-01.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-22T03:30:14.631720[0m [[33m[1mwarning  [0m] [1mFrom version 0.5.0 onwards, Cognee will run with multi-user access control mode set to on by default. Data isolation between different users and datasets will be enforced and data created before multi-user access control mode was turned on won't be accessible by default. To disable multi-user access control mode and regain access to old data set the environment variable ENABLE_BACKEND_ACCESS_CONTROL to false before starting Cognee. For more information, please refer to the Cognee documentation.[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-22T03:30:14.631884[0m [[32m[1minfo     [0m] [1mLog file created at: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-22_09-00-13.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mlog_file[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-22_09-00-13.log[0m
+
+[2m2026-02-22T03:30:14.631964[0m [[32m[1minfo     [0m] [1mLogging initialized           [0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mcognee_version[0m=[35m0.5.2[0m [36mdatabase_path[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [36mgraph_database_name[0m=[35m[0m [36mos_info[0m=[35m'Linux 6.17.0-14-generic (#14-Ubuntu SMP PREEMPT_DYNAMIC Fri Jan  9 17:01:16 UTC 2026)'[0m [36mpython_version[0m=[35m3.11.14[0m [36mrelational_config[0m=[35mcognee_db[0m [36mstructlog_version[0m=[35m25.5.0[0m [36mvector_config[0m=[35mlancedb[0m
+
+[2m2026-02-22T03:30:14.632043[0m [[32m[1minfo     [0m] [1mDatabase storage: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-22T03:30:14.653424[0m [[33m[1mwarning  [0m] [1mFailed to import protego, make sure to install using pip install protego>=0.1[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[1m🏛️  Evidence Vault initialized at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output (55431 records)[0m
+
+[1mInitialized Ollama Embedding Engine with model: qwen3-embedding:0.6b[0m
+
+[1mCreating new Hot Memory (FAISS)...[0m
+
+[1mConnecting to Cold Memory (LanceDB) at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/memory/cold_db[0m
+
+[1mSystem Resources Detected:    [0m
+
+[1m  GPU: NVIDIA GeForce RTX 4080 Laptop GPU[0m
+
+[1m  VRAM: 11.60GB / 11.60GB     [0m
+
+[1m  RAM: 26.93GB / 30.55GB      [0m
+
+[1mNo model selected for ocr     [0m
+
+[1mSelected MiniCPM-o-4.5 (HF) for vision_understanding[0m
+
+[1mSelected GLM-4.7-Flash (Ollama) for text_generation[0m
+
+[1mSelected Qwen3-VL-Embedding-2B (HF) for embeddings[0m
+
+[1mSelected AgentCPM-Explore (HF) for reasoning[0m
+
+[1mSelected AgentCPM-Report-Synthesis (HF) for synthesis[0m
+
+[1mSelected Qwen3-VL-Reranker-2B (HF) for reranking[0m
+
+[1mSelected UI-TARS-7B (HF) for agentic_browsing[0m
+
+[1mSelected OpenThinker-Agent-v1 (HF) for coding[0m
+
+[1mSelected ReaderLM-v2 (HF) for html_parsing[0m
+
+[1m🌅 Starting Zenith Morning Intelligence Loop...[0m
+
+[1m🔍 Checking Trending Models Page 1: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=0[0m
+
+[1m🔍 Checking Trending Models Page 2: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=1[0m
+
+[1m🔍 Checking Trending Models Page 3: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=2[0m
+
+[1m🔍 Checking Trending Models Page 4: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=3[0m
+
+[1m🔍 Checking Trending Models Page 5: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=4[0m
+
+[1m🔍 Checking Trending Models Page 6: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=5[0m
+
+[1m🔍 Checking Trending Models Page 7: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=6[0m
+
+[1m🔍 Checking Trending Models Page 8: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=7[0m
+
+[1m🔍 Checking Trending Models Page 9: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=8[0m
+
+[1m🔍 Checking Trending Models Page 10: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=9[0m
+
+[1m📈 Analyzed 10 pages of trending models. Discovered 300 candidates.[0m
+
+[1m📄 Fetching papers for 2026-02-21...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-02-21[0m
+
+[1m📄 Fetching papers for 2026-02-22...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-02-22[0m
+
+[1m📚 Total papers collected for analysis: 0[0m
+
+[1m💾 Persisting 0 unique papers to Zenith Vault...[0m
+
+[1mSaved citation graph to zenith_output/memory/citation_graph[0m
+
+[1m🏛️  Stored [reports] hf_stealth_harvest_2026-02-22.json (85 bytes)[0m
+
+[1m🏛️  Database Sync Complete. 0 papers integrated.[0m
+
+[1m🧠 Synthesizing digest using huihui_ai/deepseek-r1-abliterated:8b-0528-qwen3...[0m
+
+[1m🏁 Morning Intelligence Digest complete: /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/reports/digests/digest_2026-02-22.md[0m
+🏁 [Sun Feb 22 09:02:20 IST 2026] Morning Intelligence Loop Complete.
+🌅 [Mon Feb 23 09:00:01 IST 2026] Starting Morning Intelligence Loop...
+/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+[2m2026-02-23T03:30:14.820070[0m [[32m[1minfo     [0m] [1mDeleted old log file: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-19_11-22-03.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-23T03:30:16.373127[0m [[33m[1mwarning  [0m] [1mFrom version 0.5.0 onwards, Cognee will run with multi-user access control mode set to on by default. Data isolation between different users and datasets will be enforced and data created before multi-user access control mode was turned on won't be accessible by default. To disable multi-user access control mode and regain access to old data set the environment variable ENABLE_BACKEND_ACCESS_CONTROL to false before starting Cognee. For more information, please refer to the Cognee documentation.[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-23T03:30:16.373321[0m [[32m[1minfo     [0m] [1mLog file created at: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-23_09-00-14.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mlog_file[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-23_09-00-14.log[0m
+
+[2m2026-02-23T03:30:16.373441[0m [[32m[1minfo     [0m] [1mLogging initialized           [0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mcognee_version[0m=[35m0.5.2[0m [36mdatabase_path[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [36mgraph_database_name[0m=[35m[0m [36mos_info[0m=[35m'Linux 6.17.0-14-generic (#14-Ubuntu SMP PREEMPT_DYNAMIC Fri Jan  9 17:01:16 UTC 2026)'[0m [36mpython_version[0m=[35m3.11.14[0m [36mrelational_config[0m=[35mcognee_db[0m [36mstructlog_version[0m=[35m25.5.0[0m [36mvector_config[0m=[35mlancedb[0m
+
+[2m2026-02-23T03:30:16.373567[0m [[32m[1minfo     [0m] [1mDatabase storage: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-23T03:30:16.397686[0m [[33m[1mwarning  [0m] [1mFailed to import protego, make sure to install using pip install protego>=0.1[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[1m🏛️  Evidence Vault initialized at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output (55432 records)[0m
+
+[1mInitialized Ollama Embedding Engine with model: qwen3-embedding:0.6b[0m
+
+[1mCreating new Hot Memory (FAISS)...[0m
+
+[1mConnecting to Cold Memory (LanceDB) at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/memory/cold_db[0m
+
+[1mSystem Resources Detected:    [0m
+
+[1m  GPU: NVIDIA GeForce RTX 4080 Laptop GPU[0m
+
+[1m  VRAM: 11.60GB / 11.60GB     [0m
+
+[1m  RAM: 8.44GB / 30.55GB       [0m
+
+[1mNo model selected for ocr     [0m
+
+[1mSelected MiniCPM-o-4.5 (HF) for vision_understanding[0m
+
+[1mSelected GLM-4.7-Flash (Ollama) for text_generation[0m
+
+[1mSelected Qwen3-VL-Embedding-2B (HF) for embeddings[0m
+
+[1mSelected AgentCPM-Explore (HF) for reasoning[0m
+
+[1mSelected AgentCPM-Report-Synthesis (HF) for synthesis[0m
+
+[1mSelected Qwen3-VL-Reranker-2B (HF) for reranking[0m
+
+[1mSelected UI-TARS-7B (HF) for agentic_browsing[0m
+
+[1mSelected OpenThinker-Agent-v1 (HF) for coding[0m
+
+[1mSelected ReaderLM-v2 (HF) for html_parsing[0m
+
+[1m🌅 Starting Zenith Morning Intelligence Loop...[0m
+
+[1m🔍 Checking Trending Models Page 1: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=0[0m
+
+[1m🔍 Checking Trending Models Page 2: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=1[0m
+
+[1m🔍 Checking Trending Models Page 3: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=2[0m
+
+[1m🔍 Checking Trending Models Page 4: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=3[0m
+
+[1m🔍 Checking Trending Models Page 5: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=4[0m
+
+[1m🔍 Checking Trending Models Page 6: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=5[0m
+
+[1m🔍 Checking Trending Models Page 7: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=6[0m
+
+[1m🔍 Checking Trending Models Page 8: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=7[0m
+
+[1m🔍 Checking Trending Models Page 9: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=8[0m
+
+[1m🔍 Checking Trending Models Page 10: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=9[0m
+
+[1m📈 Analyzed 10 pages of trending models. Discovered 300 candidates.[0m
+
+[1m📄 Fetching papers for 2026-02-22...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-02-22[0m
+
+[1m📄 Fetching papers for 2026-02-23...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-02-23[0m
+
+[1m✅ Found 4 papers.             [0m
+
+[1m✅ Found 4 papers for 2026-02-23.[0m
+
+[1m📚 Total papers collected for analysis: 4[0m
+
+[1m💾 Persisting 4 unique papers to Zenith Vault...[0m
+
+[1m🏛️  Stored [papers] hf_2602.18071_EgoPush__Learning_End-to-End_E.json (2,346 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 1[0m
+
+[1m🏛️  Stored [papers] hf_2602.18432_SARAH__Spatially_Aware_Real-ti.json (2,123 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 2[0m
+
+[1m🏛️  Stored [papers] hf_2602.18422_Generated_Reality__Human-centr.json (1,758 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 3[0m
+
+[1m🏛️  Stored [papers] hf_2602.18312_Learning_Smooth_Time-Varying_L.json (2,417 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 4[0m
+
+[1mSaved citation graph to zenith_output/memory/citation_graph[0m
+
+[1m🏛️  Stored [reports] hf_stealth_harvest_2026-02-23.json (9,203 bytes)[0m
+
+[1m🏛️  Database Sync Complete. 4 papers integrated.[0m
+
+[1m🧠 Synthesizing digest using huihui_ai/deepseek-r1-abliterated:8b-0528-qwen3...[0m
+
+[1m🏁 Morning Intelligence Digest complete: /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/reports/digests/digest_2026-02-23.md[0m
+🏁 [Mon Feb 23 09:01:31 IST 2026] Morning Intelligence Loop Complete.
+🌅 [Tue Feb 24 09:00:01 IST 2026] Starting Morning Intelligence Loop...
+/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+[2m2026-02-24T03:30:33.767271[0m [[32m[1minfo     [0m] [1mDeleted old log file: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-19_11-23-43.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-24T03:30:35.086055[0m [[33m[1mwarning  [0m] [1mFrom version 0.5.0 onwards, Cognee will run with multi-user access control mode set to on by default. Data isolation between different users and datasets will be enforced and data created before multi-user access control mode was turned on won't be accessible by default. To disable multi-user access control mode and regain access to old data set the environment variable ENABLE_BACKEND_ACCESS_CONTROL to false before starting Cognee. For more information, please refer to the Cognee documentation.[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-24T03:30:35.086221[0m [[32m[1minfo     [0m] [1mLog file created at: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-24_09-00-33.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mlog_file[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-24_09-00-33.log[0m
+
+[2m2026-02-24T03:30:35.086328[0m [[32m[1minfo     [0m] [1mLogging initialized           [0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mcognee_version[0m=[35m0.5.2[0m [36mdatabase_path[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [36mgraph_database_name[0m=[35m[0m [36mos_info[0m=[35m'Linux 6.17.0-14-generic (#14-Ubuntu SMP PREEMPT_DYNAMIC Fri Jan  9 17:01:16 UTC 2026)'[0m [36mpython_version[0m=[35m3.11.14[0m [36mrelational_config[0m=[35mcognee_db[0m [36mstructlog_version[0m=[35m25.5.0[0m [36mvector_config[0m=[35mlancedb[0m
+
+[2m2026-02-24T03:30:35.086426[0m [[32m[1minfo     [0m] [1mDatabase storage: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-24T03:30:35.107249[0m [[33m[1mwarning  [0m] [1mFailed to import protego, make sure to install using pip install protego>=0.1[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[1m🏛️  Evidence Vault initialized at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output (55437 records)[0m
+
+[1mInitialized Ollama Embedding Engine with model: qwen3-embedding:0.6b[0m
+
+[1mCreating new Hot Memory (FAISS)...[0m
+
+[1mConnecting to Cold Memory (LanceDB) at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/memory/cold_db[0m
+
+[1mSystem Resources Detected:    [0m
+
+[1m  GPU: NVIDIA GeForce RTX 4080 Laptop GPU[0m
+
+[1m  VRAM: 11.60GB / 11.60GB     [0m
+
+[1m  RAM: 23.51GB / 30.55GB      [0m
+
+[1mNo model selected for ocr     [0m
+
+[1mSelected MiniCPM-o-4.5 (HF) for vision_understanding[0m
+
+[1mSelected GLM-4.7-Flash (Ollama) for text_generation[0m
+
+[1mSelected Qwen3-VL-Embedding-2B (HF) for embeddings[0m
+
+[1mSelected AgentCPM-Explore (HF) for reasoning[0m
+
+[1mSelected AgentCPM-Report-Synthesis (HF) for synthesis[0m
+
+[1mSelected Qwen3-VL-Reranker-2B (HF) for reranking[0m
+
+[1mSelected UI-TARS-7B (HF) for agentic_browsing[0m
+
+[1mSelected OpenThinker-Agent-v1 (HF) for coding[0m
+
+[1mSelected ReaderLM-v2 (HF) for html_parsing[0m
+
+[1m🌅 Starting Zenith Morning Intelligence Loop...[0m
+
+[1m🔍 Checking Trending Models Page 1: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=0[0m
+
+[1m❌ Error scraping page 0: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /models?num_parameters=min:0,max:32B&sort=trending&p=0 (Caused by NameResolutionError("HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)"))[0m
+
+[1m📈 Analyzed 10 pages of trending models. Discovered 0 candidates.[0m
+
+[1m📄 Fetching papers for 2026-02-23...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-02-23[0m
+
+[1m❌ Connection error for https://huggingface.co/papers?date=2026-02-23: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /papers?date=2026-02-23 (Caused by NameResolutionError("HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)"))[0m
+
+[1m❌ Connection error for https://huggingface.co/papers?date=2026-02-23: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /papers?date=2026-02-23 (Caused by NameResolutionError("HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)"))[0m
+
+[1m❌ Connection error for https://huggingface.co/papers?date=2026-02-23: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /papers?date=2026-02-23 (Caused by NameResolutionError("HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)"))[0m
+
+[1m❌ Connection error for https://huggingface.co/papers?date=2026-02-23: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /papers?date=2026-02-23 (Caused by NameResolutionError("HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)"))[0m
+
+[1m🎭 Final Attempt: Headless Browser for https://huggingface.co/papers?date=2026-02-23[0m
+
+[1mScraping https://huggingface.co/papers?date=2026-02-23 with strategy scrapling[0m
+
+[1mUsing Fallback/Basic requests for https://huggingface.co/papers?date=2026-02-23[0m
+
+[1mFallback scrape failed: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /papers?date=2026-02-23 (Caused by NameResolutionError("HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)"))[0m
+
+[1mStrategy scrapling failed for https://huggingface.co/papers?date=2026-02-23: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /papers?date=2026-02-23 (Caused by NameResolutionError("HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)"))[0m
+
+[1mMain strategy failed, trying fallback...[0m
+
+[1mUsing Fallback/Basic requests for https://huggingface.co/papers?date=2026-02-23[0m
+
+[1mFallback scrape failed: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /papers?date=2026-02-23 (Caused by NameResolutionError("HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)"))[0m
+
+[1m❌ Ultimate failure: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /papers?date=2026-02-23 (Caused by NameResolutionError("HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)"))[0m
+
+[1m📄 Fetching papers for 2026-02-24...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-02-24[0m
+
+[1m❌ Connection error for https://huggingface.co/papers?date=2026-02-24: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /papers?date=2026-02-24 (Caused by NameResolutionError("HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)"))[0m
+
+[1m❌ Connection error for https://huggingface.co/papers?date=2026-02-24: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /papers?date=2026-02-24 (Caused by NameResolutionError("HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)"))[0m
+
+[1m✅ Found 2 papers.             [0m
+
+[1m✅ Found 2 papers for 2026-02-24.[0m
+
+[1m📚 Total papers collected for analysis: 2[0m
+
+[1m💾 Persisting 2 unique papers to Zenith Vault...[0m
+
+[1m🏛️  Stored [papers] hf_2602.20161_Mobile-O__Unified_Multimodal_U.json (2,562 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 1[0m
+
+[1m🏛️  Stored [papers] hf_2602.20160_tttLRM__Test-Time_Training_for.json (1,834 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 2[0m
+
+[1mSaved citation graph to zenith_output/memory/citation_graph[0m
+
+[1m🏛️  Stored [reports] hf_stealth_harvest_2026-02-24.json (4,767 bytes)[0m
+
+[1m🏛️  Database Sync Complete. 2 papers integrated.[0m
+
+[1m🧠 Synthesizing digest using huihui_ai/deepseek-r1-abliterated:8b-0528-qwen3...[0m
+
+[1m🏁 Morning Intelligence Digest complete: /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/reports/digests/digest_2026-02-24.md[0m
+🏁 [Tue Feb 24 09:04:39 IST 2026] Morning Intelligence Loop Complete.
+🌅 [Wed Feb 25 09:00:01 IST 2026] Starting Morning Intelligence Loop...
+/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+[2m2026-02-25T03:30:17.103919[0m [[32m[1minfo     [0m] [1mDeleted old log file: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-19_11-32-32.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-25T03:30:20.121111[0m [[33m[1mwarning  [0m] [1mFrom version 0.5.0 onwards, Cognee will run with multi-user access control mode set to on by default. Data isolation between different users and datasets will be enforced and data created before multi-user access control mode was turned on won't be accessible by default. To disable multi-user access control mode and regain access to old data set the environment variable ENABLE_BACKEND_ACCESS_CONTROL to false before starting Cognee. For more information, please refer to the Cognee documentation.[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-25T03:30:20.121428[0m [[32m[1minfo     [0m] [1mLog file created at: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-25_09-00-16.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mlog_file[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-25_09-00-16.log[0m
+
+[2m2026-02-25T03:30:20.121652[0m [[32m[1minfo     [0m] [1mLogging initialized           [0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mcognee_version[0m=[35m0.5.2[0m [36mdatabase_path[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [36mgraph_database_name[0m=[35m[0m [36mos_info[0m=[35m'Linux 6.17.0-14-generic (#14-Ubuntu SMP PREEMPT_DYNAMIC Fri Jan  9 17:01:16 UTC 2026)'[0m [36mpython_version[0m=[35m3.11.14[0m [36mrelational_config[0m=[35mcognee_db[0m [36mstructlog_version[0m=[35m25.5.0[0m [36mvector_config[0m=[35mlancedb[0m
+
+[2m2026-02-25T03:30:20.121874[0m [[32m[1minfo     [0m] [1mDatabase storage: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-25T03:30:20.167943[0m [[33m[1mwarning  [0m] [1mFailed to import protego, make sure to install using pip install protego>=0.1[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[1m🏛️  Evidence Vault initialized at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output (55440 records)[0m
+
+[1mInitialized Ollama Embedding Engine with model: qwen3-embedding:0.6b[0m
+
+[1mCreating new Hot Memory (FAISS)...[0m
+
+[1mConnecting to Cold Memory (LanceDB) at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/memory/cold_db[0m
+
+[1mSystem Resources Detected:    [0m
+
+[1m  GPU: NVIDIA GeForce RTX 4080 Laptop GPU[0m
+
+[1m  VRAM: 11.60GB / 11.60GB     [0m
+
+[1m  RAM: 15.96GB / 30.55GB      [0m
+
+[1mNo model selected for ocr     [0m
+
+[1mSelected MiniCPM-o-4.5 (HF) for vision_understanding[0m
+
+[1mSelected GLM-4.7-Flash (Ollama) for text_generation[0m
+
+[1mSelected Qwen3-VL-Embedding-2B (HF) for embeddings[0m
+
+[1mSelected AgentCPM-Explore (HF) for reasoning[0m
+
+[1mSelected AgentCPM-Report-Synthesis (HF) for synthesis[0m
+
+[1mSelected Qwen3-VL-Reranker-2B (HF) for reranking[0m
+
+[1mSelected UI-TARS-7B (HF) for agentic_browsing[0m
+
+[1mSelected OpenThinker-Agent-v1 (HF) for coding[0m
+
+[1mSelected ReaderLM-v2 (HF) for html_parsing[0m
+
+[1m🌅 Starting Zenith Morning Intelligence Loop...[0m
+
+[1m🔍 Checking Trending Models Page 1: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=0[0m
+
+[1m🔍 Checking Trending Models Page 2: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=1[0m
+
+[1m🔍 Checking Trending Models Page 3: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=2[0m
+
+[1m🔍 Checking Trending Models Page 4: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=3[0m
+
+[1m🔍 Checking Trending Models Page 5: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=4[0m
+
+[1m🔍 Checking Trending Models Page 6: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=5[0m
+
+[1m🔍 Checking Trending Models Page 7: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=6[0m
+
+[1m🔍 Checking Trending Models Page 8: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=7[0m
+
+[1m🔍 Checking Trending Models Page 9: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=8[0m
+
+[1m🔍 Checking Trending Models Page 10: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=9[0m
+
+[1m📈 Analyzed 10 pages of trending models. Discovered 300 candidates.[0m
+
+[1m📄 Fetching papers for 2026-02-24...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-02-24[0m
+
+[1m✅ Found 23 papers.            [0m
+
+[1m✅ Found 23 papers for 2026-02-24.[0m
+
+[1m📄 Fetching papers for 2026-02-25...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-02-25[0m
+
+[1m✅ Found 3 papers.             [0m
+
+[1m✅ Found 3 papers for 2026-02-25.[0m
+
+[1m📚 Total papers collected for analysis: 26[0m
+
+[1m💾 Persisting 26 unique papers to Zenith Vault...[0m
+
+[1m🏛️  Stored [papers] hf_2602.20159_A_Very_Big_Video_Reasoning_Sui.json (2,951 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 1[0m
+
+[1m🏛️  Stored [papers] hf_2602.18532_VLANeXt__Recipes_for_Building_.json (2,137 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 2[0m
+
+[1m🏛️  Stored [papers] hf_2602.19672_SkillOrchestra__Learning_to_Ro.json (2,129 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 3[0m
+
+[1m🏛️  Stored [papers] hf_2602.20093_ManCAR__Manifold-Constrained_L.json (2,421 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 4[0m
+
+[1m🏛️  Stored [papers] hf_2602.19313_TOPReward__Token_Probabilities.json (2,160 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 5[0m
+
+[1m🏛️  Stored [papers] hf_2602.20021_Agents_of_Chaos.json (2,877 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 6[0m
+
+[1m🏛️  Stored [papers] hf_2602.18996_Learning_Cross-View_Object_Cor.json (1,838 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 7[0m
+
+[1m🏛️  Stored [papers] hf_2602.16863_SimToolReal__An_Object-Centric.json (2,138 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 8[0m
+
+[1m🏛️  Stored [papers] hf_2602.19895_DSDR__Dual-Scale_Diversity_Reg.json (2,480 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 9[0m
+
+[1m🏛️  Stored [papers] hf_2602.18742_RoboCurate__Harnessing_Diversi.json (2,099 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 10[0m
+
+[1m🏛️  Stored [papers] hf_2602.16872_DODO__Discrete_OCR_Diffusion_M.json (1,982 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 11[0m
+
+[1m🏛️  Stored [papers] hf_2602.19320_Anatomy_of_Agentic_Memory__Tax.json (2,330 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 12[0m
+
+[1m🏛️  Stored [papers] hf_2602.19128_K-Search__LLM_Kernel_Generatio.json (2,313 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 13[0m
+
+[1m🏛️  Stored [papers] hf_2602.18224_SimVLA__A_Simple_VLA_Baseline_.json (1,997 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 14[0m
+
+[1m🏛️  Stored [papers] hf_2602.19626_Nacrith__Neural_Lossless_Compr.json (2,504 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 15[0m
+
+[1m🏛️  Stored [papers] hf_2602.18915_AAVGen__Precision_Engineering_.json (2,373 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 16[0m
+
+[1m🏛️  Stored [papers] hf_2602.18640_Decoding_ML_Decision__An_Agent.json (2,178 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 17[0m
+
+[1m🏛️  Stored [papers] hf_2602.17393_Contact-Anchored_Proprioceptiv.json (2,649 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 18[0m
+
+[1m🏛️  Stored [papers] hf_2602.12100_AssetFormer__Modular_3D_Assets.json (1,767 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 19[0m
+
+[1m🏛️  Stored [papers] hf_2602.19455_SenTSR-Bench__Thinking_with_In.json (2,143 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 20[0m
+
+[1m🏛️  Stored [papers] hf_2602.19089_Ani3DHuman__Photorealistic_3D_.json (2,274 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 21[0m
+
+[1m🏛️  Stored [papers] hf_2602.18662_Large_Causal_Models_for_Tempor.json (2,070 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 22[0m
+
+[1m🏛️  Stored [papers] hf_2602.18333_On_the__Induction_Bias__in_Seq.json (2,114 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 23[0m
+
+[1m🏛️  Stored [papers] hf_2602.21015_From_Perception_to_Action__An_.json (2,130 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 24[0m
+
+[1m🏛️  Stored [papers] hf_2602.20739_PyVision-RL__Forging_Open_Agen.json (1,798 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 25[0m
+
+[1m🏛️  Stored [papers] hf_2602.20945_The_Art_of_Efficient_Reasoning.json (1,987 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 26[0m
+
+[1mSaved citation graph to zenith_output/memory/citation_graph[0m
+
+[1m🏛️  Stored [reports] hf_stealth_harvest_2026-02-25.json (61,555 bytes)[0m
+
+[1m🏛️  Database Sync Complete. 26 papers integrated.[0m
+
+[1m🧠 Synthesizing digest using huihui_ai/deepseek-r1-abliterated:8b-0528-qwen3...[0m
+
+[1m🏁 Morning Intelligence Digest complete: /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/reports/digests/digest_2026-02-25.md[0m
+🏁 [Wed Feb 25 09:08:23 IST 2026] Morning Intelligence Loop Complete.
+🌅 [Sat Feb 28 09:00:01 IST 2026] Starting Morning Intelligence Loop...
+/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+[2m2026-02-28T03:30:10.166608[0m [[32m[1minfo     [0m] [1mDeleted old log file: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-20_09-00-08.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-28T03:30:11.489137[0m [[33m[1mwarning  [0m] [1mFrom version 0.5.0 onwards, Cognee will run with multi-user access control mode set to on by default. Data isolation between different users and datasets will be enforced and data created before multi-user access control mode was turned on won't be accessible by default. To disable multi-user access control mode and regain access to old data set the environment variable ENABLE_BACKEND_ACCESS_CONTROL to false before starting Cognee. For more information, please refer to the Cognee documentation.[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-28T03:30:11.489335[0m [[32m[1minfo     [0m] [1mLog file created at: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-28_09-00-10.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mlog_file[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-28_09-00-10.log[0m
+
+[2m2026-02-28T03:30:11.489451[0m [[32m[1minfo     [0m] [1mLogging initialized           [0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mcognee_version[0m=[35m0.5.2[0m [36mdatabase_path[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [36mgraph_database_name[0m=[35m[0m [36mos_info[0m=[35m'Linux 6.17.0-14-generic (#14-Ubuntu SMP PREEMPT_DYNAMIC Fri Jan  9 17:01:16 UTC 2026)'[0m [36mpython_version[0m=[35m3.11.14[0m [36mrelational_config[0m=[35mcognee_db[0m [36mstructlog_version[0m=[35m25.5.0[0m [36mvector_config[0m=[35mlancedb[0m
+
+[2m2026-02-28T03:30:11.489570[0m [[32m[1minfo     [0m] [1mDatabase storage: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-02-28T03:30:11.519078[0m [[33m[1mwarning  [0m] [1mFailed to import protego, make sure to install using pip install protego>=0.1[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[1m🏛️  Evidence Vault initialized at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output (55467 records)[0m
+
+[1mInitialized Ollama Embedding Engine with model: qwen3-embedding:0.6b[0m
+
+[1mCreating new Hot Memory (FAISS)...[0m
+
+[1mConnecting to Cold Memory (LanceDB) at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/memory/cold_db[0m
+
+[1mSystem Resources Detected:    [0m
+
+[1m  GPU: NVIDIA GeForce RTX 4080 Laptop GPU[0m
+
+[1m  VRAM: 11.60GB / 11.60GB     [0m
+
+[1m  RAM: 23.38GB / 30.55GB      [0m
+
+[1mNo model selected for ocr     [0m
+
+[1mSelected MiniCPM-o-4.5 (HF) for vision_understanding[0m
+
+[1mSelected GLM-4.7-Flash (Ollama) for text_generation[0m
+
+[1mSelected Qwen3-VL-Embedding-2B (HF) for embeddings[0m
+
+[1mSelected AgentCPM-Explore (HF) for reasoning[0m
+
+[1mSelected AgentCPM-Report-Synthesis (HF) for synthesis[0m
+
+[1mSelected Qwen3-VL-Reranker-2B (HF) for reranking[0m
+
+[1mSelected UI-TARS-7B (HF) for agentic_browsing[0m
+
+[1mSelected OpenThinker-Agent-v1 (HF) for coding[0m
+
+[1mSelected ReaderLM-v2 (HF) for html_parsing[0m
+
+[1m🌅 Starting Zenith Morning Intelligence Loop...[0m
+
+[1m🔍 Checking Trending Models Page 1: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=0[0m
+
+[1m🔍 Checking Trending Models Page 2: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=1[0m
+
+[1m🔍 Checking Trending Models Page 3: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=2[0m
+
+[1m🔍 Checking Trending Models Page 4: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=3[0m
+
+[1m🔍 Checking Trending Models Page 5: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=4[0m
+
+[1m🔍 Checking Trending Models Page 6: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=5[0m
+
+[1m🔍 Checking Trending Models Page 7: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=6[0m
+
+[1m🔍 Checking Trending Models Page 8: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=7[0m
+
+[1m🔍 Checking Trending Models Page 9: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=8[0m
+
+[1m🔍 Checking Trending Models Page 10: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=9[0m
+
+[1m📈 Analyzed 10 pages of trending models. Discovered 300 candidates.[0m
+
+[1m📄 Fetching papers for 2026-02-27...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-02-27[0m
+
+[1m✅ Found 28 papers.            [0m
+
+[1m✅ Found 28 papers for 2026-02-27.[0m
+
+[1m📄 Fetching papers for 2026-02-28...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-02-28[0m
+
+[1m📚 Total papers collected for analysis: 28[0m
+
+[1m💾 Persisting 28 unique papers to Zenith Vault...[0m
+
+[1m🏛️  Stored [papers] hf_2602.23152_The_Trinity_of_Consistency_as_.json (2,658 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 1[0m
+
+[1m🏛️  Stored [papers] hf_2602.22859_From_Blind_Spots_to_Gains__Dia.json (2,052 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 2[0m
+
+[1m🏛️  Stored [papers] hf_2602.22638_MobilityBench__A_Benchmark_for.json (2,555 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 3[0m
+
+[1m🏛️  Stored [papers] hf_2602.22897_OmniGAIA__Towards_Native_Omni-.json (2,003 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 4[0m
+
+[1m🏛️  Stored [papers] hf_2602.22766_Imagination_Helps_Visual_Reaso.json (2,212 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 5[0m
+
+[1m🏛️  Stored [papers] hf_2602.23008_Exploratory_Memory-Augmented_L.json (1,550 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 6[0m
+
+[1m🏛️  Stored [papers] hf_2602.23258_AgentDropoutV2__Optimizing_Inf.json (2,256 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 7[0m
+
+[1m🏛️  Stored [papers] hf_2602.23363_MediX-R1__Open_Ended_Medical_R.json (2,489 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 8[0m
+
+[1m🏛️  Stored [papers] hf_2602.22675_Search_More__Think_Less__Rethi.json (2,458 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 9[0m
+
+[1m🏛️  Stored [papers] hf_2602.23361_VGG-T_3__Offline_Feed-Forward_.json (1,873 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 10[0m
+
+[1m🏛️  Stored [papers] hf_2602.21760_Accelerating_Diffusion_via_Hyb.json (2,209 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 11[0m
+
+[1m🏛️  Stored [papers] hf_2602.23205_EmbodMocap__In-the-Wild_4D_Hum.json (2,494 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 12[0m
+
+[1m🏛️  Stored [papers] hf_2602.17594_AI_Gamestore__Scalable__Open-E.json (2,747 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 13[0m
+
+[1m🏛️  Stored [papers] hf_2602.22594_Causal_Motion_Diffusion_Models.json (2,261 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 14[0m
+
+[1m🏛️  Stored [papers] hf_2602.23339_Retrieve_and_Segment__Are_a_Fe.json (2,054 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 15[0m
+
+[1m🏛️  Stored [papers] hf_2602.23058_GeoWorld__Geometric_World_Mode.json (1,841 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 16[0m
+
+[1m🏛️  Stored [papers] hf_2602.22953_General_Agent_Evaluation.json (2,064 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 17[0m
+
+[1m🏛️  Stored [papers] hf_2602.22437_veScale-FSDP__Flexible_and_Hig.json (1,993 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 18[0m
+
+[1m🏛️  Stored [papers] hf_2602.23259_Risk-Aware_World_Model_Predict.json (2,603 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 19[0m
+
+[1m🏛️  Stored [papers] hf_2602.22045_DLT-Corpus__A_Large-Scale_Text.json (2,161 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 20[0m
+
+[1m🏛️  Stored [papers] hf_2602.21420_Overconfident_Errors_Need_Stro.json (2,608 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 21[0m
+
+[1m🏛️  Stored [papers] hf_2602.20423_MedCLIPSeg__Probabilistic_Visi.json (2,127 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 22[0m
+
+[1m🏛️  Stored [papers] hf_2602.20332_No_One_Size_Fits_All__QueryBan.json (2,262 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 23[0m
+
+[1m🏛️  Stored [papers] hf_2602.20300_What_Makes_a_Good_Query__Measu.json (1,817 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 24[0m
+
+[1m🏛️  Stored [papers] hf_2602.23165_DyaDiT__A_Multi-Modal_Diffusio.json (1,958 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 25[0m
+
+[1m🏛️  Stored [papers] hf_2602.18253_MEG-to-MEG_Transfer_Learning_a.json (1,585 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 26[0m
+
+[1m🏛️  Stored [papers] hf_2602.22479_Efficient_Continual_Learning_i.json (2,056 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 27[0m
+
+[1m🏛️  Stored [papers] hf_2602.20981_Echoes_Over_Time__Unlocking_Le.json (1,965 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 28[0m
+
+[1mSaved citation graph to zenith_output/memory/citation_graph[0m
+
+[1m🏛️  Stored [reports] hf_stealth_harvest_2026-02-28.json (64,719 bytes)[0m
+
+[1m🏛️  Database Sync Complete. 28 papers integrated.[0m
+
+[1m🧠 Synthesizing digest using huihui_ai/deepseek-r1-abliterated:8b-0528-qwen3...[0m
+
+[1m🏁 Morning Intelligence Digest complete: /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/reports/digests/digest_2026-02-28.md[0m
+🏁 [Sat Feb 28 09:06:28 IST 2026] Morning Intelligence Loop Complete.
+🌅 [Tue Mar  3 09:00:01 IST 2026] Starting Morning Intelligence Loop...
+/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+[2m2026-03-03T03:30:14.643562[0m [[32m[1minfo     [0m] [1mDeleted old log file: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-20_22-13-13.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-03-03T03:30:16.556714[0m [[33m[1mwarning  [0m] [1mFrom version 0.5.0 onwards, Cognee will run with multi-user access control mode set to on by default. Data isolation between different users and datasets will be enforced and data created before multi-user access control mode was turned on won't be accessible by default. To disable multi-user access control mode and regain access to old data set the environment variable ENABLE_BACKEND_ACCESS_CONTROL to false before starting Cognee. For more information, please refer to the Cognee documentation.[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-03-03T03:30:16.556954[0m [[32m[1minfo     [0m] [1mLog file created at: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-03-03_09-00-14.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mlog_file[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-03-03_09-00-14.log[0m
+
+[2m2026-03-03T03:30:16.557115[0m [[32m[1minfo     [0m] [1mLogging initialized           [0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mcognee_version[0m=[35m0.5.2[0m [36mdatabase_path[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [36mgraph_database_name[0m=[35m[0m [36mos_info[0m=[35m'Linux 6.17.0-14-generic (#14-Ubuntu SMP PREEMPT_DYNAMIC Fri Jan  9 17:01:16 UTC 2026)'[0m [36mpython_version[0m=[35m3.11.14[0m [36mrelational_config[0m=[35mcognee_db[0m [36mstructlog_version[0m=[35m25.5.0[0m [36mvector_config[0m=[35mlancedb[0m
+
+[2m2026-03-03T03:30:16.557281[0m [[32m[1minfo     [0m] [1mDatabase storage: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-03-03T03:30:16.589117[0m [[33m[1mwarning  [0m] [1mFailed to import protego, make sure to install using pip install protego>=0.1[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[1m🏛️  Evidence Vault initialized at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output (55496 records)[0m
+
+[1mInitialized Ollama Embedding Engine with model: qwen3-embedding:0.6b[0m
+
+[1mCreating new Hot Memory (FAISS)...[0m
+
+[1mConnecting to Cold Memory (LanceDB) at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/memory/cold_db[0m
+
+[1mSystem Resources Detected:    [0m
+
+[1m  GPU: NVIDIA GeForce RTX 4080 Laptop GPU[0m
+
+[1m  VRAM: 11.60GB / 11.60GB     [0m
+
+[1m  RAM: 3.97GB / 30.55GB       [0m
+
+[1mNo model selected for ocr     [0m
+
+[1mSelected MiniCPM-o-4.5 (HF) for vision_understanding[0m
+
+[1mSelected GLM-4.7-Flash (Ollama) for text_generation[0m
+
+[1mSelected Qwen3-VL-Embedding-2B (HF) for embeddings[0m
+
+[1mSelected AgentCPM-Explore (HF) for reasoning[0m
+
+[1mSelected AgentCPM-Report-Synthesis (HF) for synthesis[0m
+
+[1mSelected Qwen3-VL-Reranker-2B (HF) for reranking[0m
+
+[1mSelected UI-TARS-7B (HF) for agentic_browsing[0m
+
+[1mSelected OpenThinker-Agent-v1 (HF) for coding[0m
+
+[1mSelected ReaderLM-v2 (HF) for html_parsing[0m
+
+[1m🌅 Starting Zenith Morning Intelligence Loop...[0m
+
+[1m🔍 Checking Trending Models Page 1: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=0[0m
+
+[1m🔍 Checking Trending Models Page 2: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=1[0m
+
+[1m🔍 Checking Trending Models Page 3: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=2[0m
+
+[1m🔍 Checking Trending Models Page 4: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=3[0m
+
+[1m🔍 Checking Trending Models Page 5: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=4[0m
+
+[1m🔍 Checking Trending Models Page 6: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=5[0m
+
+[1m🔍 Checking Trending Models Page 7: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=6[0m
+
+[1m🔍 Checking Trending Models Page 8: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=7[0m
+
+[1m🔍 Checking Trending Models Page 9: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=8[0m
+
+[1m🔍 Checking Trending Models Page 10: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=9[0m
+
+[1m📈 Analyzed 10 pages of trending models. Discovered 300 candidates.[0m
+
+[1m📄 Fetching papers for 2026-03-02...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-03-02[0m
+
+[1m✅ Found 22 papers.            [0m
+
+[1m✅ Found 22 papers for 2026-03-02.[0m
+
+[1m📄 Fetching papers for 2026-03-03...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-03-03[0m
+
+[1m✅ Found 5 papers.             [0m
+
+[1m✅ Found 5 papers for 2026-03-03.[0m
+
+[1m📚 Total papers collected for analysis: 27[0m
+
+[1m💾 Persisting 27 unique papers to Zenith Vault...[0m
+
+[1m🏛️  Stored [papers] hf_2602.22661_dLLM__Simple_Diffusion_Languag.json (1,790 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 1[0m
+
+[1m🏛️  Stored [papers] hf_2602.24233_Enhancing_Spatial_Understandin.json (1,803 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 2[0m
+
+[1m🏛️  Stored [papers] hf_2602.24286_CUDA_Agent__Large-Scale_Agenti.json (2,240 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 3[0m
+
+[1m🏛️  Stored [papers] hf_2602.22207_Recovered_in_Translation__Effi.json (2,120 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 4[0m
+
+[1m🏛️  Stored [papers] hf_2602.24289_Mode_Seeking_meets_Mean_Seekin.json (2,131 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 5[0m
+
+[1m🏛️  Stored [papers] hf_2602.23881_LK_Losses__Direct_Acceptance_R.json (2,059 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 6[0m
+
+[1m🏛️  Stored [papers] hf_2602.23452_CiteAudit__You_Cited_It__But_D.json (2,251 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 7[0m
+
+[1m🏛️  Stored [papers] hf_2602.24264_Compositional_Generalization_R.json (2,249 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 8[0m
+
+[1m🏛️  Stored [papers] hf_2602.24012_InfoNCE_Induces_Gaussian_Distr.json (2,063 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 9[0m
+
+[1m🏛️  Stored [papers] hf_2602.23996_Accelerating_Masked_Image_Gene.json (2,178 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 10[0m
+
+[1m🏛️  Stored [papers] hf_2602.20913_LongVideo-R1__Smart_Navigation.json (2,298 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 11[0m
+
+[1m🏛️  Stored [papers] hf_2602.24281_Memory_Caching__RNNs_with_Grow.json (2,352 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 12[0m
+
+[1m🏛️  Stored [papers] hf_2602.23898_Ref-Adv__Exploring_MLLM_Visual.json (2,237 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 13[0m
+
+[1m🏛️  Stored [papers] hf_2602.24208_SenCache__Accelerating_Diffusi.json (2,001 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 14[0m
+
+[1m🏛️  Stored [papers] hf_2602.23622_DLEBench__Evaluating_Small-sca.json (2,145 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 15[0m
+
+[1m🏛️  Stored [papers] hf_2602.21317_Shared_Nature__Unique_Nurture_.json (2,090 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 16[0m
+
+[1m🏛️  Stored [papers] hf_2602.18846_DUET-VLM__Dual_stage_Unified_E.json (2,409 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 17[0m
+
+[1m🏛️  Stored [papers] hf_2602.23047_CL4SE__A_Context_Learning_Benc.json (2,613 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 18[0m
+
+[1m🏛️  Stored [papers] hf_2602.22647_Vectorizing_the_Trie__Efficien.json (2,826 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 19[0m
+
+[1m🏛️  Stored [papers] hf_2602.21877_How_to_Take_a_Memorable_Pictur.json (2,256 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 20[0m
+
+[1m🏛️  Stored [papers] hf_2602.22495_Reinforcement-aware_Knowledge_.json (2,263 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 21[0m
+
+[1m🏛️  Stored [papers] hf_2602.22523_Cognitive_Models_and_AI_Algori.json (1,717 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 22[0m
+
+[1m🏛️  Stored [papers] hf_2603.00541_Spectral_Condition_for_μP_unde.json (2,217 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 23[0m
+
+[1m🏛️  Stored [papers] hf_2602.21320_Tool-R0__Self-Evolving_LLM_Age.json (2,037 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 24[0m
+
+[1m🏛️  Stored [papers] hf_2602.23906_Half-Truths_Break_Similarity-B.json (1,903 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 25[0m
+
+[1m🏛️  Stored [papers] hf_2603.01710_Legal_RAG_Bench__an_end-to-end.json (2,247 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 26[0m
+
+[1m🏛️  Stored [papers] hf_2602.23952_CC-VQA__Conflict-_and_Correlat.json (2,641 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 27[0m
+
+[1mSaved citation graph to zenith_output/memory/citation_graph[0m
+
+[1m🏛️  Stored [reports] hf_stealth_harvest_2026-03-03.json (62,646 bytes)[0m
+
+[1m🏛️  Database Sync Complete. 27 papers integrated.[0m
+
+[1m🧠 Synthesizing digest using huihui_ai/deepseek-r1-abliterated:8b-0528-qwen3...[0m
+
+[1m🏁 Morning Intelligence Digest complete: /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/reports/digests/digest_2026-03-03.md[0m
+🏁 [Tue Mar  3 09:08:06 IST 2026] Morning Intelligence Loop Complete.
+🌅 [Wed Mar  4 09:00:01 IST 2026] Starting Morning Intelligence Loop...
+/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+[2m2026-03-04T03:30:25.621814[0m [[32m[1minfo     [0m] [1mDeleted old log file: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-02-20_22-33-33.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-03-04T03:30:27.025745[0m [[33m[1mwarning  [0m] [1mFrom version 0.5.0 onwards, Cognee will run with multi-user access control mode set to on by default. Data isolation between different users and datasets will be enforced and data created before multi-user access control mode was turned on won't be accessible by default. To disable multi-user access control mode and regain access to old data set the environment variable ENABLE_BACKEND_ACCESS_CONTROL to false before starting Cognee. For more information, please refer to the Cognee documentation.[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-03-04T03:30:27.025927[0m [[32m[1minfo     [0m] [1mLog file created at: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-03-04_09-00-25.log[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mlog_file[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/logs/2026-03-04_09-00-25.log[0m
+
+[2m2026-03-04T03:30:27.026033[0m [[32m[1minfo     [0m] [1mLogging initialized           [0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m [36mcognee_version[0m=[35m0.5.2[0m [36mdatabase_path[0m=[35m/home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [36mgraph_database_name[0m=[35m[0m [36mos_info[0m=[35m'Linux 6.17.0-14-generic (#14-Ubuntu SMP PREEMPT_DYNAMIC Fri Jan  9 17:01:16 UTC 2026)'[0m [36mpython_version[0m=[35m3.11.14[0m [36mrelational_config[0m=[35mcognee_db[0m [36mstructlog_version[0m=[35m25.5.0[0m [36mvector_config[0m=[35mlancedb[0m
+
+[2m2026-03-04T03:30:27.026146[0m [[32m[1minfo     [0m] [1mDatabase storage: /home/siya/miniconda3/envs/velli/lib/python3.11/site-packages/cognee/.cognee_system/databases[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[2m2026-03-04T03:30:27.050123[0m [[33m[1mwarning  [0m] [1mFailed to import protego, make sure to install using pip install protego>=0.1[0m [[0m[1m[34mcognee.shared.logging_utils[0m][0m
+
+[1m🏛️  Evidence Vault initialized at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output (55524 records)[0m
+
+[1mInitialized Ollama Embedding Engine with model: qwen3-embedding:0.6b[0m
+
+[1mCreating new Hot Memory (FAISS)...[0m
+
+[1mConnecting to Cold Memory (LanceDB) at /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/memory/cold_db[0m
+
+[1mSystem Resources Detected:    [0m
+
+[1m  GPU: NVIDIA GeForce RTX 4080 Laptop GPU[0m
+
+[1m  VRAM: 11.60GB / 11.60GB     [0m
+
+[1m  RAM: 21.39GB / 30.55GB      [0m
+
+[1mNo model selected for ocr     [0m
+
+[1mSelected MiniCPM-o-4.5 (HF) for vision_understanding[0m
+
+[1mSelected GLM-4.7-Flash (Ollama) for text_generation[0m
+
+[1mSelected Qwen3-VL-Embedding-2B (HF) for embeddings[0m
+
+[1mSelected AgentCPM-Explore (HF) for reasoning[0m
+
+[1mSelected AgentCPM-Report-Synthesis (HF) for synthesis[0m
+
+[1mSelected Qwen3-VL-Reranker-2B (HF) for reranking[0m
+
+[1mSelected UI-TARS-7B (HF) for agentic_browsing[0m
+
+[1mSelected OpenThinker-Agent-v1 (HF) for coding[0m
+
+[1mSelected ReaderLM-v2 (HF) for html_parsing[0m
+
+[1m🌅 Starting Zenith Morning Intelligence Loop...[0m
+
+[1m🔍 Checking Trending Models Page 1: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=0[0m
+
+[1m🔍 Checking Trending Models Page 2: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=1[0m
+
+[1m🔍 Checking Trending Models Page 3: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=2[0m
+
+[1m🔍 Checking Trending Models Page 4: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=3[0m
+
+[1m🔍 Checking Trending Models Page 5: https://huggingface.co/models?num_parameters=min:0,max:32B&sort=trending&p=4[0m
+
+[1m❌ Error scraping page 4: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /models?num_parameters=min:0,max:32B&sort=trending&p=4 (Caused by NameResolutionError("HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)"))[0m
+
+[1m📈 Analyzed 10 pages of trending models. Discovered 120 candidates.[0m
+
+[1m📄 Fetching papers for 2026-03-03...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-03-03[0m
+
+[1m✅ Found 36 papers.            [0m
+
+[1m✅ Found 36 papers for 2026-03-03.[0m
+
+[1m📄 Fetching papers for 2026-03-04...[0m
+
+[1m📄 Scraping: https://huggingface.co/papers?date=2026-03-04[0m
+
+[1m✅ Found 6 papers.             [0m
+
+[1m✅ Found 6 papers for 2026-03-04.[0m
+
+[1m📚 Total papers collected for analysis: 42[0m
+
+[1m💾 Persisting 42 unique papers to Zenith Vault...[0m
+
+[1m🏛️  Stored [papers] hf_2603.00141_From_Scale_to_Speed__Adaptive_.json (2,403 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 1[0m
+
+[1m🏛️  Stored [papers] hf_2603.02138_OmniLottie__Generating_Vector_.json (1,960 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 2[0m
+
+[1m🏛️  Stored [papers] hf_2602.23866_SWE-rebench_V2__Language-Agnos.json (2,466 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 3[0m
+
+[1m🏛️  Stored [papers] hf_2603.01562_RubricBench__Aligning_Model-Ge.json (1,993 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 4[0m
+
+[1m🏛️  Stored [papers] hf_2603.01824_OpenAutoNLU__Open_Source_AutoM.json (1,379 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 5[0m
+
+[1m🏛️  Stored [papers] hf_2603.02024_MMR-Life__Piecing_Together_Rea.json (2,516 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 6[0m
+
+[1m🏛️  Stored [papers] hf_2603.00889_CHIMERA__Compact_Synthetic_Dat.json (2,672 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 7[0m
+
+[1m🏛️  Stored [papers] hf_2603.00912_VGGT-Det__Mining_VGGT_Internal.json (2,551 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 8[0m
+
+[1m🏛️  Stored [papers] hf_2603.01940_CoVe__Training_Interactive_Too.json (2,299 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 9[0m
+
+[1m🏛️  Stored [papers] hf_2603.01493_PhotoBench__Beyond_Visual_Matc.json (2,367 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 10[0m
+
+[1m🏛️  Stored [papers] hf_2603.01068_LLaDA-o__An_Effective_and_Leng.json (1,686 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 11[0m
+
+[1m🏛️  Stored [papers] hf_2603.02049_WorldStereo__Bridging_Camera-G.json (2,437 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 12[0m
+
+[1m🏛️  Stored [papers] hf_2603.01907_Efficient_RLVR_Training_via_We.json (2,253 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 13[0m
+
+[1m🏛️  Stored [papers] hf_2603.01223_Learn_Hard_Problems_During_RL_.json (2,135 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 14[0m
+
+[1m🏛️  Stored [papers] hf_2603.00610_CMI-RewardBench__Evaluating_Mu.json (2,254 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 15[0m
+
+[1m🏛️  Stored [papers] hf_2603.01301_When_Does_RL_Help_Medical_VLMs.json (1,925 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 16[0m
+
+[1m🏛️  Stored [papers] hf_2603.01096_Unified_Vision-Language_Modeli.json (2,327 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 17[0m
+
+[1m🏛️  Stored [papers] hf_2603.01896_Agentic_Code_Reasoning.json (1,942 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 18[0m
+
+[1m🏛️  Stored [papers] hf_2603.02099_Recursive_Think-Answer_Process.json (2,008 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 19[0m
+
+[1m🏛️  Stored [papers] hf_2603.01281_Spectral_Attention_Steering_fo.json (1,846 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 20[0m
+
+[1m🏛️  Stored [papers] hf_2603.02208_Reasoning_Core__A_Scalable_Pro.json (2,156 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 21[0m
+
+[1m🏛️  Stored [papers] hf_2603.02203_Tool_Verification_for_Test-Tim.json (1,821 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 22[0m
+
+[1m🏛️  Stored [papers] hf_2603.01973_CharacterFlywheel__Scaling_Ite.json (2,464 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 23[0m
+
+[1m🏛️  Stored [papers] hf_2603.01425_LaSER__Internalizing_Explicit_.json (2,580 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 24[0m
+
+[1m🏛️  Stored [papers] hf_2603.01142_ArtLLM__Generating_Articulated.json (2,177 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 25[0m
+
+[1m🏛️  Stored [papers] hf_2603.00483_RAISE__Requirement-Adaptive_Ev.json (2,457 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 26[0m
+
+[1m🏛️  Stored [papers] hf_2602.19517_Classroom_Final_Exam__An_Instr.json (1,971 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 27[0m
+
+[1m🏛️  Stored [papers] hf_2602.23543_Synthetic_Visual_Genome_2__Ext.json (2,647 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 28[0m
+
+[1m🏛️  Stored [papers] hf_2602.23359_SeeThrough3D__Occlusion_Aware_.json (2,260 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 29[0m
+
+[1m🏛️  Stored [papers] hf_2603.01840_FireRed-OCR_Technical_Report.json (3,024 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 30[0m
+
+[1m🏛️  Stored [papers] hf_2603.00585_MicroVerse__A_Preliminary_Expl.json (2,531 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 31[0m
+
+[1m🏛️  Stored [papers] hf_2603.00516_ProtegoFed__Backdoor-Free_Fede.json (2,467 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 32[0m
+
+[1m🏛️  Stored [papers] hf_2603.01576_Cryo-Bench__Benchmarking_Found.json (2,539 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 33[0m
+
+[1m🏛️  Stored [papers] hf_2603.00961_Using_Songs_to_Improve_Kazakh_.json (1,801 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 34[0m
+
+[1m🏛️  Stored [papers] hf_2602.24121_Planning_from_Observation_and_.json (2,017 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 35[0m
+
+[1m🏛️  Stored [papers] hf_2602.19896_Monocular_Mesh_Recovery_and_Bo.json (2,231 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 36[0m
+
+[1m🏛️  Stored [papers] hf_2603.02578_How_Controllable_Are_Large_Lan.json (1,665 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 37[0m
+
+[1m🏛️  Stored [papers] hf_2603.01571_Beyond_Length_Scaling__Synergi.json (2,344 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 38[0m
+
+[1m🏛️  Stored [papers] hf_2603.02802_NOVA__Sparse_Control__Dense_Sy.json (1,964 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 39[0m
+
+[1m🏛️  Stored [papers] hf_2603.02684_HateMirage__An_Explainable_Mul.json (2,331 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 40[0m
+
+[1m🏛️  Stored [papers] hf_2603.02667_DREAM__Where_Visual_Understand.json (2,253 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 41[0m
+
+[1m🏛️  Stored [papers] hf_2603.02479_PRISM__Pushing_the_Frontier_of.json (2,215 bytes)[0m
+
+[1mAdded 1 chunks to Cold Memory (LanceDB).[0m
+
+[1mAdded 1 vectors to Hot Memory (FAISS). Total: 42[0m
+
+[1mSaved citation graph to zenith_output/memory/citation_graph[0m
+
+[1m🏛️  Stored [reports] hf_stealth_harvest_2026-03-04.json (99,006 bytes)[0m
+
+[1m🏛️  Database Sync Complete. 42 papers integrated.[0m
+
+[1m🧠 Synthesizing digest using huihui_ai/deepseek-r1-abliterated:8b-0528-qwen3...[0m
+
+[1m🏁 Morning Intelligence Digest complete: /home/siya/Documents/native/linux/projects/research_paper_explainer/zenith_output/reports/digests/digest_2026-03-04.md[0m
+🏁 [Wed Mar  4 09:08:05 IST 2026] Morning Intelligence Loop Complete.

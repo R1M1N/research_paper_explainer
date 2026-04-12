@@ -1,0 +1,29 @@
+{
+  "id": "2508.19188",
+  "title": "FastMesh:Efficient Artistic Mesh Generation via Component Decoupling",
+  "abstract": "Recent mesh generation approaches typically tokenize triangle meshes into\nsequences of tokens and train autoregressive models to generate these tokens\nsequentially. Despite substantial progress, such token sequences inevitably\nreuse vertices multiple times to fully represent manifold meshes, as each\nvertex is shared by multiple faces. This redundancy leads to excessively long\ntoken sequences and inefficient generation processes. In this paper, we propose\nan efficient framework that generates artistic meshes by treating vertices and\nfaces separately, significantly reducing redundancy. We employ an\nautoregressive model solely for vertex generation, decreasing the token count\nto approximately 23\\% of that required by the most compact existing tokenizer.\nNext, we leverage a bidirectional transformer to complete the mesh in a single\nstep by capturing inter-vertex relationships and constructing the adjacency\nmatrix that defines the mesh faces. To further improve the generation quality,\nwe introduce a fidelity enhancer to refine vertex positioning into more natural\narrangements and propose a post-processing framework to remove undesirable edge\nconnections. Experimental results show that our method achieves more than\n8times faster speed on mesh generation compared to state-of-the-art\napproaches, while producing higher mesh quality.",
+  "hf_url": "https://huggingface.co/papers/2508.19188",
+  "arxiv_url": "https://arxiv.org/abs/2508.19188",
+  "published_at": "2025-08-26T16:51:02.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/jhkim0759/FastMesh",
+  "org": null,
+  "tags": [
+    "autoregressive models",
+    "bidirectional transformer",
+    "vertex generation",
+    "face generation",
+    "fidelity enhancer",
+    "post-processing",
+    "mesh generation",
+    "adjacency matrix",
+    "mesh quality"
+  ],
+  "authors": [
+    "Jeonghwan Kim",
+    "Yushi Lan",
+    "Armando Fortes",
+    "Yongwei Chen",
+    "Xingang Pan"
+  ]
+}

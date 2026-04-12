@@ -1,0 +1,40 @@
+{
+  "id": "2601.21754",
+  "title": "Language-based Trial and Error Falls Behind in the Era of Experience",
+  "abstract": "While Large Language Models (LLMs) excel in language-based agentic tasks, their applicability to unseen, nonlinguistic environments (e.g., symbolic or spatial tasks) remains limited. Previous work attributes this performance gap to the mismatch between the pretraining distribution and the testing distribution. In this work, we demonstrate the primary bottleneck is the prohibitive cost of exploration: mastering these tasks requires extensive trial-and-error, which is computationally unsustainable for parameter-heavy LLMs operating in a high dimensional semantic space. To address this, we propose SCOUT (Sub-Scale Collaboration On Unseen Tasks), a novel framework that decouples exploration from exploitation. We employ lightweight \"scouts\" (e.g., small MLPs) to probe environmental dynamics at a speed and scale far exceeding LLMs. The collected trajectories are utilized to bootstrap the LLM via Supervised Fine-Tuning (SFT), followed by multi-turn Reinforcement Learning (RL) to activate its latent world knowledge. Empirically, SCOUT enables a Qwen2.5-3B-Instruct model to achieve an average score of 0.86, significantly outperforming proprietary models, including Gemini-2.5-Pro (0.60), while saving about 60% GPU hours consumption.",
+  "hf_url": "https://huggingface.co/papers/2601.21754",
+  "arxiv_url": "https://arxiv.org/abs/2601.21754",
+  "published_at": "2026-01-29T14:08:41.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/Harry-mic/SCOUT",
+  "org": "NanyangTechnologicalUniversity",
+  "tags": [
+    "Large Language Models",
+    "agentic tasks",
+    "pretraining distribution",
+    "testing distribution",
+    "exploration cost",
+    "trial-and-error",
+    "parameter-heavy LLMs",
+    "high dimensional semantic space",
+    "lightweight scouts",
+    "MLPs",
+    "environmental dynamics",
+    "Supervised Fine-Tuning",
+    "reinforcement learning",
+    "Qwen2.5-3B-Instruct",
+    "Gemini-2.5-Pro"
+  ],
+  "authors": [
+    "Haoyu Wang",
+    "Guozheng Ma",
+    "Shugang Cui",
+    "Yilun Kong",
+    "Haotian Luo",
+    "Li Shen",
+    "Mengya Gao",
+    "Yichao Wu",
+    "Xiaogang Wang",
+    "Dacheng Tao"
+  ]
+}

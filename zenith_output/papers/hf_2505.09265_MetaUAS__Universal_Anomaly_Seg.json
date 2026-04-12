@@ -1,0 +1,29 @@
+{
+  "id": "2505.09265",
+  "title": "MetaUAS: Universal Anomaly Segmentation with One-Prompt Meta-Learning",
+  "abstract": "Zero- and few-shot visual anomaly segmentation relies on powerful\nvision-language models that detect unseen anomalies using manually designed\ntextual prompts. However, visual representations are inherently independent of\nlanguage. In this paper, we explore the potential of a pure visual foundation\nmodel as an alternative to widely used vision-language models for universal\nvisual anomaly segmentation. We present a novel paradigm that unifies anomaly\nsegmentation into change segmentation. This paradigm enables us to leverage\nlarge-scale synthetic image pairs, featuring object-level and local region\nchanges, derived from existing image datasets, which are independent of target\nanomaly datasets. We propose a one-prompt Meta-learning framework for Universal\nAnomaly Segmentation (MetaUAS) that is trained on this synthetic dataset and\nthen generalizes well to segment any novel or unseen visual anomalies in the\nreal world. To handle geometrical variations between prompt and query images,\nwe propose a soft feature alignment module that bridges paired-image change\nperception and single-image semantic segmentation. This is the first work to\nachieve universal anomaly segmentation using a pure vision model without\nrelying on special anomaly detection datasets and pre-trained visual-language\nmodels. Our method effectively and efficiently segments any anomalies with only\none normal image prompt and enjoys training-free without guidance from\nlanguage. Our MetaUAS significantly outperforms previous zero-shot, few-shot,\nand even full-shot anomaly segmentation methods. The code and pre-trained\nmodels are available at https://github.com/gaobb/MetaUAS.",
+  "hf_url": "https://huggingface.co/papers/2505.09265",
+  "arxiv_url": "https://arxiv.org/abs/2505.09265",
+  "published_at": "2025-05-14T10:25:26.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/gaobb/MetaUAS",
+  "org": null,
+  "tags": [
+    "visual anomaly segmentation",
+    "zero-shot",
+    "few-shot",
+    "vision-language models",
+    "meta-learning",
+    "universal anomaly segmentation",
+    "MetaUAS",
+    "soft feature alignment",
+    "change segmentation",
+    "object-level changes",
+    "local region changes",
+    "semantic segmentation",
+    "pre-trained"
+  ],
+  "authors": [
+    "Bin-Bin Gao"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2505.20254",
+  "title": "Position: Mechanistic Interpretability Should Prioritize Feature\n  Consistency in SAEs",
+  "abstract": "Sparse Autoencoders (SAEs) are a prominent tool in mechanistic\ninterpretability (MI) for decomposing neural network activations into\ninterpretable features. However, the aspiration to identify a canonical set of\nfeatures is challenged by the observed inconsistency of learned SAE features\nacross different training runs, undermining the reliability and efficiency of\nMI research. This position paper argues that mechanistic interpretability\nshould prioritize feature consistency in SAEs -- the reliable convergence to\nequivalent feature sets across independent runs. We propose using the Pairwise\nDictionary Mean Correlation Coefficient (PW-MCC) as a practical metric to\noperationalize consistency and demonstrate that high levels are achievable\n(0.80 for TopK SAEs on LLM activations) with appropriate architectural choices.\nOur contributions include detailing the benefits of prioritizing consistency;\nproviding theoretical grounding and synthetic validation using a model\norganism, which verifies PW-MCC as a reliable proxy for ground-truth recovery;\nand extending these findings to real-world LLM data, where high feature\nconsistency strongly correlates with the semantic similarity of learned feature\nexplanations. We call for a community-wide shift towards systematically\nmeasuring feature consistency to foster robust cumulative progress in MI.",
+  "hf_url": "https://huggingface.co/papers/2505.20254",
+  "arxiv_url": "https://arxiv.org/abs/2505.20254",
+  "published_at": "2025-05-26T17:31:36.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/xiangchensong/sae-feature-consistency",
+  "org": null,
+  "tags": [
+    "Sparse Autoencoders (SAEs)",
+    "mechanistic interpretability (MI)",
+    "feature consistency",
+    "Pairwise Dictionary Mean Correlation Coefficient (PW-MCC)",
+    "TopK SAEs",
+    "LLM activations",
+    "synthetic validation",
+    "semantic similarity",
+    "learned feature explanations"
+  ],
+  "authors": [
+    "Xiangchen Song",
+    "Aashiq Muhamed",
+    "Yujia Zheng",
+    "Lingjing Kong",
+    "Zeyu Tang",
+    "Mona T. Diab",
+    "Virginia Smith",
+    "Kun Zhang"
+  ]
+}

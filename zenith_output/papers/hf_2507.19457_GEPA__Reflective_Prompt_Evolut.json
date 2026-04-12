@@ -1,0 +1,43 @@
+{
+  "id": "2507.19457",
+  "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+  "abstract": "Large language models (LLMs) are increasingly adapted to downstream tasks via\nreinforcement learning (RL) methods like Group Relative Policy Optimization\n(GRPO), which often require thousands of rollouts to learn new tasks. We argue\nthat the interpretable nature of language can often provide a much richer\nlearning medium for LLMs, compared with policy gradients derived from sparse,\nscalar rewards. To test this, we introduce GEPA (Genetic-Pareto), a prompt\noptimizer that thoroughly incorporates natural language reflection to learn\nhigh-level rules from trial and error. Given any AI system containing one or\nmore LLM prompts, GEPA samples system-level trajectories (e.g., reasoning, tool\ncalls, and tool outputs) and reflects on them in natural language to diagnose\nproblems, propose and test prompt updates, and combine complementary lessons\nfrom the Pareto frontier of its own attempts. As a result of GEPA's design, it\ncan often turn even just a few rollouts into a large quality gain. Across four\ntasks, GEPA outperforms GRPO by 10% on average and by up to 20%, while using up\nto 35x fewer rollouts. GEPA also outperforms the leading prompt optimizer,\nMIPROv2, by over 10% across two LLMs, and demonstrates promising results as an\ninference-time search strategy for code optimization.",
+  "hf_url": "https://huggingface.co/papers/2507.19457",
+  "arxiv_url": "https://arxiv.org/abs/2507.19457",
+  "published_at": "2025-07-25T17:42:32.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/gepa-ai/gepa",
+  "org": null,
+  "tags": [
+    "Large language models",
+    "reinforcement learning",
+    "Group Relative Policy Optimization",
+    "GRPO",
+    "prompt optimizer",
+    "Genetic-Pareto",
+    "GEPA",
+    "natural language reflection",
+    "system-level trajectories",
+    "Pareto frontier",
+    "code optimization"
+  ],
+  "authors": [
+    "Lakshya A Agrawal",
+    "Shangyin Tan",
+    "Dilara Soylu",
+    "Noah Ziems",
+    "Rishi Khare",
+    "Krista Opsahl-Ong",
+    "Arnav Singhvi",
+    "Herumb Shandilya",
+    "Michael J Ryan",
+    "Meng Jiang",
+    "Christopher Potts",
+    "Koushik Sen",
+    "Alexandros G. Dimakis",
+    "Ion Stoica",
+    "Dan Klein",
+    "Matei Zaharia",
+    "Omar Khattab"
+  ]
+}

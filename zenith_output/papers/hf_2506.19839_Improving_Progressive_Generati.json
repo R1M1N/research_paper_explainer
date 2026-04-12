@@ -1,0 +1,34 @@
+{
+  "id": "2506.19839",
+  "title": "Improving Progressive Generation with Decomposable Flow Matching",
+  "abstract": "Generating high-dimensional visual modalities is a computationally intensive\ntask. A common solution is progressive generation, where the outputs are\nsynthesized in a coarse-to-fine spectral autoregressive manner. While diffusion\nmodels benefit from the coarse-to-fine nature of denoising, explicit\nmulti-stage architectures are rarely adopted. These architectures have\nincreased the complexity of the overall approach, introducing the need for a\ncustom diffusion formulation, decomposition-dependent stage transitions,\nadd-hoc samplers, or a model cascade. Our contribution, Decomposable Flow\nMatching (DFM), is a simple and effective framework for the progressive\ngeneration of visual media. DFM applies Flow Matching independently at each\nlevel of a user-defined multi-scale representation (such as Laplacian pyramid).\nAs shown by our experiments, our approach improves visual quality for both\nimages and videos, featuring superior results compared to prior multistage\nframeworks. On Imagenet-1k 512px, DFM achieves 35.2% improvements in FDD scores\nover the base architecture and 26.4% over the best-performing baseline, under\nthe same training compute. When applied to finetuning of large models, such as\nFLUX, DFM shows faster convergence speed to the training distribution.\nCrucially, all these advantages are achieved with a single model, architectural\nsimplicity, and minimal modifications to existing training pipelines.",
+  "hf_url": "https://huggingface.co/papers/2506.19839",
+  "arxiv_url": "https://arxiv.org/abs/2506.19839",
+  "published_at": "2025-06-24T17:58:02.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "denoising",
+    "Flow Matching",
+    "Laplacian pyramid",
+    "multi-scale representation",
+    "progressive generation",
+    "Imagenet-1k",
+    "FDD scores",
+    "finetuning",
+    "FLUX",
+    "training distribution",
+    "convergence speed"
+  ],
+  "authors": [
+    "Moayed Haji-Ali",
+    "Willi Menapace",
+    "Ivan Skorokhodov",
+    "Arpit Sahni",
+    "Sergey Tulyakov",
+    "Vicente Ordonez",
+    "Aliaksandr Siarohin"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2510.05342",
+  "title": "Margin Adaptive DPO: Leveraging Reward Model for Granular Control in\n  Preference Optimization",
+  "abstract": "Direct Preference Optimization (DPO) has emerged as a simple and effective\nmethod for aligning large language models. However, its reliance on a fixed\ntemperature parameter leads to suboptimal training on diverse preference data,\ncausing overfitting on easy examples and under-learning from informative ones.\nRecent methods have emerged to counter this. While IPO addresses general\noverfitting, its uniform regularization can be overly conservative. The more\ntargeted approach of beta-DPO suffers from its own limitations: its\nbatch-level adaptation applies a single, compromised temperature to\nmixed-margin pairs, its linear update rule can produce unstable negative\nbeta values, and its filtering mechanism discards potentially useful\ntraining signals. In this work, we introduce Margin-Adaptive Direct Preference\nOptimization (MADPO), a method that provides a stable, data-preserving, and\ninstance-level solution. MADPO employs a practical two-step approach: it first\ntrains a reward model to estimate preference margins and then uses these\nmargins to apply a continuous, adaptive weight to the DPO loss for each\nindividual training sample. This re-weighting scheme creates an effective\ntarget margin that is amplified for hard pairs and dampened for easy pairs,\nallowing for granular control over the learning signal. We provide a\ncomprehensive theoretical analysis, proving that MADPO has a well-behaved\noptimization landscape and is robust to reward model estimation errors. We\nvalidate our theory with experiments on a sentiment generation task, where\nMADPO consistently and significantly outperforms strong baselines across\ndatasets of varying quality. It achieves performance gains of up to +33.3\\% on\nHigh Quality data and +10.5\\% on Low Quality data over the next-best method.\nOur results establish MADPO as a more robust and principled approach to\npreference alignment.",
+  "hf_url": "https://huggingface.co/papers/2510.05342",
+  "arxiv_url": "https://arxiv.org/abs/2510.05342",
+  "published_at": "2025-10-06T20:09:37.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/sirano1004/\nMargin-Apative-Direct-Preference-Optimization",
+  "org": null,
+  "tags": [
+    "Direct Preference Optimization",
+    "DPO",
+    "IPO",
+    "\u03b2-DPO",
+    "reward model",
+    "preference margins",
+    "DPO loss",
+    "optimization landscape",
+    "reward model estimation errors",
+    "sentiment generation task"
+  ],
+  "authors": [
+    "Hyung Gyu Rho"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2506.15682",
+  "title": "Evolutionary Caching to Accelerate Your Off-the-Shelf Diffusion Model",
+  "abstract": "Diffusion-based image generation models excel at producing high-quality\nsynthetic content, but suffer from slow and computationally expensive\ninference. Prior work has attempted to mitigate this by caching and reusing\nfeatures within diffusion transformers across inference steps. These methods,\nhowever, often rely on rigid heuristics that result in limited acceleration or\npoor generalization across architectures. We propose Evolutionary Caching to\nAccelerate Diffusion models (ECAD), a genetic algorithm that learns efficient,\nper-model, caching schedules forming a Pareto frontier, using only a small set\nof calibration prompts. ECAD requires no modifications to network parameters or\nreference images. It offers significant inference speedups, enables\nfine-grained control over the quality-latency trade-off, and adapts seamlessly\nto different diffusion models. Notably, ECAD's learned schedules can generalize\neffectively to resolutions and model variants not seen during calibration. We\nevaluate ECAD on PixArt-alpha, PixArt-Sigma, and FLUX-1.dev using multiple\nmetrics (FID, CLIP, Image Reward) across diverse benchmarks (COCO, MJHQ-30k,\nPartiPrompts), demonstrating consistent improvements over previous approaches.\nOn PixArt-alpha, ECAD identifies a schedule that outperforms the previous\nstate-of-the-art method by 4.47 COCO FID while increasing inference speedup\nfrom 2.35x to 2.58x. Our results establish ECAD as a scalable and generalizable\napproach for accelerating diffusion inference. Our project website is available\nat https://aniaggarwal.github.io/ecad and our code is available at\nhttps://github.com/aniaggarwal/ecad.",
+  "hf_url": "https://huggingface.co/papers/2506.15682",
+  "arxiv_url": "https://arxiv.org/abs/2506.15682",
+  "published_at": "2025-06-18T17:59:50.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/aniaggarwal/ecad",
+  "org": null,
+  "tags": [
+    "diffusion-based image generation",
+    "diffusion transformers",
+    "evolutionary caching",
+    "genetic algorithm",
+    "caching schedules",
+    "inference speedups",
+    "quality-latency trade-off",
+    "calibration prompts",
+    "PixArt-alpha",
+    "PixArt-Sigma",
+    "FLUX-1.dev",
+    "FID",
+    "CLIP",
+    "Image Reward",
+    "COCO",
+    "MJHQ-30k",
+    "PartiPrompts"
+  ],
+  "authors": [
+    "Anirud Aggarwal",
+    "Abhinav Shrivastava",
+    "Matthew Gwilliam"
+  ]
+}

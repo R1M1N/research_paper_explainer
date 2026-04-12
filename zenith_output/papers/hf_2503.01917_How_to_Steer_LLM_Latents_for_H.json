@@ -1,0 +1,34 @@
+{
+  "id": "2503.01917",
+  "title": "How to Steer LLM Latents for Hallucination Detection?",
+  "abstract": "Hallucinations in LLMs pose a significant concern to their safe deployment in\nreal-world applications. Recent approaches have leveraged the latent space of\nLLMs for hallucination detection, but their embeddings, optimized for\nlinguistic coherence rather than factual accuracy, often fail to clearly\nseparate truthful and hallucinated content. To this end, we propose the\nTruthfulness Separator Vector (TSV), a lightweight and flexible steering vector\nthat reshapes the LLM's representation space during inference to enhance the\nseparation between truthful and hallucinated outputs, without altering model\nparameters. Our two-stage framework first trains TSV on a small set of labeled\nexemplars to form compact and well-separated clusters. It then augments the\nexemplar set with unlabeled LLM generations, employing an optimal\ntransport-based algorithm for pseudo-labeling combined with a confidence-based\nfiltering process. Extensive experiments demonstrate that TSV achieves\nstate-of-the-art performance with minimal labeled data, exhibiting strong\ngeneralization across datasets and providing a practical solution for\nreal-world LLM applications.",
+  "hf_url": "https://huggingface.co/papers/2503.01917",
+  "arxiv_url": "https://arxiv.org/abs/2503.01917",
+  "published_at": "2025-03-01T19:19:34.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "latent space",
+    "LLMs",
+    "hallucination detection",
+    "Truthfulness Separator Vector",
+    "steering vector",
+    "representation space",
+    "factual accuracy",
+    "linguistic coherence",
+    "compact clusters",
+    "optimal transport-based algorithm",
+    "pseudo-labeling",
+    "confidence-based filtering",
+    "state-of-the-art performance",
+    "generalization"
+  ],
+  "authors": [
+    "Seongheon Park",
+    "Xuefeng Du",
+    "Min-Hsuan Yeh",
+    "Haobo Wang",
+    "Yixuan Li"
+  ]
+}

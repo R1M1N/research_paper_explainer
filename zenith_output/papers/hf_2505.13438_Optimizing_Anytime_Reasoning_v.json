@@ -1,0 +1,30 @@
+{
+  "id": "2505.13438",
+  "title": "Optimizing Anytime Reasoning via Budget Relative Policy Optimization",
+  "abstract": "Scaling test-time compute is crucial for enhancing the reasoning capabilities\nof large language models (LLMs). Existing approaches typically employ\nreinforcement learning (RL) to maximize a verifiable reward obtained at the end\nof reasoning traces. However, such methods optimize only the final performance\nunder a large and fixed token budget, which hinders efficiency in both training\nand deployment. In this work, we present a novel framework, AnytimeReasoner, to\noptimize anytime reasoning performance, which aims to improve token efficiency\nand the flexibility of reasoning under varying token budget constraints. To\nachieve this, we truncate the complete thinking process to fit within sampled\ntoken budgets from a prior distribution, compelling the model to summarize the\noptimal answer for each truncated thinking for verification. This introduces\nverifiable dense rewards into the reasoning process, facilitating more\neffective credit assignment in RL optimization. We then optimize the thinking\nand summary policies in a decoupled manner to maximize the cumulative reward.\nAdditionally, we introduce a novel variance reduction technique, Budget\nRelative Policy Optimization (BRPO), to enhance the robustness and efficiency\nof the learning process when reinforcing the thinking policy. Empirical results\nin mathematical reasoning tasks demonstrate that our method consistently\noutperforms GRPO across all thinking budgets under various prior distributions,\nenhancing both training and token efficiency.",
+  "hf_url": "https://huggingface.co/papers/2505.13438",
+  "arxiv_url": "https://arxiv.org/abs/2505.13438",
+  "published_at": "2025-05-19T17:58:44.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/sail-sg/AnytimeReasoner",
+  "org": null,
+  "tags": [
+    "large language models (LLMs)",
+    "reinforcement learning (RL)",
+    "token budget",
+    "anytime reasoning performance",
+    "verifiable dense rewards",
+    "thinking and summary policies",
+    "Budget Relative Policy Optimization (BRPO)",
+    "mathematical reasoning tasks",
+    "GRPO"
+  ],
+  "authors": [
+    "Penghui Qi",
+    "Zichen Liu",
+    "Tianyu Pang",
+    "Chao Du",
+    "Wee Sun Lee",
+    "Min Lin"
+  ]
+}

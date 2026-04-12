@@ -1,0 +1,29 @@
+{
+  "id": "2502.01068",
+  "title": "FastKV: Decoupling of Context Reduction and KV Cache Compression for Prefill-Decoding Acceleration",
+  "abstract": "While large language models (LLMs) excel at handling long-context sequences, they require substantial prefill computation and key-value (KV) cache, which can heavily burden computational efficiency and memory usage in both prefill and decoding stages. Recent works that compress KV caches with prefill acceleration reduce this cost but inadvertently tie the prefill compute reduction to the decoding KV budget. This coupling arises from overlooking the layer-dependent variation of critical context, often leading to accuracy degradation. To address this issue, we introduce FastKV, a KV cache compression framework designed to reduce latency in both prefill and decoding by leveraging the stabilization of token importance in later layers. FastKV performs full-context computation until a Token-Selective Propagation (TSP) layer, which forwards only the most informative tokens to subsequent layers. From these propagated tokens, FastKV independently selects salient KV entries for caching, thereby decoupling KV budget from the prefill compute reduction based on the TSP decision. This independent control of the TSP rate and KV retention rate enables flexible optimization of efficiency and accuracy. Experimental results show that FastKV achieves speedups of up to 1.82times in prefill and 2.87times in decoding compared to the full-context baseline, while matching the accuracy of the baselines that only accelerate the decoding stage. Our code is available at https://github.com/dongwonjo/FastKV.",
+  "hf_url": "https://huggingface.co/papers/2502.01068",
+  "arxiv_url": "https://arxiv.org/abs/2502.01068",
+  "published_at": "2025-02-03T05:25:09.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/dongwonjo/FastKV",
+  "org": "SNU-VLSI",
+  "tags": [
+    "large language models",
+    "key-value cache",
+    "prefill computation",
+    "decoding stage",
+    "KV cache compression",
+    "token importance",
+    "Token-Selective Propagation",
+    "layer-dependent variation",
+    "context compression",
+    "computational efficiency"
+  ],
+  "authors": [
+    "Dongwon Jo",
+    "Jiwon Song",
+    "Yulhwa Kim",
+    "Jae-Joon Kim"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2507.16116",
+  "title": "PUSA V1.0: Surpassing Wan-I2V with $500 Training Cost by Vectorized\n  Timestep Adaptation",
+  "abstract": "The rapid advancement of video diffusion models has been hindered by\nfundamental limitations in temporal modeling, particularly the rigid\nsynchronization of frame evolution imposed by conventional scalar timestep\nvariables. While task-specific adaptations and autoregressive models have\nsought to address these challenges, they remain constrained by computational\ninefficiency, catastrophic forgetting, or narrow applicability. In this work,\nwe present Pusa, a groundbreaking paradigm that leverages vectorized timestep\nadaptation (VTA) to enable fine-grained temporal control within a unified video\ndiffusion framework. Besides, VTA is a non-destructive adaptation, which means\nit fully preserves the capabilities of the base model. By finetuning the SOTA\nWan2.1-T2V-14B model with VTA, we achieve unprecedented efficiency --\nsurpassing the performance of Wan-I2V-14B with leq 1/200 of the training\ncost (\\500 vs. \\geq 100,000) and leq 1/2500 of the dataset size (4K vs.\ngeq 10M samples). Pusa not only sets a new standard for image-to-video (I2V)\ngeneration, achieving a VBench-I2V total score of 87.32\\% (vs. 86.86\\% of\nWan-I2V-14B), but also unlocks many zero-shot multi-task capabilities such as\nstart-end frames and video extension -- all without task-specific training.\nMeanwhile, Pusa can still perform text-to-video generation. Mechanistic\nanalyses reveal that our approach preserves the foundation model's generative\npriors while surgically injecting temporal dynamics, avoiding the combinatorial\nexplosion inherent to vectorized timesteps. This work establishes a scalable,\nefficient, and versatile paradigm for next-generation video synthesis,\ndemocratizing high-fidelity video generation for research and industry alike.\nCode is open-sourced at https://github.com/Yaofang-Liu/Pusa-VidGen",
+  "hf_url": "https://huggingface.co/papers/2507.16116",
+  "arxiv_url": "https://arxiv.org/abs/2507.16116",
+  "published_at": "2025-07-22T00:09:37.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/Yaofang-Liu/Pusa-VidGen",
+  "org": null,
+  "tags": [
+    "video diffusion models",
+    "temporal modeling",
+    "scalar timestep variables",
+    "autoregressive models",
+    "vectorized timestep adaptation",
+    "VTA",
+    "fine-grained temporal control",
+    "unified video diffusion framework",
+    "Wan2.1-T2V-14B",
+    "Wan-I2V-14B",
+    "image-to-video generation",
+    "VBench-I2V",
+    "text-to-video generation",
+    "generative priors",
+    "temporal dynamics",
+    "combinatorial explosion"
+  ],
+  "authors": [
+    "Yaofang Liu",
+    "Yumeng Ren",
+    "Aitor Artola",
+    "Yuxuan Hu",
+    "Xiaodong Cun",
+    "Xiaotong Zhao",
+    "Alan Zhao",
+    "Raymond H. Chan",
+    "Suiyun Zhang",
+    "Rui Liu",
+    "Dandan Tu",
+    "Jean-Michel Morel"
+  ]
+}

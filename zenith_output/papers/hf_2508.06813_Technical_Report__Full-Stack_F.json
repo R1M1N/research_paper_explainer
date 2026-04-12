@@ -1,0 +1,34 @@
+{
+  "id": "2508.06813",
+  "title": "Technical Report: Full-Stack Fine-Tuning for the Q Programming Language",
+  "abstract": "Even though large language models are becoming increasingly capable, it is\nstill unreasonable to expect them to excel at tasks that are under-represented\non the Internet. Leveraging LLMs for specialized applications, particularly in\nniche programming languages and private domains, remains challenging and\nlargely unsolved. In this work, we address this gap by presenting a\ncomprehensive, open-source approach for adapting LLMs to the Q programming\nlanguage, a popular tool in quantitative finance that is much less present on\nthe Internet compared to Python, C, Java, and other ``mainstream\" languages and\nis therefore not a strong suit of general-purpose AI models. We introduce a new\nLeetcode style evaluation dataset for Q, benchmark major frontier models on the\ndataset, then do pretraining, supervised fine tuning, and reinforcement\nlearning to train a suite of reasoning and non-reasoning models based on the\nQwen-2.5 series, spanning five parameter sizes (1.5B, 3B, 7B, 14B, 32B). Our\nbest model achieves a pass@1 accuracy of 59 percent on our Q benchmark,\nsurpassing the best-performing frontier model, Claude Opus-4 by 29.5 percent.\nAdditionally, all models, even our 1.5B model, outperform GPT-4.1 on this task.\nIn addition to releasing models, code, and data, we provide a detailed\nblueprint for dataset construction, model pretraining, supervised fine-tuning,\nand reinforcement learning. Our methodology is broadly applicable, and we\ndiscuss how these techniques can be extended to other tasks, including those\nwhere evaluation may rely on soft or subjective signals.",
+  "hf_url": "https://huggingface.co/papers/2508.06813",
+  "arxiv_url": "https://arxiv.org/abs/2508.06813",
+  "published_at": "2025-08-09T04:22:07.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/morganstanley/MSML",
+  "org": null,
+  "tags": [
+    "large language models",
+    "Q programming language",
+    "Leetcode style evaluation dataset",
+    "pretraining",
+    "supervised fine tuning",
+    "reinforcement learning",
+    "Qwen-2.5 series",
+    "pass@1 accuracy",
+    "Claude Opus-4",
+    "GPT-4.1",
+    "dataset construction",
+    "model pretraining",
+    "supervised fine-tuning",
+    "reinforcement learning"
+  ],
+  "authors": [
+    "Brendan R. Hogan",
+    "Will Brown",
+    "Adel Boyarsky",
+    "Anderson Schneider",
+    "Yuriy Nevmyvaka"
+  ]
+}

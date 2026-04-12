@@ -1,0 +1,32 @@
+{
+  "id": "2602.00158",
+  "title": "RAPTOR: Ridge-Adaptive Logistic Probes",
+  "abstract": "Probing studies what information is encoded in a frozen LLM's layer representations by training a lightweight predictor on top of them. Beyond analysis, probes are often used operationally in probe-then-steer pipelines: a learned concept vector is extracted from a probe and injected via additive activation steering by adding it to a layer representation during the forward pass. The effectiveness of this pipeline hinges on estimating concept vectors that are accurate, directionally stable under ablation, and inexpensive to obtain. Motivated by these desiderata, we propose RAPTOR (Ridge-Adaptive Logistic Probe), a simple L2-regularized logistic probe whose validation-tuned ridge strength yields concept vectors from normalized weights. Across extensive experiments on instruction-tuned LLMs and human-written concept datasets, RAPTOR matches or exceeds strong baselines in accuracy while achieving competitive directional stability and substantially lower training cost; these quantitative results are supported by qualitative downstream steering demonstrations. Finally, using the Convex Gaussian Min-max Theorem (CGMT), we provide a mechanistic characterization of ridge logistic regression in an idealized Gaussian teacher-student model in the high-dimensional few-shot regime, explaining how penalty strength mediates probe accuracy and concept-vector stability and yielding structural predictions that qualitatively align with trends observed on real LLM embeddings.",
+  "hf_url": "https://huggingface.co/papers/2602.00158",
+  "arxiv_url": "https://arxiv.org/abs/2602.00158",
+  "published_at": "2026-01-29T19:20:27.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": "northwestern-university",
+  "tags": [
+    "LLM",
+    "probes",
+    "activation steering",
+    "concept vectors",
+    "ridge regularization",
+    "logistic regression",
+    "teacher-student model",
+    "CGMT",
+    "high-dimensional regime",
+    "few-shot learning"
+  ],
+  "authors": [
+    "Ziqi Gao",
+    "Yaotian Zhu",
+    "Qingcheng Zeng",
+    "Xu Zhao",
+    "Ziqing Wang",
+    "Feng Ruan",
+    "Kaize Ding"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2509.00375",
+  "title": "Open Data Synthesis For Deep Research",
+  "abstract": "Large language models (LLMs) are increasingly expected to go beyond simple\nfactual queries toward Deep Research-tasks that require decomposing questions\ninto sub-problems, coordinating multi-step reasoning, and synthesizing evidence\nfrom diverse sources. We formalize Deep Research tasks with verifiable answers\nas Hierarchical Constraint Satisfaction Problems (HCSPs), which are\nfundamentally different from single-constraint, multi-hop, or flat CSP\nformulations. However, existing benchmarks (e.g., Natural Questions, HotpotQA)\nfail to capture this complexity, while recent synthetic datasets often\nintroduce shortcut reasoning, knowledge leakage, or lack sufficient structural\ndepth. To address this gap, we introduce InfoSeek, a scalable framework for\nsynthesizing complex Deep Research tasks. InfoSeek uses a dual-agent system to\nrecursively build a Research Tree from large-scale webpages, blurring\nintermediate nodes into valid sub-problems, and converting these trees into\nnatural language questions that require traversing the full hierarchy. It also\nenables rapid scaling, yielding over 50K training examples, a curated test set,\nand reasoning trajectories generated via reject sampling. Experiments show that\nmodels trained on InfoSeek consistently outperform strong baselines. On a\nchallenging benchmark BrowseComp-Plus, 3B LLMs optimized with InfoSeek surpass\nmuch larger 32B models and lightweight commercial APIs (e.g., Gemini2.5-Flash),\nwhile achieving performance comparable to stronger APIs (e.g., Gemini2.5-Pro).\nBy preserving meta-information such as intermediate steps and retrieval labels,\nInfoSeek further supports advanced optimization strategies, including compound\nreward design and trajectory-level exploration. We provide our codes and\ndatasets in https://github.com/VectorSpaceLab/InfoSeek{this repository}.",
+  "hf_url": "https://huggingface.co/papers/2509.00375",
+  "arxiv_url": "https://arxiv.org/abs/2509.00375",
+  "published_at": "2025-08-30T06:02:56.000Z",
+  "upvotes": 71,
+  "github_url": "https://github.com/VectorSpaceLab/Infomatica",
+  "org": "BAAI",
+  "tags": [
+    "Hierarchical Constraint Satisfaction Problems",
+    "HCSPs",
+    "dual-agent system",
+    "Research Tree",
+    "natural language questions",
+    "reasoning trajectories",
+    "reject sampling",
+    "compound reward design",
+    "trajectory-level exploration"
+  ],
+  "authors": [
+    "Ziyi Xia",
+    "Kun Luo",
+    "Hongjin Qian",
+    "Zheng Liu"
+  ]
+}

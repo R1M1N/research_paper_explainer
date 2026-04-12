@@ -1,0 +1,35 @@
+{
+  "id": "2505.23678",
+  "title": "Grounded Reinforcement Learning for Visual Reasoning",
+  "abstract": "While reinforcement learning (RL) over chains of thought has significantly\nadvanced language models in tasks such as mathematics and coding, visual\nreasoning introduces added complexity by requiring models to direct visual\nattention, interpret perceptual inputs, and ground abstract reasoning in\nspatial evidence. We introduce ViGoRL (Visually Grounded Reinforcement\nLearning), a vision-language model trained with RL to explicitly anchor each\nreasoning step to specific visual coordinates. Inspired by human visual\ndecision-making, ViGoRL learns to produce spatially grounded reasoning traces,\nguiding visual attention to task-relevant regions at each step. When\nfine-grained exploration is required, our novel multi-turn RL framework enables\nthe model to dynamically zoom into predicted coordinates as reasoning unfolds.\nAcross a diverse set of visual reasoning benchmarks--including SAT-2 and BLINK\nfor spatial reasoning, V*bench for visual search, and ScreenSpot and\nVisualWebArena for web-based grounding--ViGoRL consistently outperforms both\nsupervised fine-tuning and conventional RL baselines that lack explicit\ngrounding mechanisms. Incorporating multi-turn RL with zoomed-in visual\nfeedback significantly improves ViGoRL's performance on localizing small GUI\nelements and visual search, achieving 86.4% on V*Bench. Additionally, we find\nthat grounding amplifies other visual behaviors such as region exploration,\ngrounded subgoal setting, and visual verification. Finally, human evaluations\nshow that the model's visual references are not only spatially accurate but\nalso helpful for understanding model reasoning steps. Our results show that\nvisually grounded RL is a strong paradigm for imbuing models with\ngeneral-purpose visual reasoning.",
+  "hf_url": "https://huggingface.co/papers/2505.23678",
+  "arxiv_url": "https://arxiv.org/abs/2505.23678",
+  "published_at": "2025-05-29T17:20:26.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/Gabesarch/grounded-rl",
+  "org": null,
+  "tags": [
+    "ViGoRL",
+    "reinforcement learning",
+    "vision-language model",
+    "spatially grounded reasoning traces",
+    "multi-turn RL",
+    "fine-grained exploration",
+    "SAT-2",
+    "BLINK",
+    "V*bench",
+    "ScreenSpot",
+    "VisualWebArena",
+    "grounded subgoal setting",
+    "visual verification"
+  ],
+  "authors": [
+    "Gabriel Sarch",
+    "Snigdha Saha",
+    "Naitik Khandelwal",
+    "Ayush Jain",
+    "Michael J. Tarr",
+    "Aviral Kumar",
+    "Katerina Fragkiadaki"
+  ]
+}

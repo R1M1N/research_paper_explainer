@@ -1,0 +1,26 @@
+{
+  "id": "2509.06809",
+  "title": "Saturation-Driven Dataset Generation for LLM Mathematical Reasoning in\n  the TPTP Ecosystem",
+  "abstract": "The scarcity of high-quality, logically sound data is a critical bottleneck\nfor advancing the mathematical reasoning of Large Language Models (LLMs). Our\nwork confronts this challenge by turning decades of automated theorem proving\nresearch into a scalable data engine. Rather than relying on error-prone LLMs\nor complex proof-assistant syntax like Lean and Isabelle, our framework\nleverages E-prover's saturation capabilities on the vast TPTP axiom library to\nderive a massive, guaranteed-valid corpus of theorems. Our pipeline is\nprincipled and simple: saturate axioms, filter for \"interesting\" theorems, and\ngenerate tasks. With no LLMs in the loop, we eliminate factual errors by\nconstruction. This purely symbolic data is then transformed into three\ndifficulty-controlled challenges: entailment verification, premise selection,\nand proof reconstruction. Our zero-shot experiments on frontier models reveal a\nclear weakness: performance collapses on tasks requiring deep, structural\nreasoning. Our framework provides both the diagnostic tool to measure this gap\nand a scalable source of symbolic training data to address it. We make the code\nand data publicly available.\n  https://github.com/sileod/reasoning_core\nhttps://hf.co/datasets/reasoning-core/rc1",
+  "hf_url": "https://huggingface.co/papers/2509.06809",
+  "arxiv_url": "https://arxiv.org/abs/2509.06809",
+  "published_at": "2025-09-08T15:43:29.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "automated theorem proving",
+    "E-prover",
+    "saturation capabilities",
+    "TPTP axiom library",
+    "entailment verification",
+    "premise selection",
+    "proof reconstruction",
+    "zero-shot experiments"
+  ],
+  "authors": [
+    "Valentin Quesnel",
+    "Damien Sileo"
+  ]
+}

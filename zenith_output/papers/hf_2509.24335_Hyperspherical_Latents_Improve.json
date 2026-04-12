@@ -1,0 +1,32 @@
+{
+  "id": "2509.24335",
+  "title": "Hyperspherical Latents Improve Continuous-Token Autoregressive\n  Generation",
+  "abstract": "Autoregressive (AR) models are promising for image generation, yet\ncontinuous-token AR variants often trail latent diffusion and masked-generation\nmodels. The core issue is heterogeneous variance in VAE latents, which is\namplified during AR decoding, especially under classifier-free guidance (CFG),\nand can cause variance collapse. We propose SphereAR to address this issue. Its\ncore design is to constrain all AR inputs and outputs -- including after CFG --\nto lie on a fixed-radius hypersphere (constant ell_2 norm), leveraging\nhyperspherical VAEs. Our theoretical analysis shows that hyperspherical\nconstraint removes the scale component (the primary cause of variance\ncollapse), thereby stabilizing AR decoding. Empirically, on ImageNet\ngeneration, SphereAR-H (943M) sets a new state of the art for AR models,\nachieving FID 1.34. Even at smaller scales, SphereAR-L (479M) reaches FID 1.54\nand SphereAR-B (208M) reaches 1.92, matching or surpassing much larger\nbaselines such as MAR-H (943M, 1.55) and VAR-d30 (2B, 1.92). To our knowledge,\nthis is the first time a pure next-token AR image generator with raster order\nsurpasses diffusion and masked-generation models at comparable parameter\nscales.",
+  "hf_url": "https://huggingface.co/papers/2509.24335",
+  "arxiv_url": "https://arxiv.org/abs/2509.24335",
+  "published_at": "2025-09-29T06:34:24.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/guolinke/SphereAR",
+  "org": null,
+  "tags": [
+    "autoregressive models",
+    "continuous-token AR",
+    "latent diffusion",
+    "masked-generation models",
+    "VAE latents",
+    "classifier-free guidance",
+    "variance collapse",
+    "hypersphere",
+    "hyperspherical VAEs",
+    "FID",
+    "SphereAR-H",
+    "SphereAR-L",
+    "SphereAR-B",
+    "MAR-H",
+    "VAR-d30"
+  ],
+  "authors": [
+    "Guolin Ke",
+    "Hui Xue"
+  ]
+}

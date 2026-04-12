@@ -1,0 +1,25 @@
+{
+  "id": "2505.19590",
+  "title": "Learning to Reason without External Rewards",
+  "abstract": "Training large language models (LLMs) for complex reasoning via Reinforcement\nLearning with Verifiable Rewards (RLVR) is effective but limited by reliance on\ncostly, domain-specific supervision. We explore Reinforcement Learning from\nInternal Feedback (RLIF), a framework that enables LLMs to learn from intrinsic\nsignals without external rewards or labeled data. We propose Intuitor, an RLIF\nmethod that uses a model's own confidence, termed self-certainty, as its sole\nreward signal. Intuitor replaces external rewards in Group Relative Policy\nOptimization (GRPO) with self-certainty scores, enabling fully unsupervised\nlearning. Experiments demonstrate that Intuitor matches GRPO's performance on\nmathematical benchmarks while achieving superior generalization to\nout-of-domain tasks like code generation, without requiring gold solutions or\ntest cases. Our findings show that intrinsic model signals can drive effective\nlearning across domains, offering a scalable alternative to RLVR for autonomous\nAI systems where verifiable rewards are unavailable. Code is available at\nhttps://github.com/sunblaze-ucb/Intuitor",
+  "hf_url": "https://huggingface.co/papers/2505.19590",
+  "arxiv_url": "https://arxiv.org/abs/2505.19590",
+  "published_at": "2025-05-26T07:01:06.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/sunblaze-ucb/Intuitor",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "Reinforcement Learning from Internal Feedback",
+    "Group Relative Policy Optimization",
+    "self-certainty",
+    "unsupervised learning"
+  ],
+  "authors": [
+    "Xuandong Zhao",
+    "Zhewei Kang",
+    "Aosong Feng",
+    "Sergey Levine",
+    "Dawn Song"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2506.22434",
+  "title": "MiCo: Multi-image Contrast for Reinforcement Visual Reasoning",
+  "abstract": "This work explores enabling Chain-of-Thought (CoT) reasoning to link visual\ncues across multiple images. A straightforward solution is to adapt rule-based\nreinforcement learning for Vision-Language Models (VLMs). However, such methods\ntypically rely on manually curated question-answer pairs, which can be\nparticularly challenging when dealing with fine grained visual details and\ncomplex logic across images. Inspired by self-supervised visual representation\nlearning, we observe that images contain inherent constraints that can serve as\nsupervision. Based on this insight, we construct image triplets comprising two\naugmented views of the same image and a third, similar but distinct image.\nDuring training, the model is prompted to generate a reasoning process to\ncompare these images (i.e., determine same or different). Then we optimize the\nmodel with rule-based reinforcement learning. Due to the high visual similarity\nand the presence of augmentations, the model must attend to subtle visual\nchanges and perform logical reasoning to succeed. Experiments show that,\nalthough trained solely on visual comparison tasks, the learned reasoning\nability generalizes effectively to a wide range of questions. Without relying\non any human-annotated question-answer pairs, our method achieves significant\nimprovements on multi-image reasoning benchmarks and shows strong performance\non general vision tasks.",
+  "hf_url": "https://huggingface.co/papers/2506.22434",
+  "arxiv_url": "https://arxiv.org/abs/2506.22434",
+  "published_at": "2025-06-27T17:59:27.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Vision-Language Models",
+    "self-supervised learning",
+    "image triplets",
+    "reasoning ability",
+    "multi-image reasoning benchmarks",
+    "general vision tasks"
+  ],
+  "authors": [
+    "Xi Chen",
+    "Mingkang Zhu",
+    "Shaoteng Liu",
+    "Xiaoyang Wu",
+    "Xiaogang Xu",
+    "Yu Liu",
+    "Xiang Bai",
+    "Hengshuang Zhao"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2601.22837",
+  "title": "NativeTok: Native Visual Tokenization for Improved Image Generation",
+  "abstract": "VQ-based image generation typically follows a two-stage pipeline: a tokenizer encodes images into discrete tokens, and a generative model learns their dependencies for reconstruction. However, improved tokenization in the first stage does not necessarily enhance the second-stage generation, as existing methods fail to constrain token dependencies. This mismatch forces the generative model to learn from unordered distributions, leading to bias and weak coherence. To address this, we propose native visual tokenization, which enforces causal dependencies during tokenization. Building on this idea, we introduce NativeTok, a framework that achieves efficient reconstruction while embedding relational constraints within token sequences. NativeTok consists of: (1) a Meta Image Transformer (MIT) for latent image modeling, and (2) a Mixture of Causal Expert Transformer (MoCET), where each lightweight expert block generates a single token conditioned on prior tokens and latent features. We further design a Hierarchical Native Training strategy that updates only new expert blocks, ensuring training efficiency. Extensive experiments demonstrate the effectiveness of NativeTok.",
+  "hf_url": "https://huggingface.co/papers/2601.22837",
+  "arxiv_url": "https://arxiv.org/abs/2601.22837",
+  "published_at": "2026-01-30T11:01:43.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/wangbei1/Nativetok",
+  "org": null,
+  "tags": [
+    "tokenization",
+    "generative model",
+    "causal dependencies",
+    "Meta Image Transformer",
+    "Mixture of Causal Expert Transformer",
+    "hierarchical training",
+    "latent image modeling"
+  ],
+  "authors": [
+    "Bin Wu",
+    "Mengqi Huang",
+    "Weinan Jia",
+    "Zhendong Mao"
+  ]
+}

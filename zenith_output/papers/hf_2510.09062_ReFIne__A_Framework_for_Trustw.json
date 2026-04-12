@@ -1,0 +1,35 @@
+{
+  "id": "2510.09062",
+  "title": "ReFIne: A Framework for Trustworthy Large Reasoning Models with\n  Reliability, Faithfulness, and Interpretability",
+  "abstract": "Recent advances in long chain-of-thought (CoT) reasoning have largely\nprioritized answer accuracy and token efficiency, while overlooking aspects\ncritical to trustworthiness. We argue that usable reasoning systems must be\ntrustworthy, characterized by three properties: interpretability, faithfulness,\nand reliability. To this end, we propose ReFIne, a new training framework that\nintegrates supervised fine-tuning with GRPO to encourage models to: (i) improve\ninterpretability by producing structured, tag-based traces with high-level\nplanning that are easier for humans to follow; (ii) enhance faithfulness by\nexplicitly disclosing the decisive information guiding each solution, with\nconsistent cross-section references; and (iii) promote reliability by providing\nself-assessments of both the derivation's soundness and the confidence of the\nfinal answer. We apply ReFIne to the Qwen3 models at multiple scales\n(1.7B/4B/8B) and evaluate across mathematical benchmarks of varying difficulty.\nOur experimental results show that ReFIne models generate clearer and\nbetter-structured reasoning traces (interpretability +44.0%), more faithfully\nexpose their underlying decision process (faithfulness +18.8%), and offer\ninformative confidence estimates (reliability +42.4%). These findings highlight\nan overlooked but important direction: reasoning models should be optimized not\nonly for accuracy, but also for broader dimensions of trustworthiness. Our code\nis available at:\nhttps://github.com/Trustworthy-ML-Lab/Training_Trustworthy_LRM_with_Refine",
+  "hf_url": "https://huggingface.co/papers/2510.09062",
+  "arxiv_url": "https://arxiv.org/abs/2510.09062",
+  "published_at": "2025-10-10T07:08:44.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/Trustworthy-ML-Lab/Training_Trustworthy_LRM_with_Refine",
+  "org": null,
+  "tags": [
+    "long chain-of-thought reasoning",
+    "CoT reasoning",
+    "ReFIne",
+    "supervised fine-tuning",
+    "GRPO",
+    "interpretability",
+    "faithfulness",
+    "reliability",
+    "structured traces",
+    "high-level planning",
+    "cross-section references",
+    "self-assessments",
+    "derivation soundness",
+    "confidence estimates",
+    "Qwen3 models",
+    "mathematical benchmarks"
+  ],
+  "authors": [
+    "Chung-En Sun",
+    "Ge Yan",
+    "Akshay Kulkarni",
+    "Tsui-Wei Weng"
+  ]
+}

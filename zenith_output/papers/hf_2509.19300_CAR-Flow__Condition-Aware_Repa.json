@@ -1,0 +1,34 @@
+{
+  "id": "2509.19300",
+  "title": "CAR-Flow: Condition-Aware Reparameterization Aligns Source and Target\n  for Better Flow Matching",
+  "abstract": "Conditional generative modeling aims to learn a conditional data distribution\nfrom samples containing data-condition pairs. For this, diffusion and\nflow-based methods have attained compelling results. These methods use a\nlearned (flow) model to transport an initial standard Gaussian noise that\nignores the condition to the conditional data distribution. The model is hence\nrequired to learn both mass transport and conditional injection. To ease the\ndemand on the model, we propose Condition-Aware Reparameterization for Flow\nMatching (CAR-Flow) -- a lightweight, learned shift that conditions the source,\nthe target, or both distributions. By relocating these distributions, CAR-Flow\nshortens the probability path the model must learn, leading to faster training\nin practice. On low-dimensional synthetic data, we visualize and quantify the\neffects of CAR. On higher-dimensional natural image data (ImageNet-256),\nequipping SiT-XL/2 with CAR-Flow reduces FID from 2.07 to 1.68, while\nintroducing less than 0.6% additional parameters.",
+  "hf_url": "https://huggingface.co/papers/2509.19300",
+  "arxiv_url": "https://arxiv.org/abs/2509.19300",
+  "published_at": "2025-09-23T17:59:31.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "conditional generative modeling",
+    "diffusion",
+    "flow-based methods",
+    "learned shift",
+    "source distribution",
+    "target distribution",
+    "probability path",
+    "SiT-XL/2",
+    "FID"
+  ],
+  "authors": [
+    "Chen Chen",
+    "Pengsheng Guo",
+    "Liangchen Song",
+    "Jiasen Lu",
+    "Rui Qian",
+    "Xinze Wang",
+    "Tsu-Jui Fu",
+    "Wei Liu",
+    "Yinfei Yang",
+    "Alex Schwing"
+  ]
+}

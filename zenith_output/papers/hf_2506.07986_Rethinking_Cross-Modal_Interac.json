@@ -1,0 +1,32 @@
+{
+  "id": "2506.07986",
+  "title": "Rethinking Cross-Modal Interaction in Multimodal Diffusion Transformers",
+  "abstract": "Multimodal Diffusion Transformers (MM-DiTs) have achieved remarkable progress\nin text-driven visual generation. However, even state-of-the-art MM-DiT models\nlike FLUX struggle with achieving precise alignment between text prompts and\ngenerated content. We identify two key issues in the attention mechanism of\nMM-DiT, namely 1) the suppression of cross-modal attention due to token\nimbalance between visual and textual modalities and 2) the lack of\ntimestep-aware attention weighting, which hinder the alignment. To address\nthese issues, we propose Temperature-Adjusted Cross-modal Attention\n(TACA), a parameter-efficient method that dynamically rebalances multimodal\ninteractions through temperature scaling and timestep-dependent adjustment.\nWhen combined with LoRA fine-tuning, TACA significantly enhances text-image\nalignment on the T2I-CompBench benchmark with minimal computational overhead.\nWe tested TACA on state-of-the-art models like FLUX and SD3.5, demonstrating\nits ability to improve image-text alignment in terms of object appearance,\nattribute binding, and spatial relationships. Our findings highlight the\nimportance of balancing cross-modal attention in improving semantic fidelity in\ntext-to-image diffusion models. Our codes are publicly available at\nhttps://github.com/Vchitect/TACA",
+  "hf_url": "https://huggingface.co/papers/2506.07986",
+  "arxiv_url": "https://arxiv.org/abs/2506.07986",
+  "published_at": "2025-06-09T17:54:04.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/Vchitect/TACA",
+  "org": null,
+  "tags": [
+    "Temperature-Adjusted Cross-modal Attention",
+    "TACA",
+    "multimodal interactions",
+    "temperature scaling",
+    "timestep-dependent adjustment",
+    "FLUX",
+    "SD3.5",
+    "T2I-CompBench",
+    "semantic fidelity",
+    "text-to-image diffusion models"
+  ],
+  "authors": [
+    "Zhengyao Lv",
+    "Tianlin Pan",
+    "Chenyang Si",
+    "Zhaoxi Chen",
+    "Wangmeng Zuo",
+    "Ziwei Liu",
+    "Kwan-Yee K. Wong"
+  ]
+}

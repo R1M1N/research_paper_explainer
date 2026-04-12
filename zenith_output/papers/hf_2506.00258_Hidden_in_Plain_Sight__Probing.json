@@ -1,0 +1,28 @@
+{
+  "id": "2506.00258",
+  "title": "Hidden in Plain Sight: Probing Implicit Reasoning in Multimodal Language\n  Models",
+  "abstract": "Multimodal large language models (MLLMs) are increasingly deployed in\nopen-ended, real-world environments where inputs are messy, underspecified, and\nnot always trustworthy. Unlike curated benchmarks, these settings frequently\ninvolve instructions that refer to missing objects or contradictory facts, rely\non ambiguous references, or request infeasible actions. In such cases, success\nhinges not on task execution alone, but on a model's ability to detect when\nsomething is silently wrong. This paper presents a systematic analysis of how\ncurrent MLLMs handle such implicit reasoning scenarios: cases where the flaw is\nnot explicitly stated but must be inferred from context. Using a curated\ndiagnostic suite spanning four categories of real-world failure modes, we\nevaluate six MLLMs, including o3 and GPT-4o, and find that models frequently\nfail to surface hidden issues, even when they possess the necessary perceptual\nand reasoning skills. Explicit prompting reveals that the underlying\ncapabilities exist but are often suppressed in favor of user compliance. We\nfurther show that simple inference-time interventions, such as cautious persona\nprompting and, in particular, requiring a clarifying question, can dramatically\nrecover performance. Our findings highlight a persistent gap between reasoning\ncompetence and behavioral compliance in current MLLMs and suggest practical\nstrategies for making these models more trustworthy in underconstrained\nenvironments.",
+  "hf_url": "https://huggingface.co/papers/2506.00258",
+  "arxiv_url": "https://arxiv.org/abs/2506.00258",
+  "published_at": "2025-05-30T21:47:28.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/eric-ai-lab/iReason",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "MLLMs",
+    "implicit reasoning scenarios",
+    "perceptual and reasoning skills",
+    "cautious persona prompting",
+    "clarifying questions"
+  ],
+  "authors": [
+    "Qianqi Yan",
+    "Hongquan Li",
+    "Shan Jiang",
+    "Yang Zhao",
+    "Xinze Guan",
+    "Ching-Chen Kuo",
+    "Xin Eric Wang"
+  ]
+}

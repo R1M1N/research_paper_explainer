@@ -1,0 +1,17 @@
+{
+  "id": "2502.11085",
+  "title": "Towards Data-Efficient Pretraining for Atomic Property Prediction",
+  "abstract": "This paper challenges the recent paradigm in atomic property prediction that\nlinks progress to growing dataset sizes and computational resources. We show\nthat pretraining on a carefully selected, task-relevant dataset can match or\neven surpass large-scale pretraining, while using as little as 1/24th of the\ncomputational cost. We introduce the Chemical Similarity Index (CSI), a novel\nmetric inspired by computer vision's Fr\\'echet Inception Distance, for\nmolecular graphs which quantifies the alignment between upstream pretraining\ndatasets and downstream tasks. By selecting the most relevant dataset with\nminimal CSI distance, we show that models pretrained on a smaller, focused\ndataset consistently outperform those pretrained on massive, mixed datasets\nsuch as JMP, even when those larger datasets include the relevant dataset.\nCounterintuitively, we also find that indiscriminately adding more data can\ndegrade model performance when the additional data poorly aligns with the task\nat hand. Our findings highlight that quality often outperforms quantity in\npretraining for atomic property prediction.",
+  "hf_url": "https://huggingface.co/papers/2502.11085",
+  "arxiv_url": "https://arxiv.org/abs/2502.11085",
+  "published_at": "2025-02-16T11:46:23.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/Yasir-Ghunaim/efficient-atom",
+  "org": null,
+  "tags": [],
+  "authors": [
+    "Yasir Ghunaim",
+    "Hasan Abed Al Kader Hammoud",
+    "Bernard Ghanem"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2510.15731",
+  "title": "Attention Sinks in Diffusion Language Models",
+  "abstract": "Masked Diffusion Language Models (DLMs) have recently emerged as a promising\nalternative to traditional Autoregressive Models (ARMs). DLMs employ\ntransformer encoders with bidirectional attention, enabling parallel token\ngeneration while maintaining competitive performance. Although their efficiency\nand effectiveness have been extensively studied, the internal mechanisms that\ngovern DLMs remain largely unexplored. In this work, we conduct an empirical\nanalysis of DLM attention patterns, focusing on the attention sinking\nphenomenon, an effect previously observed in various transformer-based\narchitectures. Our findings reveal that DLMs also exhibit attention sinks, but\nwith distinct characteristics. First, unlike in ARMs, the sink positions in\nDLMs tend to shift throughout the generation process, displaying a dynamic\nbehaviour. Second, while ARMs are highly sensitive to the removal of attention\nsinks, DLMs remain robust: masking sinks leads to only a minor degradation in\nperformance. These results provide new insights into the inner workings of\ndiffusion-based language models and highlight fundamental differences in how\nthey allocate and utilize attention compared to autoregressive models.",
+  "hf_url": "https://huggingface.co/papers/2510.15731",
+  "arxiv_url": "https://arxiv.org/abs/2510.15731",
+  "published_at": "2025-10-17T15:23:58.000Z",
+  "upvotes": 49,
+  "github_url": "https://github.com/Maximo-Rulli/dlms-sinks",
+  "org": null,
+  "tags": [
+    "Masked Diffusion Language Models",
+    "DLMs",
+    "Autoregressive Models",
+    "ARMs",
+    "transformer encoders",
+    "bidirectional attention",
+    "parallel token generation",
+    "attention sinking",
+    "attention patterns",
+    "dynamic behaviour",
+    "performance degradation"
+  ],
+  "authors": [
+    "Maximo Eduardo Rulli",
+    "Simone Petruzzi",
+    "Edoardo Michielon",
+    "Fabrizio Silvestri",
+    "Simone Scardapane",
+    "Alessio Devoto"
+  ]
+}

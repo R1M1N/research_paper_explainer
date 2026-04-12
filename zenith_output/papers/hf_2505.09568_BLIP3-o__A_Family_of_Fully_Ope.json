@@ -1,0 +1,36 @@
+{
+  "id": "2505.09568",
+  "title": "BLIP3-o: A Family of Fully Open Unified Multimodal Models-Architecture,\n  Training and Dataset",
+  "abstract": "Unifying image understanding and generation has gained growing attention in\nrecent research on multimodal models. Although design choices for image\nunderstanding have been extensively studied, the optimal model architecture and\ntraining recipe for a unified framework with image generation remain\nunderexplored. Motivated by the strong potential of autoregressive and\ndiffusion models for high-quality generation and scalability, we conduct a\ncomprehensive study of their use in unified multimodal settings, with emphasis\non image representations, modeling objectives, and training strategies.\nGrounded in these investigations, we introduce a novel approach that employs a\ndiffusion transformer to generate semantically rich CLIP image features, in\ncontrast to conventional VAE-based representations. This design yields both\nhigher training efficiency and improved generative quality. Furthermore, we\ndemonstrate that a sequential pretraining strategy for unified models-first\ntraining on image understanding and subsequently on image generation-offers\npractical advantages by preserving image understanding capability while\ndeveloping strong image generation ability. Finally, we carefully curate a\nhigh-quality instruction-tuning dataset BLIP3o-60k for image generation by\nprompting GPT-4o with a diverse set of captions covering various scenes,\nobjects, human gestures, and more. Building on our innovative model design,\ntraining recipe, and datasets, we develop BLIP3-o, a suite of state-of-the-art\nunified multimodal models. BLIP3-o achieves superior performance across most of\nthe popular benchmarks spanning both image understanding and generation tasks.\nTo facilitate future research, we fully open-source our models, including code,\nmodel weights, training scripts, and pretraining and instruction tuning\ndatasets.",
+  "hf_url": "https://huggingface.co/papers/2505.09568",
+  "arxiv_url": "https://arxiv.org/abs/2505.09568",
+  "published_at": "2025-05-14T17:11:07.000Z",
+  "upvotes": 99,
+  "github_url": "https://github.com/JiuhaiChen/BLIP3o",
+  "org": null,
+  "tags": [
+    "diffusion transformer",
+    "CLIP image features",
+    "VAE-based representations",
+    "sequential pretraining",
+    "image understanding",
+    "image generation",
+    "BLIP3-o",
+    "instruction-tuning dataset"
+  ],
+  "authors": [
+    "Jiuhai Chen",
+    "Zhiyang Xu",
+    "Xichen Pan",
+    "Yushi Hu",
+    "Can Qin",
+    "Tom Goldstein",
+    "Lifu Huang",
+    "Tianyi Zhou",
+    "Saining Xie",
+    "Silvio Savarese",
+    "Le Xue",
+    "Caiming Xiong",
+    "Ran Xu"
+  ]
+}

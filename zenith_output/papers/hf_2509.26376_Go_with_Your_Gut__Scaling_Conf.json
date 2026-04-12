@@ -1,0 +1,32 @@
+{
+  "id": "2509.26376",
+  "title": "Go with Your Gut: Scaling Confidence for Autoregressive Image Generation",
+  "abstract": "Test-time scaling (TTS) has demonstrated remarkable success in enhancing\nlarge language models, yet its application to next-token prediction (NTP)\nautoregressive (AR) image generation remains largely uncharted. Existing TTS\napproaches for visual AR (VAR), which rely on frequent partial decoding and\nexternal reward models, are ill-suited for NTP-based image generation due to\nthe inherent incompleteness of intermediate decoding results. To bridge this\ngap, we introduce ScalingAR, the first TTS framework specifically designed for\nNTP-based AR image generation that eliminates the need for early decoding or\nauxiliary rewards. ScalingAR leverages token entropy as a novel signal in\nvisual token generation and operates at two complementary scaling levels: (i)\nProfile Level, which streams a calibrated confidence state by fusing intrinsic\nand conditional signals; and (ii) Policy Level, which utilizes this state to\nadaptively terminate low-confidence trajectories and dynamically schedule\nguidance for phase-appropriate conditioning strength. Experiments on both\ngeneral and compositional benchmarks show that ScalingAR (1) improves base\nmodels by 12.5% on GenEval and 15.2% on TIIF-Bench, (2) efficiently reduces\nvisual token consumption by 62.0% while outperforming baselines, and (3)\nsuccessfully enhances robustness, mitigating performance drops by 26.0% in\nchallenging scenarios.",
+  "hf_url": "https://huggingface.co/papers/2509.26376",
+  "arxiv_url": "https://arxiv.org/abs/2509.26376",
+  "published_at": "2025-09-30T15:08:25.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/EnVision-Research/ScalingAR",
+  "org": null,
+  "tags": [
+    "test-time scaling",
+    "next-token prediction",
+    "autoregressive image generation",
+    "token entropy",
+    "profile level",
+    "policy level",
+    "GenEval",
+    "TIIF-Bench",
+    "visual token consumption",
+    "robustness"
+  ],
+  "authors": [
+    "Harold Haodong Chen",
+    "Xianfeng Wu",
+    "Wen-Jie Shu",
+    "Rongjin Guo",
+    "Disen Lan",
+    "Harry Yang",
+    "Ying-Cong Chen"
+  ]
+}

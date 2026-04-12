@@ -1,0 +1,31 @@
+{
+  "id": "2602.18996",
+  "title": "Learning Cross-View Object Correspondence via Cycle-Consistent Mask Prediction",
+  "abstract": "We study the task of establishing object-level visual correspondence across different viewpoints in videos, focusing on the challenging egocentric-to-exocentric and exocentric-to-egocentric scenarios. We propose a simple yet effective framework based on conditional binary segmentation, where an object query mask is encoded into a latent representation to guide the localization of the corresponding object in a target video. To encourage robust, view-invariant representations, we introduce a cycle-consistency training objective: the predicted mask in the target view is projected back to the source view to reconstruct the original query mask. This bidirectional constraint provides a strong self-supervisory signal without requiring ground-truth annotations and enables test-time training (TTT) at inference. Experiments on the Ego-Exo4D and HANDAL-X benchmarks demonstrate the effectiveness of our optimization objective and TTT strategy, achieving state-of-the-art performance. The code is available at https://github.com/shannany0606/CCMP.",
+  "hf_url": "https://huggingface.co/papers/2602.18996",
+  "arxiv_url": "https://arxiv.org/abs/2602.18996",
+  "published_at": "2026-02-22T00:53:03.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/shannany0606/CCMP",
+  "org": null,
+  "tags": [
+    "conditional binary segmentation",
+    "view-invariant representations",
+    "cycle-consistency training",
+    "test-time training",
+    "object correspondence",
+    "visual correspondence"
+  ],
+  "authors": [
+    "Shannan Yan",
+    "Leqi Zheng",
+    "Keyu Lv",
+    "Jingchen Ni",
+    "Hongyang Wei",
+    "Jiajun Zhang",
+    "Guangting Wang",
+    "Jing Lyu",
+    "Chun Yuan",
+    "Fengyun Rao"
+  ]
+}

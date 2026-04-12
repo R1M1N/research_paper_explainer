@@ -1,0 +1,27 @@
+{
+  "id": "2512.08870",
+  "title": "Fed-SE: Federated Self-Evolution for Privacy-Constrained Multi-Environment LLM Agents",
+  "abstract": "LLM agents are widely deployed in complex interactive tasks, yet privacy constraints often preclude centralized optimization and co-evolution across dynamic environments. While Federated Learning (FL) has proven effective on static datasets, its extension to the open-ended self-evolution of agents remains underexplored. Directly applying standard FL is challenging: heterogeneous tasks and sparse, trajectory-level rewards introduce severe gradient conflicts, destabilizing the global optimization process. To bridge this gap, we propose Fed-SE, a Federated Self-Evolution framework for LLM agents. Fed-SE establishes a local evolution-global aggregation paradigm. Locally, agents employ parameter-efficient fine-tuning on filtered, high-return trajectories to achieve stable gradient updates. Globally, Fed-SE aggregates updates within a low-rank subspace that disentangles environment-specific dynamics, effectively reducing negative transfer across clients. Experiments across five heterogeneous environments demonstrate that Fed-SE improves average task success rates by approximately 18% over federated baselines, validating its effectiveness in robust cross-environment knowledge transfer in privacy-constrained deployments.",
+  "hf_url": "https://huggingface.co/papers/2512.08870",
+  "arxiv_url": "https://arxiv.org/abs/2512.08870",
+  "published_at": "2025-12-09T18:04:41.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Federated Learning (FL)",
+    "parameter-efficient fine-tuning",
+    "high-return trajectories",
+    "low-rank subspace",
+    "Fed-SE",
+    "federated baselines",
+    "cross-environment knowledge transfer"
+  ],
+  "authors": [
+    "Xiang Chen",
+    "Yuling Shi",
+    "Qizhen Lan",
+    "Yuchao Qiu",
+    "Xiaodong Gu"
+  ]
+}

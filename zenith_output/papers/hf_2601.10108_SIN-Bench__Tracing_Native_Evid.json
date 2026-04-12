@@ -1,0 +1,40 @@
+{
+  "id": "2601.10108",
+  "title": "SIN-Bench: Tracing Native Evidence Chains in Long-Context Multimodal Scientific Interleaved Literature",
+  "abstract": "Evaluating whether multimodal large language models truly understand long-form scientific papers remains challenging: answer-only metrics and synthetic \"Needle-In-A-Haystack\" tests often reward answer matching without requiring a causal, evidence-linked reasoning trace in the document. We propose the \"Fish-in-the-Ocean\" (FITO) paradigm, which requires models to construct explicit cross-modal evidence chains within native scientific documents. To operationalize FITO, we build SIN-Data, a scientific interleaved corpus that preserves the native interleaving of text and figures. On top of it, we construct SIN-Bench with four progressive tasks covering evidence discovery (SIN-Find), hypothesis verification (SIN-Verify), grounded QA (SIN-QA), and evidence-anchored synthesis (SIN-Summary). We further introduce \"No Evidence, No Score\", scoring predictions when grounded to verifiable anchors and diagnosing evidence quality via matching, relevance, and logic. Experiments on eight MLLMs show that grounding is the primary bottleneck: Gemini-3-pro achieves the best average overall score (0.573), while GPT-5 attains the highest SIN-QA answer accuracy (0.767) but underperforms on evidence-aligned overall scores, exposing a gap between correctness and traceable support.",
+  "hf_url": "https://huggingface.co/papers/2601.10108",
+  "arxiv_url": "https://arxiv.org/abs/2601.10108",
+  "published_at": "2026-01-15T06:25:25.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": "IIGroup",
+  "tags": [
+    "multimodal large language models",
+    "scientific papers",
+    "evidence chains",
+    "SIN-Data",
+    "SIN-Bench",
+    "SIN-Find",
+    "SIN-Verify",
+    "SIN-QA",
+    "SIN-Summary",
+    "No Evidence",
+    "No Score"
+  ],
+  "authors": [
+    "Yiming Ren",
+    "Junjie Wang",
+    "Yuxin Meng",
+    "Yihang Shi",
+    "Zhiqiang Lin",
+    "Ruihang Chu",
+    "Yiran Xu",
+    "Ziming Li",
+    "Yunfei Zhao",
+    "Zihan Wang",
+    "Yu Qiao",
+    "Ruiming Tang",
+    "Minghao Liu",
+    "Yujiu Yang"
+  ]
+}

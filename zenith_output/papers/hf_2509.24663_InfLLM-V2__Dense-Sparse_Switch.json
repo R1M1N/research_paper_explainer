@@ -1,0 +1,39 @@
+{
+  "id": "2509.24663",
+  "title": "InfLLM-V2: Dense-Sparse Switchable Attention for Seamless Short-to-Long\n  Adaptation",
+  "abstract": "Long-sequence processing is a critical capability for modern large language\nmodels. However, the self-attention mechanism in the standard Transformer\narchitecture faces severe computational and memory bottlenecks when processing\nlong sequences. While trainable sparse attention methods offer a promising\nsolution, existing approaches such as NSA introduce excessive extra parameters\nand disrupt the conventional pretrain-on-short, finetune-on-long\nworkflow, resulting in slow convergence and difficulty in acceleration. To\novercome these limitations, we introduce dense-sparse switchable attention\nframework, termed as InfLLM-V2. InfLLM-V2 is a trainable sparse attention that\nseamlessly adapts models from short to long sequences. Specifically, InfLLM-V2\nreuses dense attention parameters through parameter-free architecture\nmodification, maintaining consistency between short and long sequence\nprocessing. Additionally, InfLLM-V2 ensures computational efficiency across all\nsequence lengths, by using dense attention for short inputs and smoothly\ntransitioning to sparse attention for long sequences. To achieve practical\nacceleration, we further introduce an efficient implementation of InfLLM-V2\nthat significantly reduces the computational overhead. Our experiments on\nlong-context understanding and chain-of-thought reasoning demonstrate that\nInfLLM-V2 is 4times faster than dense attention while retaining 98.1% and\n99.7% of the performance, respectively. Based on the InfLLM-V2 framework, we\nhave trained and open-sourced MiniCPM4.1\n(https://huggingface.co/openbmb/MiniCPM4.1-8B), a hybrid reasoning model,\nproviding a reproducible implementation for the research community.",
+  "hf_url": "https://huggingface.co/papers/2509.24663",
+  "arxiv_url": "https://arxiv.org/abs/2509.24663",
+  "published_at": "2025-09-29T12:08:33.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": "openbmb",
+  "tags": [
+    "self-attention mechanism",
+    "Transformer architecture",
+    "trainable sparse attention",
+    "dense-sparse switchable attention",
+    "InfLLM-V2",
+    "parameter-free architecture modification",
+    "dense attention",
+    "sparse attention",
+    "long-context understanding",
+    "chain-of-thought reasoning",
+    "MiniCPM4.1"
+  ],
+  "authors": [
+    "Weilin Zhao",
+    "Zihan Zhou",
+    "Zhou Su",
+    "Chaojun Xiao",
+    "Yuxuan Li",
+    "Yanghao Li",
+    "Yudi Zhang",
+    "Weilun Zhao",
+    "Zhen Li",
+    "Yuxiang Huang",
+    "Ao Sun",
+    "Xu Han",
+    "Zhiyuan Liu"
+  ]
+}

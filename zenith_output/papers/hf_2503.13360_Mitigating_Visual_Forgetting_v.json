@@ -1,0 +1,28 @@
+{
+  "id": "2503.13360",
+  "title": "Mitigating Visual Forgetting via Take-along Visual Conditioning for\n  Multi-modal Long CoT Reasoning",
+  "abstract": "Recent advancements in Large Language Models (LLMs) have demonstrated\nenhanced reasoning capabilities, evolving from Chain-of-Thought (CoT) prompting\nto advanced, product-oriented solutions like OpenAI o1. During our\nre-implementation of this model, we noticed that in multimodal tasks requiring\nvisual input (e.g., geometry problems), Multimodal LLMs (MLLMs) struggle to\nmaintain focus on the visual information, in other words, MLLMs suffer from a\ngradual decline in attention to visual information as reasoning progresses,\ncausing text-over-relied outputs. To investigate this, we ablate image inputs\nduring long-chain reasoning. Concretely, we truncate the reasoning process\nmidway, then re-complete the reasoning process with the input image removed. We\nobserve only a ~2% accuracy drop on MathVista's test-hard subset, revealing the\nmodel's textual outputs dominate the following reasoning process. Motivated by\nthis, we propose Take-along Visual Conditioning (TVC), a strategy that shifts\nimage input to critical reasoning stages and compresses redundant visual tokens\nvia dynamic pruning. This methodology helps the model retain attention to the\nvisual components throughout the reasoning. Our approach achieves\nstate-of-the-art performance on average across five mathematical reasoning\nbenchmarks (+3.4% vs previous sota), demonstrating the effectiveness of TVC in\nenhancing multimodal reasoning systems.",
+  "hf_url": "https://huggingface.co/papers/2503.13360",
+  "arxiv_url": "https://arxiv.org/abs/2503.13360",
+  "published_at": "2025-03-17T16:45:12.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/sun-hailong/TVC",
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "Chain-of-Thought (CoT)",
+    "OpenAI o1",
+    "Multimodal LLMs (MLLMs)",
+    "attention",
+    "(MathVista's test-hard subset",
+    "Take-along Visual Conditioning (TVC)",
+    "dynamic pruning",
+    "multimodal reasoning"
+  ],
+  "authors": [
+    "Hai-Long Sun",
+    "Zhun Sun",
+    "Houwen Peng",
+    "Han-Jia Ye"
+  ]
+}

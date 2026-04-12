@@ -1,0 +1,32 @@
+{
+  "id": "2411.04983",
+  "title": "DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot\n  Planning",
+  "abstract": "The ability to predict future outcomes given control actions is fundamental\nfor physical reasoning. However, such predictive models, often called world\nmodels, have proven challenging to learn and are typically developed for\ntask-specific solutions with online policy learning. We argue that the true\npotential of world models lies in their ability to reason and plan across\ndiverse problems using only passive data. Concretely, we require world models\nto have the following three properties: 1) be trainable on offline,\npre-collected trajectories, 2) support test-time behavior optimization, and 3)\nfacilitate task-agnostic reasoning. To realize this, we present DINO World\nModel (DINO-WM), a new method to model visual dynamics without reconstructing\nthe visual world. DINO-WM leverages spatial patch features pre-trained with\nDINOv2, enabling it to learn from offline behavioral trajectories by predicting\nfuture patch features. This design allows DINO-WM to achieve observational\ngoals through action sequence optimization, facilitating task-agnostic behavior\nplanning by treating desired goal patch features as prediction targets. We\nevaluate DINO-WM across various domains, including maze navigation, tabletop\npushing, and particle manipulation. Our experiments demonstrate that DINO-WM\ncan generate zero-shot behavioral solutions at test time without relying on\nexpert demonstrations, reward modeling, or pre-learned inverse models. Notably,\nDINO-WM exhibits strong generalization capabilities compared to prior\nstate-of-the-art work, adapting to diverse task families such as arbitrarily\nconfigured mazes, push manipulation with varied object shapes, and\nmulti-particle scenarios.",
+  "hf_url": "https://huggingface.co/papers/2411.04983",
+  "arxiv_url": "https://arxiv.org/abs/2411.04983",
+  "published_at": "2024-11-07T18:54:37.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/gaoyuezhou/dino_wm",
+  "org": null,
+  "tags": [
+    "world models",
+    "DINO World Model",
+    "DINO-WM",
+    "spatial patch features",
+    "DINOv2",
+    "offline behavioral trajectories",
+    "action sequence optimization",
+    "task-agnostic behavior planning",
+    "maze navigation",
+    "tabletop pushing",
+    "particle manipulation",
+    "zero-shot behavioral solutions",
+    "generalization capabilities"
+  ],
+  "authors": [
+    "Gaoyue Zhou",
+    "Hengkai Pan",
+    "Yann LeCun",
+    "Lerrel Pinto"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2509.22300",
+  "title": "HiGS: History-Guided Sampling for Plug-and-Play Enhancement of Diffusion\n  Models",
+  "abstract": "While diffusion models have made remarkable progress in image generation,\ntheir outputs can still appear unrealistic and lack fine details, especially\nwhen using fewer number of neural function evaluations (NFEs) or lower guidance\nscales. To address this issue, we propose a novel momentum-based sampling\ntechnique, termed history-guided sampling (HiGS), which enhances quality and\nefficiency of diffusion sampling by integrating recent model predictions into\neach inference step. Specifically, HiGS leverages the difference between the\ncurrent prediction and a weighted average of past predictions to steer the\nsampling process toward more realistic outputs with better details and\nstructure. Our approach introduces practically no additional computation and\nintegrates seamlessly into existing diffusion frameworks, requiring neither\nextra training nor fine-tuning. Extensive experiments show that HiGS\nconsistently improves image quality across diverse models and architectures and\nunder varying sampling budgets and guidance scales. Moreover, using a\npretrained SiT model, HiGS achieves a new state-of-the-art FID of 1.61 for\nunguided ImageNet generation at 256times256 with only 30 sampling steps\n(instead of the standard 250). We thus present HiGS as a plug-and-play\nenhancement to standard diffusion sampling that enables faster generation with\nhigher fidelity.",
+  "hf_url": "https://huggingface.co/papers/2509.22300",
+  "arxiv_url": "https://arxiv.org/abs/2509.22300",
+  "published_at": "2025-09-26T13:01:10.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "image generation",
+    "neural function evaluations",
+    "NFEs",
+    "guidance scales",
+    "history-guided sampling",
+    "HiGS",
+    "model predictions",
+    "inference step",
+    "sampling process",
+    "image quality",
+    "sampling budgets",
+    "SiT model",
+    "FID",
+    "ImageNet generation"
+  ],
+  "authors": [
+    "Seyedmorteza Sadat",
+    "Farnood Salehi",
+    "Romann M. Weber"
+  ]
+}

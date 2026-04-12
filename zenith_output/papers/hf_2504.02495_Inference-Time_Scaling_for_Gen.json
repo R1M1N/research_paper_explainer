@@ -1,0 +1,30 @@
+{
+  "id": "2504.02495",
+  "title": "Inference-Time Scaling for Generalist Reward Modeling",
+  "abstract": "Reinforcement learning (RL) has been widely adopted in post-training for\nlarge language models (LLMs) at scale. Recently, the incentivization of\nreasoning capabilities in LLMs from RL indicates that proper learning\nmethods could enable effective inference-time scalability. A key challenge of\nRL is to obtain accurate reward signals for LLMs in various domains beyond\nverifiable questions or artificial rules. In this work, we investigate how to\nimprove reward modeling (RM) with more inference compute for general queries,\ni.e. the inference-time scalability of generalist RM, and further,\nhow to improve the effectiveness of performance-compute scaling with proper\nlearning methods. For the RM approach, we adopt pointwise generative reward\nmodeling (GRM) to enable flexibility for different input types and potential\nfor inference-time scaling. For the learning method, we propose Self-Principled\nCritique Tuning (SPCT) to foster scalable reward generation behaviors in GRMs\nthrough online RL, to generate principles adaptively and critiques accurately,\nresulting in DeepSeek-GRM models. Furthermore, for effective\ninference-time scaling, we use parallel sampling to expand compute usage, and\nintroduce a meta RM to guide voting process for better scaling performance.\nEmpirically, we show that SPCT significantly improves the quality and\nscalability of GRMs, outperforming existing methods and models in various RM\nbenchmarks without severe biases, and could achieve better performance compared\nto training-time scaling. DeepSeek-GRM still meets challenges in some tasks,\nwhich we believe can be addressed by future efforts in generalist reward\nsystems. The models will be released and open-sourced.",
+  "hf_url": "https://huggingface.co/papers/2504.02495",
+  "arxiv_url": "https://arxiv.org/abs/2504.02495",
+  "published_at": "2025-04-03T11:19:49.000Z",
+  "upvotes": 58,
+  "github_url": null,
+  "org": "deepseek-ai",
+  "tags": [
+    "reinforcement learning",
+    "reward modeling",
+    "pointwise generative reward modeling",
+    "Self-Principled Critique Tuning",
+    "online RL",
+    "parallel sampling",
+    "meta RM"
+  ],
+  "authors": [
+    "Zijun Liu",
+    "Peiyi Wang",
+    "Runxin Xu",
+    "Shirong Ma",
+    "Chong Ruan",
+    "Peng Li",
+    "Yang Liu",
+    "Yu Wu"
+  ]
+}

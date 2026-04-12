@@ -1,0 +1,28 @@
+{
+  "id": "2510.13602",
+  "title": "NOSA: Native and Offloadable Sparse Attention",
+  "abstract": "Trainable sparse attention has emerged as a promising solution to address the\ndecoding efficiency bottleneck of LLMs in long-context processing,\nsignificantly saving memory accesses while minimally impacting task\nperformance. However, existing sparse attention methods leave a crucial\nlimitation unresolved: the size of the key-value (KV) cache remains unreduced,\nwhich constrains on-GPU batch sizes and throttles decoding throughput,\nespecially in large-scale batched inference. In this paper, we show that\ntrainable sparse attention naturally exhibits strong locality in token\nselection across adjacent decoding steps, thereby enabling KV cache offloading\nwithout altering the underlying attention computation. However, the inherent\nlocality remains insufficient to achieve efficient offloading, as the transfer\nof selected KV pairs between the CPU and GPU continues to dominate the overall\ndecoding cost. Building on this insight, we present NOSA, a trainable sparse\nattention framework designed to natively support KV cache offloading. NOSA\nintroduces explicit locality constraints by decomposing token selection into\nquery-aware and query-agnostic components, thereby reducing KV transfers while\npreserving the same attention computation as used during training. We pretrain\na 1B-parameter model with NOSA and conduct extensive benchmarks, showing that\nit preserves near-lossless performance while achieving up to a 2.3x improvement\nin decoding throughput compared with the vanilla trainable sparse attention\nbaseline (InfLLM-V2).",
+  "hf_url": "https://huggingface.co/papers/2510.13602",
+  "arxiv_url": "https://arxiv.org/abs/2510.13602",
+  "published_at": "2025-10-15T14:33:16.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "sparse attention",
+    "key-value cache",
+    "token selection",
+    "query-aware",
+    "query-agnostic",
+    "NOSA",
+    "decoding throughput",
+    "pretrain",
+    "InfLLM-V2"
+  ],
+  "authors": [
+    "Yuxiang Huang",
+    "Chaojun Xiao",
+    "Xu Han",
+    "Zhiyuan Liu"
+  ]
+}

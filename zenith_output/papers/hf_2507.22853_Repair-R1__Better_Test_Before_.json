@@ -1,0 +1,27 @@
+{
+  "id": "2507.22853",
+  "title": "Repair-R1: Better Test Before Repair",
+  "abstract": "APR (Automated Program Repair) aims to automatically locate program defects,\ngenerate patches and validate the repairs. Existing techniques for APR are\noften combined with LLMs (Large Language Models), which leverages the\ncode-related knowledge of LLMs to improve repair effectiveness. Current\nLLM-based APR methods typically utilize test cases only during the inference\nstage, adopting an iterative approach that performs repair first and validates\nit through test execution afterward. This conventional paradigm neglects two\nimportant aspects: the potential contribution of test cases in the training\nphase, and the possibility of leveraging testing prior to repair. To address\nthis, we propose Repair-R1, which introduces test cases into the model's\ntraining phase and shifts test generation to precede repair. The model is\nrequired to first generate discriminative test cases that can distinguish\ndefective behaviors, and then perform repair based on these tests. This enables\nthe model to better locate defects and understand the underlying causes of\ndefects, thereby improving repair effectiveness. We implement Repair-R1 with\nthree different backbone models, using RL (reinforcement learning) to\nco-optimize test generation and bug repair. Experimental results on four widely\nadopted benchmarks demonstrate the superiority of Repair-R1. Specially,\ncompared to vanilla models, Repair-R1 improves repair success rate by 2.68\\% to\n48.29\\%, test generation success rate by 16.38\\% to 53.28\\%, and test coverage\nby 0.78\\% to 53.96\\%. We publish the code and weights at\nhttps://github.com/Tomsawyerhu/APR-RL and\nhttps://huggingface.co/tomhu/Qwen3-4B-RL-5000-step.",
+  "hf_url": "https://huggingface.co/papers/2507.22853",
+  "arxiv_url": "https://arxiv.org/abs/2507.22853",
+  "published_at": "2025-07-30T17:24:05.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/Tomsawyerhu/APR-RL",
+  "org": null,
+  "tags": [
+    "Automated Program Repair",
+    "Large Language Models",
+    "reinforcement learning",
+    "test cases",
+    "discriminative test cases",
+    "bug repair",
+    "repair success rate",
+    "test generation success rate",
+    "test coverage"
+  ],
+  "authors": [
+    "Haichuan Hu",
+    "Xiaochen Xie",
+    "Quanjun Zhang"
+  ]
+}

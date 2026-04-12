@@ -1,0 +1,27 @@
+{
+  "id": "2506.05240",
+  "title": "Aligning Latent Spaces with Flow Priors",
+  "abstract": "This paper presents a novel framework for aligning learnable latent spaces to\narbitrary target distributions by leveraging flow-based generative models as\npriors. Our method first pretrains a flow model on the target features to\ncapture the underlying distribution. This fixed flow model subsequently\nregularizes the latent space via an alignment loss, which reformulates the flow\nmatching objective to treat the latents as optimization targets. We formally\nprove that minimizing this alignment loss establishes a computationally\ntractable surrogate objective for maximizing a variational lower bound on the\nlog-likelihood of latents under the target distribution. Notably, the proposed\nmethod eliminates computationally expensive likelihood evaluations and avoids\nODE solving during optimization. As a proof of concept, we demonstrate in a\ncontrolled setting that the alignment loss landscape closely approximates the\nnegative log-likelihood of the target distribution. We further validate the\neffectiveness of our approach through large-scale image generation experiments\non ImageNet with diverse target distributions, accompanied by detailed\ndiscussions and ablation studies. With both theoretical and empirical\nvalidation, our framework paves a new way for latent space alignment.",
+  "hf_url": "https://huggingface.co/papers/2506.05240",
+  "arxiv_url": "https://arxiv.org/abs/2506.05240",
+  "published_at": "2025-06-05T16:59:53.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/liyz15/Aligning-Latent-Spaces-with-Flow-Priors",
+  "org": null,
+  "tags": [
+    "flow-based generative models",
+    "latent spaces",
+    "alignment loss",
+    "flow matching objective",
+    "variational lower bound",
+    "log-likelihood",
+    "ImageNet"
+  ],
+  "authors": [
+    "Yizhuo Li",
+    "Yuying Ge",
+    "Yixiao Ge",
+    "Ying Shan",
+    "Ping Luo"
+  ]
+}

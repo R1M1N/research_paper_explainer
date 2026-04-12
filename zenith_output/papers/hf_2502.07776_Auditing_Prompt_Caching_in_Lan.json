@@ -1,0 +1,26 @@
+{
+  "id": "2502.07776",
+  "title": "Auditing Prompt Caching in Language Model APIs",
+  "abstract": "Prompt caching in large language models (LLMs) results in data-dependent\ntiming variations: cached prompts are processed faster than non-cached prompts.\nThese timing differences introduce the risk of side-channel timing attacks. For\nexample, if the cache is shared across users, an attacker could identify cached\nprompts from fast API response times to learn information about other users'\nprompts. Because prompt caching may cause privacy leakage, transparency around\nthe caching policies of API providers is important. To this end, we develop and\nconduct statistical audits to detect prompt caching in real-world LLM API\nproviders. We detect global cache sharing across users in seven API providers,\nincluding OpenAI, resulting in potential privacy leakage about users' prompts.\nTiming variations due to prompt caching can also result in leakage of\ninformation about model architecture. Namely, we find evidence that OpenAI's\nembedding model is a decoder-only Transformer, which was previously not\npublicly known.",
+  "hf_url": "https://huggingface.co/papers/2502.07776",
+  "arxiv_url": "https://arxiv.org/abs/2502.07776",
+  "published_at": "2025-02-11T18:58:04.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/chenchenygu/auditing-prompt-caching",
+  "org": null,
+  "tags": [
+    "prompt caching",
+    "LLM API providers",
+    "statistical audits",
+    "side-channel timing attacks",
+    "Transformer",
+    "decoder-only model"
+  ],
+  "authors": [
+    "Chenchen Gu",
+    "Xiang Lisa Li",
+    "Rohith Kuditipudi",
+    "Percy Liang",
+    "Tatsunori Hashimoto"
+  ]
+}

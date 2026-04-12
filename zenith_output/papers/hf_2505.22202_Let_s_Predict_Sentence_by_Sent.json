@@ -1,0 +1,31 @@
+{
+  "id": "2505.22202",
+  "title": "Let's Predict Sentence by Sentence",
+  "abstract": "Autoregressive language models (LMs) generate one token at a time, yet human\nreasoning operates over higher-level abstractions - sentences, propositions,\nand concepts. This contrast raises a central question- Can LMs likewise learn\nto reason over structured semantic units rather than raw token sequences? In\nthis work, we investigate whether pretrained LMs can be lifted into such\nabstract reasoning spaces by building on their learned representations. We\npresent a framework that adapts a pretrained token-level LM to operate in\nsentence space by autoregressively predicting continuous embeddings of next\nsentences. We explore two embedding paradigms inspired by classical\nrepresentation learning: 1) semantic embeddings, learned via autoencoding to\npreserve surface meaning; and 2) contextual embeddings, trained via\nnext-sentence prediction to encode anticipatory structure. We evaluate both\nunder two inference regimes: Discretized, which decodes each predicted\nembedding into text before re-encoding; and Continuous, which reasons entirely\nin embedding space for improved efficiency. Across four domains - mathematics,\nlogic, commonsense, and planning - contextual embeddings under continuous\ninference show competitive performance with Chain-of-Thought (CoT) while\nreducing inference-time FLOPs on average by half. We also present early signs\nof scalability and modular adaptation. Finally, to visualize latent\ntrajectories, we introduce SentenceLens, a diagnostic tool that decodes\nintermediate model states into interpretable sentences. Together, our results\nindicate that pretrained LMs can effectively transition to abstract, structured\nreasoning within latent embedding spaces.",
+  "hf_url": "https://huggingface.co/papers/2505.22202",
+  "arxiv_url": "https://arxiv.org/abs/2505.22202",
+  "published_at": "2025-05-28T10:28:35.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/hbin0701/pred-sent",
+  "org": null,
+  "tags": [
+    "autoregressive language models",
+    "semantic embeddings",
+    "contextual embeddings",
+    "next-sentence prediction",
+    "Chain-of-Thought",
+    "SentenceLens"
+  ],
+  "authors": [
+    "Hyeonbin Hwang",
+    "Byeongguk Jeon",
+    "Seungone Kim",
+    "Jiyeon Kim",
+    "Hoyeon Chang",
+    "Sohee Yang",
+    "Seungpil Won",
+    "Dohaeng Lee",
+    "Youbin Ahn",
+    "Minjoon Seo"
+  ]
+}

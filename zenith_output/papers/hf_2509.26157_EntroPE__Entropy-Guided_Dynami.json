@@ -1,0 +1,30 @@
+{
+  "id": "2509.26157",
+  "title": "EntroPE: Entropy-Guided Dynamic Patch Encoder for Time Series\n  Forecasting",
+  "abstract": "Transformer-based models have significantly advanced time series forecasting,\nwith patch-based input strategies offering efficiency and improved long-horizon\nmodeling. Yet, existing approaches rely on temporally-agnostic patch\nconstruction, where arbitrary starting positions and fixed lengths fracture\ntemporal coherence by splitting natural transitions across boundaries. This\nnaive segmentation often disrupts short-term dependencies and weakens\nrepresentation learning. In response, we propose EntroPE (Entropy-Guided\nDynamic Patch Encoder), a novel, temporally informed framework that dynamically\ndetects transition points via conditional entropy and dynamically places patch\nboundaries. This preserves temporal structure while retaining the computational\nbenefits of patching. EntroPE consists of two key modules, namely an\nEntropy-based Dynamic Patcher (EDP) that applies information-theoretic criteria\nto locate natural temporal shifts and determine patch boundaries, and an\nAdaptive Patch Encoder (APE) that employs pooling and cross-attention to\ncapture intra-patch dependencies and produce fixed-size latent representations.\nThese embeddings are then processed by a global transformer to model\ninter-patch dynamics. Experiments across long-term forecasting benchmarks\ndemonstrate that EntroPE improves both accuracy and efficiency, establishing\nentropy-guided dynamic patching as a promising new paradigm for time series\nmodeling. Code is available at: https://github.com/Sachithx/EntroPE.",
+  "hf_url": "https://huggingface.co/papers/2509.26157",
+  "arxiv_url": "https://arxiv.org/abs/2509.26157",
+  "published_at": "2025-09-30T12:09:56.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/Sachithx/EntroPE",
+  "org": "nanyang-technological-university-singapore",
+  "tags": [
+    "Transformer-based models",
+    "patch-based input strategies",
+    "temporal coherence",
+    "conditional entropy",
+    "Entropy-based Dynamic Patcher",
+    "Adaptive Patch Encoder",
+    "pooling",
+    "cross-attention",
+    "global transformer",
+    "long-term forecasting benchmarks"
+  ],
+  "authors": [
+    "Sachith Abeywickrama",
+    "Emadeldeen Eldele",
+    "Min Wu",
+    "Xiaoli Li",
+    "Chau Yuen"
+  ]
+}

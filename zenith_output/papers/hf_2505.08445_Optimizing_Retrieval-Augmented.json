@@ -1,0 +1,33 @@
+{
+  "id": "2505.08445",
+  "title": "Optimizing Retrieval-Augmented Generation: Analysis of Hyperparameter\n  Impact on Performance and Efficiency",
+  "abstract": "Large language models achieve high task performance yet often hallucinate or\nrely on outdated knowledge. Retrieval-augmented generation (RAG) addresses\nthese gaps by coupling generation with external search. We analyse how\nhyperparameters influence speed and quality in RAG systems, covering Chroma and\nFaiss vector stores, chunking policies, cross-encoder re-ranking, and\ntemperature, and we evaluate six metrics: faithfulness, answer correctness,\nanswer relevancy, context precision, context recall, and answer similarity.\nChroma processes queries 13% faster, whereas Faiss yields higher retrieval\nprecision, revealing a clear speed-accuracy trade-off. Naive fixed-length\nchunking with small windows and minimal overlap outperforms semantic\nsegmentation while remaining the quickest option. Re-ranking provides modest\ngains in retrieval quality yet increases runtime by roughly a factor of 5, so\nits usefulness depends on latency constraints. These results help practitioners\nbalance computational cost and accuracy when tuning RAG systems for\ntransparent, up-to-date responses. Finally, we re-evaluate the top\nconfigurations with a corrective RAG workflow and show that their advantages\npersist when the model can iteratively request additional evidence. We obtain a\nnear-perfect context precision (99%), which demonstrates that RAG systems can\nachieve extremely high retrieval accuracy with the right combination of\nhyperparameters, with significant implications for applications where retrieval\nquality directly impacts downstream task performance, such as clinical decision\nsupport in healthcare.",
+  "hf_url": "https://huggingface.co/papers/2505.08445",
+  "arxiv_url": "https://arxiv.org/abs/2505.08445",
+  "published_at": "2025-05-13T11:13:27.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Retrieval-augmented generation (RAG)",
+    "Chroma",
+    "Faiss",
+    "chunking policies",
+    "cross-encoder re-ranking",
+    "temperature",
+    "faithfulness",
+    "answer correctness",
+    "answer relevancy",
+    "context precision",
+    "context recall",
+    "answer similarity",
+    "semantic segmentation",
+    "corrective RAG workflow"
+  ],
+  "authors": [
+    "Adel Ammar",
+    "Anis Koubaa",
+    "Omer Nacar",
+    "Wadii Boulila"
+  ]
+}

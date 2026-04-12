@@ -1,0 +1,36 @@
+{
+  "id": "2505.23621",
+  "title": "Table-R1: Inference-Time Scaling for Table Reasoning",
+  "abstract": "In this work, we present the first study to explore inference-time scaling on\ntable reasoning tasks. We develop and evaluate two post-training strategies to\nenable inference-time scaling: distillation from frontier model reasoning\ntraces and reinforcement learning with verifiable rewards (RLVR). For\ndistillation, we introduce a large-scale dataset of reasoning traces generated\nby DeepSeek-R1, which we use to fine-tune LLMs into the Table-R1-SFT model. For\nRLVR, we propose task-specific verifiable reward functions and apply the GRPO\nalgorithm to obtain the Table-R1-Zero model. We evaluate our Table-R1-series\nmodels across diverse table reasoning tasks, including short-form QA, fact\nverification, and free-form QA. Notably, the Table-R1-Zero model matches or\nexceeds the performance of GPT-4.1 and DeepSeek-R1, while using only a\n7B-parameter LLM. It also demonstrates strong generalization to out-of-domain\ndatasets. Extensive ablation and qualitative analyses reveal the benefits of\ninstruction tuning, model architecture choices, and cross-task generalization,\nas well as emergence of essential table reasoning skills during RL training.",
+  "hf_url": "https://huggingface.co/papers/2505.23621",
+  "arxiv_url": "https://arxiv.org/abs/2505.23621",
+  "published_at": "2025-05-29T16:28:50.000Z",
+  "upvotes": 93,
+  "github_url": "https://github.com/Table-R1/Table-R1",
+  "org": null,
+  "tags": [
+    "distillation",
+    "reinforcement learning",
+    "verifiable rewards",
+    "RLVR",
+    "reasoning traces",
+    "DeepSeek-R1",
+    "LLMs",
+    "Table-R1-SFT",
+    "GRPO",
+    "Table-R1-Zero",
+    "short-form QA",
+    "fact verification",
+    "free-form QA",
+    "instruction tuning",
+    "model architecture choices",
+    "cross-task generalization",
+    "table reasoning skills"
+  ],
+  "authors": [
+    "Zheyuan Yang",
+    "Lyuhao Chen",
+    "Arman Cohan",
+    "Yilun Zhao"
+  ]
+}

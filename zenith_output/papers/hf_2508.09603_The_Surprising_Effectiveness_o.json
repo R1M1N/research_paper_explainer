@@ -1,0 +1,33 @@
+{
+  "id": "2508.09603",
+  "title": "The Surprising Effectiveness of Membership Inference with Simple N-Gram\n  Coverage",
+  "abstract": "Membership inference attacks serves as useful tool for fair use of language\nmodels, such as detecting potential copyright infringement and auditing data\nleakage. However, many current state-of-the-art attacks require access to\nmodels' hidden states or probability distribution, which prevents investigation\ninto more widely-used, API-access only models like GPT-4. In this work, we\nintroduce N-Gram Coverage Attack, a membership inference attack that relies\nsolely on text outputs from the target model, enabling attacks on completely\nblack-box models. We leverage the observation that models are more likely to\nmemorize and subsequently generate text patterns that were commonly observed in\ntheir training data. Specifically, to make a prediction on a candidate member,\nN-Gram Coverage Attack first obtains multiple model generations conditioned on\na prefix of the candidate. It then uses n-gram overlap metrics to compute and\naggregate the similarities of these outputs with the ground truth suffix; high\nsimilarities indicate likely membership. We first demonstrate on a diverse set\nof existing benchmarks that N-Gram Coverage Attack outperforms other black-box\nmethods while also impressively achieving comparable or even better performance\nto state-of-the-art white-box attacks - despite having access to only text\noutputs. Interestingly, we find that the success rate of our method scales with\nthe attack compute budget - as we increase the number of sequences generated\nfrom the target model conditioned on the prefix, attack performance tends to\nimprove. Having verified the accuracy of our method, we use it to investigate\npreviously unstudied closed OpenAI models on multiple domains. We find that\nmore recent models, such as GPT-4o, exhibit increased robustness to membership\ninference, suggesting an evolving trend toward improved privacy protections.",
+  "hf_url": "https://huggingface.co/papers/2508.09603",
+  "arxiv_url": "https://arxiv.org/abs/2508.09603",
+  "published_at": "2025-08-13T08:35:16.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/shallinan1/NGramCoverageAttack",
+  "org": null,
+  "tags": [
+    "membership inference attacks",
+    "N-Gram Coverage Attack",
+    "black-box models",
+    "n-gram overlap metrics",
+    "text outputs",
+    "language models",
+    "GPT-4",
+    "privacy protections"
+  ],
+  "authors": [
+    "Skyler Hallinan",
+    "Jaehun Jung",
+    "Melanie Sclar",
+    "Ximing Lu",
+    "Abhilasha Ravichander",
+    "Sahana Ramnath",
+    "Yejin Choi",
+    "Sai Praneeth Karimireddy",
+    "Niloofar Mireshghallah",
+    "Xiang Ren"
+  ]
+}

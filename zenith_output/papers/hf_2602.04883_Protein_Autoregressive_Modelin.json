@@ -1,0 +1,33 @@
+{
+  "id": "2602.04883",
+  "title": "Protein Autoregressive Modeling via Multiscale Structure Generation",
+  "abstract": "We present protein autoregressive modeling (PAR), the first multi-scale autoregressive framework for protein backbone generation via coarse-to-fine next-scale prediction. Using the hierarchical nature of proteins, PAR generates structures that mimic sculpting a statue, forming a coarse topology and refining structural details over scales. To achieve this, PAR consists of three key components: (i) multi-scale downsampling operations that represent protein structures across multiple scales during training; (ii) an autoregressive transformer that encodes multi-scale information and produces conditional embeddings to guide structure generation; (iii) a flow-based backbone decoder that generates backbone atoms conditioned on these embeddings. Moreover, autoregressive models suffer from exposure bias, caused by the training and the generation procedure mismatch, and substantially degrades structure generation quality. We effectively alleviate this issue by adopting noisy context learning and scheduled sampling, enabling robust backbone generation. Notably, PAR exhibits strong zero-shot generalization, supporting flexible human-prompted conditional generation and motif scaffolding without requiring fine-tuning. On the unconditional generation benchmark, PAR effectively learns protein distributions and produces backbones of high design quality, and exhibits favorable scaling behavior. Together, these properties establish PAR as a promising framework for protein structure generation.",
+  "hf_url": "https://huggingface.co/papers/2602.04883",
+  "arxiv_url": "https://arxiv.org/abs/2602.04883",
+  "published_at": "2026-02-04T18:59:49.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": "ByteDance-Seed",
+  "tags": [
+    "autoregressive modeling",
+    "multi-scale autoregressive framework",
+    "protein backbone generation",
+    "hierarchical nature",
+    "autoregressive transformer",
+    "conditional embeddings",
+    "flow-based backbone decoder",
+    "exposure bias",
+    "noisy context learning",
+    "scheduled sampling",
+    "zero-shot generalization",
+    "motif scaffolding",
+    "unconditional generation benchmark"
+  ],
+  "authors": [
+    "Yanru Qu",
+    "Cheng-Yen Hsieh",
+    "Zaixiang Zheng",
+    "Ge Liu",
+    "Quanquan Gu"
+  ]
+}

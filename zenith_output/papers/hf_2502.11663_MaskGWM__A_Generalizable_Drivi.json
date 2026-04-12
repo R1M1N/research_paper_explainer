@@ -1,0 +1,31 @@
+{
+  "id": "2502.11663",
+  "title": "MaskGWM: A Generalizable Driving World Model with Video Mask\n  Reconstruction",
+  "abstract": "World models that forecast environmental changes from actions are vital for\nautonomous driving models with strong generalization. The prevailing driving\nworld model mainly build on video prediction model. Although these models can\nproduce high-fidelity video sequences with advanced diffusion-based generator,\nthey are constrained by their predictive duration and overall generalization\ncapabilities. In this paper, we explore to solve this problem by combining\ngeneration loss with MAE-style feature-level context learning. In particular,\nwe instantiate this target with three key design: (1) A more scalable Diffusion\nTransformer (DiT) structure trained with extra mask construction task. (2) we\ndevise diffusion-related mask tokens to deal with the fuzzy relations between\nmask reconstruction and generative diffusion process. (3) we extend mask\nconstruction task to spatial-temporal domain by utilizing row-wise mask for\nshifted self-attention rather than masked self-attention in MAE. Then, we adopt\na row-wise cross-view module to align with this mask design. Based on above\nimprovement, we propose MaskGWM: a Generalizable driving World Model embodied\nwith Video Mask reconstruction. Our model contains two variants: MaskGWM-long,\nfocusing on long-horizon prediction, and MaskGWM-mview, dedicated to multi-view\ngeneration. Comprehensive experiments on standard benchmarks validate the\neffectiveness of the proposed method, which contain normal validation of\nNuscene dataset, long-horizon rollout of OpenDV-2K dataset and zero-shot\nvalidation of Waymo dataset. Quantitative metrics on these datasets show our\nmethod notably improving state-of-the-art driving world model.",
+  "hf_url": "https://huggingface.co/papers/2502.11663",
+  "arxiv_url": "https://arxiv.org/abs/2502.11663",
+  "published_at": "2025-02-17T10:53:56.000Z",
+  "upvotes": 40,
+  "github_url": "https://github.com/sensetime-fvg/opendwm",
+  "org": null,
+  "tags": [
+    "diffusion-based generator",
+    "MAE-style feature-level context learning",
+    "Diffusion Transformer (DiT)",
+    "diffusion-related mask tokens",
+    "row-wise mask",
+    "shifted self-attention",
+    "row-wise cross-view module",
+    "MaskGWM",
+    "MaskGWM-long",
+    "MaskGWM-mview"
+  ],
+  "authors": [
+    "Jingcheng Ni",
+    "Yuxin Guo",
+    "Yichen Liu",
+    "Rui Chen",
+    "Lewei Lu",
+    "Zehuan Wu"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2508.07750",
+  "title": "Learning to Align, Aligning to Learn: A Unified Approach for\n  Self-Optimized Alignment",
+  "abstract": "Alignment methodologies have emerged as a critical pathway for enhancing\nlanguage model alignment capabilities. While SFT (supervised fine-tuning)\naccelerates convergence through direct token-level loss intervention, its\nefficacy is constrained by offline policy trajectory. In contrast,\nRL(reinforcement learning) facilitates exploratory policy optimization, but\nsuffers from low sample efficiency and stringent dependency on high-quality\nbase models. To address these dual challenges, we propose GRAO (Group Relative\nAlignment Optimization), a unified framework that synergizes the respective\nstrengths of SFT and RL through three key innovations: 1) A multi-sample\ngeneration strategy enabling comparative quality assessment via reward\nfeedback; 2) A novel Group Direct Alignment Loss formulation leveraging\nintra-group relative advantage weighting; 3) Reference-aware parameter updates\nguided by pairwise preference dynamics. Our theoretical analysis establishes\nGRAO's convergence guarantees and sample efficiency advantages over\nconventional approaches. Comprehensive evaluations across complex human\nalignment tasks demonstrate GRAO's superior performance, achieving\n57.70\\%,17.65\\% 7.95\\% and 5.18\\% relative improvements over SFT, DPO, PPO and\nGRPO baselines respectively. This work provides both a theoretically grounded\nalignment framework and empirical evidence for efficient capability evolution\nin language models.",
+  "hf_url": "https://huggingface.co/papers/2508.07750",
+  "arxiv_url": "https://arxiv.org/abs/2508.07750",
+  "published_at": "2025-08-11T08:28:47.000Z",
+  "upvotes": 21,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "GRAO",
+    "multi-sample generation",
+    "Group Direct Alignment Loss",
+    "reference-aware parameter updates",
+    "convergence guarantees",
+    "sample efficiency"
+  ],
+  "authors": [
+    "Haowen Wang",
+    "Yun Yue",
+    "Zhiling Ye",
+    "Shuowen Zhang",
+    "Lei Fan",
+    "Jiaxin Liang",
+    "Jiadi Jiang",
+    "Cheng Wei",
+    "Jingyuan Deng",
+    "Xudong Han",
+    "Ji Li",
+    "Chunxiao Guo",
+    "Peng Wei",
+    "Jian Wang",
+    "Jinjie Gu"
+  ]
+}

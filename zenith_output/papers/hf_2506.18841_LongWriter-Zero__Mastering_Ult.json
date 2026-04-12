@@ -1,0 +1,31 @@
+{
+  "id": "2506.18841",
+  "title": "LongWriter-Zero: Mastering Ultra-Long Text Generation via Reinforcement\n  Learning",
+  "abstract": "Ultra-long generation by large language models (LLMs) is a widely demanded\nscenario, yet it remains a significant challenge due to their maximum\ngeneration length limit and overall quality degradation as sequence length\nincreases. Previous approaches, exemplified by LongWriter, typically rely on\n''teaching'', which involves supervised fine-tuning (SFT) on synthetic\nlong-form outputs. However, this strategy heavily depends on synthetic SFT\ndata, which is difficult and costly to construct, often lacks coherence and\nconsistency, and tends to be overly artificial and structurally monotonous. In\nthis work, we propose an incentivization-based approach that, starting entirely\nfrom scratch and without relying on any annotated or synthetic data, leverages\nreinforcement learning (RL) to foster the emergence of ultra-long, high-quality\ntext generation capabilities in LLMs. We perform RL training starting from a\nbase model, similar to R1-Zero, guiding it to engage in reasoning that\nfacilitates planning and refinement during the writing process. To support\nthis, we employ specialized reward models that steer the LLM towards improved\nlength control, writing quality, and structural formatting. Experimental\nevaluations show that our LongWriter-Zero model, trained from Qwen2.5-32B,\nconsistently outperforms traditional SFT methods on long-form writing tasks,\nachieving state-of-the-art results across all metrics on WritingBench and\nArena-Write, and even surpassing 100B+ models such as DeepSeek R1 and\nQwen3-235B. We open-source our data and model checkpoints under\nhttps://huggingface.co/THU-KEG/LongWriter-Zero-32B",
+  "hf_url": "https://huggingface.co/papers/2506.18841",
+  "arxiv_url": "https://arxiv.org/abs/2506.18841",
+  "published_at": "2025-06-23T16:59:02.000Z",
+  "upvotes": 56,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "reward models",
+    "long-form text generation",
+    "ultra-long generation",
+    "large language models",
+    "synthetic fine-tuning",
+    "length control",
+    "writing quality",
+    "structural formatting",
+    "WritingBench",
+    "Arena-Write"
+  ],
+  "authors": [
+    "Yuhao Wu",
+    "Yushi Bai",
+    "Zhiqiang Hu",
+    "Roy Ka-Wei Lee",
+    "Juanzi Li"
+  ]
+}

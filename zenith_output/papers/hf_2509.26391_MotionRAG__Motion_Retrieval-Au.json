@@ -1,0 +1,28 @@
+{
+  "id": "2509.26391",
+  "title": "MotionRAG: Motion Retrieval-Augmented Image-to-Video Generation",
+  "abstract": "Image-to-video generation has made remarkable progress with the advancements\nin diffusion models, yet generating videos with realistic motion remains highly\nchallenging. This difficulty arises from the complexity of accurately modeling\nmotion, which involves capturing physical constraints, object interactions, and\ndomain-specific dynamics that are not easily generalized across diverse\nscenarios. To address this, we propose MotionRAG, a retrieval-augmented\nframework that enhances motion realism by adapting motion priors from relevant\nreference videos through Context-Aware Motion Adaptation (CAMA). The key\ntechnical innovations include: (i) a retrieval-based pipeline extracting\nhigh-level motion features using video encoder and specialized resamplers to\ndistill semantic motion representations; (ii) an in-context learning approach\nfor motion adaptation implemented through a causal transformer architecture;\n(iii) an attention-based motion injection adapter that seamlessly integrates\ntransferred motion features into pretrained video diffusion models. Extensive\nexperiments demonstrate that our method achieves significant improvements\nacross multiple domains and various base models, all with negligible\ncomputational overhead during inference. Furthermore, our modular design\nenables zero-shot generalization to new domains by simply updating the\nretrieval database without retraining any components. This research enhances\nthe core capability of video generation systems by enabling the effective\nretrieval and transfer of motion priors, facilitating the synthesis of\nrealistic motion dynamics.",
+  "hf_url": "https://huggingface.co/papers/2509.26391",
+  "arxiv_url": "https://arxiv.org/abs/2509.26391",
+  "published_at": "2025-09-30T15:26:04.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/MCG-NJU/MotionRAG",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "MotionRAG",
+    "Context-Aware Motion Adaptation (CAMA)",
+    "video encoder",
+    "specialized resamplers",
+    "causal transformer architecture",
+    "attention-based motion injection adapter",
+    "zero-shot generalization"
+  ],
+  "authors": [
+    "Chenhui Zhu",
+    "Yilu Wu",
+    "Shuai Wang",
+    "Gangshan Wu",
+    "Limin Wang"
+  ]
+}

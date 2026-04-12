@@ -1,0 +1,31 @@
+{
+  "id": "2505.16994",
+  "title": "R^2ec: Towards Large Recommender Models with Reasoning",
+  "abstract": "Large recommender models have extended LLMs as powerful recommenders via\nencoding or item generation, and recent breakthroughs in LLM reasoning\nsynchronously motivate the exploration of reasoning in recommendation. Current\nstudies usually position LLMs as external reasoning modules to yield auxiliary\nthought for augmenting conventional recommendation pipelines. However, such\ndecoupled designs are limited in significant resource cost and suboptimal joint\noptimization. To address these issues, we propose \\name, a unified large\nrecommender model with intrinsic reasoning capabilities. Initially, we\nreconceptualize the model architecture to facilitate interleaved reasoning and\nrecommendation in the autoregressive process. Subsequently, we propose RecPO, a\ncorresponding reinforcement learning framework that optimizes \\name\\ both the\nreasoning and recommendation capabilities simultaneously in a single policy\nupdate; RecPO introduces a fused reward scheme that solely leverages\nrecommendation labels to simulate the reasoning capability, eliminating\ndependency on specialized reasoning annotations. Experiments on three datasets\nwith various baselines verify the effectiveness of \\name, showing relative\nimprovements of 68.67\\% in Hit@5 and 45.21\\% in NDCG@20. Code available at\nhttps://github.com/YRYangang/RRec.",
+  "hf_url": "https://huggingface.co/papers/2505.16994",
+  "arxiv_url": "https://arxiv.org/abs/2505.16994",
+  "published_at": "2025-05-22T17:55:43.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/YRYangang/RRec",
+  "org": null,
+  "tags": [
+    "recommender models",
+    "LLMs",
+    "intrinsic reasoning",
+    "autoregressive process",
+    "reinforcement learning",
+    "RecPO",
+    "fused reward scheme",
+    "Hit@5",
+    "NDCG@20"
+  ],
+  "authors": [
+    "Runyang You",
+    "Yongqi Li",
+    "Xinyu Lin",
+    "Xin Zhang",
+    "Wenjie Wang",
+    "Wenjie Li",
+    "Liqiang Nie"
+  ]
+}

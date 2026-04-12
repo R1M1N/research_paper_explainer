@@ -1,0 +1,36 @@
+{
+  "id": "2502.06884",
+  "title": "Learning Conformal Abstention Policies for Adaptive Risk Management in\n  Large Language and Vision-Language Models",
+  "abstract": "Large Language and Vision-Language Models (LLMs/VLMs) are increasingly used\nin safety-critical applications, yet their opaque decision-making complicates\nrisk assessment and reliability. Uncertainty quantification (UQ) helps assess\nprediction confidence and enables abstention when uncertainty is high.\nConformal prediction (CP), a leading UQ method, provides statistical guarantees\nbut relies on static thresholds, which fail to adapt to task complexity and\nevolving data distributions, leading to suboptimal trade-offs in accuracy,\ncoverage, and informativeness. To address this, we propose learnable conformal\nabstention, integrating reinforcement learning (RL) with CP to optimize\nabstention thresholds dynamically. By treating CP thresholds as adaptive\nactions, our approach balances multiple objectives, minimizing prediction set\nsize while maintaining reliable coverage. Extensive evaluations across diverse\nLLM/VLM benchmarks show our method outperforms Least Ambiguous Classifiers\n(LAC) and Adaptive Prediction Sets (APS), improving accuracy by up to 3.2%,\nboosting AUROC for hallucination detection by 22.19%, enhancing\nuncertainty-guided selective generation (AUARC) by 21.17%, and reducing\ncalibration error by 70%-85%. These improvements hold across multiple models\nand datasets while consistently meeting the 90% coverage target, establishing\nour approach as a more effective and flexible solution for reliable\ndecision-making in safety-critical applications. The code is available at:\n{https://github.com/sinatayebati/vlm-uncertainty}.",
+  "hf_url": "https://huggingface.co/papers/2502.06884",
+  "arxiv_url": "https://arxiv.org/abs/2502.06884",
+  "published_at": "2025-02-08T21:30:41.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/sinatayebati/vlm-uncertainty",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "Vision-Language Models",
+    "uncertainty quantification",
+    "conformal prediction",
+    "reinforcement learning",
+    "adaptive actions",
+    "prediction set size",
+    "accuracy",
+    "coverage",
+    "informativeness",
+    "Least Ambiguous Classifiers",
+    "Adaptive Prediction Sets",
+    "AUROC",
+    "AUARC",
+    "calibration error"
+  ],
+  "authors": [
+    "Sina Tayebati",
+    "Divake Kumar",
+    "Nastaran Darabi",
+    "Dinithi Jayasuriya",
+    "Ranganath Krishnan",
+    "Amit Ranjan Trivedi"
+  ]
+}

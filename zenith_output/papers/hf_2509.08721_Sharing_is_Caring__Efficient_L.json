@@ -1,0 +1,41 @@
+{
+  "id": "2509.08721",
+  "title": "Sharing is Caring: Efficient LM Post-Training with Collective RL\n  Experience Sharing",
+  "abstract": "Post-training language models (LMs) with reinforcement learning (RL) can\nenhance their complex reasoning capabilities without supervised fine-tuning, as\ndemonstrated by DeepSeek-R1-Zero. However, effectively utilizing RL for LMs\nrequires significant parallelization to scale-up inference, which introduces\nnon-trivial technical challenges (e.g. latency, memory, and reliability)\nalongside ever-growing financial costs. We present Swarm sAmpling Policy\nOptimization (SAPO), a fully decentralized and asynchronous RL post-training\nalgorithm. SAPO is designed for decentralized networks of heterogenous compute\nnodes, where each node manages its own policy model(s) while \"sharing\" rollouts\nwith others in the network; no explicit assumptions about latency, model\nhomogeneity, or hardware are required and nodes can operate in silo if desired.\nAs a result, the algorithm avoids common bottlenecks in scaling RL\npost-training while also allowing (and even encouraging) new possibilities. By\nsampling rollouts \"shared\" across the network, it enables \"Aha moments\" to\npropagate, thereby bootstrapping the learning process. In this paper we show\nSAPO achieved cumulative reward gains of up to 94% in controlled experiments.\nWe also share insights from tests on a network with thousands of nodes\ncontributed by Gensyn community members running the algorithm on diverse\nhardware and models during an open-source demo.",
+  "hf_url": "https://huggingface.co/papers/2509.08721",
+  "arxiv_url": "https://arxiv.org/abs/2509.08721",
+  "published_at": "2025-09-10T16:14:20.000Z",
+  "upvotes": 662,
+  "github_url": "https://github.com/gensyn-ai/rl-swarm",
+  "org": "Gensyn",
+  "tags": [
+    "reinforcement learning",
+    "post-training",
+    "language models",
+    "DeepSeek-R1-Zero",
+    "Swarm sAmpling Policy Optimization",
+    "SAPO",
+    "decentralized networks",
+    "heterogenous compute nodes",
+    "policy models",
+    "rollouts",
+    "cumulative reward gains"
+  ],
+  "authors": [
+    "Jeffrey Amico",
+    "Gabriel Passamani Andrade",
+    "John Donaghy",
+    "Ben Fielding",
+    "Tristin Forbus",
+    "Harry Grieve",
+    "Semih Kara",
+    "Jari Kolehmainen",
+    "Yihua Lou",
+    "Christopher Nies",
+    "Edward Phillip Flores Nu\u00f1o",
+    "Diogo Ortega",
+    "Shikhar Rastogi",
+    "Austin Virts",
+    "Matthew J. Wright"
+  ]
+}

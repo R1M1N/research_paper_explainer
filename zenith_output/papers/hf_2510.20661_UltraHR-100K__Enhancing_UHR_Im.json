@@ -1,0 +1,29 @@
+{
+  "id": "2510.20661",
+  "title": "UltraHR-100K: Enhancing UHR Image Synthesis with A Large-Scale\n  High-Quality Dataset",
+  "abstract": "Ultra-high-resolution (UHR) text-to-image (T2I) generation has seen notable\nprogress. However, two key challenges remain : 1) the absence of a large-scale\nhigh-quality UHR T2I dataset, and (2) the neglect of tailored training\nstrategies for fine-grained detail synthesis in UHR scenarios. To tackle the\nfirst challenge, we introduce UltraHR-100K, a high-quality dataset of\n100K UHR images with rich captions, offering diverse content and strong visual\nfidelity. Each image exceeds 3K resolution and is rigorously curated based on\ndetail richness, content complexity, and aesthetic quality. To tackle the\nsecond challenge, we propose a frequency-aware post-training method that\nenhances fine-detail generation in T2I diffusion models. Specifically, we\ndesign (i) Detail-Oriented Timestep Sampling (DOTS) to focus learning\non detail-critical denoising steps, and (ii) Soft-Weighting Frequency\nRegularization (SWFR), which leverages Discrete Fourier Transform (DFT) to\nsoftly constrain frequency components, encouraging high-frequency detail\npreservation. Extensive experiments on our proposed UltraHR-eval4K benchmarks\ndemonstrate that our approach significantly improves the fine-grained detail\nquality and overall fidelity of UHR image generation. The code is available at\nhttps://github.com/NJU-PCALab/UltraHR-100k{here}.",
+  "hf_url": "https://huggingface.co/papers/2510.20661",
+  "arxiv_url": "https://arxiv.org/abs/2510.20661",
+  "published_at": "2025-10-23T15:34:53.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/NJU-PCALab/UltraHR-100k",
+  "org": "nanjinguniv",
+  "tags": [
+    "UltraHR-100K",
+    "frequency-aware post-training",
+    "Detail-Oriented Timestep Sampling (DOTS)",
+    "Soft-Weighting Frequency Regularization (SWFR)",
+    "Discrete Fourier Transform (DFT)",
+    "UltraHR-eval4K"
+  ],
+  "authors": [
+    "Chen Zhao",
+    "En Ci",
+    "Yunzhe Xu",
+    "Tiehan Fan",
+    "Shanyan Guan",
+    "Yanhao Ge",
+    "Jian Yang",
+    "Ying Tai"
+  ]
+}

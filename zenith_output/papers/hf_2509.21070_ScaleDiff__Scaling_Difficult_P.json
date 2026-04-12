@@ -1,0 +1,40 @@
+{
+  "id": "2509.21070",
+  "title": "ScaleDiff: Scaling Difficult Problems for Advanced Mathematical\n  Reasoning",
+  "abstract": "Large Reasoning Models (LRMs) have shown impressive capabilities in complex\nproblem-solving, often benefiting from training on difficult mathematical\nproblems that stimulate intricate reasoning. Recent efforts have explored\nautomated synthesis of mathematical problems by prompting proprietary models or\nlarge-scale open-source models from seed data or inherent mathematical\nconcepts. However, scaling up these methods remains challenging due to their\nhigh computational/API cost, complexity of prompting, and limited difficulty\nlevel of the generated problems. To overcome these limitations, we propose\nScaleDiff, a simple yet effective pipeline designed to scale the creation of\ndifficult problems. We efficiently identify difficult problems from existing\ndatasets with only a single forward pass using an adaptive thinking model,\nwhich can perceive problem difficulty and automatically switch between\n\"Thinking\" and \"NoThinking\" modes. We then train a specialized difficult\nproblem generator (DiffGen-8B) on this filtered difficult data, which can\nproduce new difficult problems in large scale, eliminating the need for\ncomplex, per-instance prompting and its associated high API costs. Fine-tuning\nQwen2.5-Math-7B-Instruct on the ScaleDiff-Math dataset yields a substantial\nperformance increase of 11.3% compared to the original dataset and achieves a\n65.9% average accuracy on AIME'24, AIME'25, HMMT-Feb'25, BRUMO'25, and MATH500,\noutperforming recent strong LRMs like OpenThinker3. Notably, this performance\nis achieved using the cost-efficient Qwen3-8B model as a teacher, demonstrating\nthat our pipeline can effectively transfer advanced reasoning capabilities\nwithout relying on larger, more expensive teacher models. Furthermore, we\nobserve a clear scaling phenomenon in model performance on difficult benchmarks\nas the quantity of difficult problems increases. Code:\nhttps://github.com/QizhiPei/ScaleDiff.",
+  "hf_url": "https://huggingface.co/papers/2509.21070",
+  "arxiv_url": "https://arxiv.org/abs/2509.21070",
+  "published_at": "2025-09-25T12:22:44.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/QizhiPei/ScaleDiff",
+  "org": null,
+  "tags": [
+    "Large Reasoning Models",
+    "LRMs",
+    "automated synthesis",
+    "mathematical problems",
+    "adaptive thinking model",
+    "Thinking mode",
+    "NoThinking mode",
+    "DiffGen-8B",
+    "Qwen2.5-Math-7B-Instruct",
+    "ScaleDiff-Math dataset",
+    "AIME",
+    "HMMT-Feb",
+    "BRUMO",
+    "MATH500",
+    "OpenThinker3",
+    "Qwen3-8B"
+  ],
+  "authors": [
+    "Qizhi Pei",
+    "Zhuoshi Pan",
+    "Honglin Lin",
+    "Xin Gao",
+    "Yu Li",
+    "Zinan Tang",
+    "Conghui He",
+    "Rui Yan",
+    "Lijun Wu"
+  ]
+}

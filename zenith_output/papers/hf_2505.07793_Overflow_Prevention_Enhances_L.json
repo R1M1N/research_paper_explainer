@@ -1,0 +1,31 @@
+{
+  "id": "2505.07793",
+  "title": "Overflow Prevention Enhances Long-Context Recurrent LLMs",
+  "abstract": "A recent trend in LLMs is developing recurrent sub-quadratic models that\nimprove long-context processing efficiency. We investigate leading large\nlong-context models, focusing on how their fixed-size recurrent memory affects\ntheir performance. Our experiments reveal that, even when these models are\ntrained for extended contexts, their use of long contexts remains\nunderutilized. Specifically, we demonstrate that a chunk-based inference\nprocedure, which identifies and processes only the most relevant portion of the\ninput can mitigate recurrent memory failures and be effective for many\nlong-context tasks: On LongBench, our method improves the overall performance\nof Falcon3-Mamba-Inst-7B by 14%, Falcon-Mamba-Inst-7B by 28%,\nRecurrentGemma-IT-9B by 50%, and RWKV6-Finch-7B by 51%. Surprisingly, this\nsimple approach also leads to state-of-the-art results in the challenging\nLongBench v2 benchmark, showing competitive performance with equivalent size\nTransformers. Furthermore, our findings raise questions about whether recurrent\nmodels genuinely exploit long-range dependencies, as our single-chunk strategy\ndelivers stronger performance - even in tasks that presumably require\ncross-context relations.",
+  "hf_url": "https://huggingface.co/papers/2505.07793",
+  "arxiv_url": "https://arxiv.org/abs/2505.07793",
+  "published_at": "2025-05-12T17:45:05.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/assafbk/OPRM",
+  "org": null,
+  "tags": [
+    "recurrent sub-quadratic models",
+    "long-context models",
+    "fixed-size recurrent memory",
+    "chunk-based inference",
+    "LongBench",
+    "Falcon3-Mamba-Inst-7B",
+    "Falcon-Mamba-Inst-7B",
+    "RecurrentGemma-IT-9B",
+    "RWKV6-Finch-7B",
+    "long-range dependencies"
+  ],
+  "authors": [
+    "Assaf Ben-Kish",
+    "Itamar Zimerman",
+    "M. Jehanzeb Mirza",
+    "James Glass",
+    "Leonid Karlinsky",
+    "Raja Giryes"
+  ]
+}

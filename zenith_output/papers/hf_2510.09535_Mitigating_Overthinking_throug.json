@@ -1,0 +1,38 @@
+{
+  "id": "2510.09535",
+  "title": "Mitigating Overthinking through Reasoning Shaping",
+  "abstract": "Large reasoning models (LRMs) boosted by Reinforcement Learning from Verifier\nReward (RLVR) have shown great power in problem solving, yet they often cause\noverthinking: excessive, meandering reasoning that inflates computational cost.\nPrior designs of penalization in RLVR manage to reduce token consumption while\noften harming model performance, which arises from the oversimplicity of\ntoken-level supervision. In this paper, we argue that the granularity of\nsupervision plays a crucial role in balancing efficiency and accuracy, and\npropose Group Relative Segment Penalization (GRSP), a step-level method to\nregularize reasoning. Since preliminary analyses show that reasoning segments\nare strongly correlated with token consumption and model performance, we design\na length-aware weighting mechanism across segment clusters. Extensive\nexperiments demonstrate that GRSP achieves superior token efficiency without\nheavily compromising accuracy, especially the advantages with harder problems.\nMoreover, GRSP stabilizes RL training and scales effectively across model\nsizes.",
+  "hf_url": "https://huggingface.co/papers/2510.09535",
+  "arxiv_url": "https://arxiv.org/abs/2510.09535",
+  "published_at": "2025-10-10T16:49:03.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement Learning from Verifier Reward (RLVR)",
+    "overthinking",
+    "token consumption",
+    "model performance",
+    "token-level supervision",
+    "Group Relative Segment Penalization (GRSP)",
+    "step-level method",
+    "reasoning segments",
+    "length-aware weighting mechanism",
+    "segment clusters",
+    "RL training",
+    "model sizes"
+  ],
+  "authors": [
+    "Feifan Song",
+    "Shaohang Wei",
+    "Bofei Gao",
+    "Yejie Wang",
+    "Wen Luo",
+    "Wei Li",
+    "Linli Yao",
+    "Weimin Xiong",
+    "Liang Chen",
+    "Tianyu Liu",
+    "Houfeng Wang"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2505.16400",
+  "title": "AceReason-Nemotron: Advancing Math and Code Reasoning through\n  Reinforcement Learning",
+  "abstract": "Despite recent progress in large-scale reinforcement learning (RL) for\nreasoning, the training recipe for building high-performing reasoning models\nremains elusive. Key implementation details of frontier models, such as\nDeepSeek-R1, including data curation strategies and RL training recipe, are\noften omitted. Moreover, recent research indicates distillation remains more\neffective than RL for smaller models. In this work, we demonstrate that\nlarge-scale RL can significantly enhance the reasoning capabilities of strong,\nsmall- and mid-sized models, achieving results that surpass those of\nstate-of-the-art distillation-based models. We systematically study the RL\ntraining process through extensive ablations and propose a simple yet effective\napproach: first training on math-only prompts, then on code-only prompts.\nNotably, we find that math-only RL not only significantly enhances the\nperformance of strong distilled models on math benchmarks (e.g., +14.6% /\n+17.2% on AIME 2025 for the 7B / 14B models), but also code reasoning tasks\n(e.g., +6.8% / +5.8% on LiveCodeBench for the 7B / 14B models). In addition,\nextended code-only RL iterations further improve performance on code benchmarks\nwith minimal or no degradation in math results. We develop a robust data\ncuration pipeline to collect challenging prompts with high-quality, verifiable\nanswers and test cases to enable verification-based RL across both domains.\nFinally, we identify key experimental insights, including curriculum learning\nwith progressively increasing response lengths and the stabilizing effect of\non-policy parameter updates. We find that RL not only elicits the foundational\nreasoning capabilities acquired during pretraining and supervised fine-tuning\n(e.g., distillation), but also pushes the limits of the model's reasoning\nability, enabling it to solve problems that were previously unsolvable.",
+  "hf_url": "https://huggingface.co/papers/2505.16400",
+  "arxiv_url": "https://arxiv.org/abs/2505.16400",
+  "published_at": "2025-05-22T08:50:47.000Z",
+  "upvotes": 36,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "RL",
+    "DeepSeek-R1",
+    "data curation",
+    "distillation",
+    "math-only prompts",
+    "code-only prompts",
+    "AIME 2025",
+    "LiveCodeBench",
+    "curriculum learning",
+    "on-policy parameter updates"
+  ],
+  "authors": [
+    "Yang Chen",
+    "Zhuolin Yang",
+    "Zihan Liu",
+    "Chankyu Lee",
+    "Peng Xu",
+    "Mohammad Shoeybi",
+    "Bryan Catanzaro",
+    "Wei Ping"
+  ]
+}

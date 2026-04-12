@@ -1,0 +1,29 @@
+{
+  "id": "2503.16660",
+  "title": "When Less is Enough: Adaptive Token Reduction for Efficient Image\n  Representation",
+  "abstract": "Vision encoders typically generate a large number of visual tokens, providing\ninformation-rich representations but significantly increasing computational\ndemands. This raises the question of whether all generated tokens are equally\nvaluable or if some of them can be discarded to reduce computational costs\nwithout compromising quality. In this paper, we introduce a new method for\ndetermining feature utility based on the idea that less valuable features can\nbe reconstructed from more valuable ones. We implement this concept by\nintegrating an autoencoder with a Gumbel-Softmax selection mechanism, that\nallows identifying and retaining only the most informative visual tokens. To\nvalidate our approach, we compared the performance of the LLaVA-NeXT model,\nusing features selected by our method with randomly selected features. We found\nthat on OCR-based tasks, more than 50% of the visual context can be removed\nwith minimal performance loss, whereas randomly discarding the same proportion\nof features significantly affects the model capabilities. Furthermore, in\ngeneral-domain tasks, even randomly retaining only 30% of tokens achieves\nperformance comparable to using the full set of visual tokens. Our results\nhighlight a promising direction towards adaptive and efficient multimodal\npruning that facilitates scalable and low-overhead inference without\ncompromising performance.",
+  "hf_url": "https://huggingface.co/papers/2503.16660",
+  "arxiv_url": "https://arxiv.org/abs/2503.16660",
+  "published_at": "2025-03-20T19:17:08.000Z",
+  "upvotes": 72,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "autoencoder",
+    "Gumbel-Softmax selection mechanism",
+    "visual tokens",
+    "feature utility",
+    "informative visual tokens",
+    "LLaVA-NeXT",
+    "OCR-based tasks",
+    "general-domain tasks",
+    "multimodal pruning",
+    "scalable inference",
+    "low-overhead inference"
+  ],
+  "authors": [
+    "Eduard Allakhverdov",
+    "Elizaveta Goncharova",
+    "Andrey Kuznetsov"
+  ]
+}

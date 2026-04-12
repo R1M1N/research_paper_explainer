@@ -1,0 +1,36 @@
+{
+  "id": "2505.15141",
+  "title": "BanditSpec: Adaptive Speculative Decoding via Bandit Algorithms",
+  "abstract": "Speculative decoding has emerged as a popular method to accelerate the\ninference of Large Language Models (LLMs) while retaining their superior text\ngeneration performance. Previous methods either adopt a fixed speculative\ndecoding configuration regardless of the prefix tokens, or train draft models\nin an offline or online manner to align them with the context. This paper\nproposes a training-free online learning framework to adaptively choose the\nconfiguration of the hyperparameters for speculative decoding as text is being\ngenerated. We first formulate this hyperparameter selection problem as a\nMulti-Armed Bandit problem and provide a general speculative decoding framework\nBanditSpec. Furthermore, two bandit-based hyperparameter selection algorithms,\nUCBSpec and EXP3Spec, are designed and analyzed in terms of a novel quantity,\nthe stopping time regret. We upper bound this regret under both stochastic and\nadversarial reward settings. By deriving an information-theoretic impossibility\nresult, it is shown that the regret performance of UCBSpec is optimal up to\nuniversal constants. Finally, extensive empirical experiments with LLaMA3 and\nQwen2 demonstrate that our algorithms are effective compared to existing\nmethods, and the throughput is close to the oracle best hyperparameter in\nsimulated real-life LLM serving scenarios with diverse input prompts.",
+  "hf_url": "https://huggingface.co/papers/2505.15141",
+  "arxiv_url": "https://arxiv.org/abs/2505.15141",
+  "published_at": "2025-05-21T05:56:31.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "speculative decoding",
+    "Large Language Models",
+    "hyperparameter selection",
+    "Multi-Armed Bandit",
+    "BanditSpec",
+    "UCBSpec",
+    "EXP3Spec",
+    "stopping time regret",
+    "stochastic",
+    "adversarial reward",
+    "information-theoretic impossibility",
+    "oracle best hyperparameter"
+  ],
+  "authors": [
+    "Yunlong Hou",
+    "Fengzhuo Zhang",
+    "Cunxiao Du",
+    "Xuan Zhang",
+    "Jiachun Pan",
+    "Tianyu Pang",
+    "Chao Du",
+    "Vincent Y. F. Tan",
+    "Zhuoran Yang"
+  ]
+}

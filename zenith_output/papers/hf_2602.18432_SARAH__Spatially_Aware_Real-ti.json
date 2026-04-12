@@ -1,0 +1,30 @@
+{
+  "id": "2602.18432",
+  "title": "SARAH: Spatially Aware Real-time Agentic Humans",
+  "abstract": "As embodied agents become central to VR, telepresence, and digital human applications, their motion must go beyond speech-aligned gestures: agents should turn toward users, respond to their movement, and maintain natural gaze. Current methods lack this spatial awareness. We close this gap with the first real-time, fully causal method for spatially-aware conversational motion, deployable on a streaming VR headset. Given a user's position and dyadic audio, our approach produces full-body motion that aligns gestures with speech while orienting the agent according to the user. Our architecture combines a causal transformer-based VAE with interleaved latent tokens for streaming inference and a flow matching model conditioned on user trajectory and audio. To support varying gaze preferences, we introduce a gaze scoring mechanism with classifier-free guidance to decouple learning from control: the model captures natural spatial alignment from data, while users can adjust eye contact intensity at inference time. On the Embody 3D dataset, our method achieves state-of-the-art motion quality at over 300 FPS -- 3x faster than non-causal baselines -- while capturing the subtle spatial dynamics of natural conversation. We validate our approach on a live VR system, bringing spatially-aware conversational agents to real-time deployment. Please see https://evonneng.github.io/sarah/ for details.",
+  "hf_url": "https://huggingface.co/papers/2602.18432",
+  "arxiv_url": "https://arxiv.org/abs/2602.18432",
+  "published_at": "2026-02-20T18:59:35.000Z",
+  "upvotes": 0,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "causal transformer",
+    "variational autoencoder",
+    "flow matching model",
+    "interleaved latent tokens",
+    "classifier-free guidance",
+    "spatial awareness",
+    "conversational motion",
+    "real-time inference",
+    "embodied agents",
+    "streaming VR"
+  ],
+  "authors": [
+    "Evonne Ng",
+    "Siwei Zhang",
+    "Zhang Chen",
+    "Michael Zollhoefer",
+    "Alexander Richard"
+  ]
+}

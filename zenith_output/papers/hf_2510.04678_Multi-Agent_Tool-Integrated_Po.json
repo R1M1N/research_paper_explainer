@@ -1,0 +1,28 @@
+{
+  "id": "2510.04678",
+  "title": "Multi-Agent Tool-Integrated Policy Optimization",
+  "abstract": "Large language models (LLMs) increasingly rely on multi-turn tool-integrated\nplanning for knowledge-intensive and complex reasoning tasks. Existing\nimplementations typically rely on a single agent, but they suffer from limited\ncontext length and noisy tool responses. A natural solution is to adopt a\nmulti-agent framework with planner- and worker-agents to manage context.\nHowever, no existing methods support effective reinforcement learning\npost-training of tool-integrated multi-agent frameworks. To address this gap,\nwe propose Multi-Agent Tool-Integrated Policy Optimization (MATPO), which\nenables distinct roles (planner and worker) to be trained within a single LLM\ninstance using role-specific prompts via reinforcement learning. MATPO is\nderived from a principled credit assignment mechanism across planner and worker\nrollouts. This design eliminates the need to deploy multiple LLMs, which would\nbe memory-intensive, while preserving the benefits of specialization.\nExperiments on GAIA-text, WebWalkerQA, and FRAMES show that MATPO consistently\noutperforms single-agent baselines by an average of 18.38% relative improvement\nin performance and exhibits greater robustness to noisy tool outputs. Our\nfindings highlight the effectiveness of unifying multiple agent roles within a\nsingle LLM and provide practical insights for stable and efficient multi-agent\nRL training.",
+  "hf_url": "https://huggingface.co/papers/2510.04678",
+  "arxiv_url": "https://arxiv.org/abs/2510.04678",
+  "published_at": "2025-10-06T10:44:04.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/mzf666/MATPO",
+  "org": null,
+  "tags": [
+    "multi-turn tool-integrated planning",
+    "multi-agent framework",
+    "planner-agents",
+    "worker-agents",
+    "reinforcement learning",
+    "role-specific prompts",
+    "credit assignment mechanism",
+    "planner and worker rollouts",
+    "multi-agent RL training"
+  ],
+  "authors": [
+    "Zhanfeng Mo",
+    "Xingxuan Li",
+    "Yuntao Chen",
+    "Lidong Bing"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2510.21970",
+  "title": "Performance Trade-offs of Optimizing Small Language Models for\n  E-Commerce",
+  "abstract": "Large Language Models (LLMs) offer state-of-the-art performance in natural\nlanguage understanding and generation tasks. However, the deployment of leading\ncommercial models for specialized tasks, such as e-commerce, is often hindered\nby high computational costs, latency, and operational expenses. This paper\ninvestigates the viability of smaller, open-weight models as a\nresource-efficient alternative. We present a methodology for optimizing a\none-billion-parameter Llama 3.2 model for multilingual e-commerce intent\nrecognition. The model was fine-tuned using Quantized Low-Rank Adaptation\n(QLoRA) on a synthetically generated dataset designed to mimic real-world user\nqueries. Subsequently, we applied post-training quantization techniques,\ncreating GPU-optimized (GPTQ) and CPU-optimized (GGUF) versions. Our results\ndemonstrate that the specialized 1B model achieves 99% accuracy, matching the\nperformance of the significantly larger GPT-4.1 model. A detailed performance\nanalysis revealed critical, hardware-dependent trade-offs: while 4-bit GPTQ\nreduced VRAM usage by 41%, it paradoxically slowed inference by 82% on an older\nGPU architecture (NVIDIA T4) due to dequantization overhead. Conversely, GGUF\nformats on a CPU achieved a speedup of up to 18x in inference throughput and a\nreduction of over 90% in RAM consumption compared to the FP16 baseline. We\nconclude that small, properly optimized open-weight models are not just a\nviable but a more suitable alternative for domain-specific applications,\noffering state-of-the-art accuracy at a fraction of the computational cost.",
+  "hf_url": "https://huggingface.co/papers/2510.21970",
+  "arxiv_url": "https://arxiv.org/abs/2510.21970",
+  "published_at": "2025-10-24T18:49:28.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Quantized Low-Rank Adaptation (QLoRA)",
+    "post-training quantization",
+    "GPU-optimized (GPTQ)",
+    "CPU-optimized (GGUF)",
+    "VRAM usage",
+    "inference throughput",
+    "RAM consumption",
+    "FP16 baseline"
+  ],
+  "authors": [
+    "Josip Tomo Licardo",
+    "Nikola Tankovic"
+  ]
+}

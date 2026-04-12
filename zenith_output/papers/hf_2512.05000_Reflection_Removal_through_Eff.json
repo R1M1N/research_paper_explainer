@@ -1,0 +1,34 @@
+{
+  "id": "2512.05000",
+  "title": "Reflection Removal through Efficient Adaptation of Diffusion Transformers",
+  "abstract": "We introduce a diffusion-transformer (DiT) framework for single-image reflection removal that leverages the generalization strengths of foundation diffusion models in the restoration setting. Rather than relying on task-specific architectures, we repurpose a pre-trained DiT-based foundation model by conditioning it on reflection-contaminated inputs and guiding it toward clean transmission layers. We systematically analyze existing reflection removal data sources for diversity, scalability, and photorealism. To address the shortage of suitable data, we construct a physically based rendering (PBR) pipeline in Blender, built around the Principled BSDF, to synthesize realistic glass materials and reflection effects. Efficient LoRA-based adaptation of the foundation model, combined with the proposed synthetic data, achieves state-of-the-art performance on in-domain and zero-shot benchmarks. These results demonstrate that pretrained diffusion transformers, when paired with physically grounded data synthesis and efficient adaptation, offer a scalable and high-fidelity solution for reflection removal. Project page: https://hf.co/spaces/huawei-bayerlab/windowseat-reflection-removal-web",
+  "hf_url": "https://huggingface.co/papers/2512.05000",
+  "arxiv_url": "https://arxiv.org/abs/2512.05000",
+  "published_at": "2025-12-04T17:12:39.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/huawei-bayerlab/windowseat-reflection-removal",
+  "org": "huawei-bayerlab",
+  "tags": [
+    "diffusion-transformer",
+    "DiT",
+    "foundation diffusion models",
+    "reflection removal",
+    "reflection-contaminated inputs",
+    "clean transmission layers",
+    "physically based rendering",
+    "PBR",
+    "Blender",
+    "Principled BSDF",
+    "LoRA",
+    "state-of-the-art",
+    "in-domain",
+    "zero-shot benchmarks",
+    "physically grounded data synthesis"
+  ],
+  "authors": [
+    "Daniyar Zakarin",
+    "Thiemo Wandel",
+    "Anton Obukhov",
+    "Dengxin Dai"
+  ]
+}

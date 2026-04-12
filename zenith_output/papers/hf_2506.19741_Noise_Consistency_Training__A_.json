@@ -1,0 +1,30 @@
+{
+  "id": "2506.19741",
+  "title": "Noise Consistency Training: A Native Approach for One-Step Generator in\n  Learning Additional Controls",
+  "abstract": "The pursuit of efficient and controllable high-quality content generation\nremains a central challenge in artificial intelligence-generated content\n(AIGC). While one-step generators, enabled by diffusion distillation\ntechniques, offer excellent generation quality and computational efficiency,\nadapting them to new control conditions--such as structural constraints,\nsemantic guidelines, or external inputs--poses a significant challenge.\nConventional approaches often necessitate computationally expensive\nmodifications to the base model and subsequent diffusion distillation. This\npaper introduces Noise Consistency Training (NCT), a novel and lightweight\napproach to directly integrate new control signals into pre-trained one-step\ngenerators without requiring access to original training images or retraining\nthe base diffusion model. NCT operates by introducing an adapter module and\nemploys a noise consistency loss in the noise space of the generator. This loss\naligns the adapted model's generation behavior across noises that are\nconditionally dependent to varying degrees, implicitly guiding it to adhere to\nthe new control. Theoretically, this training objective can be understood as\nminimizing the distributional distance between the adapted generator and the\nconditional distribution induced by the new conditions. NCT is modular,\ndata-efficient, and easily deployable, relying only on the pre-trained one-step\ngenerator and a control signal model. Extensive experiments demonstrate that\nNCT achieves state-of-the-art controllable generation in a single forward pass,\nsurpassing existing multi-step and distillation-based methods in both\ngeneration quality and computational efficiency. Code is available at\nhttps://github.com/Luo-Yihong/NCT",
+  "hf_url": "https://huggingface.co/papers/2506.19741",
+  "arxiv_url": "https://arxiv.org/abs/2506.19741",
+  "published_at": "2025-06-24T15:58:55.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/Luo-Yihong/NCT",
+  "org": null,
+  "tags": [
+    "diffusion distillation",
+    "Noise Consistency Training",
+    "NCT",
+    "one-step generators",
+    "adapter module",
+    "noise consistency loss",
+    "noise space",
+    "conditional distribution",
+    "generative modeling",
+    "data-efficient",
+    "computational efficiency"
+  ],
+  "authors": [
+    "Yihong Luo",
+    "Shuchen Xue",
+    "Tianyang Hu",
+    "Jing Tang"
+  ]
+}

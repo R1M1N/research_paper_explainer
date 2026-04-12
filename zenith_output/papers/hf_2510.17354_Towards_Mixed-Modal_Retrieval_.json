@@ -1,0 +1,35 @@
+{
+  "id": "2510.17354",
+  "title": "Towards Mixed-Modal Retrieval for Universal Retrieval-Augmented\n  Generation",
+  "abstract": "Retrieval-Augmented Generation (RAG) has emerged as a powerful paradigm for\nenhancing large language models (LLMs) by retrieving relevant documents from an\nexternal corpus. However, existing RAG systems primarily focus on unimodal text\ndocuments, and often fall short in real-world scenarios where both queries and\ndocuments may contain mixed modalities (such as text and images). In this\npaper, we address the challenge of Universal Retrieval-Augmented Generation\n(URAG), which involves retrieving and reasoning over mixed-modal information to\nimprove vision-language generation. To this end, we propose Nyx, a unified\nmixed-modal to mixed-modal retriever tailored for URAG scenarios. To mitigate\nthe scarcity of realistic mixed-modal data, we introduce a four-stage automated\npipeline for generation and filtering, leveraging web documents to construct\nNyxQA, a dataset comprising diverse mixed-modal question-answer pairs that\nbetter reflect real-world information needs. Building on this high-quality\ndataset, we adopt a two-stage training framework for Nyx: we first perform\npre-training on NyxQA along with a variety of open-source retrieval datasets,\nfollowed by supervised fine-tuning using feedback from downstream\nvision-language models (VLMs) to align retrieval outputs with generative\npreferences. Experimental results demonstrate that Nyx not only performs\ncompetitively on standard text-only RAG benchmarks, but also excels in the more\ngeneral and realistic URAG setting, significantly improving generation quality\nin vision-language tasks.",
+  "hf_url": "https://huggingface.co/papers/2510.17354",
+  "arxiv_url": "https://arxiv.org/abs/2510.17354",
+  "published_at": "2025-10-20T09:56:43.000Z",
+  "upvotes": 35,
+  "github_url": "https://github.com/SnowNation101/Nyx",
+  "org": "RUC",
+  "tags": [
+    "Retrieval-Augmented Generation",
+    "RAG",
+    "large language models",
+    "LLMs",
+    "mixed modalities",
+    "Universal Retrieval-Augmented Generation",
+    "URAG",
+    "Nyx",
+    "NyxQA",
+    "two-stage training framework",
+    "pre-training",
+    "supervised fine-tuning",
+    "vision-language models",
+    "VLMs",
+    "generation quality",
+    "vision-language tasks"
+  ],
+  "authors": [
+    "Chenghao Zhang",
+    "Guanting Dong",
+    "Xinyu Yang",
+    "Zhicheng Dou"
+  ]
+}

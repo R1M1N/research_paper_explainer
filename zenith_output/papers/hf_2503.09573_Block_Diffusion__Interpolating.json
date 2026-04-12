@@ -1,0 +1,40 @@
+{
+  "id": "2503.09573",
+  "title": "Block Diffusion: Interpolating Between Autoregressive and Diffusion\n  Language Models",
+  "abstract": "Diffusion language models offer unique benefits over autoregressive models\ndue to their potential for parallelized generation and controllability, yet\nthey lag in likelihood modeling and are limited to fixed-length generation. In\nthis work, we introduce a class of block diffusion language models that\ninterpolate between discrete denoising diffusion and autoregressive models.\nBlock diffusion overcomes key limitations of both approaches by supporting\nflexible-length generation and improving inference efficiency with KV caching\nand parallel token sampling. We propose a recipe for building effective block\ndiffusion models that includes an efficient training algorithm, estimators of\ngradient variance, and data-driven noise schedules to minimize the variance.\nBlock diffusion sets a new state-of-the-art performance among diffusion models\non language modeling benchmarks and enables generation of arbitrary-length\nsequences. We provide the code, along with the model weights and blog post on\nthe project page: https://m-arriola.com/bd3lms/",
+  "hf_url": "https://huggingface.co/papers/2503.09573",
+  "arxiv_url": "https://arxiv.org/abs/2503.09573",
+  "published_at": "2025-03-12T17:43:40.000Z",
+  "upvotes": 75,
+  "github_url": "https://github.com/kuleshov-group/bd3lms",
+  "org": null,
+  "tags": [
+    "diffusion language models",
+    "autoregressive models",
+    "denoising diffusion",
+    "block diffusion",
+    "parallelized generation",
+    "controllability",
+    "likelihood modeling",
+    "fixed-length generation",
+    "flexible-length generation",
+    "inference efficiency",
+    "KV caching",
+    "parallel token sampling",
+    "efficient training algorithm",
+    "gradient variance estimators",
+    "data-driven noise schedules",
+    "language modeling benchmarks",
+    "arbitrary-length sequences"
+  ],
+  "authors": [
+    "Marianne Arriola",
+    "Aaron Gokaslan",
+    "Justin T Chiu",
+    "Zhihan Yang",
+    "Zhixuan Qi",
+    "Jiaqi Han",
+    "Subham Sekhar Sahoo",
+    "Volodymyr Kuleshov"
+  ]
+}

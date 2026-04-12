@@ -1,0 +1,34 @@
+{
+  "id": "2506.19838",
+  "title": "SimpleGVR: A Simple Baseline for Latent-Cascaded Video Super-Resolution",
+  "abstract": "Latent diffusion models have emerged as a leading paradigm for efficient\nvideo generation. However, as user expectations shift toward higher-resolution\noutputs, relying solely on latent computation becomes inadequate. A promising\napproach involves decoupling the process into two stages: semantic content\ngeneration and detail synthesis. The former employs a computationally intensive\nbase model at lower resolutions, while the latter leverages a lightweight\ncascaded video super-resolution (VSR) model to achieve high-resolution output.\nIn this work, we focus on studying key design principles for latter cascaded\nVSR models, which are underexplored currently. First, we propose two\ndegradation strategies to generate training pairs that better mimic the output\ncharacteristics of the base model, ensuring alignment between the VSR model and\nits upstream generator. Second, we provide critical insights into VSR model\nbehavior through systematic analysis of (1) timestep sampling strategies, (2)\nnoise augmentation effects on low-resolution (LR) inputs. These findings\ndirectly inform our architectural and training innovations. Finally, we\nintroduce interleaving temporal unit and sparse local attention to achieve\nefficient training and inference, drastically reducing computational overhead.\nExtensive experiments demonstrate the superiority of our framework over\nexisting methods, with ablation studies confirming the efficacy of each design\nchoice. Our work establishes a simple yet effective baseline for cascaded video\nsuper-resolution generation, offering practical insights to guide future\nadvancements in efficient cascaded synthesis systems.",
+  "hf_url": "https://huggingface.co/papers/2506.19838",
+  "arxiv_url": "https://arxiv.org/abs/2506.19838",
+  "published_at": "2025-06-24T17:57:26.000Z",
+  "upvotes": 13,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "latent diffusion models",
+    "video generation",
+    "cascaded video super-resolution",
+    "VSR",
+    "degradation strategies",
+    "timestep sampling",
+    "noise augmentation",
+    "interleaving temporal unit",
+    "sparse local attention"
+  ],
+  "authors": [
+    "Liangbin Xie",
+    "Yu Li",
+    "Shian Du",
+    "Menghan Xia",
+    "Xintao Wang",
+    "Fanghua Yu",
+    "Ziyan Chen",
+    "Pengfei Wan",
+    "Jiantao Zhou",
+    "Chao Dong"
+  ]
+}

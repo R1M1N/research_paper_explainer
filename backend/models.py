@@ -29,6 +29,8 @@ class PageData:
     images: List[str] = field(default_factory=list)  # Image file paths
     tables: List[Dict] = field(default_factory=list)
     equations: List[str] = field(default_factory=list)
+    structured_data: Optional[Dict[str, Any]] = None  # Schematron output
+    markdown: Optional[str] = None  # ReaderLM output
 
 @dataclass
 class Paper:
@@ -42,6 +44,20 @@ class Paper:
     images: List[str] = field(default_factory=list)  # Extracted image file paths
     metadata: PaperMetadata = field(default_factory=PaperMetadata)
     upload_time: datetime = field(default_factory=datetime.now)
+    keywords: List[str] = field(default_factory=list)
+    sections: List[Dict] = field(default_factory=list)
+    structured_data: Optional[Dict[str, Any]] = None  # Full paper ingredients (Schematron)
+    markdown_content: Optional[str] = None  # High-fidelity markdown (ReaderLM)
+    
+    @property
+    def id(self) -> str:
+        """Alias for paper_id for compatibility"""
+        return self.paper_id
+    
+    @classmethod
+    def create(cls, id: str, **kwargs):
+        """Create Paper with id instead of paper_id"""
+        return cls(paper_id=id, **kwargs)
     
     def to_dict(self) -> Dict[str, Any]:
         """Convert to dictionary for JSON serialization"""

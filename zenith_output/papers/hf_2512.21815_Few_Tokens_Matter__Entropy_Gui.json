@@ -1,0 +1,30 @@
+{
+  "id": "2512.21815",
+  "title": "Few Tokens Matter: Entropy Guided Attacks on Vision-Language Models",
+  "abstract": "Vision-language models (VLMs) achieve remarkable performance but remain vulnerable to adversarial attacks. Entropy, a measure of model uncertainty, is strongly correlated with the reliability of VLM. Prior entropy-based attacks maximize uncertainty at all decoding steps, implicitly assuming that every token contributes equally to generation instability. We show instead that a small fraction (about 20%) of high-entropy tokens, i.e., critical decision points in autoregressive generation, disproportionately governs output trajectories. By concentrating adversarial perturbations on these positions, we achieve semantic degradation comparable to global methods while using substantially smaller budgets. More importantly, across multiple representative VLMs, such selective attacks convert 35-49% of benign outputs into harmful ones, exposing a more critical safety risk. Remarkably, these vulnerable high-entropy forks recur across architecturally diverse VLMs, enabling feasible transferability (17-26% harmful rates on unseen targets). Motivated by these findings, we propose Entropy-bank Guided Adversarial attacks (EGA), which achieves competitive attack success rates (93-95%) alongside high harmful conversion, thereby revealing new weaknesses in current VLM safety mechanisms.",
+  "hf_url": "https://huggingface.co/papers/2512.21815",
+  "arxiv_url": "https://arxiv.org/abs/2512.21815",
+  "published_at": "2025-12-26T01:01:25.000Z",
+  "upvotes": 22,
+  "github_url": null,
+  "org": "anu-cvml",
+  "tags": [
+    "vision-language models",
+    "entropy",
+    "adversarial attacks",
+    "autoregressive generation",
+    "high-entropy tokens",
+    "semantic degradation",
+    "attack success rates",
+    "transferability"
+  ],
+  "authors": [
+    "Mengqi He",
+    "Xinyu Tian",
+    "Xin Shen",
+    "Jinhong Ni",
+    "Shu Zou",
+    "Zhaoyuan Yang",
+    "Jing Zhang"
+  ]
+}

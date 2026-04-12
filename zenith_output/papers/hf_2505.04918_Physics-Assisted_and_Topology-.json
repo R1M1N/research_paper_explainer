@@ -1,0 +1,25 @@
+{
+  "id": "2505.04918",
+  "title": "Physics-Assisted and Topology-Informed Deep Learning for Weather\n  Prediction",
+  "abstract": "Although deep learning models have demonstrated remarkable potential in\nweather prediction, most of them overlook either the physics of the\nunderlying weather evolution or the topology of the Earth's surface.\nIn light of these disadvantages, we develop PASSAT, a novel Physics-ASSisted\nAnd Topology-informed deep learning model for weather prediction. PASSAT\nattributes the weather evolution to two key factors: (i) the advection process\nthat can be characterized by the advection equation and the Navier-Stokes\nequation; (ii) the Earth-atmosphere interaction that is difficult to both model\nand calculate. PASSAT also takes the topology of the Earth's surface into\nconsideration, other than simply treating it as a plane. With these\nconsiderations, PASSAT numerically solves the advection equation and the\nNavier-Stokes equation on the spherical manifold, utilizes a spherical graph\nneural network to capture the Earth-atmosphere interaction, and generates the\ninitial velocity fields that are critical to solving the advection equation\nfrom the same spherical graph neural network. In the 5.625^circ-resolution\nERA5 data set, PASSAT outperforms both the state-of-the-art deep learning-based\nweather prediction models and the operational numerical weather prediction\nmodel IFS T42. Code and checkpoint are available at\nhttps://github.com/Yumenomae/PASSAT_5p625.",
+  "hf_url": "https://huggingface.co/papers/2505.04918",
+  "arxiv_url": "https://arxiv.org/abs/2505.04918",
+  "published_at": "2025-05-08T03:25:55.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/yumenomae/passat_5p625",
+  "org": null,
+  "tags": [
+    "Physics-assisted",
+    "Topology-informed",
+    "PASSAT",
+    "Advection equation",
+    "Navier-Stokes equation",
+    "Spherical graph neural network",
+    "Spherical manifold"
+  ],
+  "authors": [
+    "Jiaqi Zheng",
+    "Qing Ling",
+    "Yerong Feng"
+  ]
+}

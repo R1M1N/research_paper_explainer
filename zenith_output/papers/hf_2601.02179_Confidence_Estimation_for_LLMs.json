@@ -1,0 +1,30 @@
+{
+  "id": "2601.02179",
+  "title": "Confidence Estimation for LLMs in Multi-turn Interactions",
+  "abstract": "While confidence estimation is a promising direction for mitigating hallucinations in Large Language Models (LLMs), current research dominantly focuses on single-turn settings. The dynamics of model confidence in multi-turn conversations, where context accumulates and ambiguity is progressively resolved, remain largely unexplored. Reliable confidence estimation in multi-turn settings is critical for many downstream applications, such as autonomous agents and human-in-the-loop systems. This work presents the first systematic study of confidence estimation in multi-turn interactions, establishing a formal evaluation framework grounded in two key desiderata: per-turn calibration and monotonicity of confidence as more information becomes available. To facilitate this, we introduce novel metrics, including a length-normalized Expected Calibration Error (InfoECE), and a new \"Hinter-Guesser\" paradigm for generating controlled evaluation datasets. Our experiments reveal that widely-used confidence techniques struggle with calibration and monotonicity in multi-turn dialogues. We propose P(Sufficient), a logit-based probe that achieves comparatively better performance, although the task remains far from solved. Our work provides a foundational methodology for developing more reliable and trustworthy conversational agents.",
+  "hf_url": "https://huggingface.co/papers/2601.02179",
+  "arxiv_url": "https://arxiv.org/abs/2601.02179",
+  "published_at": "2026-01-05T14:58:04.000Z",
+  "upvotes": 17,
+  "github_url": "https://github.com/caiqizh/multi-turn-conf",
+  "org": "uni-cambridge",
+  "tags": [
+    "confidence estimation",
+    "large language models",
+    "multi-turn conversations",
+    "calibration",
+    "monotonicity",
+    "Expected Calibration Error",
+    "logit-based probe"
+  ],
+  "authors": [
+    "Caiqi Zhang",
+    "Ruihan Yang",
+    "Xiaochen Zhu",
+    "Chengzu Li",
+    "Tiancheng Hu",
+    "Yijiang River Dong",
+    "Deqing Yang",
+    "Nigel Collier"
+  ]
+}

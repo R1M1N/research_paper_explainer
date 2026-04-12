@@ -1,0 +1,29 @@
+{
+  "id": "2508.21113",
+  "title": "R-4B: Incentivizing General-Purpose Auto-Thinking Capability in MLLMs\n  via Bi-Mode Annealing and Reinforce Learning",
+  "abstract": "Multimodal Large Language Models (MLLMs) equipped with step-by-step thinking\ncapabilities have demonstrated remarkable performance on complex reasoning\nproblems. However, this thinking process is redundant for simple problems\nsolvable without complex reasoning. To address this inefficiency, we propose\nR-4B, an auto-thinking MLLM, which can adaptively decide when to think based on\nproblem complexity. The central idea of R-4B is to empower the model with both\nthinking and non-thinking capabilities using bi-mode annealing, and apply\nBi-mode Policy Optimization~(BPO) to improve the model's accuracy in\ndetermining whether to activate the thinking process. Specifically, we first\ntrain the model on a carefully curated dataset spanning various topics, which\ncontains samples from both thinking and non-thinking modes. Then it undergoes a\nsecond phase of training under an improved GRPO framework, where the policy\nmodel is forced to generate responses from both modes for each input query.\nExperimental results show that R-4B achieves state-of-the-art performance\nacross 25 challenging benchmarks. It outperforms Qwen2.5-VL-7B in most tasks\nand achieves performance comparable to larger models such as\nKimi-VL-A3B-Thinking-2506 (16B) on reasoning-intensive benchmarks with lower\ncomputational cost.",
+  "hf_url": "https://huggingface.co/papers/2508.21113",
+  "arxiv_url": "https://arxiv.org/abs/2508.21113",
+  "published_at": "2025-08-28T17:48:19.000Z",
+  "upvotes": 110,
+  "github_url": "https://github.com/yannqi/R-4B",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "step-by-step thinking",
+    "auto-thinking",
+    "bi-mode annealing",
+    "Bi-mode Policy Optimization",
+    "GRPO framework",
+    "policy model",
+    "reasoning-intensive benchmarks"
+  ],
+  "authors": [
+    "Jie Jiang",
+    "Qi Yang",
+    "Bolin Ni",
+    "Shiming Xiang",
+    "Han Hu",
+    "Houwen Peng"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2510.05069",
+  "title": "SwiReasoning: Switch-Thinking in Latent and Explicit for Pareto-Superior\n  Reasoning LLMs",
+  "abstract": "Recent work shows that, beyond discrete reasoning through explicit\nchain-of-thought steps, which are limited by the boundaries of natural\nlanguages, large language models (LLMs) can also reason continuously in latent\nspace, allowing richer information per step and thereby improving token\nefficiency. Despite this promise, latent reasoning still faces two challenges,\nespecially in training-free settings: 1) purely latent reasoning broadens the\nsearch distribution by maintaining multiple implicit paths, which diffuses\nprobability mass, introduces noise, and impedes convergence to a single\nhigh-confidence solution, thereby hurting accuracy; and 2) overthinking\npersists even without explicit text, wasting tokens and degrading efficiency.\nTo address these issues, we introduce SwiReasoning, a training-free framework\nfor LLM reasoning which features two key innovations: 1) SwiReasoning\ndynamically switches between explicit and latent reasoning, guided by\nblock-wise confidence estimated from entropy trends in next-token\ndistributions, to balance exploration and exploitation and promote timely\nconvergence. 2) By limiting the maximum number of thinking-block switches,\nSwiReasoning curbs overthinking and improves token efficiency across varying\nproblem difficulties. On widely used mathematics and STEM benchmarks,\nSwiReasoning consistently improves average accuracy by 1.5%-2.8% across\nreasoning LLMs of different model families and scales. Furthermore, under\nconstrained budgets, SwiReasoning improves average token efficiency by 56%-79%,\nwith larger gains as budgets tighten.",
+  "hf_url": "https://huggingface.co/papers/2510.05069",
+  "arxiv_url": "https://arxiv.org/abs/2510.05069",
+  "published_at": "2025-10-06T17:46:34.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/sdc17/SwiReasoning",
+  "org": "microsoft",
+  "tags": [
+    "latent reasoning",
+    "explicit reasoning",
+    "next-token distributions",
+    "entropy trends",
+    "block-wise confidence",
+    "thinking-block switches",
+    "token efficiency",
+    "mathematics benchmarks",
+    "STEM benchmarks"
+  ],
+  "authors": [
+    "Dachuan Shi",
+    "Abedelkadir Asi",
+    "Keying Li",
+    "Xiangchi Yuan",
+    "Leyan Pan",
+    "Wenke Lee",
+    "Wen Xiao"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2508.02455",
+  "title": "TreeRanker: Fast and Model-agnostic Ranking System for Code Suggestions\n  in IDEs",
+  "abstract": "Token-level code completion is one of the most critical features in modern\nIntegrated Development Environments (IDEs). It assists developers by suggesting\nrelevant identifiers and APIs during coding. While completions are typically\nderived from static analysis, their usefulness depends heavily on how they are\nranked, as correct predictions buried deep in the list are rarely seen by\nusers. Most current systems rely on hand-crafted heuristics or lightweight\nmachine learning models trained on user logs, which can be further improved to\ncapture context information and generalize across projects and coding styles.\nIn this work, we propose a new scoring approach to ranking static completions\nusing language models in a lightweight and model-agnostic way. Our method\norganizes all valid completions into a prefix tree and performs a single greedy\ndecoding pass to collect token-level scores across the tree. This enables a\nprecise token-aware ranking without needing beam search, prompt engineering, or\nmodel adaptations. The approach is fast, architecture-agnostic, and compatible\nwith already deployed models for code completion. These findings highlight a\npractical and effective pathway for integrating language models into already\nexisting tools within IDEs, and ultimately providing smarter and more\nresponsive developer assistance.",
+  "hf_url": "https://huggingface.co/papers/2508.02455",
+  "arxiv_url": "https://arxiv.org/abs/2508.02455",
+  "published_at": "2025-08-04T14:20:39.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "token-level code completion",
+    "Integrated Development Environments (IDEs)",
+    "static analysis",
+    "language models",
+    "prefix tree",
+    "greedy decoding",
+    "beam search",
+    "prompt engineering",
+    "model adaptations"
+  ],
+  "authors": [
+    "Daniele Cipollone",
+    "Egor Bogomolov",
+    "Arie van Deursen",
+    "Maliheh Izadi"
+  ]
+}

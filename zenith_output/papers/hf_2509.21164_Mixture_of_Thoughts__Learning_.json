@@ -1,0 +1,33 @@
+{
+  "id": "2509.21164",
+  "title": "Mixture of Thoughts: Learning to Aggregate What Experts Think, Not Just\n  What They Say",
+  "abstract": "Open-source Large Language Models (LLMs) increasingly specialize by domain\n(e.g., math, code, general reasoning), motivating systems that leverage\ncomplementary strengths across models. Prior multi-LLM approaches either (i)\nroute a query to one or a few experts and generate independently, (ii)\naggregate outputs from each model via costly multi-turn exchanges, or (iii)\nfuse weights into a single model-typically requiring architectural homogeneity.\nWe introduce Mixture of Thoughts (MoT), a simple method for latent-level\ncollaboration among heterogeneous experts under a global routing scheme. For\neach query, a lightweight router selects top-K experts and designates a\nprimary expert; uniformly placed interaction layers project hidden states into\na shared latent space where the primary expert performs cross-attention over\nits active (selected) peers. Pre-trained experts remain frozen; only the router\nand the lightweight interaction layers are trained with a novel joint training\nobjective that improves both the expert selection and inter-expert\ncollaboration. Across five in-distribution (ID) and three out-of-distribution\n(OOD) benchmarks, MoT surpasses the current routing and aggregation-based\nstate-of-the-art, Avengers, by +0.38% and +2.92%, respectively. Further,\nMoT significantly outperforms the best-performing single model. It achieves\nthis with single-pass inference, runtime comparable to routing baselines, and\nnone of the overheads of iterative aggregation. MoT offers a simple\nlatent-space mechanism for combining heterogeneous LLMs, a practical step\ntoward broader multi-LLM collaboration. Our code is publicly available at\nhttps://github.com/jacobfa/mot.",
+  "hf_url": "https://huggingface.co/papers/2509.21164",
+  "arxiv_url": "https://arxiv.org/abs/2509.21164",
+  "published_at": "2025-09-25T13:50:09.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/jacobfa/mot",
+  "org": null,
+  "tags": [
+    "Mixture of Thoughts",
+    "MoT",
+    "latent-level collaboration",
+    "heterogeneous experts",
+    "global routing scheme",
+    "lightweight router",
+    "interaction layers",
+    "shared latent space",
+    "cross-attention",
+    "joint training objective",
+    "in-distribution benchmarks",
+    "out-of-distribution benchmarks",
+    "Avengers",
+    "single-pass inference"
+  ],
+  "authors": [
+    "Jacob Fein-Ashley",
+    "Dhruv Parikh",
+    "Rajgopal Kannan",
+    "Viktor Prasanna"
+  ]
+}

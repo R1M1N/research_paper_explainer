@@ -1,0 +1,37 @@
+{
+  "id": "2505.21114",
+  "title": "Differentiable Solver Search for Fast Diffusion Sampling",
+  "abstract": "Diffusion models have demonstrated remarkable generation quality but at the\ncost of numerous function evaluations. Recently, advanced ODE-based solvers\nhave been developed to mitigate the substantial computational demands of\nreverse-diffusion solving under limited sampling steps. However, these solvers,\nheavily inspired by Adams-like multistep methods, rely solely on t-related\nLagrange interpolation. We show that t-related Lagrange interpolation is\nsuboptimal for diffusion model and reveal a compact search space comprised of\ntime steps and solver coefficients. Building on our analysis, we propose a\nnovel differentiable solver search algorithm to identify more optimal solver.\nEquipped with the searched solver, rectified-flow models, e.g., SiT-XL/2 and\nFlowDCN-XL/2, achieve FID scores of 2.40 and 2.35, respectively, on ImageNet256\nwith only 10 steps. Meanwhile, DDPM model, DiT-XL/2, reaches a FID score of\n2.33 with only 10 steps. Notably, our searched solver outperforms traditional\nsolvers by a significant margin. Moreover, our searched solver demonstrates\ngenerality across various model architectures, resolutions, and model sizes.",
+  "hf_url": "https://huggingface.co/papers/2505.21114",
+  "arxiv_url": "https://arxiv.org/abs/2505.21114",
+  "published_at": "2025-05-27T12:33:43.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/MCG-NJU/NeuralSolver",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "ODE-based solvers",
+    "Adams-like multistep methods",
+    "t-related Lagrange interpolation",
+    "differentiable solver search algorithm",
+    "rectified-flow models",
+    "SiT-XL/2",
+    "FlowDCN-XL/2",
+    "DDPM",
+    "DiT-XL/2",
+    "FID scores",
+    "ImageNet256",
+    "computational efficiency",
+    "generality"
+  ],
+  "authors": [
+    "Shuai Wang",
+    "Zexian Li",
+    "Qipeng zhang",
+    "Tianhui Song",
+    "Xubin Li",
+    "Tiezheng Ge",
+    "Bo Zheng",
+    "Limin Wang"
+  ]
+}

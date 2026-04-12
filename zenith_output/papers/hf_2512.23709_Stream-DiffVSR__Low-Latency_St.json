@@ -1,0 +1,21 @@
+{
+  "id": "2512.23709",
+  "title": "Stream-DiffVSR: Low-Latency Streamable Video Super-Resolution via Auto-Regressive Diffusion",
+  "abstract": "Diffusion-based video super-resolution (VSR) methods achieve strong perceptual quality but remain impractical for latency-sensitive settings due to reliance on future frames and expensive multi-step denoising. We propose Stream-DiffVSR, a causally conditioned diffusion framework for efficient online VSR. Operating strictly on past frames, it combines a four-step distilled denoiser for fast inference, an Auto-regressive Temporal Guidance (ARTG) module that injects motion-aligned cues during latent denoising, and a lightweight temporal-aware decoder with a Temporal Processor Module (TPM) that enhances detail and temporal coherence. Stream-DiffVSR processes 720p frames in 0.328 seconds on an RTX4090 GPU and significantly outperforms prior diffusion-based methods. Compared with the online SOTA TMP, it boosts perceptual quality (LPIPS +0.095) while reducing latency by over 130x. Stream-DiffVSR achieves the lowest latency reported for diffusion-based VSR, reducing initial delay from over 4600 seconds to 0.328 seconds, thereby making it the first diffusion VSR method suitable for low-latency online deployment. Project page: https://jamichss.github.io/stream-diffvsr-project-page/",
+  "hf_url": "https://huggingface.co/papers/2512.23709",
+  "arxiv_url": "https://arxiv.org/abs/2512.23709",
+  "published_at": "2025-12-29T18:59:57.000Z",
+  "upvotes": 49,
+  "github_url": "https://github.com/jamichss/Stream-DiffVSR",
+  "org": null,
+  "tags": [],
+  "authors": [
+    "Hau-Shiang Shiu",
+    "Chin-Yang Lin",
+    "Zhixiang Wang",
+    "Chi-Wei Hsiao",
+    "Po-Fan Yu",
+    "Yu-Chih Chen",
+    "Yu-Lun Liu"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2506.07712",
+  "title": "Through the Valley: Path to Effective Long CoT Training for Small\n  Language Models",
+  "abstract": "Long chain-of-thought (CoT) supervision has become a common strategy to\nenhance reasoning in language models. While effective for large models, we\nidentify a phenomenon we call Long CoT Degradation, in which small language\nmodels (SLMs; <=3B parameters) trained on limited long CoT data experience\nsignificant performance deterioration. Through extensive experiments on the\nQwen2.5, LLaMA3 and Gemma3 families, we demonstrate that this degradation is\nwidespread across SLMs. In some settings, models trained on only 8k long CoT\nexamples lose up to 75% of their original performance before fine-tuning.\nStrikingly, we further observe that for some particularly small models, even\ntraining on 220k long CoT examples fails to recover or surpass their original\nperformance prior to fine-tuning. Our analysis attributes this effect to error\naccumulation: while longer responses increase the capacity for multi-step\nreasoning, they also amplify the risk of compounding mistakes. Furthermore, we\nfind that Long CoT Degradation may negatively impacts downstream reinforcement\nlearning (RL), although this can be alleviated by sufficiently scaled\nsupervised fine-tuning (SFT). Our findings challenge common assumptions about\nthe benefits of long CoT training for SLMs and offer practical guidance for\nbuilding more effective small-scale reasoning models.",
+  "hf_url": "https://huggingface.co/papers/2506.07712",
+  "arxiv_url": "https://arxiv.org/abs/2506.07712",
+  "published_at": "2025-06-09T12:56:41.000Z",
+  "upvotes": 18,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Long chain-of-thought",
+    "Long CoT Degradation",
+    "small language models",
+    "SLMs",
+    "Qwen2.5",
+    "LLaMA3",
+    "Gemma3",
+    "error accumulation",
+    "supervised fine-tuning",
+    "SFT",
+    "reinforcement learning"
+  ],
+  "authors": [
+    "Renjie Luo",
+    "Jiaxi Li",
+    "Chen Huang",
+    "Wei Lu"
+  ]
+}

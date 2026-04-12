@@ -1,0 +1,35 @@
+{
+  "id": "2510.04849",
+  "title": "When Models Lie, We Learn: Multilingual Span-Level Hallucination\n  Detection with PsiloQA",
+  "abstract": "Hallucination detection remains a fundamental challenge for the safe and\nreliable deployment of large language models (LLMs), especially in applications\nrequiring factual accuracy. Existing hallucination benchmarks often operate at\nthe sequence level and are limited to English, lacking the fine-grained,\nmultilingual supervision needed for a comprehensive evaluation. In this work,\nwe introduce PsiloQA, a large-scale, multilingual dataset annotated with\nspan-level hallucinations across 14 languages. PsiloQA is constructed through\nan automated three-stage pipeline: generating question-answer pairs from\nWikipedia using GPT-4o, eliciting potentially hallucinated answers from diverse\nLLMs in a no-context setting, and automatically annotating hallucinated spans\nusing GPT-4o by comparing against golden answers and retrieved context. We\nevaluate a wide range of hallucination detection methods -- including\nuncertainty quantification, LLM-based tagging, and fine-tuned encoder models --\nand show that encoder-based models achieve the strongest performance across\nlanguages. Furthermore, PsiloQA demonstrates effective cross-lingual\ngeneralization and supports robust knowledge transfer to other benchmarks, all\nwhile being significantly more cost-efficient than human-annotated datasets.\nOur dataset and results advance the development of scalable, fine-grained\nhallucination detection in multilingual settings.",
+  "hf_url": "https://huggingface.co/papers/2510.04849",
+  "arxiv_url": "https://arxiv.org/abs/2510.04849",
+  "published_at": "2025-10-06T14:36:30.000Z",
+  "upvotes": 115,
+  "github_url": "https://github.com/s-nlp/PsiloQA",
+  "org": null,
+  "tags": [
+    "large language models",
+    "hallucination detection",
+    "PsiloQA",
+    "span-level hallucinations",
+    "multilingual",
+    "GPT-4o",
+    "uncertainty quantification",
+    "LLM-based tagging",
+    "encoder models",
+    "cross-lingual generalization",
+    "knowledge transfer"
+  ],
+  "authors": [
+    "Elisei Rykov",
+    "Kseniia Petrushina",
+    "Maksim Savkin",
+    "Valerii Olisov",
+    "Artem Vazhentsev",
+    "Kseniia Titova",
+    "Alexander Panchenko",
+    "Vasily Konovalov",
+    "Julia Belikova"
+  ]
+}

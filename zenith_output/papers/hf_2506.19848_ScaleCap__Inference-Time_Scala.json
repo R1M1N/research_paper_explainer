@@ -1,0 +1,34 @@
+{
+  "id": "2506.19848",
+  "title": "ScaleCap: Inference-Time Scalable Image Captioning via Dual-Modality\n  Debiasing",
+  "abstract": "This paper presents ScaleCap, an inference-time scalable image captioning\nstrategy that generates comprehensive and detailed image captions. The key\nchallenges of high-quality image captioning lie in the inherent biases of\nLVLMs: multimodal bias resulting in imbalanced descriptive granularity,\noffering detailed accounts of some elements while merely skimming over others;\nlinguistic bias leading to hallucinated descriptions of non-existent objects.\nTo address these issues, we propose a scalable debiased captioning strategy,\nwhich continuously enriches and calibrates the caption with increased inference\nbudget. Specifically, we propose two novel components: heuristic question\nanswering and contrastive sentence rating. The former generates\ncontent-specific questions based on the image and answers them to progressively\ninject relevant information into the caption. The latter employs sentence-level\noffline contrastive decoding to effectively identify and eliminate\nhallucinations caused by linguistic biases. With increased inference cost, more\nheuristic questions are raised by ScaleCap to progressively capture additional\nvisual details, generating captions that are more accurate, balanced, and\ninformative. Extensive modality alignment experiments demonstrate the\neffectiveness of ScaleCap. Annotating 450K images with ScaleCap and using them\nfor LVLM pretraining leads to consistent performance gains across 11 widely\nused benchmarks. Furthermore, ScaleCap showcases superb richness and fidelity\nof generated captions with two additional tasks: replacing images with captions\nin VQA task, and reconstructing images from captions to assess semantic\ncoverage. Code is available at https://github.com/Cooperx521/ScaleCap.",
+  "hf_url": "https://huggingface.co/papers/2506.19848",
+  "arxiv_url": "https://arxiv.org/abs/2506.19848",
+  "published_at": "2025-06-24T17:59:55.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/Cooperx521/ScaleCap",
+  "org": null,
+  "tags": [
+    "LVLMs",
+    "multimodal bias",
+    "linguistic bias",
+    "heuristic question answering",
+    "contrastive sentence rating",
+    "VQA task"
+  ],
+  "authors": [
+    "Long Xing",
+    "Qidong Huang",
+    "Xiaoyi Dong",
+    "Pan Zhang",
+    "Yuhang Zang",
+    "Yuhang Cao",
+    "Jinsong Li",
+    "Shuangrui Ding",
+    "Weiming Zhang",
+    "Nenghai Yu",
+    "Jiaqi Wang",
+    "Feng Wu",
+    "Dahua Lin"
+  ]
+}

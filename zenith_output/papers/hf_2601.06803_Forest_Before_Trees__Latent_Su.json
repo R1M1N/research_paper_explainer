@@ -1,0 +1,35 @@
+{
+  "id": "2601.06803",
+  "title": "Forest Before Trees: Latent Superposition for Efficient Visual Reasoning",
+  "abstract": "While Chain-of-Thought empowers Large Vision-Language Models with multi-step reasoning, explicit textual rationales suffer from an information bandwidth bottleneck, where continuous visual details are discarded during discrete tokenization. Recent latent reasoning methods attempt to address this challenge, but often fall prey to premature semantic collapse due to rigid autoregressive objectives. In this paper, we propose Laser, a novel paradigm that reformulates visual deduction via Dynamic Windowed Alignment Learning (DWAL). Instead of forcing a point-wise prediction, Laser aligns the latent state with a dynamic validity window of future semantics. This mechanism enforces a \"Forest-before-Trees\" cognitive hierarchy, enabling the model to maintain a probabilistic superposition of global features before narrowing down to local details. Crucially, Laser maintains interpretability via decodable trajectories while stabilizing unconstrained learning via Self-Refined Superposition. Extensive experiments on 6 benchmarks demonstrate that Laser achieves state-of-the-art performance among latent reasoning methods, surpassing the strong baseline Monet by 5.03% on average. Notably, it achieves these gains with extreme efficiency, reducing inference tokens by more than 97%, while demonstrating robust generalization to out-of-distribution domains.",
+  "hf_url": "https://huggingface.co/papers/2601.06803",
+  "arxiv_url": "https://arxiv.org/abs/2601.06803",
+  "published_at": "2026-01-11T08:30:49.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/ybb6/laser",
+  "org": null,
+  "tags": [
+    "Chain-of-Thought",
+    "Large Vision-Language Models",
+    "latent reasoning",
+    "semantic collapse",
+    "Dynamic Windowed Alignment Learning",
+    "DWAL",
+    "latent state",
+    "validity window",
+    "cognitive hierarchy",
+    "probabilistic superposition",
+    "decodable trajectories",
+    "Self-Refined Superposition",
+    "Monet",
+    "inference tokens"
+  ],
+  "authors": [
+    "Yubo Wang",
+    "Juntian Zhang",
+    "Yichen Wu",
+    "Yankai Lin",
+    "Nils Lukas",
+    "Yuhan Liu"
+  ]
+}

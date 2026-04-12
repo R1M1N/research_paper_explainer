@@ -1,0 +1,32 @@
+{
+  "id": "2508.21066",
+  "title": "OneReward: Unified Mask-Guided Image Generation via Multi-Task Human\n  Preference Learning",
+  "abstract": "In this paper, we introduce OneReward, a unified reinforcement learning\nframework that enhances the model's generative capabilities across multiple\ntasks under different evaluation criteria using only One Reward model.\nBy employing a single vision-language model (VLM) as the generative reward\nmodel, which can distinguish the winner and loser for a given task and a given\nevaluation criterion, it can be effectively applied to multi-task generation\nmodels, particularly in contexts with varied data and diverse task objectives.\nWe utilize OneReward for mask-guided image generation, which can be further\ndivided into several sub-tasks such as image fill, image extend, object\nremoval, and text rendering, involving a binary mask as the edit area. Although\nthese domain-specific tasks share same conditioning paradigm, they differ\nsignificantly in underlying data distributions and evaluation metrics. Existing\nmethods often rely on task-specific supervised fine-tuning (SFT), which limits\ngeneralization and training efficiency. Building on OneReward, we develop\nSeedream 3.0 Fill, a mask-guided generation model trained via multi-task\nreinforcement learning directly on a pre-trained base model, eliminating the\nneed for task-specific SFT. Experimental results demonstrate that our unified\nedit model consistently outperforms both commercial and open-source\ncompetitors, such as Ideogram, Adobe Photoshop, and FLUX Fill [Pro], across\nmultiple evaluation dimensions. Code and model are available at:\nhttps://one-reward.github.io",
+  "hf_url": "https://huggingface.co/papers/2508.21066",
+  "arxiv_url": "https://arxiv.org/abs/2508.21066",
+  "published_at": "2025-08-28T17:59:46.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/bytedance/OneReward",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "vision-language model",
+    "generative reward model",
+    "multi-task generation",
+    "mask-guided image generation",
+    "image fill",
+    "image extend",
+    "object removal",
+    "text rendering",
+    "multi-task reinforcement learning",
+    "Seedream 3.0 Fill"
+  ],
+  "authors": [
+    "Yuan Gong",
+    "Xionghui Wang",
+    "Jie Wu",
+    "Shiyin Wang",
+    "Yitong Wang",
+    "Xinglong Wu"
+  ]
+}

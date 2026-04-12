@@ -1,0 +1,29 @@
+{
+  "id": "2509.06285",
+  "title": "DCReg: Decoupled Characterization for Efficient Degenerate LiDAR\n  Registration",
+  "abstract": "LiDAR point cloud registration is fundamental to robotic perception and\nnavigation. However, in geometrically degenerate or narrow environments,\nregistration problems become ill-conditioned, leading to unstable solutions and\ndegraded accuracy. While existing approaches attempt to handle these issues,\nthey fail to address the core challenge: accurately detection, interpret, and\nresolve this ill-conditioning, leading to missed detections or corrupted\nsolutions. In this study, we introduce DCReg, a principled framework that\nsystematically addresses the ill-conditioned registration problems through\nthree integrated innovations. First, DCReg achieves reliable ill-conditioning\ndetection by employing a Schur complement decomposition to the hessian matrix.\nThis technique decouples the registration problem into clean rotational and\ntranslational subspaces, eliminating coupling effects that mask degeneracy\npatterns in conventional analyses. Second, within these cleanly subspaces, we\ndevelop quantitative characterization techniques that establish explicit\nmappings between mathematical eigenspaces and physical motion directions,\nproviding actionable insights about which specific motions lack constraints.\nFinally, leveraging this clean subspace, we design a targeted mitigation\nstrategy: a novel preconditioner that selectively stabilizes only the\nidentified ill-conditioned directions while preserving all well-constrained\ninformation in observable space. This enables efficient and robust optimization\nvia the Preconditioned Conjugate Gradient method with a single physical\ninterpretable parameter. Extensive experiments demonstrate DCReg achieves at\nleast 20% - 50% improvement in localization accuracy and 5-100 times speedup\nover state-of-the-art methods across diverse environments. Our implementation\nwill be available at https://github.com/JokerJohn/DCReg.",
+  "hf_url": "https://huggingface.co/papers/2509.06285",
+  "arxiv_url": "https://arxiv.org/abs/2509.06285",
+  "published_at": "2025-09-08T02:12:54.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/JokerJohn/DCReg",
+  "org": null,
+  "tags": [
+    "Schur complement decomposition",
+    "hessian matrix",
+    "rotational subspace",
+    "translational subspace",
+    "eigenspaces",
+    "motion directions",
+    "preconditioner",
+    "Preconditioned Conjugate Gradient method"
+  ],
+  "authors": [
+    "Xiangcheng Hu",
+    "Xieyuanli Chen",
+    "Mingkai Jia",
+    "Jin Wu",
+    "Ping Tan",
+    "Steven L. Waslander"
+  ]
+}

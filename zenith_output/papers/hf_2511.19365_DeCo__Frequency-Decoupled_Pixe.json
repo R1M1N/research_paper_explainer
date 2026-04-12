@@ -1,0 +1,32 @@
+{
+  "id": "2511.19365",
+  "title": "DeCo: Frequency-Decoupled Pixel Diffusion for End-to-End Image Generation",
+  "abstract": "Pixel diffusion aims to generate images directly in pixel space in an end-to-end fashion. This approach avoids the limitations of VAE in the two-stage latent diffusion, offering higher model capacity. Existing pixel diffusion models suffer from slow training and inference, as they usually model both high-frequency signals and low-frequency semantics within a single diffusion transformer (DiT). To pursue a more efficient pixel diffusion paradigm, we propose the frequency-DeCoupled pixel diffusion framework. With the intuition to decouple the generation of high and low frequency components, we leverage a lightweight pixel decoder to generate high-frequency details conditioned on semantic guidance from the DiT. This thus frees the DiT to specialize in modeling low-frequency semantics. In addition, we introduce a frequency-aware flow-matching loss that emphasizes visually salient frequencies while suppressing insignificant ones. Extensive experiments show that DeCo achieves superior performance among pixel diffusion models, attaining FID of 1.62 (256x256) and 2.22 (512x512) on ImageNet, closing the gap with latent diffusion methods. Furthermore, our pretrained text-to-image model achieves a leading overall score of 0.86 on GenEval in system-level comparison. Codes are publicly available at https://github.com/Zehong-Ma/DeCo.",
+  "hf_url": "https://huggingface.co/papers/2511.19365",
+  "arxiv_url": "https://arxiv.org/abs/2511.19365",
+  "published_at": "2025-11-24T17:59:06.000Z",
+  "upvotes": 64,
+  "github_url": "https://github.com/Zehong-Ma/DeCo",
+  "org": "PekingUniversity",
+  "tags": [
+    "pixel diffusion",
+    "pixel space",
+    "VAE",
+    "latent diffusion",
+    "diffusion transformer (DiT)",
+    "frequency-DeCoupled pixel diffusion",
+    "lightweight pixel decoder",
+    "semantic guidance",
+    "frequency-aware flow-matching loss",
+    "FID",
+    "ImageNet",
+    "GenEval"
+  ],
+  "authors": [
+    "Zehong Ma",
+    "Longhui Wei",
+    "Shuai Wang",
+    "Shiliang Zhang",
+    "Qi Tian"
+  ]
+}

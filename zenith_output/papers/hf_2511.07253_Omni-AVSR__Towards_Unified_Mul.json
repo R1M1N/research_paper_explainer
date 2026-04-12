@@ -1,0 +1,31 @@
+{
+  "id": "2511.07253",
+  "title": "Omni-AVSR: Towards Unified Multimodal Speech Recognition with Large\n  Language Models",
+  "abstract": "Large language models (LLMs) have recently achieved impressive results in\nspeech recognition across multiple modalities, including Auditory Speech\nRecognition (ASR), Visual Speech Recognition (VSR), and Audio-Visual Speech\nRecognition (AVSR). Despite this progress, current LLM-based approaches\ntypically address each task independently, training separate models that raise\ncomputational and deployment resource use while missing potential cross-task\nsynergies. They also rely on fixed-rate token compression, which restricts\nflexibility in balancing accuracy with efficiency. These limitations highlight\nthe need for a unified framework that can support ASR, VSR, and AVSR while\nenabling elastic inference. To this end, we present Omni-AVSR, a unified\naudio-visual LLM that combines efficient multi-granularity training with\nparameter-efficient adaptation. Specifically, we adapt the matryoshka\nrepresentation learning paradigm to efficiently train across multiple audio and\nvisual granularities, reducing its inherent training resource use. Furthermore,\nwe explore three LoRA-based strategies for adapting the backbone LLM, balancing\nshared and task-specific specialization. Experiments on LRS2 and LRS3 show that\nOmni-AVSR achieves comparable or superior accuracy to state-of-the-art\nbaselines while training a single model at substantially lower training and\ndeployment resource use. The model also remains robust under acoustic noise,\nand we analyze its scaling behavior as LLM size increases, providing insights\ninto the trade-off between performance and efficiency.",
+  "hf_url": "https://huggingface.co/papers/2511.07253",
+  "arxiv_url": "https://arxiv.org/abs/2511.07253",
+  "published_at": "2025-11-10T16:03:44.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/umbertocappellazzo/Omni-AVSR",
+  "org": "ImperialCollegeLondon",
+  "tags": [
+    "LLMs",
+    "Auditory Speech Recognition (ASR)",
+    "Visual Speech Recognition (VSR)",
+    "Audio-Visual Speech Recognition (AVSR)",
+    "matryoshka representation learning",
+    "multi-granularity training",
+    "parameter-efficient adaptation",
+    "LoRA",
+    "LRS2",
+    "LRS3",
+    "acoustic noise"
+  ],
+  "authors": [
+    "Umberto Cappellazzo",
+    "Xubo Liu",
+    "Pingchuan Ma",
+    "Stavros Petridis",
+    "Maja Pantic"
+  ]
+}

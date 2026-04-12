@@ -1,0 +1,27 @@
+{
+  "id": "2511.16301",
+  "title": "Upsample Anything: A Simple and Hard to Beat Baseline for Feature Upsampling",
+  "abstract": "We present Upsample Anything, a lightweight test-time optimization (TTO) framework that restores low-resolution features to high-resolution, pixel-wise outputs without any training. Although Vision Foundation Models demonstrate strong generalization across diverse downstream tasks, their representations are typically downsampled by 14x/16x (e.g., ViT), which limits their direct use in pixel-level applications. Existing feature upsampling approaches depend on dataset-specific retraining or heavy implicit optimization, restricting scalability and generalization. Upsample Anything addresses these issues through a simple per-image optimization that learns an anisotropic Gaussian kernel combining spatial and range cues, effectively bridging Gaussian Splatting and Joint Bilateral Upsampling. The learned kernel acts as a universal, edge-aware operator that transfers seamlessly across architectures and modalities, enabling precise high-resolution reconstruction of features, depth, or probability maps. It runs in only approx0.419 s per 224x224 image and achieves state-of-the-art performance on semantic segmentation, depth estimation, and both depth and probability map upsampling. Project page: https://seominseok0429.github.io/Upsample-Anything/{https://seominseok0429.github.io/Upsample-Anything/}",
+  "hf_url": "https://huggingface.co/papers/2511.16301",
+  "arxiv_url": "https://arxiv.org/abs/2511.16301",
+  "published_at": "2025-11-20T12:27:53.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/seominseok0429/Upsample-Anything-A-Simple-and-Hard-to-Beat-Baseline-for-Feature-Upsampling",
+  "org": null,
+  "tags": [
+    "test-time optimization",
+    "Vision Foundation Models",
+    "feature upsampling",
+    "anisotropic Gaussian kernel",
+    "Gaussian Splatting",
+    "Joint Bilateral Upsampling",
+    "semantic segmentation",
+    "depth estimation",
+    "probability map upsampling"
+  ],
+  "authors": [
+    "Minseok Seo",
+    "Mark Hamilton",
+    "Changick Kim"
+  ]
+}

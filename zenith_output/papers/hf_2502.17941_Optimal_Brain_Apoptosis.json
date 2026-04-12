@@ -1,0 +1,38 @@
+{
+  "id": "2502.17941",
+  "title": "Optimal Brain Apoptosis",
+  "abstract": "The increasing complexity and parameter count of Convolutional Neural\nNetworks (CNNs) and Transformers pose challenges in terms of computational\nefficiency and resource demands. Pruning has been identified as an effective\nstrategy to address these challenges by removing redundant elements such as\nneurons, channels, or connections, thereby enhancing computational efficiency\nwithout heavily compromising performance. This paper builds on the foundational\nwork of Optimal Brain Damage (OBD) by advancing the methodology of parameter\nimportance estimation using the Hessian matrix. Unlike previous approaches that\nrely on approximations, we introduce Optimal Brain Apoptosis (OBA), a novel\npruning method that calculates the Hessian-vector product value directly for\neach parameter. By decomposing the Hessian matrix across network layers and\nidentifying conditions under which inter-layer Hessian submatrices are\nnon-zero, we propose a highly efficient technique for computing the\nsecond-order Taylor expansion of parameters. This approach allows for a more\nprecise pruning process, particularly in the context of CNNs and Transformers,\nas validated in our experiments including VGG19, ResNet32, ResNet50, and\nViT-B/16 on CIFAR10, CIFAR100 and Imagenet datasets. Our code is available at\nhttps://github.com/NEU-REAL/OBA.",
+  "hf_url": "https://huggingface.co/papers/2502.17941",
+  "arxiv_url": "https://arxiv.org/abs/2502.17941",
+  "published_at": "2025-02-25T08:03:04.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/NEU-REAL/OBA",
+  "org": null,
+  "tags": [
+    "Convolutional Neural Networks",
+    "Transformers",
+    "pruning",
+    "Optimal Brain Damage",
+    "Hessian matrix",
+    "Hessian-vector product",
+    "parameter importance",
+    "second-order Taylor expansion",
+    "VGG19",
+    "ResNet32",
+    "ResNet50",
+    "ViT-B/16",
+    "CIFAR10",
+    "CIFAR100",
+    "Imagenet"
+  ],
+  "authors": [
+    "Mingyuan Sun",
+    "Zheng Fang",
+    "Jiaxu Wang",
+    "Junjie Jiang",
+    "Delei Kong",
+    "Chenming Hu",
+    "Yuetong Fang",
+    "Renjing Xu"
+  ]
+}

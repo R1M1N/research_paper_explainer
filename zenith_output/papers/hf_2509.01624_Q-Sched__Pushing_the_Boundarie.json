@@ -1,0 +1,34 @@
+{
+  "id": "2509.01624",
+  "title": "Q-Sched: Pushing the Boundaries of Few-Step Diffusion Models with\n  Quantization-Aware Scheduling",
+  "abstract": "Text-to-image diffusion models are computationally intensive, often requiring\ndozens of forward passes through large transformer backbones. For instance,\nStable Diffusion XL generates high-quality images with 50 evaluations of a\n2.6B-parameter model, an expensive process even for a single batch. Few-step\ndiffusion models reduce this cost to 2-8 denoising steps but still depend on\nlarge, uncompressed U-Net or diffusion transformer backbones, which are often\ntoo costly for full-precision inference without datacenter GPUs. These\nrequirements also limit existing post-training quantization methods that rely\non full-precision calibration. We introduce Q-Sched, a new paradigm for\npost-training quantization that modifies the diffusion model scheduler rather\nthan model weights. By adjusting the few-step sampling trajectory, Q-Sched\nachieves full-precision accuracy with a 4x reduction in model size. To learn\nquantization-aware pre-conditioning coefficients, we propose the JAQ loss,\nwhich combines text-image compatibility with an image quality metric for\nfine-grained optimization. JAQ is reference-free and requires only a handful of\ncalibration prompts, avoiding full-precision inference during calibration.\nQ-Sched delivers substantial gains: a 15.5% FID improvement over the FP16\n4-step Latent Consistency Model and a 16.6% improvement over the FP16 8-step\nPhased Consistency Model, showing that quantization and few-step distillation\nare complementary for high-fidelity generation. A large-scale user study with\nmore than 80,000 annotations further confirms Q-Sched's effectiveness on both\nFLUX.1[schnell] and SDXL-Turbo.",
+  "hf_url": "https://huggingface.co/papers/2509.01624",
+  "arxiv_url": "https://arxiv.org/abs/2509.01624",
+  "published_at": "2025-09-01T17:09:22.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/enyac-group/q-sched",
+  "org": null,
+  "tags": [
+    "text-to-image diffusion models",
+    "transformer backbones",
+    "Stable Diffusion XL",
+    "few-step diffusion models",
+    "U-Net",
+    "diffusion transformer backbones",
+    "post-training quantization",
+    "diffusion model scheduler",
+    "quantization-aware pre-conditioning coefficients",
+    "JAQ loss",
+    "text-image compatibility",
+    "image quality metric",
+    "FID improvement",
+    "Latent Consistency Model",
+    "Phased Consistency Model",
+    "FLUX.1",
+    "SDXL-Turbo"
+  ],
+  "authors": [
+    "Natalia Frumkin",
+    "Diana Marculescu"
+  ]
+}

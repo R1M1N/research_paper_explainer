@@ -1,0 +1,34 @@
+{
+  "id": "2503.18817",
+  "title": "Enhanced OoD Detection through Cross-Modal Alignment of Multi-Modal\n  Representations",
+  "abstract": "Prior research on out-of-distribution detection (OoDD) has primarily focused\non single-modality models. Recently, with the advent of large-scale pretrained\nvision-language models such as CLIP, OoDD methods utilizing such multi-modal\nrepresentations through zero-shot and prompt learning strategies have emerged.\nHowever, these methods typically involve either freezing the pretrained weights\nor only partially tuning them, which can be suboptimal for downstream datasets.\nIn this paper, we highlight that multi-modal fine-tuning (MMFT) can achieve\nnotable OoDD performance. Despite some recent works demonstrating the impact of\nfine-tuning methods for OoDD, there remains significant potential for\nperformance improvement. We investigate the limitation of na\\\"ive fine-tuning\nmethods, examining why they fail to fully leverage the pretrained knowledge.\nOur empirical analysis suggests that this issue could stem from the modality\ngap within in-distribution (ID) embeddings. To address this, we propose a\ntraining objective that enhances cross-modal alignment by regularizing the\ndistances between image and text embeddings of ID data. This adjustment helps\nin better utilizing pretrained textual information by aligning similar\nsemantics from different modalities (i.e., text and image) more closely in the\nhyperspherical representation space. We theoretically demonstrate that the\nproposed regularization corresponds to the maximum likelihood estimation of an\nenergy-based model on a hypersphere. Utilizing ImageNet-1k OoD benchmark\ndatasets, we show that our method, combined with post-hoc OoDD approaches\nleveraging pretrained knowledge (e.g., NegLabel), significantly outperforms\nexisting methods, achieving state-of-the-art OoDD performance and leading ID\naccuracy.",
+  "hf_url": "https://huggingface.co/papers/2503.18817",
+  "arxiv_url": "https://arxiv.org/abs/2503.18817",
+  "published_at": "2025-03-24T16:00:21.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/ma-kjh/CMA-OoDD",
+  "org": null,
+  "tags": [
+    "out-of-distribution detection",
+    "OoDD",
+    "single-modality models",
+    "vision-language models",
+    "CLIP",
+    "zero-shot learning",
+    "prompt learning",
+    "multi-modal fine-tuning",
+    "MMFT",
+    "na\\\"ive fine-tuning",
+    "modality gap",
+    "in-distribution embeddings",
+    "cross-modal alignment",
+    "energy-based model",
+    "hyperspherical representation space",
+    "ImageNet-1k",
+    "NegLabel"
+  ],
+  "authors": [
+    "Jeonghyeon Kim",
+    "Sangheum Hwang"
+  ]
+}

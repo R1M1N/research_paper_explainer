@@ -1,0 +1,28 @@
+{
+  "id": "2505.02823",
+  "title": "MUSAR: Exploring Multi-Subject Customization from Single-Subject Dataset\n  via Attention Routing",
+  "abstract": "Current multi-subject customization approaches encounter two critical\nchallenges: the difficulty in acquiring diverse multi-subject training data,\nand attribute entanglement across different subjects. To bridge these gaps, we\npropose MUSAR - a simple yet effective framework to achieve robust\nmulti-subject customization while requiring only single-subject training data.\nFirstly, to break the data limitation, we introduce debiased diptych learning.\nIt constructs diptych training pairs from single-subject images to facilitate\nmulti-subject learning, while actively correcting the distribution bias\nintroduced by diptych construction via static attention routing and dual-branch\nLoRA. Secondly, to eliminate cross-subject entanglement, we introduce dynamic\nattention routing mechanism, which adaptively establishes bijective mappings\nbetween generated images and conditional subjects. This design not only\nachieves decoupling of multi-subject representations but also maintains\nscalable generalization performance with increasing reference subjects.\nComprehensive experiments demonstrate that our MUSAR outperforms existing\nmethods - even those trained on multi-subject dataset - in image quality,\nsubject consistency, and interaction naturalness, despite requiring only\nsingle-subject dataset.",
+  "hf_url": "https://huggingface.co/papers/2505.02823",
+  "arxiv_url": "https://arxiv.org/abs/2505.02823",
+  "published_at": "2025-05-05T17:50:24.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/guozinan126/MUSAR",
+  "org": null,
+  "tags": [
+    "debiased diptych learning",
+    "static attention routing",
+    "dual-branch LoRA",
+    "dynamic attention routing",
+    "bijective mappings",
+    "multi-subject representations",
+    "generalization performance"
+  ],
+  "authors": [
+    "Zinan Guo",
+    "Pengze Zhang",
+    "Yanze Wu",
+    "Chong Mou",
+    "Songtao Zhao",
+    "Qian He"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2503.07216",
+  "title": "FedRand: Enhancing Privacy in Federated Learning with Randomized LoRA\n  Subparameter Updates",
+  "abstract": "Federated Learning (FL) is a widely used framework for training models in a\ndecentralized manner, ensuring that the central server does not have direct\naccess to data from local clients. However, this approach may still fail to\nfully preserve data privacy, as models from local clients are exposed to the\ncentral server during the aggregation process. This issue becomes even more\ncritical when training vision-language models (VLMs) with FL, as VLMs can\neasily memorize training data instances, making them vulnerable to membership\ninference attacks (MIAs). To address this challenge, we propose the FedRand\nframework, which avoids disclosing the full set of client parameters. In this\nframework, each client randomly selects subparameters of Low-Rank Adaptation\n(LoRA) from the server and keeps the remaining counterparts of the LoRA weights\nas private parameters. After training both parameters on the client's private\ndataset, only the non-private client parameters are sent back to the server for\naggregation. This approach mitigates the risk of exposing client-side VLM\nparameters, thereby enhancing data privacy. We empirically validate that\nFedRand improves robustness against MIAs compared to relevant baselines while\nachieving accuracy comparable to methods that communicate full LoRA parameters\nacross several benchmark datasets.",
+  "hf_url": "https://huggingface.co/papers/2503.07216",
+  "arxiv_url": "https://arxiv.org/abs/2503.07216",
+  "published_at": "2025-03-10T11:55:50.000Z",
+  "upvotes": 32,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Federated Learning",
+    "vision-language models",
+    "membership inference attacks",
+    "Low-Rank Adaptation",
+    "LoRA",
+    "FedRand"
+  ],
+  "authors": [
+    "Sangwoo Park",
+    "Seanie Lee",
+    "Byungjoo Kim",
+    "Sung Ju Hwang"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2602.01725",
+  "title": "SafePred: A Predictive Guardrail for Computer-Using Agents via World Models",
+  "abstract": "With the widespread deployment of Computer-using Agents (CUAs) in complex real-world environments, prevalent long-term risks often lead to severe and irreversible consequences. Most existing guardrails for CUAs adopt a reactive approach, constraining agent behavior only within the current observation space. While these guardrails can prevent immediate short-term risks (e.g., clicking on a phishing link), they cannot proactively avoid long-term risks: seemingly reasonable actions can lead to high-risk consequences that emerge with a delay (e.g., cleaning logs leads to future audits being untraceable), which reactive guardrails cannot identify within the current observation space. To address these limitations, we propose a predictive guardrail approach, with the core idea of aligning predicted future risks with current decisions. Based on this approach, we present SafePred, a predictive guardrail framework for CUAs that establishes a risk-to-decision loop to ensure safe agent behavior. SafePred supports two key abilities: (1) Short- and long-term risk prediction: by using safety policies as the basis for risk prediction, SafePred leverages the prediction capability of the world model to generate semantic representations of both short-term and long-term risks, thereby identifying and pruning actions that lead to high-risk states; (2) Decision optimization: translating predicted risks into actionable safe decision guidances through step-level interventions and task-level re-planning. Extensive experiments show that SafePred significantly reduces high-risk behaviors, achieving over 97.6% safety performance and improving task utility by up to 21.4% compared with reactive baselines.",
+  "hf_url": "https://huggingface.co/papers/2602.01725",
+  "arxiv_url": "https://arxiv.org/abs/2602.01725",
+  "published_at": "2026-02-02T07:04:06.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/YurunChen/SafePred",
+  "org": "ZhejiangUniversity",
+  "tags": [
+    "Computer-using Agents",
+    "predictive guardrail approach",
+    "risk-to-decision loop",
+    "safety policies",
+    "world model",
+    "semantic representations",
+    "risk prediction",
+    "decision optimization",
+    "step-level interventions",
+    "task-level re-planning"
+  ],
+  "authors": [
+    "Yurun Chen",
+    "Zeyi Liao",
+    "Ping Yin",
+    "Taotao Xie",
+    "Keting Yin",
+    "Shengyu Zhang"
+  ]
+}

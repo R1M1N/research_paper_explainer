@@ -1,0 +1,34 @@
+{
+  "id": "2505.13389",
+  "title": "Faster Video Diffusion with Trainable Sparse Attention",
+  "abstract": "Scaling video diffusion transformers (DiTs) is limited by their quadratic 3D\nattention, even though most of the attention mass concentrates on a small\nsubset of positions. We turn this observation into VSA, a trainable,\nhardware-efficient sparse attention that replaces full attention at both\ntraining and inference. In VSA, a lightweight coarse stage pools tokens into\ntiles and identifies high-weight critical tokens; a fine stage computes\ntoken-level attention only inside those tiles subjecting to block computing\nlayout to ensure hard efficiency. This leads to a single differentiable kernel\nthat trains end-to-end, requires no post-hoc profiling, and sustains 85\\% of\nFlashAttention3 MFU. We perform a large sweep of ablation studies and\nscaling-law experiments by pretraining DiTs from 60M to 1.4B parameters. VSA\nreaches a Pareto point that cuts training FLOPS by 2.53times with no drop in\ndiffusion loss. Retrofitting the open-source Wan-2.1 model speeds up attention\ntime by 6times and lowers end-to-end generation time from 31s to 18s with\ncomparable quality. These results establish trainable sparse attention as a\npractical alternative to full attention and a key enabler for further scaling\nof video diffusion models.",
+  "hf_url": "https://huggingface.co/papers/2505.13389",
+  "arxiv_url": "https://arxiv.org/abs/2505.13389",
+  "published_at": "2025-05-19T17:30:13.000Z",
+  "upvotes": 38,
+  "github_url": "https://github.com/hao-ai-lab/FastVideo",
+  "org": null,
+  "tags": [
+    "video diffusion transformers",
+    "DiTs",
+    "quadratic 3D attention",
+    "VSA",
+    "token-level attention",
+    "block computing",
+    "FlashAttention3",
+    "MFU",
+    "FLOPS",
+    "diffusion loss",
+    "Wan-2.1 model"
+  ],
+  "authors": [
+    "Peiyuan Zhang",
+    "Haofeng Huang",
+    "Yongqi Chen",
+    "Will Lin",
+    "Zhengzhong Liu",
+    "Ion Stoica",
+    "Eric P. Xing",
+    "Hao Zhang"
+  ]
+}

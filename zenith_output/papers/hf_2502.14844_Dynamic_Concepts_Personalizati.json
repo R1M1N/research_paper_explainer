@@ -1,0 +1,30 @@
+{
+  "id": "2502.14844",
+  "title": "Dynamic Concepts Personalization from Single Videos",
+  "abstract": "Personalizing generative text-to-image models has seen remarkable progress,\nbut extending this personalization to text-to-video models presents unique\nchallenges. Unlike static concepts, personalizing text-to-video models has the\npotential to capture dynamic concepts, i.e., entities defined not only by their\nappearance but also by their motion. In this paper, we introduce\nSet-and-Sequence, a novel framework for personalizing Diffusion Transformers\n(DiTs)-based generative video models with dynamic concepts. Our approach\nimposes a spatio-temporal weight space within an architecture that does not\nexplicitly separate spatial and temporal features. This is achieved in two key\nstages. First, we fine-tune Low-Rank Adaptation (LoRA) layers using an\nunordered set of frames from the video to learn an identity LoRA basis that\nrepresents the appearance, free from temporal interference. In the second\nstage, with the identity LoRAs frozen, we augment their coefficients with\nMotion Residuals and fine-tune them on the full video sequence, capturing\nmotion dynamics. Our Set-and-Sequence framework results in a spatio-temporal\nweight space that effectively embeds dynamic concepts into the video model's\noutput domain, enabling unprecedented editability and compositionality while\nsetting a new benchmark for personalizing dynamic concepts.",
+  "hf_url": "https://huggingface.co/papers/2502.14844",
+  "arxiv_url": "https://arxiv.org/abs/2502.14844",
+  "published_at": "2025-02-20T18:53:39.000Z",
+  "upvotes": 16,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Diffusion Transformers",
+    "Low-Rank Adaptation",
+    "Motion Residuals",
+    "spatio-temporal weight space",
+    "identity LoRA",
+    "spatial identities",
+    "motion dynamics"
+  ],
+  "authors": [
+    "Rameen Abdal",
+    "Or Patashnik",
+    "Ivan Skorokhodov",
+    "Willi Menapace",
+    "Aliaksandr Siarohin",
+    "Sergey Tulyakov",
+    "Daniel Cohen-Or",
+    "Kfir Aberman"
+  ]
+}

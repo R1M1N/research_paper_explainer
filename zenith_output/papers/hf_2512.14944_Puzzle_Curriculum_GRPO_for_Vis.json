@@ -1,0 +1,42 @@
+{
+  "id": "2512.14944",
+  "title": "Puzzle Curriculum GRPO for Vision-Centric Reasoning",
+  "abstract": "Recent reinforcement learning (RL) approaches like outcome-supervised GRPO have advanced chain-of-thought reasoning in Vision Language Models (VLMs), yet key issues linger: (i) reliance on costly and noisy hand-curated annotations or external verifiers; (ii) flat and sparse reward schemes in GRPO; and (iii) logical inconsistency between a chain's reasoning and its final answer. We present Puzzle Curriculum GRPO (PC-GRPO), a supervision-free recipe for RL with Verifiable Rewards (RLVR) that strengthens visual reasoning in VLMs without annotations or external verifiers. PC-GRPO replaces labels with three self-supervised puzzle environments: PatchFit, Rotation (with binary rewards) and Jigsaw (with graded partial credit mitigating reward sparsity). To counter flat rewards and vanishing group-relative advantages, we introduce a difficulty-aware curriculum that dynamically weights samples and peaks at medium difficulty. We further monitor Reasoning-Answer Consistency (RAC) during post-training: mirroring reports for vanilla GRPO in LLMs, RAC typically rises early then degrades; our curriculum delays this decline, and consistency-enforcing reward schemes further boost RAC. RAC correlates with downstream accuracy. Across diverse benchmarks and on Qwen-7B and Qwen-3B backbones, PC-GRPO improves reasoning quality, training stability, and end-task accuracy, offering a practical path to scalable, verifiable, and interpretable RL post-training for VLMs.",
+  "hf_url": "https://huggingface.co/papers/2512.14944",
+  "arxiv_url": "https://arxiv.org/abs/2512.14944",
+  "published_at": "2025-12-16T22:17:25.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/SamsungLabs/PC-GRPO",
+  "org": "SamsungResearch",
+  "tags": [
+    "reinforcement learning",
+    "outcome-supervised GRPO",
+    "chain-of-thought reasoning",
+    "Vision Language Models",
+    "self-supervised",
+    "PatchFit",
+    "Rotation",
+    "Jigsaw",
+    "graded partial credit",
+    "reward sparsity",
+    "difficulty-aware curriculum",
+    "Reasoning-Answer Consistency",
+    "LLMs",
+    "Qwen-7B",
+    "Qwen-3B",
+    "verifiable rewards",
+    "post-training"
+  ],
+  "authors": [
+    "Ahmadreza Jeddi",
+    "Hakki Can Karaimer",
+    "Hue Nguyen",
+    "Zhongling Wang",
+    "Ke Zhao",
+    "Javad Rajabi",
+    "Ran Zhang",
+    "Raghav Goyal",
+    "Babak Taati",
+    "Radek Grzeszczuk"
+  ]
+}

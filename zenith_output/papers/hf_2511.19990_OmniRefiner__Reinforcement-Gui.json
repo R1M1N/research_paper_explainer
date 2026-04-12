@@ -1,0 +1,28 @@
+{
+  "id": "2511.19990",
+  "title": "OmniRefiner: Reinforcement-Guided Local Diffusion Refinement",
+  "abstract": "Reference-guided image generation has progressed rapidly, yet current diffusion models still struggle to preserve fine-grained visual details when refining a generated image using a reference. This limitation arises because VAE-based latent compression inherently discards subtle texture information, causing identity- and attribute-specific cues to vanish. Moreover, post-editing approaches that amplify local details based on existing methods often produce results inconsistent with the original image in terms of lighting, texture, or shape. To address this, we introduce , a detail-aware refinement framework that performs two consecutive stages of reference-driven correction to enhance pixel-level consistency. We first adapt a single-image diffusion editor by fine-tuning it to jointly ingest the draft image and the reference image, enabling globally coherent refinement while maintaining structural fidelity. We then apply reinforcement learning to further strengthen localized editing capability, explicitly optimizing for detail accuracy and semantic consistency. Extensive experiments demonstrate that  significantly improves reference alignment and fine-grained detail preservation, producing faithful and visually coherent edits that surpass both open-source and commercial models on challenging reference-guided restoration benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2511.19990",
+  "arxiv_url": "https://arxiv.org/abs/2511.19990",
+  "published_at": "2025-11-25T06:57:49.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/yaoliliu/OmniRefiner",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "VAE",
+    "latent compression",
+    "reference-guided image generation",
+    "single-image diffusion editor",
+    "reinforcement learning",
+    "pixel-level consistency",
+    "reference alignment",
+    "fine-grained detail preservation"
+  ],
+  "authors": [
+    "Yaoli Liu",
+    "Ziheng Ouyang",
+    "Shengtao Lou",
+    "Yiren Song"
+  ]
+}

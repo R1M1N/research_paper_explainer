@@ -1,0 +1,38 @@
+{
+  "id": "2503.01836",
+  "title": "CrowdSelect: Synthetic Instruction Data Selection with Multi-LLM Wisdom",
+  "abstract": "Distilling advanced Large Language Models' instruction-following capabilities\ninto smaller models using a selected subset has become a mainstream approach in\nmodel training. While existing synthetic instruction data selection strategies\nrely mainly on single-dimensional signals (i.e., reward scores, model\nperplexity), they fail to capture the complexity of instruction-following\nacross diverse fields. Therefore, we investigate more diverse signals to\ncapture comprehensive instruction-response pair characteristics and propose\nthree foundational metrics that leverage Multi-LLM wisdom, informed by (1)\ndiverse LLM responses and (2) reward model assessment. Building upon base\nmetrics, we propose CrowdSelect, an integrated metric incorporating a\nclustering-based approach to maintain response diversity. Our comprehensive\nexperiments demonstrate that our foundation metrics consistently improve\nperformance across 4 base models on MT-bench and Arena-Hard. CrowdSelect,\nefficiently incorporating all metrics, achieves state-of-the-art performance in\nboth Full and LoRA fine-tuning, showing improvements of 4.81% on Arena-Hard and\n11.1% on MT-bench with Llama-3.2-3b-instruct. We hope our findings will bring\nvaluable insights for future research in this direction. Code are available at\nhttps://github.com/listentm/crowdselect.",
+  "hf_url": "https://huggingface.co/papers/2503.01836",
+  "arxiv_url": "https://arxiv.org/abs/2503.01836",
+  "published_at": "2025-03-03T18:56:44.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/listentm/crowdselect",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "instruction-following",
+    "synthetic instruction data",
+    "reward scores",
+    "model perplexity",
+    "multi-dimensional signals",
+    "Multi-LLM wisdom",
+    "LLM responses",
+    "reward model assessment",
+    "CrowdSelect",
+    "clustering-based approach",
+    "response diversity",
+    "MT-bench",
+    "Arena-Hard",
+    "Full fine-tuning",
+    "LoRA fine-tuning"
+  ],
+  "authors": [
+    "Yisen Li",
+    "Lingfeng Yang",
+    "Wenxuan Shen",
+    "Pan Zhou",
+    "Yao Wan",
+    "Weiwei Lin",
+    "Dongping Chen"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2502.03738",
+  "title": "Scaling Laws in Patchification: An Image Is Worth 50,176 Tokens And More",
+  "abstract": "Since the introduction of Vision Transformer (ViT), patchification has long\nbeen regarded as a de facto image tokenization approach for plain visual\narchitectures. By compressing the spatial size of images, this approach can\neffectively shorten the token sequence and reduce the computational cost of\nViT-like plain architectures. In this work, we aim to thoroughly examine the\ninformation loss caused by this patchification-based compressive encoding\nparadigm and how it affects visual understanding. We conduct extensive patch\nsize scaling experiments and excitedly observe an intriguing scaling law in\npatchification: the models can consistently benefit from decreased patch sizes\nand attain improved predictive performance, until it reaches the minimum patch\nsize of 1x1, i.e., pixel tokenization. This conclusion is broadly applicable\nacross different vision tasks, various input scales, and diverse architectures\nsuch as ViT and the recent Mamba models. Moreover, as a by-product, we discover\nthat with smaller patches, task-specific decoder heads become less critical for\ndense prediction. In the experiments, we successfully scale up the visual\nsequence to an exceptional length of 50,176 tokens, achieving a competitive\ntest accuracy of 84.6% with a base-sized model on the ImageNet-1k benchmark. We\nhope this study can provide insights and theoretical foundations for future\nworks of building non-compressive vision models. Code is available at\nhttps://github.com/wangf3014/Patch_Scaling.",
+  "hf_url": "https://huggingface.co/papers/2502.03738",
+  "arxiv_url": "https://arxiv.org/abs/2502.03738",
+  "published_at": "2025-02-06T03:01:38.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/wangf3014/Patch_Scaling",
+  "org": null,
+  "tags": [
+    "Vision Transformer",
+    "ViT",
+    "patchification",
+    "image tokenization",
+    "compressive encoding",
+    "scaling law",
+    "predictive performance",
+    "pixel tokenization",
+    "task-specific decoder heads",
+    "dense prediction",
+    "Mamba models",
+    "visual sequence",
+    "ImageNet-1k"
+  ],
+  "authors": [
+    "Feng Wang",
+    "Yaodong Yu",
+    "Guoyizhe Wei",
+    "Wei Shao",
+    "Yuyin Zhou",
+    "Alan Yuille",
+    "Cihang Xie"
+  ]
+}

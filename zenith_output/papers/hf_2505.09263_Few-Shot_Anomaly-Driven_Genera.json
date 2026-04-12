@@ -1,0 +1,31 @@
+{
+  "id": "2505.09263",
+  "title": "Few-Shot Anomaly-Driven Generation for Anomaly Classification and\n  Segmentation",
+  "abstract": "Anomaly detection is a practical and challenging task due to the scarcity of\nanomaly samples in industrial inspection. Some existing anomaly detection\nmethods address this issue by synthesizing anomalies with noise or external\ndata. However, there is always a large semantic gap between synthetic and\nreal-world anomalies, resulting in weak performance in anomaly detection. To\nsolve the problem, we propose a few-shot Anomaly-driven Generation (AnoGen)\nmethod, which guides the diffusion model to generate realistic and diverse\nanomalies with only a few real anomalies, thereby benefiting training anomaly\ndetection models. Specifically, our work is divided into three stages. In the\nfirst stage, we learn the anomaly distribution based on a few given real\nanomalies and inject the learned knowledge into an embedding. In the second\nstage, we use the embedding and given bounding boxes to guide the diffusion\nmodel to generate realistic and diverse anomalies on specific objects (or\ntextures). In the final stage, we propose a weakly-supervised anomaly detection\nmethod to train a more powerful model with generated anomalies. Our method\nbuilds upon DRAEM and DesTSeg as the foundation model and conducts experiments\non the commonly used industrial anomaly detection dataset, MVTec. The\nexperiments demonstrate that our generated anomalies effectively improve the\nmodel performance of both anomaly classification and segmentation tasks\nsimultaneously, \\eg, DRAEM and DseTSeg achieved a 5.8\\% and 1.5\\% improvement\nin AU-PR metric on segmentation task, respectively. The code and generated\nanomalous data are available at https://github.com/gaobb/AnoGen.",
+  "hf_url": "https://huggingface.co/papers/2505.09263",
+  "arxiv_url": "https://arxiv.org/abs/2505.09263",
+  "published_at": "2025-05-14T10:25:06.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/gaobb/anogen",
+  "org": null,
+  "tags": [
+    "few-shot Anomaly-driven Generation",
+    "AnoGen",
+    "diffusion model",
+    "anomaly distribution",
+    "embedding",
+    "bounding boxes",
+    "weakly-supervised anomaly detection",
+    "DRAEM",
+    "DesTSeg",
+    "MVTec",
+    "AU-PR metric"
+  ],
+  "authors": [
+    "Guan Gui",
+    "Bin-Bin Gao",
+    "Jun Liu",
+    "Chengjie Wang",
+    "Yunsheng Wu"
+  ]
+}

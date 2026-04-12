@@ -1,0 +1,30 @@
+{
+  "id": "2509.22650",
+  "title": "RefAM: Attention Magnets for Zero-Shot Referral Segmentation",
+  "abstract": "Most existing approaches to referring segmentation achieve strong performance\nonly through fine-tuning or by composing multiple pre-trained models, often at\nthe cost of additional training and architectural modifications. Meanwhile,\nlarge-scale generative diffusion models encode rich semantic information,\nmaking them attractive as general-purpose feature extractors. In this work, we\nintroduce a new method that directly exploits features, attention scores, from\ndiffusion transformers for downstream tasks, requiring neither architectural\nmodifications nor additional training. To systematically evaluate these\nfeatures, we extend benchmarks with vision-language grounding tasks spanning\nboth images and videos. Our key insight is that stop words act as attention\nmagnets: they accumulate surplus attention and can be filtered to reduce noise.\nMoreover, we identify global attention sinks (GAS) emerging in deeper layers\nand show that they can be safely suppressed or redirected onto auxiliary\ntokens, leading to sharper and more accurate grounding maps. We further propose\nan attention redistribution strategy, where appended stop words partition\nbackground activations into smaller clusters, yielding sharper and more\nlocalized heatmaps. Building on these findings, we develop RefAM, a simple\ntraining-free grounding framework that combines cross-attention maps, GAS\nhandling, and redistribution. Across zero-shot referring image and video\nsegmentation benchmarks, our approach consistently outperforms prior methods,\nestablishing a new state of the art without fine-tuning or additional\ncomponents.",
+  "hf_url": "https://huggingface.co/papers/2509.22650",
+  "arxiv_url": "https://arxiv.org/abs/2509.22650",
+  "published_at": "2025-09-26T17:59:57.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion transformers",
+    "attention scores",
+    "vision-language grounding",
+    "global attention sinks",
+    "attention redistribution",
+    "cross-attention maps",
+    "RefAM",
+    "zero-shot referring image and video segmentation"
+  ],
+  "authors": [
+    "Anna Kukleva",
+    "Enis Simsar",
+    "Alessio Tonioni",
+    "Muhammad Ferjad Naeem",
+    "Federico Tombari",
+    "Jan Eric Lenssen",
+    "Bernt Schiele"
+  ]
+}

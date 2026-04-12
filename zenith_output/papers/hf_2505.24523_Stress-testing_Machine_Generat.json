@@ -1,0 +1,32 @@
+{
+  "id": "2505.24523",
+  "title": "Stress-testing Machine Generated Text Detection: Shifting Language\n  Models Writing Style to Fool Detectors",
+  "abstract": "Recent advancements in Generative AI and Large Language Models (LLMs) have\nenabled the creation of highly realistic synthetic content, raising concerns\nabout the potential for malicious use, such as misinformation and manipulation.\nMoreover, detecting Machine-Generated Text (MGT) remains challenging due to the\nlack of robust benchmarks that assess generalization to real-world scenarios.\nIn this work, we present a pipeline to test the resilience of state-of-the-art\nMGT detectors (e.g., Mage, Radar, LLM-DetectAIve) to linguistically informed\nadversarial attacks. To challenge the detectors, we fine-tune language models\nusing Direct Preference Optimization (DPO) to shift the MGT style toward\nhuman-written text (HWT). This exploits the detectors' reliance on stylistic\nclues, making new generations more challenging to detect. Additionally, we\nanalyze the linguistic shifts induced by the alignment and which features are\nused by detectors to detect MGT texts. Our results show that detectors can be\neasily fooled with relatively few examples, resulting in a significant drop in\ndetection performance. This highlights the importance of improving detection\nmethods and making them robust to unseen in-domain texts.",
+  "hf_url": "https://huggingface.co/papers/2505.24523",
+  "arxiv_url": "https://arxiv.org/abs/2505.24523",
+  "published_at": "2025-05-30T12:33:30.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/gpucce/control_mgt",
+  "org": null,
+  "tags": [
+    "Generative AI",
+    "Large Language Models",
+    "Machine-Generated Text",
+    "MGT detectors",
+    "Mage",
+    "Radar",
+    "LLM-DetectAIve",
+    "Direct Preference Optimization",
+    "linguistic shifts",
+    "stylistic clues"
+  ],
+  "authors": [
+    "Andrea Pedrotti",
+    "Michele Papucci",
+    "Cristiano Ciaccio",
+    "Alessio Miaschi",
+    "Giovanni Puccetti",
+    "Felice Dell'Orletta",
+    "Andrea Esuli"
+  ]
+}

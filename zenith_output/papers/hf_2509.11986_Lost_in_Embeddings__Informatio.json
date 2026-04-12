@@ -1,0 +1,31 @@
+{
+  "id": "2509.11986",
+  "title": "Lost in Embeddings: Information Loss in Vision-Language Models",
+  "abstract": "Vision--language models (VLMs) often process visual inputs through a\npretrained vision encoder, followed by a projection into the language model's\nembedding space via a connector component. While crucial for modality fusion,\nthe potential information loss induced by this projection step and its direct\nimpact on model capabilities remain understudied. We introduce two\ncomplementary approaches to examine and quantify this loss by analyzing the\nlatent representation space. First, we evaluate semantic information\npreservation by analyzing changes in k-nearest neighbor relationships between\nimage representations, before and after projection. Second, we directly measure\ninformation loss by reconstructing visual embeddings from the projected\nrepresentation, localizing loss at an image patch level. Experiments reveal\nthat connectors substantially distort the local geometry of visual\nrepresentations, with k-nearest neighbors diverging by 40--60\\%\npost-projection, correlating with degradation in retrieval performance. The\npatch-level embedding reconstruction provides interpretable insights for model\nbehavior on visually grounded question-answering tasks, finding that areas of\nhigh information loss reliably predict instances where models struggle.",
+  "hf_url": "https://huggingface.co/papers/2509.11986",
+  "arxiv_url": "https://arxiv.org/abs/2509.11986",
+  "published_at": "2025-09-15T14:38:06.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/lyan62/vlm-info-loss",
+  "org": null,
+  "tags": [
+    "vision--language models",
+    "pretrained vision encoder",
+    "connector component",
+    "modality fusion",
+    "latent representation space",
+    "semantic information preservation",
+    "k-nearest neighbor relationships",
+    "visual embeddings",
+    "patch-level embedding reconstruction",
+    "visually grounded question-answering tasks"
+  ],
+  "authors": [
+    "Wenyan Li",
+    "Raphael Tang",
+    "Chengzu Li",
+    "Caiqi Zhang",
+    "Ivan Vuli\u0107",
+    "Anders S\u00f8gaard"
+  ]
+}

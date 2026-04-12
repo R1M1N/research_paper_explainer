@@ -1,0 +1,26 @@
+{
+  "id": "2510.05485",
+  "title": "TensorBLEU: Vectorized GPU-based BLEU Score Implementation for\n  Per-Sentence In-Training Evaluation",
+  "abstract": "Modern natural language processing models have achieved unprecedented scale,\nyet the tools for their evaluation often remain a computational bottleneck,\nlimiting the pace of research. This is particularly acute for in-training\nevaluation metrics, such as per-sentence reward signals in Reinforcement\nLearning, which must operate efficiently on batches of token IDs directly on\nthe GPU. In this paper, we introduce TensorBLEU, a novel implementation of the\nBLEU metric designed from the ground up for this specific use case. Our\napproach is fully vectorized for GPU-accelerated, per-sentence computation\nwithin PyTorch and introduces a memory-efficient counting mechanism. By\ncreating a compact, batch-specific dictionary of n-grams using\ntorch.unique, our method avoids the prohibitive memory costs of\ntraditional hashing-based vectorization, making it practical for\nlarge-vocabulary models. We benchmark TensorBLEU against NLTK, the standard\nlibrary for token-ID-based BLEU calculation on the CPU. Experiments show that\nTensorBLEU provides speedups of over 13x on consumer-grade GPUs (NVIDIA T4) and\nexceeding 40x on data-center-class hardware (NVIDIA A100). This performance\ntransforms a significant bottleneck into a negligible part of the training\nloop. By clearly defining its role as a \"Token-ID BLEU\" for development\npurposes and open-sourcing our implementation, we provide a powerful tool for\naccelerating research in areas like RL-based model fine-tuning.",
+  "hf_url": "https://huggingface.co/papers/2510.05485",
+  "arxiv_url": "https://arxiv.org/abs/2510.05485",
+  "published_at": "2025-10-07T01:02:46.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": "ReactiveAI",
+  "tags": [
+    "TensorBLEU",
+    "BLEU metric",
+    "GPU-accelerated",
+    "per-sentence computation",
+    "PyTorch",
+    "memory-efficient",
+    "n-grams",
+    "torch.unique",
+    "token-ID BLEU",
+    "RL-based model fine-tuning"
+  ],
+  "authors": [
+    "Adam Filipek"
+  ]
+}

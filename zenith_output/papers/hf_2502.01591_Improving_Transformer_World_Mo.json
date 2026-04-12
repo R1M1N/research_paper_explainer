@@ -1,0 +1,29 @@
+{
+  "id": "2502.01591",
+  "title": "Improving Transformer World Models for Data-Efficient RL",
+  "abstract": "We present an approach to model-based RL that achieves a new state of the art\nperformance on the challenging Craftax-classic benchmark, an open-world 2D\nsurvival game that requires agents to exhibit a wide range of general abilities\n-- such as strong generalization, deep exploration, and long-term reasoning.\nWith a series of careful design choices aimed at improving sample efficiency,\nour MBRL algorithm achieves a reward of 67.4% after only 1M environment steps,\nsignificantly outperforming DreamerV3, which achieves 53.2%, and, for the first\ntime, exceeds human performance of 65.0%. Our method starts by constructing a\nSOTA model-free baseline, using a novel policy architecture that combines CNNs\nand RNNs. We then add three improvements to the standard MBRL setup: (a) \"Dyna\nwith warmup\", which trains the policy on real and imaginary data, (b) \"nearest\nneighbor tokenizer\" on image patches, which improves the scheme to create the\ntransformer world model (TWM) inputs, and (c) \"block teacher forcing\", which\nallows the TWM to reason jointly about the future tokens of the next timestep.",
+  "hf_url": "https://huggingface.co/papers/2502.01591",
+  "arxiv_url": "https://arxiv.org/abs/2502.01591",
+  "published_at": "2025-02-03T18:25:17.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "CNNs",
+    "RNNs",
+    "Dyna with warmup",
+    "nearest neighbor tokenizer",
+    "transformer world model (TWM)",
+    "block teacher forcing"
+  ],
+  "authors": [
+    "Antoine Dedieu",
+    "Joseph Ortiz",
+    "Xinghua Lou",
+    "Carter Wendelken",
+    "Wolfgang Lehrach",
+    "J Swaroop Guntupalli",
+    "Miguel Lazaro-Gredilla",
+    "Kevin Patrick Murphy"
+  ]
+}

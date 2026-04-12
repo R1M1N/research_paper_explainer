@@ -1,0 +1,36 @@
+{
+  "id": "2510.07313",
+  "title": "WristWorld: Generating Wrist-Views via 4D World Models for Robotic\n  Manipulation",
+  "abstract": "Wrist-view observations are crucial for VLA models as they capture\nfine-grained hand-object interactions that directly enhance manipulation\nperformance. Yet large-scale datasets rarely include such recordings, resulting\nin a substantial gap between abundant anchor views and scarce wrist views.\nExisting world models cannot bridge this gap, as they require a wrist-view\nfirst frame and thus fail to generate wrist-view videos from anchor views\nalone. Amid this gap, recent visual geometry models such as VGGT emerge with\ngeometric and cross-view priors that make it possible to address extreme\nviewpoint shifts. Inspired by these insights, we propose WristWorld, the first\n4D world model that generates wrist-view videos solely from anchor views.\nWristWorld operates in two stages: (i) Reconstruction, which extends VGGT and\nincorporates our Spatial Projection Consistency (SPC) Loss to estimate\ngeometrically consistent wrist-view poses and 4D point clouds; (ii) Generation,\nwhich employs our video generation model to synthesize temporally coherent\nwrist-view videos from the reconstructed perspective. Experiments on Droid,\nCalvin, and Franka Panda demonstrate state-of-the-art video generation with\nsuperior spatial consistency, while also improving VLA performance, raising the\naverage task completion length on Calvin by 3.81% and closing 42.4% of the\nanchor-wrist view gap.",
+  "hf_url": "https://huggingface.co/papers/2510.07313",
+  "arxiv_url": "https://arxiv.org/abs/2510.07313",
+  "published_at": "2025-10-08T17:59:08.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/XuWuLingYu/WristWorld",
+  "org": "PekingUniversity",
+  "tags": [
+    "VGGT",
+    "Spatial Projection Consistency (SPC) Loss",
+    "4D world model",
+    "wrist-view videos",
+    "anchor views",
+    "geometrically consistent wrist-view poses",
+    "4D point clouds",
+    "temporally coherent wrist-view videos",
+    "Droid",
+    "Calvin",
+    "Franka Panda",
+    "task completion length",
+    "anchor-wrist view gap"
+  ],
+  "authors": [
+    "Zezhong Qian",
+    "Xiaowei Chi",
+    "Yuming Li",
+    "Shizun Wang",
+    "Zhiyuan Qin",
+    "Xiaozhu Ju",
+    "Sirui Han",
+    "Shanghang Zhang"
+  ]
+}

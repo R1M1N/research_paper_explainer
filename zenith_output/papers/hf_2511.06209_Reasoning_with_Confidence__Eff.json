@@ -1,0 +1,36 @@
+{
+  "id": "2511.06209",
+  "title": "Reasoning with Confidence: Efficient Verification of LLM Reasoning Steps\n  via Uncertainty Heads",
+  "abstract": "Solving complex tasks usually requires LLMs to generate long multi-step\nreasoning chains. Previous work has shown that verifying the correctness of\nindividual reasoning steps can further improve the performance and efficiency\nof LLMs on such tasks and enhance solution interpretability. However, existing\nverification approaches, such as Process Reward Models (PRMs), are either\ncomputationally expensive, limited to specific domains, or require large-scale\nhuman or model-generated annotations. Thus, we propose a lightweight\nalternative for step-level reasoning verification based on data-driven\nuncertainty scores. We train transformer-based uncertainty quantification heads\n(UHeads) that use the internal states of a frozen LLM to estimate the\nuncertainty of its reasoning steps during generation. The approach is fully\nautomatic: target labels are generated either by another larger LLM (e.g.,\nDeepSeek R1) or in a self-supervised manner by the original model itself.\nUHeads are both effective and lightweight, containing less than 10M parameters.\nAcross multiple domains, including mathematics, planning, and general knowledge\nquestion answering, they match or even surpass the performance of PRMs that are\nup to 810x larger. Our findings suggest that the internal states of LLMs encode\ntheir uncertainty and can serve as reliable signals for reasoning verification,\noffering a promising direction toward scalable and generalizable introspective\nLLMs.",
+  "hf_url": "https://huggingface.co/papers/2511.06209",
+  "arxiv_url": "https://arxiv.org/abs/2511.06209",
+  "published_at": "2025-11-09T03:38:29.000Z",
+  "upvotes": 19,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLMs",
+    "reasoning chains",
+    "verification",
+    "Process Reward Models",
+    "uncertainty scores",
+    "transformer-based",
+    "uncertainty quantification heads",
+    "UHeads",
+    "self-supervised",
+    "generalizable introspective LLMs"
+  ],
+  "authors": [
+    "Jingwei Ni",
+    "Ekaterina Fadeeva",
+    "Tianyi Wu",
+    "Mubashara Akhtar",
+    "Jiaheng Zhang",
+    "Elliott Ash",
+    "Markus Leippold",
+    "Timothy Baldwin",
+    "See-Kiong Ng",
+    "Artem Shelmanov",
+    "Mrinmaya Sachan"
+  ]
+}

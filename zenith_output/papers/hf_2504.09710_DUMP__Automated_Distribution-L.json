@@ -1,0 +1,31 @@
+{
+  "id": "2504.09710",
+  "title": "DUMP: Automated Distribution-Level Curriculum Learning for RL-based LLM\n  Post-training",
+  "abstract": "Recent advances in reinforcement learning (RL)-based post-training have led\nto notable improvements in large language models (LLMs), particularly in\nenhancing their reasoning capabilities to handle complex tasks. However, most\nexisting methods treat the training data as a unified whole, overlooking the\nfact that modern LLM training often involves a mixture of data from diverse\ndistributions-varying in both source and difficulty. This heterogeneity\nintroduces a key challenge: how to adaptively schedule training across\ndistributions to optimize learning efficiency. In this paper, we present a\nprincipled curriculum learning framework grounded in the notion of\ndistribution-level learnability. Our core insight is that the magnitude of\npolicy advantages reflects how much a model can still benefit from further\ntraining on a given distribution. Based on this, we propose a\ndistribution-level curriculum learning framework for RL-based LLM\npost-training, which leverages the Upper Confidence Bound (UCB) principle to\ndynamically adjust sampling probabilities for different distrubutions. This\napproach prioritizes distributions with either high average advantage\n(exploitation) or low sample count (exploration), yielding an adaptive and\ntheoretically grounded training schedule. We instantiate our curriculum\nlearning framework with GRPO as the underlying RL algorithm and demonstrate its\neffectiveness on logic reasoning datasets with multiple difficulties and\nsources. Our experiments show that our framework significantly improves\nconvergence speed and final performance, highlighting the value of\ndistribution-aware curriculum strategies in LLM post-training. Code:\nhttps://github.com/ZhentingWang/DUMP.",
+  "hf_url": "https://huggingface.co/papers/2504.09710",
+  "arxiv_url": "https://arxiv.org/abs/2504.09710",
+  "published_at": "2025-04-13T20:10:27.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/zhentingwang/dump",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "LLM",
+    "curriculum learning",
+    "distribution-level learnability",
+    "Upper Confidence Bound",
+    "UCB",
+    "policy advantages",
+    "convergence speed",
+    "final performance",
+    "distribution-aware curriculum strategies",
+    "GRPO"
+  ],
+  "authors": [
+    "Zhenting Wang",
+    "Guofeng Cui",
+    "Kun Wan",
+    "Wentian Zhao"
+  ]
+}

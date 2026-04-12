@@ -1,0 +1,29 @@
+{
+  "id": "2509.22921",
+  "title": "Rethinking Large Language Model Distillation: A Constrained Markov\n  Decision Process Perspective",
+  "abstract": "We introduce a novel approach to large language model (LLM) distillation by\nformulating it as a constrained reinforcement learning problem. While recent\nwork has begun exploring the integration of task-specific rewards into\ndistillation processes, existing methods typically rely on ad-hoc reward\nweighting. We propose a principled optimization framework that maximizes\ntask-specific rewards while constraining the divergence from the teacher model\nto remain below a specified threshold. Our approach adapts constrained state\naugmented reinforcement learning to the distillation setting, introducing a\nmodified reward function that maintains theoretical guarantees of constraint\nsatisfaction without requiring state augmentation or teacher model access\nduring deployment and without the computational overhead of the dual Lagrangian\nmethods. Through extensive experiments on mathematical reasoning tasks, we\ndemonstrate that our method achieves better constraint satisfaction rates and\nbetter reasoning compared to the soft Lagrangian relaxation baselines while\nmaintaining competitive task performance. Our framework provides a\ntheoretically grounded and practically efficient solution for reward-aware\ndistillation in resource-constrained settings.",
+  "hf_url": "https://huggingface.co/papers/2509.22921",
+  "arxiv_url": "https://arxiv.org/abs/2509.22921",
+  "published_at": "2025-09-26T20:47:49.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": "huawei-noah",
+  "tags": [
+    "large language model (LLM) distillation",
+    "constrained reinforcement learning",
+    "task-specific rewards",
+    "reward weighting",
+    "constrained state augmented reinforcement learning",
+    "reward function",
+    "constraint satisfaction",
+    "soft Lagrangian relaxation",
+    "mathematical reasoning tasks",
+    "resource-constrained settings"
+  ],
+  "authors": [
+    "Matthieu Zimmer",
+    "Xiaotong Ji",
+    "Tu Nguyen",
+    "Haitham Bou Ammar"
+  ]
+}

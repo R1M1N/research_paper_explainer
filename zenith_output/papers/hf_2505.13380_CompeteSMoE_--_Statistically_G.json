@@ -1,0 +1,29 @@
+{
+  "id": "2505.13380",
+  "title": "CompeteSMoE -- Statistically Guaranteed Mixture of Experts Training via\n  Competition",
+  "abstract": "Sparse mixture of experts (SMoE) offers an appealing solution to scale up the\nmodel complexity beyond the mean of increasing the network's depth or width.\nHowever, we argue that effective SMoE training remains challenging because of\nthe suboptimal routing process where experts that perform computation do not\ndirectly contribute to the routing process. In this work, we propose\ncompetition, a novel mechanism to route tokens to experts with the highest\nneural response. Theoretically, we show that the competition mechanism enjoys a\nbetter sample efficiency than the traditional softmax routing. Furthermore, we\ndevelop CompeteSMoE, a simple yet effective algorithm to train large language\nmodels by deploying a router to learn the competition policy, thus enjoying\nstrong performances at a low training overhead. Our extensive empirical\nevaluations on both the visual instruction tuning and language pre-training\ntasks demonstrate the efficacy, robustness, and scalability of CompeteSMoE\ncompared to state-of-the-art SMoE strategies. We have made the implementation\navailable at: https://github.com/Fsoft-AIC/CompeteSMoE. This work is an\nimproved version of the previous study at arXiv:2402.02526",
+  "hf_url": "https://huggingface.co/papers/2505.13380",
+  "arxiv_url": "https://arxiv.org/abs/2505.13380",
+  "published_at": "2025-05-19T17:24:26.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/Fsoft-AIC/CompeteSMoE",
+  "org": null,
+  "tags": [
+    "sparse mixture of experts",
+    "SMoE",
+    "competition mechanism",
+    "sample efficiency",
+    "softmax routing",
+    "CompeteSMoE",
+    "visual instruction tuning",
+    "language pre-training"
+  ],
+  "authors": [
+    "Nam V. Nguyen",
+    "Huy Nguyen",
+    "Quang Pham",
+    "Van Nguyen",
+    "Savitha Ramasamy",
+    "Nhat Ho"
+  ]
+}

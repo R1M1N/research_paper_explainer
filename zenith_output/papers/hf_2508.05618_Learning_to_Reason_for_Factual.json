@@ -1,0 +1,33 @@
+{
+  "id": "2508.05618",
+  "title": "Learning to Reason for Factuality",
+  "abstract": "Reasoning Large Language Models (R-LLMs) have significantly advanced complex\nreasoning tasks but often struggle with factuality, generating substantially\nmore hallucinations than their non-reasoning counterparts on long-form\nfactuality benchmarks. However, extending online Reinforcement Learning (RL), a\nkey component in recent R-LLM advancements, to the long-form factuality setting\nposes several unique challenges due to the lack of reliable verification\nmethods. Previous work has utilized automatic factuality evaluation frameworks\nsuch as FActScore to curate preference data in the offline RL setting, yet we\nfind that directly leveraging such methods as the reward in online RL leads to\nreward hacking in multiple ways, such as producing less detailed or relevant\nresponses. We propose a novel reward function that simultaneously considers the\nfactual precision, response detail level, and answer relevance, and applies\nonline RL to learn high quality factual reasoning. Evaluated on six long-form\nfactuality benchmarks, our factual reasoning model achieves an average\nreduction of 23.1 percentage points in hallucination rate, a 23% increase in\nanswer detail level, and no degradation in the overall response helpfulness.",
+  "hf_url": "https://huggingface.co/papers/2508.05618",
+  "arxiv_url": "https://arxiv.org/abs/2508.05618",
+  "published_at": "2025-08-07T17:57:09.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reasoning Large Language Models",
+    "R-LLMs",
+    "Reinforcement Learning",
+    "RL",
+    "online RL",
+    "offline RL",
+    "FActScore",
+    "reward hacking",
+    "factual precision",
+    "answer relevance"
+  ],
+  "authors": [
+    "Xilun Chen",
+    "Ilia Kulikov",
+    "Vincent-Pierre Berges",
+    "Barlas O\u011fuz",
+    "Rulin Shao",
+    "Gargi Ghosh",
+    "Jason Weston",
+    "Wen-tau Yih"
+  ]
+}

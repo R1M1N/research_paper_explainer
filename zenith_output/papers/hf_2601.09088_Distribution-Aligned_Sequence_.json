@@ -1,0 +1,33 @@
+{
+  "id": "2601.09088",
+  "title": "Distribution-Aligned Sequence Distillation for Superior Long-CoT Reasoning",
+  "abstract": "In this report, we introduce DASD-4B-Thinking, a lightweight yet highly capable, fully open-source reasoning model. It achieves SOTA performance among open-source models of comparable scale across challenging benchmarks in mathematics, scientific reasoning, and code generation -- even outperforming several larger models. We begin by critically reexamining a widely adopted distillation paradigm in the community: SFT on teacher-generated responses, also known as sequence-level distillation. Although a series of recent works following this scheme have demonstrated remarkable efficiency and strong empirical performance, they are primarily grounded in the SFT perspective. Consequently, these approaches focus predominantly on designing heuristic rules for SFT data filtering, while largely overlooking the core principle of distillation itself -- enabling the student model to learn the teacher's full output distribution so as to inherit its generalization capability. Specifically, we identify three critical limitations in current practice: i) Inadequate representation of the teacher's sequence-level distribution; ii) Misalignment between the teacher's output distribution and the student's learning capacity; and iii) Exposure bias arising from teacher-forced training versus autoregressive inference. In summary, these shortcomings reflect a systemic absence of explicit teacher-student interaction throughout the distillation process, leaving the essence of distillation underexploited. To address these issues, we propose several methodological innovations that collectively form an enhanced sequence-level distillation training pipeline. Remarkably, DASD-4B-Thinking obtains competitive results using only 448K training samples -- an order of magnitude fewer than those employed by most existing open-source efforts. To support community research, we publicly release our models and the training dataset.",
+  "hf_url": "https://huggingface.co/papers/2601.09088",
+  "arxiv_url": "https://arxiv.org/abs/2601.09088",
+  "published_at": "2026-01-14T02:43:17.000Z",
+  "upvotes": 63,
+  "github_url": "https://github.com/D2I-ai/dasd-thinking",
+  "org": "Alibaba-Apsara",
+  "tags": [
+    "sequence-level distillation",
+    "teacher-student distillation",
+    "SFT",
+    "heuristic rules",
+    "output distribution",
+    "generalization capability",
+    "exposure bias",
+    "teacher-forced training",
+    "autoregressive inference"
+  ],
+  "authors": [
+    "Shaotian Yan",
+    "Kaiyuan Liu",
+    "Chen Shen",
+    "Bing Wang",
+    "Sinan Fan",
+    "Jun Zhang",
+    "Yue Wu",
+    "Zheng Wang",
+    "Jieping Ye"
+  ]
+}

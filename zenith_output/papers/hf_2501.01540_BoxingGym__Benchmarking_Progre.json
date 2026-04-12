@@ -1,0 +1,33 @@
+{
+  "id": "2501.01540",
+  "title": "BoxingGym: Benchmarking Progress in Automated Experimental Design and\n  Model Discovery",
+  "abstract": "Understanding the world and explaining it with scientific theories is a\ncentral aspiration of artificial intelligence research. Proposing theories,\ndesigning experiments to test them, and then revising them based on data are\nfundamental to scientific discovery. Despite the significant promise of\nLLM-based scientific agents, no benchmarks systematically test LLM's ability to\npropose scientific models, collect experimental data, and revise them in light\nof new data. We introduce BoxingGym, a benchmark with 10 environments for\nsystematically evaluating both experimental design (e.g. collecting data to\ntest a scientific theory) and model discovery (e.g. proposing and revising\nscientific theories). To enable tractable and quantitative evaluation, we\nimplement each environment as a generative probabilistic model with which a\nscientific agent can run interactive experiments. These probabilistic models\nare drawn from various real-world scientific domains ranging from psychology to\necology. To quantitatively evaluate a scientific agent's ability to collect\ninformative experimental data, we compute the expected information gain (EIG),\nan information-theoretic quantity which measures how much an experiment reduces\nuncertainty about the parameters of a generative model. A good scientific\ntheory is a concise and predictive explanation. Therefore, to quantitatively\nevaluate model discovery, we ask a scientific agent to explain their model and\nthen assess whether this explanation enables another scientific agent to make\nreliable predictions about this environment. In addition to this\nexplanation-based evaluation, we compute standard model evaluation metrics such\nas prediction errors. We find that current LLMs, such as GPT-4o, struggle with\nboth experimental design and model discovery. We find that augmenting the\nLLM-based agent with an explicit statistical model does not reliably improve\nthese results.",
+  "hf_url": "https://huggingface.co/papers/2501.01540",
+  "arxiv_url": "https://arxiv.org/abs/2501.01540",
+  "published_at": "2025-01-02T21:15:57.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/kanishkg/boxing-gym",
+  "org": null,
+  "tags": [
+    "LLM-based scientific agents",
+    "BoxingGym",
+    "experimental design",
+    "model discovery",
+    "generative probabilistic models",
+    "expected information gain (EIG)",
+    "information-theoretic quantity",
+    "scientific agent",
+    "explanation-based evaluation",
+    "model evaluation metrics",
+    "prediction errors"
+  ],
+  "authors": [
+    "Kanishk Gandhi",
+    "Michael Y. Li",
+    "Lyle Goodyear",
+    "Louise Li",
+    "Aditi Bhaskar",
+    "Mohammed Zaman",
+    "Noah D. Goodman"
+  ]
+}

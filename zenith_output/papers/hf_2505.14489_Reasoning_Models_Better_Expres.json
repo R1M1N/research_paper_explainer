@@ -1,0 +1,34 @@
+{
+  "id": "2505.14489",
+  "title": "Reasoning Models Better Express Their Confidence",
+  "abstract": "Despite their strengths, large language models (LLMs) often fail to\ncommunicate their confidence accurately, making it difficult to assess when\nthey might be wrong and limiting their reliability. In this work, we\ndemonstrate that reasoning models-LLMs that engage in extended chain-of-thought\n(CoT) reasoning-exhibit superior performance not only in problem-solving but\nalso in accurately expressing their confidence. Specifically, we benchmark six\nreasoning models across six datasets and find that they achieve strictly better\nconfidence calibration than their non-reasoning counterparts in 33 out of the\n36 settings. Our detailed analysis reveals that these gains in calibration stem\nfrom the slow thinking behaviors of reasoning models-such as exploring\nalternative approaches and backtracking-which enable them to adjust their\nconfidence dynamically throughout their CoT, making it progressively more\naccurate. In particular, we find that reasoning models become increasingly\nbetter calibrated as their CoT unfolds, a trend not observed in non-reasoning\nmodels. Moreover, removing slow thinking behaviors from the CoT leads to a\nsignificant drop in calibration. Lastly, we show that these gains are not\nexclusive to reasoning models-non-reasoning models also benefit when guided to\nperform slow thinking via in-context learning.",
+  "hf_url": "https://huggingface.co/papers/2505.14489",
+  "arxiv_url": "https://arxiv.org/abs/2505.14489",
+  "published_at": "2025-05-20T15:19:00.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/MattYoon/reasoning-models-confidence",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "chain-of-thought",
+    "CoT reasoning",
+    "confidence calibration",
+    "benchmarking",
+    "datasets",
+    "alternative approaches",
+    "backtracking",
+    "in-context learning"
+  ],
+  "authors": [
+    "Dongkeun Yoon",
+    "Seungone Kim",
+    "Sohee Yang",
+    "Sunkyoung Kim",
+    "Soyeon Kim",
+    "Yongil Kim",
+    "Eunbi Choi",
+    "Yireun Kim",
+    "Minjoon Seo"
+  ]
+}

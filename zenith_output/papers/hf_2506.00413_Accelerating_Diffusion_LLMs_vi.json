@@ -1,0 +1,28 @@
+{
+  "id": "2506.00413",
+  "title": "Accelerating Diffusion LLMs via Adaptive Parallel Decoding",
+  "abstract": "The generation speed of LLMs are bottlenecked by autoregressive decoding,\nwhere tokens are predicted sequentially one by one. Alternatively, diffusion\nlarge language models (dLLMs) theoretically allow for parallel token\ngeneration, but in practice struggle to achieve the speed of autoregressive\nmodels without significantly sacrificing quality. We therefore introduce\nadaptive parallel decoding (APD), a novel method that dynamically adjusts the\nnumber of tokens sampled in parallel. We achieve this by defining a\nmultiplicative mixture between the dLLM marginal probabilities and the joint\nprobability of sequences under a small auxiliary autoregressive model. This\ninverts the standard setup of speculative decoding, where the goal is to sample\nfrom a large autoregressive verifier by drafting from a smaller model. We\nfurther optimize APD by enabling KV caching and limiting the size of the masked\ninput. Altogether, our method puts forward three tunable parameters to flexibly\ntradeoff throughput and quality. We show that APD provides markedly higher\nthroughput with minimal quality degradations on downstream benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2506.00413",
+  "arxiv_url": "https://arxiv.org/abs/2506.00413",
+  "published_at": "2025-05-31T06:10:10.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/danielmisrael/apd",
+  "org": null,
+  "tags": [
+    "autoregressive decoding",
+    "diffusion large language models",
+    "dLLMs",
+    "adaptive parallel decoding",
+    "APD",
+    "marginal probabilities",
+    "joint probability",
+    "speculative decoding",
+    "KV caching",
+    "masked input"
+  ],
+  "authors": [
+    "Daniel Israel",
+    "Guy Van den Broeck",
+    "Aditya Grover"
+  ]
+}

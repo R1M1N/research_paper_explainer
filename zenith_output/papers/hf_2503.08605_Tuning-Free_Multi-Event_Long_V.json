@@ -1,0 +1,31 @@
+{
+  "id": "2503.08605",
+  "title": "Tuning-Free Multi-Event Long Video Generation via Synchronized Coupled\n  Sampling",
+  "abstract": "While recent advancements in text-to-video diffusion models enable\nhigh-quality short video generation from a single prompt, generating real-world\nlong videos in a single pass remains challenging due to limited data and high\ncomputational costs. To address this, several works propose tuning-free\napproaches, i.e., extending existing models for long video generation,\nspecifically using multiple prompts to allow for dynamic and controlled content\nchanges. However, these methods primarily focus on ensuring smooth transitions\nbetween adjacent frames, often leading to content drift and a gradual loss of\nsemantic coherence over longer sequences. To tackle such an issue, we propose\nSynchronized Coupled Sampling (SynCoS), a novel inference framework that\nsynchronizes denoising paths across the entire video, ensuring long-range\nconsistency across both adjacent and distant frames. Our approach combines two\ncomplementary sampling strategies: reverse and optimization-based sampling,\nwhich ensure seamless local transitions and enforce global coherence,\nrespectively. However, directly alternating between these samplings misaligns\ndenoising trajectories, disrupting prompt guidance and introducing unintended\ncontent changes as they operate independently. To resolve this, SynCoS\nsynchronizes them through a grounded timestep and a fixed baseline noise,\nensuring fully coupled sampling with aligned denoising paths. Extensive\nexperiments show that SynCoS significantly improves multi-event long video\ngeneration, achieving smoother transitions and superior long-range coherence,\noutperforming previous approaches both quantitatively and qualitatively.",
+  "hf_url": "https://huggingface.co/papers/2503.08605",
+  "arxiv_url": "https://arxiv.org/abs/2503.08605",
+  "published_at": "2025-03-11T16:43:45.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/subin-kim-cv/SynCoS",
+  "org": null,
+  "tags": [
+    "text-to-video diffusion models",
+    "denoising paths",
+    "long-range consistency",
+    "reverse sampling",
+    "optimization-based sampling",
+    "grounded timestep",
+    "fixed baseline noise",
+    "SynCoS",
+    "multi-event long video generation",
+    "smooth transitions",
+    "long-range coherence"
+  ],
+  "authors": [
+    "Subin Kim",
+    "Seoung Wug Oh",
+    "Jui-Hsien Wang",
+    "Joon-Young Lee",
+    "Jinwoo Shin"
+  ]
+}

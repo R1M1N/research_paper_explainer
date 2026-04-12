@@ -1,0 +1,37 @@
+{
+  "id": "2505.19706",
+  "title": "Error Typing for Smarter Rewards: Improving Process Reward Models with\n  Error-Aware Hierarchical Supervision",
+  "abstract": "Large Language Models (LLMs) are prone to hallucination, especially during\nmulti-hop and reasoning-intensive tasks such as mathematical problem solving.\nWhile Outcome Reward Models verify only final answers, Process Reward Models\n(PRMs) score each intermediate step to steer generation toward coherent\nsolutions. We introduce PathFinder-PRM, a novel hierarchical, error-aware\ndiscriminative PRM that first classifies math and consistency errors at each\nstep, then combines these fine-grained signals to estimate step correctness. To\ntrain PathFinder-PRM, we construct a 400K-sample dataset by enriching the\nhuman-annotated PRM800K corpus and RLHFlow Mistral traces with\nthree-dimensional step-level labels. On PRMBench, PathFinder-PRM achieves a new\nstate-of-the-art PRMScore of 67.7, outperforming the prior best (65.5) while\nusing 3 times less data. When applied to reward guided greedy search, our model\nyields prm@8 48.3, a +1.5 point gain over the strongest baseline. These results\ndemonstrate that decoupled error detection and reward estimation not only boost\nfine-grained error detection but also substantially improve end-to-end,\nreward-guided mathematical reasoning with greater data efficiency.",
+  "hf_url": "https://huggingface.co/papers/2505.19706",
+  "arxiv_url": "https://arxiv.org/abs/2505.19706",
+  "published_at": "2025-05-26T08:56:36.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/declare-lab/PathFinder-PRM",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "hallucination",
+    "mathematical problem solving",
+    "Outcome Reward Models",
+    "Process Reward Models",
+    "PathFinder-PRM",
+    "hierarchical",
+    "error-aware",
+    "discriminative PRM",
+    "math errors",
+    "consistency errors",
+    "step correctness",
+    "PRMBench",
+    "PRMScore",
+    "reward guided greedy search",
+    "prm@8",
+    "data efficiency"
+  ],
+  "authors": [
+    "Tej Deep Pala",
+    "Panshul Sharma",
+    "Amir Zadeh",
+    "Chuan Li",
+    "Soujanya Poria"
+  ]
+}

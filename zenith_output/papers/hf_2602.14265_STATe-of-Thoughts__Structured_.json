@@ -1,0 +1,31 @@
+{
+  "id": "2602.14265",
+  "title": "STATe-of-Thoughts: Structured Action Templates for Tree-of-Thoughts",
+  "abstract": "Inference-Time-Compute (ITC) methods like Best-of-N and Tree-of-Thoughts are meant to produce output candidates that are both high-quality and diverse, but their use of high-temperature sampling often fails to achieve meaningful output diversity. Moreover, existing ITC methods offer limited control over how to perform reasoning, which in turn limits their explainability. We present STATe-of-Thoughts (STATe), an interpretable ITC method that searches over high-level reasoning patterns. STATe replaces stochastic sampling with discrete and interpretable textual interventions: a controller selects actions encoding high-level reasoning choices, a generator produces reasoning steps conditioned on those choices, and an evaluator scores candidates to guide search. This structured approach yields three main advantages. First, action-guided textual interventions produce greater response diversity than temperature-based sampling. Second, in a case study on argument generation, STATe's explicit action sequences capture interpretable features that are highly predictive of output quality. Third, estimating the association between performance and action choices allows us to identify promising yet unexplored regions of the action space and steer generation directly toward them. Together, these results establish STATe as a practical framework for generating high-quality, diverse, and interpretable text. Our framework is available at https://github.com/zbambergerNLP/state-of-thoughts.",
+  "hf_url": "https://huggingface.co/papers/2602.14265",
+  "arxiv_url": "https://arxiv.org/abs/2602.14265",
+  "published_at": "2026-02-15T18:29:54.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/zbambergerNLP/state-of-thoughts",
+  "org": null,
+  "tags": [
+    "Best-of-N",
+    "Tree-of-Thoughts",
+    "high-temperature sampling",
+    "inference-time compute",
+    "textual interventions",
+    "action-guided generation",
+    "reasoning patterns",
+    "argument generation",
+    "action sequences",
+    "performance estimation"
+  ],
+  "authors": [
+    "Zachary Bamberger",
+    "Till R. Saenger",
+    "Gilad Morad",
+    "Ofra Amir",
+    "Brandon M. Stewart",
+    "Amir Feder"
+  ]
+}

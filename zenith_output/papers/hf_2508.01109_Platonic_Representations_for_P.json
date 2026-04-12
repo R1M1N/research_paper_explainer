@@ -1,0 +1,28 @@
+{
+  "id": "2508.01109",
+  "title": "Platonic Representations for Poverty Mapping: Unified Vision-Language\n  Codes or Agent-Induced Novelty?",
+  "abstract": "We investigate whether socio-economic indicators like household wealth leave\nrecoverable imprints in satellite imagery (capturing physical features) and\nInternet-sourced text (reflecting historical/economic narratives). Using\nDemographic and Health Survey (DHS) data from African neighborhoods, we pair\nLandsat images with LLM-generated textual descriptions conditioned on\nlocation/year and text retrieved by an AI search agent from web sources. We\ndevelop a multimodal framework predicting household wealth (International\nWealth Index) through five pipelines: (i) vision model on satellite images,\n(ii) LLM using only location/year, (iii) AI agent searching/synthesizing web\ntext, (iv) joint image-text encoder, (v) ensemble of all signals. Our framework\nyields three contributions. First, fusing vision and agent/LLM text outperforms\nvision-only baselines in wealth prediction (e.g., R-squared of 0.77 vs. 0.63 on\nout-of-sample splits), with LLM-internal knowledge proving more effective than\nagent-retrieved text, improving robustness to out-of-country and out-of-time\ngeneralization. Second, we find partial representational convergence: fused\nembeddings from vision/language modalities correlate moderately (median cosine\nsimilarity of 0.60 after alignment), suggesting a shared latent code of\nmaterial well-being while retaining complementary details, consistent with the\nPlatonic Representation Hypothesis. Although LLM-only text outperforms\nagent-retrieved data, challenging our Agent-Induced Novelty Hypothesis, modest\ngains from combining agent data in some splits weakly support the notion that\nagent-gathered information introduces unique representational structures not\nfully captured by static LLM knowledge. Third, we release a large-scale\nmultimodal dataset comprising more than 60,000 DHS clusters linked to satellite\nimages, LLM-generated descriptions, and agent-retrieved texts.",
+  "hf_url": "https://huggingface.co/papers/2508.01109",
+  "arxiv_url": "https://arxiv.org/abs/2508.01109",
+  "published_at": "2025-08-01T23:07:16.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": "theaidevlab",
+  "tags": [
+    "vision model",
+    "LLM",
+    "AI agent",
+    "joint image-text encoder",
+    "ensemble",
+    "International Wealth Index",
+    "R-squared",
+    "cosine similarity",
+    "Platonic Representation Hypothesis",
+    "Agent-Induced Novelty Hypothesis"
+  ],
+  "authors": [
+    "Satiyabooshan Murugaboopathy",
+    "Connor T. Jerzak",
+    "Adel Daoud"
+  ]
+}

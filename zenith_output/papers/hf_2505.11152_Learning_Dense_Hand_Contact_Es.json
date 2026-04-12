@@ -1,0 +1,22 @@
+{
+  "id": "2505.11152",
+  "title": "Learning Dense Hand Contact Estimation from Imbalanced Data",
+  "abstract": "Hands are essential to human interaction, and understanding contact between\nhands and the world can promote comprehensive understanding of their function.\nRecently, there have been growing number of hand interaction datasets that\ncover interaction with object, other hand, scene, and body. Despite the\nsignificance of the task and increasing high-quality data, how to effectively\nlearn dense hand contact estimation remains largely underexplored. There are\ntwo major challenges for learning dense hand contact estimation. First, there\nexists class imbalance issue from hand contact datasets where majority of\nsamples are not in contact. Second, hand contact datasets contain spatial\nimbalance issue with most of hand contact exhibited in finger tips, resulting\nin challenges for generalization towards contacts in other hand regions. To\ntackle these issues, we present a framework that learns dense HAnd COntact\nestimation (HACO) from imbalanced data. To resolve the class imbalance issue,\nwe introduce balanced contact sampling, which builds and samples from multiple\nsampling groups that fairly represent diverse contact statistics for both\ncontact and non-contact samples. Moreover, to address the spatial imbalance\nissue, we propose vertex-level class-balanced (VCB) loss, which incorporates\nspatially varying contact distribution by separately reweighting loss\ncontribution of each vertex based on its contact frequency across dataset. As a\nresult, we effectively learn to predict dense hand contact estimation with\nlarge-scale hand contact data without suffering from class and spatial\nimbalance issue. The codes will be released.",
+  "hf_url": "https://huggingface.co/papers/2505.11152",
+  "arxiv_url": "https://arxiv.org/abs/2505.11152",
+  "published_at": "2025-05-16T11:54:25.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/dqj5182/HACO_RELEASE",
+  "org": null,
+  "tags": [
+    "dense hand contact estimation",
+    "HACO",
+    "balanced contact sampling",
+    "VCB loss",
+    "vertex-level class-balanced loss"
+  ],
+  "authors": [
+    "Daniel Sungho Jung",
+    "Kyoung Mu Lee"
+  ]
+}

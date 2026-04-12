@@ -1,0 +1,26 @@
+{
+  "id": "2502.18197",
+  "title": "Training Consistency Models with Variational Noise Coupling",
+  "abstract": "Consistency Training (CT) has recently emerged as a promising alternative to\ndiffusion models, achieving competitive performance in image generation tasks.\nHowever, non-distillation consistency training often suffers from high variance\nand instability, and analyzing and improving its training dynamics is an active\narea of research. In this work, we propose a novel CT training approach based\non the Flow Matching framework. Our main contribution is a trained\nnoise-coupling scheme inspired by the architecture of Variational Autoencoders\n(VAE). By training a data-dependent noise emission model implemented as an\nencoder architecture, our method can indirectly learn the geometry of the\nnoise-to-data mapping, which is instead fixed by the choice of the forward\nprocess in classical CT. Empirical results across diverse image datasets show\nsignificant generative improvements, with our model outperforming baselines and\nachieving the state-of-the-art (SoTA) non-distillation CT FID on CIFAR-10, and\nattaining FID on par with SoTA on ImageNet at 64 times 64 resolution in\n2-step generation. Our code is available at https://github.com/sony/vct .",
+  "hf_url": "https://huggingface.co/papers/2502.18197",
+  "arxiv_url": "https://arxiv.org/abs/2502.18197",
+  "published_at": "2025-02-25T13:38:04.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/sony/vct",
+  "org": null,
+  "tags": [
+    "Flow Matching",
+    "noise-coupling",
+    "Variational Autoencoders",
+    "noise emission model",
+    "encoder architecture",
+    "noise-to-data mapping"
+  ],
+  "authors": [
+    "Gianluigi Silvestri",
+    "Luca Ambrogioni",
+    "Chieh-Hsin Lai",
+    "Yuhta Takida",
+    "Yuki Mitsufuji"
+  ]
+}

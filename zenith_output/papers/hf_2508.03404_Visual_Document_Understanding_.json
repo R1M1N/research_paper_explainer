@@ -1,0 +1,39 @@
+{
+  "id": "2508.03404",
+  "title": "Visual Document Understanding and Question Answering: A Multi-Agent\n  Collaboration Framework with Test-Time Scaling",
+  "abstract": "Existing vision-language models (VLMs), whether generalists or specialists,\nremain constrained by their parameter scale, lack robust self-correction\ncapabilities, and underperform in tasks involving long visual contexts and\ncomplex reasoning, resulting in suboptimal performance on document-based tasks.\nTo address this, we propose MACT, a Multi-Agent Collaboration framework with\nTest-Time scaling, tailored for visual document understanding and visual\nquestion answering (VQA). It comprises four distinct small-scale agents, i.e.,\nplanning, execution, judgment, and answer agents, with clearly defined roles\nand effective collaboration. Notably, the judgment agent exclusively verifies\ncorrectness and redirects to prior agents for revisions, outperforming\nconventional correction strategies. To further expand the capability boundaries\nof the framework, we propose mixed reward modeling that balances agent-specific\nabilities and global collaboration, as well as agent-wise hybrid test-time\nscaling, which customizes different scaling strategies for each agent based on\ntheir functions. Evaluated on benchmarks spanning both document-based and\nnon-document-based settings, our MACT shows superior performance with a smaller\nparameter scale without sacrificing the ability of general and mathematical\ntasks. Especially, it stands out in benchmarks involving long visual contexts\nand complicated reasoning. The three variants of MACT consistently hold the top\nthree positions in average scores, leading in 13 of the 15 benchmarks. Code\nwill be available at: https://github.com/YU-deep/MACT.git.",
+  "hf_url": "https://huggingface.co/papers/2508.03404",
+  "arxiv_url": "https://arxiv.org/abs/2508.03404",
+  "published_at": "2025-08-05T12:52:09.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/YU-deep/MACT",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "VLMs",
+    "Multi-Agent Collaboration",
+    "Test-Time scaling",
+    "visual document understanding",
+    "visual question answering",
+    "VQA",
+    "planning agent",
+    "execution agent",
+    "judgment agent",
+    "answer agent",
+    "mixed reward modeling",
+    "agent-wise hybrid test-time scaling",
+    "long visual contexts",
+    "complex reasoning"
+  ],
+  "authors": [
+    "Xinlei Yu",
+    "Zhangquan Chen",
+    "Yudong Zhang",
+    "Shilin Lu",
+    "Ruolin Shen",
+    "Jiangning Zhang",
+    "Xiaobin Hu",
+    "Yanwei Fu",
+    "Shuicheng Yan"
+  ]
+}

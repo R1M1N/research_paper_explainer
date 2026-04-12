@@ -1,0 +1,31 @@
+{
+  "id": "2506.01320",
+  "title": "\u03a8-Sampler: Initial Particle Sampling for SMC-Based Inference-Time\n  Reward Alignment in Score Models",
+  "abstract": "We introduce Psi-Sampler, an SMC-based framework incorporating pCNL-based\ninitial particle sampling for effective inference-time reward alignment with a\nscore-based generative model. Inference-time reward alignment with score-based\ngenerative models has recently gained significant traction, following a broader\nparadigm shift from pre-training to post-training optimization. At the core of\nthis trend is the application of Sequential Monte Carlo (SMC) to the denoising\nprocess. However, existing methods typically initialize particles from the\nGaussian prior, which inadequately captures reward-relevant regions and results\nin reduced sampling efficiency. We demonstrate that initializing from the\nreward-aware posterior significantly improves alignment performance. To enable\nposterior sampling in high-dimensional latent spaces, we introduce the\npreconditioned Crank-Nicolson Langevin (pCNL) algorithm, which combines\ndimension-robust proposals with gradient-informed dynamics. This approach\nenables efficient and scalable posterior sampling and consistently improves\nperformance across various reward alignment tasks, including layout-to-image\ngeneration, quantity-aware generation, and aesthetic-preference generation, as\ndemonstrated in our experiments.",
+  "hf_url": "https://huggingface.co/papers/2506.01320",
+  "arxiv_url": "https://arxiv.org/abs/2506.01320",
+  "published_at": "2025-06-02T05:02:33.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/KAIST-Visual-AI-Group/Psi-Sampler",
+  "org": null,
+  "tags": [
+    "SMC-based framework",
+    "pCNL-based initial particle sampling",
+    "inference-time reward alignment",
+    "score-based generative model",
+    "Sequential Monte Carlo",
+    "denoising process",
+    "Gaussian prior",
+    "reward-aware posterior",
+    "preconditioned Crank-Nicolson Langevin",
+    "layout-to-image generation",
+    "quantity-aware generation",
+    "aesthetic-preference generation"
+  ],
+  "authors": [
+    "Taehoon Yoon",
+    "Yunhong Min",
+    "Kyeongmin Yeo",
+    "Minhyuk Sung"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2505.11988",
+  "title": "TechniqueRAG: Retrieval Augmented Generation for Adversarial Technique\n  Annotation in Cyber Threat Intelligence Text",
+  "abstract": "Accurately identifying adversarial techniques in security texts is critical\nfor effective cyber defense. However, existing methods face a fundamental\ntrade-off: they either rely on generic models with limited domain precision or\nrequire resource-intensive pipelines that depend on large labeled datasets and\ntask-specific optimizations, such as custom hard-negative mining and denoising,\nresources rarely available in specialized domains.\n  We propose TechniqueRAG, a domain-specific retrieval-augmented generation\n(RAG) framework that bridges this gap by integrating off-the-shelf retrievers,\ninstruction-tuned LLMs, and minimal text-technique pairs. Our approach\naddresses data scarcity by fine-tuning only the generation component on limited\nin-domain examples, circumventing the need for resource-intensive retrieval\ntraining. While conventional RAG mitigates hallucination by coupling retrieval\nand generation, its reliance on generic retrievers often introduces noisy\ncandidates, limiting domain-specific precision. To address this, we enhance\nretrieval quality and domain specificity through zero-shot LLM re-ranking,\nwhich explicitly aligns retrieved candidates with adversarial techniques.\n  Experiments on multiple security benchmarks demonstrate that TechniqueRAG\nachieves state-of-the-art performance without extensive task-specific\noptimizations or labeled data, while comprehensive analysis provides further\ninsights.",
+  "hf_url": "https://huggingface.co/papers/2505.11988",
+  "arxiv_url": "https://arxiv.org/abs/2505.11988",
+  "published_at": "2025-05-17T12:46:10.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/qcri/TechniqueRAG",
+  "org": "QCRI",
+  "tags": [
+    "retrieval-augmented generation (RAG)",
+    "instruction-tuned LLMs",
+    "zero-shot LLM re-ranking",
+    "hallucination",
+    "domain-specific precision",
+    "adversarial techniques"
+  ],
+  "authors": [
+    "Ahmed Lekssays",
+    "Utsav Shukla",
+    "Husrev Taha Sencar",
+    "Md Rizwan Parvez"
+  ]
+}

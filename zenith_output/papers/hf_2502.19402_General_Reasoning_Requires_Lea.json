@@ -1,0 +1,26 @@
+{
+  "id": "2502.19402",
+  "title": "General Reasoning Requires Learning to Reason from the Get-go",
+  "abstract": "Large Language Models (LLMs) have demonstrated impressive real-world utility,\nexemplifying artificial useful intelligence (AUI). However, their ability to\nreason adaptively and robustly -- the hallmarks of artificial general\nintelligence (AGI) -- remains fragile. While LLMs seemingly succeed in\ncommonsense reasoning, programming, and mathematics, they struggle to\ngeneralize algorithmic understanding across novel contexts. Our experiments\nwith algorithmic tasks in esoteric programming languages reveal that LLM's\nreasoning overfits to the training data and is limited in its transferability.\nWe hypothesize that the core issue underlying such limited transferability is\nthe coupling of reasoning and knowledge in LLMs.\n  To transition from AUI to AGI, we propose disentangling knowledge and\nreasoning through three key directions: (1) pretaining to reason using RL from\nscratch as an alternative to the widely used next-token prediction pretraining,\n(2) using a curriculum of synthetic tasks to ease the learning of a\nreasoning prior for RL that can then be transferred to natural\nlanguage tasks, and (3) learning more generalizable reasoning functions using a\nsmall context window to reduce exploiting spurious correlations between tokens.\nSuch a reasoning system coupled with a trained retrieval system and a large\nexternal memory bank as a knowledge store can overcome several limitations of\nexisting architectures at learning to reason in novel scenarios.",
+  "hf_url": "https://huggingface.co/papers/2502.19402",
+  "arxiv_url": "https://arxiv.org/abs/2502.19402",
+  "published_at": "2025-02-26T18:51:12.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "curriculum learning",
+    "reasoning prior",
+    "synthetic tasks",
+    "generalizable reasoning functions",
+    "retrieval system",
+    "external memory bank"
+  ],
+  "authors": [
+    "Seungwook Han",
+    "Jyothish Pari",
+    "Samuel J. Gershman",
+    "Pulkit Agrawal"
+  ]
+}

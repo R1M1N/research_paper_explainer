@@ -1,0 +1,37 @@
+{
+  "id": "2508.07976",
+  "title": "Beyond Ten Turns: Unlocking Long-Horizon Agentic Search with Large-Scale\n  Asynchronous RL",
+  "abstract": "Recent advancements in LLM-based agents have demonstrated remarkable\ncapabilities in handling complex, knowledge-intensive tasks by integrating\nexternal tools. Among diverse choices of tools, search tools play a pivotal\nrole in accessing vast external knowledge. However, open-source agents still\nfall short of achieving expert-level Search Intelligence, the ability to\nresolve ambiguous queries, generate precise searches, analyze results, and\nconduct thorough exploration. Existing approaches fall short in scalability,\nefficiency, and data quality. For example, small turn limits in existing online\nRL methods, e.g. <=10, restrict complex strategy learning. This paper\nintroduces ASearcher, an open-source project for large-scale RL training of\nsearch agents. Our key contributions include: (1) Scalable fully asynchronous\nRL training that enables long-horizon search while maintaining high training\nefficiency. (2) A prompt-based LLM agent that autonomously synthesizes\nhigh-quality and challenging QAs, creating a large-scale QA dataset. Through RL\ntraining, our prompt-based QwQ-32B agent achieves substantial improvements,\nwith 46.7% and 20.8% Avg@4 gains on xBench and GAIA, respectively. Notably, our\nagent exhibits extreme long-horizon search, with tool calls exceeding 40 turns\nand output tokens exceeding 150k during training time. With a simple agent\ndesign and no external LLMs, ASearcher-Web-QwQ achieves Avg@4 scores of 42.1 on\nxBench and 52.8 on GAIA, surpassing existing open-source 32B agents. We\nopen-source our models, training data, and codes in\nhttps://github.com/inclusionAI/ASearcher.",
+  "hf_url": "https://huggingface.co/papers/2508.07976",
+  "arxiv_url": "https://arxiv.org/abs/2508.07976",
+  "published_at": "2025-08-11T13:36:57.000Z",
+  "upvotes": 52,
+  "github_url": "https://github.com/inclusionAI/ASearcher",
+  "org": null,
+  "tags": [
+    "LLM-based agents",
+    "search tools",
+    "Search Intelligence",
+    "open-source agents",
+    "online RL methods",
+    "fully asynchronous RL training",
+    "prompt-based LLM agent",
+    "QA dataset",
+    "xBench",
+    "GAIA",
+    "Avg@4",
+    "tool calls",
+    "output tokens",
+    "ASearcher-Web-QwQ"
+  ],
+  "authors": [
+    "Jiaxuan Gao",
+    "Wei Fu",
+    "Minyang Xie",
+    "Shusheng Xu",
+    "Chuyi He",
+    "Zhiyu Mei",
+    "Banghua Zhu",
+    "Yi Wu"
+  ]
+}

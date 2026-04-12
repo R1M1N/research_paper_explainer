@@ -1,0 +1,34 @@
+{
+  "id": "2506.10038",
+  "title": "Ambient Diffusion Omni: Training Good Models with Bad Data",
+  "abstract": "We show how to use low-quality, synthetic, and out-of-distribution images to\nimprove the quality of a diffusion model. Typically, diffusion models are\ntrained on curated datasets that emerge from highly filtered data pools from\nthe Web and other sources. We show that there is immense value in the\nlower-quality images that are often discarded. We present Ambient Diffusion\nOmni, a simple, principled framework to train diffusion models that can extract\nsignal from all available images during training. Our framework exploits two\nproperties of natural images -- spectral power law decay and locality. We first\nvalidate our framework by successfully training diffusion models with images\nsynthetically corrupted by Gaussian blur, JPEG compression, and motion blur. We\nthen use our framework to achieve state-of-the-art ImageNet FID, and we show\nsignificant improvements in both image quality and diversity for text-to-image\ngenerative modeling. The core insight is that noise dampens the initial skew\nbetween the desired high-quality distribution and the mixed distribution we\nactually observe. We provide rigorous theoretical justification for our\napproach by analyzing the trade-off between learning from biased data versus\nlimited unbiased data across diffusion times.",
+  "hf_url": "https://huggingface.co/papers/2506.10038",
+  "arxiv_url": "https://arxiv.org/abs/2506.10038",
+  "published_at": "2025-06-10T22:37:39.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/giannisdaras/ambient-omni",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "synthetic images",
+    "out-of-distribution images",
+    "Ambient Diffusion Omni",
+    "spectral power law decay",
+    "locality",
+    "Gaussian blur",
+    "JPEG compression",
+    "motion blur",
+    "ImageNet FID",
+    "text-to-image generative modeling",
+    "noise dampening",
+    "biased data",
+    "limited unbiased data"
+  ],
+  "authors": [
+    "Giannis Daras",
+    "Adrian Rodriguez-Munoz",
+    "Adam Klivans",
+    "Antonio Torralba",
+    "Constantinos Daskalakis"
+  ]
+}

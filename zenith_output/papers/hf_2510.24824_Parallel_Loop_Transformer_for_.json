@@ -1,0 +1,34 @@
+{
+  "id": "2510.24824",
+  "title": "Parallel Loop Transformer for Efficient Test-Time Computation Scaling",
+  "abstract": "Large Language Models (LLMs) are powerful but often too slow and costly for\nreal-world use during inference. Looped transformers save on parameters by\nreusing the same weights for multiple computational steps, or \"loops.\" However,\nthis approach has a major flaw: the loops run one after another, causing\ninference latency and memory requirements to increase with each added loop.\nThis makes them impractical for fast applications. To solve this problem, we\nintroduce the Parallel Loop Transformer (PLT). PLT is a new architecture that\ndelivers the performance benefits of a deep, looped model but with the low\nlatency of a standard, non-looped model. PLT works using two key techniques.\nFirst, Cross-Loop Parallelism (CLP) breaks the sequential dependency by\ncomputing different loops for different tokens at the same time, all within a\nsingle pass. Second, to prevent memory costs from growing, we use an Efficient\nRepresentation Enhancement strategy. This method shares the memory (KV cache)\nfrom the first loop with all other loops. It then uses a Gated Sliding-Window\nAttention (G-SWA) to combine this shared global information with local\ninformation, maintaining high accuracy. Our experiments show that PLT achieves\nthe high accuracy of a traditional looped model but with almost no extra\nlatency or memory cost compared to a standard transformer.",
+  "hf_url": "https://huggingface.co/papers/2510.24824",
+  "arxiv_url": "https://arxiv.org/abs/2510.24824",
+  "published_at": "2025-10-28T15:35:50.000Z",
+  "upvotes": 17,
+  "github_url": null,
+  "org": "ByteDance-Seed",
+  "tags": [
+    "Parallel Loop Transformer",
+    "PLT",
+    "Cross-Loop Parallelism",
+    "CLP",
+    "Efficient Representation Enhancement",
+    "Gated Sliding-Window Attention",
+    "G-SWA"
+  ],
+  "authors": [
+    "Bohong Wu",
+    "Mengzhao Chen",
+    "Xiang Luo",
+    "Shen Yan",
+    "Qifan Yu",
+    "Fan Xia",
+    "Tianqi Zhang",
+    "Hongrui Zhan",
+    "Zheng Zhong",
+    "Xun Zhou",
+    "Siyuan Qiao",
+    "Xingyan Bin"
+  ]
+}

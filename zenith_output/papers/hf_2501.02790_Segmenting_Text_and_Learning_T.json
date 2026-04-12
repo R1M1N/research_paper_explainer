@@ -1,0 +1,37 @@
+{
+  "id": "2501.02790",
+  "title": "Segmenting Text and Learning Their Rewards for Improved RLHF in Language\n  Model",
+  "abstract": "Reinforcement learning from human feedback (RLHF) has been widely adopted to\nalign language models (LMs) with human preference. Prior RLHF works typically\ntake a bandit formulation, which, though intuitive, ignores the sequential\nnature of LM generation and can suffer from the sparse reward issue. While\nrecent works propose dense token-level RLHF, treating each token as an action\nmay be oversubtle to proper reward assignment. In this paper, we seek to get\nthe best of both by training and utilizing a segment-level reward model, which\nassigns a reward to each semantically complete text segment that spans over a\nshort sequence of tokens. For reward learning, our method allows dynamic text\nsegmentation and compatibility with standard sequence-preference datasets. For\neffective RL-based LM training against segment reward, we generalize the\nclassical scalar bandit reward normalizers into location-aware normalizer\nfunctions and interpolate the segment reward for further densification. With\nthese designs, our method performs competitively on three popular RLHF\nbenchmarks for LM policy: AlpacaEval 2.0, Arena-Hard, and MT-Bench. Ablation\nstudies are conducted to further demonstrate our method.",
+  "hf_url": "https://huggingface.co/papers/2501.02790",
+  "arxiv_url": "https://arxiv.org/abs/2501.02790",
+  "published_at": "2025-01-06T06:17:56.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/yinyueqin/DenseRewardRLHF-PPO",
+  "org": null,
+  "tags": [
+    "reinforcement learning from human feedback",
+    "bandit formulation",
+    "sparse reward",
+    "dense token-level RLHF",
+    "segment-level reward model",
+    "dynamic text segmentation",
+    "sequence-preference datasets",
+    "scalar bandit reward normalizers",
+    "location-aware normalizer functions",
+    "segment reward",
+    "AlpacaEval 2.0",
+    "Arena-Hard",
+    "MT-Bench",
+    "ablation studies"
+  ],
+  "authors": [
+    "Yueqin Yin",
+    "Shentao Yang",
+    "Yujia Xie",
+    "Ziyi Yang",
+    "Yuting Sun",
+    "Hany Awadalla",
+    "Weizhu Chen",
+    "Mingyuan Zhou"
+  ]
+}

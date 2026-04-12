@@ -1,0 +1,29 @@
+{
+  "id": "2505.18323",
+  "title": "Architectural Backdoors for Within-Batch Data Stealing and Model\n  Inference Manipulation",
+  "abstract": "For nearly a decade the academic community has investigated backdoors in\nneural networks, primarily focusing on classification tasks where adversaries\nmanipulate the model prediction. While demonstrably malicious, the immediate\nreal-world impact of such prediction-altering attacks has remained unclear. In\nthis paper we introduce a novel and significantly more potent class of\nbackdoors that builds upon recent advancements in architectural backdoors. We\ndemonstrate how these backdoors can be specifically engineered to exploit\nbatched inference, a common technique for hardware utilization, enabling\nlarge-scale user data manipulation and theft. By targeting the batching\nprocess, these architectural backdoors facilitate information leakage between\nconcurrent user requests and allow attackers to fully control model responses\ndirected at other users within the same batch. In other words, an attacker who\ncan change the model architecture can set and steal model inputs and outputs of\nother users within the same batch. We show that such attacks are not only\nfeasible but also alarmingly effective, can be readily injected into prevalent\nmodel architectures, and represent a truly malicious threat to user privacy and\nsystem integrity. Critically, to counteract this new class of vulnerabilities,\nwe propose a deterministic mitigation strategy that provides formal guarantees\nagainst this new attack vector, unlike prior work that relied on Large Language\nModels to find the backdoors. Our mitigation strategy employs a novel\nInformation Flow Control mechanism that analyzes the model graph and proves\nnon-interference between different user inputs within the same batch. Using our\nmitigation strategy we perform a large scale analysis of models hosted through\nHugging Face and find over 200 models that introduce (unintended) information\nleakage between batch entries due to the use of dynamic quantization.",
+  "hf_url": "https://huggingface.co/papers/2505.18323",
+  "arxiv_url": "https://arxiv.org/abs/2505.18323",
+  "published_at": "2025-05-23T19:28:45.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "backdoors",
+    "neural networks",
+    "classification tasks",
+    "batched inference",
+    "hardware utilization",
+    "information leakage",
+    "mitagation strategy",
+    "Information Flow Control",
+    "Hugging Face",
+    "dynamic quantization"
+  ],
+  "authors": [
+    "Nicolas K\u00fcchler",
+    "Ivan Petrov",
+    "Conrad Grobler",
+    "Ilia Shumailov"
+  ]
+}

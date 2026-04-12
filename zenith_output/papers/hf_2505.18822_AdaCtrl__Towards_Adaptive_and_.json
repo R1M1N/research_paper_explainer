@@ -1,0 +1,28 @@
+{
+  "id": "2505.18822",
+  "title": "AdaCtrl: Towards Adaptive and Controllable Reasoning via\n  Difficulty-Aware Budgeting",
+  "abstract": "Modern large reasoning models demonstrate impressive problem-solving\ncapabilities by employing sophisticated reasoning strategies. However, they\noften struggle to balance efficiency and effectiveness, frequently generating\nunnecessarily lengthy reasoning chains for simple problems. In this work, we\npropose AdaCtrl, a novel framework to support both difficulty-aware adaptive\nreasoning budget allocation and explicit user control over reasoning depth.\nAdaCtrl dynamically adjusts its reasoning length based on self-assessed problem\ndifficulty, while also allowing users to manually control the budget to\nprioritize either efficiency or effectiveness. This is achieved through a\ntwo-stage training pipeline: an initial cold-start fine-tuning phase to instill\nthe ability to self-aware difficulty and adjust reasoning budget, followed by a\ndifficulty-aware reinforcement learning (RL) stage that refines the model's\nadaptive reasoning strategies and calibrates its difficulty assessments based\non its evolving capabilities during online training. To enable intuitive user\ninteraction, we design explicit length-triggered tags that function as a\nnatural interface for budget control. Empirical results show that AdaCtrl\nadapts reasoning length based on estimated difficulty, compared to the standard\ntraining baseline that also incorporates fine-tuning and RL, it yields\nperformance improvements and simultaneously reduces response length by 10.06%\nand 12.14% on the more challenging AIME2024 and AIME2025 datasets, which\nrequire elaborate reasoning, and by 62.05% and 91.04% on the MATH500 and GSM8K\ndatasets, where more concise responses are sufficient. Furthermore, AdaCtrl\nenables precise user control over the reasoning budget, allowing for tailored\nresponses to meet specific needs.",
+  "hf_url": "https://huggingface.co/papers/2505.18822",
+  "arxiv_url": "https://arxiv.org/abs/2505.18822",
+  "published_at": "2025-05-24T18:46:50.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/joeying1019/adactrl",
+  "org": null,
+  "tags": [
+    "AdaCtrl",
+    "adaptive reasoning budget allocation",
+    "self-assessed problem difficulty",
+    "difficulty-aware reinforcement learning",
+    "two-stage training pipeline",
+    "cold-start fine-tuning"
+  ],
+  "authors": [
+    "Shijue Huang",
+    "Hongru Wang",
+    "Wanjun Zhong",
+    "Zhaochen Su",
+    "Jiazhan Feng",
+    "Bowen Cao",
+    "Yi R. Fung"
+  ]
+}

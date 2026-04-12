@@ -1,0 +1,37 @@
+{
+  "id": "2508.08791",
+  "title": "Feedback-Driven Tool-Use Improvements in Large Language Models via\n  Automated Build Environments",
+  "abstract": "Effective tool use is essential for large language models (LLMs) to interact\nmeaningfully with their environment. However, progress is limited by the lack\nof efficient reinforcement learning (RL) frameworks specifically designed for\ntool use, due to challenges in constructing stable training environments and\ndesigning verifiable reward mechanisms. To address this, we propose an\nautomated environment construction pipeline, incorporating scenario\ndecomposition, document generation, function integration, complexity scaling,\nand localized deployment. This enables the creation of high-quality training\nenvironments that provide detailed and measurable feedback without relying on\nexternal tools. Additionally, we introduce a verifiable reward mechanism that\nevaluates both the precision of tool use and the completeness of task\nexecution. When combined with trajectory data collected from the constructed\nenvironments, this mechanism integrates seamlessly with standard RL algorithms\nto facilitate feedback-driven model training. Experiments on LLMs of varying\nscales demonstrate that our approach significantly enhances the models'\ntool-use performance without degrading their general capabilities, regardless\nof inference modes or training algorithms. Our analysis suggests that these\ngains result from improved context understanding and reasoning, driven by\nupdates to the lower-layer MLP parameters in models.",
+  "hf_url": "https://huggingface.co/papers/2508.08791",
+  "arxiv_url": "https://arxiv.org/abs/2508.08791",
+  "published_at": "2025-08-12T09:45:19.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/bytedance/FTRL",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "scenario decomposition",
+    "document generation",
+    "function integration",
+    "complexity scaling",
+    "localized deployment",
+    "verifiable reward mechanism",
+    "trajectory data",
+    "standard RL algorithms",
+    "context understanding",
+    "reasoning",
+    "MLP parameters"
+  ],
+  "authors": [
+    "Junjie Ye",
+    "Changhao Jiang",
+    "Zhengyin Du",
+    "Yufei Xu",
+    "Xuesong Yao",
+    "Zhiheng Xi",
+    "Xiaoran Fan",
+    "Qi Zhang",
+    "Xuanjing Huang",
+    "Jiecao Chen"
+  ]
+}

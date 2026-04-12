@@ -1,0 +1,27 @@
+{
+  "id": "2502.19261",
+  "title": "Drop-Upcycling: Training Sparse Mixture of Experts with Partial\n  Re-initialization",
+  "abstract": "The Mixture of Experts (MoE) architecture reduces the training and inference\ncost significantly compared to a dense model of equivalent capacity. Upcycling\nis an approach that initializes and trains an MoE model using a pre-trained\ndense model. While upcycling leads to initial performance gains, the training\nprogresses slower than when trained from scratch, leading to suboptimal\nperformance in the long term. We propose Drop-Upcycling - a method that\neffectively addresses this problem. Drop-Upcycling combines two seemingly\ncontradictory approaches: utilizing the knowledge of pre-trained dense models\nwhile statistically re-initializing some parts of the weights. This approach\nstrategically promotes expert specialization, significantly enhancing the MoE\nmodel's efficiency in knowledge acquisition. Extensive large-scale experiments\ndemonstrate that Drop-Upcycling significantly outperforms previous MoE\nconstruction methods in the long term, specifically when training on hundreds\nof billions of tokens or more. As a result, our MoE model with 5.9B active\nparameters achieves comparable performance to a 13B dense model in the same\nmodel family, while requiring approximately 1/4 of the training FLOPs. All\nexperimental resources, including source code, training data, model checkpoints\nand logs, are publicly available to promote reproducibility and future research\non MoE.",
+  "hf_url": "https://huggingface.co/papers/2502.19261",
+  "arxiv_url": "https://arxiv.org/abs/2502.19261",
+  "published_at": "2025-02-26T16:06:36.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/Taishi-N324/Drop-Upcycling",
+  "org": null,
+  "tags": [
+    "Mixture of Experts",
+    "MoE",
+    "upcycling",
+    "Drop-Upcycling",
+    "expert specialization",
+    "training FLOPs"
+  ],
+  "authors": [
+    "Taishi Nakamura",
+    "Takuya Akiba",
+    "Kazuki Fujii",
+    "Yusuke Oda",
+    "Rio Yokota",
+    "Jun Suzuki"
+  ]
+}

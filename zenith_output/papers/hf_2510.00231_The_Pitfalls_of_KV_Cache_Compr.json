@@ -1,0 +1,25 @@
+{
+  "id": "2510.00231",
+  "title": "The Pitfalls of KV Cache Compression",
+  "abstract": "KV cache compression promises increased throughput and efficiency with\nnegligible loss in performance. While the gains in throughput are indisputable\nand recent literature has indeed shown minimal degradation on particular\nbenchmarks, in general the consequences of compression in realistic scenarios\nsuch as multi-instruction prompting have been insufficiently studied. In this\npaper, we identify several pitfalls practitioners should be aware of when\ndeploying KV cache compressed LLMs. Importantly, we show that certain\ninstructions degrade much more rapidly with compression, effectively causing\nthem to be completely ignored by the LLM. As a practical example of that, we\nhighlight system prompt leakage as a case study, empirically showing the impact\nof compression on leakage and general instruction following. We show several\nfactors that play a role in prompt leakage: compression method, instruction\norder, and KV eviction bias. We then propose simple changes to KV cache\neviction policies that can reduce the impact of these factors and improve the\noverall performance in multi-instruction tasks.",
+  "hf_url": "https://huggingface.co/papers/2510.00231",
+  "arxiv_url": "https://arxiv.org/abs/2510.00231",
+  "published_at": "2025-09-30T19:55:26.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/Itisalex2/pitfalls-of-kv-cache-compression",
+  "org": null,
+  "tags": [
+    "KV cache compression",
+    "LLMs",
+    "multi-instruction prompting",
+    "system prompt leakage",
+    "KV eviction policies"
+  ],
+  "authors": [
+    "Alex Chen",
+    "Renato Geh",
+    "Aditya Grover",
+    "Guy Van den Broeck",
+    "Daniel Israel"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2509.03403",
+  "title": "Beyond Correctness: Harmonizing Process and Outcome Rewards through RL\n  Training",
+  "abstract": "Reinforcement learning with verifiable rewards (RLVR) has emerged to be a\npredominant paradigm for mathematical reasoning tasks, offering stable\nimprovements in reasoning ability. However, Outcome Reward Models (ORMs) in\nRLVR are too coarse-grained to distinguish flawed reasoning within correct\nanswers or valid reasoning within incorrect answers. This lack of granularity\nintroduces noisy and misleading gradients significantly and hinders further\nprogress in reasoning process quality. While Process Reward Models (PRMs) offer\nfine-grained guidance for intermediate steps, they frequently suffer from\ninaccuracies and are susceptible to reward hacking.\n  To resolve this dilemma, we introduce PRocess cOnsistency Filter (PROF), an\neffective data process curation method that harmonizes noisy, fine-grained\nprocess rewards with accurate, coarse-grained outcome rewards. Rather than\nnaively blending PRM and ORM in the objective function\n(arXiv:archive/2506.18896), PROF leverages their complementary strengths\nthrough consistency-driven sample selection. Our approach retains correct\nresponses with higher averaged process values and incorrect responses with\nlower averaged process values, while maintaining positive/negative training\nsample balance. Extensive experiments demonstrate that our method not only\nconsistently improves the final accuracy over 4% compared to the blending\napproaches, but also strengthens the quality of intermediate reasoning steps.\nCodes and training recipes are available at https://github.com/Chenluye99/PROF.",
+  "hf_url": "https://huggingface.co/papers/2509.03403",
+  "arxiv_url": "https://arxiv.org/abs/2509.03403",
+  "published_at": "2025-09-03T15:28:51.000Z",
+  "upvotes": 23,
+  "github_url": "https://github.com/Chenluye99/PROF",
+  "org": null,
+  "tags": [
+    "Reinforcement learning",
+    "verifiable rewards",
+    "RLVR",
+    "Outcome Reward Models",
+    "ORMs",
+    "Process Reward Models",
+    "PRMs",
+    "PRocess cOnsistency Filter",
+    "PROF",
+    "consistency-driven sample selection",
+    "intermediate reasoning steps"
+  ],
+  "authors": [
+    "Chenlu Ye",
+    "Zhou Yu",
+    "Ziji Zhang",
+    "Hao Chen",
+    "Narayanan Sadagopan",
+    "Jing Huang",
+    "Tong Zhang",
+    "Anurag Beniwal"
+  ]
+}

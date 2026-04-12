@@ -1,0 +1,36 @@
+{
+  "id": "2512.14202",
+  "title": "Understanding and Improving Hyperbolic Deep Reinforcement Learning",
+  "abstract": "The performance of reinforcement learning (RL) agents depends critically on the quality of the underlying feature representations. Hyperbolic feature spaces are well-suited for this purpose, as they naturally capture hierarchical and relational structure often present in complex RL environments. However, leveraging these spaces commonly faces optimization challenges due to the nonstationarity of RL. In this work, we identify key factors that determine the success and failure of training hyperbolic deep RL agents. By analyzing the gradients of core operations in the Poincar\u00e9 Ball and Hyperboloid models of hyperbolic geometry, we show that large-norm embeddings destabilize gradient-based training, leading to trust-region violations in proximal policy optimization (PPO). Based on these insights, we introduce Hyper++, a new hyperbolic PPO agent that consists of three components: (i) stable critic training through a categorical value loss instead of regression; (ii) feature regularization guaranteeing bounded norms while avoiding the curse of dimensionality from clipping; and (iii) using a more optimization-friendly formulation of hyperbolic network layers. In experiments on ProcGen, we show that Hyper++ guarantees stable learning, outperforms prior hyperbolic agents, and reduces wall-clock time by approximately 30%. On Atari-5 with Double DQN, Hyper++ strongly outperforms Euclidean and hyperbolic baselines. We release our code at https://github.com/Probabilistic-and-Interactive-ML/hyper-rl .",
+  "hf_url": "https://huggingface.co/papers/2512.14202",
+  "arxiv_url": "https://arxiv.org/abs/2512.14202",
+  "published_at": "2025-12-16T08:49:24.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/Probabilistic-and-Interactive-ML/hyper-rl",
+  "org": "univie",
+  "tags": [
+    "reinforcement learning",
+    "hyperbolic feature spaces",
+    "Poincar\u00e9 Ball",
+    "Hyperboloid models",
+    "proximal policy optimization",
+    "trust-region violations",
+    "categorical value loss",
+    "feature regularization",
+    "hyperbolic network layers",
+    "ProcGen",
+    "Atari-5",
+    "Double DQN"
+  ],
+  "authors": [
+    "Timo Klein",
+    "Thomas Lang",
+    "Andrii Shkabrii",
+    "Alexander Sturm",
+    "Kevin Sidak",
+    "Lukas Miklautz",
+    "Claudia Plant",
+    "Yllka Velaj",
+    "Sebastian Tschiatschek"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2502.01636",
+  "title": "Lifelong Sequential Knowledge Editing without Model Degradation",
+  "abstract": "Prior work in parameter-modifying knowledge editing has shown that\nlarge-scale sequential editing leads to significant model degradation. In this\npaper, we study the reasons behind this and scale sequential knowledge editing\nto 10,000 sequential edits, while maintaining the downstream performance of the\noriginal model. We first show that locate-then-edit knowledge editing methods\nlead to overfitting on the edited facts. We also show that continuous knowledge\nediting using these methods leads to disproportionate growth in the norm of the\nedited matrix. We then provide a crucial insight into the inner workings of\nlocate-then-edit methods. We show that norm-growth is a hidden trick employed\nby these methods that gives larger importance to the output activations\nproduced from the edited layers. With this \"importance hacking\", the edited\nlayers provide a much larger contributions to the model's output. To mitigate\nthese issues, we present ENCORE - Early stopping and Norm-Constrained Robust\nknowledge Editing. ENCORE controls for overfitting and the disproportionate\nnorm-growth to enable long-term sequential editing, where we are able to\nperform up to 10,000 sequential edits without loss of downstream performance.\nENCORE is also 61% faster than MEMIT and 64% faster than AlphaEdit on\nLlama3-8B.",
+  "hf_url": "https://huggingface.co/papers/2502.01636",
+  "arxiv_url": "https://arxiv.org/abs/2502.01636",
+  "published_at": "2025-02-03T18:59:14.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/scalable-model-editing/knowledge-editing-regularization",
+  "org": null,
+  "tags": [
+    "locate-then-edit",
+    "knowledge editing",
+    "overfitting",
+    "norm growth",
+    "importance hacking",
+    "ENCORE",
+    "MEMIT",
+    "AlphaEdit",
+    "Llama3-8B"
+  ],
+  "authors": [
+    "Akshat Gupta",
+    "Phudish Prateepamornkul",
+    "Maochuan Lu",
+    "Ahmed Alaa",
+    "Thomas Hartvigsen",
+    "Gopala Anumanchipalli"
+  ]
+}

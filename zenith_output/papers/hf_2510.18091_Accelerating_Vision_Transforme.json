@@ -1,0 +1,31 @@
+{
+  "id": "2510.18091",
+  "title": "Accelerating Vision Transformers with Adaptive Patch Sizes",
+  "abstract": "Vision Transformers (ViTs) partition input images into uniformly sized\npatches regardless of their content, resulting in long input sequence lengths\nfor high-resolution images. We present Adaptive Patch Transformers (APT), which\naddresses this by using multiple different patch sizes within the same image.\nAPT reduces the total number of input tokens by allocating larger patch sizes\nin more homogeneous areas and smaller patches in more complex ones. APT\nachieves a drastic speedup in ViT inference and training, increasing throughput\nby 40% on ViT-L and 50% on ViT-H while maintaining downstream performance, and\ncan be applied to a previously fine-tuned ViT, converging in as little as 1\nepoch. It also significantly reduces training and inference time without loss\nof performance in high-resolution dense visual tasks, achieving up to 30\\%\nfaster training and inference in visual QA, object detection, and semantic\nsegmentation.",
+  "hf_url": "https://huggingface.co/papers/2510.18091",
+  "arxiv_url": "https://arxiv.org/abs/2510.18091",
+  "published_at": "2025-10-20T20:37:11.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/rccchoudhury/apt",
+  "org": "CMU-SCS",
+  "tags": [
+    "Vision Transformers",
+    "Adaptive Patch Transformers",
+    "patch sizes",
+    "input tokens",
+    "throughput",
+    "inference",
+    "training",
+    "visual QA",
+    "object detection",
+    "semantic segmentation"
+  ],
+  "authors": [
+    "Rohan Choudhury",
+    "JungEun Kim",
+    "Jinhyung Park",
+    "Eunho Yang",
+    "L\u00e1szl\u00f3 A. Jeni",
+    "Kris M. Kitani"
+  ]
+}

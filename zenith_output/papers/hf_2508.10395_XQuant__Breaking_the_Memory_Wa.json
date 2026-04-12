@@ -1,0 +1,36 @@
+{
+  "id": "2508.10395",
+  "title": "XQuant: Breaking the Memory Wall for LLM Inference with KV Cache\n  Rematerialization",
+  "abstract": "Although LLM inference has emerged as a critical workload for many downstream\napplications, efficiently inferring LLMs is challenging due to the substantial\nmemory footprint and bandwidth requirements. In parallel, compute capabilities\nhave steadily outpaced both memory capacity and bandwidth over the last few\ndecades, a trend that remains evident in modern GPU hardware and exacerbates\nthe challenge of LLM inference. As such, new algorithms are emerging that trade\nincreased computation for reduced memory operations. To that end, we present\nXQuant, which takes advantage of this trend, enabling an order-of-magnitude\nreduction in memory consumption through low-bit quantization with substantial\naccuracy benefits relative to state-of-the-art KV cache quantization methods.\nWe accomplish this by quantizing and caching the layer input activations X,\ninstead of using standard KV caching, and then rematerializing the Keys and\nValues on-the-fly during inference. This results in an immediate 2times\nmemory savings compared to KV caching. By applying XQuant, we achieve up to\nsim 7.7times memory savings with <0.1 perplexity degradation compared to\nthe FP16 baseline. Furthermore, our approach leverages the fact that X values\nare similar across layers. Building on this observation, we introduce\nXQuant-CL, which exploits the cross-layer similarity in the X embeddings for\nextreme compression. Across different models, XQuant-CL attains up to\n10times memory savings relative to the FP16 baseline with only 0.01\nperplexity degradation, and 12.5times memory savings with only 0.1\nperplexity degradation. XQuant exploits the rapidly increasing compute\ncapabilities of hardware platforms to eliminate the memory bottleneck, while\nsurpassing state-of-the-art KV cache quantization methods and achieving\nnear-FP16 accuracy across a wide range of models.",
+  "hf_url": "https://huggingface.co/papers/2508.10395",
+  "arxiv_url": "https://arxiv.org/abs/2508.10395",
+  "published_at": "2025-08-14T06:52:38.000Z",
+  "upvotes": 42,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LLM inference",
+    "low-bit quantization",
+    "KV cache quantization",
+    "layer input activations",
+    "rematerialization",
+    "XQuant",
+    "XQuant-CL",
+    "cross-layer similarity",
+    "memory savings",
+    "perplexity degradation",
+    "FP16 baseline"
+  ],
+  "authors": [
+    "Aditya Tomar",
+    "Coleman Hooper",
+    "Minjae Lee",
+    "Haocheng Xi",
+    "Rishabh Tiwari",
+    "Wonjun Kang",
+    "Luca Manolache",
+    "Michael W. Mahoney",
+    "Kurt Keutzer",
+    "Amir Gholami"
+  ]
+}

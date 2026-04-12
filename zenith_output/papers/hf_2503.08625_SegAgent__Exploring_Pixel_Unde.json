@@ -1,0 +1,38 @@
+{
+  "id": "2503.08625",
+  "title": "SegAgent: Exploring Pixel Understanding Capabilities in MLLMs by\n  Imitating Human Annotator Trajectories",
+  "abstract": "While MLLMs have demonstrated adequate image understanding capabilities, they\nstill struggle with pixel-level comprehension, limiting their practical\napplications. Current evaluation tasks like VQA and visual grounding remain too\ncoarse to assess fine-grained pixel comprehension accurately. Though\nsegmentation is foundational for pixel-level understanding, existing methods\noften require MLLMs to generate implicit tokens, decoded through external pixel\ndecoders. This approach disrupts the MLLM's text output space, potentially\ncompromising language capabilities and reducing flexibility and extensibility,\nwhile failing to reflect the model's intrinsic pixel-level understanding.\n  Thus, we introduce the Human-Like Mask Annotation Task (HLMAT), a new\nparadigm where MLLMs mimic human annotators using interactive segmentation\ntools. Modeling segmentation as a multi-step Markov Decision Process, HLMAT\nenables MLLMs to iteratively generate text-based click points, achieving\nhigh-quality masks without architectural changes or implicit tokens. Through\nthis setup, we develop SegAgent, a model fine-tuned on human-like annotation\ntrajectories, which achieves performance comparable to state-of-the-art (SOTA)\nmethods and supports additional tasks like mask refinement and annotation\nfiltering.\n  HLMAT provides a protocol for assessing fine-grained pixel understanding in\nMLLMs and introduces a vision-centric, multi-step decision-making task that\nfacilitates exploration of MLLMs' visual reasoning abilities. Our adaptations\nof policy improvement method StaR and PRM-guided tree search further enhance\nmodel robustness in complex segmentation tasks, laying a foundation for future\nadvancements in fine-grained visual perception and multi-step decision-making\nfor MLLMs.",
+  "hf_url": "https://huggingface.co/papers/2503.08625",
+  "arxiv_url": "https://arxiv.org/abs/2503.08625",
+  "published_at": "2025-03-11T17:08:54.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/aim-uofa/SegAgent",
+  "org": null,
+  "tags": [
+    "MLLMs",
+    "pixel-level comprehension",
+    "VQA",
+    "visual grounding",
+    "segmentation",
+    "implicit tokens",
+    "pixel decoders",
+    "Human-Like Mask Annotation Task (HLMAT)",
+    "multi-step Markov Decision Process",
+    "SegAgent",
+    "StaR",
+    "PRM-guided tree search",
+    "vision-centric",
+    "visual reasoning",
+    "fine-grained visual perception"
+  ],
+  "authors": [
+    "Muzhi Zhu",
+    "Yuzhuo Tian",
+    "Hao Chen",
+    "Chunluan Zhou",
+    "Qingpei Guo",
+    "Yang Liu",
+    "Ming Yang",
+    "Chunhua Shen"
+  ]
+}

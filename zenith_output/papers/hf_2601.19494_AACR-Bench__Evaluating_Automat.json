@@ -1,0 +1,40 @@
+{
+  "id": "2601.19494",
+  "title": "AACR-Bench: Evaluating Automatic Code Review with Holistic Repository-Level Context",
+  "abstract": "High-quality evaluation benchmarks are pivotal for deploying Large Language Models (LLMs) in Automated Code Review (ACR). However, existing benchmarks suffer from two critical limitations: first, the lack of multi-language support in repository-level contexts, which restricts the generalizability of evaluation results; second, the reliance on noisy, incomplete ground truth derived from raw Pull Request (PR) comments, which constrains the scope of issue detection. To address these challenges, we introduce AACR-Bench a comprehensive benchmark that provides full cross-file context across multiple programming languages. Unlike traditional datasets, AACR-Bench employs an \"AI-assisted, Expert-verified\" annotation pipeline to uncover latent defects often overlooked in original PRs, resulting in a 285% increase in defect coverage. Extensive evaluations of mainstream LLMs on AACR-Bench reveal that previous assessments may have either misjudged or only partially captured model capabilities due to data limitations. Our work establishes a more rigorous standard for ACR evaluation and offers new insights on LLM based ACR, i.e., the granularity/level of context and the choice of retrieval methods significantly impact ACR performance, and this influence varies depending on the LLM, programming language, and the LLM usage paradigm e.g., whether an Agent architecture is employed. The code, data, and other artifacts of our evaluation set are available at https://github.com/alibaba/aacr-bench .",
+  "hf_url": "https://huggingface.co/papers/2601.19494",
+  "arxiv_url": "https://arxiv.org/abs/2601.19494",
+  "published_at": "2026-01-27T11:28:44.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/alibaba/aacr-bench",
+  "org": "Alibaba-Aone",
+  "tags": [
+    "Large Language Models",
+    "Automated Code Review",
+    "evaluation benchmarks",
+    "cross-file context",
+    "AI-assisted annotation",
+    "expert-verified",
+    "defect coverage",
+    "LLM evaluation",
+    "context granularity",
+    "retrieval methods",
+    "Agent architecture"
+  ],
+  "authors": [
+    "Lei Zhang",
+    "Yongda Yu",
+    "Minghui Yu",
+    "Xinxin Guo",
+    "Zhengqi Zhuang",
+    "Guoping Rong",
+    "Dong Shao",
+    "Haifeng Shen",
+    "Hongyu Kuang",
+    "Zhengfeng Li",
+    "Boge Wang",
+    "Guoan Zhang",
+    "Bangyu Xiang",
+    "Xiaobin Xu"
+  ]
+}

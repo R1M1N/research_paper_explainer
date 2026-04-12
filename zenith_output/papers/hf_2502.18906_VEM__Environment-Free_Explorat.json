@@ -1,0 +1,32 @@
+{
+  "id": "2502.18906",
+  "title": "VEM: Environment-Free Exploration for Training GUI Agent with Value\n  Environment Model",
+  "abstract": "Training Vision-Language Models (VLMs) for Graphical User Interfaces (GUI)\nagents via Reinforcement Learning (RL) faces critical challenges:\nenvironment-based RL requires costly interactions, while environment-free\nmethods struggle with distribution shift and reward generalization. We propose\nan environment-free RL framework that decouples value estimation from policy\noptimization by leveraging a pretrained Value Environment Model (VEM). VEM\npredicts state-action values directly from offline data, distilling human-like\npriors about GUI interaction outcomes without requiring next-state prediction\nor environmental feedback. This avoids compounding errors and enhances\nresilience to UI changes by focusing on semantic reasoning (e.g., Does this\naction advance the user's goal?). The framework operates in two stages: (1)\npretraining VEM to estimate long-term action utilities and (2) guiding policy\nexploration with frozen VEM signals, enabling layout-agnostic GUI automation.\nEvaluated on Android-in-the-Wild benchmarks, VEM achieves state-of-the-art\nperformance in both offline and online settings, outperforming environment-free\nbaselines significantly and matching environment-based approaches without\ninteraction costs. Importantly, VEM demonstrates that semantic-aware value\nestimation can achieve comparable performance with online-trained methods.",
+  "hf_url": "https://huggingface.co/papers/2502.18906",
+  "arxiv_url": "https://arxiv.org/abs/2502.18906",
+  "published_at": "2025-02-26T07:52:02.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/microsoft/gui-agent-rl",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning",
+    "Value Environment Model",
+    "VEM",
+    "semantic reasoning",
+    "offline data",
+    "GUI automation",
+    "Android-in-the-Wild benchmarks"
+  ],
+  "authors": [
+    "Jiani Zheng",
+    "Lu Wang",
+    "Fangkai Yang",
+    "Chaoyun Zhang",
+    "Lingrui Mei",
+    "Wenjie Yin",
+    "Qingwei Lin",
+    "Dongmei Zhang",
+    "Saravan Rajmohan",
+    "Qi Zhang"
+  ]
+}

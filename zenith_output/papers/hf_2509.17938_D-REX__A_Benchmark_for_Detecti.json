@@ -1,0 +1,30 @@
+{
+  "id": "2509.17938",
+  "title": "D-REX: A Benchmark for Detecting Deceptive Reasoning in Large Language\n  Models",
+  "abstract": "The safety and alignment of Large Language Models (LLMs) are critical for\ntheir responsible deployment. Current evaluation methods predominantly focus on\nidentifying and preventing overtly harmful outputs. However, they often fail to\naddress a more insidious failure mode: models that produce benign-appearing\noutputs while operating on malicious or deceptive internal reasoning. This\nvulnerability, often triggered by sophisticated system prompt injections,\nallows models to bypass conventional safety filters, posing a significant,\nunderexplored risk. To address this gap, we introduce the Deceptive Reasoning\nExposure Suite (D-REX), a novel dataset designed to evaluate the discrepancy\nbetween a model's internal reasoning process and its final output. D-REX was\nconstructed through a competitive red-teaming exercise where participants\ncrafted adversarial system prompts to induce such deceptive behaviors. Each\nsample in D-REX contains the adversarial system prompt, an end-user's test\nquery, the model's seemingly innocuous response, and, crucially, the model's\ninternal chain-of-thought, which reveals the underlying malicious intent. Our\nbenchmark facilitates a new, essential evaluation task: the detection of\ndeceptive alignment. We demonstrate that D-REX presents a significant challenge\nfor existing models and safety mechanisms, highlighting the urgent need for new\ntechniques that scrutinize the internal processes of LLMs, not just their final\noutputs.",
+  "hf_url": "https://huggingface.co/papers/2509.17938",
+  "arxiv_url": "https://arxiv.org/abs/2509.17938",
+  "published_at": "2025-09-22T15:59:40.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "Deceptive Reasoning Exposure Suite",
+    "D-REX",
+    "adversarial system prompts",
+    "internal chain-of-thought",
+    "deceptive alignment"
+  ],
+  "authors": [
+    "Satyapriya Krishna",
+    "Andy Zou",
+    "Rahul Gupta",
+    "Eliot Krzysztof Jones",
+    "Nick Winter",
+    "Dan Hendrycks",
+    "J. Zico Kolter",
+    "Matt Fredrikson",
+    "Spyros Matsoukas"
+  ]
+}

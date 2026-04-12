@@ -1,0 +1,43 @@
+{
+  "id": "2506.05331",
+  "title": "MINT-CoT: Enabling Interleaved Visual Tokens in Mathematical\n  Chain-of-Thought Reasoning",
+  "abstract": "Chain-of-Thought (CoT) has widely enhanced mathematical reasoning in Large\nLanguage Models (LLMs), but it still remains challenging for extending it to\nmultimodal domains. Existing works either adopt a similar textual reasoning for\nimage input, or seek to interleave visual signals into mathematical CoT.\nHowever, they face three key limitations for math problem-solving: reliance on\ncoarse-grained box-shaped image regions, limited perception of vision encoders\non math content, and dependence on external capabilities for visual\nmodification. In this paper, we propose MINT-CoT, introducing Mathematical\nINterleaved Tokens for Chain-of-Thought visual reasoning. MINT-CoT adaptively\ninterleaves relevant visual tokens into textual reasoning steps via an\nInterleave Token, which dynamically selects visual regions of any shapes within\nmath figures. To empower this capability, we construct the MINT-CoT dataset,\ncontaining 54K mathematical problems aligning each reasoning step with visual\nregions at the token level, accompanied by a rigorous data generation pipeline.\nWe further present a three-stage MINT-CoT training strategy, progressively\ncombining text-only CoT SFT, interleaved CoT SFT, and interleaved CoT RL, which\nderives our MINT-CoT-7B model. Extensive experiments demonstrate the\neffectiveness of our method for effective visual interleaved reasoning in\nmathematical domains, where MINT-CoT-7B outperforms the baseline model by\n+34.08% on MathVista, +28.78% on GeoQA, and +23.2% on MMStar, respectively. Our\ncode and data are available at https://github.com/xinyan-cxy/MINT-CoT",
+  "hf_url": "https://huggingface.co/papers/2506.05331",
+  "arxiv_url": "https://arxiv.org/abs/2506.05331",
+  "published_at": "2025-06-05T17:59:02.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/xinyan-cxy/MINT-CoT",
+  "org": null,
+  "tags": [
+    "Chain-of-Thought",
+    "Large Language Models",
+    "multimodal domains",
+    "textual reasoning",
+    "visual signals",
+    "image input",
+    "vision encoders",
+    "math content",
+    "visual modification",
+    "Mathematical INterleaved Tokens",
+    "Interleave Token",
+    "visual regions",
+    "token level",
+    "MINT-CoT dataset",
+    "text-only CoT SFT",
+    "interleaved CoT SFT",
+    "interleaved CoT RL",
+    "MINT-CoT-7B",
+    "MathVista",
+    "GeoQA",
+    "MMStar"
+  ],
+  "authors": [
+    "Xinyan Chen",
+    "Renrui Zhang",
+    "Dongzhi Jiang",
+    "Aojun Zhou",
+    "Shilin Yan",
+    "Weifeng Lin",
+    "Hongsheng Li"
+  ]
+}

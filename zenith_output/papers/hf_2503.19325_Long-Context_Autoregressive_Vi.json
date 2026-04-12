@@ -1,0 +1,34 @@
+{
+  "id": "2503.19325",
+  "title": "Long-Context Autoregressive Video Modeling with Next-Frame Prediction",
+  "abstract": "Long-context autoregressive modeling has significantly advanced language\ngeneration, but video generation still struggles to fully utilize extended\ntemporal contexts. To investigate long-context video modeling, we introduce\nFrame AutoRegressive (FAR), a strong baseline for video autoregressive\nmodeling. Just as language models learn causal dependencies between tokens\n(i.e., Token AR), FAR models temporal causal dependencies between continuous\nframes, achieving better convergence than Token AR and video diffusion\ntransformers. Building on FAR, we observe that long-context vision modeling\nfaces challenges due to visual redundancy. Existing RoPE lacks effective\ntemporal decay for remote context and fails to extrapolate well to long video\nsequences. Additionally, training on long videos is computationally expensive,\nas vision tokens grow much faster than language tokens. To tackle these issues,\nwe propose balancing locality and long-range dependency. We introduce FlexRoPE,\nan test-time technique that adds flexible temporal decay to RoPE, enabling\nextrapolation to 16x longer vision contexts. Furthermore, we propose long\nshort-term context modeling, where a high-resolution short-term context window\nensures fine-grained temporal consistency, while an unlimited long-term context\nwindow encodes long-range information using fewer tokens. With this approach,\nwe can train on long video sequences with a manageable token context length. We\ndemonstrate that FAR achieves state-of-the-art performance in both short- and\nlong-video generation, providing a simple yet effective baseline for video\nautoregressive modeling.",
+  "hf_url": "https://huggingface.co/papers/2503.19325",
+  "arxiv_url": "https://arxiv.org/abs/2503.19325",
+  "published_at": "2025-03-25T03:38:06.000Z",
+  "upvotes": 73,
+  "github_url": "https://github.com/showlab/FAR",
+  "org": null,
+  "tags": [
+    "Frame AutoRegressive (FAR)",
+    "video autoregressive modeling",
+    "causal dependencies",
+    "Token AR",
+    "video diffusion transformers",
+    "long-context vision modeling",
+    "visual redundancy",
+    "RoPE",
+    "temporal decay",
+    "long video sequences",
+    "FlexRoPE",
+    "long short-term context modeling",
+    "fine-grained temporal consistency",
+    "long-range information",
+    "short-video generation",
+    "long-video generation"
+  ],
+  "authors": [
+    "Yuchao Gu",
+    "Weijia Mao",
+    "Mike Zheng Shou"
+  ]
+}

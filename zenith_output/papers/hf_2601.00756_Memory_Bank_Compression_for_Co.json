@@ -1,0 +1,25 @@
+{
+  "id": "2601.00756",
+  "title": "Memory Bank Compression for Continual Adaptation of Large Language Models",
+  "abstract": "Large Language Models (LLMs) have become a mainstay for many everyday applications. However, as data evolve their knowledge quickly becomes outdated. Continual learning aims to update LLMs with new information without erasing previously acquired knowledge. Although methods such as full fine-tuning can incorporate new data, they are computationally expensive and prone to catastrophic forgetting, where prior knowledge is overwritten. Memory-augmented approaches address this by equipping LLMs with a memory bank, that is an external memory module which stores information for future use. However, these methods face a critical limitation, in particular, the memory bank constantly grows in the real-world scenario when large-scale data streams arrive. In this paper, we propose MBC, a model that compresses the memory bank through a codebook optimization strategy during online adaptation learning. To ensure stable learning, we also introduce an online resetting mechanism that prevents codebook collapse. In addition, we employ Key-Value Low-Rank Adaptation in the attention layers of the LLM, enabling efficient utilization of the compressed memory representations. Experiments with benchmark question-answering datasets demonstrate that MBC reduces the memory bank size to 0.3% when compared against the most competitive baseline, while maintaining high retention accuracy during online adaptation learning. Our code is publicly available at https://github.com/Thomkat/MBC.",
+  "hf_url": "https://huggingface.co/papers/2601.00756",
+  "arxiv_url": "https://arxiv.org/abs/2601.00756",
+  "published_at": "2026-01-02T17:22:34.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/Thomkat/MBC",
+  "org": null,
+  "tags": [
+    "continual learning",
+    "large language models",
+    "catastrophic forgetting",
+    "memory bank",
+    "codebook optimization",
+    "online resetting mechanism",
+    "Key-Value Low-Rank Adaptation",
+    "attention layers"
+  ],
+  "authors": [
+    "Thomas Katraouras",
+    "Dimitrios Rafailidis"
+  ]
+}

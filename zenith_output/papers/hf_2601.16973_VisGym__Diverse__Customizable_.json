@@ -1,0 +1,42 @@
+{
+  "id": "2601.16973",
+  "title": "VisGym: Diverse, Customizable, Scalable Environments for Multimodal Agents",
+  "abstract": "Modern Vision-Language Models (VLMs) remain poorly characterized in multi-step visual interactions, particularly in how they integrate perception, memory, and action over long horizons. We introduce VisGym, a gymnasium of 17 environments for evaluating and training VLMs. The suite spans symbolic puzzles, real-image understanding, navigation, and manipulation, and provides flexible controls over difficulty, input representation, planning horizon, and feedback. We also provide multi-step solvers that generate structured demonstrations, enabling supervised finetuning. Our evaluations show that all frontier models struggle in interactive settings, achieving low success rates in both the easy (46.6%) and hard (26.0%) configurations. Our experiments reveal notable limitations: models struggle to effectively leverage long context, performing worse with an unbounded history than with truncated windows. Furthermore, we find that several text-based symbolic tasks become substantially harder once rendered visually. However, explicit goal observations, textual feedback, and exploratory demonstrations in partially observable or unknown-dynamics settings for supervised finetuning yield consistent gains, highlighting concrete failure modes and pathways for improving multi-step visual decision-making. Code, data, and models can be found at: https://visgym.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2601.16973",
+  "arxiv_url": "https://arxiv.org/abs/2601.16973",
+  "published_at": "2026-01-23T18:43:34.000Z",
+  "upvotes": 40,
+  "github_url": "https://github.com/visgym/VIsGym",
+  "org": "UCB-Sky-Computing-Lab",
+  "tags": [
+    "vision-language models",
+    "multi-step visual interactions",
+    "perception",
+    "memory",
+    "action",
+    "symbolic puzzles",
+    "real-image understanding",
+    "navigation",
+    "manipulation",
+    "supervised fine-tuning",
+    "goal observations",
+    "textual feedback",
+    "exploratory demonstrations",
+    "partially observable environments",
+    "unknown-dynamics settings"
+  ],
+  "authors": [
+    "Zirui Wang",
+    "Junyi Zhang",
+    "Jiaxin Ge",
+    "Long Lian",
+    "Letian Fu",
+    "Lisa Dunlap",
+    "Ken Goldberg",
+    "XuDong Wang",
+    "Ion Stoica",
+    "David M. Chan",
+    "Sewon Min",
+    "Joseph E. Gonzalez"
+  ]
+}

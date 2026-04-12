@@ -1,0 +1,37 @@
+{
+  "id": "2506.06279",
+  "title": "CoMemo: LVLMs Need Image Context with Image Memory",
+  "abstract": "Recent advancements in Large Vision-Language Models built upon Large Language\nModels have established aligning visual features with LLM representations as\nthe dominant paradigm. However, inherited LLM architectural designs introduce\nsuboptimal characteristics for multimodal processing. First, LVLMs exhibit a\nbimodal distribution in attention allocation, leading to the progressive\nneglect of middle visual content as context expands. Second, conventional\npositional encoding schemes fail to preserve vital 2D structural relationships\nwhen processing dynamic high-resolution images. To address these limitations,\nwe propose CoMemo - a dual-path architecture that combines a Context image path\nwith an image Memory path for visual processing, effectively alleviating visual\ninformation neglect. Additionally, we introduce RoPE-DHR, a novel positional\nencoding mechanism that employs thumbnail-based positional aggregation to\nmaintain 2D spatial awareness while mitigating remote decay in extended\nsequences. Evaluations across seven benchmarks,including long-context\ncomprehension, multi-image reasoning, and visual question answering,\ndemonstrate CoMemo's superior performance compared to conventional LVLM\narchitectures. Project page is available at\nhttps://lalbj.github.io/projects/CoMemo/.",
+  "hf_url": "https://huggingface.co/papers/2506.06279",
+  "arxiv_url": "https://arxiv.org/abs/2506.06279",
+  "published_at": "2025-06-06T17:59:06.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/LALBJ/CoMemo",
+  "org": null,
+  "tags": [
+    "Large Vision-Language Models",
+    "Large Language Models",
+    "multimodal processing",
+    "bimodal distribution",
+    "attention allocation",
+    "middle visual content",
+    "positional encoding",
+    "visual processing",
+    "image Memory path",
+    "RoPE-DHR",
+    "positional aggregation",
+    "2D structural relationships",
+    "spatial awareness",
+    "remote decay",
+    "long-context comprehension",
+    "multi-image reasoning",
+    "visual question answering"
+  ],
+  "authors": [
+    "Shi Liu",
+    "Weijie Su",
+    "Xizhou Zhu",
+    "Wenhai Wang",
+    "Jifeng Dai"
+  ]
+}

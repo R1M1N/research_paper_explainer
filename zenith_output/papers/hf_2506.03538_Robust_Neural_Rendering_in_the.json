@@ -1,0 +1,32 @@
+{
+  "id": "2506.03538",
+  "title": "Robust Neural Rendering in the Wild with Asymmetric Dual 3D Gaussian\n  Splatting",
+  "abstract": "3D reconstruction from in-the-wild images remains a challenging task due to\ninconsistent lighting conditions and transient distractors. Existing methods\ntypically rely on heuristic strategies to handle the low-quality training data,\nwhich often struggle to produce stable and consistent reconstructions,\nfrequently resulting in visual artifacts. In this work, we propose Asymmetric\nDual 3DGS, a novel framework that leverages the stochastic nature of these\nartifacts: they tend to vary across different training runs due to minor\nrandomness. Specifically, our method trains two 3D Gaussian Splatting (3DGS)\nmodels in parallel, enforcing a consistency constraint that encourages\nconvergence on reliable scene geometry while suppressing inconsistent\nartifacts. To prevent the two models from collapsing into similar failure modes\ndue to confirmation bias, we introduce a divergent masking strategy that\napplies two complementary masks: a multi-cue adaptive mask and a\nself-supervised soft mask, which leads to an asymmetric training process of the\ntwo models, reducing shared error modes. In addition, to improve the efficiency\nof model training, we introduce a lightweight variant called Dynamic EMA Proxy,\nwhich replaces one of the two models with a dynamically updated Exponential\nMoving Average (EMA) proxy, and employs an alternating masking strategy to\npreserve divergence. Extensive experiments on challenging real-world datasets\ndemonstrate that our method consistently outperforms existing approaches while\nachieving high efficiency. Codes and trained models will be released.",
+  "hf_url": "https://huggingface.co/papers/2506.03538",
+  "arxiv_url": "https://arxiv.org/abs/2506.03538",
+  "published_at": "2025-06-04T03:40:33.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/steveli88/AsymGS",
+  "org": null,
+  "tags": [
+    "3D reconstruction",
+    "3D Gaussian Splatting (3DGS)",
+    "stochastic artifacts",
+    "consistency constraint",
+    "confirmation bias",
+    "divergent masking",
+    "multi-cue adaptive mask",
+    "self-supervised soft mask",
+    "Dynamic EMA Proxy",
+    "lightweight variant",
+    "Exponential Moving Average (EMA)",
+    "alternating masking strategy"
+  ],
+  "authors": [
+    "Chengqi Li",
+    "Zhihao Shi",
+    "Yangdi Lu",
+    "Wenbo He",
+    "Xiangyu Xu"
+  ]
+}

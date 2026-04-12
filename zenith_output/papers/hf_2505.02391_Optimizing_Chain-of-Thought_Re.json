@@ -1,0 +1,34 @@
+{
+  "id": "2505.02391",
+  "title": "Optimizing Chain-of-Thought Reasoners via Gradient Variance Minimization\n  in Rejection Sampling and RL",
+  "abstract": "Chain-of-thought (CoT) reasoning in large language models (LLMs) can be\nformalized as a latent variable problem, where the model needs to generate\nintermediate reasoning steps. While prior approaches such as iterative\nreward-ranked fine-tuning (RAFT) have relied on such formulations, they\ntypically apply uniform inference budgets across prompts, which fails to\naccount for variability in difficulty and convergence behavior. This work\nidentifies the main bottleneck in CoT training as inefficient stochastic\ngradient estimation due to static sampling strategies. We propose GVM-RAFT, a\nprompt-specific Dynamic Sample Allocation Strategy designed to minimize\nstochastic gradient variance under a computational budget constraint. The\nmethod dynamically allocates computational resources by monitoring prompt\nacceptance rates and stochastic gradient norms, ensuring that the resulting\ngradient variance is minimized. Our theoretical analysis shows that the\nproposed dynamic sampling strategy leads to accelerated convergence guarantees\nunder suitable conditions. Experiments on mathematical reasoning show that\nGVM-RAFT achieves a 2-4x speedup and considerable accuracy improvements over\nvanilla RAFT. The proposed dynamic sampling strategy is general and can be\nincorporated into other reinforcement learning algorithms, such as GRPO,\nleading to similar improvements in convergence and test accuracy. Our code is\navailable at https://github.com/RLHFlow/GVM.",
+  "hf_url": "https://huggingface.co/papers/2505.02391",
+  "arxiv_url": "https://arxiv.org/abs/2505.02391",
+  "published_at": "2025-05-05T06:26:00.000Z",
+  "upvotes": 25,
+  "github_url": "https://github.com/rlhflow/gvm",
+  "org": null,
+  "tags": [
+    "chain-of-thought",
+    "large language models",
+    "latent variable problem",
+    "iterative reward-ranked fine-tuning",
+    "stochastic gradient estimation",
+    "dynamic sample allocation",
+    "prompt-specific",
+    "computational budget constraint",
+    "prompt acceptance rates",
+    "stochastic gradient norms",
+    "GRPO",
+    "reinforcement learning"
+  ],
+  "authors": [
+    "Jiarui Yao",
+    "Yifan Hao",
+    "Hanning Zhang",
+    "Hanze Dong",
+    "Wei Xiong",
+    "Nan Jiang",
+    "Tong Zhang"
+  ]
+}

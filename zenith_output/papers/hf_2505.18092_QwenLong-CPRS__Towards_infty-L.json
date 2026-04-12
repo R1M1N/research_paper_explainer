@@ -1,0 +1,40 @@
+{
+  "id": "2505.18092",
+  "title": "QwenLong-CPRS: Towards infty-LLMs with Dynamic Context Optimization",
+  "abstract": "This technical report presents QwenLong-CPRS, a context compression framework\ndesigned for explicit long-context optimization, addressing prohibitive\ncomputation overhead during the prefill stage and the \"lost in the middle\"\nperformance degradation of large language models (LLMs) during long sequence\nprocessing. Implemented through a novel dynamic context optimization mechanism,\nQwenLong-CPRS enables multi-granularity context compression guided by natural\nlanguage instructions, achieving both efficiency gains and improved\nperformance.\n  Evolved from the Qwen architecture series, QwenLong-CPRS introduces four key\ninnovations: (1) Natural language-guided dynamic optimization, (2)\nBidirectional reasoning layers for enhanced boundary awareness, (3) Token\ncritic mechanisms with language modeling heads, and (4) Window-parallel\ninference.\n  Comprehensive evaluations across five benchmarks (4K-2M word contexts)\ndemonstrate QwenLong-CPRS's threefold effectiveness: (1) Consistent superiority\nover other context management methods like RAG and sparse attention in both\naccuracy and efficiency. (2) Architecture-agnostic integration with all\nflagship LLMs, including GPT-4o, Gemini2.0-pro, Claude3.7-sonnet, DeepSeek-v3,\nand Qwen2.5-max, achieves 21.59times context compression alongside\n19.15-point average performance gains; (3) Deployed with Qwen2.5-32B-Instruct,\nQwenLong-CPRS surpasses leading proprietary LLMs by 4.85 and 10.88 points on\nRuler-128K and InfiniteBench, establishing new SOTA performance.",
+  "hf_url": "https://huggingface.co/papers/2505.18092",
+  "arxiv_url": "https://arxiv.org/abs/2505.18092",
+  "published_at": "2025-05-23T16:47:00.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/Tongyi-Zhiwen/QwenLong-CPRS",
+  "org": null,
+  "tags": [
+    "context compression",
+    "dynamic context optimization",
+    "bidirectional reasoning layers",
+    "token critic mechanisms",
+    "window-parallel inference",
+    "Qwen",
+    "RAG",
+    "sparse attention",
+    "large language models",
+    "SOTA performance"
+  ],
+  "authors": [
+    "Weizhou Shen",
+    "Chenliang Li",
+    "Fanqi Wan",
+    "Shengyi Liao",
+    "Shaopeng Lai",
+    "Bo Zhang",
+    "Yingcheng Shi",
+    "Yuning Wu",
+    "Gang Fu",
+    "Zhansheng Li",
+    "Bin Yang",
+    "Ji Zhang",
+    "Fei Huang",
+    "Jingren Zhou",
+    "Ming Yan"
+  ]
+}

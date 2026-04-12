@@ -1,0 +1,29 @@
+{
+  "id": "2505.11966",
+  "title": "Solve-Detect-Verify: Inference-Time Scaling with Flexible Generative\n  Verifier",
+  "abstract": "Large Language Model (LLM) reasoning for complex tasks inherently involves a\ntrade-off between solution accuracy and computational efficiency. The\nsubsequent step of verification, while intended to improve performance, further\ncomplicates this landscape by introducing its own challenging trade-off:\nsophisticated Generative Reward Models (GenRMs) can be computationally\nprohibitive if naively integrated with LLMs at test-time, while simpler, faster\nmethods may lack reliability. To overcome these challenges, we introduce\nFlexiVe, a novel generative verifier that flexibly balances computational\nresources between rapid, reliable fast thinking and meticulous slow thinking\nusing a Flexible Allocation of Verification Budget strategy. We further propose\nthe Solve-Detect-Verify pipeline, an efficient inference-time scaling framework\nthat intelligently integrates FlexiVe, proactively identifying solution\ncompletion points to trigger targeted verification and provide focused solver\nfeedback. Experiments show FlexiVe achieves superior accuracy in pinpointing\nerrors within reasoning traces on ProcessBench. Furthermore, on challenging\nmathematical reasoning benchmarks (AIME 2024, AIME 2025, and CNMO), our full\napproach outperforms baselines like self-consistency in reasoning accuracy and\ninference efficiency. Our system offers a scalable and effective solution to\nenhance LLM reasoning at test time.",
+  "hf_url": "https://huggingface.co/papers/2505.11966",
+  "arxiv_url": "https://arxiv.org/abs/2505.11966",
+  "published_at": "2025-05-17T11:41:44.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Model (LLM)",
+    "verification",
+    "Generative Reward Models (GenRMs)",
+    "Flexible Allocation of Verification Budget",
+    "Solve-Detect-Verify pipeline",
+    "ProcessBench",
+    "mathematical reasoning benchmarks",
+    "self-consistency"
+  ],
+  "authors": [
+    "Jianyuan Zhong",
+    "Zeju Li",
+    "Zhijian Xu",
+    "Xiangyu Wen",
+    "Kezhi Li",
+    "Qiang Xu"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2502.12143",
+  "title": "Small Models Struggle to Learn from Strong Reasoners",
+  "abstract": "Large language models (LLMs) excel in complex reasoning tasks, and distilling\ntheir reasoning capabilities into smaller models has shown promise. However, we\nuncover an interesting phenomenon, which we term the Small Model Learnability\nGap: small models (leq3B parameters) do not consistently benefit from long\nchain-of-thought (CoT) reasoning or distillation from larger models. Instead,\nthey perform better when fine-tuned on shorter, simpler reasoning chains that\nbetter align with their intrinsic learning capacity. To address this, we\npropose Mix Distillation, a simple yet effective strategy that balances\nreasoning complexity by combining long and short CoT examples or reasoning from\nboth larger and smaller models. Our experiments demonstrate that Mix\nDistillation significantly improves small model reasoning performance compared\nto training on either data alone. These findings highlight the limitations of\ndirect strong model distillation and underscore the importance of adapting\nreasoning complexity for effective reasoning capability transfer.",
+  "hf_url": "https://huggingface.co/papers/2502.12143",
+  "arxiv_url": "https://arxiv.org/abs/2502.12143",
+  "published_at": "2025-02-17T18:56:15.000Z",
+  "upvotes": 39,
+  "github_url": "https://github.com/Small-Model-Gap/Small-Model-Learnability-Gap",
+  "org": null,
+  "tags": [
+    "large language models (LLMs)",
+    "chain-of-thought (CoT)",
+    "distillation",
+    "small models",
+    "parameter-efficient fine-tuning",
+    "Mix Distillation"
+  ],
+  "authors": [
+    "Yuetai Li",
+    "Xiang Yue",
+    "Zhangchen Xu",
+    "Fengqing Jiang",
+    "Luyao Niu",
+    "Bill Yuchen Lin",
+    "Bhaskar Ramasubramanian",
+    "Radha Poovendran"
+  ]
+}

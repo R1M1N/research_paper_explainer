@@ -1,0 +1,29 @@
+{
+  "id": "2510.23667",
+  "title": "Optimize Any Topology: A Foundation Model for Shape- and Resolution-Free\n  Structural Topology Optimization",
+  "abstract": "Structural topology optimization (TO) is central to engineering design but\nremains computationally intensive due to complex physics and hard constraints.\nExisting deep-learning methods are limited to fixed square grids, a few\nhand-coded boundary conditions, and post-hoc optimization, preventing general\ndeployment. We introduce Optimize Any Topology (OAT), a foundation-model\nframework that directly predicts minimum-compliance layouts for arbitrary\naspect ratios, resolutions, volume fractions, loads, and fixtures. OAT combines\na resolution- and shape-agnostic autoencoder with an implicit neural-field\ndecoder and a conditional latent-diffusion model trained on OpenTO, a new\ncorpus of 2.2 million optimized structures covering 2 million unique\nboundary-condition configurations. On four public benchmarks and two\nchallenging unseen tests, OAT lowers mean compliance up to 90% relative to the\nbest prior models and delivers sub-1 second inference on a single GPU across\nresolutions from 64 x 64 to 256 x 256 and aspect ratios as high as 10:1. These\nresults establish OAT as a general, fast, and resolution-free framework for\nphysics-aware topology optimization and provide a large-scale dataset to spur\nfurther research in generative modeling for inverse design. Code & data can be\nfound at https://github.com/ahnobari/OptimizeAnyTopology.",
+  "hf_url": "https://huggingface.co/papers/2510.23667",
+  "arxiv_url": "https://arxiv.org/abs/2510.23667",
+  "published_at": "2025-10-26T15:11:54.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/ahnobari/OptimizeAnyTopology",
+  "org": "OpenTO",
+  "tags": [
+    "autoencoder",
+    "implicit neural-field decoder",
+    "conditional latent-diffusion model",
+    "OpenTO",
+    "topology optimization",
+    "mean compliance",
+    "inference",
+    "resolution-free",
+    "physics-aware"
+  ],
+  "authors": [
+    "Amin Heyrani Nobari",
+    "Lyle Regenwetter",
+    "Cyril Picard",
+    "Ligong Han",
+    "Faez Ahmed"
+  ]
+}

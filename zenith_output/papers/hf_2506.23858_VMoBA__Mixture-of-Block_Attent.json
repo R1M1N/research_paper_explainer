@@ -1,0 +1,40 @@
+{
+  "id": "2506.23858",
+  "title": "VMoBA: Mixture-of-Block Attention for Video Diffusion Models",
+  "abstract": "The quadratic complexity of full attention mechanisms poses a significant\nbottleneck for Video Diffusion Models (VDMs) aiming to generate long-duration,\nhigh-resolution videos. While various sparse attention methods have been\nproposed, many are designed as training-free inference accelerators or do not\noptimally capture the unique spatio-temporal characteristics inherent in video\ndata when trained natively. This paper introduces Video Mixture of Block\nAttention (VMoBA), a novel sparse attention mechanism specifically adapted for\nVDMs. Motivated by an in-depth analysis of attention patterns within\npre-trained video transformers, which revealed strong spatio-temporal locality,\nvarying query importance, and head-specific concentration levels, VMoBA\nenhances the original MoBA framework with three key modifications: (1) a\nlayer-wise recurrent block partition scheme (1D-2D-3D) to dynamically adapt to\ndiverse spatio-temporal attention patterns and improve efficiency; (2) global\nblock selection to prioritize the most salient query-key block interactions\nacross an entire attention head; and (3) threshold-based block selection to\ndynamically determine the number of attended blocks based on their cumulative\nsimilarity. Extensive experiments demonstrate that VMoBA significantly\naccelerates the training of VDMs on longer sequences, achieving 2.92x FLOPs and\n1.48x latency speedup, while attaining comparable or even superior generation\nquality to full attention. Furthermore, VMoBA exhibits competitive performance\nin training-free inference, offering 2.40x FLOPs and 1.35x latency speedup for\nhigh-res video generation.",
+  "hf_url": "https://huggingface.co/papers/2506.23858",
+  "arxiv_url": "https://arxiv.org/abs/2506.23858",
+  "published_at": "2025-06-30T13:52:31.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/KwaiVGI/VMoBA",
+  "org": null,
+  "tags": [
+    "Video Diffusion Models",
+    "VDMs",
+    "sparse attention",
+    "Video Mixture of Block Attention",
+    "VMoBA",
+    "attention patterns",
+    "video transformers",
+    "spatio-temporal locality",
+    "query importance",
+    "head-specific concentration",
+    "layer-wise recurrent block partition",
+    "global block selection",
+    "threshold-based block selection",
+    "FLOPs",
+    "latency speedup",
+    "generation quality",
+    "training-free inference"
+  ],
+  "authors": [
+    "Jianzong Wu",
+    "Liang Hou",
+    "Haotian Yang",
+    "Xin Tao",
+    "Ye Tian",
+    "Pengfei Wan",
+    "Di Zhang",
+    "Yunhai Tong"
+  ]
+}

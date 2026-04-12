@@ -1,0 +1,38 @@
+{
+  "id": "2504.18087",
+  "title": "Disentangle Identity, Cooperate Emotion: Correlation-Aware Emotional\n  Talking Portrait Generation",
+  "abstract": "Recent advances in Talking Head Generation (THG) have achieved impressive lip\nsynchronization and visual quality through diffusion models; yet existing\nmethods struggle to generate emotionally expressive portraits while preserving\nspeaker identity. We identify three critical limitations in current emotional\ntalking head generation: insufficient utilization of audio's inherent emotional\ncues, identity leakage in emotion representations, and isolated learning of\nemotion correlations. To address these challenges, we propose a novel framework\ndubbed as DICE-Talk, following the idea of disentangling identity with emotion,\nand then cooperating emotions with similar characteristics. First, we develop a\ndisentangled emotion embedder that jointly models audio-visual emotional cues\nthrough cross-modal attention, representing emotions as identity-agnostic\nGaussian distributions. Second, we introduce a correlation-enhanced emotion\nconditioning module with learnable Emotion Banks that explicitly capture\ninter-emotion relationships through vector quantization and attention-based\nfeature aggregation. Third, we design an emotion discrimination objective that\nenforces affective consistency during the diffusion process through\nlatent-space classification. Extensive experiments on MEAD and HDTF datasets\ndemonstrate our method's superiority, outperforming state-of-the-art approaches\nin emotion accuracy while maintaining competitive lip-sync performance.\nQualitative results and user studies further confirm our method's ability to\ngenerate identity-preserving portraits with rich, correlated emotional\nexpressions that naturally adapt to unseen identities.",
+  "hf_url": "https://huggingface.co/papers/2504.18087",
+  "arxiv_url": "https://arxiv.org/abs/2504.18087",
+  "published_at": "2025-04-25T05:28:21.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/toto222/DICE-Talk",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "talking head generation",
+    "lips synchronization",
+    "visual quality",
+    "audio-visual emotional cues",
+    "cross-modal attention",
+    "disentangled emotion embedder",
+    "Gaussian distributions",
+    "correlation-enhanced emotion conditioning module",
+    "Emotion Banks",
+    "vector quantization",
+    "attention-based feature aggregation",
+    "emotion discrimination objective",
+    "latent-space classification"
+  ],
+  "authors": [
+    "Weipeng Tan",
+    "Chuming Lin",
+    "Chengming Xu",
+    "FeiFan Xu",
+    "Xiaobin Hu",
+    "Xiaozhong Ji",
+    "Junwei Zhu",
+    "Chengjie Wang",
+    "Yanwei Fu"
+  ]
+}

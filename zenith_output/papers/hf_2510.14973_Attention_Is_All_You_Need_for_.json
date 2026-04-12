@@ -1,0 +1,28 @@
+{
+  "id": "2510.14973",
+  "title": "Attention Is All You Need for KV Cache in Diffusion LLMs",
+  "abstract": "This work studies how to adaptively recompute key-value (KV) caches for\ndiffusion large language models (DLMs) to maximize prediction accuracy while\nminimizing decoding latency. Prior methods' decoders recompute QKV for all\ntokens at every denoising step and layer, despite KV states changing little\nacross most steps, especially in shallow layers, leading to substantial\nredundancy. We make three observations: (1) distant {bf MASK} tokens\nprimarily act as a length-bias and can be cached block-wise beyond the active\nprediction window; (2) KV dynamics increase with depth, suggesting that\nselective refresh starting from deeper layers is sufficient; and (3) the\nmost-attended token exhibits the smallest KV drift, providing a conservative\nlower bound on cache change for other tokens. Building on these, we propose\n{bf Elastic-Cache}, a training-free, architecture-agnostic strategy that\njointly decides {when} to refresh (via an attention-aware drift test on the\nmost-attended token) and {where} to refresh (via a depth-aware schedule that\nrecomputes from a chosen layer onward while reusing shallow-layer caches and\noff-window MASK caches). Unlike fixed-period schemes, Elastic-Cache performs\nadaptive, layer-aware cache updates for diffusion LLMs, reducing redundant\ncomputation and accelerating decoding with negligible loss in generation\nquality. Experiments on LLaDA-Instruct, LLaDA-1.5, and LLaDA-V across\nmathematical reasoning and code generation tasks demonstrate consistent\nspeedups: 8.7times on GSM8K (256 tokens), 45.1times on longer sequences,\nand 4.8times on HumanEval, while consistently maintaining higher accuracy\nthan the baseline. Our method achieves significantly higher throughput\n(6.8times on GSM8K) than existing confidence-based approaches while\npreserving generation quality, enabling practical deployment of diffusion LLMs.",
+  "hf_url": "https://huggingface.co/papers/2510.14973",
+  "arxiv_url": "https://arxiv.org/abs/2510.14973",
+  "published_at": "2025-10-16T17:59:48.000Z",
+  "upvotes": 42,
+  "github_url": null,
+  "org": "MBZUAI",
+  "tags": [
+    "diffusion large language models",
+    "KV caches",
+    "QKV",
+    "denoising steps",
+    "attention-aware drift test",
+    "depth-aware schedule",
+    "Elastic-Cache",
+    "adaptive cache updates",
+    "generation quality",
+    "throughput"
+  ],
+  "authors": [
+    "Quan Nguyen-Tri",
+    "Mukul Ranjan",
+    "Zhiqiang Shen"
+  ]
+}

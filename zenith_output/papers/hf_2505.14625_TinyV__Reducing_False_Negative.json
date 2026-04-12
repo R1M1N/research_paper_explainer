@@ -1,0 +1,35 @@
+{
+  "id": "2505.14625",
+  "title": "TinyV: Reducing False Negatives in Verification Improves RL for LLM\n  Reasoning",
+  "abstract": "Reinforcement Learning (RL) has become a powerful tool for enhancing the\nreasoning abilities of large language models (LLMs) by optimizing their\npolicies with reward signals. Yet, RL's success relies on the reliability of\nrewards, which are provided by verifiers. In this paper, we expose and analyze\na widespread problem--false negatives--where verifiers wrongly reject correct\nmodel outputs. Our in-depth study of the Big-Math-RL-Verified dataset reveals\nthat over 38% of model-generated responses suffer from false negatives, where\nthe verifier fails to recognize correct answers. We show, both empirically and\ntheoretically, that these false negatives severely impair RL training by\ndepriving the model of informative gradient signals and slowing convergence. To\nmitigate this, we propose tinyV, a lightweight LLM-based verifier that augments\nexisting rule-based methods, which dynamically identifies potential false\nnegatives and recovers valid responses to produce more accurate reward\nestimates. Across multiple math-reasoning benchmarks, integrating TinyV boosts\npass rates by up to 10% and accelerates convergence relative to the baseline.\nOur findings highlight the critical importance of addressing verifier false\nnegatives and offer a practical approach to improve RL-based fine-tuning of\nLLMs. Our code is available at https://github.com/uw-nsl/TinyV.",
+  "hf_url": "https://huggingface.co/papers/2505.14625",
+  "arxiv_url": "https://arxiv.org/abs/2505.14625",
+  "published_at": "2025-05-20T17:16:44.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/uw-nsl/TinyV",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning",
+    "large language models",
+    "policies",
+    "reward signals",
+    "verifiers",
+    "false negatives",
+    "Big-Math-RL-Verified dataset",
+    "gradient signals",
+    "convergence",
+    "TinyV",
+    "rule-based methods",
+    "math-reasoning benchmarks",
+    "pass rates"
+  ],
+  "authors": [
+    "Zhangchen Xu",
+    "Yuetai Li",
+    "Fengqing Jiang",
+    "Bhaskar Ramasubramanian",
+    "Luyao Niu",
+    "Bill Yuchen Lin",
+    "Radha Poovendran"
+  ]
+}

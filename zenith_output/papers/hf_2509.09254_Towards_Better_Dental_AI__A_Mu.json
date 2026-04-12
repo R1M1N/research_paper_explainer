@@ -1,0 +1,38 @@
+{
+  "id": "2509.09254",
+  "title": "Towards Better Dental AI: A Multimodal Benchmark and Instruction Dataset\n  for Panoramic X-ray Analysis",
+  "abstract": "Recent advances in large vision-language models (LVLMs) have demonstrated\nstrong performance on general-purpose medical tasks. However, their\neffectiveness in specialized domains such as dentistry remains underexplored.\nIn particular, panoramic X-rays, a widely used imaging modality in oral\nradiology, pose interpretative challenges due to dense anatomical structures\nand subtle pathological cues, which are not captured by existing medical\nbenchmarks or instruction datasets. To this end, we introduce MMOral, the first\nlarge-scale multimodal instruction dataset and benchmark tailored for panoramic\nX-ray interpretation. MMOral consists of 20,563 annotated images paired with\n1.3 million instruction-following instances across diverse task types,\nincluding attribute extraction, report generation, visual question answering,\nand image-grounded dialogue. In addition, we present MMOral-Bench, a\ncomprehensive evaluation suite covering five key diagnostic dimensions in\ndentistry. We evaluate 64 LVLMs on MMOral-Bench and find that even the\nbest-performing model, i.e., GPT-4o, only achieves 41.45% accuracy, revealing\nsignificant limitations of current models in this domain. To promote the\nprogress of this specific domain, we also propose OralGPT, which conducts\nsupervised fine-tuning (SFT) upon Qwen2.5-VL-7B with our meticulously curated\nMMOral instruction dataset. Remarkably, a single epoch of SFT yields\nsubstantial performance enhancements for LVLMs, e.g., OralGPT demonstrates a\n24.73% improvement. Both MMOral and OralGPT hold significant potential as a\ncritical foundation for intelligent dentistry and enable more clinically\nimpactful multimodal AI systems in the dental field. The dataset, model,\nbenchmark, and evaluation suite are available at\nhttps://github.com/isbrycee/OralGPT.",
+  "hf_url": "https://huggingface.co/papers/2509.09254",
+  "arxiv_url": "https://arxiv.org/abs/2509.09254",
+  "published_at": "2025-09-11T08:39:08.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/isbrycee/OralGPT",
+  "org": "OralGPT",
+  "tags": [
+    "large vision-language models",
+    "LVLMs",
+    "panoramic X-rays",
+    "multimodal instruction dataset",
+    "attribute extraction",
+    "report generation",
+    "visual question answering",
+    "image-grounded dialogue",
+    "MMOral-Bench",
+    "supervised fine-tuning",
+    "SFT",
+    "Qwen2.5-VL-7B",
+    "intelligent dentistry"
+  ],
+  "authors": [
+    "Jing Hao",
+    "Yuxuan Fan",
+    "Yanpeng Sun",
+    "Kaixin Guo",
+    "Lizhuo Lin",
+    "Jinrong Yang",
+    "Qi Yong H. Ai",
+    "Lun M. Wong",
+    "Hao Tang",
+    "Kuo Feng Hung"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2502.03860",
+  "title": "BOLT: Bootstrap Long Chain-of-Thought in Language Models without\n  Distillation",
+  "abstract": "Large language models (LLMs), such as o1 from OpenAI, have demonstrated\nremarkable reasoning capabilities. o1 generates a long chain-of-thought\n(LongCoT) before answering a question. LongCoT allows LLMs to analyze problems,\ndevise plans, reflect, and backtrack effectively. These actions empower LLM to\nsolve complex problems. After the release of o1, many teams have attempted to\nreplicate its LongCoT and reasoning capabilities. In terms of methods, they\nprimarily rely on knowledge distillation with data from existing models with\nLongCoT capacities (e.g., OpenAI-o1, Qwen-QwQ, DeepSeek-R1-Preview), leaving\nsignificant uncertainties on systematically developing such reasoning\nabilities. In terms of data domains, these works focus narrowly on math while a\nfew others include coding, limiting their generalizability. This paper\nintroduces a novel approach to enable LLM's LongCoT capacity without\ndistillation from o1-like models or expensive human annotations, where we\nbootstrap LongCoT (BOLT) from a standard instruct model. BOLT involves three\nstages: 1) LongCoT data bootstrapping with in-context learning on a standard\ninstruct model; 2) LongCoT supervised finetuning; 3) online training to further\nrefine LongCoT capacities. In BOLT, only a few in-context examples need to be\nconstructed during the bootstrapping stage; in our experiments, we created 10\nexamples, demonstrating the feasibility of this approach. We use\nLlama-3.1-70B-Instruct to bootstrap LongCoT and apply our method to various\nmodel scales (7B, 8B, 70B). We achieve impressive performance on a variety of\nbenchmarks, Arena-Hard, MT-Bench, WildBench, ZebraLogic, MATH500, which\nevaluate diverse task-solving and reasoning capabilities.",
+  "hf_url": "https://huggingface.co/papers/2502.03860",
+  "arxiv_url": "https://arxiv.org/abs/2502.03860",
+  "published_at": "2025-02-06T08:19:59.000Z",
+  "upvotes": 25,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "long chain-of-thought",
+    "LongCoT",
+    "in-context learning",
+    "supervised fine-tuning",
+    "reasoning capabilities",
+    "bootstrapping",
+    "Arena-Hard",
+    "MT-Bench",
+    "WildBench",
+    "ZebraLogic",
+    "MATH500"
+  ],
+  "authors": [
+    "Bo Pang",
+    "Hanze Dong",
+    "Jiacheng Xu",
+    "Silvio Savarese",
+    "Yingbo Zhou",
+    "Caiming Xiong"
+  ]
+}

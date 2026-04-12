@@ -1,0 +1,27 @@
+{
+  "id": "2503.11629",
+  "title": "TreeMeshGPT: Artistic Mesh Generation with Autoregressive Tree\n  Sequencing",
+  "abstract": "We introduce TreeMeshGPT, an autoregressive Transformer designed to generate\nhigh-quality artistic meshes aligned with input point clouds. Instead of the\nconventional next-token prediction in autoregressive Transformer, we propose a\nnovel Autoregressive Tree Sequencing where the next input token is retrieved\nfrom a dynamically growing tree structure that is built upon the triangle\nadjacency of faces within the mesh. Our sequencing enables the mesh to extend\nlocally from the last generated triangular face at each step, and therefore\nreduces training difficulty and improves mesh quality. Our approach represents\neach triangular face with two tokens, achieving a compression rate of\napproximately 22% compared to the naive face tokenization. This efficient\ntokenization enables our model to generate highly detailed artistic meshes with\nstrong point cloud conditioning, surpassing previous methods in both capacity\nand fidelity. Furthermore, our method generates mesh with strong normal\norientation constraints, minimizing flipped normals commonly encountered in\nprevious methods. Our experiments show that TreeMeshGPT enhances the mesh\ngeneration quality with refined details and normal orientation consistency.",
+  "hf_url": "https://huggingface.co/papers/2503.11629",
+  "arxiv_url": "https://arxiv.org/abs/2503.11629",
+  "published_at": "2025-03-14T17:48:06.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/sail-sg/treemeshgpt",
+  "org": null,
+  "tags": [
+    "autoregressive Transformer",
+    "Autoregressive Tree Sequencing",
+    "triangle adjacency",
+    "mesh generation",
+    "face tokenization",
+    "compression rate",
+    "point cloud conditioning",
+    "mesh quality",
+    "normal orientation constraints"
+  ],
+  "authors": [
+    "Stefan Lionar",
+    "Jiabin Liang",
+    "Gim Hee Lee"
+  ]
+}

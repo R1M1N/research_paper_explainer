@@ -1,0 +1,30 @@
+{
+  "id": "2601.03666",
+  "title": "e5-omni: Explicit Cross-modal Alignment for Omni-modal Embeddings",
+  "abstract": "Modern information systems often involve different types of items, e.g., a text query, an image, a video clip, or an audio segment. This motivates omni-modal embedding models that map heterogeneous modalities into a shared space for direct comparison. However, most recent omni-modal embeddings still rely heavily on implicit alignment inherited from pretrained vision-language model (VLM) backbones. In practice, this causes three common issues: (i) similarity logits have modality-dependent sharpness, so scores are not on a consistent scale; (ii) in-batch negatives become less effective over time because mixed-modality batches create an imbalanced hardness distribution; as a result, many negatives quickly become trivial and contribute little gradient; and (iii) embeddings across modalities show mismatched first- and second-order statistics, which makes rankings less stable. To tackle these problems, we propose e5-omni, a lightweight explicit alignment recipe that adapts off-the-shelf VLMs into robust omni-modal embedding models. e5-omni combines three simple components: (1) modality-aware temperature calibration to align similarity scales, (2) a controllable negative curriculum with debiasing to focus on confusing negatives while reducing the impact of false negatives, and (3) batch whitening with covariance regularization to better match cross-modal geometry in the shared embedding space. Experiments on MMEB-V2 and AudioCaps show consistent gains over strong bi-modal and omni-modal baselines, and the same recipe also transfers well to other VLM backbones. We release our model checkpoint at https://huggingface.co/Haon-Chen/e5-omni-7B.",
+  "hf_url": "https://huggingface.co/papers/2601.03666",
+  "arxiv_url": "https://arxiv.org/abs/2601.03666",
+  "published_at": "2026-01-07T07:39:40.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "omni-modal embedding models",
+    "vision-language models",
+    "similarity logits",
+    "in-batch negatives",
+    "modality-aware temperature calibration",
+    "negative curriculum",
+    "debiasing",
+    "batch whitening",
+    "covariance regularization",
+    "cross-modal geometry"
+  ],
+  "authors": [
+    "Haonan Chen",
+    "Sicheng Gao",
+    "Radu Timofte",
+    "Tetsuya Sakai",
+    "Zhicheng Dou"
+  ]
+}

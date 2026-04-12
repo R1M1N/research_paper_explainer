@@ -1,0 +1,32 @@
+{
+  "id": "2507.05687",
+  "title": "AutoTriton: Automatic Triton Programming with Reinforcement Learning in\n  LLMs",
+  "abstract": "Kernel development in deep learning requires optimizing computational units\nacross hardware while balancing memory management, parallelism, and\nhardware-specific optimizations through extensive empirical tuning. Although\ndomain-specific languages like Triton simplify GPU programming by abstracting\nlow-level details, developers must still manually tune critical parameters such\nas tile sizes and memory access patterns through iterative experimentation,\ncreating substantial barriers to optimal performance and wider adoption. In\nthis work, we introduce AutoTriton, the first model dedicated to Triton\nprogramming powered by reinforcement learning (RL). AutoTriton performs\nsupervised fine-tuning (SFT) to be equipped with essential Triton programming\nexpertise using a high-quality data gathering pipeline, and conducts RL with\nGroup Relative Policy Optimization (GRPO) algorithm, combining a rule-based\nreward and an execution-based reward to further improve Triton programming\nability, sequentially. Experiments across five evaluation channels of\nTritonBench and KernelBench illustrate that our 8B model AutoTriton achieves\nperformance comparable to mainstream large models, including Claude-4-Sonnet\nand DeepSeek-R1-0528. Further experimental analysis demonstrates the crucial\nrole of each module within AutoTriton, including the SFT stage, the RL stage,\nand the reward design strategy. These findings underscore the promise of RL for\nautomatically generating high-performance kernels, and since high-performance\nkernels are core components of AI systems, this breakthrough establishes an\nimportant foundation for building more efficient AI systems. The model and code\nwill be available at https://github.com/AI9Stars/AutoTriton.",
+  "hf_url": "https://huggingface.co/papers/2507.05687",
+  "arxiv_url": "https://arxiv.org/abs/2507.05687",
+  "published_at": "2025-07-08T05:38:24.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/AI9Stars/AutoTriton",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "supervised fine-tuning",
+    "Group Relative Policy Optimization",
+    "Triton programming",
+    "high-performance kernels",
+    "AI systems"
+  ],
+  "authors": [
+    "Shangzhan Li",
+    "Zefan Wang",
+    "Ye He",
+    "Yuxuan Li",
+    "Qi Shi",
+    "Jianling Li",
+    "Yonggang Hu",
+    "Wanxiang Che",
+    "Xu Han",
+    "Zhiyuan Liu",
+    "Maosong Sun"
+  ]
+}

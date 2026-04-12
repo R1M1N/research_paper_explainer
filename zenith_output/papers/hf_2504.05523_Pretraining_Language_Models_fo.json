@@ -1,0 +1,28 @@
+{
+  "id": "2504.05523",
+  "title": "Pretraining Language Models for Diachronic Linguistic Change Discovery",
+  "abstract": "Large language models (LLMs) have shown potential as tools for scientific\ndiscovery. This has engendered growing interest in their use in humanistic\ndisciplines, such as historical linguistics and literary studies. These fields\noften construct arguments on the basis of delineations like genre, or more\ninflexibly, time period. Although efforts have been made to restrict inference\nto specific domains via fine-tuning or model editing, we posit that the only\ntrue guarantee is domain-restricted pretraining -- typically, a data- and\ncompute-expensive proposition.\n  We show that efficient pretraining techniques can produce useful models over\ncorpora too large for easy manual inspection but too small for \"typical\" LLM\napproaches. We employ a novel date-attribution pipeline in order to obtain a\ntemporally-segmented dataset of five 10-million-word slices. We train two\ncorresponding five-model batteries over these corpus segments, efficient\npretraining and Llama3-8B parameter efficiently finetuned.\n  We find that the pretrained models are faster to train than the finetuned\nbaselines and that they better respect the historical divisions of our corpus.\nEmphasizing speed and precision over a-historical comprehensiveness enables a\nnumber of novel approaches to hypothesis discovery and testing in our target\nfields. Taking up diachronic linguistics as a testbed, we show that our method\nenables the detection of a diverse set of phenomena, including en masse lexical\nchange, non-lexical (grammatical and morphological) change, and word sense\nintroduction/obsolescence. We provide a ready-to-use pipeline that allows\nextension of our approach to other target fields with only minimal adaptation.",
+  "hf_url": "https://huggingface.co/papers/2504.05523",
+  "arxiv_url": "https://arxiv.org/abs/2504.05523",
+  "published_at": "2025-04-07T21:51:32.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/comp-int-hum/historical-perspectival-lm",
+  "org": null,
+  "tags": [
+    "efficient pretraining",
+    "date-attribution pipeline",
+    "temporally-segmented dataset",
+    "parameter-efficient fine-tuning",
+    "diachronic linguistics",
+    "en masse lexical change",
+    "non-lexical change",
+    "word sense introduction/obsolescence"
+  ],
+  "authors": [
+    "Elisabeth Fittschen",
+    "Sabrina Li",
+    "Tom Lippincott",
+    "Leshem Choshen",
+    "Craig Messner"
+  ]
+}

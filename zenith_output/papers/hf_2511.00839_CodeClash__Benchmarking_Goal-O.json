@@ -1,0 +1,28 @@
+{
+  "id": "2511.00839",
+  "title": "CodeClash: Benchmarking Goal-Oriented Software Engineering",
+  "abstract": "Current benchmarks for coding evaluate language models (LMs) on concrete,\nwell-specified tasks such as fixing specific bugs or writing targeted tests.\nHowever, human programmers do not spend all day incessantly addressing isolated\ntasks. Instead, real-world software development is grounded in the pursuit of\nhigh-level goals, like improving user retention or reducing costs. Evaluating\nwhether LMs can also iteratively develop code to better accomplish open-ended\nobjectives without any explicit guidance remains an open challenge. To address\nthis, we introduce CodeClash, a benchmark where LMs compete in multi-round\ntournaments to build the best codebase for achieving a competitive objective.\nEach round proceeds in two phases: agents edit their code, then their codebases\ncompete head-to-head in a code arena that determines winners based on\nobjectives like score maximization, resource acquisition, or survival. Whether\nit's writing notes, scrutinizing documentation, analyzing competition logs, or\ncreating test suites, models must decide for themselves how to improve their\ncodebases both absolutely and against their opponents. We run 1680 tournaments\n(25,200 rounds total) to evaluate 8 LMs across 6 arenas. Our results reveal\nthat while models exhibit diverse development styles, they share fundamental\nlimitations in strategic reasoning. Models also struggle with long-term\ncodebase maintenance, as repositories become progressively messy and redundant.\nThese limitations are stark: top models lose every round against expert human\nprogrammers. We open-source CodeClash to advance the study of autonomous,\ngoal-oriented code development.",
+  "hf_url": "https://huggingface.co/papers/2511.00839",
+  "arxiv_url": "https://arxiv.org/abs/2511.00839",
+  "published_at": "2025-11-02T07:42:51.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/CodeClash-ai/CodeClash",
+  "org": "stanfordnlp",
+  "tags": [
+    "language models",
+    "CodeClash",
+    "multi-round tournaments",
+    "codebase",
+    "strategic reasoning",
+    "long-term codebase maintenance"
+  ],
+  "authors": [
+    "John Yang",
+    "Kilian Lieret",
+    "Joyce Yang",
+    "Carlos E. Jimenez",
+    "Ofir Press",
+    "Ludwig Schmidt",
+    "Diyi Yang"
+  ]
+}

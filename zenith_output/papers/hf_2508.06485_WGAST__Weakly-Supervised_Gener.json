@@ -1,0 +1,32 @@
+{
+  "id": "2508.06485",
+  "title": "WGAST: Weakly-Supervised Generative Network for Daily 10 m Land Surface\n  Temperature Estimation via Spatio-Temporal Fusion",
+  "abstract": "Urbanization, climate change, and agricultural stress are increasing the\ndemand for precise and timely environmental monitoring. Land Surface\nTemperature (LST) is a key variable in this context and is retrieved from\nremote sensing satellites. However, these systems face a trade-off between\nspatial and temporal resolution. While spatio-temporal fusion methods offer\npromising solutions, few have addressed the estimation of daily LST at 10 m\nresolution. In this study, we present WGAST, a Weakly-Supervised Generative\nNetwork for Daily 10 m LST Estimation via Spatio-Temporal Fusion of Terra\nMODIS, Landsat 8, and Sentinel-2. WGAST is the first end-to-end deep learning\nframework designed for this task. It adopts a conditional generative\nadversarial architecture, with a generator composed of four stages: feature\nextraction, fusion, LST reconstruction, and noise suppression. The first stage\nemploys a set of encoders to extract multi-level latent representations from\nthe inputs, which are then fused in the second stage using cosine similarity,\nnormalization, and temporal attention mechanisms. The third stage decodes the\nfused features into high-resolution LST, followed by a Gaussian filter to\nsuppress high-frequency noise. Training follows a weakly supervised strategy\nbased on physical averaging principles and reinforced by a PatchGAN\ndiscriminator. Experiments demonstrate that WGAST outperforms existing methods\nin both quantitative and qualitative evaluations. Compared to the\nbest-performing baseline, on average, WGAST reduces RMSE by 17.18% and improves\nSSIM by 11.00%. Furthermore, WGAST is robust to cloud-induced LST and\neffectively captures fine-scale thermal patterns, as validated against 33\nground-based sensors. The code is available at\nhttps://github.com/Sofianebouaziz1/WGAST.git.",
+  "hf_url": "https://huggingface.co/papers/2508.06485",
+  "arxiv_url": "https://arxiv.org/abs/2508.06485",
+  "published_at": "2025-08-08T17:49:46.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/Sofianebouaziz1/WGAST",
+  "org": null,
+  "tags": [
+    "conditional generative adversarial architecture",
+    "feature extraction",
+    "fusion",
+    "LST reconstruction",
+    "noise suppression",
+    "cosine similarity",
+    "normalization",
+    "temporal attention mechanisms",
+    "Gaussian filter",
+    "weakly supervised strategy",
+    "PatchGAN discriminator",
+    "RMSE",
+    "SSIM"
+  ],
+  "authors": [
+    "Sofiane Bouaziz",
+    "Adel Hafiane",
+    "Raphael Canals",
+    "Rachid Nedjai"
+  ]
+}

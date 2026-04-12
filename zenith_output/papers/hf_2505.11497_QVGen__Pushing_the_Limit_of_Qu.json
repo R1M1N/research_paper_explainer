@@ -1,0 +1,32 @@
+{
+  "id": "2505.11497",
+  "title": "QVGen: Pushing the Limit of Quantized Video Generative Models",
+  "abstract": "Video diffusion models (DMs) have enabled high-quality video synthesis. Yet,\ntheir substantial computational and memory demands pose serious challenges to\nreal-world deployment, even on high-end GPUs. As a commonly adopted solution,\nquantization has proven notable success in reducing cost for image DMs, while\nits direct application to video DMs remains ineffective. In this paper, we\npresent QVGen, a novel quantization-aware training (QAT) framework tailored for\nhigh-performance and inference-efficient video DMs under extremely low-bit\nquantization (e.g., 4-bit or below). We begin with a theoretical analysis\ndemonstrating that reducing the gradient norm is essential to facilitate\nconvergence for QAT. To this end, we introduce auxiliary modules (Phi) to\nmitigate large quantization errors, leading to significantly enhanced\nconvergence. To eliminate the inference overhead of Phi, we propose a\nrank-decay strategy that progressively eliminates Phi. Specifically, we\nrepeatedly employ singular value decomposition (SVD) and a proposed rank-based\nregularization gamma to identify and decay low-contributing\ncomponents. This strategy retains performance while zeroing out inference\noverhead. Extensive experiments across 4 state-of-the-art (SOTA) video DMs,\nwith parameter sizes ranging from 1.3B sim14B, show that QVGen is the\nfirst to reach full-precision comparable quality under 4-bit settings.\nMoreover, it significantly outperforms existing methods. For instance, our\n3-bit CogVideoX-2B achieves improvements of +25.28 in Dynamic Degree and\n+8.43 in Scene Consistency on VBench.",
+  "hf_url": "https://huggingface.co/papers/2505.11497",
+  "arxiv_url": "https://arxiv.org/abs/2505.11497",
+  "published_at": "2025-05-16T17:59:40.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/ModelTC/QVGen",
+  "org": null,
+  "tags": [
+    "video diffusion models",
+    "quantization",
+    "quantization-aware training",
+    "QAT",
+    "gradient norm",
+    "auxiliary modules",
+    "singular value decomposition",
+    "rank-based regularization",
+    "Dynamic Degree",
+    "Scene Consistency"
+  ],
+  "authors": [
+    "Yushi Huang",
+    "Ruihao Gong",
+    "Jing Liu",
+    "Yifu Ding",
+    "Chengtao Lv",
+    "Haotong Qin",
+    "Jun Zhang"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2507.22565",
+  "title": "Efficient Differentially Private Fine-Tuning of LLMs via Reinforcement\n  Learning",
+  "abstract": "The tension between data privacy and model utility has become the defining\nbottleneck for the practical deployment of large language models (LLMs) trained\non sensitive corpora including healthcare. Differentially private stochastic\ngradient descent (DP-SGD) guarantees formal privacy, yet it does so at a\npronounced cost: gradients are forcibly clipped and perturbed with noise,\ndegrading sample efficiency and final accuracy. Numerous variants have been\nproposed to soften this trade-off, but they all share a handicap: their control\nknobs are hard-coded, global, and oblivious to the evolving optimization\nlandscape. Consequently, practitioners are forced either to over-spend privacy\nbudget in pursuit of utility, or to accept mediocre models in order to stay\nwithin privacy constraints. We present RLDP, the first framework to cast DP\noptimization itself as a closed-loop control problem amenable to modern deep\nreinforcement learning (RL). RLDP continuously senses rich statistics of the\nlearning dynamics and acts by selecting fine-grained per parameter\ngradient-clipping thresholds as well as the magnitude of injected Gaussian\nnoise. A soft actor-critic (SAC) hyper-policy is trained online during language\nmodel fine-tuning; it learns, from scratch, how to allocate the privacy budget\nwhere it matters and when it matters. Across more than 1,600 ablation\nexperiments on GPT2-small, Llama-1B, Llama-3B, and Mistral-7B, RLDP delivers\nperplexity reductions of 1.3-30.5% (mean 5.4%) and an average 5.6% downstream\nutility gain. RLDP reaches each baseline's final utility after only 13-43% of\nthe gradient-update budget (mean speed-up 71%), all while honoring the same\n(epsilon, delta)-DP contract and exhibiting equal or lower susceptibility\nto membership-inference and canary-extraction attacks.",
+  "hf_url": "https://huggingface.co/papers/2507.22565",
+  "arxiv_url": "https://arxiv.org/abs/2507.22565",
+  "published_at": "2025-07-30T10:46:53.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/akhadangi/RLDP",
+  "org": null,
+  "tags": [
+    "differentially private stochastic gradient descent",
+    "DP-SGD",
+    "deep reinforcement learning",
+    "RL",
+    "soft actor-critic",
+    "SAC",
+    "gradient-clipping thresholds",
+    "Gaussian noise",
+    "($\\epsilon$",
+    "$\\delta$)-DP",
+    "membership-inference",
+    "canary-extraction attacks"
+  ],
+  "authors": [
+    "Afshin Khadangi",
+    "Amir Sartipi",
+    "Igor Tchappi",
+    "Ramin Bahmani",
+    "Gilbert Fridgen"
+  ]
+}

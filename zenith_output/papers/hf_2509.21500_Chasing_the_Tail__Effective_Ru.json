@@ -1,0 +1,35 @@
+{
+  "id": "2509.21500",
+  "title": "Chasing the Tail: Effective Rubric-based Reward Modeling for Large\n  Language Model Post-Training",
+  "abstract": "Reinforcement fine-tuning (RFT) often suffers from reward\nover-optimization, where a policy model hacks the reward signals to achieve\nhigh scores while producing low-quality outputs. Our theoretical analysis shows\nthat the key lies in reward misspecification at the high-reward tail: the\ninability to reliably distinguish Excellent responses from merely Great ones.\nThis motivate us to focus on the high-reward region. However, such tail\nexamples are scarce under the base LLM. While off-policy exemplars (e.g. from\nstronger models or rewrites) are easier to obtain, naively training on them\nyields a misspecified reward for the policy we aim to align. To address this,\nwe study rubric-based rewards. By design, rubrics can leverage off-policy\nexamples while remaining insensitive to their artifacts. To elicit rubrics that\ncapture the high-reward tail, we highlight the importance of distinguishing\namong great and diverse responses, and introduce a workflow to implement this\nidea. We empirically demonstrate that rubric-based rewards substantially\nmitigate reward over-optimization and deliver effective LLM post-training\nimprovements. Our code can be accessed at\nhttps://github.com/Jun-Kai-Zhang/rubrics.git .",
+  "hf_url": "https://huggingface.co/papers/2509.21500",
+  "arxiv_url": "https://arxiv.org/abs/2509.21500",
+  "published_at": "2025-09-25T19:57:39.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/Jun-Kai-Zhang/rubrics",
+  "org": "ScaleAI",
+  "tags": [
+    "reinforcement fine-tuning",
+    "reward over-optimization",
+    "policy model",
+    "reward misspecification",
+    "high-reward region",
+    "base LLM",
+    "off-policy exemplars",
+    "rubric-based rewards",
+    "reward alignment",
+    "LLM post-training improvements"
+  ],
+  "authors": [
+    "Junkai Zhang",
+    "Zihao Wang",
+    "Lin Gui",
+    "Swarnashree Mysore Sathyendra",
+    "Jaehwan Jeong",
+    "Victor Veitch",
+    "Wei Wang",
+    "Yunzhong He",
+    "Bing Liu",
+    "Lifeng Jin"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2508.19559",
+  "title": "Taming the Chaos: Coordinated Autoscaling for Heterogeneous and\n  Disaggregated LLM Inference",
+  "abstract": "Serving Large Language Models (LLMs) is a GPU-intensive task where\ntraditional autoscalers fall short, particularly for modern Prefill-Decode\n(P/D) disaggregated architectures. This architectural shift, while powerful,\nintroduces significant operational challenges, including inefficient use of\nheterogeneous hardware, network bottlenecks, and critical imbalances between\nprefill and decode stages. We introduce HeteroScale, a coordinated autoscaling\nframework that addresses the core challenges of P/D disaggregated serving.\nHeteroScale combines a topology-aware scheduler that adapts to heterogeneous\nhardware and network constraints with a novel metric-driven policy derived from\nthe first large-scale empirical study of autoscaling signals in production. By\nleveraging a single, robust metric to jointly scale prefill and decode pools,\nHeteroScale maintains architectural balance while ensuring efficient, adaptive\nresource management. Deployed in a massive production environment on tens of\nthousands of GPUs, HeteroScale has proven its effectiveness, increasing average\nGPU utilization by a significant 26.6 percentage points and saving hundreds of\nthousands of GPU-hours daily, all while upholding stringent service level\nobjectives.",
+  "hf_url": "https://huggingface.co/papers/2508.19559",
+  "arxiv_url": "https://arxiv.org/abs/2508.19559",
+  "published_at": "2025-08-27T04:22:02.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "HeteroScale",
+    "topology-aware scheduler",
+    "Prefill-Decode",
+    "heterogeneous hardware",
+    "network bottlenecks",
+    "metric-driven policy",
+    "GPU utilization",
+    "GPU-hours",
+    "service level objectives"
+  ],
+  "authors": [
+    "Rongzhi Li",
+    "Ruogu Du",
+    "Zefang Chu",
+    "Sida Zhao",
+    "Chunlei Han",
+    "Zuocheng Shi",
+    "Yiwen Shao",
+    "Huanle Han",
+    "Long Huang",
+    "Zherui Liu",
+    "Shufan Liu"
+  ]
+}

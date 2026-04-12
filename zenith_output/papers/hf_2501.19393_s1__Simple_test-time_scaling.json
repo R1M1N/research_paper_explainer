@@ -1,0 +1,31 @@
+{
+  "id": "2501.19393",
+  "title": "s1: Simple test-time scaling",
+  "abstract": "Test-time scaling is a promising new approach to language modeling that uses\nextra test-time compute to improve performance. Recently, OpenAI's o1 model\nshowed this capability but did not publicly share its methodology, leading to\nmany replication efforts. We seek the simplest approach to achieve test-time\nscaling and strong reasoning performance. First, we curate a small dataset s1K\nof 1,000 questions paired with reasoning traces relying on three criteria we\nvalidate through ablations: difficulty, diversity, and quality. Second, we\ndevelop budget forcing to control test-time compute by forcefully terminating\nthe model's thinking process or lengthening it by appending \"Wait\" multiple\ntimes to the model's generation when it tries to end. This can lead the model\nto double-check its answer, often fixing incorrect reasoning steps. After\nsupervised finetuning the Qwen2.5-32B-Instruct language model on s1K and\nequipping it with budget forcing, our model s1 exceeds o1-preview on\ncompetition math questions by up to 27% (MATH and AIME24). Further, scaling s1\nwith budget forcing allows extrapolating beyond its performance without\ntest-time intervention: from 50% to 57% on AIME24. Our model, data, and code\nare open-source at https://github.com/simplescaling/s1.",
+  "hf_url": "https://huggingface.co/papers/2501.19393",
+  "arxiv_url": "https://arxiv.org/abs/2501.19393",
+  "published_at": "2025-01-31T18:48:08.000Z",
+  "upvotes": 124,
+  "github_url": "https://github.com/simplescaling/s1",
+  "org": null,
+  "tags": [
+    "test-time scaling",
+    "language modeling",
+    "budget forcing",
+    "Qwen2.5-32B-Instruct",
+    "supervised finetuning",
+    "reasoning traces"
+  ],
+  "authors": [
+    "Niklas Muennighoff",
+    "Zitong Yang",
+    "Weijia Shi",
+    "Xiang Lisa Li",
+    "Li Fei-Fei",
+    "Hannaneh Hajishirzi",
+    "Luke Zettlemoyer",
+    "Percy Liang",
+    "Emmanuel Cand\u00e8s",
+    "Tatsunori Hashimoto"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2505.07787",
+  "title": "Learning from Peers in Reasoning Models",
+  "abstract": "Large Reasoning Models (LRMs) have the ability to self-correct even when they\nmake mistakes in their reasoning paths. However, our study reveals that when\nthe reasoning process starts with a short but poor beginning, it becomes\ndifficult for the model to recover. We refer to this phenomenon as the \"Prefix\nDominance Trap\". Inspired by psychological findings that peer interaction can\npromote self-correction without negatively impacting already accurate\nindividuals, we propose **Learning from Peers** (LeaP) to address this\nphenomenon. Specifically, every tokens, each reasoning path summarizes its\nintermediate reasoning and shares it with others through a routing mechanism,\nenabling paths to incorporate peer insights during inference. However, we\nobserve that smaller models sometimes fail to follow summarization and\nreflection instructions effectively. To address this, we fine-tune them into\nour **LeaP-T** model series. Experiments on AIME 2024, AIME 2025, AIMO 2025,\nand GPQA Diamond show that LeaP provides substantial improvements. For\ninstance, QwQ-32B with LeaP achieves nearly 5 absolute points higher than the\nbaseline on average, and surpasses DeepSeek-R1-671B on three math benchmarks\nwith an average gain of 3.3 points. Notably, our fine-tuned LeaP-T-7B matches\nthe performance of DeepSeek-R1-Distill-Qwen-14B on AIME 2024. In-depth analysis\nreveals LeaP's robust error correction by timely peer insights, showing strong\nerror tolerance and handling varied task difficulty. LeaP marks a milestone by\nenabling LRMs to collaborate during reasoning. Our code, datasets, and models\nare available at https://learning-from-peers.github.io/ .",
+  "hf_url": "https://huggingface.co/papers/2505.07787",
+  "arxiv_url": "https://arxiv.org/abs/2505.07787",
+  "published_at": "2025-05-12T17:39:56.000Z",
+  "upvotes": 45,
+  "github_url": "https://github.com/tongxuluo/LeaP",
+  "org": null,
+  "tags": [
+    "Learning from Peers (LeaP)",
+    "Prefix Dominance Trap",
+    "peer interaction",
+    "routing mechanism",
+    "intermediate reasoning",
+    "fine-tuning",
+    "LeaP-T",
+    "error correction",
+    "QwQ-32B",
+    "DeepSeek-R1-671B",
+    "DeepSeek-R1-Distill-Qwen-14B",
+    "AIME 2024",
+    "AIME 2025",
+    "AIMO 2025",
+    "GPQA Diamond"
+  ],
+  "authors": [
+    "Tongxu Luo",
+    "Wenyu Du",
+    "Jiaxi Bi",
+    "Stephen Chung",
+    "Zhengyang Tang",
+    "Hao Yang",
+    "Min Zhang",
+    "Benyou Wang"
+  ]
+}

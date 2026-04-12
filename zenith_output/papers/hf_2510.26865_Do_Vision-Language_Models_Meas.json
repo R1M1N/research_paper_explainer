@@ -1,0 +1,39 @@
+{
+  "id": "2510.26865",
+  "title": "Do Vision-Language Models Measure Up? Benchmarking Visual Measurement\n  Reading with MeasureBench",
+  "abstract": "Reading measurement instruments is effortless for humans and requires\nrelatively little domain expertise, yet it remains surprisingly challenging for\ncurrent vision-language models (VLMs) as we find in preliminary evaluation. In\nthis work, we introduce MeasureBench, a benchmark on visual measurement reading\ncovering both real-world and synthesized images of various types of\nmeasurements, along with an extensible pipeline for data synthesis. Our\npipeline procedurally generates a specified type of gauge with controllable\nvisual appearance, enabling scalable variation in key details such as pointers,\nscales, fonts, lighting, and clutter. Evaluation on popular proprietary and\nopen-weight VLMs shows that even the strongest frontier VLMs struggle\nmeasurement reading in general. A consistent failure mode is indicator\nlocalization: models can read digits or labels but misidentify the key\npositions of pointers or alignments, leading to big numeric errors despite\nplausible textual reasoning. We have also conducted preliminary experiments\nwith reinforcement learning over synthetic data, and find encouraging results\non in-domain synthetic subset but less promising for real-world images. Our\nanalysis highlights a fundamental limitation of current VLMs in fine-grained\nspatial grounding. We hope this resource can help future advances on visually\ngrounded numeracy and precise spatial perception of VLMs, bridging the gap\nbetween recognizing numbers and measuring the world.",
+  "hf_url": "https://huggingface.co/papers/2510.26865",
+  "arxiv_url": "https://arxiv.org/abs/2510.26865",
+  "published_at": "2025-10-30T17:20:51.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/flageval-baai/MeasureBench",
+  "org": "BAAI",
+  "tags": [
+    "vision-language models",
+    "VLMs",
+    "MeasureBench",
+    "data synthesis",
+    "procedural generation",
+    "gauge",
+    "pointers",
+    "scales",
+    "fonts",
+    "lighting",
+    "clutter",
+    "reinforcement learning",
+    "fine-grained spatial grounding",
+    "visually grounded numeracy"
+  ],
+  "authors": [
+    "Fenfen Lin",
+    "Yesheng Liu",
+    "Haiyu Xu",
+    "Chen Yue",
+    "Zheqi He",
+    "Mingxuan Zhao",
+    "Miguel Hu Chen",
+    "Jiakang Liu",
+    "JG Yao",
+    "Xi Yang"
+  ]
+}

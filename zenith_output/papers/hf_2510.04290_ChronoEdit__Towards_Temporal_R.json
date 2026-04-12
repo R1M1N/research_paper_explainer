@@ -1,0 +1,37 @@
+{
+  "id": "2510.04290",
+  "title": "ChronoEdit: Towards Temporal Reasoning for Image Editing and World\n  Simulation",
+  "abstract": "Recent advances in large generative models have significantly advanced image\nediting and in-context image generation, yet a critical gap remains in ensuring\nphysical consistency, where edited objects must remain coherent. This\ncapability is especially vital for world simulation related tasks. In this\npaper, we present ChronoEdit, a framework that reframes image editing as a\nvideo generation problem. First, ChronoEdit treats the input and edited images\nas the first and last frames of a video, allowing it to leverage large\npretrained video generative models that capture not only object appearance but\nalso the implicit physics of motion and interaction through learned temporal\nconsistency. Second, ChronoEdit introduces a temporal reasoning stage that\nexplicitly performs editing at inference time. Under this setting, the target\nframe is jointly denoised with reasoning tokens to imagine a plausible editing\ntrajectory that constrains the solution space to physically viable\ntransformations. The reasoning tokens are then dropped after a few steps to\navoid the high computational cost of rendering a full video. To validate\nChronoEdit, we introduce PBench-Edit, a new benchmark of image-prompt pairs for\ncontexts that require physical consistency, and demonstrate that ChronoEdit\nsurpasses state-of-the-art baselines in both visual fidelity and physical\nplausibility. Code and models for both the 14B and 2B variants of ChronoEdit\nwill be released on the project page:\nhttps://research.nvidia.com/labs/toronto-ai/chronoedit",
+  "hf_url": "https://huggingface.co/papers/2510.04290",
+  "arxiv_url": "https://arxiv.org/abs/2510.04290",
+  "published_at": "2025-10-05T17:02:01.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/nv-tlabs/ChronoEdit",
+  "org": "nvidia",
+  "tags": [
+    "video generative models",
+    "temporal consistency",
+    "temporal reasoning",
+    "denoising",
+    "reasoning tokens",
+    "PBench-Edit",
+    "visual fidelity",
+    "physical plausibility"
+  ],
+  "authors": [
+    "Jay Zhangjie Wu",
+    "Xuanchi Ren",
+    "Tianchang Shen",
+    "Tianshi Cao",
+    "Kai He",
+    "Yifan Lu",
+    "Ruiyuan Gao",
+    "Enze Xie",
+    "Shiyi Lan",
+    "Jose M. Alvarez",
+    "Jun Gao",
+    "Sanja Fidler",
+    "Zian Wang",
+    "Huan Ling"
+  ]
+}

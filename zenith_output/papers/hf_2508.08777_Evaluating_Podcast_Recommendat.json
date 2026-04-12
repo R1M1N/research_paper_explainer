@@ -1,0 +1,32 @@
+{
+  "id": "2508.08777",
+  "title": "Evaluating Podcast Recommendations with Profile-Aware LLM-as-a-Judge",
+  "abstract": "Evaluating personalized recommendations remains a central challenge,\nespecially in long-form audio domains like podcasts, where traditional offline\nmetrics suffer from exposure bias and online methods such as A/B testing are\ncostly and operationally constrained. In this paper, we propose a novel\nframework that leverages Large Language Models (LLMs) as offline judges to\nassess the quality of podcast recommendations in a scalable and interpretable\nmanner. Our two-stage profile-aware approach first constructs natural-language\nuser profiles distilled from 90 days of listening history. These profiles\nsummarize both topical interests and behavioral patterns, serving as compact,\ninterpretable representations of user preferences. Rather than prompting the\nLLM with raw data, we use these profiles to provide high-level, semantically\nrich context-enabling the LLM to reason more effectively about alignment\nbetween a user's interests and recommended episodes. This reduces input\ncomplexity and improves interpretability. The LLM is then prompted to deliver\nfine-grained pointwise and pairwise judgments based on the profile-episode\nmatch. In a controlled study with 47 participants, our profile-aware judge\nmatched human judgments with high fidelity and outperformed or matched a\nvariant using raw listening histories. The framework enables efficient,\nprofile-aware evaluation for iterative testing and model selection in\nrecommender systems.",
+  "hf_url": "https://huggingface.co/papers/2508.08777",
+  "arxiv_url": "https://arxiv.org/abs/2508.08777",
+  "published_at": "2025-08-12T09:23:35.000Z",
+  "upvotes": 15,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "profile-aware",
+    "natural-language user profiles",
+    "semantic context",
+    "pointwise judgments",
+    "pairwise judgments",
+    "recommender systems"
+  ],
+  "authors": [
+    "Francesco Fabbri",
+    "Gustavo Penha",
+    "Edoardo D'Amico",
+    "Alice Wang",
+    "Marco De Nadai",
+    "Jackie Doremus",
+    "Paul Gigioli",
+    "Andreas Damianou",
+    "Oskar Stal",
+    "Mounia Lalmas"
+  ]
+}

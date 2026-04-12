@@ -1,0 +1,28 @@
+{
+  "id": "2503.17358",
+  "title": "Image as an IMU: Estimating Camera Motion from a Single Motion-Blurred\n  Image",
+  "abstract": "In many robotics and VR/AR applications, fast camera motions cause a high\nlevel of motion blur, causing existing camera pose estimation methods to fail.\nIn this work, we propose a novel framework that leverages motion blur as a rich\ncue for motion estimation rather than treating it as an unwanted artifact. Our\napproach works by predicting a dense motion flow field and a monocular depth\nmap directly from a single motion-blurred image. We then recover the\ninstantaneous camera velocity by solving a linear least squares problem under\nthe small motion assumption. In essence, our method produces an IMU-like\nmeasurement that robustly captures fast and aggressive camera movements. To\ntrain our model, we construct a large-scale dataset with realistic synthetic\nmotion blur derived from ScanNet++v2 and further refine our model by training\nend-to-end on real data using our fully differentiable pipeline. Extensive\nevaluations on real-world benchmarks demonstrate that our method achieves\nstate-of-the-art angular and translational velocity estimates, outperforming\ncurrent methods like MASt3R and COLMAP.",
+  "hf_url": "https://huggingface.co/papers/2503.17358",
+  "arxiv_url": "https://arxiv.org/abs/2503.17358",
+  "published_at": "2025-03-21T17:58:56.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "dense motion flow field",
+    "monocular depth map",
+    "linear least squares problem",
+    "small motion assumption",
+    "IMU-like measurement",
+    "ScanNet++v2",
+    "fully differentiable pipeline",
+    "angular velocity estimates",
+    "translational velocity estimates",
+    "MASt3R",
+    "COLMAP"
+  ],
+  "authors": [
+    "Jerred Chen",
+    "Ronald Clark"
+  ]
+}

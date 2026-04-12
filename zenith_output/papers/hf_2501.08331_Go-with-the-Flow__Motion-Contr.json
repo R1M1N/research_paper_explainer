@@ -1,0 +1,37 @@
+{
+  "id": "2501.08331",
+  "title": "Go-with-the-Flow: Motion-Controllable Video Diffusion Models Using\n  Real-Time Warped Noise",
+  "abstract": "Generative modeling aims to transform random noise into structured outputs.\nIn this work, we enhance video diffusion models by allowing motion control via\nstructured latent noise sampling. This is achieved by just a change in data: we\npre-process training videos to yield structured noise. Consequently, our method\nis agnostic to diffusion model design, requiring no changes to model\narchitectures or training pipelines. Specifically, we propose a novel noise\nwarping algorithm, fast enough to run in real time, that replaces random\ntemporal Gaussianity with correlated warped noise derived from optical flow\nfields, while preserving the spatial Gaussianity. The efficiency of our\nalgorithm enables us to fine-tune modern video diffusion base models using\nwarped noise with minimal overhead, and provide a one-stop solution for a wide\nrange of user-friendly motion control: local object motion control, global\ncamera movement control, and motion transfer. The harmonization between\ntemporal coherence and spatial Gaussianity in our warped noise leads to\neffective motion control while maintaining per-frame pixel quality. Extensive\nexperiments and user studies demonstrate the advantages of our method, making\nit a robust and scalable approach for controlling motion in video diffusion\nmodels. Video results are available on our webpage:\nhttps://vgenai-netflix-eyeline-research.github.io/Go-with-the-Flow. Source code\nand model checkpoints are available on GitHub:\nhttps://github.com/VGenAI-Netflix-Eyeline-Research/Go-with-the-Flow.",
+  "hf_url": "https://huggingface.co/papers/2501.08331",
+  "arxiv_url": "https://arxiv.org/abs/2501.08331",
+  "published_at": "2025-01-14T18:59:10.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/vgenai-netflix-eyeline-research/go-with-the-flow",
+  "org": null,
+  "tags": [
+    "video diffusion models",
+    "structured latent noise",
+    "noise warping algorithm",
+    "optical flow fields",
+    "temporal coherence",
+    "spatial Gaussianity",
+    "local object motion control",
+    "global camera movement control",
+    "motion transfer"
+  ],
+  "authors": [
+    "Ryan Burgert",
+    "Yuancheng Xu",
+    "Wenqi Xian",
+    "Oliver Pilarski",
+    "Pascal Clausen",
+    "Mingming He",
+    "Li Ma",
+    "Yitong Deng",
+    "Lingxiao Li",
+    "Mohsen Mousavi",
+    "Michael Ryoo",
+    "Paul Debevec",
+    "Ning Yu"
+  ]
+}

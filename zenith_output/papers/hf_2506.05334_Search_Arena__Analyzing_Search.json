@@ -1,0 +1,36 @@
+{
+  "id": "2506.05334",
+  "title": "Search Arena: Analyzing Search-Augmented LLMs",
+  "abstract": "Search-augmented language models combine web search with Large Language\nModels (LLMs) to improve response groundedness and freshness. However,\nanalyzing these systems remains challenging: existing datasets are limited in\nscale and narrow in scope, often constrained to static, single-turn,\nfact-checking questions. In this work, we introduce Search Arena, a\ncrowd-sourced, large-scale, human-preference dataset of over 24,000 paired\nmulti-turn user interactions with search-augmented LLMs. The dataset spans\ndiverse intents and languages, and contains full system traces with around\n12,000 human preference votes. Our analysis reveals that user preferences are\ninfluenced by the number of citations, even when the cited content does not\ndirectly support the attributed claims, uncovering a gap between perceived and\nactual credibility. Furthermore, user preferences vary across cited sources,\nrevealing that community-driven platforms are generally preferred and static\nencyclopedic sources are not always appropriate and reliable. To assess\nperformance across different settings, we conduct cross-arena analyses by\ntesting search-augmented LLMs in a general-purpose chat environment and\nconventional LLMs in search-intensive settings. We find that web search does\nnot degrade and may even improve performance in non-search settings; however,\nthe quality in search settings is significantly affected if solely relying on\nthe model's parametric knowledge. We open-sourced the dataset to support future\nresearch in this direction. Our dataset and code are available at:\nhttps://github.com/lmarena/search-arena.",
+  "hf_url": "https://huggingface.co/papers/2506.05334",
+  "arxiv_url": "https://arxiv.org/abs/2506.05334",
+  "published_at": "2025-06-05T17:59:26.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/lmarena/search-arena",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "search-augmented language models",
+    "dataset",
+    "human-preference",
+    "user interactions",
+    "citations",
+    "credibility",
+    "community-driven platforms",
+    "search-intensive settings",
+    "parametric knowledge"
+  ],
+  "authors": [
+    "Mihran Miroyan",
+    "Tsung-Han Wu",
+    "Logan King",
+    "Tianle Li",
+    "Jiayi Pan",
+    "Xinyan Hu",
+    "Wei-Lin Chiang",
+    "Anastasios N. Angelopoulos",
+    "Trevor Darrell",
+    "Narges Norouzi",
+    "Joseph E. Gonzalez"
+  ]
+}

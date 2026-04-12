@@ -1,0 +1,26 @@
+{
+  "id": "2601.10237",
+  "title": "Fundamental Limitations of Favorable Privacy-Utility Guarantees for DP-SGD",
+  "abstract": "Differentially Private Stochastic Gradient Descent (DP-SGD) is the dominant paradigm for private training, but its fundamental limitations under worst-case adversarial privacy definitions remain poorly understood. We analyze DP-SGD in the f-differential privacy framework, which characterizes privacy via hypothesis-testing trade-off curves, and study shuffled sampling over a single epoch with M gradient updates. We derive an explicit suboptimal upper bound on the achievable trade-off curve. This result induces a geometric lower bound on the separation \u03ba which is the maximum distance between the mechanism's trade-off curve and the ideal random-guessing line. Because a large separation implies significant adversarial advantage, meaningful privacy requires small \u03ba. However, we prove that enforcing a small separation imposes a strict lower bound on the Gaussian noise multiplier \u03c3, which directly limits the achievable utility. In particular, under the standard worst-case adversarial model, shuffled DP-SGD must satisfy\n  \u03c3ge 1{2ln M} quadorquad \u03bage 1{8}!left(1-1{4\u03c0ln M}right),\n  and thus cannot simultaneously achieve strong privacy and high utility. Although this bound vanishes asymptotically as M to infty, the convergence is extremely slow: even for practically relevant numbers of updates the required noise magnitude remains substantial. We further show that the same limitation extends to Poisson subsampling up to constant factors. Our experiments confirm that the noise levels implied by this bound leads to significant accuracy degradation at realistic training settings, thus showing a critical bottleneck in DP-SGD under standard worst-case adversarial assumptions.",
+  "hf_url": "https://huggingface.co/papers/2601.10237",
+  "arxiv_url": "https://arxiv.org/abs/2601.10237",
+  "published_at": "2026-01-15T09:50:36.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": "cwiamsterdam",
+  "tags": [
+    "stochastic gradient descent",
+    "differential privacy",
+    "f-differential privacy",
+    "shuffled sampling",
+    "Gaussian noise multiplier",
+    "hypothesis-testing trade-off curves",
+    "privacy separation",
+    "adversarial advantage",
+    "Poisson subsampling"
+  ],
+  "authors": [
+    "Murat Bilgehan Ertan",
+    "Marten van Dijk"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2602.02494",
+  "title": "MEG-XL: Data-Efficient Brain-to-Text via Long-Context Pre-Training",
+  "abstract": "Clinical brain-to-text interfaces are designed for paralysed patients who cannot provide extensive training recordings. Pre-training improves data-efficient generalisation by learning statistical priors across subjects, but these priors critically depend on context. While natural speech might unfold gradually over minutes, most methods pre-train with only a few seconds of context. Thus, we propose MEG-XL, a model pre-trained with 2.5 minutes of MEG context per sample, 5-300x longer than prior work, and equivalent to 191k tokens, capturing extended neural context. Fine-tuning on the task of word decoding from brain data, MEG-XL matches supervised performance with a fraction of the data (e.g. 1hr vs 50hrs) and outperforms brain foundation models. We find that models pre-trained with longer contexts learn representations that transfer better to word decoding. Our results indicate that long-context pre-training helps exploit extended neural context that other methods unnecessarily discard. Code, model weights, and instructions are available at https://github.com/neural-processing-lab/MEG-XL .",
+  "hf_url": "https://huggingface.co/papers/2602.02494",
+  "arxiv_url": "https://arxiv.org/abs/2602.02494",
+  "published_at": "2026-02-02T18:59:50.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/neural-processing-lab/MEG-XL",
+  "org": "pnpl",
+  "tags": [
+    "brain-to-text interfaces",
+    "pre-training",
+    "statistical priors",
+    "MEG context",
+    "long-context pre-training",
+    "word decoding",
+    "neural context",
+    "foundation models"
+  ],
+  "authors": [
+    "Dulhan Jayalath",
+    "Oiwi Parker Jones"
+  ]
+}

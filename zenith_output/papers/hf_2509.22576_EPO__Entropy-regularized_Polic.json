@@ -1,0 +1,34 @@
+{
+  "id": "2509.22576",
+  "title": "EPO: Entropy-regularized Policy Optimization for LLM Agents\n  Reinforcement Learning",
+  "abstract": "Training LLM agents in multi-turn environments with sparse rewards, where\ncompleting a single task requires 30+ turns of interaction within an episode,\npresents a fundamental challenge for reinforcement learning. We identify a\ncritical failure mode unique to this setting: the exploration-exploitation\ncascade failure. This cascade begins with early-stage policy premature\nconvergence, where sparse feedback causes agents to commit to flawed,\nlow-entropy strategies. Subsequently, agents enter late-stage policy collapse,\nwhere conventional entropy regularization becomes counterproductive, promoting\nchaotic exploration that destabilizes training. We propose Entropy-regularized\nPolicy Optimization (EPO), a general framework that breaks this failure cycle\nthrough three synergistic mechanisms: (1) adopting entropy regularization in\nmulti-turn settings to enhance exploration, (2) an entropy smoothing\nregularizer that bounds policy entropy within historical averages to prevent\nabrupt fluctuations, and (3) adaptive phase-based weighting that balances\nexploration and exploitation across training. Our analysis justifies that EPO\nguarantees monotonically decreasing entropy variance while maintaining\nconvergence. EPO achieves up to 152% performance improvement on ScienceWorld\nand up to 19.8% on ALFWorld. Our work demonstrates that multi-turn\nsparse-reward settings require fundamentally different entropy control than\ntraditional RL, with broad implications for LLM agent training.",
+  "hf_url": "https://huggingface.co/papers/2509.22576",
+  "arxiv_url": "https://arxiv.org/abs/2509.22576",
+  "published_at": "2025-09-26T16:51:44.000Z",
+  "upvotes": 135,
+  "github_url": "https://github.com/WujiangXu/EPO",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "exploration-exploitation cascade failure",
+    "premature convergence",
+    "policy collapse",
+    "entropy regularization",
+    "entropy smoothing regularizer",
+    "adaptive phase-based weighting",
+    "entropy variance",
+    "ScienceWorld",
+    "ALFWorld"
+  ],
+  "authors": [
+    "Xu Wujiang",
+    "Wentian Zhao",
+    "Zhenting Wang",
+    "Li Yu-Jhe",
+    "Jin Can",
+    "Jin Mingyu",
+    "Mei Kai",
+    "Wan Kun",
+    "Metaxas Dimitris"
+  ]
+}

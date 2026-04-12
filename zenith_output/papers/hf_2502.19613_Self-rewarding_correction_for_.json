@@ -1,0 +1,28 @@
+{
+  "id": "2502.19613",
+  "title": "Self-rewarding correction for mathematical reasoning",
+  "abstract": "We study self-rewarding reasoning large language models (LLMs), which can\nsimultaneously generate step-by-step reasoning and evaluate the correctness of\ntheir outputs during the inference time-without external feedback. This\nintegrated approach allows a single model to independently guide its reasoning\nprocess, offering computational advantages for model deployment. We\nparticularly focus on the representative task of self-correction, where models\nautonomously detect errors in their responses, revise outputs, and decide when\nto terminate iterative refinement loops. To enable this, we propose a\ntwo-staged algorithmic framework for constructing self-rewarding reasoning\nmodels using only self-generated data. In the first stage, we employ sequential\nrejection sampling to synthesize long chain-of-thought trajectories that\nincorporate both self-rewarding and self-correction mechanisms. Fine-tuning\nmodels on these curated data allows them to learn the patterns of\nself-rewarding and self-correction. In the second stage, we further enhance the\nmodels' ability to assess response accuracy and refine outputs through\nreinforcement learning with rule-based signals. Experiments with Llama-3 and\nQwen-2.5 demonstrate that our approach surpasses intrinsic self-correction\ncapabilities and achieves performance comparable to systems that rely on\nexternal reward models.",
+  "hf_url": "https://huggingface.co/papers/2502.19613",
+  "arxiv_url": "https://arxiv.org/abs/2502.19613",
+  "published_at": "2025-02-26T23:01:16.000Z",
+  "upvotes": 82,
+  "github_url": "https://github.com/rlhflow/self-rewarding-reasoning-llm",
+  "org": null,
+  "tags": [
+    "self-rewarding reasoning",
+    "large language models",
+    "chain-of-thought trajectories",
+    "sequential rejection sampling",
+    "intrinsic self-correction",
+    "reinforcement learning",
+    "rule-based signals"
+  ],
+  "authors": [
+    "Wei Xiong",
+    "Hanning Zhang",
+    "Chenlu Ye",
+    "Lichang Chen",
+    "Nan Jiang",
+    "Tong Zhang"
+  ]
+}

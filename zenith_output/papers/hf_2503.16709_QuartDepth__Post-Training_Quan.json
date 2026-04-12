@@ -1,0 +1,37 @@
+{
+  "id": "2503.16709",
+  "title": "QuartDepth: Post-Training Quantization for Real-Time Depth Estimation on\n  the Edge",
+  "abstract": "Monocular Depth Estimation (MDE) has emerged as a pivotal task in computer\nvision, supporting numerous real-world applications. However, deploying\naccurate depth estimation models on resource-limited edge devices, especially\nApplication-Specific Integrated Circuits (ASICs), is challenging due to the\nhigh computational and memory demands. Recent advancements in foundational\ndepth estimation deliver impressive results but further amplify the difficulty\nof deployment on ASICs. To address this, we propose QuartDepth which adopts\npost-training quantization to quantize MDE models with hardware accelerations\nfor ASICs. Our approach involves quantizing both weights and activations to\n4-bit precision, reducing the model size and computation cost. To mitigate the\nperformance degradation, we introduce activation polishing and compensation\nalgorithm applied before and after activation quantization, as well as a weight\nreconstruction method for minimizing errors in weight quantization.\nFurthermore, we design a flexible and programmable hardware accelerator by\nsupporting kernel fusion and customized instruction programmability, enhancing\nthroughput and efficiency. Experimental results demonstrate that our framework\nachieves competitive accuracy while enabling fast inference and higher energy\nefficiency on ASICs, bridging the gap between high-performance depth estimation\nand practical edge-device applicability. Code:\nhttps://github.com/shawnricecake/quart-depth",
+  "hf_url": "https://huggingface.co/papers/2503.16709",
+  "arxiv_url": "https://arxiv.org/abs/2503.16709",
+  "published_at": "2025-03-20T21:03:10.000Z",
+  "upvotes": 0,
+  "github_url": "https://github.com/shawnricecake/quart-depth",
+  "org": null,
+  "tags": [
+    "monocular depth estimation",
+    "ASICs",
+    "post-training quantization",
+    "activation quantization",
+    "weight quantization",
+    "activation polishing",
+    "weight reconstruction",
+    "kernel fusion",
+    "instruction programmability",
+    "energy efficiency"
+  ],
+  "authors": [
+    "Xuan Shen",
+    "Weize Ma",
+    "Jing Liu",
+    "Changdi Yang",
+    "Rui Ding",
+    "Quanyi Wang",
+    "Henghui Ding",
+    "Wei Niu",
+    "Yanzhi Wang",
+    "Pu Zhao",
+    "Jun Lin",
+    "Jiuxiang Gu"
+  ]
+}

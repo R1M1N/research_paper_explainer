@@ -1,0 +1,32 @@
+{
+  "id": "2508.01311",
+  "title": "C3D-AD: Toward Continual 3D Anomaly Detection via Kernel Attention with\n  Learnable Advisor",
+  "abstract": "3D Anomaly Detection (AD) has shown great potential in detecting anomalies or\ndefects of high-precision industrial products. However, existing methods are\ntypically trained in a class-specific manner and also lack the capability of\nlearning from emerging classes. In this study, we proposed a continual learning\nframework named Continual 3D Anomaly Detection (C3D-AD), which can not only\nlearn generalized representations for multi-class point clouds but also handle\nnew classes emerging over time.Specifically, in the feature extraction module,\nto extract generalized local features from diverse product types of different\ntasks efficiently, Kernel Attention with random feature Layer (KAL) is\nintroduced, which normalizes the feature space. Then, to reconstruct data\ncorrectly and continually, an efficient Kernel Attention with learnable Advisor\n(KAA) mechanism is proposed, which learns the information from new categories\nwhile discarding redundant old information within both the encoder and decoder.\nFinally, to keep the representation consistency over tasks, a Reconstruction\nwith Parameter Perturbation (RPP) module is proposed by designing a\nrepresentation rehearsal loss function, which ensures that the model remembers\nprevious category information and returns category-adaptive\nrepresentation.Extensive experiments on three public datasets demonstrate the\neffectiveness of the proposed method, achieving an average performance of\n66.4%, 83.1%, and 63.4% AUROC on Real3D-AD, Anomaly-ShapeNet, and MulSen-AD,\nrespectively.",
+  "hf_url": "https://huggingface.co/papers/2508.01311",
+  "arxiv_url": "https://arxiv.org/abs/2508.01311",
+  "published_at": "2025-08-02T10:54:55.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/hzzzzzhappy/CL3AD",
+  "org": null,
+  "tags": [
+    "continual learning",
+    "3D anomaly detection",
+    "C3D-AD",
+    "Kernel Attention with random feature Layer",
+    "KAL",
+    "Kernel Attention with learnable Advisor",
+    "KAA",
+    "Reconstruction with Parameter Perturbation",
+    "RPP",
+    "representation rehearsal loss function",
+    "AUROC"
+  ],
+  "authors": [
+    "Haoquan Lu",
+    "Hanzhe Liang",
+    "Jie Zhang",
+    "Chenxi Hu",
+    "Jinbao Wang",
+    "Can Gao"
+  ]
+}

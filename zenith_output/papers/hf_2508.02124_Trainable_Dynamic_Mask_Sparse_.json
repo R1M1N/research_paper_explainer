@@ -1,0 +1,31 @@
+{
+  "id": "2508.02124",
+  "title": "Trainable Dynamic Mask Sparse Attention",
+  "abstract": "In large language models, the demand for modeling long contexts is constantly\nincreasing, but the quadratic complexity of the standard self-attention\nmechanism often becomes a bottleneck. Although existing sparse attention\nmechanisms have improved efficiency, they may still encounter issues such as\nstatic patterns or information loss. We introduce a trainable dynamic mask\nsparse attention mechanism, Dynamic Mask Attention, which effectively utilizes\ncontent-aware and position-aware sparsity. DMA achieves this through two key\ninnovations: First, it dynamically generates content-aware sparse masks from\nvalue representations, enabling the model to identify and focus on critical\ninformation adaptively. Second, it implements position-aware sparse attention\ncomputation that effectively skips unnecessary calculation regions. This\ndual-sparsity design allows the model to significantly reduce the computational\ncomplexity of important information while retaining complete information,\nachieving an excellent balance between information fidelity and computational\nefficiency. We have verified the performance of DMA through comprehensive\nexperiments. Comparative studies show that DMA outperforms multi-head\nattention, sliding window attention, multi-head latent attention, and native\nsparse attention in terms of perplexity under Chinchilla Scaling Law settings.\nMoreover, in challenging multi-query associative recall tasks, DMA also\ndemonstrates superior performance and efficiency compared to these methods.\nCrucially, in the evaluation of a 1.7B parameter model, DMA significantly\noutperforms multi-head attention in both standard benchmark performance and the\nchallenging needle-in-a-haystack task. These experimental results highlight its\ncapability to balance model efficiency and long-context modeling ability\neffectively.",
+  "hf_url": "https://huggingface.co/papers/2508.02124",
+  "arxiv_url": "https://arxiv.org/abs/2508.02124",
+  "published_at": "2025-08-04T07:05:15.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/SmallDoges/flash-dmattn",
+  "org": null,
+  "tags": [
+    "self-attention",
+    "sparse attention",
+    "content-aware",
+    "position-aware",
+    "dynamic mask",
+    "Chinchilla Scaling Law",
+    "perplexity",
+    "multi-query associative recall",
+    "needle-in-a-haystack task"
+  ],
+  "authors": [
+    "Jingze Shi",
+    "Yifan Wu",
+    "Bingheng Wu",
+    "Yiran Peng",
+    "Liangdong Wang",
+    "Guang Liu",
+    "Yuyu Luo"
+  ]
+}

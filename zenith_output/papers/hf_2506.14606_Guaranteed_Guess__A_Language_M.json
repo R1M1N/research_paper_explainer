@@ -1,0 +1,38 @@
+{
+  "id": "2506.14606",
+  "title": "Guaranteed Guess: A Language Modeling Approach for CISC-to-RISC\n  Transpilation with Testing Guarantees",
+  "abstract": "The hardware ecosystem is rapidly evolving, with increasing interest in\ntranslating low-level programs across different instruction set architectures\n(ISAs) in a quick, flexible, and correct way to enhance the portability and\nlongevity of existing code. A particularly challenging class of this\ntranspilation problem is translating between complex- (CISC) and reduced-\n(RISC) hardware architectures, due to fundamental differences in instruction\ncomplexity, memory models, and execution paradigms. In this work, we introduce\nGG (Guaranteed Guess), an ISA-centric transpilation pipeline that combines the\ntranslation power of pre-trained large language models (LLMs) with the rigor of\nestablished software testing constructs. Our method generates candidate\ntranslations using an LLM from one ISA to another, and embeds such translations\nwithin a software-testing framework to build quantifiable confidence in the\ntranslation. We evaluate our GG approach over two diverse datasets, enforce\nhigh code coverage (>98%) across unit tests, and achieve functional/semantic\ncorrectness of 99% on HumanEval programs and 49% on BringupBench programs,\nrespectively. Further, we compare our approach to the state-of-the-art Rosetta\n2 framework on Apple Silicon, showcasing 1.73x faster runtime performance,\n1.47x better energy efficiency, and 2.41x better memory usage for our\ntranspiled code, demonstrating the effectiveness of GG for real-world\nCISC-to-RISC translation tasks. We will open-source our codes, data, models,\nand benchmarks to establish a common foundation for ISA-level code translation\nresearch.",
+  "hf_url": "https://huggingface.co/papers/2506.14606",
+  "arxiv_url": "https://arxiv.org/abs/2506.14606",
+  "published_at": "2025-06-17T15:06:54.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/ahmedheakl/Guaranteed-Guess",
+  "org": "MBZUAI",
+  "tags": [
+    "pre-trained large language models",
+    "software testing constructs",
+    "ISA-centric transpilation",
+    "complex-instruction set computing (CISC)",
+    "reduced-instruction set computing (RISC)",
+    "instruction set architecture (ISA)",
+    "HumanEval",
+    "BringupBench",
+    "Rosetta 2 framework",
+    "functional/semantic correctness",
+    "real-world CISC-to-RISC translation",
+    "memory models",
+    "execution paradigms",
+    "transpilation",
+    "hardware ecosystem",
+    "low-level programs",
+    "code portability",
+    "longevity"
+  ],
+  "authors": [
+    "Ahmed Heakl",
+    "Sarim Hashmi",
+    "Chaimaa Abi",
+    "Celine Lee",
+    "Abdulrahman Mahmoud"
+  ]
+}

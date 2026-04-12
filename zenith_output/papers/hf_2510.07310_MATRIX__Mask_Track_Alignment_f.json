@@ -1,0 +1,36 @@
+{
+  "id": "2510.07310",
+  "title": "MATRIX: Mask Track Alignment for Interaction-aware Video Generation",
+  "abstract": "Video DiTs have advanced video generation, yet they still struggle to model\nmulti-instance or subject-object interactions. This raises a key question: How\ndo these models internally represent interactions? To answer this, we curate\nMATRIX-11K, a video dataset with interaction-aware captions and multi-instance\nmask tracks. Using this dataset, we conduct a systematic analysis that\nformalizes two perspectives of video DiTs: semantic grounding, via\nvideo-to-text attention, which evaluates whether noun and verb tokens capture\ninstances and their relations; and semantic propagation, via video-to-video\nattention, which assesses whether instance bindings persist across frames. We\nfind both effects concentrate in a small subset of interaction-dominant layers.\nMotivated by this, we introduce MATRIX, a simple and effective regularization\nthat aligns attention in specific layers of video DiTs with multi-instance mask\ntracks from the MATRIX-11K dataset, enhancing both grounding and propagation.\nWe further propose InterGenEval, an evaluation protocol for interaction-aware\nvideo generation. In experiments, MATRIX improves both interaction fidelity and\nsemantic alignment while reducing drift and hallucination. Extensive ablations\nvalidate our design choices. Codes and weights will be released.",
+  "hf_url": "https://huggingface.co/papers/2510.07310",
+  "arxiv_url": "https://arxiv.org/abs/2510.07310",
+  "published_at": "2025-10-08T17:57:38.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/cvlab-kaist/MATRIX",
+  "org": null,
+  "tags": [
+    "video DiTs",
+    "interaction-aware captions",
+    "multi-instance mask tracks",
+    "video-to-text attention",
+    "video-to-video attention",
+    "semantic grounding",
+    "semantic propagation",
+    "MATRIX regularization",
+    "InterGenEval",
+    "interaction fidelity",
+    "semantic alignment",
+    "drift",
+    "hallucination"
+  ],
+  "authors": [
+    "Siyoon Jin",
+    "Seongchan Kim",
+    "Dahyun Chung",
+    "Jaeho Lee",
+    "Hyunwook Choi",
+    "Jisu Nam",
+    "Jiyoung Kim",
+    "Seungryong Kim"
+  ]
+}

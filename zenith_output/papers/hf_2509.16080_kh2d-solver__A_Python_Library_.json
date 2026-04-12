@@ -1,0 +1,21 @@
+{
+  "id": "2509.16080",
+  "title": "kh2d-solver: A Python Library for Idealized Two-Dimensional\n  Incompressible Kelvin-Helmholtz Instability",
+  "abstract": "We present an open-source Python library for simulating two-dimensional\nincompressible Kelvin-Helmholtz instabilities in stratified shear flows. The\nsolver employs a fractional-step projection method with spectral Poisson\nsolution via Fast Sine Transform, achieving second-order spatial accuracy.\nImplementation leverages NumPy, SciPy, and Numba JIT compilation for efficient\ncomputation. Four canonical test cases explore Reynolds numbers 1000--5000 and\nRichardson numbers 0.1--0.3: classical shear layer, double shear configuration,\nrotating flow, and forced turbulence. Statistical analysis using Shannon\nentropy and complexity indices reveals that double shear layers achieve\n2.8times higher mixing rates than forced turbulence despite lower Reynolds\nnumbers. The solver runs efficiently on standard desktop hardware, with\n384times192 grid simulations completing in approximately 31 minutes. Results\ndemonstrate that mixing efficiency depends on instability generation pathways\nrather than intensity measures alone, challenging Richardson number-based\nparameterizations and suggesting refinements for subgrid-scale representation\nin climate models.",
+  "hf_url": "https://huggingface.co/papers/2509.16080",
+  "arxiv_url": "https://arxiv.org/abs/2509.16080",
+  "published_at": "2025-09-19T15:26:37.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/sandyherho/kelvin-helmholtz-2d-solver",
+  "org": null,
+  "tags": [],
+  "authors": [
+    "Sandy H. S. Herho",
+    "Nurjanna J. Trilaksono",
+    "Faiz R. Fajary",
+    "Gandhi Napitupulu",
+    "Iwan P. Anwar",
+    "Faruq Khadami",
+    "Dasapta E. Irawan"
+  ]
+}

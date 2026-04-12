@@ -1,0 +1,28 @@
+{
+  "id": "2503.18950",
+  "title": "Target-Aware Video Diffusion Models",
+  "abstract": "We present a target-aware video diffusion model that generates videos from an\ninput image in which an actor interacts with a specified target while\nperforming a desired action. The target is defined by a segmentation mask and\nthe desired action is described via a text prompt. Unlike existing controllable\nimage-to-video diffusion models that often rely on dense structural or motion\ncues to guide the actor's movements toward the target, our target-aware model\nrequires only a simple mask to indicate the target, leveraging the\ngeneralization capabilities of pretrained models to produce plausible actions.\nThis makes our method particularly effective for human-object interaction (HOI)\nscenarios, where providing precise action guidance is challenging, and further\nenables the use of video diffusion models for high-level action planning in\napplications such as robotics. We build our target-aware model by extending a\nbaseline model to incorporate the target mask as an additional input. To\nenforce target awareness, we introduce a special token that encodes the\ntarget's spatial information within the text prompt. We then fine-tune the\nmodel with our curated dataset using a novel cross-attention loss that aligns\nthe cross-attention maps associated with this token with the input target mask.\nTo further improve performance, we selectively apply this loss to the most\nsemantically relevant transformer blocks and attention regions. Experimental\nresults show that our target-aware model outperforms existing solutions in\ngenerating videos where actors interact accurately with the specified targets.\nWe further demonstrate its efficacy in two downstream applications: video\ncontent creation and zero-shot 3D HOI motion synthesis.",
+  "hf_url": "https://huggingface.co/papers/2503.18950",
+  "arxiv_url": "https://arxiv.org/abs/2503.18950",
+  "published_at": "2025-03-24T17:59:59.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/taeksuu/tavid",
+  "org": null,
+  "tags": [
+    "video diffusion model",
+    "segmentation mask",
+    "text prompt",
+    "controllable image-to-video diffusion models",
+    "human-object interaction",
+    "HOI scenarios",
+    "robotics",
+    "cross-attention loss",
+    "transformer blocks",
+    "attention regions",
+    "zero-shot 3D HOI motion synthesis"
+  ],
+  "authors": [
+    "Taeksoo Kim",
+    "Hanbyul Joo"
+  ]
+}

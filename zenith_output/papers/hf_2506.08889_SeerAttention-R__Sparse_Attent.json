@@ -1,0 +1,40 @@
+{
+  "id": "2506.08889",
+  "title": "SeerAttention-R: Sparse Attention Adaptation for Long Reasoning",
+  "abstract": "We introduce SeerAttention-R, a sparse attention framework specifically\ntailored for the long decoding of reasoning models. Extended from\nSeerAttention, SeerAttention-R retains the design of learning attention\nsparsity through a self-distilled gating mechanism, while removing query\npooling to accommodate auto-regressive decoding. With a lightweight plug-in\ngating, SeerAttention-R is flexible and can be easily integrated into existing\npretrained model without modifying the original parameters. We demonstrate that\nSeerAttention-R, trained on just 0.4B tokens, maintains near-lossless reasoning\naccuracy with 4K token budget in AIME benchmark under large sparse attention\nblock sizes (64/128). Using TileLang, we develop a highly optimized sparse\ndecoding kernel that achieves near-theoretical speedups of up to 9x over\nFlashAttention-3 on H100 GPU at 90% sparsity. Code is available at:\nhttps://github.com/microsoft/SeerAttention.",
+  "hf_url": "https://huggingface.co/papers/2506.08889",
+  "arxiv_url": "https://arxiv.org/abs/2506.08889",
+  "published_at": "2025-06-10T15:17:26.000Z",
+  "upvotes": 23,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "sparse attention",
+    "reasoning models",
+    "self-distilled gating mechanism",
+    "query pooling",
+    "lightweight plug-in gating",
+    "AIME benchmark",
+    "TileLang",
+    "sparse decoding kernel",
+    "FlashAttention-3",
+    "H100 GPU"
+  ],
+  "authors": [
+    "Yizhao Gao",
+    "Shuming Guo",
+    "Shijie Cao",
+    "Yuqing Xia",
+    "Yu Cheng",
+    "Lei Wang",
+    "Lingxiao Ma",
+    "Yutao Sun",
+    "Tianzhu Ye",
+    "Li Dong",
+    "Hayden Kwok-Hay So",
+    "Yu Hua",
+    "Ting Cao",
+    "Fan Yang",
+    "Mao Yang"
+  ]
+}

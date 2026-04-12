@@ -1,0 +1,32 @@
+{
+  "id": "2505.15966",
+  "title": "Pixel Reasoner: Incentivizing Pixel-Space Reasoning with\n  Curiosity-Driven Reinforcement Learning",
+  "abstract": "Chain-of-thought reasoning has significantly improved the performance of\nLarge Language Models (LLMs) across various domains. However, this reasoning\nprocess has been confined exclusively to textual space, limiting its\neffectiveness in visually intensive tasks. To address this limitation, we\nintroduce the concept of reasoning in the pixel-space. Within this novel\nframework, Vision-Language Models (VLMs) are equipped with a suite of visual\nreasoning operations, such as zoom-in and select-frame. These operations enable\nVLMs to directly inspect, interrogate, and infer from visual evidences, thereby\nenhancing reasoning fidelity for visual tasks. Cultivating such pixel-space\nreasoning capabilities in VLMs presents notable challenges, including the\nmodel's initially imbalanced competence and its reluctance to adopt the newly\nintroduced pixel-space operations. We address these challenges through a\ntwo-phase training approach. The first phase employs instruction tuning on\nsynthesized reasoning traces to familiarize the model with the novel visual\noperations. Following this, a reinforcement learning (RL) phase leverages a\ncuriosity-driven reward scheme to balance exploration between pixel-space\nreasoning and textual reasoning. With these visual operations, VLMs can\ninteract with complex visual inputs, such as information-rich images or videos\nto proactively gather necessary information. We demonstrate that this approach\nsignificantly improves VLM performance across diverse visual reasoning\nbenchmarks. Our 7B model, \\model, achieves 84\\% on V* bench, 74\\% on\nTallyQA-Complex, and 84\\% on InfographicsVQA, marking the highest accuracy\nachieved by any open-source model to date. These results highlight the\nimportance of pixel-space reasoning and the effectiveness of our framework.",
+  "hf_url": "https://huggingface.co/papers/2505.15966",
+  "arxiv_url": "https://arxiv.org/abs/2505.15966",
+  "published_at": "2025-05-21T19:35:08.000Z",
+  "upvotes": 53,
+  "github_url": "https://github.com/TIGER-AI-Lab/Pixel-Reasoner",
+  "org": null,
+  "tags": [
+    "Vision-Language Models",
+    "VLMs",
+    "pixel-space reasoning",
+    "visual reasoning operations",
+    "zoom-in",
+    "select-frame",
+    "reinforcement learning",
+    "RL",
+    "curiosity-driven reward scheme",
+    "V* bench",
+    "TallyQA-Complex",
+    "InfographicsVQA"
+  ],
+  "authors": [
+    "Alex Su",
+    "Haozhe Wang",
+    "Weimin Ren",
+    "Fangzhen Lin",
+    "Wenhu Chen"
+  ]
+}

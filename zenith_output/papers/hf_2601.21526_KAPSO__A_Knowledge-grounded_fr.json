@@ -1,0 +1,27 @@
+{
+  "id": "2601.21526",
+  "title": "KAPSO: A Knowledge-grounded framework for Autonomous Program Synthesis and Optimization",
+  "abstract": "We introduce KAPSO, a modular framework for autonomous program synthesis and optimization. Given a natural language goal and an evaluation method, KAPSO iteratively performs ideation, code synthesis and editing, execution, evaluation, and learning to improve a runnable artifact toward measurable objectives. Rather than treating synthesis as the endpoint, KAPSO uses synthesis as an operator within a long-horizon optimization loop, where progress is defined by evaluator outcomes.\n  KAPSO targets long-horizon failures common in coding agents, including lost experimental state, brittle debugging, and weak reuse of domain expertise, by integrating three tightly coupled components. First, a git-native experimentation engine isolates each attempt as a branch, producing reproducible artifacts and preserving provenance across iterations. Second, a knowledge system ingests heterogeneous sources, including repositories, internal playbooks, and curated external resources such as documentation, scientific papers, and web search results, and organizes them into a structured representation that supports retrieval over workflows, implementations, and environment constraints. Third, a cognitive memory layer coordinates retrieval and maintains an episodic store of reusable lessons distilled from experiment traces (run logs, diffs, and evaluator feedback), reducing repeated error modes and accelerating convergence.\n  We evaluated KAPSO on MLE-Bench (Kaggle-style ML competitions) and ALE-Bench (AtCoder heuristic optimization), and report end-to-end performance.\n  Code Available at: https://github.com/Leeroo-AI/kapso",
+  "hf_url": "https://huggingface.co/papers/2601.21526",
+  "arxiv_url": "https://arxiv.org/abs/2601.21526",
+  "published_at": "2026-01-29T10:40:54.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/Leeroo-AI/kapso",
+  "org": "leeroo",
+  "tags": [
+    "program synthesis",
+    "optimization loop",
+    "git-native experimentation engine",
+    "knowledge system",
+    "cognitive memory layer",
+    "episodic store",
+    "retrieval",
+    "experimentation tracking",
+    "knowledge integration"
+  ],
+  "authors": [
+    "Alireza Nadaf",
+    "Alireza Mohammadshahi",
+    "Majid Yazdani"
+  ]
+}

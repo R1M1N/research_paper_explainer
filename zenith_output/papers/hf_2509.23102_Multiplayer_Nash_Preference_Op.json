@@ -1,0 +1,43 @@
+{
+  "id": "2509.23102",
+  "title": "Multiplayer Nash Preference Optimization",
+  "abstract": "Reinforcement learning from human feedback (RLHF) has emerged as the standard\nparadigm for aligning large language models (LLMs) with human preferences.\nHowever, reward-based methods built on the Bradley-Terry assumption struggle to\ncapture the non-transitive and heterogeneous nature of real-world preferences.\nTo address this, recent studies have reframed alignment as a two-player Nash\ngame, giving rise to Nash learning from human feedback (NLHF). While this\nperspective has inspired algorithms such as INPO, ONPO, and EGPO with strong\ntheoretical and empirical guarantees, they remain fundamentally restricted to\ntwo-player interactions, creating a single-opponent bias that fails to capture\nthe full complexity of realistic preference structures. In this work, we\nintroduce Multiplayer Nash Preference Optimization (MNPO), a novel framework\nthat generalizes NLHF to the multiplayer regime. It formulates alignment as an\nn-player game, where each policy competes against a population of opponents\nwhile being regularized toward a reference model. Our framework establishes\nwell-defined Nash equilibria in multiplayer settings and extends the concept of\nduality gap to quantify approximation quality. We demonstrate that MNPO\ninherits the equilibrium guarantees of two-player methods while enabling richer\ncompetitive dynamics and improved coverage of diverse preference structures.\nThrough comprehensive empirical evaluation, we show that MNPO consistently\noutperforms existing NLHF baselines on instruction-following benchmarks,\nachieving superior alignment quality under heterogeneous annotator conditions\nand mixed-policy evaluation scenarios. Together, these results establish MNPO\nas a principled and scalable framework for aligning LLMs with complex,\nnon-transitive human preferences. Code is available at\nhttps://github.com/smiles724/MNPO.",
+  "hf_url": "https://huggingface.co/papers/2509.23102",
+  "arxiv_url": "https://arxiv.org/abs/2509.23102",
+  "published_at": "2025-09-27T04:18:33.000Z",
+  "upvotes": 62,
+  "github_url": "https://github.com/smiles724/MNPO",
+  "org": "stanfordnlp",
+  "tags": [
+    "Reinforcement learning from human feedback",
+    "RLHF",
+    "large language models",
+    "LLMs",
+    "Bradley-Terry assumption",
+    "Nash learning from human feedback",
+    "NLHF",
+    "INPO",
+    "ONPO",
+    "EGPO",
+    "Multiplayer Nash Preference Optimization",
+    "MNPO",
+    "Nash equilibria",
+    "duality gap",
+    "instruction-following benchmarks",
+    "heterogeneous annotator conditions",
+    "mixed-policy evaluation"
+  ],
+  "authors": [
+    "Fang Wu",
+    "Xu Huang",
+    "Weihao Xuan",
+    "Zhiwei Zhang",
+    "Yijia Xiao",
+    "Guancheng Wan",
+    "Xiaomin Li",
+    "Bing Hu",
+    "Peng Xia",
+    "Jure Leskovec",
+    "Yejin Choi"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2510.18081",
+  "title": "Any-Depth Alignment: Unlocking Innate Safety Alignment of LLMs to\n  Any-Depth",
+  "abstract": "Large Language Models (LLMs) exhibit strong but shallow alignment: they\ndirectly refuse harmful queries when a refusal is expected at the very start of\nan assistant turn, yet this protection collapses once a harmful continuation is\nunderway (either through the adversarial attacks or via harmful\nassistant-prefill attacks). This raises a fundamental question: Can the innate\nshallow alignment in LLMs be unlocked to ensure safety at arbitrary generation\ndepths? To achieve this goal, we propose Any-Depth Alignment (ADA), an\neffective inference-time defense with negligible overhead. ADA is built based\non our observation that alignment is concentrated in the assistant header\ntokens through repeated use in shallow-refusal training, and these tokens\npossess the model's strong alignment priors. By reintroducing these tokens\nmid-stream, ADA induces the model to reassess harmfulness and recover refusals\nat any point in generation. Across diverse open-source model families (Llama,\nGemma, Mistral, Qwen, DeepSeek, and gpt-oss), ADA achieves robust safety\nperformance without requiring any changes to the base model's parameters. It\nsecures a near-100% refusal rate against challenging adversarial prefill\nattacks ranging from dozens to thousands of tokens. Furthermore, ADA reduces\nthe average success rate of prominent adversarial prompt attacks (such as GCG,\nAutoDAN, PAIR, and TAP) to below 3%. This is all accomplished while preserving\nutility on benign tasks with minimal over-refusal. ADA maintains this\nresilience even after the base model undergoes subsequent instruction tuning\n(benign or adversarial).",
+  "hf_url": "https://huggingface.co/papers/2510.18081",
+  "arxiv_url": "https://arxiv.org/abs/2510.18081",
+  "published_at": "2025-10-20T20:18:59.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": "ByteDance-Seed",
+  "tags": [
+    "Large Language Models (LLMs)",
+    "shallow alignment",
+    "harmful queries",
+    "adversarial attacks",
+    "assistant-prefill attacks",
+    "Any-Depth Alignment (ADA)",
+    "assistant header tokens",
+    "shallow-refusal training",
+    "adversarial prefill attacks",
+    "adversarial prompt attacks",
+    "GCG",
+    "AutoDAN",
+    "PAIR",
+    "TAP",
+    "instruction tuning"
+  ],
+  "authors": [
+    "Jiawei Zhang",
+    "Andrew Estornell",
+    "David D. Baek",
+    "Bo Li",
+    "Xiaojun Xu"
+  ]
+}

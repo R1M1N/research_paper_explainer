@@ -1,0 +1,29 @@
+{
+  "id": "2506.01274",
+  "title": "ReFoCUS: Reinforcement-guided Frame Optimization for Contextual\n  Understanding",
+  "abstract": "Recent progress in Large Multi-modal Models (LMMs) has enabled effective\nvision-language reasoning, yet the ability to understand video content remains\nconstrained by suboptimal frame selection strategies. Existing approaches often\nrely on static heuristics or external retrieval modules to feed frame\ninformation into video-LLMs, which may fail to provide the query-relevant\ninformation. In this work, we introduce ReFoCUS (Reinforcement-guided Frame\nOptimization for Contextual UnderStanding), a novel frame-level policy\noptimization framework that shifts the optimization target from textual\nresponses to visual input selection. ReFoCUS learns a frame selection policy\nvia reinforcement learning, using reward signals derived from a reference LMM\nto reflect the model's intrinsic preferences for frames that best support\ntemporally grounded responses. To efficiently explore the large combinatorial\nframe space, we employ an autoregressive, conditional selection architecture\nthat ensures temporal coherence while reducing complexity. Our approach does\nnot require explicit supervision at the frame-level and consistently improves\nreasoning performance across multiple video QA benchmarks, highlighting the\nbenefits of aligning frame selection with model-internal utility.",
+  "hf_url": "https://huggingface.co/papers/2506.01274",
+  "arxiv_url": "https://arxiv.org/abs/2506.01274",
+  "published_at": "2025-06-02T03:08:07.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Multi-modal Models",
+    "vision-language reasoning",
+    "frame selection strategies",
+    "reinforcement learning",
+    "frame selection policy",
+    "reference LMM",
+    "autoregressive architecture",
+    "conditional selection architecture",
+    "temporal coherence",
+    "video QA benchmarks"
+  ],
+  "authors": [
+    "Hosu Lee",
+    "Junho Kim",
+    "Hyunjun Kim",
+    "Yong Man Ro"
+  ]
+}

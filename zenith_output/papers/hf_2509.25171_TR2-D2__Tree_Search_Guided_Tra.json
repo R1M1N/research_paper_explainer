@@ -1,0 +1,34 @@
+{
+  "id": "2509.25171",
+  "title": "TR2-D2: Tree Search Guided Trajectory-Aware Fine-Tuning for Discrete\n  Diffusion",
+  "abstract": "Reinforcement learning with stochastic optimal control offers a promising\nframework for diffusion fine-tuning, where a pre-trained diffusion model is\noptimized to generate paths that lead to a reward-tilted distribution. While\nthese approaches enable optimization without access to explicit samples from\nthe optimal distribution, they require training on rollouts under the current\nfine-tuned model, making them susceptible to reinforcing sub-optimal\ntrajectories that yield poor rewards. To overcome this challenge, we introduce\nTRee Search Guided TRajectory-Aware Fine-Tuning for Discrete Diffusion\n(TR2-D2), a novel framework that optimizes reward-guided discrete diffusion\ntrajectories with tree search to construct replay buffers for trajectory-aware\nfine-tuning. These buffers are generated using Monte Carlo Tree Search (MCTS)\nand subsequently used to fine-tune a pre-trained discrete diffusion model under\na stochastic optimal control objective. We validate our framework on single-\nand multi-objective fine-tuning of biological sequence diffusion models,\nhighlighting the overall effectiveness of TR2-D2 for reliable reward-guided\nfine-tuning in discrete sequence generation.",
+  "hf_url": "https://huggingface.co/papers/2509.25171",
+  "arxiv_url": "https://arxiv.org/abs/2509.25171",
+  "published_at": "2025-09-29T17:58:45.000Z",
+  "upvotes": 1,
+  "github_url": null,
+  "org": "ChatterjeeLab",
+  "tags": [
+    "reinforcement learning",
+    "stochastic optimal control",
+    "diffusion fine-tuning",
+    "reward-tilted distribution",
+    "rollouts",
+    "sub-optimal trajectories",
+    "TRee Search Guided TRajectory-Aware Fine-Tuning for Discrete Diffusion",
+    "TR2-D2",
+    "discrete diffusion trajectories",
+    "Monte Carlo Tree Search",
+    "MCTS",
+    "trajectory-aware fine-tuning",
+    "biological sequence diffusion models",
+    "single-objective fine-tuning",
+    "multi-objective fine-tuning"
+  ],
+  "authors": [
+    "Sophia Tang",
+    "Yuchen Zhu",
+    "Molei Tao",
+    "Pranam Chatterjee"
+  ]
+}

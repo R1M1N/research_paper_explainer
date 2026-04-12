@@ -1,0 +1,35 @@
+{
+  "id": "2506.02921",
+  "title": "A Controllable Examination for Long-Context Language Models",
+  "abstract": "Existing frameworks for evaluating long-context language models (LCLM) can be\nbroadly categorized into real-world and synthetic tasks. Despite their utility,\nboth approaches are accompanied by certain intrinsic limitations. Real-world\ntasks are too complex to interpret or characterize and are susceptible to data\ncontamination. In contrast, synthetic tasks often adopt the\nneedle-in-the-haystack (NIAH) format, wherein a lack of coherence between the\n\"needle\" and the \"haystack\" compromises their validity as proxies for realistic\napplications. In response to these challenges, we posit that an ideal\nlong-context evaluation framework should be characterized by three essential\nfeatures: seamless context, controllable setting, and\nsound evaluation. This study introduces LongBioBench, a\nnovel benchmark that utilizes artificially generated biographies as a\ncontrolled environment for assessing LCLMs across dimensions of\nunderstanding, reasoning, and trustworthiness.\nOur experimental evaluation, which includes 18 LCLMs in total,\ndemonstrates that most models still exhibit deficiencies in semantic\nunderstanding and elementary reasoning over retrieved results and are less\ntrustworthy as context length increases. Our further analysis indicates some\ndesign choices employed by existing synthetic benchmarks, such as contextual\nnon-coherence, numerical needles, and the absence of distractors, rendering\nthem vulnerable to test the model long-context capabilities. Moreover, we also\nreveal that long-context continual pretraining primarily adjusts RoPE embedding\nto accommodate extended context lengths. To sum up, compared to previous\nsynthetic benchmarks, LongBioBench achieves a better trade-off between\nmirroring authentic language tasks and maintaining controllability, and is\nhighly interpretable and configurable.",
+  "hf_url": "https://huggingface.co/papers/2506.02921",
+  "arxiv_url": "https://arxiv.org/abs/2506.02921",
+  "published_at": "2025-06-03T14:23:06.000Z",
+  "upvotes": 33,
+  "github_url": "https://github.com/Thomasyyj/LongBio-Benchmark",
+  "org": null,
+  "tags": [
+    "long-context language models (LCLM)",
+    "real-world tasks",
+    "synthetic tasks",
+    "needle-in-the-haystack (NIAH)",
+    "seamless context",
+    "controllable setting",
+    "sound evaluation",
+    "LongBioBench",
+    "semantic understanding",
+    "elementary reasoning",
+    "trustworthiness",
+    "long-context continual pretraining",
+    "RoPE embedding"
+  ],
+  "authors": [
+    "Yijun Yang",
+    "Zeyu Huang",
+    "Wenhao Zhu",
+    "Zihan Qiu",
+    "Fei Yuan",
+    "Jeff Z. Pan",
+    "Ivan Titov"
+  ]
+}

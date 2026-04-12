@@ -1,0 +1,24 @@
+{
+  "id": "2503.16194",
+  "title": "Improving Autoregressive Image Generation through Coarse-to-Fine Token\n  Prediction",
+  "abstract": "Autoregressive models have shown remarkable success in image generation by\nadapting sequential prediction techniques from language modeling. However,\napplying these approaches to images requires discretizing continuous pixel data\nthrough vector quantization methods like VQ-VAE. To alleviate the quantization\nerrors that existed in VQ-VAE, recent works tend to use larger codebooks.\nHowever, this will accordingly expand vocabulary size, complicating the\nautoregressive modeling task. This paper aims to find a way to enjoy the\nbenefits of large codebooks without making autoregressive modeling more\ndifficult. Through empirical investigation, we discover that tokens with\nsimilar codeword representations produce similar effects on the final generated\nimage, revealing significant redundancy in large codebooks. Based on this\ninsight, we propose to predict tokens from coarse to fine (CTF), realized by\nassigning the same coarse label for similar tokens. Our framework consists of\ntwo stages: (1) an autoregressive model that sequentially predicts coarse\nlabels for each token in the sequence, and (2) an auxiliary model that\nsimultaneously predicts fine-grained labels for all tokens conditioned on their\ncoarse labels. Experiments on ImageNet demonstrate our method's superior\nperformance, achieving an average improvement of 59 points in Inception Score\ncompared to baselines. Notably, despite adding an inference step, our approach\nachieves faster sampling speeds.",
+  "hf_url": "https://huggingface.co/papers/2503.16194",
+  "arxiv_url": "https://arxiv.org/abs/2503.16194",
+  "published_at": "2025-03-20T14:41:29.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/GzyAftermath/CTF",
+  "org": null,
+  "tags": [
+    "autoregressive models",
+    "image generation",
+    "VQ-VAE",
+    "vector quantization",
+    "coarse-to-fine",
+    "Inception Score"
+  ],
+  "authors": [
+    "Ziyao Guo",
+    "Kaipeng Zhang",
+    "Michael Qizhe Shieh"
+  ]
+}

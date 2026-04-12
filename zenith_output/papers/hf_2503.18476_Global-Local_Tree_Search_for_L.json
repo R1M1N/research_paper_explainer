@@ -1,0 +1,31 @@
+{
+  "id": "2503.18476",
+  "title": "Global-Local Tree Search for Language Guided 3D Scene Generation",
+  "abstract": "Large Vision-Language Models (VLMs), such as GPT-4, have achieved remarkable\nsuccess across various fields. However, there are few studies on 3D indoor\nscene generation with VLMs. This paper considers this task as a planning\nproblem subject to spatial and layout common sense constraints. To solve the\nproblem with a VLM, we propose a new global-local tree search algorithm.\nGlobally, the method places each object sequentially and explores multiple\nplacements during each placement process, where the problem space is\nrepresented as a tree. To reduce the depth of the tree, we decompose the scene\nstructure hierarchically, i.e. room level, region level, floor object level,\nand supported object level. The algorithm independently generates the floor\nobjects in different regions and supported objects placed on different floor\nobjects. Locally, we also decompose the sub-task, the placement of each object,\ninto multiple steps. The algorithm searches the tree of problem space. To\nleverage the VLM model to produce positions of objects, we discretize the\ntop-down view space as a dense grid and fill each cell with diverse emojis to\nmake to cells distinct. We prompt the VLM with the emoji grid and the VLM\nproduces a reasonable location for the object by describing the position with\nthe name of emojis. The quantitative and qualitative experimental results\nillustrate our approach generates more plausible 3D scenes than\nstate-of-the-art approaches. Our source code is available at\nhttps://github.com/dw-dengwei/TreeSearchGen .",
+  "hf_url": "https://huggingface.co/papers/2503.18476",
+  "arxiv_url": "https://arxiv.org/abs/2503.18476",
+  "published_at": "2025-03-24T09:21:13.000Z",
+  "upvotes": 0,
+  "github_url": "https://github.com/dw-dengwei/treesearchgen",
+  "org": null,
+  "tags": [
+    "VLMs",
+    "GPT-4",
+    "3D indoor scene generation",
+    "global-local tree search algorithm",
+    "spatial constraints",
+    "layout common sense constraints",
+    "scene structure hierarchy",
+    "room level",
+    "region level",
+    "floor object level",
+    "supported object level",
+    "top-down view space",
+    "emoji grid"
+  ],
+  "authors": [
+    "Wei Deng",
+    "Mengshi Qi",
+    "Huadong Ma"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2505.20873",
+  "title": "Fork-Merge Decoding: Enhancing Multimodal Understanding in Audio-Visual\n  Large Language Models",
+  "abstract": "The goal of this work is to enhance balanced multimodal understanding in\naudio-visual large language models (AV-LLMs) by addressing modality bias\nwithout requiring additional training. In current AV-LLMs, audio and video\nfeatures are typically processed jointly in the decoder. While this strategy\nfacilitates unified multimodal understanding, it may introduce modality bias,\nwhere the model tends to over-rely on one modality due to imbalanced training\nsignals. To mitigate this, we propose Fork-Merge Decoding (FMD), a simple yet\neffective inference-time strategy that requires no additional training or\narchitectural modifications. FMD first performs modality-specific reasoning by\nprocessing audio-only and video-only inputs through the early decoder layers (a\nfork phase), and then merges the resulting hidden states for joint reasoning in\nthe remaining layers (a merge phase). This approach promotes balanced modality\ncontributions and leverages complementary information across modalities. We\nevaluate our method on two representative AV-LLMs, VideoLLaMA2 and\nvideo-SALMONN, using three benchmark datasets. Experimental results demonstrate\nconsistent performance improvements on tasks focused on audio, video, and\ncombined audio-visual reasoning, demonstrating the effectiveness of\ninference-time interventions for robust multimodal understanding.",
+  "hf_url": "https://huggingface.co/papers/2505.20873",
+  "arxiv_url": "https://arxiv.org/abs/2505.20873",
+  "published_at": "2025-05-27T08:22:56.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "fork-merge decoding",
+    "AU-LLMs",
+    "modality bias",
+    "audio-visual large language models",
+    "VideoLLaMA2",
+    "video-SALMONN",
+    "benchmark datasets",
+    "audio-visual reasoning"
+  ],
+  "authors": [
+    "Chaeyoung Jung",
+    "Youngjoon Jang",
+    "Jongmin Choi",
+    "Joon Son Chung"
+  ]
+}

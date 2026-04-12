@@ -1,0 +1,42 @@
+{
+  "id": "2507.09025",
+  "title": "Lizard: An Efficient Linearization Framework for Large Language Models",
+  "abstract": "We propose Lizard, a linearization framework that transforms pretrained\nTransformer-based Large Language Models (LLMs) into flexible, subquadratic\narchitectures for infinite-context generation. Transformer-based LLMs face\nsignificant memory and computational bottlenecks as context lengths increase,\ndue to the quadratic complexity of softmax attention and the growing key-value\n(KV) cache. Lizard addresses these limitations by introducing a subquadratic\nattention mechanism that closely approximates softmax attention while\npreserving the output quality. Unlike previous linearization methods, which are\noften limited by fixed model structures and therefore exclude gating\nmechanisms, Lizard incorporates a gating module inspired by recent\nstate-of-the-art linear models. This enables adaptive memory control, supports\nconstant-memory inference, offers strong length generalization, and allows more\nflexible model design. Lizard combines gated linear attention for global\ncontext compression with sliding window attention enhanced by meta memory,\nforming a hybrid mechanism that captures both long-range dependencies and\nfine-grained local interactions. Moreover, we introduce a hardware-aware\nalgorithm that accelerates the training speed of our models. Extensive\nexperiments show that Lizard achieves near-lossless recovery of the teacher\nmodel's performance across standard language modeling tasks, while\nsignificantly outperforming previous linearization methods. On the 5-shot MMLU\nbenchmark, Lizard improves over prior models by 18 points and shows significant\nimprovements on associative recall tasks.",
+  "hf_url": "https://huggingface.co/papers/2507.09025",
+  "arxiv_url": "https://arxiv.org/abs/2507.09025",
+  "published_at": "2025-07-11T21:19:18.000Z",
+  "upvotes": 19,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Transformer-based LLMs",
+    "subquadratic architectures",
+    "softmax attention",
+    "key-value (KV) cache",
+    "subquadratic attention mechanism",
+    "gating module",
+    "adaptive memory control",
+    "constant-memory inference",
+    "length generalization",
+    "gated linear attention",
+    "sliding window attention",
+    "meta memory",
+    "hardware-aware algorithm",
+    "MMLU benchmark",
+    "associative recall tasks"
+  ],
+  "authors": [
+    "Chien Van Nguyen",
+    "Ruiyi Zhang",
+    "Hanieh Deilamsalehy",
+    "Puneet Mathur",
+    "Viet Dac Lai",
+    "Haoliang Wang",
+    "Jayakumar Subramanian",
+    "Ryan A. Rossi",
+    "Trung Bui",
+    "Nikos Vlassis",
+    "Franck Dernoncourt",
+    "Thien Huu Nguyen"
+  ]
+}

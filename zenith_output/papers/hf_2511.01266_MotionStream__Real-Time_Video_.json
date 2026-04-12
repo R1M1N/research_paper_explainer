@@ -1,0 +1,35 @@
+{
+  "id": "2511.01266",
+  "title": "MotionStream: Real-Time Video Generation with Interactive Motion\n  Controls",
+  "abstract": "Current motion-conditioned video generation methods suffer from prohibitive\nlatency (minutes per video) and non-causal processing that prevents real-time\ninteraction. We present MotionStream, enabling sub-second latency with up to 29\nFPS streaming generation on a single GPU. Our approach begins by augmenting a\ntext-to-video model with motion control, which generates high-quality videos\nthat adhere to the global text prompt and local motion guidance, but does not\nperform inference on the fly. As such, we distill this bidirectional teacher\ninto a causal student through Self Forcing with Distribution Matching\nDistillation, enabling real-time streaming inference. Several key challenges\narise when generating videos of long, potentially infinite time-horizons: (1)\nbridging the domain gap from training on finite length and extrapolating to\ninfinite horizons, (2) sustaining high quality by preventing error\naccumulation, and (3) maintaining fast inference, without incurring growth in\ncomputational cost due to increasing context windows. A key to our approach is\nintroducing carefully designed sliding-window causal attention, combined with\nattention sinks. By incorporating self-rollout with attention sinks and KV\ncache rolling during training, we properly simulate inference-time\nextrapolations with a fixed context window, enabling constant-speed generation\nof arbitrarily long videos. Our models achieve state-of-the-art results in\nmotion following and video quality while being two orders of magnitude faster,\nuniquely enabling infinite-length streaming. With MotionStream, users can paint\ntrajectories, control cameras, or transfer motion, and see results unfold in\nreal-time, delivering a truly interactive experience.",
+  "hf_url": "https://huggingface.co/papers/2511.01266",
+  "arxiv_url": "https://arxiv.org/abs/2511.01266",
+  "published_at": "2025-11-03T06:37:53.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/alex4727/motionstream",
+  "org": "adobe",
+  "tags": [
+    "motion-conditioned video generation",
+    "MotionStream",
+    "text-to-video model",
+    "motion control",
+    "Self Forcing with Distribution Matching Distillation",
+    "causal student",
+    "sliding-window causal attention",
+    "attention sinks",
+    "self-rollout",
+    "KV cache rolling",
+    "motion following",
+    "video quality",
+    "real-time interaction"
+  ],
+  "authors": [
+    "Joonghyuk Shin",
+    "Zhengqi Li",
+    "Richard Zhang",
+    "Jun-Yan Zhu",
+    "Jaesik Park",
+    "Eli Schechtman",
+    "Xun Huang"
+  ]
+}

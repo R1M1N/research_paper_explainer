@@ -1,0 +1,40 @@
+{
+  "id": "2501.10979",
+  "title": "Control LLM: Controlled Evolution for Intelligence Retention in LLM",
+  "abstract": "Large Language Models (LLMs) demand significant computational resources,\nmaking it essential to enhance their capabilities without retraining from\nscratch. A key challenge in this domain is catastrophic forgetting\n(CF), which hampers performance during Continuous Pre-training (CPT) and\nContinuous Supervised Fine-Tuning (CSFT). We propose Control LLM, a\nnovel approach that leverages parallel pre-trained and expanded transformer\nblocks, aligning their hidden-states through interpolation strategies This\nmethod effectively preserves performance on existing tasks while seamlessly\nintegrating new knowledge.\n  Extensive experiments demonstrate the effectiveness of Control LLM in both\nCPT and CSFT. On Llama3.1-8B-Instruct, it achieves significant improvements in\nmathematical reasoning (+14.4% on Math-Hard) and coding performance (+10%\non MBPP-PLUS). On Llama3.1-8B, it enhances multilingual capabilities (+10.6%\non C-Eval, +6.8% on CMMLU, and +30.2% on CMMLU-0shot-CoT). It surpasses\nexisting methods and achieves SOTA among open-source models tuned from the same\nbase model, using substantially less data and compute. Crucially, these gains\nare realized while preserving strong original capabilities, with minimal\ndegradation (<4.3% on MMLU) compared to >35% in open-source Math\nand Coding models. This approach has been successfully deployed in LinkedIn's\nGenAI-powered job seeker and Ads unit products.\n  To support further research, we release the training and evaluation code\n(https://github.com/linkedin/ControlLLM) along with models trained on\npublic datasets ( https://huggingface.co/ControlLLM) to the community.",
+  "hf_url": "https://huggingface.co/papers/2501.10979",
+  "arxiv_url": "https://arxiv.org/abs/2501.10979",
+  "published_at": "2025-01-19T08:06:06.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/linkedin/controlllm",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "catastrophic forgetting",
+    "Continuous Pre-training",
+    "CPT",
+    "Continuous Supervised Fine-Tuning",
+    "CSFT",
+    "Control LLM",
+    "transformer blocks",
+    "interpolation",
+    "mathematical reasoning",
+    "coding performance",
+    "multilingual capabilities",
+    "C-Eval",
+    "CMMLU",
+    "CMMLU-0shot-CoT",
+    "GenAI",
+    "MMLU"
+  ],
+  "authors": [
+    "Haichao Wei",
+    "Yunxiang Ren",
+    "Zhoutong Fu",
+    "Aman Lunia",
+    "Yi-Lin Chen",
+    "Alice Leung",
+    "Ya Xu"
+  ]
+}

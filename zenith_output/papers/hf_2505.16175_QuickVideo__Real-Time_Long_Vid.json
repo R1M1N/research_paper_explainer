@@ -1,0 +1,27 @@
+{
+  "id": "2505.16175",
+  "title": "QuickVideo: Real-Time Long Video Understanding with System Algorithm\n  Co-Design",
+  "abstract": "Long-video understanding has emerged as a crucial capability in real-world\napplications such as video surveillance, meeting summarization, educational\nlecture analysis, and sports broadcasting. However, it remains computationally\nprohibitive for VideoLLMs, primarily due to two bottlenecks: 1) sequential\nvideo decoding, the process of converting the raw bit stream to RGB frames can\ntake up to a minute for hour-long video inputs, and 2) costly prefilling of up\nto several million tokens for LLM inference, resulting in high latency and\nmemory use. To address these challenges, we propose QuickVideo, a\nsystem-algorithm co-design that substantially accelerates long-video\nunderstanding to support real-time downstream applications. It comprises three\nkey innovations: QuickDecoder, a parallelized CPU-based video decoder that\nachieves 2-3 times speedup by splitting videos into keyframe-aligned intervals\nprocessed concurrently; QuickPrefill, a memory-efficient prefilling method\nusing KV-cache pruning to support more frames with less GPU memory; and an\noverlapping scheme that overlaps CPU video decoding with GPU inference.\nTogether, these components infernece time reduce by a minute on long video\ninputs, enabling scalable, high-quality video understanding even on limited\nhardware. Experiments show that QuickVideo generalizes across durations and\nsampling rates, making long video processing feasible in practice.",
+  "hf_url": "https://huggingface.co/papers/2505.16175",
+  "arxiv_url": "https://arxiv.org/abs/2505.16175",
+  "published_at": "2025-05-22T03:26:50.000Z",
+  "upvotes": 42,
+  "github_url": "https://github.com/TIGER-AI-Lab/QuickVideo",
+  "org": null,
+  "tags": [
+    "QuickDecoder",
+    "parallelized CPU-based video decoder",
+    "keyframe-aligned intervals",
+    "QuickPrefill",
+    "memory-efficient prefilling",
+    "KV-cache pruning",
+    "overlapping scheme"
+  ],
+  "authors": [
+    "Benjamin Schneider",
+    "Dongfu Jiang",
+    "Chao Du",
+    "Tianyu Pang",
+    "Wenhu Chen"
+  ]
+}

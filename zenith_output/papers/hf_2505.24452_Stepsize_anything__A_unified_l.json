@@ -1,0 +1,29 @@
+{
+  "id": "2505.24452",
+  "title": "Stepsize anything: A unified learning rate schedule for\n  budgeted-iteration training",
+  "abstract": "The expanding computational costs and limited resources underscore the\ncritical need for budgeted-iteration training, which aims to achieve optimal\nlearning within predetermined iteration budgets.While learning rate schedules\nfundamentally govern the performance of different networks and tasks,\nparticularly in budgeted-iteration scenarios, their design remains largely\nheuristic, lacking theoretical foundations.In addition, the optimal learning\nrate schedule requires extensive trial-and-error selection, making the training\nprocess inefficient.In this work, we propose the Unified Budget-Aware (UBA)\nschedule, a theoretically grounded learning rate schedule that consistently\noutperforms commonly-used schedules among diverse architectures and tasks under\ndifferent constrained training budgets.First, we bridge the gap by constructing\na novel training budget-aware optimization framework, which explicitly accounts\nfor the robustness to landscape curvature variations.From this framework, we\nderive the UBA schedule, controlled by a single hyper-parameter varphi that\nprovides a trade-off between flexibility and simplicity, eliminating the need\nfor per-network numerical optimization. Moreover, we establish a theoretical\nconnection between varphi and the condition number, adding interpretation\nand justification to our approach. Besides, we prove the convergence for\ndifferent values of varphi.We offer practical guidelines for its selection\nvia theoretical analysis and empirical results.xtensive experimental results\nshow that UBA consistently surpasses the commonly-used schedules\nacross diverse vision and language tasks, spanning network architectures (e.g.,\nResNet, OLMo) and scales, under different training-iteration budgets.",
+  "hf_url": "https://huggingface.co/papers/2505.24452",
+  "arxiv_url": "https://arxiv.org/abs/2505.24452",
+  "published_at": "2025-05-30T10:38:03.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "budgeted-iteration training",
+    "learning rate schedules",
+    "Unified Budget-Aware (UBA) schedule",
+    "training budget-aware optimization framework",
+    "robustness to landscape curvature variations",
+    "condition number",
+    "convergence",
+    "ResNet",
+    "OLMo"
+  ],
+  "authors": [
+    "Anda Tang",
+    "Yiming Dong",
+    "Yutao Zeng",
+    "zhou Xun",
+    "Zhouchen Lin"
+  ]
+}

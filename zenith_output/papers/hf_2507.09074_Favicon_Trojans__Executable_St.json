@@ -1,0 +1,16 @@
+{
+  "id": "2507.09074",
+  "title": "Favicon Trojans: Executable Steganography Via Ico Alpha Channel\n  Exploitation",
+  "abstract": "This paper presents a novel method of executable steganography using the\nalpha transparency layer of ICO image files to embed and deliver\nself-decompressing JavaScript payloads within web browsers. By targeting the\nleast significant bit (LSB) of non-transparent alpha layer image values, the\nproposed method successfully conceals compressed JavaScript code inside a\nfavicon image without affecting visual fidelity. Global web traffic loads 294\nbillion favicons daily and consume 0.9 petabytes of network bandwidth. A\nproof-of-concept implementation demonstrates that a 64x64 ICO image can embed\nup to 512 bytes uncompressed, or 0.8 kilobyte when using lightweight two-fold\ncompression. On page load, a browser fetches the favicon as part of standard\nbehavior, allowing an embedded loader script to extract and execute the payload\nentirely in memory using native JavaScript APIs and canvas pixel access. This\ncreates a two-stage covert channel requiring no additional network or user\nrequests. Testing across multiple browsers in both desktop and mobile\nenvironments confirms successful and silent execution of the embedded script.\nWe evaluate the threat model, relate it to polymorphic phishing attacks that\nevade favicon-based detection, and analyze evasion of content security policies\nand antivirus scanners. We map nine example MITRE ATT&CK Framework objectives\nto single line JavaScript to execute arbitrarily in ICO files. Existing\nsteganalysis and sanitization defenses are discussed, highlighting limitations\nin detecting or neutralizing alpha-channel exploits. The results demonstrate a\nstealthy and reusable attack surface that blurs traditional boundaries between\nstatic images and executable content. Because modern browsers report silent\nerrors when developers specifically fail to load ICO files, this attack surface\noffers an interesting example of required web behaviors that in turn compromise\nsecurity.",
+  "hf_url": "https://huggingface.co/papers/2507.09074",
+  "arxiv_url": "https://arxiv.org/abs/2507.09074",
+  "published_at": "2025-07-11T23:29:04.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [],
+  "authors": [
+    "David Noever",
+    "Forrest McKee"
+  ]
+}

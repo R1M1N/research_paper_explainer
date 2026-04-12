@@ -1,0 +1,32 @@
+{
+  "id": "2506.09040",
+  "title": "Autoregressive Semantic Visual Reconstruction Helps VLMs Understand\n  Better",
+  "abstract": "Typical large vision-language models (LVLMs) apply autoregressive supervision\nsolely to textual sequences, without fully incorporating the visual modality\ninto the learning process. This results in three key limitations: (1) an\ninability to utilize images without accompanying captions, (2) the risk that\ncaptions omit critical visual details, and (3) the challenge that certain\nvision-centric content cannot be adequately conveyed through text. As a result,\ncurrent LVLMs often prioritize vision-to-language alignment while potentially\noverlooking fine-grained visual information. While some prior works have\nexplored autoregressive image generation, effectively leveraging autoregressive\nvisual supervision to enhance image understanding remains an open challenge. In\nthis paper, we introduce Autoregressive Semantic Visual Reconstruction (ASVR),\nwhich enables joint learning of visual and textual modalities within a unified\nautoregressive framework. We show that autoregressively reconstructing the raw\nvisual appearance of images does not enhance and may even impair multimodal\nunderstanding. In contrast, autoregressively reconstructing the semantic\nrepresentation of images consistently improves comprehension. Notably, we find\nthat even when models are given continuous image features as input, they can\neffectively reconstruct discrete semantic tokens, resulting in stable and\nconsistent improvements across a wide range of multimodal understanding\nbenchmarks. Our approach delivers significant performance gains across varying\ndata scales (556k-2M) and types of LLM bacbones. Specifically, ASVR improves\nLLaVA-1.5 by 5% in average scores across 14 multimodal benchmarks. The code is\navailable at https://github.com/AlenjandroWang/ASVR.",
+  "hf_url": "https://huggingface.co/papers/2506.09040",
+  "arxiv_url": "https://arxiv.org/abs/2506.09040",
+  "published_at": "2025-06-10T17:57:50.000Z",
+  "upvotes": 34,
+  "github_url": "https://github.com/alenjandrowang/asvr",
+  "org": null,
+  "tags": [
+    "autoregressive supervision",
+    "large vision-language models (LVLMs)",
+    "visual modality",
+    "image captions",
+    "autoregressive image generation",
+    "multimodal learning",
+    "semantic representation",
+    "discrete semantic tokens",
+    "multimodal understanding benchmarks",
+    "LLaVA-1.5"
+  ],
+  "authors": [
+    "Dianyi Wang",
+    "Wei Song",
+    "Yikun Wang",
+    "Siyuan Wang",
+    "Kaicheng Yu",
+    "Zhongyu Wei",
+    "Jiaqi Wang"
+  ]
+}

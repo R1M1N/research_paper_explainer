@@ -1,0 +1,40 @@
+{
+  "id": "2510.14438",
+  "title": "Explore to Evolve: Scaling Evolved Aggregation Logic via Proactive\n  Online Exploration for Deep Research Agents",
+  "abstract": "Deep research web agents not only retrieve information from diverse sources\nsuch as web environments, files, and multimodal inputs, but more importantly,\nthey need to rigorously analyze and aggregate knowledge for insightful\nresearch. However, existing open-source deep research agents predominantly\nfocus on enhancing information-seeking capabilities of web agents to locate\nspecific information, while overlooking the essential need for information\naggregation, which would limit their ability to support in-depth research. We\npropose an Explore to Evolve paradigm to scalably construct verifiable training\ndata for web agents. Begins with proactive online exploration, an agent sources\ngrounded information by exploring the real web. Using the collected evidence,\nthe agent then self-evolves an aggregation program by selecting, composing, and\nrefining operations from 12 high-level logical types to synthesize a verifiable\nQA pair. This evolution from high-level guidance to concrete operations allowed\nus to scalably produce WebAggregatorQA, a dataset of 10K samples across 50K\nwebsites and 11 domains. Based on an open-source agent framework, SmolAgents,\nwe collect supervised fine-tuning trajectories to develop a series of\nfoundation models, WebAggregator. WebAggregator-8B matches the performance of\nGPT-4.1, while the 32B variant surpasses GPT-4.1 by more than 10% on GAIA-text\nand closely approaches Claude-3.7-sonnet. Moreover, given the limited\navailability of benchmarks that evaluate web agents' information aggregation\nabilities, we construct a human-annotated evaluation split of WebAggregatorQA\nas a challenging test set. On this benchmark, Claude-3.7-sonnet only achieves\n28%, and GPT-4.1 scores 25.8%. Even when agents manage to retrieve all\nreferences, they still struggle on WebAggregatorQA, highlighting the need to\nstrengthen the information aggregation capabilities of web agent foundations.",
+  "hf_url": "https://huggingface.co/papers/2510.14438",
+  "arxiv_url": "https://arxiv.org/abs/2510.14438",
+  "published_at": "2025-10-16T08:37:42.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/Tencent/WebAggregator",
+  "org": null,
+  "tags": [
+    "Explore to Evolve",
+    "proactive online exploration",
+    "aggregation program",
+    "high-level logical types",
+    "verifiable QA pair",
+    "WebAggregatorQA",
+    "SmolAgents",
+    "WebAggregator",
+    "GPT-4.1",
+    "GAIA-text",
+    "Claude-3.7-sonnet",
+    "human-annotated evaluation split"
+  ],
+  "authors": [
+    "Rui Wang",
+    "Ce Zhang",
+    "Jun-Yu Ma",
+    "Jianshu Zhang",
+    "Hongru Wang",
+    "Yi Chen",
+    "Boyang Xue",
+    "Tianqing Fang",
+    "Zhisong Zhang",
+    "Hongming Zhang",
+    "Haitao Mi",
+    "Dong Yu",
+    "Kam-Fai Wong"
+  ]
+}

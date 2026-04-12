@@ -1,0 +1,28 @@
+{
+  "id": "2504.12563",
+  "title": "MetaSynth: Meta-Prompting-Driven Agentic Scaffolds for Diverse Synthetic\n  Data Generation",
+  "abstract": "Recent smaller language models such Phi-3.5 and Phi-4 rely on synthetic data\ngenerated using larger Language models. Questions remain about leveraging\nsynthetic data for other use cases, such as adapting LLMs to specific domains.\nA key limitation of synthetic data is low diversity, which negatively impacts\nits downstream applicability for improving other models. To address this, we\npropose MetaSynth, a method for generating synthetic data that enhances\ndiversity through meta-prompting, where a language model orchestrates multiple\n\"expert\" LLM agents to collaboratively generate data. Using only 25 million\ntokens of synthetic data generated with MetaSynth, we successfully adapt a\nwell-trained LLM (Mistral-7B-v0.3) to two specialized domains-Finance and\nBiomedicine-without compromising the capabilities of the resulting model in\ngeneral tasks. In addition, we evaluate the diversity of our synthetic data\nusing seven automated metrics, and find that it approaches the diversity of LLM\npre-training corpora.\n  Continually pre-training Mistral-7B-v0.3 with MetaSynth notably outperforms\nthe base LLM, showing improvements of up to 4.08% in Finance and 13.75% in\nBiomedicine. The same model shows degraded performance when trained on data\ngenerated using a template prompt, even when the template includes prior\ngenerations and varying In-Context exemplars of real data. Our findings suggest\nthat a few million tokens of diverse synthetic data without mixing any real\ndata, is sufficient for effective domain adaptation when using MetaSynth.",
+  "hf_url": "https://huggingface.co/papers/2504.12563",
+  "arxiv_url": "https://arxiv.org/abs/2504.12563",
+  "published_at": "2025-04-17T01:25:15.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "meta-prompting",
+    "synthetic data",
+    "domain adaptation",
+    "LLM agents",
+    "Mistral-7B-v0.3",
+    "automated metrics",
+    "template prompt",
+    "in-context exemplars"
+  ],
+  "authors": [
+    "Haris Riaz",
+    "Sourav Bhabesh",
+    "Vinayak Arannil",
+    "Miguel Ballesteros",
+    "Graham Horwood"
+  ]
+}

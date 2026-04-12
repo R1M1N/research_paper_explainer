@@ -1,0 +1,29 @@
+{
+  "id": "2503.04606",
+  "title": "The Best of Both Worlds: Integrating Language Models and Diffusion\n  Models for Video Generation",
+  "abstract": "Recent advancements in text-to-video (T2V) generation have been driven by two\ncompeting paradigms: autoregressive language models and diffusion models.\nHowever, each paradigm has intrinsic limitations: language models struggle with\nvisual quality and error accumulation, while diffusion models lack semantic\nunderstanding and causal modeling. In this work, we propose LanDiff, a hybrid\nframework that synergizes the strengths of both paradigms through\ncoarse-to-fine generation. Our architecture introduces three key innovations:\n(1) a semantic tokenizer that compresses 3D visual features into compact 1D\ndiscrete representations through efficient semantic compression, achieving a\nsim14,000times compression ratio; (2) a language model that generates\nsemantic tokens with high-level semantic relationships; (3) a streaming\ndiffusion model that refines coarse semantics into high-fidelity videos.\nExperiments show that LanDiff, a 5B model, achieves a score of 85.43 on the\nVBench T2V benchmark, surpassing the state-of-the-art open-source models\nHunyuan Video (13B) and other commercial models such as Sora, Keling, and\nHailuo. Furthermore, our model also achieves state-of-the-art performance in\nlong video generation, surpassing other open-source models in this field. Our\ndemo can be viewed at https://landiff.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2503.04606",
+  "arxiv_url": "https://arxiv.org/abs/2503.04606",
+  "published_at": "2025-03-06T16:53:14.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/landiff/landiff",
+  "org": null,
+  "tags": [
+    "autoregressive language models",
+    "diffusion models",
+    "semantic tokenizer",
+    "efficient semantic compression",
+    "high-level semantic relationships",
+    "streaming diffusion model",
+    "VBench T2V benchmark"
+  ],
+  "authors": [
+    "Aoxiong Yin",
+    "Kai Shen",
+    "Yichong Leng",
+    "Xu Tan",
+    "Xinyu Zhou",
+    "Juncheng Li",
+    "Siliang Tang"
+  ]
+}

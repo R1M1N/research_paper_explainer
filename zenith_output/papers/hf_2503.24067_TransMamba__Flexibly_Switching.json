@@ -1,0 +1,37 @@
+{
+  "id": "2503.24067",
+  "title": "TransMamba: Flexibly Switching between Transformer and Mamba",
+  "abstract": "Transformers are the cornerstone of modern large language models, but their\nquadratic computational complexity limits efficiency in long-sequence\nprocessing. Recent advancements in Mamba, a state space model (SSM) with linear\ncomplexity, offer promising efficiency gains but suffer from unstable\ncontextual learning and multitask generalization. This paper proposes\nTransMamba, a novel framework that unifies Transformer and Mamba through shared\nparameter matrices (e.g., QKV and CBx), and thus could dynamically switch\nbetween attention and SSM mechanisms at different token lengths and layers. We\ndesign the Memory converter to bridge Transformer and Mamba by converting\nattention outputs into SSM-compatible states, ensuring seamless information\nflow at TransPoints where the transformation happens. The TransPoint scheduling\nis also thoroughly explored for further improvements. We conducted extensive\nexperiments demonstrating that TransMamba achieves superior training efficiency\nand performance compared to baselines, and validated the deeper consistency\nbetween Transformer and Mamba paradigms, offering a scalable solution for\nnext-generation sequence modeling.",
+  "hf_url": "https://huggingface.co/papers/2503.24067",
+  "arxiv_url": "https://arxiv.org/abs/2503.24067",
+  "published_at": "2025-03-31T13:26:24.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/Yixing-Li/TransMamba",
+  "org": null,
+  "tags": [
+    "Transformers",
+    "Mamba",
+    "state space model",
+    "shared parameter matrices",
+    "QKV",
+    "CBx",
+    "attention mechanisms",
+    "Memory converter",
+    "TransPoints",
+    "TransPoint scheduling",
+    "sequence modeling"
+  ],
+  "authors": [
+    "Yixing Li",
+    "Ruobing Xie",
+    "Zhen Yang",
+    "Xingwu Sun",
+    "Shuaipeng Li",
+    "Weidong Han",
+    "Zhanhui Kang",
+    "Yu Cheng",
+    "Chengzhong Xu",
+    "Di Wang",
+    "Jie Jiang"
+  ]
+}

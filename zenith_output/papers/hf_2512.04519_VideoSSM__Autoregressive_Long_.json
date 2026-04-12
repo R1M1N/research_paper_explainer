@@ -1,0 +1,39 @@
+{
+  "id": "2512.04519",
+  "title": "VideoSSM: Autoregressive Long Video Generation with Hybrid State-Space Memory",
+  "abstract": "Autoregressive (AR) diffusion enables streaming, interactive long-video generation by producing frames causally, yet maintaining coherence over minute-scale horizons remains challenging due to accumulated errors, motion drift, and content repetition. We approach this problem from a memory perspective, treating video synthesis as a recurrent dynamical process that requires coordinated short- and long-term context. We propose VideoSSM, a Long Video Model that unifies AR diffusion with a hybrid state-space memory. The state-space model (SSM) serves as an evolving global memory of scene dynamics across the entire sequence, while a context window provides local memory for motion cues and fine details. This hybrid design preserves global consistency without frozen, repetitive patterns, supports prompt-adaptive interaction, and scales in linear time with sequence length. Experiments on short- and long-range benchmarks demonstrate state-of-the-art temporal consistency and motion stability among autoregressive video generator especially at minute-scale horizons, enabling content diversity and interactive prompt-based control, thereby establishing a scalable, memory-aware framework for long video generation.",
+  "hf_url": "https://huggingface.co/papers/2512.04519",
+  "arxiv_url": "https://arxiv.org/abs/2512.04519",
+  "published_at": "2025-12-04T07:06:02.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "hkuhk",
+  "tags": [
+    "autoregressive diffusion",
+    "VideoSSM",
+    "state-space model",
+    "global memory",
+    "local memory",
+    "scene dynamics",
+    "context window",
+    "motion cues",
+    "fine details",
+    "temporal consistency",
+    "motion stability",
+    "content diversity",
+    "prompt-based control"
+  ],
+  "authors": [
+    "Yifei Yu",
+    "Xiaoshan Wu",
+    "Xinting Hu",
+    "Tao Hu",
+    "Yangtian Sun",
+    "Xiaoyang Lyu",
+    "Bo Wang",
+    "Lin Ma",
+    "Yuewen Ma",
+    "Zhongrui Wang",
+    "Xiaojuan Qi"
+  ]
+}

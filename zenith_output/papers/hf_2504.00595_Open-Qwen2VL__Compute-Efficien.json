@@ -1,0 +1,35 @@
+{
+  "id": "2504.00595",
+  "title": "Open-Qwen2VL: Compute-Efficient Pre-Training of Fully-Open Multimodal\n  LLMs on Academic Resources",
+  "abstract": "The reproduction of state-of-the-art multimodal LLM pre-training faces\nbarriers at every stage of the pipeline, including high-quality data filtering,\nmultimodal data mixture strategies, sequence packing techniques, and training\nframeworks. We introduce Open-Qwen2VL, a fully open-source 2B-parameter\nMultimodal Large Language Model pre-trained efficiently on 29M image-text pairs\nusing only 442 A100-40G GPU hours. Our approach employs low-to-high dynamic\nimage resolution and multimodal sequence packing to significantly enhance\npre-training efficiency. The training dataset was carefully curated using both\nMLLM-based filtering techniques (e.g., MLM-Filter) and conventional CLIP-based\nfiltering methods, substantially improving data quality and training\nefficiency. The Open-Qwen2VL pre-training is conducted on academic level\n8xA100-40G GPUs at UCSB on 5B packed multimodal tokens, which is 0.36\\% of 1.4T\nmultimodal pre-training tokens of Qwen2-VL. The final instruction-tuned\nOpen-Qwen2VL outperforms partially-open state-of-the-art MLLM Qwen2-VL-2B on\nvarious multimodal benchmarks of MMBench, SEEDBench, MMstar, and MathVista,\nindicating the remarkable training efficiency of Open-Qwen2VL. We open-source\nall aspects of our work, including compute-efficient and data-efficient\ntraining details, data filtering methods, sequence packing scripts,\npre-training data in WebDataset format, FSDP-based training codebase, and both\nbase and instruction-tuned model checkpoints. We redefine \"fully open\" for\nmultimodal LLMs as the complete release of: 1) the training codebase, 2)\ndetailed data filtering techniques, and 3) all pre-training and supervised\nfine-tuning data used to develop the model.",
+  "hf_url": "https://huggingface.co/papers/2504.00595",
+  "arxiv_url": "https://arxiv.org/abs/2504.00595",
+  "published_at": "2025-04-01T09:54:00.000Z",
+  "upvotes": 37,
+  "github_url": "https://github.com/Victorwz/Open-Qwen2VL",
+  "org": null,
+  "tags": [
+    "multimodal LLM",
+    "pre-training",
+    "image resolution",
+    "multimodal sequence packing",
+    "MLM-based filtering",
+    "CLIP-based filtering",
+    "academic level 8xA100-40G GPUs",
+    "FSDP-based training",
+    "WebDataset",
+    "MMBench",
+    "SEEDBench",
+    "MMstar",
+    "MathVista",
+    "compute-efficient",
+    "data-efficient"
+  ],
+  "authors": [
+    "Weizhi Wang",
+    "Yu Tian",
+    "Linjie Yang",
+    "Heng Wang",
+    "Xifeng Yan"
+  ]
+}

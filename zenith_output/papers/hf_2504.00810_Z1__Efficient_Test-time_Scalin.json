@@ -1,0 +1,33 @@
+{
+  "id": "2504.00810",
+  "title": "Z1: Efficient Test-time Scaling with Code",
+  "abstract": "Large Language Models (LLMs) can achieve enhanced complex problem-solving\nthrough test-time computing scaling, yet this often entails longer contexts and\nnumerous reasoning token costs. In this paper, we propose an efficient\ntest-time scaling method that trains LLMs on code-related reasoning\ntrajectories, facilitating their reduction of excess thinking tokens while\nmaintaining performance. First, we create Z1-Code-Reasoning-107K, a curated\ndataset of simple and complex coding problems paired with their short and long\nsolution trajectories. Second, we present a novel Shifted Thinking Window to\nmitigate overthinking overhead by removing context-delimiting tags (e.g.,\n<think>. . . </think>) and capping reasoning tokens. Trained with long and\nshort trajectory data and equipped with Shifted Thinking Window, our model,\nZ1-7B, demonstrates the ability to adjust its reasoning level as the complexity\nof problems and exhibits efficient test-time scaling across different reasoning\ntasks that matches R1-Distill-Qwen-7B performance with about 30% of its average\nthinking tokens. Notably, fine-tuned with only code trajectories, Z1-7B\ndemonstrates generalization to broader reasoning tasks (47.5% on GPQA Diamond).\nOur analysis of efficient reasoning elicitation also provides valuable insights\nfor future research.",
+  "hf_url": "https://huggingface.co/papers/2504.00810",
+  "arxiv_url": "https://arxiv.org/abs/2504.00810",
+  "published_at": "2025-04-01T14:01:50.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/efficientscaling/Z1",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "test-time computing scaling",
+    "reasoning trajectories",
+    "Z1-Code-Reasoning-107K",
+    "Shifted Thinking Window",
+    "context-delimiting tags",
+    "reasoning tokens",
+    "Z1-7B",
+    "efficient test-time scaling",
+    "R1-Distill-Qwen-7B",
+    "fine-tuning",
+    "GPQA Diamond",
+    "efficient reasoning elicitation"
+  ],
+  "authors": [
+    "Zhaojian Yu",
+    "Yinghao Wu",
+    "Yilun Zhao",
+    "Arman Cohan",
+    "Xiao-Ping Zhang"
+  ]
+}

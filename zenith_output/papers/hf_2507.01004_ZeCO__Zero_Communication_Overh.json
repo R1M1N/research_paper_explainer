@@ -1,0 +1,33 @@
+{
+  "id": "2507.01004",
+  "title": "ZeCO: Zero Communication Overhead Sequence Parallelism for Linear\n  Attention",
+  "abstract": "Linear attention mechanisms deliver significant advantages for Large Language\nModels (LLMs) by providing linear computational complexity, enabling efficient\nprocessing of ultra-long sequences (e.g., 1M context). However, existing\nSequence Parallelism (SP) methods, essential for distributing these workloads\nacross devices, become the primary bottleneck due to substantial communication\noverhead. In this paper, we introduce ZeCO (Zero Communication Overhead)\nsequence parallelism for linear attention models, a new SP method designed to\novercome these limitations and achieve end-to-end near-linear scalability for\nlong sequence training. For example, training a model with a 1M sequence length\nacross 64 devices using ZeCO takes roughly the same time as training with an\n16k sequence on a single device. At the heart of ZeCO lies All-Scan, a new\ncollective communication primitive. All-Scan provides each SP rank with\nprecisely the initial operator state it requires while maintaining a minimal\ncommunication footprint, effectively eliminating communication overhead.\nTheoretically, we prove the optimaity of ZeCO, showing that it introduces only\nnegligible time and space overhead. Empirically, we compare the communication\ncosts of different sequence parallelism strategies and demonstrate that\nAll-Scan achieves the fastest communication in SP scenarios. Specifically, on\n256 GPUs with an 8M sequence length, ZeCO achieves a 60\\% speedup compared to\nthe current state-of-the-art (SOTA) SP method. We believe ZeCO establishes a\nclear path toward efficiently training next-generation LLMs on previously\nintractable sequence lengths.",
+  "hf_url": "https://huggingface.co/papers/2507.01004",
+  "arxiv_url": "https://arxiv.org/abs/2507.01004",
+  "published_at": "2025-07-01T17:54:53.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "linear attention mechanisms",
+    "Large Language Models (LLMs)",
+    "Sequence Parallelism (SP)",
+    "ZeCO",
+    "All-Scan",
+    "communication overhead",
+    "near-linear scalability",
+    "communication costs",
+    "state-of-the-art (SOTA)"
+  ],
+  "authors": [
+    "Yuhong Chou",
+    "Zehao Liu",
+    "Ruijie Zhu",
+    "Xinyi Wan",
+    "Tianjian Li",
+    "Congying Chu",
+    "Qian Liu",
+    "Jibin Wu",
+    "Zejun Ma"
+  ]
+}

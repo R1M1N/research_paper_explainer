@@ -1,0 +1,38 @@
+{
+  "id": "2505.18087",
+  "title": "CXReasonBench: A Benchmark for Evaluating Structured Diagnostic\n  Reasoning in Chest X-rays",
+  "abstract": "Recent progress in Large Vision-Language Models (LVLMs) has enabled promising\napplications in medical tasks, such as report generation and visual question\nanswering. However, existing benchmarks focus mainly on the final diagnostic\nanswer, offering limited insight into whether models engage in clinically\nmeaningful reasoning. To address this, we present CheXStruct and CXReasonBench,\na structured pipeline and benchmark built on the publicly available\nMIMIC-CXR-JPG dataset. CheXStruct automatically derives a sequence of\nintermediate reasoning steps directly from chest X-rays, such as segmenting\nanatomical regions, deriving anatomical landmarks and diagnostic measurements,\ncomputing diagnostic indices, and applying clinical thresholds. CXReasonBench\nleverages this pipeline to evaluate whether models can perform clinically valid\nreasoning steps and to what extent they can learn from structured guidance,\nenabling fine-grained and transparent assessment of diagnostic reasoning. The\nbenchmark comprises 18,988 QA pairs across 12 diagnostic tasks and 1,200 cases,\neach paired with up to 4 visual inputs, and supports multi-path, multi-stage\nevaluation including visual grounding via anatomical region selection and\ndiagnostic measurements. Even the strongest of 10 evaluated LVLMs struggle with\nstructured reasoning and generalization, often failing to link abstract\nknowledge with anatomically grounded visual interpretation. The code is\navailable at https://github.com/ttumyche/CXReasonBench",
+  "hf_url": "https://huggingface.co/papers/2505.18087",
+  "arxiv_url": "https://arxiv.org/abs/2505.18087",
+  "published_at": "2025-05-23T16:44:21.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/ttumyche/CXReasonBench",
+  "org": null,
+  "tags": [
+    "Large Vision-Language Models",
+    "LVLMs",
+    "CheXStruct",
+    "CXReasonBench",
+    "MIMIC-CXR-JPG",
+    "structured reasoning",
+    "visual question answering",
+    "medical tasks",
+    "report generation",
+    "anatomical regions",
+    "diagnostic measurements",
+    "diagnostic indices",
+    "clinical thresholds",
+    "visual grounding",
+    "diagnostic reasoning",
+    "multi-path",
+    "multi-stage evaluation"
+  ],
+  "authors": [
+    "Hyungyung Lee",
+    "Geon Choi",
+    "Jung-Oh Lee",
+    "Hangyul Yoon",
+    "Hyuk Gi Hong",
+    "Edward Choi"
+  ]
+}

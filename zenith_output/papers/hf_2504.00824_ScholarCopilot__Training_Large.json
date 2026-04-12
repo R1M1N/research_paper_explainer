@@ -1,0 +1,33 @@
+{
+  "id": "2504.00824",
+  "title": "ScholarCopilot: Training Large Language Models for Academic Writing with\n  Accurate Citations",
+  "abstract": "Academic writing requires both coherent text generation and precise citation\nof relevant literature. Although recent Retrieval-Augmented Generation (RAG)\nsystems have significantly improved factual accuracy in general-purpose text\ngeneration, their capacity to adequately support professional academic writing\nremains limited. In this work, we introduce ScholarCopilot, a unified framework\ndesigned to enhance existing large language models for generating professional\nacademic articles with accurate and contextually relevant citations.\nScholarCopilot dynamically determines when to retrieve scholarly references by\ngenerating a retrieval token [RET], and then utilizes its representation to\nlook up relevant citations from a database. The retrieved references are fed\ninto the model to augment the generation process. We jointly optimize both the\ngeneration and citation tasks within a single framework to increase efficiency.\nTrained on 500K papers from arXiv, our model achieves a top-1 retrieval\naccuracy of 40.1% on our evaluation dataset, outperforming baselines such as\nE5-Mistral-7B-Instruct (15.0%) and BM25 (9.8%). On a dataset of 1,000 academic\nwriting samples, ScholarCopilot scores 16.2/25 in generation quality (measured\nacross relevance, coherence, academic rigor, completeness, and innovation),\nsurpassing models with 10x more parameters such as Qwen-2.5-72B-Instruct\n(15.8/25). Human studies also confirm ScholarCopilot's superior performance in\ncitation recall, writing efficiency, and overall user experience, confirming\nthe effectiveness of our approach.",
+  "hf_url": "https://huggingface.co/papers/2504.00824",
+  "arxiv_url": "https://arxiv.org/abs/2504.00824",
+  "published_at": "2025-04-01T14:12:14.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/TIGER-AI-Lab/ScholarCopilot",
+  "org": null,
+  "tags": [
+    "Retrieval-Augmented Generation (RAG)",
+    "ScholarCopilot",
+    "retrieval token",
+    "academic writing",
+    "large language models",
+    "citation recall",
+    "writing efficiency",
+    "user experience"
+  ],
+  "authors": [
+    "Yubo Wang",
+    "Xueguang Ma",
+    "Ping Nie",
+    "Huaye Zeng",
+    "Zhiheng Lyu",
+    "Yuxuan Zhang",
+    "Benjamin Schneider",
+    "Yi Lu",
+    "Xiang Yue",
+    "Wenhu Chen"
+  ]
+}

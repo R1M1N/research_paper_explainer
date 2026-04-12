@@ -1,0 +1,29 @@
+{
+  "id": "2506.18903",
+  "title": "VMem: Consistent Interactive Video Scene Generation with Surfel-Indexed\n  View Memory",
+  "abstract": "We propose a novel memory mechanism to build video generators that can\nexplore environments interactively. Similar results have previously been\nachieved by out-painting 2D views of the scene while incrementally\nreconstructing its 3D geometry, which quickly accumulates errors, or by video\ngenerators with a short context window, which struggle to maintain scene\ncoherence over the long term. To address these limitations, we introduce\nSurfel-Indexed View Memory (VMem), a mechanism that remembers past views by\nindexing them geometrically based on the 3D surface elements (surfels) they\nhave observed. VMem enables the efficient retrieval of the most relevant past\nviews when generating new ones. By focusing only on these relevant views, our\nmethod produces consistent explorations of imagined environments at a fraction\nof the computational cost of using all past views as context. We evaluate our\napproach on challenging long-term scene synthesis benchmarks and demonstrate\nsuperior performance compared to existing methods in maintaining scene\ncoherence and camera control.",
+  "hf_url": "https://huggingface.co/papers/2506.18903",
+  "arxiv_url": "https://arxiv.org/abs/2506.18903",
+  "published_at": "2025-06-23T17:59:56.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/runjiali-rl/vmem",
+  "org": null,
+  "tags": [
+    "memory mechanism",
+    "video generators",
+    "out-painting",
+    "3D geometry",
+    "context window",
+    "Surfel-Indexed View Memory",
+    "surfels",
+    "scene coherence",
+    "camera control",
+    "long-term scene synthesis benchmarks"
+  ],
+  "authors": [
+    "Runjia Li",
+    "Philip Torr",
+    "Andrea Vedaldi",
+    "Tomas Jakab"
+  ]
+}

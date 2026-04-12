@@ -1,0 +1,37 @@
+{
+  "id": "2509.10402",
+  "title": "Developer-LLM Conversations: An Empirical Study of Interactions and\n  Generated Code Quality",
+  "abstract": "Large Language Models (LLMs) are becoming integral to modern software\ndevelopment workflows, assisting developers with code generation, API\nexplanation, and iterative problem-solving through natural language\nconversations. Despite widespread adoption, there is limited understanding of\nhow developers interact with LLMs in practice and how these conversational\ndynamics influence task outcomes, code quality, and software engineering\nworkflows. To address this, we leverage CodeChat, a large dataset comprising\n82,845 real-world developer-LLM conversations, containing 368,506 code snippets\ngenerated across over 20 programming languages, derived from the WildChat\ndataset. We find that LLM responses are substantially longer than developer\nprompts, with a median token-length ratio of 14:1. Multi-turn conversations\naccount for 68% of the dataset and often evolve due to shifting requirements,\nincomplete prompts, or clarification requests. Topic analysis identifies web\ndesign (9.6% of conversations) and neural network training (8.7% of\nconversations) as the most frequent LLM-assisted tasks. Evaluation across five\nlanguages (i.e., Python, JavaScript, C++, Java, and C#) reveals prevalent and\nlanguage-specific issues in LLM-generated code: generated Python and JavaScript\ncode often include undefined variables (83.4% and 75.3% of code snippets,\nrespectively); Java code lacks required comments (75.9%); C++ code frequently\nomits headers (41.1%) and C# code shows unresolved namespaces (49.2%). During a\nconversation, syntax and import errors persist across turns; however,\ndocumentation quality in Java improves by up to 14.7%, and import handling in\nPython improves by 3.7% over 5 turns. Prompts that point out mistakes in code\ngenerated in prior turns and explicitly request a fix are most effective for\nresolving errors.",
+  "hf_url": "https://huggingface.co/papers/2509.10402",
+  "arxiv_url": "https://arxiv.org/abs/2509.10402",
+  "published_at": "2025-09-12T16:52:49.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "CodeChat",
+    "large dataset",
+    "developer-LLM conversations",
+    "code snippets",
+    "WildChat",
+    "token-length ratio",
+    "multi-turn conversations",
+    "topic analysis",
+    "web design",
+    "neural network training",
+    "language-specific issues",
+    "undefined variables",
+    "required comments",
+    "omitted headers",
+    "unresolved namespaces",
+    "syntax errors",
+    "import errors",
+    "documentation quality",
+    "import handling"
+  ],
+  "authors": [
+    "Suzhen Zhong",
+    "Ying Zou",
+    "Bram Adams"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2505.16056",
+  "title": "Not All Models Suit Expert Offloading: On Local Routing Consistency of\n  Mixture-of-Expert Models",
+  "abstract": "Mixture-of-Experts (MoE) enables efficient scaling of large language models\n(LLMs) with sparsely activated experts during inference. To effectively deploy\nlarge MoE models on memory-constrained devices, many systems introduce *expert\noffloading* that caches a subset of experts in fast memory, leaving others on\nslow memory to run on CPU or load on demand. While some research has exploited\nthe locality of expert activations, where consecutive tokens activate similar\nexperts, the degree of this **local routing consistency** varies across models\nand remains understudied. In this paper, we propose two metrics to measure\nlocal routing consistency of MoE models: (1) **Segment Routing Best Performance\n(SRP)**, which evaluates how well a fixed group of experts can cover the needs\nof a segment of tokens, and (2) **Segment Cache Best Hit Rate (SCH)**, which\nmeasures the optimal segment-level cache hit rate under a given cache size\nlimit. We analyzed 20 MoE LLMs with diverse sizes and architectures and found\nthat models that apply MoE on every layer and do not use shared experts exhibit\nthe highest local routing consistency. We further showed that\ndomain-specialized experts contribute more to routing consistency than\nvocabulary-specialized ones, and that most models can balance between cache\neffectiveness and efficiency with cache sizes approximately 2x the active\nexperts. These findings pave the way for memory-efficient MoE design and\ndeployment without compromising inference speed. We publish the code for\nreplicating experiments at https://github.com/ljcleo/moe-lrc .",
+  "hf_url": "https://huggingface.co/papers/2505.16056",
+  "arxiv_url": "https://arxiv.org/abs/2505.16056",
+  "published_at": "2025-05-21T22:13:09.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/ljcleo/moe-lrc",
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts (MoE)",
+    "large language models (LLMs)",
+    "expert offloading",
+    "fast memory",
+    "slow memory",
+    "local routing consistency",
+    "Segment Routing Best Performance (SRP)",
+    "Segment Cache Best Hit Rate (SCH)",
+    "domain-specialized experts",
+    "vocabulary-specialized experts"
+  ],
+  "authors": [
+    "Jingcong Liang",
+    "Siyuan Wang",
+    "Miren Tian",
+    "Yitong Li",
+    "Duyu Tang",
+    "Zhongyu Wei"
+  ]
+}

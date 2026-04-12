@@ -1,0 +1,36 @@
+{
+  "id": "2509.09265",
+  "title": "Harnessing Uncertainty: Entropy-Modulated Policy Gradients for\n  Long-Horizon LLM Agents",
+  "abstract": "In long-horizon tasks, recent agents based on Large Language Models (LLMs)\nface a significant challenge that sparse, outcome-based rewards make it\ndifficult to assign credit to intermediate steps. Previous methods mainly focus\non creating dense reward signals to guide learning, either through traditional\nreinforcement learning techniques like inverse reinforcement learning or by\nusing Process Reward Models for step-by-step feedback. In this paper, we\nidentify a fundamental problem in the learning dynamics of LLMs: the magnitude\nof policy gradients is inherently coupled with the entropy, which leads to\ninefficient small updates for confident correct actions and potentially\ndestabilizes large updates for uncertain ones. To resolve this, we propose\nEntropy-Modulated Policy Gradients (EMPG), a framework that re-calibrates the\nlearning signal based on step-wise uncertainty and the final task outcome. EMPG\namplifies updates for confident correct actions, penalizes confident errors,\nand attenuates updates from uncertain steps to stabilize exploration. We\nfurther introduce a bonus term for future clarity that encourages agents to\nfind more predictable solution paths. Through comprehensive experiments on\nthree challenging agent tasks, WebShop, ALFWorld, and Deep Search, we\ndemonstrate that EMPG achieves substantial performance gains and significantly\noutperforms strong policy gradient baselines. Project page is at\nhttps://empgseed-seed.github.io/",
+  "hf_url": "https://huggingface.co/papers/2509.09265",
+  "arxiv_url": "https://arxiv.org/abs/2509.09265",
+  "published_at": "2025-09-11T08:50:01.000Z",
+  "upvotes": 47,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Models (LLMs)",
+    "sparse rewards",
+    "dense reward signals",
+    "inverse reinforcement learning",
+    "Process Reward Models",
+    "policy gradients",
+    "entropy",
+    "Entropy-Modulated Policy Gradients (EMPG)",
+    "WebShop",
+    "ALFWorld",
+    "Deep Search"
+  ],
+  "authors": [
+    "Jiawei Wang",
+    "Jiacai Liu",
+    "Yuqian Fu",
+    "Yingru Li",
+    "Xintao Wang",
+    "Yuan Lin",
+    "Yu Yue",
+    "Lin Zhang",
+    "Yang Wang",
+    "Ke Wang"
+  ]
+}

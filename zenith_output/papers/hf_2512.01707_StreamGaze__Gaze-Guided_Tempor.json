@@ -1,0 +1,39 @@
+{
+  "id": "2512.01707",
+  "title": "StreamGaze: Gaze-Guided Temporal Reasoning and Proactive Understanding in Streaming Videos",
+  "abstract": "Streaming video understanding requires models not only to process temporally incoming frames, but also to anticipate user intention for realistic applications like AR glasses. While prior streaming benchmarks evaluate temporal reasoning, none measure whether MLLMs can interpret or leverage human gaze signals within a streaming setting. To fill this gap, we introduce StreamGaze, the first benchmark designed to evaluate how effectively MLLMs use gaze for temporal and proactive reasoning in streaming videos. StreamGaze introduces gaze-guided past, present, and proactive tasks that comprehensively evaluate streaming video understanding. These tasks assess whether models can use real-time gaze to follow shifting attention and infer user intentions from only past and currently observed frames. To build StreamGaze, we develop a gaze-video QA generation pipeline that aligns egocentric videos with raw gaze trajectories via fixation extraction, region-specific visual prompting, and scanpath construction. This pipeline produces spatio-temporally grounded QA pairs that closely reflect human perceptual dynamics. Across all StreamGaze tasks, we observe substantial performance gaps between state-of-the-art MLLMs and human performance, revealing fundamental limitations in gaze-based temporal reasoning, intention modeling, and proactive prediction. We further provide detailed analyses of gaze-prompting strategies, reasoning behaviors, and task-specific failure modes, offering deeper insight into why current MLLMs struggle and what capabilities future models must develop. All data and code will be publicly released to support continued research in gaze-guided streaming video understanding.",
+  "hf_url": "https://huggingface.co/papers/2512.01707",
+  "arxiv_url": "https://arxiv.org/abs/2512.01707",
+  "published_at": "2025-12-01T14:15:44.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/daeunni/StreamGaze",
+  "org": "adobe-research",
+  "tags": [
+    "MLLMs",
+    "temporal reasoning",
+    "gaze signals",
+    "gaze-guided tasks",
+    "past",
+    "present",
+    "proactive",
+    "fixation extraction",
+    "region-specific visual prompting",
+    "scanpath construction",
+    "spatio-temporally grounded QA",
+    "human perceptual dynamics",
+    "gaze-prompting strategies",
+    "reasoning behaviors",
+    "failure modes"
+  ],
+  "authors": [
+    "Daeun Lee",
+    "Subhojyoti Mukherjee",
+    "Branislav Kveton",
+    "Ryan A. Rossi",
+    "Viet Dac Lai",
+    "Seunghyun Yoon",
+    "Trung Bui",
+    "Franck Dernoncourt",
+    "Mohit Bansal"
+  ]
+}

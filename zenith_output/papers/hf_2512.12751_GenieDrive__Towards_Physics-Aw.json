@@ -1,0 +1,34 @@
+{
+  "id": "2512.12751",
+  "title": "GenieDrive: Towards Physics-Aware Driving World Model with 4D Occupancy Guided Video Generation",
+  "abstract": "Physics-aware driving world model is essential for drive planning, out-of-distribution data synthesis, and closed-loop evaluation. However, existing methods often rely on a single diffusion model to directly map driving actions to videos, which makes learning difficult and leads to physically inconsistent outputs. To overcome these challenges, we propose GenieDrive, a novel framework designed for physics-aware driving video generation. Our approach starts by generating 4D occupancy, which serves as a physics-informed foundation for subsequent video generation. 4D occupancy contains rich physical information, including high-resolution 3D structures and dynamics. To facilitate effective compression of such high-resolution occupancy, we propose a VAE that encodes occupancy into a latent tri-plane representation, reducing the latent size to only 58% of that used in previous methods. We further introduce Mutual Control Attention (MCA) to accurately model the influence of control on occupancy evolution, and we jointly train the VAE and the subsequent prediction module in an end-to-end manner to maximize forecasting accuracy. Together, these designs yield a 7.2% improvement in forecasting mIoU at an inference speed of 41 FPS, while using only 3.47 M parameters. Additionally, a Normalized Multi-View Attention is introduced in the video generation model to generate multi-view driving videos with guidance from our 4D occupancy, significantly improving video quality with a 20.7% reduction in FVD. Experiments demonstrate that GenieDrive enables highly controllable, multi-view consistent, and physics-aware driving video generation.",
+  "hf_url": "https://huggingface.co/papers/2512.12751",
+  "arxiv_url": "https://arxiv.org/abs/2512.12751",
+  "published_at": "2025-12-14T16:23:51.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion model",
+    "4D occupancy",
+    "VAE",
+    "latent tri-plane representation",
+    "Mutual Control Attention",
+    "forecasting mIoU",
+    "inference speed",
+    "Normalized Multi-View Attention",
+    "FVD",
+    "physics-aware driving video generation"
+  ],
+  "authors": [
+    "Zhenya Yang",
+    "Zhe Liu",
+    "Yuxiang Lu",
+    "Liping Hou",
+    "Chenxuan Miao",
+    "Siyi Peng",
+    "Bailan Feng",
+    "Xiang Bai",
+    "Hengshuang Zhao"
+  ]
+}

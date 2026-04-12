@@ -1,0 +1,33 @@
+{
+  "id": "2602.03048",
+  "title": "CoBA-RL: Capability-Oriented Budget Allocation for Reinforcement Learning in LLMs",
+  "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as a key approach for enhancing LLM reasoning.However, standard frameworks like Group Relative Policy Optimization (GRPO) typically employ a uniform rollout budget, leading to resource inefficiency. Moreover, existing adaptive methods often rely on instance-level metrics, such as task pass rates, failing to capture the model's dynamic learning state. To address these limitations, we propose CoBA-RL, a reinforcement learning algorithm designed to adaptively allocate rollout budgets based on the model's evolving capability. Specifically, CoBA-RL utilizes a Capability-Oriented Value function to map tasks to their potential training gains and employs a heap-based greedy strategy to efficiently self-calibrate the distribution of computational resources to samples with high training value. Extensive experiments demonstrate that our approach effectively orchestrates the trade-off between exploration and exploitation, delivering consistent generalization improvements across multiple challenging benchmarks. These findings underscore that quantifying sample training value and optimizing budget allocation are pivotal for advancing LLM post-training efficiency.",
+  "hf_url": "https://huggingface.co/papers/2602.03048",
+  "arxiv_url": "https://arxiv.org/abs/2602.03048",
+  "published_at": "2026-02-03T03:14:36.000Z",
+  "upvotes": 33,
+  "github_url": "https://github.com/Within-yao/CoBA-RL",
+  "org": "meituan-longcat",
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "GRPO",
+    "rollout budget",
+    "adaptive methods",
+    "Capability-Oriented Value function",
+    "heap-based greedy strategy",
+    "exploration and exploitation",
+    "LLM post-training efficiency"
+  ],
+  "authors": [
+    "Zhiyuan Yao",
+    "Yi-Kai Zhang",
+    "Yuxin Chen",
+    "Yueqing Sun",
+    "Zishan Xu",
+    "Yu Yang",
+    "Tianhao Hu",
+    "Qi Gu",
+    "Hui Su",
+    "Xunliang Cai"
+  ]
+}

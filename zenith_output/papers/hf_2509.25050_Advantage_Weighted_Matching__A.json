@@ -1,0 +1,34 @@
+{
+  "id": "2509.25050",
+  "title": "Advantage Weighted Matching: Aligning RL with Pretraining in Diffusion\n  Models",
+  "abstract": "Reinforcement Learning (RL) has emerged as a central paradigm for advancing\nLarge Language Models (LLMs), where pre-training and RL post-training share the\nsame log-likelihood formulation. In contrast, recent RL approaches for\ndiffusion models, most notably Denoising Diffusion Policy Optimization (DDPO),\noptimize an objective different from the pretraining objectives--score/flow\nmatching loss. In this work, we establish a novel theoretical analysis: DDPO is\nan implicit form of score/flow matching with noisy targets, which increases\nvariance and slows convergence. Building on this analysis, we introduce\nAdvantage Weighted Matching (AWM), a policy-gradient method for\ndiffusion. It uses the same score/flow-matching loss as pretraining to obtain a\nlower-variance objective and reweights each sample by its advantage. In effect,\nAWM raises the influence of high-reward samples and suppresses low-reward ones\nwhile keeping the modeling objective identical to pretraining. This unifies\npretraining and RL conceptually and practically, is consistent with\npolicy-gradient theory, reduces variance, and yields faster convergence. This\nsimple yet effective design yields substantial benefits: on GenEval, OCR, and\nPickScore benchmarks, AWM delivers up to a 24times speedup over Flow-GRPO\n(which builds on DDPO), when applied to Stable Diffusion 3.5 Medium and FLUX,\nwithout compromising generation quality. Code is available at\nhttps://github.com/scxue/advantage_weighted_matching.",
+  "hf_url": "https://huggingface.co/papers/2509.25050",
+  "arxiv_url": "https://arxiv.org/abs/2509.25050",
+  "published_at": "2025-09-29T17:02:20.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/scxue/advantage_weighted_matching",
+  "org": "adobe",
+  "tags": [
+    "Reinforcement Learning",
+    "Large Language Models",
+    "Denoising Diffusion Policy Optimization",
+    "DDPO",
+    "score/flow matching",
+    "noisy targets",
+    "policy-gradient method",
+    "Advantage Weighted Matching",
+    "AWM",
+    "GenEval",
+    "OCR",
+    "PickScore",
+    "Stable Diffusion",
+    "FLUX"
+  ],
+  "authors": [
+    "Shuchen Xue",
+    "Chongjian Ge",
+    "Shilong Zhang",
+    "Yichen Li",
+    "Zhi-Ming Ma"
+  ]
+}

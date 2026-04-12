@@ -1,0 +1,38 @@
+{
+  "id": "2506.10128",
+  "title": "ViCrit: A Verifiable Reinforcement Learning Proxy Task for Visual\n  Perception in VLMs",
+  "abstract": "Reinforcement learning (RL) has shown great effectiveness for fine-tuning\nlarge language models (LLMs) using tasks that are challenging yet easily\nverifiable, such as math reasoning or code generation. However, extending this\nsuccess to visual perception in vision-language models (VLMs) has been impeded\nby the scarcity of vision-centric tasks that are simultaneously challenging and\nunambiguously verifiable. To this end, we introduce ViCrit (Visual Caption\nHallucination Critic), an RL proxy task that trains VLMs to localize a subtle,\nsynthetic visual hallucination injected into paragraphs of human-written image\ncaptions. Starting from a 200-word captions, we inject a single, subtle visual\ndescription error-altering a few words on objects, attributes, counts, or\nspatial relations-and task the model to pinpoint the corrupted span given the\nimage and the modified caption. This formulation preserves the full perceptual\ndifficulty while providing a binary, exact-match reward that is easy to compute\nand unambiguous. Models trained with the ViCrit Task exhibit substantial gains\nacross a variety of VL benchmarks. Crucially, the improvements transfer beyond\nnatural-image training data to abstract image reasoning and visual math,\nshowing promises of learning to perceive rather than barely memorizing seen\nobjects. To facilitate evaluation, we further introduce ViCrit-Bench, a\ncategory-balanced diagnostic benchmark that systematically probes perception\nerrors across diverse image domains and error types. Together, our results\ndemonstrate that fine-grained hallucination criticism is an effective and\ngeneralizable objective for enhancing visual perception in VLMs.",
+  "hf_url": "https://huggingface.co/papers/2506.10128",
+  "arxiv_url": "https://arxiv.org/abs/2506.10128",
+  "published_at": "2025-06-11T19:16:54.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/si0wang/ViCrit",
+  "org": null,
+  "tags": [
+    "reinforcement learning (RL)",
+    "large language models (LLMs)",
+    "vision-language models (VLMs)",
+    "visual caption hallucination critic",
+    "perceptual difficulty",
+    "binary reward",
+    "exact-match reward",
+    "ViCrit-Bench",
+    "abstract image reasoning",
+    "visual math"
+  ],
+  "authors": [
+    "Xiyao Wang",
+    "Zhengyuan Yang",
+    "Chao Feng",
+    "Yongyuan Liang",
+    "Yuhang Zhou",
+    "Xiaoyu Liu",
+    "Ziyi Zang",
+    "Ming Li",
+    "Chung-Ching Lin",
+    "Kevin Lin",
+    "Linjie Li",
+    "Furong Huang",
+    "Lijuan Wang"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2506.18887",
+  "title": "Steering Conceptual Bias via Transformer Latent-Subspace Activation",
+  "abstract": "This work examines whether activating latent subspaces in language models\n(LLMs) can steer scientific code generation toward a specific programming\nlanguage. Five causal LLMs were first evaluated on scientific coding prompts to\nquantify their baseline bias among four programming languages. A static\nneuron-attribution method, perturbing the highest activated MLP weight for a\nC++ or CPP token, proved brittle and exhibited limited generalization across\nprompt styles and model scales. To address these limitations, a\ngradient-refined adaptive activation steering framework (G-ACT) was developed:\nper-prompt activation differences are clustered into a small set of steering\ndirections, and lightweight per-layer probes are trained and refined online to\nselect the appropriate steering vector. In LLaMA-3.2 3B, this approach reliably\nbiases generation towards the CPP language by increasing the average probe\nclassification accuracy by 15% and the early layers (0-6) improving the probe\nclassification accuracy by 61.5% compared to the standard ACT framework. For\nLLaMA-3.3 70B, where attention-head signals become more diffuse, targeted\ninjections at key layers still improve language selection. Although per-layer\nprobing introduces a modest inference overhead, it remains practical by\nsteering only a subset of layers and enables reproducible model behavior. These\nresults demonstrate a scalable, interpretable and efficient mechanism for\nconcept-level control for practical agentic systems.",
+  "hf_url": "https://huggingface.co/papers/2506.18887",
+  "arxiv_url": "https://arxiv.org/abs/2506.18887",
+  "published_at": "2025-06-23T17:56:34.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "latent subspaces",
+    "language models (LLMs)",
+    "causal LLMs",
+    "scientific coding prompts",
+    "neuron-attribution method",
+    "MLP weight",
+    "gradient-refined adaptive activation steering framework (G-ACT)",
+    "steering directions",
+    "per-layer probes",
+    "probe classification accuracy",
+    "attention-head signals",
+    "concept-level control"
+  ],
+  "authors": [
+    "Vansh Sharma",
+    "Venkat Raman"
+  ]
+}

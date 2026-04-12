@@ -1,0 +1,29 @@
+{
+  "id": "2502.12130",
+  "title": "Scaling Autonomous Agents via Automatic Reward Modeling And Planning",
+  "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities across\na range of text-generation tasks. However, LLMs still struggle with problems\nrequiring multi-step decision-making and environmental feedback, such as online\nshopping, scientific reasoning, and mathematical problem-solving. Unlike pure\ntext data, collecting large-scale decision-making data is challenging.\nMoreover, many powerful LLMs are only accessible through APIs, which hinders\ntheir fine-tuning for agent tasks due to cost and complexity. To address LLM\nagents' limitations, we propose a framework that can automatically learn a\nreward model from the environment without human annotations. This model can be\nused to evaluate the action trajectories of LLM agents and provide heuristics\nfor task planning. Specifically, our approach involves employing one LLM-based\nagent to navigate an environment randomly, generating diverse action\ntrajectories. Subsequently, a separate LLM is leveraged to assign a task intent\nand synthesize a negative response alongside the correct response for each\ntrajectory. These triplets (task intent, positive response, and negative\nresponse) are then utilized as training data to optimize a reward model capable\nof scoring action trajectories. The effectiveness and generalizability of our\nframework are demonstrated through evaluations conducted on different agent\nbenchmarks. In conclusion, our proposed framework represents a significant\nadvancement in enhancing LLM agents' decision-making capabilities. By\nautomating the learning of reward models, we overcome the challenges of data\nscarcity and API limitations, potentially revolutionizing the application of\nLLMs in complex and interactive environments. This research paves the way for\nmore sophisticated AI agents capable of tackling a wide range of real-world\nproblems requiring multi-step decision-making.",
+  "hf_url": "https://huggingface.co/papers/2502.12130",
+  "arxiv_url": "https://arxiv.org/abs/2502.12130",
+  "published_at": "2025-02-17T18:49:25.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/heaplax/ARMAP",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "large language models",
+    "multi-step decision-making",
+    "environmental feedback",
+    "task intent",
+    "action trajectories",
+    "reward model",
+    "synthetic data",
+    "agent benchmarks"
+  ],
+  "authors": [
+    "Zhenfang Chen",
+    "Delin Chen",
+    "Rui Sun",
+    "Wenjun Liu",
+    "Chuang Gan"
+  ]
+}

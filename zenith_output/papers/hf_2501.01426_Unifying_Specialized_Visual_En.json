@@ -1,0 +1,34 @@
+{
+  "id": "2501.01426",
+  "title": "Unifying Specialized Visual Encoders for Video Language Models",
+  "abstract": "The recent advent of Large Language Models (LLMs) has ushered sophisticated\nreasoning capabilities into the realm of video through Video Large Language\nModels (VideoLLMs). However, VideoLLMs currently rely on a single vision\nencoder for all of their visual processing, which limits the amount and type of\nvisual information that can be conveyed to the LLM. Our method, MERV,\nMulti-Encoder Representation of Videos, instead leverages multiple frozen\nvisual encoders to create a unified representation of a video, providing the\nVideoLLM with a comprehensive set of specialized visual knowledge.\nSpatio-temporally aligning the features from each encoder allows us to tackle a\nwider range of open-ended and multiple-choice video understanding questions and\noutperform prior state-of-the-art works. MERV is up to 3.7% better in accuracy\nthan Video-LLaVA across the standard suite video understanding benchmarks,\nwhile also having a better Video-ChatGPT score. We also improve upon SeViLA,\nthe previous best on zero-shot Perception Test accuracy, by 2.2%. MERV\nintroduces minimal extra parameters and trains faster than equivalent\nsingle-encoder methods while parallelizing the visual processing. Finally, we\nprovide qualitative evidence that MERV successfully captures domain knowledge\nfrom each of its encoders. Our results offer promising directions in utilizing\nmultiple vision encoders for comprehensive video understanding.",
+  "hf_url": "https://huggingface.co/papers/2501.01426",
+  "arxiv_url": "https://arxiv.org/abs/2501.01426",
+  "published_at": "2025-01-02T18:59:45.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/princetonvisualai/merv",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "Video Large Language Models",
+    "multi-encoder",
+    "visual encoders",
+    "unified representation",
+    "spatio-temporally aligning",
+    "video understanding",
+    "accuracy",
+    "Video-LLaVA",
+    "Video-ChatGPT",
+    "SeViLA",
+    "zero-shot Perception Test",
+    "domain knowledge"
+  ],
+  "authors": [
+    "Jihoon Chung",
+    "Tyler Zhu",
+    "Max Gonzalez Saez-Diez",
+    "Juan Carlos Niebles",
+    "Honglu Zhou",
+    "Olga Russakovsky"
+  ]
+}

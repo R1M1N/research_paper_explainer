@@ -1,0 +1,27 @@
+{
+  "id": "2509.17396",
+  "title": "EpiCache: Episodic KV Cache Management for Long Conversational Question\n  Answering",
+  "abstract": "Recent advances in large language models (LLMs) have extended context\nlengths, enabling assistants to sustain long histories for coherent,\npersonalized responses. This ability, however, hinges on Key-Value (KV)\ncaching, whose memory grows linearly with dialogue length and quickly dominates\nunder strict resource constraints. An active line of research for reducing this\noverhead is KV cache compression, which seeks to limit cache size while\npreserving accuracy. Yet existing methods face two major limitations: (i)\nevicting entries after full-context prefill causes unbounded peak memory, and\n(ii) query-dependent eviction narrows the cache to a single query, leading to\ndegraded accuracy in multi-turn conversations. We introduce EpiCache, a\ntraining-free KV cache management framework for long conversational question\nanswering (LongConvQA) under fixed memory budgets. EpiCache bounds cache growth\nthrough block-wise prefill and preserves topic-relevant context via episodic KV\ncompression, which clusters conversation history into coherent episodes and\napplies episode-specific KV cache eviction. We further design an adaptive\nlayer-wise budget allocation strategy that measures each layer's sensitivity to\neviction and distributes the memory budget across layers accordingly. Across\nthree LongConvQA benchmarks, EpiCache improves accuracy by up to 40% over\nrecent baselines, sustains near-full KV accuracy under 4-6x compression, and\nreduces latency and memory by up to 2.4x and 3.5x, thereby enabling efficient\nmulti-turn interaction under strict resource constraints.",
+  "hf_url": "https://huggingface.co/papers/2509.17396",
+  "arxiv_url": "https://arxiv.org/abs/2509.17396",
+  "published_at": "2025-09-22T06:56:35.000Z",
+  "upvotes": 19,
+  "github_url": "https://github.com/apple/ml-epicache",
+  "org": null,
+  "tags": [
+    "Key-Value (KV) caching",
+    "KV cache compression",
+    "block-wise prefill",
+    "episodic KV compression",
+    "adaptive layer-wise budget allocation",
+    "LongConvQA",
+    "multi-turn conversations"
+  ],
+  "authors": [
+    "Minsoo Kim",
+    "Arnav Kundu",
+    "Han-Byul Kim",
+    "Richa Dixit",
+    "Minsik Cho"
+  ]
+}

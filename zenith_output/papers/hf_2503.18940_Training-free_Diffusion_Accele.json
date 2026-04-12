@@ -1,0 +1,34 @@
+{
+  "id": "2503.18940",
+  "title": "Training-free Diffusion Acceleration with Bottleneck Sampling",
+  "abstract": "Diffusion models have demonstrated remarkable capabilities in visual content\ngeneration but remain challenging to deploy due to their high computational\ncost during inference. This computational burden primarily arises from the\nquadratic complexity of self-attention with respect to image or video\nresolution. While existing acceleration methods often compromise output quality\nor necessitate costly retraining, we observe that most diffusion models are\npre-trained at lower resolutions, presenting an opportunity to exploit these\nlow-resolution priors for more efficient inference without degrading\nperformance. In this work, we introduce Bottleneck Sampling, a training-free\nframework that leverages low-resolution priors to reduce computational overhead\nwhile preserving output fidelity. Bottleneck Sampling follows a high-low-high\ndenoising workflow: it performs high-resolution denoising in the initial and\nfinal stages while operating at lower resolutions in intermediate steps. To\nmitigate aliasing and blurring artifacts, we further refine the resolution\ntransition points and adaptively shift the denoising timesteps at each stage.\nWe evaluate Bottleneck Sampling on both image and video generation tasks, where\nextensive experiments demonstrate that it accelerates inference by up to\n3times for image generation and 2.5times for video generation, all while\nmaintaining output quality comparable to the standard full-resolution sampling\nprocess across multiple evaluation metrics. Code is available at:\nhttps://github.com/tyfeld/Bottleneck-Sampling",
+  "hf_url": "https://huggingface.co/papers/2503.18940",
+  "arxiv_url": "https://arxiv.org/abs/2503.18940",
+  "published_at": "2025-03-24T17:59:02.000Z",
+  "upvotes": 12,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "computational cost",
+    "inference",
+    "quadratic complexity",
+    "self-attention",
+    "low-resolution priors",
+    "Bottleneck Sampling",
+    "high-low-high denoising workflow",
+    "resolution transition points",
+    "adaptive shifting"
+  ],
+  "authors": [
+    "Ye Tian",
+    "Xin Xia",
+    "Yuxi Ren",
+    "Shanchuan Lin",
+    "Xing Wang",
+    "Xuefeng Xiao",
+    "Yunhai Tong",
+    "Ling Yang",
+    "Bin Cui"
+  ]
+}

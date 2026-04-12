@@ -1,0 +1,29 @@
+{
+  "id": "2505.22203",
+  "title": "Pitfalls of Rule- and Model-based Verifiers -- A Case Study on\n  Mathematical Reasoning",
+  "abstract": "Trustworthy verifiers are essential for the success of reinforcement learning\nwith verifiable reward (RLVR), which is the core methodology behind various\nlarge reasoning models such as DeepSeek-R1. In complex domains like\nmathematical reasoning, rule-based verifiers have been widely adopted in\nprevious works to train strong reasoning models. However, the reliability of\nthese verifiers and their impact on the RL training process remain poorly\nunderstood. In this work, we take mathematical reasoning as a case study and\nconduct a comprehensive analysis of various verifiers in both static evaluation\nand RL training scenarios. First, we find that current open-source rule-based\nverifiers often fail to recognize equivalent answers presented in different\nformats across multiple commonly used mathematical datasets, resulting in\nnon-negligible false negative rates. This limitation adversely affects RL\ntraining performance and becomes more pronounced as the policy model gets\nstronger. Subsequently, we investigate model-based verifiers as a potential\nsolution to address these limitations. While the static evaluation shows that\nmodel-based verifiers achieve significantly higher verification accuracy,\nfurther analysis and RL training results imply that they are highly susceptible\nto hacking, where they misclassify certain patterns in responses as correct\n(i.e., false positives). This vulnerability is exploited during policy model\noptimization, leading to artificially inflated rewards. Our findings underscore\nthe unique risks inherent to both rule-based and model-based verifiers, aiming\nto offer valuable insights to develop more robust reward systems in\nreinforcement learning.",
+  "hf_url": "https://huggingface.co/papers/2505.22203",
+  "arxiv_url": "https://arxiv.org/abs/2505.22203",
+  "published_at": "2025-05-28T10:28:41.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/hkust-nlp/RL-Verifier-Pitfalls",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "verifiable reward",
+    "DeepSeek-R1",
+    "mathematical reasoning",
+    "rule-based verifiers",
+    "reward systems",
+    "model-based verifiers",
+    "false negatives",
+    "false positives"
+  ],
+  "authors": [
+    "Yuzhen Huang",
+    "Weihao Zeng",
+    "Xingshan Zeng",
+    "Qi Zhu",
+    "Junxian He"
+  ]
+}

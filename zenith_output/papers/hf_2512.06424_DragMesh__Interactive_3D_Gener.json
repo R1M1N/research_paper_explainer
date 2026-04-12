@@ -1,0 +1,29 @@
+{
+  "id": "2512.06424",
+  "title": "DragMesh: Interactive 3D Generation Made Easy",
+  "abstract": "While generative models have excelled at creating static 3D content, the pursuit of systems that understand how objects move and respond to interactions remains a fundamental challenge. Current methods for articulated motion lie at a crossroads: they are either physically consistent but too slow for real-time use, or generative but violate basic kinematic constraints. We present DragMesh, a robust framework for real-time interactive 3D articulation built around a lightweight motion generation core. Our core contribution is a novel decoupled kinematic reasoning and motion generation framework. First, we infer the latent joint parameters by decoupling semantic intent reasoning (which determines the joint type) from geometric regression (which determines the axis and origin using our Kinematics Prediction Network (KPP-Net)). Second, to leverage the compact, continuous, and singularity-free properties of dual quaternions for representing rigid body motion, we develop a novel Dual Quaternion VAE (DQ-VAE). This DQ-VAE receives these predicted priors, along with the original user drag, to generate a complete, plausible motion trajectory. To ensure strict adherence to kinematics, we inject the joint priors at every layer of the DQ-VAE's non-autoregressive Transformer decoder using FiLM (Feature-wise Linear Modulation) conditioning. This persistent, multi-scale guidance is complemented by a numerically-stable cross-product loss to guarantee axis alignment. This decoupled design allows DragMesh to achieve real-time performance and enables plausible, generative articulation on novel objects without retraining, offering a practical step toward generative 3D intelligence. Code: https://github.com/AIGeeksGroup/DragMesh. Website: https://aigeeksgroup.github.io/DragMesh.",
+  "hf_url": "https://huggingface.co/papers/2512.06424",
+  "arxiv_url": "https://arxiv.org/abs/2512.06424",
+  "published_at": "2025-12-06T13:10:44.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/AIGeeksGroup/DragMesh",
+  "org": "PekingUniversity",
+  "tags": [
+    "DragMesh",
+    "decoupled kinematic reasoning",
+    "motion generation",
+    "latent joint parameters",
+    "semantic intent reasoning",
+    "geometric regression",
+    "Kinematics Prediction Network (KPP-Net)",
+    "Dual Quaternion VAE (DQ-VAE)",
+    "Transformer decoder",
+    "FiLM (Feature-wise Linear Modulation) conditioning",
+    "numerically-stable cross-product loss"
+  ],
+  "authors": [
+    "Tianshan Zhang",
+    "Zeyu Zhang",
+    "Hao Tang"
+  ]
+}

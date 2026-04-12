@@ -1,0 +1,31 @@
+{
+  "id": "2602.22479",
+  "title": "Efficient Continual Learning in Language Models via Thalamically Routed Cortical Columns",
+  "abstract": "Continual learning is a core requirement for deployed language models, yet standard training and fine-tuning pipelines remain brittle under non-stationary data. Online updates often induce catastrophic forgetting, while methods that improve stability frequently increase latency, memory footprint, or dense computation in ways that do not scale well to long contexts. We introduce TRC^{2} (Thalamically Routed Cortical Columns), a decoder-only backbone that addresses continual learning at the architectural level. TRC^{2} combines sparse thalamic routing over cortical columns with mechanisms for modulation, prediction, memory, and feedback, together with a fast corrective pathway that supports rapid adaptation without destabilizing slower parameters. The resulting block is sparse and chunk-parallel, enabling efficient training and inference while preserving clean ablations of each subsystem. We instantiate a reproducible training and evaluation stack and a continual-learning harness that measures proxy forgetting under streaming domain shifts. Across language modeling and continual learning benchmarks, TRC^{2} improves the stability-plasticity tradeoff at comparable compute, enabling rapid on-stream adaptation while preserving previously acquired behavior.",
+  "hf_url": "https://huggingface.co/papers/2602.22479",
+  "arxiv_url": "https://arxiv.org/abs/2602.22479",
+  "published_at": "2026-02-25T23:38:16.000Z",
+  "upvotes": 0,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "continual learning",
+    "catastrophic forgetting",
+    "online updates",
+    "stability-plasticity tradeoff",
+    "decoder-only backbone",
+    "sparse thalamic routing",
+    "cortical columns",
+    "modulation",
+    "prediction",
+    "memory",
+    "feedback",
+    "corrective pathway",
+    "chunk-parallel",
+    "language modeling",
+    "continual learning benchmarks"
+  ],
+  "authors": [
+    "Afshin Khadangi"
+  ]
+}

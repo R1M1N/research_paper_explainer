@@ -1,0 +1,27 @@
+{
+  "id": "2512.19678",
+  "title": "WorldWarp: Propagating 3D Geometry with Asynchronous Video Diffusion",
+  "abstract": "Generating long-range, geometrically consistent video presents a fundamental dilemma: while consistency demands strict adherence to 3D geometry in pixel space, state-of-the-art generative models operate most effectively in a camera-conditioned latent space. This disconnect causes current methods to struggle with occluded areas and complex camera trajectories. To bridge this gap, we propose WorldWarp, a framework that couples a 3D structural anchor with a 2D generative refiner. To establish geometric grounding, WorldWarp maintains an online 3D geometric cache built via Gaussian Splatting (3DGS). By explicitly warping historical content into novel views, this cache acts as a structural scaffold, ensuring each new frame respects prior geometry. However, static warping inevitably leaves holes and artifacts due to occlusions. We address this using a Spatio-Temporal Diffusion (ST-Diff) model designed for a \"fill-and-revise\" objective. Our key innovation is a spatio-temporal varying noise schedule: blank regions receive full noise to trigger generation, while warped regions receive partial noise to enable refinement. By dynamically updating the 3D cache at every step, WorldWarp maintains consistency across video chunks. Consequently, it achieves state-of-the-art fidelity by ensuring that 3D logic guides structure while diffusion logic perfects texture. Project page: https://hyokong.github.io/worldwarp-page/{https://hyokong.github.io/worldwarp-page/}.",
+  "hf_url": "https://huggingface.co/papers/2512.19678",
+  "arxiv_url": "https://arxiv.org/abs/2512.19678",
+  "published_at": "2025-12-22T18:53:50.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/HyoKong/WorldWarp",
+  "org": "NationalUniversityofSingapore",
+  "tags": [
+    "3D structural anchor",
+    "2D generative refiner",
+    "Gaussian Splatting",
+    "Spatio-Temporal Diffusion",
+    "spatio-temporal varying noise schedule",
+    "3D cache",
+    "structural scaffold",
+    "fill-and-revise objective"
+  ],
+  "authors": [
+    "Hanyang Kong",
+    "Xingyi Yang",
+    "Xiaoxu Zheng",
+    "Xinchao Wang"
+  ]
+}

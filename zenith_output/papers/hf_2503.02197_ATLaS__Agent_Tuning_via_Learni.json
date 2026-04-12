@@ -1,0 +1,31 @@
+{
+  "id": "2503.02197",
+  "title": "ATLaS: Agent Tuning via Learning Critical Steps",
+  "abstract": "Large Language Model (LLM) agents have demonstrated remarkable generalization\ncapabilities across multi-domain tasks. Existing agent tuning approaches\ntypically employ supervised finetuning on entire expert trajectories. However,\nbehavior-cloning of full trajectories can introduce expert bias and weaken\ngeneralization to states not covered by the expert data. Additionally, critical\nsteps, such as planning, complex reasoning for intermediate subtasks, and\nstrategic decision-making, are essential to success in agent tasks, so learning\nthese steps is the key to improving LLM agents. For more effective and\nefficient agent tuning, we propose ATLaS that identifies the critical steps in\nexpert trajectories and finetunes LLMs solely on these steps with reduced\ncosts. By steering the training's focus to a few critical steps, our method\nmitigates the risk of overfitting entire trajectories and promotes\ngeneralization across different environments and tasks. In extensive\nexperiments, an LLM finetuned on only 30% critical steps selected by ATLaS\noutperforms the LLM finetuned on all steps and recent open-source LLM agents.\nATLaS maintains and improves base LLM skills as generalist agents interacting\nwith diverse environments.",
+  "hf_url": "https://huggingface.co/papers/2503.02197",
+  "arxiv_url": "https://arxiv.org/abs/2503.02197",
+  "published_at": "2025-03-04T02:14:55.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Large Language Model",
+    "LLM",
+    "behavior-cloning",
+    "expert trajectories",
+    "generalization",
+    "planning",
+    "complex reasoning",
+    "strategic decision-making",
+    "ATLaS",
+    "overfitting"
+  ],
+  "authors": [
+    "Zhixun Chen",
+    "Ming Li",
+    "Yuxuan Huang",
+    "Yali Du",
+    "Meng Fang",
+    "Tianyi Zhou"
+  ]
+}

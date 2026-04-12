@@ -1,0 +1,35 @@
+{
+  "id": "2501.17161",
+  "title": "SFT Memorizes, RL Generalizes: A Comparative Study of Foundation Model\n  Post-training",
+  "abstract": "Supervised fine-tuning (SFT) and reinforcement learning (RL) are widely used\npost-training techniques for foundation models. However, their roles in\nenhancing model generalization capabilities remain unclear. This paper studies\nthe difference between SFT and RL on generalization and memorization, focusing\non text-based rule variants and visual variants. We introduce GeneralPoints, an\narithmetic reasoning card game, and adopt V-IRL, a real-world navigation\nenvironment, to assess how models trained with SFT and RL generalize to unseen\nvariants in both textual and visual domains. We show that RL, especially when\ntrained with an outcome-based reward, generalizes across both rule-based\ntextual and visual variants. SFT, in contrast, tends to memorize training data\nand struggles to generalize out-of-distribution scenarios. Further analysis\nreveals that RL improves the model's underlying visual recognition\ncapabilities, contributing to its enhanced generalization in the visual domain.\nDespite RL's superior generalization, we show that SFT remains essential for\neffective RL training; SFT stabilizes the model's output format, enabling\nsubsequent RL to achieve its performance gains. These findings demonstrates the\ncapability of RL for acquiring generalizable knowledge in complex, multi-modal\ntasks.",
+  "hf_url": "https://huggingface.co/papers/2501.17161",
+  "arxiv_url": "https://arxiv.org/abs/2501.17161",
+  "published_at": "2025-01-28T18:59:44.000Z",
+  "upvotes": 124,
+  "github_url": "https://github.com/LeslieTrue/SFTvsRL",
+  "org": null,
+  "tags": [
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "generalization",
+    "memorization",
+    "text-based rule variants",
+    "visual variants",
+    "GeneralPoints",
+    "V-IRL",
+    "outcome-based reward",
+    "visual recognition capabilities",
+    "multi-modal tasks"
+  ],
+  "authors": [
+    "Tianzhe Chu",
+    "Yuexiang Zhai",
+    "Jihan Yang",
+    "Shengbang Tong",
+    "Saining Xie",
+    "Dale Schuurmans",
+    "Quoc V. Le",
+    "Sergey Levine",
+    "Yi Ma"
+  ]
+}

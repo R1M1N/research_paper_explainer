@@ -1,0 +1,26 @@
+{
+  "id": "2505.02311",
+  "title": "Invoke Interfaces Only When Needed: Adaptive Invocation for Large\n  Language Models in Question Answering",
+  "abstract": "The collaborative paradigm of large and small language models (LMs)\neffectively balances performance and cost, yet its pivotal challenge lies in\nprecisely pinpointing the moment of invocation when hallucinations arise in\nsmall LMs. Previous optimization efforts primarily focused on post-processing\ntechniques, which were separate from the reasoning process of LMs, resulting in\nhigh computational costs and limited effectiveness. In this paper, we propose a\npractical invocation evaluation metric called AttenHScore, which calculates the\naccumulation and propagation of hallucinations during the generation process of\nsmall LMs, continuously amplifying potential reasoning errors. By dynamically\nadjusting the detection threshold, we achieve more accurate real-time\ninvocation of large LMs. Additionally, considering the limited reasoning\ncapacity of small LMs, we leverage uncertainty-aware knowledge reorganization\nto assist them better capture critical information from different text chunks.\nExtensive experiments reveal that our AttenHScore outperforms most baseline in\nenhancing real-time hallucination detection capabilities across multiple QA\ndatasets, especially when addressing complex queries. Moreover, our strategies\neliminate the need for additional model training and display flexibility in\nadapting to various transformer-based LMs.",
+  "hf_url": "https://huggingface.co/papers/2505.02311",
+  "arxiv_url": "https://arxiv.org/abs/2505.02311",
+  "published_at": "2025-05-05T01:45:56.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/robot2050/attenhscore",
+  "org": null,
+  "tags": [
+    "AttenHScore",
+    "hallucinations",
+    "large language models",
+    "small language models",
+    "reasoning process",
+    "knowledge reorganization",
+    "transformer-based LMs",
+    "QA datasets"
+  ],
+  "authors": [
+    "Jihao Zhao",
+    "Chunlai Zhou",
+    "Biao Qin"
+  ]
+}

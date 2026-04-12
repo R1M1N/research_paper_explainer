@@ -1,0 +1,40 @@
+{
+  "id": "2508.21496",
+  "title": "ELV-Halluc: Benchmarking Semantic Aggregation Hallucinations in Long\n  Video Understanding",
+  "abstract": "Video multimodal large language models (Video-MLLMs) have achieved remarkable\nprogress in video understanding. However, they remain vulnerable to\nhallucination-producing content inconsistent with or unrelated to video inputs.\nPrevious video hallucination benchmarks primarily focus on short-videos. They\nattribute hallucinations to factors such as strong language priors, missing\nframes, or vision-language biases introduced by the visual encoder. While these\ncauses indeed account for most hallucinations in short videos, they still\noversimplify the cause of hallucinations. Sometimes, models generate incorrect\noutputs but with correct frame-level semantics. We refer to this type of\nhallucination as Semantic Aggregation Hallucination (SAH), which arises during\nthe process of aggregating frame-level semantics into event-level semantic\ngroups. Given that SAH becomes particularly critical in long videos due to\nincreased semantic complexity across multiple events, it is essential to\nseparate and thoroughly investigate the causes of this type of hallucination.\nTo address the above issues, we introduce ELV-Halluc, the first benchmark\ndedicated to long-video hallucination, enabling a systematic investigation of\nSAH. Our experiments confirm the existence of SAH and show that it increases\nwith semantic complexity. Additionally, we find that models are more prone to\nSAH on rapidly changing semantics. Moreover, we discuss potential approaches to\nmitigate SAH. We demonstrate that positional encoding strategy contributes to\nalleviating SAH, and further adopt DPO strategy to enhance the model's ability\nto distinguish semantics within and across events. To support this, we curate a\ndataset of 8K adversarial data pairs and achieve improvements on both\nELV-Halluc and Video-MME, including a substantial 27.7% reduction in SAH ratio.",
+  "hf_url": "https://huggingface.co/papers/2508.21496",
+  "arxiv_url": "https://arxiv.org/abs/2508.21496",
+  "published_at": "2025-08-29T10:25:03.000Z",
+  "upvotes": 55,
+  "github_url": "https://github.com/hlsv02/ELV-Halluc",
+  "org": null,
+  "tags": [
+    "Video-MLLMs",
+    "video understanding",
+    "hallucination",
+    "short-videos",
+    "language priors",
+    "missing frames",
+    "vision-language biases",
+    "visual encoder",
+    "Semantic Aggregation Hallucination (SAH)",
+    "frame-level semantics",
+    "event-level semantic groups",
+    "long videos",
+    "ELV-Halluc",
+    "positional encoding",
+    "DPO strategy",
+    "adversarial data pairs",
+    "Video-MME"
+  ],
+  "authors": [
+    "Hao Lu",
+    "Jiahao Wang",
+    "Yaolun Zhang",
+    "Ruohui Wang",
+    "Xuanyu Zheng",
+    "Yepeng Tang",
+    "Dahua Lin",
+    "Lewei Lu"
+  ]
+}

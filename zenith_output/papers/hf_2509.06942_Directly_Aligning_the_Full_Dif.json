@@ -1,0 +1,37 @@
+{
+  "id": "2509.06942",
+  "title": "Directly Aligning the Full Diffusion Trajectory with Fine-Grained Human\n  Preference",
+  "abstract": "Recent studies have demonstrated the effectiveness of directly aligning\ndiffusion models with human preferences using differentiable reward. However,\nthey exhibit two primary challenges: (1) they rely on multistep denoising with\ngradient computation for reward scoring, which is computationally expensive,\nthus restricting optimization to only a few diffusion steps; (2) they often\nneed continuous offline adaptation of reward models in order to achieve desired\naesthetic quality, such as photorealism or precise lighting effects. To address\nthe limitation of multistep denoising, we propose Direct-Align, a method that\npredefines a noise prior to effectively recover original images from any time\nsteps via interpolation, leveraging the equation that diffusion states are\ninterpolations between noise and target images, which effectively avoids\nover-optimization in late timesteps. Furthermore, we introduce Semantic\nRelative Preference Optimization (SRPO), in which rewards are formulated as\ntext-conditioned signals. This approach enables online adjustment of rewards in\nresponse to positive and negative prompt augmentation, thereby reducing the\nreliance on offline reward fine-tuning. By fine-tuning the FLUX.1.dev model\nwith optimized denoising and online reward adjustment, we improve its\nhuman-evaluated realism and aesthetic quality by over 3x.",
+  "hf_url": "https://huggingface.co/papers/2509.06942",
+  "arxiv_url": "https://arxiv.org/abs/2509.06942",
+  "published_at": "2025-09-08T17:54:08.000Z",
+  "upvotes": 17,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "differentiable reward",
+    "multistep denoising",
+    "gradient computation",
+    "noise prior",
+    "interpolation",
+    "diffusion states",
+    "Semantic Relative Preference Optimization",
+    "text-conditioned signals",
+    "prompt augmentation",
+    "FLUX.1.dev model",
+    "human-evaluated realism",
+    "aesthetic quality"
+  ],
+  "authors": [
+    "Xiangwei Shen",
+    "Zhimin Li",
+    "Zhantao Yang",
+    "Shiyi Zhang",
+    "Yingfang Zhang",
+    "Donghao Li",
+    "Chunyu Wang",
+    "Qinglin Lu",
+    "Yansong Tang"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2502.12769",
+  "title": "How Much Do LLMs Hallucinate across Languages? On Multilingual\n  Estimation of LLM Hallucination in the Wild",
+  "abstract": "In the age of misinformation, hallucination -- the tendency of Large Language\nModels (LLMs) to generate non-factual or unfaithful responses -- represents the\nmain risk for their global utility. Despite LLMs becoming increasingly\nmultilingual, the vast majority of research on detecting and quantifying LLM\nhallucination are (a) English-centric and (b) focus on machine translation (MT)\nand summarization, tasks that are less common ``in the wild'' than open\ninformation seeking. In contrast, we aim to quantify the extent of LLM\nhallucination across languages in knowledge-intensive long-form question\nanswering. To this end, we train a multilingual hallucination detection model\nand conduct a large-scale study across 30 languages and 6 open-source LLM\nfamilies. We start from an English hallucination detection dataset and rely on\nMT to generate (noisy) training data in other languages. We also manually\nannotate gold data for five high-resource languages; we then demonstrate, for\nthese languages, that the estimates of hallucination rates are similar between\nsilver (LLM-generated) and gold test sets, validating the use of silver data\nfor estimating hallucination rates for other languages. For the final rates\nestimation, we build a knowledge-intensive QA dataset for 30 languages with\nLLM-generated prompts and Wikipedia articles as references. We find that, while\nLLMs generate longer responses with more hallucinated tokens for\nhigher-resource languages, there is no correlation between length-normalized\nhallucination rates of languages and their digital representation. Further, we\nfind that smaller LLMs exhibit larger hallucination rates than larger models.",
+  "hf_url": "https://huggingface.co/papers/2502.12769",
+  "arxiv_url": "https://arxiv.org/abs/2502.12769",
+  "published_at": "2025-02-18T11:32:43.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/WorldHellow/mHallucinations-LLM",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "hallucination",
+    "machine translation",
+    "summarization",
+    "multilingual hallucination detection",
+    "knowledge-intensive QA",
+    "hallucination rates",
+    "LLM-generated prompts",
+    "Wikipedia articles"
+  ],
+  "authors": [
+    "Saad Obaid ul Islam",
+    "Anne Lauscher",
+    "Goran Glava\u0161"
+  ]
+}

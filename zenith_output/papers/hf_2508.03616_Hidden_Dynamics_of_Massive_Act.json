@@ -1,0 +1,30 @@
+{
+  "id": "2508.03616",
+  "title": "Hidden Dynamics of Massive Activations in Transformer Training",
+  "abstract": "Massive activations are scalar values in transformer hidden states that\nachieve values orders of magnitude larger than typical activations and have\nbeen shown to be critical for model functionality. While prior work has\ncharacterized these phenomena in fully trained models, the temporal dynamics of\ntheir emergence during training remain poorly understood. We present the first\ncomprehensive analysis of massive activation development throughout transformer\ntraining, using the Pythia model family as our testbed. Through systematic\nanalysis of various model sizes across multiple training checkpoints, we\ndemonstrate that massive activation emergence follows predictable mathematical\npatterns that can be accurately modeled using an exponentially-modulated\nlogarithmic function with five key parameters. We develop a machine learning\nframework to predict these mathematical parameters from architectural\nspecifications alone, achieving high accuracy for steady-state behavior and\nmoderate accuracy for emergence timing and magnitude. These findings enable\narchitects to predict and potentially control key aspects of massive activation\nemergence through design choices, with significant implications for model\nstability, training cycle length, interpretability, and optimization. Our\nfindings demonstrate that the emergence of massive activations is governed by\nmodel design and can be anticipated, and potentially controlled, before\ntraining begins.",
+  "hf_url": "https://huggingface.co/papers/2508.03616",
+  "arxiv_url": "https://arxiv.org/abs/2508.03616",
+  "published_at": "2025-08-05T16:29:51.000Z",
+  "upvotes": 18,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "massive activations",
+    "transformer hidden states",
+    "Pythia model family",
+    "exponentially-modulated logarithmic function",
+    "machine learning framework",
+    "model design",
+    "model stability",
+    "training cycle length",
+    "interpretability",
+    "optimization"
+  ],
+  "authors": [
+    "Jorge Gallego-Feliciano",
+    "S. Aaron McClendon",
+    "Juan Morinelli",
+    "Stavros Zervoudakis",
+    "Antonios Saravanos"
+  ]
+}

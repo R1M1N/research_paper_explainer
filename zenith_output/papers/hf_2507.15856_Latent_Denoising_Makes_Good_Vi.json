@@ -1,0 +1,29 @@
+{
+  "id": "2507.15856",
+  "title": "Latent Denoising Makes Good Visual Tokenizers",
+  "abstract": "Despite their fundamental role, it remains unclear what properties could make\nvisual tokenizers more effective for generative modeling. We observe that\nmodern generative models share a conceptually similar training objective --\nreconstructing clean signals from corrupted inputs such as Gaussian noise or\nmasking -- a process we term denoising. Motivated by this insight, we propose\naligning tokenizer embeddings directly with the downstream denoising objective,\nencouraging latent embeddings to be more easily reconstructed even when heavily\ncorrupted. To achieve this, we introduce the Latent Denoising Tokenizer\n(l-DeTok), a simple yet effective tokenizer trained to reconstruct clean images\nfrom latent embeddings corrupted by interpolative noise and random masking.\nExtensive experiments on ImageNet 256x256 demonstrate that our tokenizer\nconsistently outperforms standard tokenizers across six representative\ngenerative models. Our findings highlight denoising as a fundamental design\nprinciple for tokenizer development, and we hope it could motivate new\nperspectives for future tokenizer design.",
+  "hf_url": "https://huggingface.co/papers/2507.15856",
+  "arxiv_url": "https://arxiv.org/abs/2507.15856",
+  "published_at": "2025-07-21T17:59:56.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/Jiawei-Yang/DeTok",
+  "org": null,
+  "tags": [
+    "denoising",
+    "tokenizer embeddings",
+    "latent embeddings",
+    "interpolative noise",
+    "random masking",
+    "Latent Denoising Tokenizer",
+    "l-DeTok",
+    "generative models",
+    "ImageNet 256x256"
+  ],
+  "authors": [
+    "Jiawei Yang",
+    "Tianhong Li",
+    "Lijie Fan",
+    "Yonglong Tian",
+    "Yue Wang"
+  ]
+}

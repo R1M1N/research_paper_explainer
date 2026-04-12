@@ -1,0 +1,35 @@
+{
+  "id": "2509.24797",
+  "title": "Fidelity-Aware Data Composition for Robust Robot Generalization",
+  "abstract": "Generalist robot policies trained on large-scale, visually homogeneous\ndatasets can be susceptible to shortcut learning, which impairs their\nout-of-distribution (OOD) generalization. While generative data augmentation is\na common approach to introduce diversity, it presents a subtle challenge: data\ncomposition. Naively mixing real and synthetic data can corrupt the learning\nsignal, as this process often prioritizes visual diversity at the expense of\ninformation fidelity. This paper suggests that robust generalization depends on\nprincipled, fidelity-aware data composition. We introduce Coherent Information\nFidelity Tuning (CIFT), a framework that treats data composition as an\noptimization problem. CIFT uses a practical proxy for Information Fidelity\nbased on the feature-space geometry of a dataset. This enables the\nidentification of a phase transition, termed the Decoherence Point, where\ntraining stability degrades. The framework includes a generative engine,\nMulti-View Video Augmentation (MVAug), to synthesize a causally disentangled\ndata spectrum for this tuning process. Applying CIFT to policy architectures\nsuch as pi_0 and Diffusion Policy improves OOD success rates by over 54\\%.\nThese results indicate that fidelity-aware composition, beyond data synthesis\nalone, is an important component for developing robust, general-purpose robots.",
+  "hf_url": "https://huggingface.co/papers/2509.24797",
+  "arxiv_url": "https://arxiv.org/abs/2509.24797",
+  "published_at": "2025-09-29T13:48:36.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "shortcut learning",
+    "out-of-distribution (OOD) generalization",
+    "generative data augmentation",
+    "data composition",
+    "Information Fidelity",
+    "feature-space geometry",
+    "Decoherence Point",
+    "Multi-View Video Augmentation (MVAug)",
+    "causally disentangled",
+    "policy architectures",
+    "Diffusion Policy"
+  ],
+  "authors": [
+    "Zizhao Tong",
+    "Di Chen",
+    "Sicheng Hu",
+    "Hongwei Fan",
+    "Liliang Chen",
+    "Guanghui Ren",
+    "Hao Tang",
+    "Hao Dong",
+    "Ling Shao"
+  ]
+}

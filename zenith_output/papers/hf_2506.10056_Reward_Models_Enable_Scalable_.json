@@ -1,0 +1,18 @@
+{
+  "id": "2506.10056",
+  "title": "Reward Models Enable Scalable Code Verification by Trading Accuracy for\n  Throughput",
+  "abstract": "The standard paradigm for solving coding tasks via large language models\n(LLMs) is to generate-then-rank programs, where the latter step uses a verifier\nin the ranking process. The growing consensus is that a comprehensive verifier\n(e.g., a full test suite) should be prioritized over an outcome reward model\n(ORM) whenever possible, with little consideration given to the trade-offs\ninvolved. We aim to challenge this assumption by systematically exploring the\ntradeoff between speed and accuracy. We find that ORMs play a crucial role in\nscaling verification through trading accuracy for speed, even when a\ncomprehensive verifier is available. Their value becomes especially apparent\nwhen used in a generate-prune-then-rank approach, where a faster but less\naccurate verifier removes incorrect solutions prior to ranking -- leading to a\nsystem that is 11.65x faster while only being 8.33% less accurate than the full\ntest suite. We analyze the generate-prune-then-rank approach and show that it\nworks by filtering out incorrect but highly ranked solutions. These findings\nenable the design of scalable and accurate program ranking systems.",
+  "hf_url": "https://huggingface.co/papers/2506.10056",
+  "arxiv_url": "https://arxiv.org/abs/2506.10056",
+  "published_at": "2025-06-11T17:58:21.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/SprocketLab/orm-code-verifier",
+  "org": null,
+  "tags": [],
+  "authors": [
+    "Gabriel Orlanski",
+    "Nicholas Roberts",
+    "Aws Albarghouthi",
+    "Frederic Sala"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2510.23603",
+  "title": "PixelRefer: A Unified Framework for Spatio-Temporal Object Referring\n  with Arbitrary Granularity",
+  "abstract": "Multimodal large language models (MLLMs) have demonstrated strong\ngeneral-purpose capabilities in open-world visual comprehension. However, most\nexisting MLLMs primarily focus on holistic, scene-level understanding, often\noverlooking the need for fine-grained, object-centric reasoning. In this paper,\nwe present PixelRefer, a unified region-level MLLM framework that enables\nadvanced fine-grained understanding over user-specified regions across both\nimages and videos. Motivated by the observation that LLM attention\npredominantly focuses on object-level tokens, we propose a Scale-Adaptive\nObject Tokenizer (SAOT) to generate compact and semantically rich object\nrepresentations from free-form regions. Our analysis reveals that global visual\ntokens contribute mainly in early LLM layers, inspiring the design of\nPixelRefer-Lite, an efficient variant that employs an Object-Centric Infusion\nmodule to pre-fuse global context into object tokens. This yields a lightweight\nObject-Only Framework that substantially reduces computational cost while\nmaintaining high semantic fidelity. To facilitate fine-grained instruction\ntuning, we curate PixelRefer-2.2M, a high-quality object-centric instruction\ndataset. Extensive experiments across a range of benchmarks validate that\nPixelRefer achieves leading performance with fewer training samples, while\nPixelRefer-Lite offers competitive accuracy with notable gains in efficiency.",
+  "hf_url": "https://huggingface.co/papers/2510.23603",
+  "arxiv_url": "https://arxiv.org/abs/2510.23603",
+  "published_at": "2025-10-27T17:59:32.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/alibaba-damo-academy/PixelRefer",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "MLLMs",
+    "PixelRefer",
+    "region-level understanding",
+    "object-centric reasoning",
+    "Scale-Adaptive Object Tokenizer",
+    "SAOT",
+    "object tokens",
+    "global visual tokens",
+    "PixelRefer-Lite",
+    "Object-Centric Infusion module",
+    "object-centric instruction dataset",
+    "PixelRefer-2.2M"
+  ],
+  "authors": [
+    "Yuqian Yuan",
+    "Wenqiao Zhang",
+    "Xin Li",
+    "Shihao Wang",
+    "Kehan Li",
+    "Wentong Li",
+    "Jun Xiao",
+    "Lei Zhang",
+    "Beng Chin Ooi"
+  ]
+}

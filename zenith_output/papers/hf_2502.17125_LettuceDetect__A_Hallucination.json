@@ -1,0 +1,27 @@
+{
+  "id": "2502.17125",
+  "title": "LettuceDetect: A Hallucination Detection Framework for RAG Applications",
+  "abstract": "Retrieval Augmented Generation (RAG) systems remain vulnerable to\nhallucinated answers despite incorporating external knowledge sources. We\npresent LettuceDetect a framework that addresses two critical limitations in\nexisting hallucination detection methods: (1) the context window constraints of\ntraditional encoder-based methods, and (2) the computational inefficiency of\nLLM based approaches. Building on ModernBERT's extended context capabilities\n(up to 8k tokens) and trained on the RAGTruth benchmark dataset, our approach\noutperforms all previous encoder-based models and most prompt-based models,\nwhile being approximately 30 times smaller than the best models. LettuceDetect\nis a token-classification model that processes context-question-answer triples,\nallowing for the identification of unsupported claims at the token level.\nEvaluations on the RAGTruth corpus demonstrate an F1 score of 79.22% for\nexample-level detection, which is a 14.8% improvement over Luna, the previous\nstate-of-the-art encoder-based architecture. Additionally, the system can\nprocess 30 to 60 examples per second on a single GPU, making it more practical\nfor real-world RAG applications.",
+  "hf_url": "https://huggingface.co/papers/2502.17125",
+  "arxiv_url": "https://arxiv.org/abs/2502.17125",
+  "published_at": "2025-02-24T13:11:47.000Z",
+  "upvotes": 13,
+  "github_url": "https://github.com/KRLabsOrg/LettuceDetect",
+  "org": null,
+  "tags": [
+    "Retrieval Augmented Generation",
+    "RAG",
+    "hallucination detection",
+    "encoder-based methods",
+    "LLM",
+    "ModernBERT",
+    "RAGTruth benchmark dataset",
+    "token-classification",
+    "F1 score",
+    "Luna"
+  ],
+  "authors": [
+    "\u00c1d\u00e1m Kov\u00e1cs",
+    "G\u00e1bor Recski"
+  ]
+}

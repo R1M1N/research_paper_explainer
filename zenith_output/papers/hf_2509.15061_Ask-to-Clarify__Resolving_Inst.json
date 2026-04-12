@@ -1,0 +1,31 @@
+{
+  "id": "2509.15061",
+  "title": "Ask-to-Clarify: Resolving Instruction Ambiguity through Multi-turn\n  Dialogue",
+  "abstract": "The ultimate goal of embodied agents is to create collaborators that can\ninteract with humans, not mere executors that passively follow instructions.\nThis requires agents to communicate, coordinate, and adapt their actions based\non human feedback. Recently, advances in VLAs have offered a path toward this\ngoal. However, most current VLA-based embodied agents operate in a one-way\nmode: they receive an instruction and execute it without feedback. This\napproach fails in real-world scenarios where instructions are often ambiguous.\nIn this paper, we address this problem with the Ask-to-Clarify framework. Our\nframework first resolves ambiguous instructions by asking questions in a\nmulti-turn dialogue. Then it generates low-level actions end-to-end.\nSpecifically, the Ask-to-Clarify framework consists of two components, one VLM\nfor collaboration and one diffusion for action. We also introduce a connection\nmodule that generates conditions for the diffusion based on the output of the\nVLM. This module adjusts the observation by instructions to create reliable\nconditions. We train our framework with a two-stage knowledge-insulation\nstrategy. First, we fine-tune the collaboration component using\nambiguity-solving dialogue data to handle ambiguity. Then, we integrate the\naction component while freezing the collaboration one. This preserves the\ninteraction abilities while fine-tuning the diffusion to generate actions. The\ntraining strategy guarantees our framework can first ask questions, then\ngenerate actions. During inference, a signal detector functions as a router\nthat helps our framework switch between asking questions and taking actions. We\nevaluate the Ask-to-Clarify framework in 8 real-world tasks, where it\noutperforms existing state-of-the-art VLAs. The results suggest that our\nproposed framework, along with the training strategy, provides a path toward\ncollaborative embodied agents.",
+  "hf_url": "https://huggingface.co/papers/2509.15061",
+  "arxiv_url": "https://arxiv.org/abs/2509.15061",
+  "published_at": "2025-09-18T15:25:31.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "VLA",
+    "embodied agents",
+    "Ask-to-Clarify framework",
+    "VLM",
+    "diffusion",
+    "connection module",
+    "two-stage knowledge-insulation strategy",
+    "signal detector"
+  ],
+  "authors": [
+    "Xingyao Lin",
+    "Xinghao Zhu",
+    "Tianyi Lu",
+    "Sicheng Xie",
+    "Hui Zhang",
+    "Xipeng Qiu",
+    "Zuxuan Wu",
+    "Yu-Gang Jiang"
+  ]
+}

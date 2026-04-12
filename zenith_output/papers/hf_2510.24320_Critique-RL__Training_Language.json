@@ -1,0 +1,42 @@
+{
+  "id": "2510.24320",
+  "title": "Critique-RL: Training Language Models for Critiquing through Two-Stage\n  Reinforcement Learning",
+  "abstract": "Training critiquing language models to assess and provide feedback on model\noutputs is a promising way to improve LLMs for complex reasoning tasks.\nHowever, existing approaches typically rely on stronger supervisors for\nannotating critique data. To address this, we propose Critique-RL, an online RL\napproach for developing critiquing language models without stronger\nsupervision. Our approach operates on a two-player paradigm: the actor\ngenerates a response, the critic provides feedback, and the actor refines the\nresponse accordingly. We first reveal that relying solely on indirect reward\nsignals from the actor's outputs for RL optimization often leads to\nunsatisfactory critics: while their helpfulness (i.e., providing constructive\nfeedback) improves, the discriminability (i.e., determining whether a response\nis high-quality or not) remains poor, resulting in marginal performance gains.\nTo overcome this, Critique-RL adopts a two-stage optimization strategy. In\nstage I, it reinforces the discriminability of the critic with direct\nrule-based reward signals; in stage II, it introduces indirect rewards based on\nactor refinement to improve the critic's helpfulness, while maintaining its\ndiscriminability via appropriate regularization. Extensive experiments across\nvarious tasks and models show that Critique-RL delivers substantial performance\nimprovements. For example, it achieves a 9.02% gain on in-domain tasks and a\n5.70% gain on out-of-domain tasks for Qwen2.5-7B, highlighting its potential.",
+  "hf_url": "https://huggingface.co/papers/2510.24320",
+  "arxiv_url": "https://arxiv.org/abs/2510.24320",
+  "published_at": "2025-10-28T11:37:01.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/WooooDyy/Critique-RL",
+  "org": "FudanNLP",
+  "tags": [
+    "reinforcement learning",
+    "RL",
+    "actor",
+    "critic",
+    "indirect reward signals",
+    "direct rule-based reward signals",
+    "discriminability",
+    "helpfulness",
+    "Qwen2.5-7B"
+  ],
+  "authors": [
+    "Zhiheng Xi",
+    "Jixuan Huang",
+    "Xin Guo",
+    "Boyang Hong",
+    "Dingwen Yang",
+    "Xiaoran Fan",
+    "Shuo Li",
+    "Zehui Chen",
+    "Junjie Ye",
+    "Siyu Yuan",
+    "Zhengyin Du",
+    "Xuesong Yao",
+    "Yufei Xu",
+    "Jiecao Chen",
+    "Rui Zheng",
+    "Tao Gui",
+    "Qi Zhang",
+    "Xuanjing Huang"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2505.09738",
+  "title": "Achieving Tokenizer Flexibility in Language Models through Heuristic\n  Adaptation and Supertoken Learning",
+  "abstract": "Pretrained language models (LLMs) are often constrained by their fixed\ntokenization schemes, leading to inefficiencies and performance limitations,\nparticularly for multilingual or specialized applications. This tokenizer\nlock-in presents significant challenges. standard methods to overcome this\noften require prohibitive computational resources. Although tokenizer\nreplacement with heuristic initialization aims to reduce this burden, existing\nmethods often require exhaustive residual fine-tuning and still may not fully\npreserve semantic nuances or adequately address the underlying compression\ninefficiencies. Our framework introduces two innovations: first, Tokenadapt, a\nmodel-agnostic tokenizer transplantation method, and second, novel\npre-tokenization learning for multi-word Supertokens to enhance compression and\nreduce fragmentation. Tokenadapt initializes new unique token embeddings via a\nhybrid heuristic that combines two methods: a local estimate based on subword\ndecomposition using the old tokenizer, and a global estimate utilizing the\ntop-k semantically similar tokens from the original vocabulary. This\nmethodology aims to preserve semantics while significantly minimizing\nretraining requirements. Empirical investigations validate both contributions:\nthe transplantation heuristic successfully initializes unique tokens, markedly\noutperforming conventional baselines and sophisticated methods including\nTranstokenizer and ReTok, while our Supertokens achieve notable compression\ngains. Our zero-shot perplexity results demonstrate that the TokenAdapt hybrid\ninitialization consistently yields lower perplexity ratios compared to both\nReTok and TransTokenizer baselines across different base models and newly\ntrained target tokenizers. TokenAdapt typically reduced the overall perplexity\nratio significantly compared to ReTok, yielding at least a 2-fold improvement\nin these aggregate scores.",
+  "hf_url": "https://huggingface.co/papers/2505.09738",
+  "arxiv_url": "https://arxiv.org/abs/2505.09738",
+  "published_at": "2025-05-14T19:00:27.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/Tinycompany-AI/tokenadapt",
+  "org": null,
+  "tags": [
+    "pretrained language models",
+    "Tokenadapt",
+    "tokenizer transplantation",
+    "Supertokens",
+    "pre-tokenization learning",
+    "subword decomposition",
+    "zero-shot perplexity"
+  ],
+  "authors": [
+    "Shaurya Sharthak",
+    "Vinayak Pahalwan",
+    "Adithya Kamath",
+    "Adarsh Shirawalmath"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2509.25154",
+  "title": "Who's Your Judge? On the Detectability of LLM-Generated Judgments",
+  "abstract": "Large Language Model (LLM)-based judgments leverage powerful LLMs to\nefficiently evaluate candidate content and provide judgment scores. However,\nthe inherent biases and vulnerabilities of LLM-generated judgments raise\nconcerns, underscoring the urgent need for distinguishing them in sensitive\nscenarios like academic peer reviewing. In this work, we propose and formalize\nthe task of judgment detection and systematically investigate the detectability\nof LLM-generated judgments. Unlike LLM-generated text detection, judgment\ndetection relies solely on judgment scores and candidates, reflecting\nreal-world scenarios where textual feedback is often unavailable in the\ndetection process. Our preliminary analysis shows that existing LLM-generated\ntext detection methods perform poorly given their incapability to capture the\ninteraction between judgment scores and candidate content -- an aspect crucial\nfor effective judgment detection. Inspired by this, we introduce\nJ-Detector, a lightweight and transparent neural detector augmented\nwith explicitly extracted linguistic and LLM-enhanced features to link LLM\njudges' biases with candidates' properties for accurate detection. Experiments\nacross diverse datasets demonstrate the effectiveness of J-Detector\nand show how its interpretability enables quantifying biases in LLM judges.\nFinally, we analyze key factors affecting the detectability of LLM-generated\njudgments and validate the practical utility of judgment detection in\nreal-world scenarios.",
+  "hf_url": "https://huggingface.co/papers/2509.25154",
+  "arxiv_url": "https://arxiv.org/abs/2509.25154",
+  "published_at": "2025-09-29T17:54:57.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/David-Li0406/Judgment-Detection",
+  "org": "DMML",
+  "tags": [
+    "Large Language Model",
+    "judgment detection",
+    "neural detector",
+    "linguistic features",
+    "LLM-enhanced features",
+    "judgment scores",
+    "candidate content",
+    "biases",
+    "detectability"
+  ],
+  "authors": [
+    "Dawei Li",
+    "Zhen Tan",
+    "Chengshuai Zhao",
+    "Bohan Jiang",
+    "Baixiang Huang",
+    "Pingchuan Ma",
+    "Abdullah Alnaibari",
+    "Kai Shu",
+    "Huan Liu"
+  ]
+}

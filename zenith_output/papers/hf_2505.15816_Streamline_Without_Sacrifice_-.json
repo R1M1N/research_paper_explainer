@@ -1,0 +1,27 @@
+{
+  "id": "2505.15816",
+  "title": "Streamline Without Sacrifice - Squeeze out Computation Redundancy in LMM",
+  "abstract": "Large multimodal models excel in multimodal tasks but face significant\ncomputational challenges due to excessive computation on visual tokens. Unlike\ntoken reduction methods that focus on token-level redundancy, we identify and\nstudy the computation-level redundancy on vision tokens to ensure no\ninformation loss. Our key insight is that vision tokens from the pretrained\nvision encoder do not necessarily require all the heavy operations (e.g.,\nself-attention, FFNs) in decoder-only LMMs and could be processed more lightly\nwith proper designs. We designed a series of experiments to discover and\nprogressively squeeze out the vision-related computation redundancy. Based on\nour findings, we propose ProxyV, a novel approach that utilizes proxy vision\ntokens to alleviate the computational burden on original vision tokens. ProxyV\nenhances efficiency without compromising performance and can even yield notable\nperformance gains in scenarios with more moderate efficiency improvements.\nFurthermore, the flexibility of ProxyV is demonstrated through its combination\nwith token reduction methods to boost efficiency further. The code will be made\npublic at this https://github.com/penghao-wu/ProxyV URL.",
+  "hf_url": "https://huggingface.co/papers/2505.15816",
+  "arxiv_url": "https://arxiv.org/abs/2505.15816",
+  "published_at": "2025-05-21T17:59:52.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/penghao-wu/ProxyV",
+  "org": null,
+  "tags": [
+    "multimodal models",
+    "computation-level redundancy",
+    "vision tokens",
+    "pretrained vision encoder",
+    "decoder-only LMMs",
+    "self-attention",
+    "FFNs",
+    "proxy vision tokens",
+    "ProxyV"
+  ],
+  "authors": [
+    "Penghao Wu",
+    "Lewei Lu",
+    "Ziwei Liu"
+  ]
+}

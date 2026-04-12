@@ -1,0 +1,28 @@
+{
+  "id": "2508.17821",
+  "title": "Limitations of Normalization in Attention Mechanism",
+  "abstract": "This paper investigates the limitations of the normalization in attention\nmechanisms. We begin with a theoretical framework that enables the\nidentification of the model's selective ability and the geometric separation\ninvolved in token selection. Our analysis includes explicit bounds on distances\nand separation criteria for token vectors under softmax scaling. Through\nexperiments with pre-trained GPT-2 model, we empirically validate our\ntheoretical results and analyze key behaviors of the attention mechanism.\nNotably, we demonstrate that as the number of selected tokens increases, the\nmodel's ability to distinguish informative tokens declines, often converging\ntoward a uniform selection pattern. We also show that gradient sensitivity\nunder softmax normalization presents challenges during training, especially at\nlow temperature settings. These findings advance current understanding of\nsoftmax-based attention mechanism and motivate the need for more robust\nnormalization and selection strategies in future attention architectures.",
+  "hf_url": "https://huggingface.co/papers/2508.17821",
+  "arxiv_url": "https://arxiv.org/abs/2508.17821",
+  "published_at": "2025-08-25T09:25:05.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "attention mechanisms",
+    "normalization",
+    "token selection",
+    "softmax scaling",
+    "gradient sensitivity",
+    "GPT-2",
+    "geometric separation",
+    "token vectors",
+    "uniform selection pattern"
+  ],
+  "authors": [
+    "Timur Mudarisov",
+    "Mikhail Burtsev",
+    "Tatiana Petrova",
+    "Radu State"
+  ]
+}

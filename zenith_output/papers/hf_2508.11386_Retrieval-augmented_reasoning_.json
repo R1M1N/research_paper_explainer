@@ -1,0 +1,35 @@
+{
+  "id": "2508.11386",
+  "title": "Retrieval-augmented reasoning with lean language models",
+  "abstract": "This technical report details a novel approach to combining reasoning and\nretrieval augmented generation (RAG) within a single, lean language model\narchitecture. While existing RAG systems typically rely on large-scale models\nand external APIs, our work addresses the increasing demand for performant and\nprivacy-preserving solutions deployable in resource-constrained or secure\nenvironments. Building on recent developments in test-time scaling and\nsmall-scale reasoning models, we develop a retrieval augmented conversational\nagent capable of interpreting complex, domain-specific queries using a\nlightweight backbone model. Our system integrates a dense retriever with\nfine-tuned Qwen2.5-Instruct models, using synthetic query generation and\nreasoning traces derived from frontier models (e.g., DeepSeek-R1) over a\ncurated corpus, in this case, the NHS A-to-Z condition pages. We explore the\nimpact of summarisation-based document compression, synthetic data design, and\nreasoning-aware fine-tuning on model performance. Evaluation against both\nnon-reasoning and general-purpose lean models demonstrates that our\ndomain-specific fine-tuning approach yields substantial gains in answer\naccuracy and consistency, approaching frontier-level performance while\nremaining feasible for local deployment. All implementation details and code\nare publicly released to support reproducibility and adaptation across domains.",
+  "hf_url": "https://huggingface.co/papers/2508.11386",
+  "arxiv_url": "https://arxiv.org/abs/2508.11386",
+  "published_at": "2025-08-15T10:38:15.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reasoning and retrieval augmented generation (RAG)",
+    "test-time scaling",
+    "small-scale reasoning models",
+    "dense retriever",
+    "Qwen2.5-Instruct",
+    "synthetic query generation",
+    "reasoning traces",
+    "summarisation-based document compression",
+    "synthetic data design",
+    "reasoning-aware fine-tuning",
+    "domain-specific fine-tuning"
+  ],
+  "authors": [
+    "Ryan Sze-Yin Chan",
+    "Federico Nanni",
+    "Tomas Lazauskas",
+    "Rosie Wood",
+    "Penelope Yong",
+    "Lionel Tarassenko",
+    "Mark Girolami",
+    "James Geddes",
+    "Andrew Duncan"
+  ]
+}

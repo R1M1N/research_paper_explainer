@@ -1,0 +1,30 @@
+{
+  "id": "2503.15450",
+  "title": "SkyLadder: Better and Faster Pretraining via Context Window Scheduling",
+  "abstract": "Recent advancements in LLM pretraining have featured ever-expanding context\nwindows to process longer sequences. However, our pilot study reveals that\nmodels pretrained with shorter context windows consistently outperform their\nlong-context counterparts under a fixed token budget. This finding motivates us\nto explore an optimal context window scheduling strategy to better balance\nlong-context capability with pretraining efficiency. To this end, we propose\nSkyLadder, a simple yet effective approach that implements a short-to-long\ncontext window transition. SkyLadder preserves strong standard benchmark\nperformance, while matching or exceeding baseline results on long context\ntasks. Through extensive experiments, we pre-train 1B-parameter models (up to\n32K context) and 3B-parameter models (8K context) on 100B tokens, demonstrating\nthat SkyLadder yields consistent gains of up to 3.7% on common benchmarks,\nwhile achieving up to 22% faster training speeds compared to baselines. The\ncode is at https://github.com/sail-sg/SkyLadder.",
+  "hf_url": "https://huggingface.co/papers/2503.15450",
+  "arxiv_url": "https://arxiv.org/abs/2503.15450",
+  "published_at": "2025-03-19T17:31:15.000Z",
+  "upvotes": 12,
+  "github_url": "https://github.com/sail-sg/skyladder",
+  "org": null,
+  "tags": [
+    "SkyLadder",
+    "context window",
+    "LLM pretraining",
+    "standard benchmark",
+    "long-context tasks",
+    "parameter-efficient fine-tuning",
+    "token budget",
+    "pretraining efficiency"
+  ],
+  "authors": [
+    "Tongyao Zhu",
+    "Qian Liu",
+    "Haonan Wang",
+    "Shiqi Chen",
+    "Xiangming Gu",
+    "Tianyu Pang",
+    "Min-Yen Kan"
+  ]
+}

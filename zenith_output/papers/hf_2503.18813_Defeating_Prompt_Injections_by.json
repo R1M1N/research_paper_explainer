@@ -1,0 +1,34 @@
+{
+  "id": "2503.18813",
+  "title": "Defeating Prompt Injections by Design",
+  "abstract": "Large Language Models (LLMs) are increasingly deployed in agentic systems\nthat interact with an external environment. However, LLM agents are vulnerable\nto prompt injection attacks when handling untrusted data. In this paper we\npropose CaMeL, a robust defense that creates a protective system layer around\nthe LLM, securing it even when underlying models may be susceptible to attacks.\nTo operate, CaMeL explicitly extracts the control and data flows from the\n(trusted) query; therefore, the untrusted data retrieved by the LLM can never\nimpact the program flow. To further improve security, CaMeL relies on a notion\nof a capability to prevent the exfiltration of private data over unauthorized\ndata flows. We demonstrate effectiveness of CaMeL by solving 67% of tasks\nwith provable security in AgentDojo [NeurIPS 2024], a recent agentic security\nbenchmark.",
+  "hf_url": "https://huggingface.co/papers/2503.18813",
+  "arxiv_url": "https://arxiv.org/abs/2503.18813",
+  "published_at": "2025-03-24T15:54:10.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/google-research/camel-prompt-injection",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "prompt injection attacks",
+    "CaMeL",
+    "protective system layer",
+    "control flows",
+    "data flows",
+    "exfiltration of private data",
+    "capability",
+    "AgentDojo"
+  ],
+  "authors": [
+    "Edoardo Debenedetti",
+    "Ilia Shumailov",
+    "Tianqi Fan",
+    "Jamie Hayes",
+    "Nicholas Carlini",
+    "Daniel Fabian",
+    "Christoph Kern",
+    "Chongyang Shi",
+    "Andreas Terzis",
+    "Florian Tram\u00e8r"
+  ]
+}

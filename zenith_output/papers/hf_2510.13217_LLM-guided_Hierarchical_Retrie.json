@@ -1,0 +1,41 @@
+{
+  "id": "2510.13217",
+  "title": "LLM-guided Hierarchical Retrieval",
+  "abstract": "Modern IR systems are increasingly tasked with answering complex,\nmulti-faceted queries that require deep reasoning rather than simple keyword or\nsemantic matching. While LLM-based IR has shown great promise, the prevailing\nretrieve-then-rerank paradigm inherits the limitations of embedding-based\nretrieval; parametric generative approaches are difficult to update with new\ninformation; and long-context methods that place the entire corpus in context\nare computationally infeasible for large document collections. To address these\nchallenges, we introduce LATTICE, a hierarchical retrieval framework that\nenables an LLM to reason over and navigate large corpora with logarithmic\nsearch complexity by imposing a semantic tree structure on the corpus. Our\napproach consists of two stages: (1) an offline phase that organizes the corpus\ninto a semantic hierarchy via either a bottom-up agglomerative strategy or a\ntop-down divisive strategy using multi-level summaries and (2) an online\ntraversal phase where a search LLM navigates this tree. A central challenge in\nsuch LLM-guided search is that the model's relevance judgments are noisy,\ncontext-dependent, and unaware of the hierarchy, making cross-branch and\ncross-level comparisons difficult. To overcome this, we propose a traversal\nalgorithm that estimates calibrated latent relevance scores from local LLM\noutputs and aggregates them into a global path relevance metric. Our\ntraining-free framework achieves state-of-the-art zero-shot performance on the\nreasoning-intensive BRIGHT benchmark, demonstrating up to 9% improvement in\nRecall@100 and 5% in nDCG@10 over the next best zero-shot baseline.\nFurthermore, compared to the fine-tuned SOTA method DIVER-v2, LATTICE attains\ncomparable results on BRIGHT subsets that use a static corpus for evaluation.",
+  "hf_url": "https://huggingface.co/papers/2510.13217",
+  "arxiv_url": "https://arxiv.org/abs/2510.13217",
+  "published_at": "2025-10-15T07:05:17.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/nilesh2797/lattice",
+  "org": "google",
+  "tags": [
+    "LLM-based IR",
+    "retrieve-then-rerank",
+    "embedding-based retrieval",
+    "parametric generative approaches",
+    "long-context methods",
+    "hierarchical retrieval framework",
+    "semantic tree structure",
+    "offline phase",
+    "bottom-up agglomerative strategy",
+    "top-down divisive strategy",
+    "multi-level summaries",
+    "online traversal phase",
+    "search LLM",
+    "relevance judgments",
+    "latent relevance scores",
+    "global path relevance metric",
+    "zero-shot performance",
+    "BRIGHT benchmark",
+    "Recall@100",
+    "nDCG@10",
+    "DIVER-v2"
+  ],
+  "authors": [
+    "Nilesh Gupta",
+    "Wei-Cheng Chang",
+    "Ngot Bui",
+    "Cho-Jui Hsieh",
+    "Inderjit S. Dhillon"
+  ]
+}

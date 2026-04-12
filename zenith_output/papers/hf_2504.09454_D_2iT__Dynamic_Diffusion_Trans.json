@@ -1,0 +1,35 @@
+{
+  "id": "2504.09454",
+  "title": "D^2iT: Dynamic Diffusion Transformer for Accurate Image Generation",
+  "abstract": "Diffusion models are widely recognized for their ability to generate\nhigh-fidelity images. Despite the excellent performance and scalability of the\nDiffusion Transformer (DiT) architecture, it applies fixed compression across\ndifferent image regions during the diffusion process, disregarding the\nnaturally varying information densities present in these regions. However,\nlarge compression leads to limited local realism, while small compression\nincreases computational complexity and compromises global consistency,\nultimately impacting the quality of generated images. To address these\nlimitations, we propose dynamically compressing different image regions by\nrecognizing the importance of different regions, and introduce a novel\ntwo-stage framework designed to enhance the effectiveness and efficiency of\nimage generation: (1) Dynamic VAE (DVAE) at first stage employs a hierarchical\nencoder to encode different image regions at different downsampling rates,\ntailored to their specific information densities, thereby providing more\naccurate and natural latent codes for the diffusion process. (2) Dynamic\nDiffusion Transformer (D^2iT) at second stage generates images by predicting\nmulti-grained noise, consisting of coarse-grained (less latent code in smooth\nregions) and fine-grained (more latent codes in detailed regions), through an\nnovel combination of the Dynamic Grain Transformer and the Dynamic Content\nTransformer. The strategy of combining rough prediction of noise with detailed\nregions correction achieves a unification of global consistency and local\nrealism. Comprehensive experiments on various generation tasks validate the\neffectiveness of our approach. Code will be released at\nhttps://github.com/jiawn-creator/Dynamic-DiT.",
+  "hf_url": "https://huggingface.co/papers/2504.09454",
+  "arxiv_url": "https://arxiv.org/abs/2504.09454",
+  "published_at": "2025-04-13T06:33:28.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/jiawn-creator/Dynamic-DiT",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "Diffusion Transformer",
+    "Dynamic VAE",
+    "hierarchical encoder",
+    "downsampling rates",
+    "information densities",
+    "latent codes",
+    "Dynamic Diffusion Transformer",
+    "Dynamic Grain Transformer",
+    "Dynamic Content Transformer",
+    "multi-grained noise",
+    "coarse-grained",
+    "fine-grained",
+    "global consistency",
+    "local realism"
+  ],
+  "authors": [
+    "Weinan Jia",
+    "Mengqi Huang",
+    "Nan Chen",
+    "Lei Zhang",
+    "Zhendong Mao"
+  ]
+}

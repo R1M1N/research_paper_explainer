@@ -1,0 +1,39 @@
+{
+  "id": "2510.11712",
+  "title": "DiT360: High-Fidelity Panoramic Image Generation via Hybrid Training",
+  "abstract": "In this work, we propose DiT360, a DiT-based framework that performs hybrid\ntraining on perspective and panoramic data for panoramic image generation. For\nthe issues of maintaining geometric fidelity and photorealism in generation\nquality, we attribute the main reason to the lack of large-scale, high-quality,\nreal-world panoramic data, where such a data-centric view differs from prior\nmethods that focus on model design. Basically, DiT360 has several key modules\nfor inter-domain transformation and intra-domain augmentation, applied at both\nthe pre-VAE image level and the post-VAE token level. At the image level, we\nincorporate cross-domain knowledge through perspective image guidance and\npanoramic refinement, which enhance perceptual quality while regularizing\ndiversity and photorealism. At the token level, hybrid supervision is applied\nacross multiple modules, which include circular padding for boundary\ncontinuity, yaw loss for rotational robustness, and cube loss for distortion\nawareness. Extensive experiments on text-to-panorama, inpainting, and\noutpainting tasks demonstrate that our method achieves better boundary\nconsistency and image fidelity across eleven quantitative metrics. Our code is\navailable at https://github.com/Insta360-Research-Team/DiT360.",
+  "hf_url": "https://huggingface.co/papers/2510.11712",
+  "arxiv_url": "https://arxiv.org/abs/2510.11712",
+  "published_at": "2025-10-13T17:59:15.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/Insta360-Research-Team/DiT360",
+  "org": null,
+  "tags": [
+    "DiT",
+    "hybrid training",
+    "perspective data",
+    "panoramic data",
+    "geometric fidelity",
+    "photorealism",
+    "pre-VAE",
+    "post-VAE",
+    "cross-domain knowledge",
+    "perspective image guidance",
+    "panoramic refinement",
+    "perceptual quality",
+    "diversity",
+    "circular padding",
+    "yaw loss",
+    "cube loss",
+    "text-to-panorama",
+    "inpainting",
+    "outpainting"
+  ],
+  "authors": [
+    "Haoran Feng",
+    "Dizhe Zhang",
+    "Xiangtai Li",
+    "Bo Du",
+    "Lu Qi"
+  ]
+}

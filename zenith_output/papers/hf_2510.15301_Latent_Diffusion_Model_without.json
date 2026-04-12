@@ -1,0 +1,34 @@
+{
+  "id": "2510.15301",
+  "title": "Latent Diffusion Model without Variational Autoencoder",
+  "abstract": "Recent progress in diffusion-based visual generation has largely relied on\nlatent diffusion models with variational autoencoders (VAEs). While effective\nfor high-fidelity synthesis, this VAE+diffusion paradigm suffers from limited\ntraining efficiency, slow inference, and poor transferability to broader vision\ntasks. These issues stem from a key limitation of VAE latent spaces: the lack\nof clear semantic separation and strong discriminative structure. Our analysis\nconfirms that these properties are crucial not only for perception and\nunderstanding tasks, but also for the stable and efficient training of latent\ndiffusion models. Motivated by this insight, we introduce SVG, a novel latent\ndiffusion model without variational autoencoders, which leverages\nself-supervised representations for visual generation. SVG constructs a feature\nspace with clear semantic discriminability by leveraging frozen DINO features,\nwhile a lightweight residual branch captures fine-grained details for\nhigh-fidelity reconstruction. Diffusion models are trained directly on this\nsemantically structured latent space to facilitate more efficient learning. As\na result, SVG enables accelerated diffusion training, supports few-step\nsampling, and improves generative quality. Experimental results further show\nthat SVG preserves the semantic and discriminative capabilities of the\nunderlying self-supervised representations, providing a principled pathway\ntoward task-general, high-quality visual representations.",
+  "hf_url": "https://huggingface.co/papers/2510.15301",
+  "arxiv_url": "https://arxiv.org/abs/2510.15301",
+  "published_at": "2025-10-17T04:17:44.000Z",
+  "upvotes": 49,
+  "github_url": "https://github.com/shiml20/SVG",
+  "org": "KlingTeam",
+  "tags": [
+    "latent diffusion models",
+    "variational autoencoders",
+    "diffusion models",
+    "self-supervised representations",
+    "DINO features",
+    "residual branch",
+    "high-fidelity reconstruction",
+    "semantic discriminability",
+    "task-general",
+    "visual representations"
+  ],
+  "authors": [
+    "Minglei Shi",
+    "Haolin Wang",
+    "Wenzhao Zheng",
+    "Ziyang Yuan",
+    "Xiaoshi Wu",
+    "Xintao Wang",
+    "Pengfei Wan",
+    "Jie Zhou",
+    "Jiwen Lu"
+  ]
+}

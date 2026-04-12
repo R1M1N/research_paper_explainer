@@ -1,0 +1,35 @@
+{
+  "id": "2502.08524",
+  "title": "LLM Pretraining with Continuous Concepts",
+  "abstract": "Next token prediction has been the standard training objective used in large\nlanguage model pretraining. Representations are learned as a result of\noptimizing for token-level perplexity. We propose Continuous Concept Mixing\n(CoCoMix), a novel pretraining framework that combines discrete next token\nprediction with continuous concepts. Specifically, CoCoMix predicts continuous\nconcepts learned from a pretrained sparse autoencoder and mixes them into the\nmodel's hidden state by interleaving with token hidden representations. Through\nexperiments on multiple benchmarks, including language modeling and downstream\nreasoning tasks, we show that CoCoMix is more sample efficient and consistently\noutperforms standard next token prediction, knowledge distillation and\ninserting pause tokens. We find that combining both concept learning and\ninterleaving in an end-to-end framework is critical to performance gains.\nFurthermore, CoCoMix enhances interpretability and steerability by allowing\ndirect inspection and modification of the predicted concept, offering a\ntransparent way to guide the model's internal reasoning process.",
+  "hf_url": "https://huggingface.co/papers/2502.08524",
+  "arxiv_url": "https://arxiv.org/abs/2502.08524",
+  "published_at": "2025-02-12T16:00:11.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/facebookresearch/RAM",
+  "org": null,
+  "tags": [
+    "Continuous Concept Mixing",
+    "CoCoMix",
+    "sparse autoencoder",
+    "next token prediction",
+    "knowledge distillation",
+    "pause tokens",
+    "concept learning",
+    "interleaving",
+    "interpretability",
+    "steerability"
+  ],
+  "authors": [
+    "Jihoon Tack",
+    "Jack Lanchantin",
+    "Jane Yu",
+    "Andrew Cohen",
+    "Ilia Kulikov",
+    "Janice Lan",
+    "Shibo Hao",
+    "Yuandong Tian",
+    "Jason Weston",
+    "Xian Li"
+  ]
+}

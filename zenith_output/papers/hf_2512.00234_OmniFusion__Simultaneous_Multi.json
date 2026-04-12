@@ -1,0 +1,30 @@
+{
+  "id": "2512.00234",
+  "title": "OmniFusion: Simultaneous Multilingual Multimodal Translations via Modular Fusion",
+  "abstract": "There has been significant progress in open-source text-only translation large language models (LLMs) with better language coverage and quality. However, these models can be only used in cascaded pipelines for speech translation (ST), performing automatic speech recognition first followed by translation. This introduces additional latency, which is particularly critical in simultaneous ST (SimulST), and prevents the model from exploiting multimodal context, such as images, which can aid disambiguation. Pretrained multimodal foundation models (MMFMs) already possess strong perception and reasoning capabilities across multiple modalities, but generally lack the multilingual coverage and specialized translation performance of dedicated translation LLMs. To build an effective multimodal translation system, we propose an end-to-end approach that fuses MMFMs with translation LLMs. We introduce a novel fusion strategy that connects hidden states from multiple layers of a pretrained MMFM to a translation LLM, enabling joint end-to-end training. The resulting model, OmniFusion, built on Omni 2.5-7B as the MMFM and SeedX PPO-7B as the translation LLM, can perform speech-to-text, speech-and-image-to-text, and text-and-image-to-text translation. Experiments demonstrate that OmniFusion effectively leverages both audio and visual inputs, achieves a 1-second latency reduction in SimulST compared to cascaded pipelines and also improves the overall translation qualityCode is available at https://github.com/saikoneru/OmniFusion.",
+  "hf_url": "https://huggingface.co/papers/2512.00234",
+  "arxiv_url": "https://arxiv.org/abs/2512.00234",
+  "published_at": "2025-11-28T22:39:12.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/saikoneru/OmniFusion",
+  "org": "kit-isl-ai4lt",
+  "tags": [
+    "multimodal foundation models",
+    "MMFMs",
+    "translation LLMs",
+    "end-to-end approach",
+    "fusion strategy",
+    "hidden states",
+    "joint end-to-end training",
+    "speech-to-text",
+    "speech-and-image-to-text",
+    "text-and-image-to-text translation",
+    "simultaneous speech translation",
+    "SimulST"
+  ],
+  "authors": [
+    "Sai Koneru",
+    "Matthias Huck",
+    "Jan Niehues"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2506.21718",
+  "title": "Performance Prediction for Large Systems via Text-to-Text Regression",
+  "abstract": "In many industries, predicting metric outcomes of large systems is a\nfundamental problem, driven largely by traditional tabular regression. However,\nsuch methods struggle on complex systems data in the wild such as configuration\nfiles or system logs, where feature engineering is often infeasible. We propose\ntext-to-text regression as a general, scalable alternative. For predicting\nresource efficiency on Borg, Google's massive compute cluster scheduling\nsystem, a 60M parameter encoder-decoder, trained from random initialization,\nachieves up to a near perfect 0.99 (0.9 average) rank correlation across the\nentire fleet, and 100x lower MSE than tabular approaches. The model also easily\nadapts to new tasks in only 500 few-shot examples and captures the densities of\ncomplex outcome distributions. Ablation studies highlight the importance of\nusing encoders, increasing sequence length, and the model's inherent\nuncertainty quantification. These findings pave the way for universal\nsimulators of real-world outcomes.",
+  "hf_url": "https://huggingface.co/papers/2506.21718",
+  "arxiv_url": "https://arxiv.org/abs/2506.21718",
+  "published_at": "2025-06-26T19:10:08.000Z",
+  "upvotes": 6,
+  "github_url": null,
+  "org": "google",
+  "tags": [
+    "text-to-text regression",
+    "encoder-decoder",
+    "feature engineering",
+    "few-shot learning",
+    "rank correlation",
+    "mean squared error",
+    "uncertainty quantification",
+    "universal simulators"
+  ],
+  "authors": [
+    "Yash Akhauri",
+    "Bryan Lewandowski",
+    "Cheng-Hsi Lin",
+    "Adrian N. Reyes",
+    "Grant C. Forbes",
+    "Arissa Wongpanich",
+    "Bangding Yang",
+    "Mohamed S. Abdelfattah",
+    "Sagi Perel",
+    "Xingyou Song"
+  ]
+}

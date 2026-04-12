@@ -1,0 +1,33 @@
+{
+  "id": "2503.04598",
+  "title": "HybridNorm: Towards Stable and Efficient Transformer Training via Hybrid\n  Normalization",
+  "abstract": "Transformers have become the de facto architecture for a wide range of\nmachine learning tasks, particularly in large language models (LLMs). Despite\ntheir remarkable performance, challenges remain in training deep transformer\nnetworks, especially regarding the location of layer normalization. While\nPre-Norm structures facilitate easier training due to their more prominent\nidentity path, they often yield suboptimal performance compared to Post-Norm.\nIn this paper, we propose HybridNorm, a straightforward yet\neffective hybrid normalization strategy that integrates the advantages of both\nPre-Norm and Post-Norm approaches. Specifically, HybridNorm employs QKV\nnormalization within the attention mechanism and Post-Norm in the feed-forward\nnetwork (FFN) of each transformer block. This design not only stabilizes\ntraining but also enhances performance, particularly in the context of LLMs.\nComprehensive experiments in both dense and sparse architectures show that\nHybridNorm consistently outperforms both Pre-Norm and Post-Norm approaches,\nachieving state-of-the-art results across various benchmarks. These findings\nhighlight the potential of HybridNorm as a more stable and effective technique\nfor improving the training and performance of deep transformer models. %Code\nwill be made publicly available. Code is available at\nhttps://github.com/BryceZhuo/HybridNorm.",
+  "hf_url": "https://huggingface.co/papers/2503.04598",
+  "arxiv_url": "https://arxiv.org/abs/2503.04598",
+  "published_at": "2025-03-06T16:40:48.000Z",
+  "upvotes": 21,
+  "github_url": "https://github.com/BryceZhuo/HybridNorm",
+  "org": null,
+  "tags": [
+    "transformers",
+    "layer normalization",
+    "Pre-Norm",
+    "Post-Norm",
+    "HybridNorm",
+    "attention mechanism",
+    "feed-forward network",
+    "dense architectures",
+    "sparse architectures",
+    "state-of-the-art results"
+  ],
+  "authors": [
+    "Zhijian Zhuo",
+    "Yutao Zeng",
+    "Ya Wang",
+    "Sijun Zhang",
+    "Jian Yang",
+    "Xiaoqing Li",
+    "Xun Zhou",
+    "Jinwen Ma"
+  ]
+}

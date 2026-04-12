@@ -1,0 +1,35 @@
+{
+  "id": "2509.23379",
+  "title": "CCD: Mitigating Hallucinations in Radiology MLLMs via Clinical\n  Contrastive Decoding",
+  "abstract": "Multimodal large language models (MLLMs) have recently achieved remarkable\nprogress in radiology by integrating visual perception with natural language\nunderstanding. However, they often generate clinically unsupported\ndescriptions, known as medical hallucinations, which pose serious risks in\nmedical applications that demand accuracy and image-grounded outputs. Through\nempirical analysis, we find that prompt-induced hallucinations remain prevalent\nin radiology MLLMs, largely due to over-sensitivity to clinical sections. To\naddress this, we introduce Clinical Contrastive Cecoding (CCD), a training-free\nand retrieval-free inference framework that integrates structured clinical\nsignals from task-specific radiology expert models. CCD introduces a dual-stage\ncontrastive mechanism to refine token-level logits during generation, thereby\nenhancing clinical fidelity without modifying the base MLLM. Experiments on\nthree datasets and multiple models demonstrate that CCD consistently improves\noverall performance on radiology report generation (RRG). On the MIMIC-CXR\ndataset, it yields up to a 17% improvement in RadGraph-F1 when applied to\nstate-of-the-art RRG models. Our approach provides a lightweight and\ngeneralisable solution for mitigating medical hallucinations, effectively\nbridging expert models and MLLMs in radiology.",
+  "hf_url": "https://huggingface.co/papers/2509.23379",
+  "arxiv_url": "https://arxiv.org/abs/2509.23379",
+  "published_at": "2025-09-27T16:01:09.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/X-iZhang/CCD",
+  "org": "UniversityofGlasgow",
+  "tags": [
+    "multimodal large language models",
+    "MLLMs",
+    "radiology",
+    "visual perception",
+    "natural language understanding",
+    "medical hallucinations",
+    "prompt-induced hallucinations",
+    "clinical sections",
+    "Clinical Contrastive Cecoding",
+    "CCD",
+    "dual-stage contrastive mechanism",
+    "token-level logits",
+    "radiology report generation",
+    "RRG",
+    "MIMIC-CXR dataset",
+    "RadGraph-F1"
+  ],
+  "authors": [
+    "Xi Zhang",
+    "Zaiqiao Meng",
+    "Jake Lever",
+    "Edmond S. L. Ho"
+  ]
+}

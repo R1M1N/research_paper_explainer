@@ -1,0 +1,29 @@
+{
+  "id": "2506.20512",
+  "title": "OctoThinker: Mid-training Incentivizes Reinforcement Learning Scaling",
+  "abstract": "Different base language model families, such as Llama and Qwen, exhibit\ndivergent behaviors during post-training with reinforcement learning (RL),\nespecially on reasoning-intensive tasks. What makes a base language model\nsuitable for reinforcement learning? Gaining deeper insight into this question\nis essential for developing RL-scalable foundation models of the next\ngeneration. In this work, we investigate how mid-training strategies shape RL\ndynamics, focusing on two representative model families: Qwen and Llama. Our\nstudy reveals that (1) high-quality mathematical corpora, such as\nMegaMath-Web-Pro, significantly improve both base model and RL performance,\nwhile existing alternatives (e.g., FineMath-4plus) fail to do so; (2) further\nadding QA-style data, particularly long chain-of-thought (CoT) reasoning\nexamples, enhances RL outcomes, and instruction data further unlocks this\neffect; (3) while long-CoT improves reasoning depth, it can also induce\nverbosity of model responses and unstability of RL training, underscoring the\nimportance of data formatting; (4) scaling mid-training consistently leads to\nstronger downstream RL performance. Building on these insights, we introduce a\ntwo-stage mid-training strategy, Stable-then-Decay, in which base models are\nfirst trained on 200B tokens with a constant learning rate, followed by 20B\ntokens across three CoT-focused branches with learning rate decay. This yields\nOctoThinker, a family of models demonstrating strong RL compatibility and\nclosing the performance gap with more RL-friendly model families, i.e., Qwen.\nWe hope our work will help shape pre-training strategies for foundation models\nin the RL era. To support further research, we release our open-source models\nalong with a curated math reasoning-intensive corpus of over 70 billion tokens\n(i.e., MegaMath-Web-Pro-Max).",
+  "hf_url": "https://huggingface.co/papers/2506.20512",
+  "arxiv_url": "https://arxiv.org/abs/2506.20512",
+  "published_at": "2025-06-25T14:58:13.000Z",
+  "upvotes": 47,
+  "github_url": "https://github.com/GAIR-NLP/OctoThinker",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "base language model",
+    "mid-training strategy",
+    "MegaMath-Web-Pro",
+    "QA-style data",
+    "chain-of-thought (CoT) reasoning",
+    "data formatting",
+    "learning rate decay",
+    "OctoThinker",
+    "MegaMath-Web-Pro-Max"
+  ],
+  "authors": [
+    "Zengzhi Wang",
+    "Fan Zhou",
+    "Xuefeng Li",
+    "Pengfei Liu"
+  ]
+}

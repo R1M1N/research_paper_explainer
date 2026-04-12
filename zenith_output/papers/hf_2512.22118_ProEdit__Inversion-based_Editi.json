@@ -1,0 +1,21 @@
+{
+  "id": "2512.22118",
+  "title": "ProEdit: Inversion-based Editing From Prompts Done Right",
+  "abstract": "Inversion-based visual editing provides an effective and training-free way to edit an image or a video based on user instructions. Existing methods typically inject source image information during the sampling process to maintain editing consistency. However, this sampling strategy overly relies on source information, which negatively affects the edits in the target image (e.g., failing to change the subject's atributes like pose, number, or color as instructed). In this work, we propose ProEdit to address this issue both in the attention and the latent aspects. In the attention aspect, we introduce KV-mix, which mixes KV features of the source and the target in the edited region, mitigating the influence of the source image on the editing region while maintaining background consistency. In the latent aspect, we propose Latents-Shift, which perturbs the edited region of the source latent, eliminating the influence of the inverted latent on the sampling. Extensive experiments on several image and video editing benchmarks demonstrate that our method achieves SOTA performance. In addition, our design is plug-and-play, which can be seamlessly integrated into existing inversion and editing methods, such as RF-Solver, FireFlow and UniEdit.",
+  "hf_url": "https://huggingface.co/papers/2512.22118",
+  "arxiv_url": "https://arxiv.org/abs/2512.22118",
+  "published_at": "2025-12-26T18:59:14.000Z",
+  "upvotes": 18,
+  "github_url": "https://github.com/iSEE-Laboratory/ProEdit",
+  "org": null,
+  "tags": [],
+  "authors": [
+    "Zhi Ouyang",
+    "Dian Zheng",
+    "Xiao-Ming Wu",
+    "Jian-Jian Jiang",
+    "Kun-Yu Lin",
+    "Jingke Meng",
+    "Wei-Shi Zheng"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2501.06842",
+  "title": "SPAM: Spike-Aware Adam with Momentum Reset for Stable LLM Training",
+  "abstract": "Large Language Models (LLMs) have demonstrated exceptional performance across\ndiverse tasks, yet their training remains highly resource-intensive and\nsusceptible to critical challenges such as training instability. A predominant\nsource of this instability stems from gradient and loss spikes, which disrupt\nthe learning process, often leading to costly interventions like checkpoint\nrecovery and experiment restarts, further amplifying inefficiencies. This paper\npresents a comprehensive investigation into gradient spikes observed during LLM\ntraining, revealing their prevalence across multiple architectures and\ndatasets. Our analysis shows that these spikes can be up to 1000times larger\nthan typical gradients, substantially deteriorating model performance. To\naddress this issue, we propose Spike-Aware Adam with Momentum Reset SPAM, a\nnovel optimizer designed to counteract gradient spikes through momentum reset\nand spike-aware gradient clipping. Extensive experiments, including both\npre-training and fine-tuning, demonstrate that SPAM consistently surpasses Adam\nand its variants across various tasks, including (1) LLM pre-training from 60M\nto 1B, (2) 4-bit LLM pre-training,(3) reinforcement learning, and (4) Time\nSeries Forecasting. Additionally, SPAM facilitates memory-efficient training by\nenabling sparse momentum, where only a subset of momentum terms are maintained\nand updated. When operating under memory constraints, SPAM outperforms\nstate-of-the-art memory-efficient optimizers such as GaLore and Adam-Mini. Our\nwork underscores the importance of mitigating gradient spikes in LLM training\nand introduces an effective optimization strategy that enhances both training\nstability and resource efficiency at scale. Code is available at\nhttps://github.com/TianjinYellow/SPAM-Optimizer.git",
+  "hf_url": "https://huggingface.co/papers/2501.06842",
+  "arxiv_url": "https://arxiv.org/abs/2501.06842",
+  "published_at": "2025-01-12T15:21:22.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/tianjinyellow/spam-optimizer",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "gradient spikes",
+    "loss spikes",
+    "Spike-Aware Adam with Momentum Reset SPAM",
+    "momentum reset",
+    "spike-aware gradient clipping",
+    "memory-efficient training",
+    "sparse momentum",
+    "GaLore",
+    "Adam-Mini"
+  ],
+  "authors": [
+    "Tianjin Huang",
+    "Ziquan Zhu",
+    "Gaojie Jin",
+    "Lu Liu",
+    "Zhangyang Wang",
+    "Shiwei Liu"
+  ]
+}

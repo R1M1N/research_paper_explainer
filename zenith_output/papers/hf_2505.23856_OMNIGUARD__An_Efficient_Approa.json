@@ -1,0 +1,35 @@
+{
+  "id": "2505.23856",
+  "title": "OMNIGUARD: An Efficient Approach for AI Safety Moderation Across\n  Modalities",
+  "abstract": "The emerging capabilities of large language models (LLMs) have sparked\nconcerns about their immediate potential for harmful misuse. The core approach\nto mitigate these concerns is the detection of harmful queries to the model.\nCurrent detection approaches are fallible, and are particularly susceptible to\nattacks that exploit mismatched generalization of model capabilities (e.g.,\nprompts in low-resource languages or prompts provided in non-text modalities\nsuch as image and audio). To tackle this challenge, we propose OMNIGUARD, an\napproach for detecting harmful prompts across languages and modalities. Our\napproach (i) identifies internal representations of an LLM/MLLM that are\naligned across languages or modalities and then (ii) uses them to build a\nlanguage-agnostic or modality-agnostic classifier for detecting harmful\nprompts. OMNIGUARD improves harmful prompt classification accuracy by 11.57\\%\nover the strongest baseline in a multilingual setting, by 20.44\\% for\nimage-based prompts, and sets a new SOTA for audio-based prompts. By\nrepurposing embeddings computed during generation, OMNIGUARD is also very\nefficient (approx 120 times faster than the next fastest baseline). Code\nand data are available at: https://github.com/vsahil/OmniGuard.",
+  "hf_url": "https://huggingface.co/papers/2505.23856",
+  "arxiv_url": "https://arxiv.org/abs/2505.23856",
+  "published_at": "2025-05-29T05:25:27.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/vsahil/omniguard",
+  "org": null,
+  "tags": [
+    "large language models",
+    "LLMs",
+    "MLLMs",
+    "harmful queries",
+    "OMNIGUARD",
+    "language-agnostic classifier",
+    "modality-agnostic classifier",
+    "harmful prompts",
+    "multilingual setting",
+    "image-based prompts",
+    "audio-based prompts",
+    "embeddings",
+    "generation"
+  ],
+  "authors": [
+    "Sahil Verma",
+    "Keegan Hines",
+    "Jeff Bilmes",
+    "Charlotte Siska",
+    "Luke Zettlemoyer",
+    "Hila Gonen",
+    "Chandan Singh"
+  ]
+}

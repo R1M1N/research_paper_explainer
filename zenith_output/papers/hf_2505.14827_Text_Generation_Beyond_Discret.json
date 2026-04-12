@@ -1,0 +1,25 @@
+{
+  "id": "2505.14827",
+  "title": "Text Generation Beyond Discrete Token Sampling",
+  "abstract": "In standard autoregressive generation, an LLM predicts the next-token\ndistribution, samples a discrete token, and then discards the distribution,\npassing only the sampled token as new input. To preserve this distribution's\nrich information, we propose Mixture of Inputs (MoI), a training-free method\nfor autoregressive generation. After generating a token following the standard\nparadigm, we construct a new input that blends the generated discrete token\nwith the previously discarded token distribution. Specifically, we employ a\nBayesian estimation method that treats the token distribution as the prior, the\nsampled token as the observation, and replaces the conventional one-hot vector\nwith the continuous posterior expectation as the new model input. MoI allows\nthe model to maintain a richer internal representation throughout the\ngeneration process, resulting in improved text quality and reasoning\ncapabilities. On mathematical reasoning, code generation, and PhD-level QA\ntasks, MoI consistently improves performance across multiple models including\nQwQ-32B, Nemotron-Super-49B, Gemma-3-27B, and DAPO-Qwen-32B, with no additional\ntraining and negligible computational overhead.",
+  "hf_url": "https://huggingface.co/papers/2505.14827",
+  "arxiv_url": "https://arxiv.org/abs/2505.14827",
+  "published_at": "2025-05-20T18:41:46.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/EvanZhuang/mixinputs",
+  "org": null,
+  "tags": [
+    "Mixture of Inputs (MoI)",
+    "autoregressive generation",
+    "token distribution",
+    "Bayesian estimation",
+    "posterior expectation"
+  ],
+  "authors": [
+    "Yufan Zhuang",
+    "Liyuan Liu",
+    "Chandan Singh",
+    "Jingbo Shang",
+    "Jianfeng Gao"
+  ]
+}

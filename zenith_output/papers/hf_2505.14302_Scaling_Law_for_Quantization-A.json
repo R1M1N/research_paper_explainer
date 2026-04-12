@@ -1,0 +1,36 @@
+{
+  "id": "2505.14302",
+  "title": "Scaling Law for Quantization-Aware Training",
+  "abstract": "Large language models (LLMs) demand substantial computational and memory\nresources, creating deployment challenges. Quantization-aware training (QAT)\naddresses these challenges by reducing model precision while maintaining\nperformance. However, the scaling behavior of QAT, especially at 4-bit\nprecision (W4A4), is not well understood. Existing QAT scaling laws often\nignore key factors such as the number of training tokens and quantization\ngranularity, which limits their applicability. This paper proposes a unified\nscaling law for QAT that models quantization error as a function of model size,\ntraining data volume, and quantization group size. Through 268 QAT experiments,\nwe show that quantization error decreases as model size increases, but rises\nwith more training tokens and coarser quantization granularity. To identify the\nsources of W4A4 quantization error, we decompose it into weight and activation\ncomponents. Both components follow the overall trend of W4A4 quantization\nerror, but with different sensitivities. Specifically, weight quantization\nerror increases more rapidly with more training tokens. Further analysis shows\nthat the activation quantization error in the FC2 layer, caused by outliers, is\nthe primary bottleneck of W4A4 QAT quantization error. By applying\nmixed-precision quantization to address this bottleneck, we demonstrate that\nweight and activation quantization errors can converge to similar levels.\nAdditionally, with more training data, weight quantization error eventually\nexceeds activation quantization error, suggesting that reducing weight\nquantization error is also important in such scenarios. These findings offer\nkey insights for improving QAT research and development.",
+  "hf_url": "https://huggingface.co/papers/2505.14302",
+  "arxiv_url": "https://arxiv.org/abs/2505.14302",
+  "published_at": "2025-05-20T12:54:43.000Z",
+  "upvotes": 76,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "quantization-aware training",
+    "QAT",
+    "quantization error",
+    "model size",
+    "training tokens",
+    "quantization granularity",
+    "weight quantization",
+    "activation quantization",
+    "mixed-precision quantization",
+    "FC2 layer"
+  ],
+  "authors": [
+    "Mengzhao Chen",
+    "Chaoyi Zhang",
+    "Jing Liu",
+    "Yutao Zeng",
+    "Zeyue Xue",
+    "Zhiheng Liu",
+    "Yunshui Li",
+    "Jin Ma",
+    "Jie Huang",
+    "Xun Zhou",
+    "Ping Luo"
+  ]
+}

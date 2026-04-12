@@ -1,0 +1,32 @@
+{
+  "id": "2601.21420",
+  "title": "ConceptMoE: Adaptive Token-to-Concept Compression for Implicit Compute Allocation",
+  "abstract": "Large language models allocate uniform computation across all tokens, ignoring that some sequences are trivially predictable while others require deep reasoning. We introduce ConceptMoE, which dynamically merges semantically similar tokens into concept representations, performing implicit token-level compute allocation. A learnable chunk module identifies optimal boundaries by measuring inter-token similarity, compressing sequences by a target ratio R before they enter the compute-intensive concept model. Crucially, the MoE architecture enables controlled evaluation: we reallocate saved computation to match baseline activated FLOPs (excluding attention map computation) and total parameters, isolating genuine architectural benefits. Under these conditions, ConceptMoE consistently outperforms standard MoE across language and vision-language tasks, achieving +0.9 points on language pretraining, +2.3 points on long context understanding, and +0.6 points on multimodal benchmarks. When converting pretrained MoE during continual training with layer looping, gains reach +5.5 points, demonstrating practical applicability. Beyond performance, ConceptMoE reduces attention computation by up to R^2times and KV cache by Rtimes. At R=2, empirical measurements show prefill speedups reaching 175\\% and decoding speedups up to 117\\% on long sequences. The minimal architectural modifications enable straightforward integration into existing MoE, demonstrating that adaptive concept-level processing fundamentally improves both effectiveness and efficiency of large language models.",
+  "hf_url": "https://huggingface.co/papers/2601.21420",
+  "arxiv_url": "https://arxiv.org/abs/2601.21420",
+  "published_at": "2026-01-29T08:58:22.000Z",
+  "upvotes": 42,
+  "github_url": "https://github.com/ZihaoHuang-notabot/ConceptMoE",
+  "org": "ByteDance-Seed",
+  "tags": [
+    "ConceptMoE",
+    "token-level compute allocation",
+    "semantically similar tokens",
+    "concept representations",
+    "learnable chunk module",
+    "inter-token similarity",
+    "MoE architecture",
+    "attention computation",
+    "KV cache",
+    "layer looping",
+    "prefill speedups",
+    "decoding speedups"
+  ],
+  "authors": [
+    "Zihao Huang",
+    "Jundong Zhou",
+    "Xingwei Qu",
+    "Qiyang Min",
+    "Ge Zhang"
+  ]
+}

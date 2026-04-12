@@ -1,0 +1,29 @@
+{
+  "id": "2507.08776",
+  "title": "CLiFT: Compressive Light-Field Tokens for Compute-Efficient and Adaptive\n  Neural Rendering",
+  "abstract": "This paper proposes a neural rendering approach that represents a scene as\n\"compressed light-field tokens (CLiFTs)\", retaining rich appearance and\ngeometric information of a scene. CLiFT enables compute-efficient rendering by\ncompressed tokens, while being capable of changing the number of tokens to\nrepresent a scene or render a novel view with one trained network. Concretely,\ngiven a set of images, multi-view encoder tokenizes the images with the camera\nposes. Latent-space K-means selects a reduced set of rays as cluster centroids\nusing the tokens. The multi-view ``condenser'' compresses the information of\nall the tokens into the centroid tokens to construct CLiFTs. At test time,\ngiven a target view and a compute budget (i.e., the number of CLiFTs), the\nsystem collects the specified number of nearby tokens and synthesizes a novel\nview using a compute-adaptive renderer. Extensive experiments on RealEstate10K\nand DL3DV datasets quantitatively and qualitatively validate our approach,\nachieving significant data reduction with comparable rendering quality and the\nhighest overall rendering score, while providing trade-offs of data size,\nrendering quality, and rendering speed.",
+  "hf_url": "https://huggingface.co/papers/2507.08776",
+  "arxiv_url": "https://arxiv.org/abs/2507.08776",
+  "published_at": "2025-07-11T17:38:52.000Z",
+  "upvotes": 55,
+  "github_url": "https://github.com/eric-zqwang/CLiFT",
+  "org": null,
+  "tags": [
+    "neural rendering",
+    "compressed light-field tokens",
+    "CLiFTs",
+    "multi-view encoder",
+    "latent-space K-means",
+    "condenser",
+    "compute-adaptive renderer",
+    "RealEstate10K",
+    "DL3DV datasets"
+  ],
+  "authors": [
+    "Zhengqing Wang",
+    "Yuefan Wu",
+    "Jiacheng Chen",
+    "Fuyang Zhang",
+    "Yasutaka Furukawa"
+  ]
+}

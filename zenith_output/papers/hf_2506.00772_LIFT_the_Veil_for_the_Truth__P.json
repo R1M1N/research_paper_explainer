@@ -1,0 +1,37 @@
+{
+  "id": "2506.00772",
+  "title": "LIFT the Veil for the Truth: Principal Weights Emerge after Rank\n  Reduction for Reasoning-Focused Supervised Fine-Tuning",
+  "abstract": "Recent studies have shown that supervised fine-tuning of LLMs on a small\nnumber of high-quality datasets can yield strong reasoning capabilities.\nHowever, full fine-tuning (Full FT), while powerful, is computationally\nexpensive and susceptible to overfitting and catastrophic forgetting,\nparticularly when data is limited. Sparse fine-tuning, which previously\nachieved notable success by updating only a small subset of model parameters,\noffers a promising trade-off between efficiency and effectiveness. Yet, it has\nlagged behind in the LLM era due to the difficulty of identifying parameters\ntruly critical for reasoning. In this work, we state that weights with the\nlargest magnitude after low-rank approximation are critical weights for\nfine-tuning, which we call Principal Weights. Surprisingly, while\nmagnitude-based sparse fine-tuning performs poorly as a baseline on LLM\nfine-tuning, it becomes highly effective after rank reduction. These insights\nmotivate our method: Low-rank Informed Sparse Fine-Tuning (LIFT). LIFT only\nupdates the top 5% Principal Weights throughout training and consistently\nachieves better performance on reasoning tasks than Full FT, while maintaining\nmemory efficiency on par with popular parameter-efficient fine-tuning methods.\nIn addition to strong performance on target domains such as arithmetic\nreasoning, LIFT also retains up to 20% more source-domain knowledge, compared\nto Full FT and LoRA. Our code is available at:\nhttps://github.com/zihanghliu/LIFT.",
+  "hf_url": "https://huggingface.co/papers/2506.00772",
+  "arxiv_url": "https://arxiv.org/abs/2506.00772",
+  "published_at": "2025-06-01T01:31:50.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/zihanghliu/LIFT",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "supervised fine-tuning",
+    "full fine-tuning",
+    "sparse fine-tuning",
+    "low-rank approximation",
+    "Principal Weights",
+    "Low-rank Informed Sparse Fine-Tuning",
+    "LIFT",
+    "memory efficiency",
+    "parameter-efficient fine-tuning",
+    "reasoning tasks",
+    "arithmetic reasoning",
+    "source-domain knowledge",
+    "LoRA"
+  ],
+  "authors": [
+    "Zihang Liu",
+    "Tianyu Pang",
+    "Oleg Balabanov",
+    "Chaoqun Yang",
+    "Tianjin Huang",
+    "Lu Yin",
+    "Yaoqing Yang",
+    "Shiwei Liu"
+  ]
+}

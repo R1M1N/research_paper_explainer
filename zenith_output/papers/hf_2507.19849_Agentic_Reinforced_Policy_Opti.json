@@ -1,0 +1,41 @@
+{
+  "id": "2507.19849",
+  "title": "Agentic Reinforced Policy Optimization",
+  "abstract": "Large-scale reinforcement learning with verifiable rewards (RLVR) has\ndemonstrated its effectiveness in harnessing the potential of large language\nmodels (LLMs) for single-turn reasoning tasks. In realistic reasoning\nscenarios, LLMs can often utilize external tools to assist in task-solving\nprocesses. However, current RL algorithms inadequately balance the models'\nintrinsic long-horizon reasoning capabilities and their proficiency in\nmulti-turn tool interactions. To bridge this gap, we propose Agentic Reinforced\nPolicy Optimization (ARPO), a novel agentic RL algorithm tailored for training\nmulti-turn LLM-based agents. Through preliminary experiments, we observe that\nLLMs tend to exhibit highly uncertain behavior, characterized by an increase in\nthe entropy distribution of generated tokens, immediately following\ninteractions with external tools. Motivated by this observation, ARPO\nincorporates an entropy-based adaptive rollout mechanism, dynamically balancing\nglobal trajectory sampling and step-level sampling, thereby promoting\nexploration at steps with high uncertainty after tool usage. By integrating an\nadvantage attribution estimation, ARPO enables LLMs to internalize advantage\ndifferences in stepwise tool-use interactions. Our experiments across 13\nchallenging benchmarks in computational reasoning, knowledge reasoning, and\ndeep search domains demonstrate ARPO's superiority over trajectory-level RL\nalgorithms. Remarkably, ARPO achieves improved performance using only half of\nthe tool-use budget required by existing methods, offering a scalable solution\nfor aligning LLM-based agents with real-time dynamic environments. Our code and\ndatasets are released at https://github.com/dongguanting/ARPO",
+  "hf_url": "https://huggingface.co/papers/2507.19849",
+  "arxiv_url": "https://arxiv.org/abs/2507.19849",
+  "published_at": "2025-07-26T07:53:11.000Z",
+  "upvotes": 158,
+  "github_url": "https://github.com/dongguanting/ARPO",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "verifiable rewards",
+    "large language models",
+    "single-turn reasoning",
+    "multi-turn reasoning",
+    "external tools",
+    "Agentic Reinforced Policy Optimization",
+    "entropy-based adaptive rollout",
+    "advantage attribution estimation",
+    "computational reasoning",
+    "knowledge reasoning",
+    "deep search domains"
+  ],
+  "authors": [
+    "Guanting Dong",
+    "Hangyu Mao",
+    "Kai Ma",
+    "Licheng Bao",
+    "Yifei Chen",
+    "Zhongyuan Wang",
+    "Zhongxia Chen",
+    "Jiazhen Du",
+    "Huiyang Wang",
+    "Fuzheng Zhang",
+    "Guorui Zhou",
+    "Yutao Zhu",
+    "Ji-Rong Wen",
+    "Zhicheng Dou"
+  ]
+}

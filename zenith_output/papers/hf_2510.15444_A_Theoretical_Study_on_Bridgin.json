@@ -1,0 +1,31 @@
+{
+  "id": "2510.15444",
+  "title": "A Theoretical Study on Bridging Internal Probability and\n  Self-Consistency for LLM Reasoning",
+  "abstract": "Test-time scaling seeks to improve the reasoning performance of large\nlanguage models (LLMs) by adding computational resources. A prevalent approach\nwithin the field is sampling-based test-time scaling methods, which enhance\nreasoning by generating multiple reasoning paths for a given input during\ninference. However, despite its practical success, the theoretical foundations\nremain underexplored. In this paper, we provide the first theoretical framework\nfor analyzing sampling-based test-time scaling methods, grounded in the\nperspective of confidence estimation. Based on the framework, we analyze two\ndominant paradigms: self-consistency and perplexity, and reveal key\nlimitations: self-consistency suffers from high estimation error while\nperplexity exhibits substantial modeling error and possible degradation of the\nestimation error convergence. To address these limitations, we introduce RPC, a\nhybrid method that leverages our theoretical insights through two key\ncomponents: Perplexity Consistency and Reasoning Pruning. Perplexity\nConsistency combines the strengths of self-consistency and perplexity, boosting\nthe convergence rate of estimation error from linear to exponential while\npreserving model error. Reasoning Pruning prevents degradation by eliminating\nlow-probability reasoning paths. Both theoretical analysis and empirical\nresults across seven benchmark datasets demonstrate that RPC has a strong\npotential for reducing reasoning error. Notably, RPC achieves reasoning\nperformance comparable to self-consistency while not only enhancing confidence\nreliability but also reducing sampling costs by 50%. The code and resources are\navailable at https://wnjxyk.github.io/RPC.",
+  "hf_url": "https://huggingface.co/papers/2510.15444",
+  "arxiv_url": "https://arxiv.org/abs/2510.15444",
+  "published_at": "2025-10-17T08:59:30.000Z",
+  "upvotes": 148,
+  "github_url": "https://github.com/WNJXYK/RPC",
+  "org": "LAMDA-NeSy",
+  "tags": [
+    "sampling-based test-time scaling",
+    "large language models",
+    "self-consistency",
+    "perplexity",
+    "Perplexity Consistency",
+    "Reasoning Pruning",
+    "confidence estimation",
+    "reasoning error",
+    "benchmark datasets"
+  ],
+  "authors": [
+    "Zhi Zhou",
+    "Yuhao Tan",
+    "Zenan Li",
+    "Yuan Yao",
+    "Lan-Zhe Guo",
+    "Yu-Feng Li",
+    "Xiaoxing Ma"
+  ]
+}

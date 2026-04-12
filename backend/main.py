@@ -1,6 +1,9 @@
 """
 Research Paper Explainer Backend
-Comprehensive system for explaining and comparing research papers using AI
+Comprehensive system for explaining and comparing research papers using AI.
+
+Integrated with zenith_cortex MissionController (Batch 2.1) for autonomous,
+self-healing research workflows via the MissionBridge adapter.
 """
 
 import os
@@ -18,6 +21,7 @@ from fastapi import FastAPI, HTTPException, UploadFile, File, WebSocket, WebSock
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
+from pydantic import BaseModel, Field
 import uvicorn
 
 # AI and ML imports
@@ -26,7 +30,7 @@ from sentence_transformers import SentenceTransformer
 import torch
 
 # Document processing imports
-import PyMuPDF as fitz
+import fitz  # PyMuPDF
 import pdfplumber
 from PIL import Image
 import cv2
@@ -64,14 +68,39 @@ class ProcessingStatus:
             'timestamp': self.timestamp.isoformat()
         }
 
+# =========================================================================
+# REQUEST / RESPONSE MODELS for the Mission Controller API
+# =========================================================================
+
+class ResearchRequest(BaseModel):
+    """Request body for starting a research mission."""
+    query: str = Field(..., description="Natural language research query")
+    max_time_seconds: Optional[float] = Field(
+        None, description="Maximum mission runtime in seconds"
+    )
+    max_api_calls: Optional[int] = Field(
+        None, description="Maximum API calls budget"
+    )
+    max_concurrent_actions: Optional[int] = Field(
+        None, description="Maximum concurrent actions"
+    )
+    auto_heal: Optional[bool] = Field(
+        True, description="Enable self-healing on failures"
+    )
+
+
 class ResearchPaperExplainerApp:
     """Main application class for the research paper explainer"""
     
     def __init__(self):
         self.app = FastAPI(
             title="Research Paper Explainer",
-            description="AI-powered research paper analysis and comparison tool",
-            version="1.0.0"
+            description=(
+                "AI-powered research paper analysis and comparison tool. "
+                "Powered by zenith_cortex MissionController for autonomous, "
+                "self-healing research workflows."
+            ),
+            version="2.0.0"
         )
         
         # Initialize components
@@ -79,7 +108,7 @@ class ResearchPaperExplainerApp:
         self.image_extractor = ImageExtractor()
         self.vector_store = VectorStore()
         
-        # Initialize AI agents
+        # Initialize AI agents (paper analysis — existing pipeline)
         self.simple_explainer = SimpleExplainerAgent()
         self.technical_explainer = TechnicalExplainerAgent()
         self.vlm_agent = VLMAnalysisAgent()
@@ -90,17 +119,41 @@ class ResearchPaperExplainerApp:
         self.processed_papers: Dict[str, Paper] = {}
         self.active_websockets: Dict[str, WebSocket] = {}
         
+        # ── Zenith Cortex: MissionBridge (lazy-loaded) ──────────────────
+        self._mission_bridge = None
+        
         # Setup CORS
         self.setup_cors()
         
         # Setup routes
         self.setup_routes()
+        self.setup_research_routes()     # NEW: MissionController routes
         self.setup_websocket_routes()
+        self.setup_mission_ws_routes()   # NEW: Mission WebSocket
         
         # Setup static files
         self.setup_static_files()
         
-        logger.info("Research Paper Explainer App initialized")
+        # Register shutdown handler
+        @self.app.on_event("shutdown")
+        async def _shutdown():
+            if self._mission_bridge:
+                await self._mission_bridge.shutdown()
+        
+        logger.info("Research Paper Explainer App initialized (v2.0 + MissionController)")
+    
+    # =====================================================================
+    # MISSION BRIDGE (LAZY)
+    # =====================================================================
+    
+    @property
+    def mission_bridge(self):
+        """Lazy-initialize the MissionBridge on first access."""
+        if self._mission_bridge is None:
+            from .mission_bridge import MissionBridge
+            self._mission_bridge = MissionBridge()
+            logger.info("🌐 MissionBridge initialized via lazy property")
+        return self._mission_bridge
     
     def setup_cors(self):
         """Configure CORS middleware"""
@@ -241,6 +294,202 @@ class ResearchPaperExplainerApp:
             
             paper = self.processed_papers[paper_id]
             return paper.to_dict()
+    
+    # =================================================================
+    # RESEARCH ROUTES — MissionController-powered (Batch 2.1)
+    # =================================================================
+    
+    def setup_research_routes(self):
+        """Setup routes for the autonomous research pipeline."""
+        
+        @self.app.post("/research", tags=["research"])
+        async def start_research(req: ResearchRequest):
+            """
+            Start an autonomous research mission.
+            
+            The MissionController decomposes the query into a goal tree,
+            plans actions via MCTS, executes them with self-healing,
+            and learns from the results.
+            
+            Returns immediately with a mission_id for tracking.
+            """
+            try:
+                # Build config overrides from request
+                overrides = {}
+                if req.max_time_seconds is not None:
+                    overrides["max_time_seconds"] = req.max_time_seconds
+                if req.max_api_calls is not None:
+                    overrides["max_api_calls"] = req.max_api_calls
+                if req.max_concurrent_actions is not None:
+                    overrides["max_concurrent_actions"] = req.max_concurrent_actions
+                if req.auto_heal is not None:
+                    overrides["auto_heal"] = req.auto_heal
+                
+                mission_id = await self.mission_bridge.start_mission(
+                    query=req.query,
+                    config_overrides=overrides if overrides else None,
+                )
+                
+                return {
+                    "mission_id": mission_id,
+                    "status": "launched",
+                    "query": req.query,
+                    "message": (
+                        "Research mission launched. "
+                        "Use GET /research/{mission_id} to track progress."
+                    ),
+                }
+            except Exception as e:
+                logger.error(f"Failed to start research mission: {e}")
+                raise HTTPException(status_code=500, detail=str(e))
+        
+        @self.app.get("/research/{mission_id}", tags=["research"])
+        async def get_research_status(mission_id: str):
+            """
+            Get the status of a research mission.
+            
+            Returns progress, completed/failed nodes, and partial results.
+            """
+            status = self.mission_bridge.get_status(mission_id)
+            if status is None:
+                raise HTTPException(
+                    status_code=404,
+                    detail=f"Mission '{mission_id}' not found"
+                )
+            return status
+        
+        @self.app.get("/research/{mission_id}/results", tags=["research"])
+        async def get_research_results(mission_id: str):
+            """
+            Get the full results of a completed research mission.
+            
+            Returns the comprehensive report with all collected data.
+            """
+            results = self.mission_bridge.get_results(mission_id)
+            if results is None:
+                # Check if it's still running
+                status = self.mission_bridge.get_status(mission_id)
+                if status:
+                    return {
+                        "mission_id": mission_id,
+                        "status": status.get("status", "in_progress"),
+                        "message": "Mission is still in progress. Results not yet available.",
+                        "progress": status.get("progress", 0),
+                    }
+                raise HTTPException(
+                    status_code=404,
+                    detail=f"Mission '{mission_id}' not found"
+                )
+            return results
+        
+        @self.app.delete("/research/{mission_id}", tags=["research"])
+        async def cancel_research(mission_id: str):
+            """Cancel a running research mission."""
+            cancelled = self.mission_bridge.cancel(mission_id)
+            if cancelled:
+                return {
+                    "mission_id": mission_id,
+                    "status": "cancelled",
+                    "message": "Mission cancellation initiated.",
+                }
+            raise HTTPException(
+                status_code=404,
+                detail=f"No active mission '{mission_id}' found to cancel"
+            )
+        
+        @self.app.get("/research/missions/list", tags=["research"])
+        async def list_missions():
+            """List all active and recently completed missions."""
+            return self.mission_bridge.list_missions()
+        
+        @self.app.get("/research/statistics", tags=["research"])
+        async def get_statistics():
+            """Get MissionController statistics (success rates, healing stats, etc.)."""
+            return self.mission_bridge.get_statistics()
+    
+    # =================================================================
+    # MISSION WEBSOCKET (Batch 2.1)
+    # =================================================================
+    
+    def setup_mission_ws_routes(self):
+        """WebSocket endpoint for real-time mission progress streaming."""
+        
+        @self.app.websocket("/ws/mission/{mission_id}")
+        async def mission_ws(websocket: WebSocket, mission_id: str):
+            await websocket.accept()
+            logger.info(f"🔌 Mission WebSocket connected: {mission_id}")
+            
+            try:
+                # Send initial status
+                status = self.mission_bridge.get_status(mission_id)
+                if status:
+                    await websocket.send_json({
+                        "type": "initial_status",
+                        **status,
+                    })
+                
+                # Keep alive and listen for commands
+                while True:
+                    try:
+                        data = await asyncio.wait_for(
+                            websocket.receive_text(), timeout=5.0
+                        )
+                        # Handle client commands
+                        if data == "status":
+                            status = self.mission_bridge.get_status(mission_id)
+                            if status:
+                                await websocket.send_json({
+                                    "type": "status_update",
+                                    **status,
+                                })
+                            else:
+                                await websocket.send_json({
+                                    "type": "mission_not_found",
+                                    "mission_id": mission_id,
+                                })
+                        elif data == "cancel":
+                            self.mission_bridge.cancel(mission_id)
+                            await websocket.send_json({
+                                "type": "cancelled",
+                                "mission_id": mission_id,
+                            })
+                        elif data == "results":
+                            results = self.mission_bridge.get_results(mission_id)
+                            if results:
+                                await websocket.send_json({
+                                    "type": "results",
+                                    **results,
+                                })
+                    except asyncio.TimeoutError:
+                        # Periodic status push
+                        status = self.mission_bridge.get_status(mission_id)
+                        if status:
+                            await websocket.send_json({
+                                "type": "heartbeat",
+                                "mission_id": mission_id,
+                                "status": status.get("status", "unknown"),
+                                "progress": status.get("progress", 0),
+                            })
+                        else:
+                            # Mission completed and evicted
+                            results = self.mission_bridge.get_results(
+                                mission_id
+                            )
+                            if results:
+                                await websocket.send_json({
+                                    "type": "mission_complete",
+                                    **results,
+                                })
+                                break
+                
+            except WebSocketDisconnect:
+                logger.info(
+                    f"🔌 Mission WebSocket disconnected: {mission_id}"
+                )
+            except Exception as e:
+                logger.error(
+                    f"Mission WebSocket error for {mission_id}: {e}"
+                )
     
     def setup_websocket_routes(self):
         """Setup WebSocket routes for real-time updates"""

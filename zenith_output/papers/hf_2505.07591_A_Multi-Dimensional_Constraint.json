@@ -1,0 +1,42 @@
+{
+  "id": "2505.07591",
+  "title": "A Multi-Dimensional Constraint Framework for Evaluating and Improving\n  Instruction Following in Large Language Models",
+  "abstract": "Instruction following evaluates large language models (LLMs) on their ability\nto generate outputs that adhere to user-defined constraints. However, existing\nbenchmarks often rely on templated constraint prompts, which lack the diversity\nof real-world usage and limit fine-grained performance assessment. To fill this\ngap, we propose a multi-dimensional constraint framework encompassing three\nconstraint patterns, four constraint categories, and four difficulty levels.\nBuilding on this framework, we develop an automated instruction generation\npipeline that performs constraint expansion, conflict detection, and\ninstruction rewriting, yielding 1,200 code-verifiable instruction-following\ntest samples. We evaluate 19 LLMs across seven model families and uncover\nsubstantial variation in performance across constraint forms. For instance,\naverage performance drops from 77.67% at Level I to 32.96% at Level IV.\nFurthermore, we demonstrate the utility of our approach by using it to generate\ndata for reinforcement learning, achieving substantial gains in instruction\nfollowing without degrading general performance. In-depth analysis indicates\nthat these gains stem primarily from modifications in the model's attention\nmodules parameters, which enhance constraint recognition and adherence. Code\nand data are available in https://github.com/Junjie-Ye/MulDimIF.",
+  "hf_url": "https://huggingface.co/papers/2505.07591",
+  "arxiv_url": "https://arxiv.org/abs/2505.07591",
+  "published_at": "2025-05-12T14:16:55.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/Junjie-Ye/MulDimIF",
+  "org": null,
+  "tags": [
+    "instruction-following",
+    "constraint framework",
+    "constraint patterns",
+    "constraint categories",
+    "difficulty levels",
+    "automated instruction generation",
+    "constraint expansion",
+    "conflict detection",
+    "instruction rewriting",
+    "reinforcement learning",
+    "attention modules",
+    "model parameters"
+  ],
+  "authors": [
+    "Junjie Ye",
+    "Caishuang Huang",
+    "Zhuohan Chen",
+    "Wenjie Fu",
+    "Chenyuan Yang",
+    "Leyi Yang",
+    "Yilong Wu",
+    "Peng Wang",
+    "Meng Zhou",
+    "Xiaolong Yang",
+    "Tao Gui",
+    "Qi Zhang",
+    "Zhongchao Shi",
+    "Jianping Fan",
+    "Xuanjing Huang"
+  ]
+}

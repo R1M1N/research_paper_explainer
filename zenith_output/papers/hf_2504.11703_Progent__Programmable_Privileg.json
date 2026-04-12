@@ -1,0 +1,33 @@
+{
+  "id": "2504.11703",
+  "title": "Progent: Programmable Privilege Control for LLM Agents",
+  "abstract": "LLM agents are an emerging form of AI systems where large language models\n(LLMs) serve as the central component, utilizing a diverse set of tools to\ncomplete user-assigned tasks. Despite their great potential, LLM agents pose\nsignificant security risks. When interacting with the external world, they may\nencounter malicious commands from attackers, leading to the execution of\ndangerous actions. A promising way to address this is by enforcing the\nprinciple of least privilege: allowing only essential actions for task\ncompletion while blocking unnecessary ones. However, achieving this is\nchallenging, as it requires covering diverse agent scenarios while preserving\nboth security and utility.\n  We introduce Progent, the first privilege control mechanism for LLM agents.\nAt its core is a domain-specific language for flexibly expressing privilege\ncontrol policies applied during agent execution. These policies provide\nfine-grained constraints over tool calls, deciding when tool calls are\npermissible and specifying fallbacks if they are not. This enables agent\ndevelopers and users to craft suitable policies for their specific use cases\nand enforce them deterministically to guarantee security. Thanks to its modular\ndesign, integrating Progent does not alter agent internals and requires only\nminimal changes to agent implementation, enhancing its practicality and\npotential for widespread adoption. To automate policy writing, we leverage LLMs\nto generate policies based on user queries, which are then updated dynamically\nfor improved security and utility. Our extensive evaluation shows that it\nenables strong security while preserving high utility across three distinct\nscenarios or benchmarks: AgentDojo, ASB, and AgentPoison. Furthermore, we\nperform an in-depth analysis, showcasing the effectiveness of its core\ncomponents and the resilience of its automated policy generation against\nadaptive attacks.",
+  "hf_url": "https://huggingface.co/papers/2504.11703",
+  "arxiv_url": "https://arxiv.org/abs/2504.11703",
+  "published_at": "2025-04-16T01:58:40.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/sunblaze-ucb/progent",
+  "org": null,
+  "tags": [
+    "LLM agents",
+    "privilege control mechanism",
+    "domain-specific language",
+    "tool calls",
+    "policy writing",
+    "automated policy generation",
+    "security",
+    "utility",
+    "AgentDojo",
+    "ASB",
+    "AgentPoison"
+  ],
+  "authors": [
+    "Tianneng Shi",
+    "Jingxuan He",
+    "Zhun Wang",
+    "Linyu Wu",
+    "Hongwei Li",
+    "Wenbo Guo",
+    "Dawn Song"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2506.02138",
+  "title": "Revisiting LRP: Positional Attribution as the Missing Ingredient for\n  Transformer Explainability",
+  "abstract": "The development of effective explainability tools for Transformers is a\ncrucial pursuit in deep learning research. One of the most promising approaches\nin this domain is Layer-wise Relevance Propagation (LRP), which propagates\nrelevance scores backward through the network to the input space by\nredistributing activation values based on predefined rules. However, existing\nLRP-based methods for Transformer explainability entirely overlook a critical\ncomponent of the Transformer architecture: its positional encoding (PE),\nresulting in violation of the conservation property, and the loss of an\nimportant and unique type of relevance, which is also associated with\nstructural and positional features. To address this limitation, we reformulate\nthe input space for Transformer explainability as a set of position-token\npairs. This allows us to propose specialized theoretically-grounded LRP rules\ndesigned to propagate attributions across various positional encoding methods,\nincluding Rotary, Learnable, and Absolute PE. Extensive experiments with both\nfine-tuned classifiers and zero-shot foundation models, such as LLaMA 3,\ndemonstrate that our method significantly outperforms the state-of-the-art in\nboth vision and NLP explainability tasks. Our code is publicly available.",
+  "hf_url": "https://huggingface.co/papers/2506.02138",
+  "arxiv_url": "https://arxiv.org/abs/2506.02138",
+  "published_at": "2025-06-02T18:07:55.000Z",
+  "upvotes": 1,
+  "github_url": "https://github.com/YardenBakish/PE-AWARE-LRP",
+  "org": null,
+  "tags": [
+    "Layer-wise Relevance Propagation (LRP)",
+    "Transformers",
+    "positional encoding (PE)",
+    "Rotary",
+    "Learnable",
+    "Absolute PE",
+    "vision",
+    "NLP explainability tasks"
+  ],
+  "authors": [
+    "Yarden Bakish",
+    "Itamar Zimerman",
+    "Hila Chefer",
+    "Lior Wolf"
+  ]
+}

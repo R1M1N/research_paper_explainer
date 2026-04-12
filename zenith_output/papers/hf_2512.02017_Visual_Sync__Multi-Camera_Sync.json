@@ -1,0 +1,27 @@
+{
+  "id": "2512.02017",
+  "title": "Visual Sync: Multi-Camera Synchronization via Cross-View Object Motion",
+  "abstract": "Today, people can easily record memorable moments, ranging from concerts, sports events, lectures, family gatherings, and birthday parties with multiple consumer cameras. However, synchronizing these cross-camera streams remains challenging. Existing methods assume controlled settings, specific targets, manual correction, or costly hardware. We present VisualSync, an optimization framework based on multi-view dynamics that aligns unposed, unsynchronized videos at millisecond accuracy. Our key insight is that any moving 3D point, when co-visible in two cameras, obeys epipolar constraints once properly synchronized. To exploit this, VisualSync leverages off-the-shelf 3D reconstruction, feature matching, and dense tracking to extract tracklets, relative poses, and cross-view correspondences. It then jointly minimizes the epipolar error to estimate each camera's time offset. Experiments on four diverse, challenging datasets show that VisualSync outperforms baseline methods, achieving an median synchronization error below 50 ms.",
+  "hf_url": "https://huggingface.co/papers/2512.02017",
+  "arxiv_url": "https://arxiv.org/abs/2512.02017",
+  "published_at": "2025-12-01T18:59:57.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/stevenlsw/visualsync",
+  "org": "UIUC-CS",
+  "tags": [
+    "multi-view dynamics",
+    "epipolar constraints",
+    "3D reconstruction",
+    "feature matching",
+    "dense tracking",
+    "tracklets",
+    "relative poses",
+    "cross-view correspondences"
+  ],
+  "authors": [
+    "Shaowei Liu",
+    "David Yifan Yao",
+    "Saurabh Gupta",
+    "Shenlong Wang"
+  ]
+}

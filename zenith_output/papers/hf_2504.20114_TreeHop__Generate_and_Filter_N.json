@@ -1,0 +1,30 @@
+{
+  "id": "2504.20114",
+  "title": "TreeHop: Generate and Filter Next Query Embeddings Efficiently for\n  Multi-hop Question Answering",
+  "abstract": "Retrieval-augmented generation (RAG) systems face significant challenges in\nmulti-hop question answering (MHQA), where complex queries require synthesizing\ninformation across multiple document chunks. Existing approaches typically rely\non iterative LLM-based query rewriting and routing, resulting in high\ncomputational costs due to repeated LLM invocations and multi-stage processes.\nTo address these limitations, we propose TreeHop, an embedding-level framework\nwithout the need for LLMs in query refinement. TreeHop dynamically updates\nquery embeddings by fusing semantic information from prior queries and\nretrieved documents, enabling iterative retrieval through embedding-space\noperations alone. This method replaces the traditional\n\"Retrieve-Rewrite-Vectorize-Retrieve\" cycle with a streamlined\n\"Retrieve-Embed-Retrieve\" loop, significantly reducing computational overhead.\nMoreover, a rule-based stop criterion is introduced to further prune redundant\nretrievals, balancing efficiency and recall rate. Experimental results show\nthat TreeHop rivals advanced RAG methods across three open-domain MHQA\ndatasets, achieving comparable performance with only 5\\%-0.4\\% of the model\nparameter size and reducing the query latency by approximately 99\\% compared to\nconcurrent approaches. This makes TreeHop a faster and more cost-effective\nsolution for deployment in a range of knowledge-intensive applications. For\nreproducibility purposes, codes and data are available here:\nhttps://github.com/allen-li1231/TreeHop.",
+  "hf_url": "https://huggingface.co/papers/2504.20114",
+  "arxiv_url": "https://arxiv.org/abs/2504.20114",
+  "published_at": "2025-04-28T01:56:31.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/allen-li1231/treehop-rag",
+  "org": null,
+  "tags": [
+    "retrieval-augmented generation",
+    "multi-hop question answering",
+    "query rewriting",
+    "LLMs",
+    "TreeHop",
+    "embedding-level framework",
+    "query embeddings",
+    "embedding-space operations",
+    "rule-based stop criterion",
+    "open-domain MHQA datasets"
+  ],
+  "authors": [
+    "Zhonghao Li",
+    "Kunpeng Zhang",
+    "Jinghuai Ou",
+    "Shuliang Liu",
+    "Xuming Hu"
+  ]
+}

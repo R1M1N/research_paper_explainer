@@ -1,0 +1,32 @@
+{
+  "id": "2503.10624",
+  "title": "ETCH: Generalizing Body Fitting to Clothed Humans via Equivariant\n  Tightness",
+  "abstract": "Fitting a body to a 3D clothed human point cloud is a common yet challenging\ntask. Traditional optimization-based approaches use multi-stage pipelines that\nare sensitive to pose initialization, while recent learning-based methods often\nstruggle with generalization across diverse poses and garment types. We propose\nEquivariant Tightness Fitting for Clothed Humans, or ETCH, a novel pipeline\nthat estimates cloth-to-body surface mapping through locally approximate SE(3)\nequivariance, encoding tightness as displacement vectors from the cloth surface\nto the underlying body. Following this mapping, pose-invariant body features\nregress sparse body markers, simplifying clothed human fitting into an\ninner-body marker fitting task. Extensive experiments on CAPE and 4D-Dress show\nthat ETCH significantly outperforms state-of-the-art methods -- both\ntightness-agnostic and tightness-aware -- in body fitting accuracy on loose\nclothing (16.7% ~ 69.5%) and shape accuracy (average 49.9%). Our equivariant\ntightness design can even reduce directional errors by (67.2% ~ 89.8%) in\none-shot (or out-of-distribution) settings. Qualitative results demonstrate\nstrong generalization of ETCH, regardless of challenging poses, unseen shapes,\nloose clothing, and non-rigid dynamics. We will release the code and models\nsoon for research purposes at https://boqian-li.github.io/ETCH/.",
+  "hf_url": "https://huggingface.co/papers/2503.10624",
+  "arxiv_url": "https://arxiv.org/abs/2503.10624",
+  "published_at": "2025-03-13T17:59:14.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/boqian-li/ETCH",
+  "org": null,
+  "tags": [
+    "SE(3) equivariance",
+    "tightness-aware",
+    "tightness-agnostic",
+    "body fitting",
+    "3D point clouds",
+    "CAPE",
+    "4D-Dress",
+    "body markers",
+    "inner-body marker fitting",
+    "generalization",
+    "directional errors",
+    "non-rigid dynamics"
+  ],
+  "authors": [
+    "Boqian Li",
+    "Haiwen Feng",
+    "Zeyu Cai",
+    "Michael J. Black",
+    "Yuliang Xiu"
+  ]
+}

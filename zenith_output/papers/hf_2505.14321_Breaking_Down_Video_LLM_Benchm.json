@@ -1,0 +1,26 @@
+{
+  "id": "2505.14321",
+  "title": "Breaking Down Video LLM Benchmarks: Knowledge, Spatial Perception, or\n  True Temporal Understanding?",
+  "abstract": "Existing video understanding benchmarks often conflate knowledge-based and\npurely image-based questions, rather than clearly isolating a model's temporal\nreasoning ability, which is the key aspect that distinguishes video\nunderstanding from other modalities. We identify two major limitations that\nobscure whether higher scores truly indicate stronger understanding of the\ndynamic content in videos: (1) strong language priors, where models can answer\nquestions without watching the video; and (2) shuffling invariance, where\nmodels maintain similar performance on certain questions even when video frames\nare temporally shuffled. To alleviate these issues, we propose VBenchComp, an\nautomated pipeline that categorizes questions into different domains:\nLLM-Answerable, Semantic, and Temporal. Specifically, LLM-Answerable questions\ncan be answered without viewing the video; Semantic questions remain answerable\neven when the video frames are shuffled; and Temporal questions require\nunderstanding the correct temporal order of frames. The rest of the questions\nare labeled as Others. This can enable fine-grained evaluation of different\ncapabilities of a video LLM. Our analysis reveals nuanced model weaknesses that\nare hidden by traditional overall scores, and we offer insights and\nrecommendations for designing future benchmarks that more accurately assess\nvideo LLMs.",
+  "hf_url": "https://huggingface.co/papers/2505.14321",
+  "arxiv_url": "https://arxiv.org/abs/2505.14321",
+  "published_at": "2025-05-20T13:07:55.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "video understanding",
+    "LLM-Answerable",
+    "Semantic",
+    "Temporal"
+  ],
+  "authors": [
+    "Bo Feng",
+    "Zhengfeng Lai",
+    "Shiyu Li",
+    "Zizhen Wang",
+    "Simon Wang",
+    "Ping Huang",
+    "Meng Cao"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2510.24711",
+  "title": "Routing Matters in MoE: Scaling Diffusion Transformers with Explicit\n  Routing Guidance",
+  "abstract": "Mixture-of-Experts (MoE) has emerged as a powerful paradigm for scaling model\ncapacity while preserving computational efficiency. Despite its notable success\nin large language models (LLMs), existing attempts to apply MoE to Diffusion\nTransformers (DiTs) have yielded limited gains. We attribute this gap to\nfundamental differences between language and visual tokens. Language tokens are\nsemantically dense with pronounced inter-token variation, while visual tokens\nexhibit spatial redundancy and functional heterogeneity, hindering expert\nspecialization in vision MoE. To this end, we present ProMoE, an MoE framework\nfeaturing a two-step router with explicit routing guidance that promotes expert\nspecialization. Specifically, this guidance encourages the router to partition\nimage tokens into conditional and unconditional sets via conditional routing\naccording to their functional roles, and refine the assignments of conditional\nimage tokens through prototypical routing with learnable prototypes based on\nsemantic content. Moreover, the similarity-based expert allocation in latent\nspace enabled by prototypical routing offers a natural mechanism for\nincorporating explicit semantic guidance, and we validate that such guidance is\ncrucial for vision MoE. Building on this, we propose a routing contrastive loss\nthat explicitly enhances the prototypical routing process, promoting\nintra-expert coherence and inter-expert diversity. Extensive experiments on\nImageNet benchmark demonstrate that ProMoE surpasses state-of-the-art methods\nunder both Rectified Flow and DDPM training objectives. Code and models will be\nmade publicly available.",
+  "hf_url": "https://huggingface.co/papers/2510.24711",
+  "arxiv_url": "https://arxiv.org/abs/2510.24711",
+  "published_at": "2025-10-28T17:59:02.000Z",
+  "upvotes": 20,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts",
+    "MoE",
+    "Diffusion Transformers",
+    "DiTs",
+    "ProMoE",
+    "two-step router",
+    "conditional routing",
+    "prototypical routing",
+    "learnable prototypes",
+    "latent space",
+    "routing contrastive loss",
+    "intra-expert coherence",
+    "inter-expert diversity",
+    "Rectified Flow",
+    "DDPM"
+  ],
+  "authors": [
+    "Yujie Wei",
+    "Shiwei Zhang",
+    "Hangjie Yuan",
+    "Yujin Han",
+    "Zhekai Chen",
+    "Jiayu Wang",
+    "Difan Zou",
+    "Xihui Liu",
+    "Yingya Zhang",
+    "Yu Liu",
+    "Hongming Shan"
+  ]
+}

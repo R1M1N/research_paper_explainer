@@ -1,0 +1,33 @@
+{
+  "id": "2510.06062",
+  "title": "ASPO: Asymmetric Importance Sampling Policy Optimization",
+  "abstract": "Recent Large Language Model (LLM) post-training methods rely on token-level\nclipping mechanisms during Reinforcement Learning (RL). However, we identify a\nfundamental flaw in this Outcome-Supervised RL (OSRL) paradigm: the Importance\nSampling (IS) ratios of positive-advantage tokens are mismatched, leading to\nunbalanced token weighting for positive and negative tokens. This mismatch\nsuppresses the update of low-probability tokens while over-amplifying already\nhigh-probability ones. To address this, we propose Asymmetric Importance\nSampling Policy Optimization (ASPO), which uses a simple yet effective strategy\nthat flips the IS ratios of positive-advantage tokens, aligning their update\ndirection with the learning dynamics of negative ones. AIS further incorporates\na soft dual-clipping mechanism to stabilize extreme updates while maintaining\ngradient flow. Comprehensive experiments on coding and mathematical reasoning\nbenchmarks demonstrate that ASPO significantly mitigates premature convergence,\nimproves training stability, and enhances final performance over strong\nGRPO-based baselines. Our analysis provides new insights into the role of\ntoken-level weighting in OSRL and highlights the critical importance of\ncorrecting IS in LLM RL. The code and models of ASPO are available at\nhttps://github.com/wizard-III/Archer2.0.",
+  "hf_url": "https://huggingface.co/papers/2510.06062",
+  "arxiv_url": "https://arxiv.org/abs/2510.06062",
+  "published_at": "2025-10-07T15:54:24.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/wizard-III/Archer2.0",
+  "org": null,
+  "tags": [
+    "Outcome-Supervised RL",
+    "Importance Sampling",
+    "Asymmetric Importance Sampling Policy Optimization",
+    "soft dual-clipping mechanism",
+    "token-level clipping",
+    "low-probability tokens",
+    "high-probability tokens",
+    "premature convergence",
+    "training stability",
+    "GRPO-based baselines"
+  ],
+  "authors": [
+    "Jiakang Wang",
+    "Runze Liu",
+    "Lei Lin",
+    "Wenping Hu",
+    "Xiu Li",
+    "Fuzheng Zhang",
+    "Guorui Zhou",
+    "Kun Gai"
+  ]
+}

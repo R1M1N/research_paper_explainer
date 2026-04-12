@@ -1,0 +1,34 @@
+{
+  "id": "2512.01342",
+  "title": "InternVideo-Next: Towards General Video Foundation Models without Video-Text Supervision",
+  "abstract": "Large-scale video-text pretraining achieves strong performance but depends on noisy, synthetic captions with limited semantic coverage, often overlooking implicit world knowledge such as object motion, 3D geometry, and physical cues. In contrast, masked video modeling (MVM) directly exploits spatiotemporal structures but trails text-supervised methods on general tasks. We find this gap arises from overlooked architectural issues: pixel-level reconstruction struggles with convergence and its low-level requirement often conflicts with semantics, while latent prediction often encourages shortcut learning. To address these, we disentangle the traditional encoder-decoder design into an Encoder-Predictor-Decoder (EPD) framework, where the predictor acts as a latent world model, and propose InternVideo-Next, a two-stage pretraining scheme that builds a semantically consistent yet detail-preserving latent space for this world model. First, conventional linear decoder in pixel MVM enforces the predictor output latent to be linearly projected to, thus separable in pixel space, causing the conflict with semantic abstraction. Our Stage 1 proposes a conditional diffusion decoder and injects reliable image-level semantic priors to enhance semantics and convergence, thus bridging pixel-level fidelity with high-level semantic abstraction. Stage 2 further learns world knowledge by predicting frozen Stage 1 targets within this space, mitigating shortcut learning. Trained on public, unlabeled videos, InternVideo-Next achieves state-of-the-art results across benchmarks and provides a scalable path toward general video representation learning.",
+  "hf_url": "https://huggingface.co/papers/2512.01342",
+  "arxiv_url": "https://arxiv.org/abs/2512.01342",
+  "published_at": "2025-12-01T06:57:39.000Z",
+  "upvotes": 18,
+  "github_url": null,
+  "org": "OpenGVLab",
+  "tags": [
+    "masked video modeling",
+    "spatiotemporal structures",
+    "encoder-decoder design",
+    "Encoder-Predictor-Decoder",
+    "latent world model",
+    "conditional diffusion decoder",
+    "image-level semantic priors",
+    "semantic abstraction",
+    "shortcut learning",
+    "world knowledge",
+    "video representation learning"
+  ],
+  "authors": [
+    "Chenting Wang",
+    "Yuhan Zhu",
+    "Yicheng Xu",
+    "Jiange Yang",
+    "Ziang Yan",
+    "Yali Wang",
+    "Yi Wang",
+    "Limin Wang"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2510.15346",
+  "title": "When to Ensemble: Identifying Token-Level Points for Stable and Fast LLM\n  Ensembling",
+  "abstract": "Ensembling Large Language Models (LLMs) has gained attention as a promising\napproach to surpass the performance of individual models by leveraging their\ncomplementary strengths. In particular, aggregating models' next-token\nprobability distributions to select the next token has been shown to be\neffective in various tasks. However, while successful for short-form answers,\nits application to long-form generation remains underexplored. In this paper,\nwe show that using existing ensemble methods in long-form generation requires a\ncareful choice of ensembling positions, since the standard practice of\nensembling at every token often degrades performance. We identify two key\nfactors for determining these positions: tokenization mismatch across models\nand consensus in their next-token probability distributions. Based on this, we\npropose SAFE, (Stable And Fast LLM Ensembling), a framework that selectively\nensembles by jointly considering these factors. To further improve stability,\nwe introduce a probability sharpening strategy that consolidates probabilities\nspread across multiple sub-word tokens representing the same word into a single\nrepresentative token. Our experiments on diverse benchmarks, including MATH500\nand BBH, demonstrate that SAFE outperforms existing methods in both accuracy\nand efficiency, with gains achieved even when ensembling fewer than 1% of\ntokens.",
+  "hf_url": "https://huggingface.co/papers/2510.15346",
+  "arxiv_url": "https://arxiv.org/abs/2510.15346",
+  "published_at": "2025-10-17T06:18:29.000Z",
+  "upvotes": 34,
+  "github_url": null,
+  "org": "kaist-ai",
+  "tags": [
+    "Large Language Models (LLMs)",
+    "ensembling",
+    "next-token probability distributions",
+    "long-form generation",
+    "tokenization mismatch",
+    "consensus",
+    "probability sharpening",
+    "MATH500",
+    "BBH"
+  ],
+  "authors": [
+    "Heecheol Yun",
+    "Kwangmin Ki",
+    "Junghyun Lee",
+    "Eunho Yang"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2502.07856",
+  "title": "MRS: A Fast Sampler for Mean Reverting Diffusion based on ODE and SDE\n  Solvers",
+  "abstract": "In applications of diffusion models, controllable generation is of practical\nsignificance, but is also challenging. Current methods for controllable\ngeneration primarily focus on modifying the score function of diffusion models,\nwhile Mean Reverting (MR) Diffusion directly modifies the structure of the\nstochastic differential equation (SDE), making the incorporation of image\nconditions simpler and more natural. However, current training-free fast\nsamplers are not directly applicable to MR Diffusion. And thus MR Diffusion\nrequires hundreds of NFEs (number of function evaluations) to obtain\nhigh-quality samples. In this paper, we propose a new algorithm named MRS (MR\nSampler) to reduce the sampling NFEs of MR Diffusion. We solve the reverse-time\nSDE and the probability flow ordinary differential equation (PF-ODE) associated\nwith MR Diffusion, and derive semi-analytical solutions. The solutions consist\nof an analytical function and an integral parameterized by a neural network.\nBased on this solution, we can generate high-quality samples in fewer steps.\nOur approach does not require training and supports all mainstream\nparameterizations, including noise prediction, data prediction and velocity\nprediction. Extensive experiments demonstrate that MR Sampler maintains high\nsampling quality with a speedup of 10 to 20 times across ten different image\nrestoration tasks. Our algorithm accelerates the sampling procedure of MR\nDiffusion, making it more practical in controllable generation.",
+  "hf_url": "https://huggingface.co/papers/2502.07856",
+  "arxiv_url": "https://arxiv.org/abs/2502.07856",
+  "published_at": "2025-02-11T14:57:33.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/grrrute/mr-sampler",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "controllable generation",
+    "score function",
+    "Mean Reverting (MR) Diffusion",
+    "stochastic differential equation (SDE)",
+    "image conditions",
+    "sampling NFEs (number of function evaluations)",
+    "reverse-time SDE",
+    "probability flow ordinary differential equation (PF-ODE)",
+    "semi-analytical solutions",
+    "neural network",
+    "noise prediction",
+    "data prediction",
+    "velocity prediction",
+    "image restoration tasks"
+  ],
+  "authors": [
+    "Ao Li",
+    "Wei Fang",
+    "Hongbo Zhao",
+    "Le Lu",
+    "Ge Yang",
+    "Minfeng Xu"
+  ]
+}

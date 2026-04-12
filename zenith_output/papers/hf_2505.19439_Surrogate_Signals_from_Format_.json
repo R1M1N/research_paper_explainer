@@ -1,0 +1,29 @@
+{
+  "id": "2505.19439",
+  "title": "Surrogate Signals from Format and Length: Reinforcement Learning for\n  Solving Mathematical Problems without Ground Truth Answers",
+  "abstract": "Large Language Models have achieved remarkable success in natural language\nprocessing tasks, with Reinforcement Learning playing a key role in adapting\nthem to specific applications. However, obtaining ground truth answers for\ntraining LLMs in mathematical problem-solving is often challenging, costly, and\nsometimes unfeasible. This research delves into the utilization of format and\nlength as surrogate signals to train LLMs for mathematical problem-solving,\nbypassing the need for traditional ground truth answers.Our study shows that a\nreward function centered on format correctness alone can yield performance\nimprovements comparable to the standard GRPO algorithm in early phases.\nRecognizing the limitations of format-only rewards in the later phases, we\nincorporate length-based rewards. The resulting GRPO approach, leveraging\nformat-length surrogate signals, not only matches but surpasses the performance\nof the standard GRPO algorithm relying on ground truth answers in certain\nscenarios, achieving 40.0\\% accuracy on AIME2024 with a 7B base model. Through\nsystematic exploration and experimentation, this research not only offers a\npractical solution for training LLMs to solve mathematical problems and\nreducing the dependence on extensive ground truth data collection, but also\nreveals the essence of why our label-free approach succeeds: base model is like\nan excellent student who has already mastered mathematical and logical\nreasoning skills, but performs poorly on the test paper, it simply needs to\ndevelop good answering habits to achieve outstanding results in exams , in\nother words, to unlock the capabilities it already possesses.",
+  "hf_url": "https://huggingface.co/papers/2505.19439",
+  "arxiv_url": "https://arxiv.org/abs/2505.19439",
+  "published_at": "2025-05-26T02:56:22.000Z",
+  "upvotes": 30,
+  "github_url": "https://github.com/insightllm/rl-without-gt",
+  "org": null,
+  "tags": [
+    "Large Language Models",
+    "Reinforcement Learning",
+    "mathematical problem-solving",
+    "GRPO algorithm",
+    "format correctness",
+    "length-based rewards",
+    "AIME2024"
+  ],
+  "authors": [
+    "Rihui Xin",
+    "Han Liu",
+    "Zecheng Wang",
+    "Yupeng Zhang",
+    "Dianbo Sui",
+    "Xiaolin Hu",
+    "Bingning Wang"
+  ]
+}

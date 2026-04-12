@@ -1,0 +1,33 @@
+{
+  "id": "2510.10581",
+  "title": "GraphTracer: Graph-Guided Failure Tracing in LLM Agents for Robust\n  Multi-Turn Deep Search",
+  "abstract": "Multi-agent systems powered by Large Language Models excel at complex tasks\nthrough coordinated collaboration, yet they face high failure rates in\nmulti-turn deep search scenarios. Existing temporal attribution methods\nstruggle to accurately diagnose root causes, particularly when errors propagate\nacross multiple agents. Attempts to automate failure attribution by analyzing\naction sequences remain ineffective due to their inability to account for\ninformation dependencies that span agents. This paper identifies two core\nchallenges: (i) distinguishing symptoms from root causes in multi-agent\nerror propagation, and (ii) tracing information dependencies beyond\ntemporal order. To address these issues, we introduce GraphTracer, a\nframework that redefines failure attribution through information flow analysis.\nGraphTracer constructs Information Dependency Graphs (IDGs) to explicitly\ncapture how agents reference and build on prior outputs. It localizes root\ncauses by tracing through these dependency structures instead of relying on\ntemporal sequences. GraphTracer also uses graph-aware synthetic data generation\nto target critical nodes, creating realistic failure scenarios. Evaluations on\nthe Who\\&When benchmark and integration into production systems demonstrate\nthat GraphTracer-8B achieves up to 18.18\\% higher attribution accuracy compared\nto state-of-the-art models and enables 4.8\\% to 14.2\\% performance improvements\nin deployed multi-agent frameworks, establishing a robust solution for\nmulti-agent system debugging.",
+  "hf_url": "https://huggingface.co/papers/2510.10581",
+  "arxiv_url": "https://arxiv.org/abs/2510.10581",
+  "published_at": "2025-10-12T12:55:42.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "multi-agent systems",
+    "Large Language Models",
+    "deep search scenarios",
+    "temporal attribution",
+    "information dependencies",
+    "GraphTracer",
+    "Information Dependency Graphs",
+    "failure attribution",
+    "synthetic data generation",
+    "Who&When benchmark"
+  ],
+  "authors": [
+    "Heng Zhang",
+    "Yuling Shi",
+    "Xiaodong Gu",
+    "Haochen You",
+    "Zijian Zhang",
+    "Lubin Gan",
+    "Yilei Yuan",
+    "Jin Huang"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2509.12603",
+  "title": "EconProver: Towards More Economical Test-Time Scaling for Automated\n  Theorem Proving",
+  "abstract": "Large Language Models (LLMs) have recently advanced the field of Automated\nTheorem Proving (ATP), attaining substantial performance gains through widely\nadopted test-time scaling strategies, notably reflective Chain-of-Thought (CoT)\nreasoning and increased sampling passes. However, they both introduce\nsignificant computational overhead for inference. Moreover, existing cost\nanalyses typically regulate only the number of sampling passes, while\nneglecting the substantial disparities in sampling costs introduced by\ndifferent scaling strategies. In this paper, we systematically compare the\nefficiency of different test-time scaling strategies for ATP models and\ndemonstrate the inefficiency of the current state-of-the-art (SOTA) open-source\napproaches. We then investigate approaches to significantly reduce token usage\nand sample passes while maintaining the original performance. Specifically, we\npropose two complementary methods that can be integrated into a unified EconRL\npipeline for amplified benefits: (1) a dynamic Chain-of-Thought (CoT) switching\nmechanism designed to mitigate unnecessary token consumption, and (2) Diverse\nparallel-scaled reinforcement learning (RL) with trainable prefixes to enhance\npass rates under constrained sampling passes. Experiments on miniF2F and\nProofNet demonstrate that our EconProver achieves comparable performance to\nbaseline methods with only 12% of the computational cost. This work provides\nactionable insights for deploying lightweight ATP models without sacrificing\nperformance.",
+  "hf_url": "https://huggingface.co/papers/2509.12603",
+  "arxiv_url": "https://arxiv.org/abs/2509.12603",
+  "published_at": "2025-09-16T03:00:13.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Chain-of-Thought (CoT)",
+    "sampling passes",
+    "token usage",
+    "reinforcement learning (RL)",
+    "EconRL",
+    "miniF2F",
+    "ProofNet",
+    "EconProver"
+  ],
+  "authors": [
+    "Mukai Li",
+    "Linfeng Song",
+    "Zhenwen Liang",
+    "Jiahao Xu",
+    "Shansan Gong",
+    "Qi Liu",
+    "Haitao Mi",
+    "Dong Yu"
+  ]
+}

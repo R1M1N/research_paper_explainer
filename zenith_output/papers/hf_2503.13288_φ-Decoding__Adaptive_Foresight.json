@@ -1,0 +1,34 @@
+{
+  "id": "2503.13288",
+  "title": "\u03c6-Decoding: Adaptive Foresight Sampling for Balanced Inference-Time\n  Exploration and Exploitation",
+  "abstract": "Inference-time optimization scales computation to derive deliberate reasoning\nsteps for effective performance. While previous search-based strategies address\nthe short-sightedness of auto-regressive generation, the vast search space\nleads to excessive exploration and insufficient exploitation. To strike an\nefficient balance to derive the optimal step, we frame the decoding strategy as\nforesight sampling, leveraging simulated future steps to obtain globally\noptimal step estimation. Built on it, we propose a novel decoding strategy,\nnamed phi-Decoding. To provide a precise and expressive estimation of step\nvalue, phi-Decoding approximates two distributions via foresight and\nclustering. Sampling from the joint distribution, the optimal steps can be\nselected for exploitation. To support adaptive computation allocation, we\npropose in-width and in-depth pruning strategies, featuring a light-weight\nsolution to achieve inference efficiency. Extensive experiments across seven\nbenchmarks show phi-Decoding outperforms strong baselines in both\nperformance and efficiency. Additional analysis demonstrates its generalization\nacross various LLMs and scalability across a wide range of computing budgets.\nThe code will be released at https://github.com/xufangzhi/phi-Decoding, and the\nopen-source PyPI package is coming soon.",
+  "hf_url": "https://huggingface.co/papers/2503.13288",
+  "arxiv_url": "https://arxiv.org/abs/2503.13288",
+  "published_at": "2025-03-17T15:38:33.000Z",
+  "upvotes": 51,
+  "github_url": "https://github.com/xufangzhi/phi-Decoding",
+  "org": null,
+  "tags": [
+    "foresight sampling",
+    "$\\phi$-Decoding",
+    "decoding strategy",
+    "step estimation",
+    "simulated future steps",
+    "optimal step",
+    "adaptive computation allocation",
+    "in-width pruning",
+    "in-depth pruning",
+    "LLMs",
+    "scalability",
+    "computing budgets"
+  ],
+  "authors": [
+    "Fangzhi Xu",
+    "Hang Yan",
+    "Chang Ma",
+    "Haiteng Zhao",
+    "Jun Liu",
+    "Qika Lin",
+    "Zhiyong Wu"
+  ]
+}

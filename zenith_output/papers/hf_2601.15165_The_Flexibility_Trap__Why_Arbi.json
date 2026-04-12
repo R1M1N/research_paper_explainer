@@ -1,0 +1,38 @@
+{
+  "id": "2601.15165",
+  "title": "The Flexibility Trap: Why Arbitrary Order Limits Reasoning Potential in Diffusion Language Models",
+  "abstract": "Diffusion Large Language Models (dLLMs) break the rigid left-to-right constraint of traditional LLMs, enabling token generation in arbitrary orders. Intuitively, this flexibility implies a solution space that strictly supersets the fixed autoregressive trajectory, theoretically unlocking superior reasoning potential for general tasks like mathematics and coding. Consequently, numerous works have leveraged reinforcement learning (RL) to elicit the reasoning capability of dLLMs. In this paper, we reveal a counter-intuitive reality: arbitrary order generation, in its current form, narrows rather than expands the reasoning boundary of dLLMs. We find that dLLMs tend to exploit this order flexibility to bypass high-uncertainty tokens that are crucial for exploration, leading to a premature collapse of the solution space. This observation challenges the premise of existing RL approaches for dLLMs, where considerable complexities, such as handling combinatorial trajectories and intractable likelihoods, are often devoted to preserving this flexibility. We demonstrate that effective reasoning is better elicited by intentionally forgoing arbitrary order and applying standard Group Relative Policy Optimization (GRPO) instead. Our approach, JustGRPO, is minimalist yet surprisingly effective (e.g., 89.1% accuracy on GSM8K) while fully retaining the parallel decoding ability of dLLMs. Project page: https://nzl-thu.github.io/the-flexibility-trap",
+  "hf_url": "https://huggingface.co/papers/2601.15165",
+  "arxiv_url": "https://arxiv.org/abs/2601.15165",
+  "published_at": "2026-01-21T16:41:58.000Z",
+  "upvotes": 72,
+  "github_url": "https://github.com/LeapLabTHU/JustGRPO",
+  "org": "Tsinghua-LeapLab",
+  "tags": [
+    "diffusion large language models",
+    "left-to-right constraint",
+    "token generation",
+    "reinforcement learning",
+    "reasoning potential",
+    "mathematical reasoning",
+    "coding tasks",
+    "combinatorial trajectories",
+    "likelihoods",
+    "Group Relative Policy Optimization",
+    "GRPO",
+    "parallel decoding"
+  ],
+  "authors": [
+    "Zanlin Ni",
+    "Shenzhi Wang",
+    "Yang Yue",
+    "Tianyu Yu",
+    "Weilin Zhao",
+    "Yeguo Hua",
+    "Tianyi Chen",
+    "Jun Song",
+    "Cheng Yu",
+    "Bo Zheng",
+    "Gao Huang"
+  ]
+}

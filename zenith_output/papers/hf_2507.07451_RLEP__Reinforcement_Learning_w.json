@@ -1,0 +1,33 @@
+{
+  "id": "2507.07451",
+  "title": "RLEP: Reinforcement Learning with Experience Replay for LLM Reasoning",
+  "abstract": "Reinforcement learning (RL) for large language models is an energy-intensive\nendeavor: training can be unstable, and the policy may gradually drift away\nfrom its pretrained weights. We present RLEP\\, -- \\,Reinforcement\nLearning with Experience rePlay\\, -- \\,a two-phase framework that first\ncollects verified trajectories and then replays them during subsequent\ntraining. At every update step, the policy is optimized on mini-batches that\nblend newly generated rollouts with these replayed successes. By replaying\nhigh-quality examples, RLEP steers the model away from fruitless exploration,\nfocuses learning on promising reasoning paths, and delivers both faster\nconvergence and stronger final performance. On the Qwen2.5-Math-7B base model,\nRLEP reaches baseline peak accuracy with substantially fewer updates and\nultimately surpasses it, improving accuracy on AIME-2024 from 38.2% to 39.9%,\non AIME-2025 from 19.8% to 22.3%, and on AMC-2023 from 77.0% to 82.2%. Our\ncode, datasets, and checkpoints are publicly available at\nhttps://github.com/Kwai-Klear/RLEP to facilitate reproducibility and further\nresearch.",
+  "hf_url": "https://huggingface.co/papers/2507.07451",
+  "arxiv_url": "https://arxiv.org/abs/2507.07451",
+  "published_at": "2025-07-10T05:58:55.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/Kwai-Klear/RLEP",
+  "org": null,
+  "tags": [
+    "reinforcement learning",
+    "experience replay",
+    "trajectories",
+    "rollouts",
+    "policy optimization",
+    "convergence",
+    "final performance",
+    "Qwen2.5-Math-7B",
+    "AIME-2024",
+    "AIME-2025",
+    "AMC-2023"
+  ],
+  "authors": [
+    "Hongzhi Zhang",
+    "Jia Fu",
+    "Jingyuan Zhang",
+    "Kai Fu",
+    "Qi Wang",
+    "Fuzheng Zhang",
+    "Guorui Zhou"
+  ]
+}

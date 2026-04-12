@@ -1,0 +1,25 @@
+{
+  "id": "2507.12720",
+  "title": "FLEXITOKENS: Flexible Tokenization for Evolving Language Models",
+  "abstract": "Language models (LMs) are challenging to adapt to new data distributions by\nsimple finetuning. This is due to the rigidity of their subword tokenizers,\nwhich typically remain unchanged during adaptation. This inflexibility often\nleads to inefficient tokenization, causing overfragmentation of\nout-of-distribution domains, unseen languages, or scripts. In this work, we\ndevelop byte-level LMs with learnable tokenizers to make tokenization adaptive.\nOur models include a submodule that learns to predict boundaries between the\ninput byte sequence, encoding it into variable-length segments. Existing\ntokenizer-free methods train this boundary predictor using an auxiliary loss\nthat enforces a fixed compression rate across the training corpus, introducing\na new kind of rigidity. We propose FLEXITOKENS, a simplified training objective\nthat enables significantly greater flexibility during adaptation. Evaluating\nacross multiple multilingual benchmarks, morphologically diverse tasks, and\ndomains, we demonstrate that FLEXITOKENS consistently reduces token\nover-fragmentation and achieves up to 10\\% improvements on downstream task\nperformance compared to subword and other gradient-based tokenizers. Code and\ndata for our experiments will be released at\nhttps://github.com/owos/flexitokens",
+  "hf_url": "https://huggingface.co/papers/2507.12720",
+  "arxiv_url": "https://arxiv.org/abs/2507.12720",
+  "published_at": "2025-07-17T01:55:41.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/owos/flexitokens",
+  "org": null,
+  "tags": [
+    "byte-level LMs",
+    "learnable tokenizers",
+    "boundary predictor",
+    "FLEXITOKENS",
+    "token over-fragmentation",
+    "subword tokenizers",
+    "gradient-based tokenizers"
+  ],
+  "authors": [
+    "Abraham Toluase Owodunni",
+    "Orevaoghene Ahia",
+    "Sachin Kumar"
+  ]
+}

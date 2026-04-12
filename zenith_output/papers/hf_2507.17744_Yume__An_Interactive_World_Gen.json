@@ -1,0 +1,34 @@
+{
+  "id": "2507.17744",
+  "title": "Yume: An Interactive World Generation Model",
+  "abstract": "Yume aims to use images, text, or videos to create an interactive, realistic,\nand dynamic world, which allows exploration and control using peripheral\ndevices or neural signals. In this report, we present a preview version of\n\\method, which creates a dynamic world from an input image and allows\nexploration of the world using keyboard actions. To achieve this high-fidelity\nand interactive video world generation, we introduce a well-designed framework,\nwhich consists of four main components, including camera motion quantization,\nvideo generation architecture, advanced sampler, and model acceleration. First,\nwe quantize camera motions for stable training and user-friendly interaction\nusing keyboard inputs. Then, we introduce the Masked Video Diffusion\nTransformer~(MVDT) with a memory module for infinite video generation in an\nautoregressive manner. After that, training-free Anti-Artifact Mechanism (AAM)\nand Time Travel Sampling based on Stochastic Differential Equations (TTS-SDE)\nare introduced to the sampler for better visual quality and more precise\ncontrol. Moreover, we investigate model acceleration by synergistic\noptimization of adversarial distillation and caching mechanisms. We use the\nhigh-quality world exploration dataset \\sekai to train \\method, and it achieves\nremarkable results in diverse scenes and applications. All data, codebase, and\nmodel weights are available on https://github.com/stdstu12/YUME. Yume will\nupdate monthly to achieve its original goal. Project page:\nhttps://stdstu12.github.io/YUME-Project/.",
+  "hf_url": "https://huggingface.co/papers/2507.17744",
+  "arxiv_url": "https://arxiv.org/abs/2507.17744",
+  "published_at": "2025-07-23T17:57:09.000Z",
+  "upvotes": 91,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "camera motion quantization",
+    "Masked Video Diffusion Transformer",
+    "memory module",
+    "autoregressive generation",
+    "Anti-Artifact Mechanism",
+    "Time Travel Sampling",
+    "Stochastic Differential Equations",
+    "adversarial distillation",
+    "caching mechanisms"
+  ],
+  "authors": [
+    "Xiaofeng Mao",
+    "Shaoheng Lin",
+    "Zhen Li",
+    "Chuanhao Li",
+    "Wenshuo Peng",
+    "Tong He",
+    "Jiangmiao Pang",
+    "Mingmin Chi",
+    "Yu Qiao",
+    "Kaipeng Zhang"
+  ]
+}

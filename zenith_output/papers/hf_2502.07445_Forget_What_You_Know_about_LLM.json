@@ -1,0 +1,33 @@
+{
+  "id": "2502.07445",
+  "title": "Forget What You Know about LLMs Evaluations - LLMs are Like a Chameleon",
+  "abstract": "Large language models (LLMs) often appear to excel on public benchmarks, but\nthese high scores may mask an overreliance on dataset-specific surface cues\nrather than true language understanding. We introduce the Chameleon Benchmark\nOverfit Detector (C-BOD), a meta-evaluation framework that systematically\ndistorts benchmark prompts via a parametric transformation and detects\noverfitting of LLMs. By rephrasing inputs while preserving their semantic\ncontent and labels, C-BOD exposes whether a model's performance is driven by\nmemorized patterns. Evaluated on the MMLU benchmark using 26 leading LLMs, our\nmethod reveals an average performance degradation of 2.15% under modest\nperturbations, with 20 out of 26 models exhibiting statistically significant\ndifferences. Notably, models with higher baseline accuracy exhibit larger\nperformance differences under perturbation, and larger LLMs tend to be more\nsensitive to rephrasings indicating that both cases may overrely on fixed\nprompt patterns. In contrast, the Llama family and models with lower baseline\naccuracy show insignificant degradation, suggesting reduced dependency on\nsuperficial cues. Moreover, C-BOD's dataset- and model-agnostic design allows\neasy integration into training pipelines to promote more robust language\nunderstanding. Our findings challenge the community to look beyond leaderboard\nscores and prioritize resilience and generalization in LLM evaluation.",
+  "hf_url": "https://huggingface.co/papers/2502.07445",
+  "arxiv_url": "https://arxiv.org/abs/2502.07445",
+  "published_at": "2025-02-11T10:43:36.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/SeffiCohen/CBOD",
+  "org": null,
+  "tags": [
+    "Chameleon Benchmark Overfit Detector",
+    "C-BOD",
+    "parametric transformation",
+    "semantic content",
+    "MMLU benchmark",
+    "large language models",
+    "LLMs",
+    "performance degradation",
+    "statistically significant differences",
+    "baseline accuracy",
+    "prompt patterns",
+    "resilience",
+    "generalization"
+  ],
+  "authors": [
+    "Nurit Cohen-Inger",
+    "Yehonatan Elisha",
+    "Bracha Shapira",
+    "Lior Rokach",
+    "Seffi Cohen"
+  ]
+}

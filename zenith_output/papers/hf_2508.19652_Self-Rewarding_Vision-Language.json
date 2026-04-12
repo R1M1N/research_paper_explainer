@@ -1,0 +1,36 @@
+{
+  "id": "2508.19652",
+  "title": "Self-Rewarding Vision-Language Model via Reasoning Decomposition",
+  "abstract": "Vision-Language Models (VLMs) often suffer from visual hallucinations, saying\nthings that are not actually in the image, and language shortcuts, where they\nskip the visual part and just rely on text priors. These issues arise because\nmost post-training methods for VLMs rely on simple verifiable answer matching\nand supervise only final outputs, leaving intermediate visual reasoning without\nexplicit guidance. As a result, VLMs receive sparse visual signals and often\nlearn to prioritize language-based reasoning over visual perception. To\nmitigate this, some existing methods add visual supervision using human\nannotations or distilled labels from external large models. However, human\nannotations are labor-intensive and costly, and because external signals cannot\nadapt to the evolving policy, they cause distributional shifts that can lead to\nreward hacking. In this paper, we introduce Vision-SR1, a self-rewarding method\nthat improves visual reasoning without relying on external visual supervisions\nvia reinforcement learning. Vision-SR1 decomposes VLM reasoning into two\nstages: visual perception and language reasoning. The model is first prompted\nto produce self-contained visual perceptions that are sufficient to answer the\nquestion without referring back the input image. To validate this\nself-containment, the same VLM model is then re-prompted to perform language\nreasoning using only the generated perception as input to compute reward. This\nself-reward is combined with supervision on final outputs, providing a balanced\ntraining signal that strengthens both visual perception and language reasoning.\nOur experiments demonstrate that Vision-SR1 improves visual reasoning,\nmitigates visual hallucinations, and reduces reliance on language shortcuts\nacross diverse vision-language tasks.",
+  "hf_url": "https://huggingface.co/papers/2508.19652",
+  "arxiv_url": "https://arxiv.org/abs/2508.19652",
+  "published_at": "2025-08-27T08:01:03.000Z",
+  "upvotes": 84,
+  "github_url": "https://github.com/zli12321/Vision-SR1",
+  "org": "tencent",
+  "tags": [
+    "vision-language models",
+    "visual hallucinations",
+    "language shortcuts",
+    "visual reasoning",
+    "reinforcement learning",
+    "self-rewarding method",
+    "visual perception",
+    "language reasoning",
+    "self-containment",
+    "reward hacking"
+  ],
+  "authors": [
+    "Zongxia Li",
+    "Wenhao Yu",
+    "Chengsong Huang",
+    "Rui Liu",
+    "Zhenwen Liang",
+    "Fuxiao Liu",
+    "Jingxi Che",
+    "Dian Yu",
+    "Jordan Boyd-Graber",
+    "Haitao Mi",
+    "Dong Yu"
+  ]
+}

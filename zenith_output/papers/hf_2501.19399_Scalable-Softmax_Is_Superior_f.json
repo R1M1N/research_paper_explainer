@@ -1,0 +1,25 @@
+{
+  "id": "2501.19399",
+  "title": "Scalable-Softmax Is Superior for Attention",
+  "abstract": "The maximum element of the vector output by the Softmax function approaches\nzero as the input vector size increases. Transformer-based language models rely\non Softmax to compute attention scores, causing the attention distribution to\nflatten as the context size grows. This reduces the model's ability to\nprioritize key information effectively and potentially limits its length\ngeneralization. To address this problem, we propose Scalable-Softmax (SSMax),\nwhich replaces Softmax in scenarios where the input vector size varies. SSMax\ncan be seamlessly integrated into existing Transformer-based architectures.\nExperimental results in language modeling show that models using SSMax not only\nachieve faster loss reduction during pretraining but also significantly improve\nperformance in long contexts and key information retrieval. Furthermore, an\nanalysis of attention scores reveals that SSMax enables the model to focus\nattention on key information even in long contexts. Additionally, although\nmodels that use SSMax from the beginning of pretraining achieve better length\ngeneralization, those that have already started pretraining can still gain some\nof this ability by replacing Softmax in the attention layers with SSMax, either\nduring or after pretraining.",
+  "hf_url": "https://huggingface.co/papers/2501.19399",
+  "arxiv_url": "https://arxiv.org/abs/2501.19399",
+  "published_at": "2025-01-31T18:55:35.000Z",
+  "upvotes": 24,
+  "github_url": "https://github.com/gdevos010/Scalable-Softmax",
+  "org": null,
+  "tags": [
+    "Softmax",
+    "attention scores",
+    "context size",
+    "Scalable-Softmax (SSMax)",
+    "attention distribution",
+    "long contexts",
+    "key information retrieval",
+    "pretraining",
+    "length generalization"
+  ],
+  "authors": [
+    "Ken M. Nakanishi"
+  ]
+}

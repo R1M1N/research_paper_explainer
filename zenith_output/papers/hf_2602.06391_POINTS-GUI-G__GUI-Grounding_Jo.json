@@ -1,0 +1,36 @@
+{
+  "id": "2602.06391",
+  "title": "POINTS-GUI-G: GUI-Grounding Journey",
+  "abstract": "The rapid advancement of vision-language models has catalyzed the emergence of GUI agents, which hold immense potential for automating complex tasks, from online shopping to flight booking, thereby alleviating the burden of repetitive digital workflows. As a foundational capability, GUI grounding is typically established as a prerequisite for end-to-end task execution. It enables models to precisely locate interface elements, such as text and icons, to perform accurate operations like clicking and typing. Unlike prior works that fine-tune models already possessing strong spatial awareness (e.g., Qwen3-VL), we aim to master the full technical pipeline by starting from a base model with minimal grounding ability, such as POINTS-1.5. We introduce POINTS-GUI-G-8B, which achieves state-of-the-art performance with scores of 59.9 on ScreenSpot-Pro, 66.0 on OSWorld-G, 95.7 on ScreenSpot-v2, and 49.9 on UI-Vision. Our model's success is driven by three key factors: (1) Refined Data Engineering, involving the unification of diverse open-source datasets format alongside sophisticated strategies for augmentation, filtering, and difficulty grading; (2) Improved Training Strategies, including continuous fine-tuning of the vision encoder to enhance perceptual accuracy and maintaining resolution consistency between training and inference; and (3) Reinforcement Learning (RL) with Verifiable Rewards. While RL is traditionally used to bolster reasoning, we demonstrate that it significantly improves precision in the perception-intensive GUI grounding task. Furthermore, GUI grounding provides a natural advantage for RL, as rewards are easily verifiable and highly accurate.",
+  "hf_url": "https://huggingface.co/papers/2602.06391",
+  "arxiv_url": "https://arxiv.org/abs/2602.06391",
+  "published_at": "2026-02-06T05:14:11.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/Tencent/POINTS-GUI",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "GUI agents",
+    "GUI grounding",
+    "ScreenSpot-Pro",
+    "OSWorld-G",
+    "ScreenSpot-v2",
+    "UI-Vision",
+    "data engineering",
+    "training strategies",
+    "reinforcement learning",
+    "verifiable rewards"
+  ],
+  "authors": [
+    "Zhongyin Zhao",
+    "Yuan Liu",
+    "Yikun Liu",
+    "Haicheng Wang",
+    "Le Tian",
+    "Xiao Zhou",
+    "Yangxiu You",
+    "Zilin Yu",
+    "Yang Yu",
+    "Jie Zhou"
+  ]
+}

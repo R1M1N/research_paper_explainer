@@ -1,0 +1,36 @@
+{
+  "id": "2510.11062",
+  "title": "Stronger Together: On-Policy Reinforcement Learning for Collaborative\n  LLMs",
+  "abstract": "Multi-agent systems (MAS) and reinforcement learning (RL) are widely used to\nenhance the agentic capabilities of large language models (LLMs). MAS improves\ntask performance through role-based orchestration, while RL uses environmental\nrewards to learn stronger policies, such as GRPO-style optimization. However,\napplying on-policy RL to MAS remains underexplored and presents unique\nchallenges. Algorithmically, standard GRPO grouping assumptions break down\nbecause prompts vary by role and by turn. System-wise, the training stack must\nsupport MAS-workflow rollouts and on-policy updates for both single-policy and\nmulti-policy models.\n  We propose AT-GRPO, which includes (i) an agent- and turn-wise grouped RL\nalgorithm tailored to MAS and (ii) a training system that supports both single-\nand multi-policy regimes. Across game, planning, coding, and math tasks,\nAT-GRPO delivers substantial gains. On long-horizon planning, it increases\naccuracy from a 14.0 to 47.0 percent single-agent RL baseline to 96.0 to 99.5\npercent. It also improves reasoning performance, with average gains of 3.87 to\n7.62 percent on coding tasks and 9.0 to 17.93 percent on math. Code and\nenvironments are available at: https://github.com/pettingllms-ai/PettingLLMs.",
+  "hf_url": "https://huggingface.co/papers/2510.11062",
+  "arxiv_url": "https://arxiv.org/abs/2510.11062",
+  "published_at": "2025-10-13T06:55:09.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/pettingllms-ai/PettingLLMs",
+  "org": null,
+  "tags": [
+    "multi-agent systems",
+    "reinforcement learning",
+    "large language models",
+    "role-based orchestration",
+    "GRPO-style optimization",
+    "on-policy RL",
+    "agent-wise grouped RL",
+    "turn-wise grouped RL",
+    "single-policy",
+    "multi-policy",
+    "long-horizon planning",
+    "reasoning performance",
+    "coding tasks",
+    "math tasks"
+  ],
+  "authors": [
+    "Yujie Zhao",
+    "Lanxiang Hu",
+    "Yang Wang",
+    "Minmin Hou",
+    "Hao Zhang",
+    "Ke Ding",
+    "Jishen Zhao"
+  ]
+}

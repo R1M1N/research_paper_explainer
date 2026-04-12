@@ -1,0 +1,32 @@
+{
+  "id": "2505.11277",
+  "title": "Search and Refine During Think: Autonomous Retrieval-Augmented Reasoning\n  of LLMs",
+  "abstract": "Large language models have demonstrated impressive reasoning capabilities but\nare inherently limited by their knowledge reservoir. Retrieval-augmented\nreasoning mitigates this limitation by allowing LLMs to query external\nresources, but existing methods often retrieve irrelevant or noisy information,\nhindering accurate reasoning. In this paper, we propose AutoRefine, a\nreinforcement learning post-training framework that adopts a new\n``search-and-refine-during-think'' paradigm. AutoRefine introduces explicit\nknowledge refinement steps between successive search calls, enabling the model\nto iteratively filter, distill, and organize evidence before generating an\nanswer. Furthermore, we incorporate tailored retrieval-specific rewards\nalongside answer correctness rewards using group relative policy optimization.\nExperiments on single-hop and multi-hop QA benchmarks demonstrate that\nAutoRefine significantly outperforms existing approaches, particularly in\ncomplex, multi-hop reasoning scenarios. Detailed analysis shows that AutoRefine\nissues frequent, higher-quality searches and synthesizes evidence effectively.",
+  "hf_url": "https://huggingface.co/papers/2505.11277",
+  "arxiv_url": "https://arxiv.org/abs/2505.11277",
+  "published_at": "2025-05-16T14:11:29.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/syr-cn/AutoRefine",
+  "org": null,
+  "tags": [
+    "Large language models",
+    "Retrieval-augmented reasoning",
+    "AutoRefine",
+    "Reinforcement learning",
+    "Search-and-refine-during-think",
+    "Reinforcement learning post-training",
+    "Group relative policy optimization",
+    "Single-hop QA benchmarks",
+    "Multi-hop QA benchmarks"
+  ],
+  "authors": [
+    "Yaorui Shi",
+    "Sihang Li",
+    "Chang Wu",
+    "Zhiyuan Liu",
+    "Junfeng Fang",
+    "Hengxing Cai",
+    "An Zhang",
+    "Xiang Wang"
+  ]
+}

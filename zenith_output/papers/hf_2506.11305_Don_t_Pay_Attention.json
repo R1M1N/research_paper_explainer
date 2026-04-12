@@ -1,0 +1,26 @@
+{
+  "id": "2506.11305",
+  "title": "Don't Pay Attention",
+  "abstract": "The Transformer has become the de facto standard for large language models\nand a wide range of downstream tasks across various domains. Despite its\nnumerous advantages like inherent training parallelism, the Transformer still\nfaces key challenges due to its inability to effectively process sequences\nbeyond a fixed context window and the quadratic complexity of its attention\nmechanism. These challenges have renewed interest in RNN-like architectures,\nwhich offer linear scaling with sequence length and improved handling of\nlong-range dependencies, albeit with limited parallelism due to their\ninherently recurrent nature. In this paper, we propose Avey, a new neural\nfoundational architecture that breaks away from both attention and recurrence.\nAvey comprises a ranker and an autoregressive neural processor, which\ncollaboratively identify and contextualize only the most relevant tokens for\nany given token, regardless of their positions in the sequence. Specifically,\nAvey decouples sequence length from context width, thus enabling effective\nprocessing of arbitrarily long sequences. Experimental results show that Avey\ncompares favorably to the Transformer across a variety of standard short-range\nNLP benchmarks, while notably excelling at capturing long-range dependencies.",
+  "hf_url": "https://huggingface.co/papers/2506.11305",
+  "arxiv_url": "https://arxiv.org/abs/2506.11305",
+  "published_at": "2025-06-12T21:11:06.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/rimads/avey-dpa",
+  "org": null,
+  "tags": [
+    "Transformer",
+    "RNN-like architectures",
+    "attention mechanism",
+    "autoregressive neural processor",
+    "ranker",
+    "long-range dependencies",
+    "short-range NLP benchmarks",
+    "context width",
+    "sequence length"
+  ],
+  "authors": [
+    "Mohammad Hammoud",
+    "Devang Acharya"
+  ]
+}

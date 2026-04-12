@@ -1,0 +1,34 @@
+{
+  "id": "2508.03346",
+  "title": "Compressing Chain-of-Thought in LLMs via Step Entropy",
+  "abstract": "Large Language Models (LLMs) using Chain-of-Thought (CoT) prompting excel at\ncomplex reasoning but generate verbose thought processes with considerable\nredundancy, leading to increased inference costs and reduced efficiency. We\nintroduce a novel CoT compression framework based on step entropy, a metric\nthat quantifies the informational contribution of individual reasoning steps to\nidentify redundancy. Through theoretical analysis and extensive empirical\nvalidation on mathematical reasoning benchmarks, we demonstrate that steps with\nlow entropy are indeed highly redundant. Our experiments reveal that an\nastonishing 80\\% of low-entropy intermediate steps can be pruned with minor\ndegradation in the final answer accuracy across DeepSeek-R1-7B, 14B and\nQwen3-8B. This finding sharply contrasts with random or high-entropy pruning,\nwhich severely impairs reasoning performance. Building on this, we propose a\nnovel two-stage training strategy combining Supervised Fine-Tuning (SFT) and\nGroup Relative Policy Optimization (GRPO) reinforcement learning. This approach\nenables LLMs to autonomously learn to generate compressed COTs during inference\nby strategically incorporating [SKIP] tokens. Our method significantly enhances\nLLM inference efficiency while rigorously preserving accuracy, offering\nprofound implications for practical LLM deployment and a deeper understanding\nof reasoning structures.",
+  "hf_url": "https://huggingface.co/papers/2508.03346",
+  "arxiv_url": "https://arxiv.org/abs/2508.03346",
+  "published_at": "2025-08-05T11:48:18.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/staymylove/COT_Compresstion_via_Step_entropy",
+  "org": null,
+  "tags": [
+    "Chain-of-Thought",
+    "CoT prompting",
+    "step entropy",
+    "redundancy",
+    "inference costs",
+    "DeepSeek-R1-7B",
+    "Qwen3-8B",
+    "Supervised Fine-Tuning",
+    "Group Relative Policy Optimization",
+    "reinforcement learning",
+    "[SKIP] tokens"
+  ],
+  "authors": [
+    "Zeju Li",
+    "Jianyuan Zhong",
+    "Ziyang Zheng",
+    "Xiangyu Wen",
+    "Zhijian Xu",
+    "Yingying Cheng",
+    "Fan Zhang",
+    "Qiang Xu"
+  ]
+}

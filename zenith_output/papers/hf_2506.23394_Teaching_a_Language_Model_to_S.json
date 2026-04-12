@@ -1,0 +1,25 @@
+{
+  "id": "2506.23394",
+  "title": "Teaching a Language Model to Speak the Language of Tools",
+  "abstract": "External tool integration through function-calling is essential for practical\nlanguage model applications, yet most multilingual models lack reliable\ntool-use capabilities in non-English languages. Even state-of-the-art\nmultilingual models struggle with determining when to use tools and generating\nthe structured outputs required for function calls, often exhibiting language\nconfusion when prompted in lower-resource languages. This work presents a\nmethodology for adapting existing language models to enable robust tool use in\nany target language, using Bulgarian as a case study. The approach involves\ncontinued training of the BgGPT model series (2.6B, 9B, 27B parameters) on a\nnovel bilingual dataset of 10,035 function-calling examples designed to support\nstandardized protocols like MCP (Model Context Protocol). The research\nintroduces TUCAN (Tool-Using Capable Assistant Navigator), which achieves up to\n28.75% improvement in function-calling accuracy over base models while\npreserving core language understanding, as verified on established Bulgarian\nbenchmarks. Beyond accuracy gains, TUCAN models demonstrate production-ready\nresponse formatting with clean, parsable function calls, contrasting with the\nverbose and inconsistent outputs of base models. The models, evaluation\nframework, and dataset are released to enable replication for other languages.\nThis work demonstrates a practical approach for extending tool-augmented\ncapabilities beyond English-centric systems.",
+  "hf_url": "https://huggingface.co/papers/2506.23394",
+  "arxiv_url": "https://arxiv.org/abs/2506.23394",
+  "published_at": "2025-06-29T20:47:27.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/llm-bg/Tucan-Eval",
+  "org": null,
+  "tags": [
+    "function-calling",
+    "multilingual models",
+    "tool-use capabilities",
+    "BgGPT",
+    "bilingual dataset",
+    "MCP",
+    "TUCAN",
+    "function-calling accuracy",
+    "response formatting"
+  ],
+  "authors": [
+    "Simeon Emanuilov"
+  ]
+}

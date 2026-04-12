@@ -1,0 +1,36 @@
+{
+  "id": "2508.14704",
+  "title": "MCP-Universe: Benchmarking Large Language Models with Real-World Model\n  Context Protocol Servers",
+  "abstract": "The Model Context Protocol has emerged as a transformative standard for\nconnecting large language models to external data sources and tools, rapidly\ngaining adoption across major AI providers and development platforms. However,\nexisting benchmarks are overly simplistic and fail to capture real application\nchallenges such as long-horizon reasoning and large, unfamiliar tool spaces. To\naddress this critical gap, we introduce MCP-Universe, the first comprehensive\nbenchmark specifically designed to evaluate LLMs in realistic and hard tasks\nthrough interaction with real-world MCP servers. Our benchmark encompasses 6\ncore domains spanning 11 different MCP servers: Location Navigation, Repository\nManagement, Financial Analysis, 3D Design, Browser Automation, and Web\nSearching. To ensure rigorous evaluation, we implement execution-based\nevaluators, including format evaluators for agent format compliance, static\nevaluators for time-invariant content matching, and dynamic evaluators that\nautomatically retrieve real-time ground truth for temporally sensitive tasks.\nThrough extensive evaluation of leading LLMs, we find that even SOTA models\nsuch as GPT-5 (43.72%), Grok-4 (33.33%) and Claude-4.0-Sonnet (29.44%) exhibit\nsignificant performance limitations. In addition, our benchmark poses a\nsignificant long-context challenge for LLM agents, as the number of input\ntokens increases rapidly with the number of interaction steps. Moreover, it\nintroduces an unknown-tools challenge, as LLM agents often lack familiarity\nwith the precise usage of the MCP servers. Notably, enterprise-level agents\nlike Cursor cannot achieve better performance than standard ReAct frameworks.\nBeyond evaluation, we open-source our extensible evaluation framework with UI\nsupport, enabling researchers and practitioners to seamlessly integrate new\nagents and MCP servers while fostering innovation in the rapidly evolving MCP\necosystem.",
+  "hf_url": "https://huggingface.co/papers/2508.14704",
+  "arxiv_url": "https://arxiv.org/abs/2508.14704",
+  "published_at": "2025-08-20T13:28:58.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/SalesforceAIResearch/MCP-Universe",
+  "org": "Salesforce",
+  "tags": [
+    "Model Context Protocol",
+    "MCP-Universe",
+    "large language models",
+    "LLMs",
+    "execution-based evaluators",
+    "format evaluators",
+    "static evaluators",
+    "dynamic evaluators",
+    "long-context challenge",
+    "unknown-tools challenge",
+    "ReAct frameworks"
+  ],
+  "authors": [
+    "Ziyang Luo",
+    "Zhiqi Shen",
+    "Wenzhuo Yang",
+    "Zirui Zhao",
+    "Prathyusha Jwalapuram",
+    "Amrita Saha",
+    "Doyen Sahoo",
+    "Silvio Savarese",
+    "Caiming Xiong",
+    "Junnan Li"
+  ]
+}

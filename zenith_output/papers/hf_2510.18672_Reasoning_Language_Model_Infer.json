@@ -1,0 +1,37 @@
+{
+  "id": "2510.18672",
+  "title": "Reasoning Language Model Inference Serving Unveiled: An Empirical Study",
+  "abstract": "The reasoning large language model (RLLM) has been proven competitive in\nsolving complex reasoning tasks such as mathematics, coding, compared to\ngeneral LLM. However, the serving performance and behavior of RLLM remains\nunexplored, which may undermine the deployment and utilization of RLLM in\nreal-world scenario. To close this gap, in this paper, we conduct a\ncomprehensive study of RLLM service. We first perform a pilot study on\ncomparing the serving performance between RLLM and traditional LLM and reveal\nthat there are several distinct differences regarding serving behavior: (1)\nsignificant memory usage and fluctuations; (2) straggler requests; (3) adaptive\nrunning time; (4) domain preference. Then we further investigate whether\nexisting inference optimization techniques are valid for RLLM. Our main\ntakeaways are that model quantization methods and speculative decoding can\nimprove service system efficiency with small compromise to RLLM accuracy, while\nprefix caching, KV cache quantization may even degrade accuracy or serving\nperformance for small RLLM. Lastly, we conduct evaluation under real world\nworkload modeled by Gamma distribution to verify our findings. Empirical\nresults of real world workload evaluation across different dataset are aligned\nwith our main findings regarding RLLM serving. We hope our work can provide the\nresearch community and industry with insights to advance RLLM inference\nserving.",
+  "hf_url": "https://huggingface.co/papers/2510.18672",
+  "arxiv_url": "https://arxiv.org/abs/2510.18672",
+  "published_at": "2025-10-21T14:25:51.000Z",
+  "upvotes": 8,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "reasoning large language model",
+    "RLLM",
+    "serving performance",
+    "serving behavior",
+    "memory usage",
+    "straggler requests",
+    "adaptive running time",
+    "domain preference",
+    "model quantization",
+    "speculative decoding",
+    "prefix caching",
+    "KV cache quantization",
+    "Gamma distribution"
+  ],
+  "authors": [
+    "Qi Li",
+    "Junpan Wu",
+    "Xiang Liu",
+    "Yuxin Wang",
+    "Zeyu Li",
+    "Zhenheng Tang",
+    "Yuhan Chen",
+    "Shaohuai Shi",
+    "Xiaowen Chu"
+  ]
+}

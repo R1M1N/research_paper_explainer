@@ -1,0 +1,31 @@
+{
+  "id": "2509.21240",
+  "title": "Tree Search for LLM Agent Reinforcement Learning",
+  "abstract": "Recent advances in reinforcement learning (RL) have significantly enhanced\nthe agentic capabilities of large language models (LLMs). In long-term and\nmulti-turn agent tasks, existing approaches driven solely by outcome rewards\noften suffer from the problem of sparse supervision. To address the challenge,\nwe propose Tree-based Group Relative Policy Optimization (Tree-GRPO), a grouped\nagent RL method based on tree search, where each tree node represents the\ncomplete agent interaction step. By sharing common prefixes, the tree search\nsampling increases the number of rollouts achievable within a fixed budget of\ntokens or tool calls. Moreover, we find that the tree-structured trajectory\nnaturally allows the construction of step-wise process supervised signals even\nusing only the outcome reward. Based on this, Tree-GRPO estimates the grouped\nrelative advantages both on intra-tree and inter-tree levels. Through\ntheoretical analysis, we demonstrate that the objective of intra-tree level\ngroup relative policy optimization is equivalent to that of step-level direct\npreference learning. Experiments across 11 datasets and 3 types of QA tasks\ndemonstrate the superiority of the proposed tree-based RL over the chain-based\nRL method.",
+  "hf_url": "https://huggingface.co/papers/2509.21240",
+  "arxiv_url": "https://arxiv.org/abs/2509.21240",
+  "published_at": "2025-09-25T14:37:09.000Z",
+  "upvotes": 92,
+  "github_url": "https://github.com/AMAP-ML/Tree-GRPO",
+  "org": "GD-ML",
+  "tags": [
+    "reinforcement learning",
+    "large language models",
+    "sparse supervision",
+    "Tree-based Group Relative Policy Optimization",
+    "tree search",
+    "rollouts",
+    "step-wise process supervised signals",
+    "intra-tree level",
+    "inter-tree level",
+    "step-level direct preference learning"
+  ],
+  "authors": [
+    "Yuxiang Ji",
+    "Ziyu Ma",
+    "Yong Wang",
+    "Guanhua Chen",
+    "Xiangxiang Chu",
+    "Liaoni Wu"
+  ]
+}

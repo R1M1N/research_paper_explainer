@@ -1,0 +1,30 @@
+{
+  "id": "2503.07639",
+  "title": "Mixture of Experts Made Intrinsically Interpretable",
+  "abstract": "Neurons in large language models often exhibit polysemanticity,\nsimultaneously encoding multiple unrelated concepts and obscuring\ninterpretability. Instead of relying on post-hoc methods, we present\nMoE-X, a Mixture-of-Experts (MoE) language model designed to be\nintrinsically interpretable. Our approach is motivated by the\nobservation that, in language models, wider networks with sparse activations\nare more likely to capture interpretable factors. However, directly training\nsuch large sparse networks is computationally prohibitive. MoE architectures\noffer a scalable alternative by activating only a subset of experts for any\ngiven input, inherently aligning with interpretability objectives. In MoE-X, we\nestablish this connection by rewriting the MoE layer as an equivalent sparse,\nlarge MLP. This approach enables efficient scaling of the hidden size while\nmaintaining sparsity. To further enhance interpretability, we enforce sparse\nactivation within each expert and redesign the routing mechanism to prioritize\nexperts with the highest activation sparsity. These designs ensure that only\nthe most salient features are routed and processed by the experts. We evaluate\nMoE-X on chess and natural language tasks, showing that it achieves performance\ncomparable to dense models while significantly improving interpretability.\nMoE-X achieves a perplexity better than GPT-2, with interpretability surpassing\neven sparse autoencoder (SAE)-based approaches.",
+  "hf_url": "https://huggingface.co/papers/2503.07639",
+  "arxiv_url": "https://arxiv.org/abs/2503.07639",
+  "published_at": "2025-03-05T17:40:54.000Z",
+  "upvotes": 10,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Mixture-of-Experts",
+    "MoE",
+    "polysemanticity",
+    "interpretable",
+    "sparse activations",
+    "large MLP",
+    "expert routing",
+    "perplexity"
+  ],
+  "authors": [
+    "Xingyi Yang",
+    "Constantin Venhoff",
+    "Ashkan Khakzar",
+    "Christian Schroeder de Witt",
+    "Puneet K. Dokania",
+    "Adel Bibi",
+    "Philip Torr"
+  ]
+}

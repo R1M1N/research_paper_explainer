@@ -1,0 +1,27 @@
+{
+  "id": "2501.01407",
+  "title": "Nested Attention: Semantic-aware Attention Values for Concept\n  Personalization",
+  "abstract": "Personalizing text-to-image models to generate images of specific subjects\nacross diverse scenes and styles is a rapidly advancing field. Current\napproaches often face challenges in maintaining a balance between identity\npreservation and alignment with the input text prompt. Some methods rely on a\nsingle textual token to represent a subject, which limits expressiveness, while\nothers employ richer representations but disrupt the model's prior, diminishing\nprompt alignment. In this work, we introduce Nested Attention, a novel\nmechanism that injects a rich and expressive image representation into the\nmodel's existing cross-attention layers. Our key idea is to generate\nquery-dependent subject values, derived from nested attention layers that learn\nto select relevant subject features for each region in the generated image. We\nintegrate these nested layers into an encoder-based personalization method, and\nshow that they enable high identity preservation while adhering to input text\nprompts. Our approach is general and can be trained on various domains.\nAdditionally, its prior preservation allows us to combine multiple personalized\nsubjects from different domains in a single image.",
+  "hf_url": "https://huggingface.co/papers/2501.01407",
+  "arxiv_url": "https://arxiv.org/abs/2501.01407",
+  "published_at": "2025-01-02T18:52:11.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "cross-attention layers",
+    "Nested Attention",
+    "query-dependent subject values",
+    "identity preservation",
+    "text prompts",
+    "encoder-based personalization"
+  ],
+  "authors": [
+    "Or Patashnik",
+    "Rinon Gal",
+    "Daniil Ostashev",
+    "Sergey Tulyakov",
+    "Kfir Aberman",
+    "Daniel Cohen-Or"
+  ]
+}

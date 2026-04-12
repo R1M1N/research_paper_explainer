@@ -1,0 +1,31 @@
+{
+  "id": "2501.02376",
+  "title": "Generalizable Origin Identification for Text-Guided Image-to-Image\n  Diffusion Models",
+  "abstract": "Text-guided image-to-image diffusion models excel in translating images based\non textual prompts, allowing for precise and creative visual modifications.\nHowever, such a powerful technique can be misused for spreading misinformation,\ninfringing on copyrights, and evading content tracing. This motivates us to\nintroduce the task of origin IDentification for text-guided Image-to-image\nDiffusion models (ID^2), aiming to retrieve the original image of a given\ntranslated query. A straightforward solution to ID^2 involves training a\nspecialized deep embedding model to extract and compare features from both\nquery and reference images. However, due to visual discrepancy across\ngenerations produced by different diffusion models, this similarity-based\napproach fails when training on images from one model and testing on those from\nanother, limiting its effectiveness in real-world applications. To solve this\nchallenge of the proposed ID^2 task, we contribute the first dataset and a\ntheoretically guaranteed method, both emphasizing generalizability. The curated\ndataset, OriPID, contains abundant Origins and guided Prompts, which can be\nused to train and test potential IDentification models across various diffusion\nmodels. In the method section, we first prove the existence of a linear\ntransformation that minimizes the distance between the pre-trained Variational\nAutoencoder (VAE) embeddings of generated samples and their origins.\nSubsequently, it is demonstrated that such a simple linear transformation can\nbe generalized across different diffusion models. Experimental results show\nthat the proposed method achieves satisfying generalization performance,\nsignificantly surpassing similarity-based methods (+31.6% mAP), even those\nwith generalization designs.",
+  "hf_url": "https://huggingface.co/papers/2501.02376",
+  "arxiv_url": "https://arxiv.org/abs/2501.02376",
+  "published_at": "2025-01-04T20:34:53.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "text-guided image-to-image diffusion models",
+    "origin identification",
+    "deep embedding model",
+    "visual discrepancy",
+    "ID$^2$",
+    "OriPID dataset",
+    "linear transformation",
+    "Variational Autoencoder (VAE)",
+    "generalization performance",
+    "mAP"
+  ],
+  "authors": [
+    "Wenhao Wang",
+    "Yifan Sun",
+    "Zongxin Yang",
+    "Zhentao Tan",
+    "Zhengdong Hu",
+    "Yi Yang"
+  ]
+}

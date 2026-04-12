@@ -1,0 +1,30 @@
+{
+  "id": "2601.05808",
+  "title": "EnvScaler: Scaling Tool-Interactive Environments for LLM Agent via Programmatic Synthesis",
+  "abstract": "Large language models (LLMs) are expected to be trained to act as agents in various real-world environments, but this process relies on rich and varied tool-interaction sandboxes. However, access to real systems is often restricted; LLM-simulated environments are prone to hallucinations and inconsistencies; and manually built sandboxes are hard to scale. In this paper, we propose EnvScaler, an automated framework for scalable tool-interaction environments via programmatic synthesis. EnvScaler comprises two components. First, SkelBuilder constructs diverse environment skeletons through topic mining, logic modeling, and quality evaluation. Then, ScenGenerator generates multiple task scenarios and rule-based trajectory validation functions for each environment. With EnvScaler, we synthesize 191 environments and about 7K scenarios, and apply them to Supervised Fine-Tuning (SFT) and Reinforcement Learning (RL) for Qwen3 series models. Results on three benchmarks show that EnvScaler significantly improves LLMs' ability to solve tasks in complex environments involving multi-turn, multi-tool interactions. We release our code and data at https://github.com/RUC-NLPIR/EnvScaler.",
+  "hf_url": "https://huggingface.co/papers/2601.05808",
+  "arxiv_url": "https://arxiv.org/abs/2601.05808",
+  "published_at": "2026-01-09T14:32:06.000Z",
+  "upvotes": 36,
+  "github_url": "https://github.com/RUC-NLPIR/EnvScaler",
+  "org": null,
+  "tags": [
+    "tool-interaction environments",
+    "programmatic synthesis",
+    "environment skeletons",
+    "task scenarios",
+    "rule-based trajectory validation",
+    "supervised fine-tuning",
+    "reinforcement learning",
+    "multi-turn interactions",
+    "multi-tool interactions"
+  ],
+  "authors": [
+    "Xiaoshuai Song",
+    "Haofei Chang",
+    "Guanting Dong",
+    "Yutao Zhu",
+    "Zhicheng Dou",
+    "Ji-Rong Wen"
+  ]
+}

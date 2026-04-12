@@ -1,0 +1,35 @@
+{
+  "id": "2507.21584",
+  "title": "TARS: MinMax Token-Adaptive Preference Strategy for Hallucination\n  Reduction in MLLMs",
+  "abstract": "Multimodal large language models (MLLMs) enable vision-language reasoning,\nyet often generate plausible outputs that are factually incorrect or visually\nungrounded, thereby compromising their reliability. Direct preference\noptimization (DPO) is a common strategy for correcting hallucinations by\naligning model outputs with human preferences. Existing DPO strategies\ntypically treat hallucination-related preferences as fixed targets, relying on\nstatic supervision signals during training. This approach tends to overfit to\nsuperficial linguistic cues in preference data, leading to distributional\nrigidity and spurious correlations that impair grounding in causally relevant\nvisual information. To overcome this limitation, we propose TARS, a\ntoken-adaptive preference strategy that reformulates DPO as a min-max\noptimization problem. TARS maximizes token-level distributional shifts under\nsemantic constraints to simulate alignment uncertainty, and simultaneously\nminimizes the expected preference loss under these controlled perturbations.\nThis joint objective preserves causal grounding while mitigating overfitting to\npreference patterns, thereby reducing hallucinations in multimodal reasoning.\nWe evaluate TARS on multiple hallucination benchmarks and find consistently\nstrong performance. Using only 4.8k preference samples and no expert feedback,\nTARS reduces hallucination rates from 26.4% to 13.2% and decreases cognition\nvalue from 2.5 to 0.4. It outperforms standard DPO and matches GPT-4o on\nseveral key metrics.",
+  "hf_url": "https://huggingface.co/papers/2507.21584",
+  "arxiv_url": "https://arxiv.org/abs/2507.21584",
+  "published_at": "2025-07-29T08:39:19.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/KejiaZhang-Robust/TARS",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "vision-language reasoning",
+    "direct preference optimization",
+    "hallucinations",
+    "token-adaptive preference strategy",
+    "min-max optimization",
+    "distributional shifts",
+    "semantic constraints",
+    "preference loss",
+    "causal grounding",
+    "overfitting",
+    "hallucination benchmarks",
+    "cognition value",
+    "GPT-4o"
+  ],
+  "authors": [
+    "Kejia Zhang",
+    "Keda Tao",
+    "Zhiming Luo",
+    "Chang Liu",
+    "Jiasheng Tang",
+    "Huan Wang"
+  ]
+}

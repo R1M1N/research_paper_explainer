@@ -1,0 +1,33 @@
+{
+  "id": "2501.02045",
+  "title": "METAGENE-1: Metagenomic Foundation Model for Pandemic Monitoring",
+  "abstract": "We pretrain METAGENE-1, a 7-billion-parameter autoregressive transformer\nmodel, which we refer to as a metagenomic foundation model, on a novel corpus\nof diverse metagenomic DNA and RNA sequences comprising over 1.5 trillion base\npairs. This dataset is sourced from a large collection of human wastewater\nsamples, processed and sequenced using deep metagenomic (next-generation)\nsequencing methods. Unlike genomic models that focus on individual genomes or\ncurated sets of specific species, the aim of METAGENE-1 is to capture the full\ndistribution of genomic information present within this wastewater, to aid in\ntasks relevant to pandemic monitoring and pathogen detection. We carry out\nbyte-pair encoding (BPE) tokenization on our dataset, tailored for metagenomic\nsequences, and then pretrain our model. In this paper, we first detail the\npretraining dataset, tokenization strategy, and model architecture,\nhighlighting the considerations and design choices that enable the effective\nmodeling of metagenomic data. We then show results of pretraining this model on\nour metagenomic dataset, providing details about our losses, system metrics,\nand training stability over the course of pretraining. Finally, we demonstrate\nthe performance of METAGENE-1, which achieves state-of-the-art results on a set\nof genomic benchmarks and new evaluations focused on human-pathogen detection\nand genomic sequence embedding, showcasing its potential for public health\napplications in pandemic monitoring, biosurveillance, and early detection of\nemerging health threats.",
+  "hf_url": "https://huggingface.co/papers/2501.02045",
+  "arxiv_url": "https://arxiv.org/abs/2501.02045",
+  "published_at": "2025-01-03T18:44:43.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/metagene-ai/metagene-pretrain",
+  "org": null,
+  "tags": [
+    "autoregressive transformer",
+    "metagenomic foundation model",
+    "deep metagenomic sequencing",
+    "byte-pair encoding",
+    "metagenomic sequences",
+    "pandemic monitoring",
+    "pathogen detection",
+    "genomic benchmarks",
+    "genomic sequence embedding",
+    "biosurveillance",
+    "emerging health threats"
+  ],
+  "authors": [
+    "Ollie Liu",
+    "Sami Jaghouar",
+    "Johannes Hagemann",
+    "Shangshang Wang",
+    "Jason Wiemels",
+    "Jeff Kaufman",
+    "Willie Neiswanger"
+  ]
+}

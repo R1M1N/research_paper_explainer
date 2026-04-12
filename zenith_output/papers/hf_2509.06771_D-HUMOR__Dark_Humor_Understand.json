@@ -1,0 +1,27 @@
+{
+  "id": "2509.06771",
+  "title": "D-HUMOR: Dark Humor Understanding via Multimodal Open-ended Reasoning",
+  "abstract": "Dark humor in online memes poses unique challenges due to its reliance on\nimplicit, sensitive, and culturally contextual cues. To address the lack of\nresources and methods for detecting dark humor in multimodal content, we\nintroduce a novel dataset of 4,379 Reddit memes annotated for dark humor,\ntarget category (gender, mental health, violence, race, disability, and other),\nand a three-level intensity rating (mild, moderate, severe). Building on this\nresource, we propose a reasoning-augmented framework that first generates\nstructured explanations for each meme using a Large Vision-Language Model\n(VLM). Through a Role-Reversal Self-Loop, VLM adopts the author's perspective\nto iteratively refine its explanations, ensuring completeness and alignment. We\nthen extract textual features from both the OCR transcript and the self-refined\nreasoning via a text encoder, while visual features are obtained using a vision\ntransformer. A Tri-stream Cross-Reasoning Network (TCRNet) fuses these three\nstreams, text, image, and reasoning, via pairwise attention mechanisms,\nproducing a unified representation for classification. Experimental results\ndemonstrate that our approach outperforms strong baselines across three tasks:\ndark humor detection, target identification, and intensity prediction. The\ndataset, annotations, and code are released to facilitate further research in\nmultimodal humor understanding and content moderation. Code and Dataset are\navailable at:\nhttps://github.com/Sai-Kartheek-Reddy/D-Humor-Dark-Humor-Understanding-via-Multimodal-Open-ended-Reasoning",
+  "hf_url": "https://huggingface.co/papers/2509.06771",
+  "arxiv_url": "https://arxiv.org/abs/2509.06771",
+  "published_at": "2025-09-08T14:55:16.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/Sai-Kartheek-Reddy/D-Humor-Dark-Humor-Understanding-via-Multimodal-Open-ended-Reasoning",
+  "org": null,
+  "tags": [
+    "Large Vision-Language Model",
+    "Role-Reversal Self-Loop",
+    "text encoder",
+    "vision transformer",
+    "Tri-stream Cross-Reasoning Network",
+    "pairwise attention mechanisms"
+  ],
+  "authors": [
+    "Sai Kartheek Reddy Kasu",
+    "Mohammad Zia Ur Rehman",
+    "Shahid Shafi Dar",
+    "Rishi Bharat Junghare",
+    "Dhanvin Sanjay Namboodiri",
+    "Nagendra Kumar"
+  ]
+}

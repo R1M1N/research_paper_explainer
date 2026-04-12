@@ -1,0 +1,33 @@
+{
+  "id": "2504.04010",
+  "title": "DiTaiListener: Controllable High Fidelity Listener Video Generation with\n  Diffusion",
+  "abstract": "Generating naturalistic and nuanced listener motions for extended\ninteractions remains an open problem. Existing methods often rely on\nlow-dimensional motion codes for facial behavior generation followed by\nphotorealistic rendering, limiting both visual fidelity and expressive\nrichness. To address these challenges, we introduce DiTaiListener, powered by a\nvideo diffusion model with multimodal conditions. Our approach first generates\nshort segments of listener responses conditioned on the speaker's speech and\nfacial motions with DiTaiListener-Gen. It then refines the transitional frames\nvia DiTaiListener-Edit for a seamless transition. Specifically,\nDiTaiListener-Gen adapts a Diffusion Transformer (DiT) for the task of listener\nhead portrait generation by introducing a Causal Temporal Multimodal Adapter\n(CTM-Adapter) to process speakers' auditory and visual cues. CTM-Adapter\nintegrates speakers' input in a causal manner into the video generation process\nto ensure temporally coherent listener responses. For long-form video\ngeneration, we introduce DiTaiListener-Edit, a transition refinement\nvideo-to-video diffusion model. The model fuses video segments into smooth and\ncontinuous videos, ensuring temporal consistency in facial expressions and\nimage quality when merging short video segments produced by DiTaiListener-Gen.\nQuantitatively, DiTaiListener achieves the state-of-the-art performance on\nbenchmark datasets in both photorealism (+73.8% in FID on RealTalk) and motion\nrepresentation (+6.1% in FD metric on VICO) spaces. User studies confirm the\nsuperior performance of DiTaiListener, with the model being the clear\npreference in terms of feedback, diversity, and smoothness, outperforming\ncompetitors by a significant margin.",
+  "hf_url": "https://huggingface.co/papers/2504.04010",
+  "arxiv_url": "https://arxiv.org/abs/2504.04010",
+  "published_at": "2025-04-05T01:19:46.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "video diffusion model",
+    "multimodal conditions",
+    "Diffusion Transformer (DiT)",
+    "Causal Temporal Multimodal Adapter (CTM-Adapter)",
+    "video-to-video diffusion model",
+    "short video segments",
+    "temporal consistency",
+    "photorealism",
+    "motion representation",
+    "RealTalk",
+    "VICO",
+    "user studies"
+  ],
+  "authors": [
+    "Maksim Siniukov",
+    "Di Chang",
+    "Minh Tran",
+    "Hongkun Gong",
+    "Ashutosh Chaubey",
+    "Mohammad Soleymani"
+  ]
+}

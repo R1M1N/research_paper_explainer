@@ -1,0 +1,34 @@
+{
+  "id": "2509.18282",
+  "title": "PEEK: Guiding and Minimal Image Representations for Zero-Shot\n  Generalization of Robot Manipulation Policies",
+  "abstract": "Robotic manipulation policies often fail to generalize because they must\nsimultaneously learn where to attend, what actions to take, and how to execute\nthem. We argue that high-level reasoning about where and what can be offloaded\nto vision-language models (VLMs), leaving policies to specialize in how to act.\nWe present PEEK (Policy-agnostic Extraction of Essential Keypoints), which\nfine-tunes VLMs to predict a unified point-based intermediate representation:\n1. end-effector paths specifying what actions to take, and 2. task-relevant\nmasks indicating where to focus. These annotations are directly overlaid onto\nrobot observations, making the representation policy-agnostic and transferable\nacross architectures. To enable scalable training, we introduce an automatic\nannotation pipeline, generating labeled data across 20+ robot datasets spanning\n9 embodiments. In real-world evaluations, PEEK consistently boosts zero-shot\ngeneralization, including a 41.4x real-world improvement for a 3D policy\ntrained only in simulation, and 2-3.5x gains for both large VLAs and small\nmanipulation policies. By letting VLMs absorb semantic and visual complexity,\nPEEK equips manipulation policies with the minimal cues they need--where, what,\nand how. Website at https://peek-robot.github.io/.",
+  "hf_url": "https://huggingface.co/papers/2509.18282",
+  "arxiv_url": "https://arxiv.org/abs/2509.18282",
+  "published_at": "2025-09-22T18:10:14.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/peek-robot/peek",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "VLMs",
+    "end-effector paths",
+    "task-relevant masks",
+    "policy-agnostic",
+    "automatic annotation pipeline",
+    "zero-shot generalization",
+    "3D policy",
+    "VLAs",
+    "manipulation policies"
+  ],
+  "authors": [
+    "Jesse Zhang",
+    "Marius Memmel",
+    "Kevin Kim",
+    "Dieter Fox",
+    "Jesse Thomason",
+    "Fabio Ramos",
+    "Erdem B\u0131y\u0131k",
+    "Abhishek Gupta",
+    "Anqi Li"
+  ]
+}

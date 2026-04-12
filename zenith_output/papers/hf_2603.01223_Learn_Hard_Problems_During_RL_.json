@@ -1,0 +1,29 @@
+{
+  "id": "2603.01223",
+  "title": "Learn Hard Problems During RL with Reference Guided Fine-tuning",
+  "abstract": "Reinforcement learning (RL) for mathematical reasoning can suffer from reward sparsity: for challenging problems, LLM fails to sample any correct trajectories, preventing RL from receiving meaningful positive feedback. At the same time, there often exist human-written reference solutions along with the problem (e.g., problems from AoPS), but directly fine-tuning on these solutions offers no benefit because models often cannot imitate human proofs that lie outside their own reasoning distribution.\n  We introduce Reference-Guided Fine-Tuning (ReGFT), a simple and effective method that utilizes human-written reference solutions to synthesize positive trajectories on hard problems and train on them before RL. For each problem, we provide the model with a partial reference solution and let it generate its own reasoning trace, ensuring the resulting trajectories remain in the model's reasoning space while still benefiting from reference guidance.\n  Fine-tuning on these reference-guided trajectories increases the number of solvable problems and produces a checkpoint that receives more positive rewards during RL. Across three benchmarks (AIME24, AIME25, BeyondAIME), ReGFT consistently improves supervised accuracy, accelerates DAPO training, and raises the final performance plateau of RL. Our results show that ReGFT effectively overcomes reward sparsity and unlocks stronger RL-based mathematical reasoning.",
+  "hf_url": "https://huggingface.co/papers/2603.01223",
+  "arxiv_url": "https://arxiv.org/abs/2603.01223",
+  "published_at": "2026-03-01T18:41:28.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": "ByteDance-Seed",
+  "tags": [
+    "reinforcement learning",
+    "mathematical reasoning",
+    "reward sparsity",
+    "supervised accuracy",
+    "DAPO training",
+    "reinforcement learning-based mathematical reasoning"
+  ],
+  "authors": [
+    "Yangzhen Wu",
+    "Shanda Li",
+    "Zixin Wen",
+    "Xin Zhou",
+    "Ameet Talwalkar",
+    "Yiming Yang",
+    "Wenhao Huang",
+    "Tianle Cai"
+  ]
+}

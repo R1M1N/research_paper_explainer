@@ -1,0 +1,23 @@
+{
+  "id": "2502.09619",
+  "title": "Can this Model Also Recognize Dogs? Zero-Shot Model Search from Weights",
+  "abstract": "With the increasing numbers of publicly available models, there are probably\npretrained, online models for most tasks users require. However, current model\nsearch methods are rudimentary, essentially a text-based search in the\ndocumentation, thus users cannot find the relevant models. This paper presents\nProbeLog, a method for retrieving classification models that can recognize a\ntarget concept, such as \"Dog\", without access to model metadata or training\ndata. Differently from previous probing methods, ProbeLog computes a descriptor\nfor each output dimension (logit) of each model, by observing its responses on\na fixed set of inputs (probes). Our method supports both logit-based retrieval\n(\"find more logits like this\") and zero-shot, text-based retrieval (\"find all\nlogits corresponding to dogs\"). As probing-based representations require\nmultiple costly feedforward passes through the model, we develop a method,\nbased on collaborative filtering, that reduces the cost of encoding\nrepositories by 3x. We demonstrate that ProbeLog achieves high retrieval\naccuracy, both in real-world and fine-grained search tasks and is scalable to\nfull-size repositories.",
+  "hf_url": "https://huggingface.co/papers/2502.09619",
+  "arxiv_url": "https://arxiv.org/abs/2502.09619",
+  "published_at": "2025-02-13T18:59:44.000Z",
+  "upvotes": 36,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "probe logit",
+    "logit-based retrieval",
+    "zero-shot retrieval",
+    "collaborative filtering"
+  ],
+  "authors": [
+    "Jonathan Kahana",
+    "Or Nathan",
+    "Eliahu Horwitz",
+    "Yedid Hoshen"
+  ]
+}

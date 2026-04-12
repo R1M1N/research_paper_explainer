@@ -1,0 +1,25 @@
+{
+  "id": "2510.16751",
+  "title": "Visual Autoregressive Models Beat Diffusion Models on Inference Time\n  Scaling",
+  "abstract": "While inference-time scaling through search has revolutionized Large Language\nModels, translating these gains to image generation has proven difficult.\nRecent attempts to apply search strategies to continuous diffusion models show\nlimited benefits, with simple random sampling often performing best. We\ndemonstrate that the discrete, sequential nature of visual autoregressive\nmodels enables effective search for image generation. We show that beam search\nsubstantially improves text-to-image generation, enabling a 2B parameter\nautoregressive model to outperform a 12B parameter diffusion model across\nbenchmarks. Systematic ablations show that this advantage comes from the\ndiscrete token space, which allows early pruning and computational reuse, and\nour verifier analysis highlights trade-offs between speed and reasoning\ncapability. These findings suggest that model architecture, not just scale, is\ncritical for inference-time optimization in visual generation.",
+  "hf_url": "https://huggingface.co/papers/2510.16751",
+  "arxiv_url": "https://arxiv.org/abs/2510.16751",
+  "published_at": "2025-10-19T08:28:06.000Z",
+  "upvotes": 21,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "visual autoregressive models",
+    "beam search",
+    "diffusion models",
+    "discrete token space",
+    "early pruning",
+    "computational reuse",
+    "verifier analysis"
+  ],
+  "authors": [
+    "Erik Riise",
+    "Mehmet Onurcan Kaya",
+    "Dim P. Papadopoulos"
+  ]
+}

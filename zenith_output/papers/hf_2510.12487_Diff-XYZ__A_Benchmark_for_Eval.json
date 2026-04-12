@@ -1,0 +1,26 @@
+{
+  "id": "2510.12487",
+  "title": "Diff-XYZ: A Benchmark for Evaluating Diff Understanding",
+  "abstract": "Reliable handling of code diffs is central to agents that edit and refactor\nrepositories at scale. We introduce Diff-XYZ, a compact benchmark for code-diff\nunderstanding with three supervised tasks: apply (old code + diff\nrightarrow new code), anti-apply (new code - diff rightarrow old code),\nand diff generation (new code - old code rightarrow diff). Instances in\nthe benchmark are triples langle old code, new code,\ndiff rangle drawn from real commits in CommitPackFT, paired with\nautomatic metrics and a clear evaluation protocol. We use the benchmark to do a\nfocused empirical study of the unified diff format and run a cross-format\ncomparison of different diff representations. Our findings reveal that\ndifferent formats should be used depending on the use case and model size. For\nexample, representing diffs in search-replace format is good for larger models\nin the diff generation scenario, yet not suited well for diff analysis and\nsmaller models. The Diff-XYZ benchmark is a reusable foundation for assessing\nand improving diff handling in LLMs that can aid future development of diff\nformats and models editing code. The dataset is published on HuggingFace Hub:\nhttps://huggingface.co/datasets/JetBrains-Research/diff-xyz.",
+  "hf_url": "https://huggingface.co/papers/2510.12487",
+  "arxiv_url": "https://arxiv.org/abs/2510.12487",
+  "published_at": "2025-10-14T13:23:01.000Z",
+  "upvotes": 9,
+  "github_url": null,
+  "org": "JetBrains-Research",
+  "tags": [
+    "code-diff understanding",
+    "unified diff format",
+    "search-replace format",
+    "diff generation",
+    "diff analysis",
+    "LLMs"
+  ],
+  "authors": [
+    "Evgeniy Glukhov",
+    "Michele Conti",
+    "Egor Bogomolov",
+    "Yaroslav Golubev",
+    "Alexander Bezzubov"
+  ]
+}

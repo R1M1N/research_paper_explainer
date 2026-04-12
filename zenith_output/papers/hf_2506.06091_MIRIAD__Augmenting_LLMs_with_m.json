@@ -1,0 +1,35 @@
+{
+  "id": "2506.06091",
+  "title": "MIRIAD: Augmenting LLMs with millions of medical query-response pairs",
+  "abstract": "LLMs are bound to transform healthcare with advanced decision support and\nflexible chat assistants. However, LLMs are prone to generate inaccurate\nmedical content. To ground LLMs in high-quality medical knowledge, LLMs have\nbeen equipped with external knowledge via RAG, where unstructured medical\nknowledge is split into small text chunks that can be selectively retrieved and\nintegrated into the LLMs context. Yet, existing RAG pipelines rely on raw,\nunstructured medical text, which can be noisy, uncurated and difficult for LLMs\nto effectively leverage. Systematic approaches to organize medical knowledge to\nbest surface it to LLMs are generally lacking. To address these challenges, we\nintroduce MIRIAD, a large-scale, curated corpus of 5,821,948 medical QA pairs,\neach rephrased from and grounded in a passage from peer-reviewed medical\nliterature using a semi-automated pipeline combining LLM generation, filtering,\ngrounding, and human annotation. Unlike prior medical corpora, which rely on\nunstructured text, MIRIAD encapsulates web-scale medical knowledge in an\noperationalized query-response format, which enables more targeted retrieval.\nExperiments on challenging medical QA benchmarks show that augmenting LLMs with\nMIRIAD improves accuracy up to 6.7% compared to unstructured RAG baselines with\nthe same source corpus and with the same amount of retrieved text. Moreover,\nMIRIAD improved the ability of LLMs to detect medical hallucinations by 22.5 to\n37% (increase in F1 score). We further introduce MIRIAD-Atlas, an interactive\nmap of MIRIAD spanning 56 medical disciplines, enabling clinical users to\nvisually explore, search, and refine medical knowledge. MIRIAD promises to\nunlock a wealth of down-stream applications, including medical information\nretrievers, enhanced RAG applications, and knowledge-grounded chat interfaces,\nwhich ultimately enables more reliable LLM applications in healthcare.",
+  "hf_url": "https://huggingface.co/papers/2506.06091",
+  "arxiv_url": "https://arxiv.org/abs/2506.06091",
+  "published_at": "2025-06-06T13:52:32.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/eth-medical-ai-lab/MIRIAD",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "RAG",
+    "medical QA pairs",
+    "semi-automated pipeline",
+    "peer-reviewed literature",
+    "MIRIAD-Atlas",
+    "medical hallucinations",
+    "F1 score",
+    "medical information retrievers",
+    "knowledge-grounded chat interfaces"
+  ],
+  "authors": [
+    "Qinyue Zheng",
+    "Salman Abdullah",
+    "Sam Rawal",
+    "Cyril Zakka",
+    "Sophie Ostmeier",
+    "Maximilian Purk",
+    "Eduardo Reis",
+    "Eric J. Topol",
+    "Jure Leskovec",
+    "Michael Moor"
+  ]
+}

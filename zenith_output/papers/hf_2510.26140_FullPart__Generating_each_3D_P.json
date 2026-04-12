@@ -1,0 +1,34 @@
+{
+  "id": "2510.26140",
+  "title": "FullPart: Generating each 3D Part at Full Resolution",
+  "abstract": "Part-based 3D generation holds great potential for various applications.\nPrevious part generators that represent parts using implicit vector-set tokens\noften suffer from insufficient geometric details. Another line of work adopts\nan explicit voxel representation but shares a global voxel grid among all\nparts; this often causes small parts to occupy too few voxels, leading to\ndegraded quality. In this paper, we propose FullPart, a novel framework that\ncombines both implicit and explicit paradigms. It first derives the bounding\nbox layout through an implicit box vector-set diffusion process, a task that\nimplicit diffusion handles effectively since box tokens contain little\ngeometric detail. Then, it generates detailed parts, each within its own fixed\nfull-resolution voxel grid. Instead of sharing a global low-resolution space,\neach part in our method - even small ones - is generated at full resolution,\nenabling the synthesis of intricate details. We further introduce a\ncenter-point encoding strategy to address the misalignment issue when\nexchanging information between parts of different actual sizes, thereby\nmaintaining global coherence. Moreover, to tackle the scarcity of reliable part\ndata, we present PartVerse-XL, the largest human-annotated 3D part dataset to\ndate with 40K objects and 320K parts. Extensive experiments demonstrate that\nFullPart achieves state-of-the-art results in 3D part generation. We will\nrelease all code, data, and model to benefit future research in 3D part\ngeneration.",
+  "hf_url": "https://huggingface.co/papers/2510.26140",
+  "arxiv_url": "https://arxiv.org/abs/2510.26140",
+  "published_at": "2025-10-30T04:51:05.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/hkdsc/fullpart",
+  "org": null,
+  "tags": [
+    "implicit vector-set tokens",
+    "voxel representation",
+    "implicit box vector-set diffusion",
+    "full-resolution voxel grid",
+    "center-point encoding strategy",
+    "PartVerse-XL"
+  ],
+  "authors": [
+    "Lihe Ding",
+    "Shaocong Dong",
+    "Yaokun Li",
+    "Chenjian Gao",
+    "Xiao Chen",
+    "Rui Han",
+    "Yihao Kuang",
+    "Hong Zhang",
+    "Bo Huang",
+    "Zhanpeng Huang",
+    "Zibin Wang",
+    "Dan Xu",
+    "Tianfan Xue"
+  ]
+}

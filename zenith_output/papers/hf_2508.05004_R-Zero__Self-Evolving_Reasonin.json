@@ -1,0 +1,32 @@
+{
+  "id": "2508.05004",
+  "title": "R-Zero: Self-Evolving Reasoning LLM from Zero Data",
+  "abstract": "Self-evolving Large Language Models (LLMs) offer a scalable path toward\nsuper-intelligence by autonomously generating, refining, and learning from\ntheir own experiences. However, existing methods for training such models still\nrely heavily on vast human-curated tasks and labels, typically via fine-tuning\nor reinforcement learning, which poses a fundamental bottleneck to advancing AI\nsystems toward capabilities beyond human intelligence. To overcome this\nlimitation, we introduce R-Zero, a fully autonomous framework that generates\nits own training data from scratch. Starting from a single base LLM, R-Zero\ninitializes two independent models with distinct roles, a Challenger and a\nSolver. These models are optimized separately and co-evolve through\ninteraction: the Challenger is rewarded for proposing tasks near the edge of\nthe Solver capability, and the Solver is rewarded for solving increasingly\nchallenging tasks posed by the Challenger. This process yields a targeted,\nself-improving curriculum without any pre-existing tasks and labels.\nEmpirically, R-Zero substantially improves reasoning capability across\ndifferent backbone LLMs, e.g., boosting the Qwen3-4B-Base by +6.49 on\nmath-reasoning benchmarks and +7.54 on general-domain reasoning benchmarks.",
+  "hf_url": "https://huggingface.co/papers/2508.05004",
+  "arxiv_url": "https://arxiv.org/abs/2508.05004",
+  "published_at": "2025-08-07T03:38:16.000Z",
+  "upvotes": 130,
+  "github_url": "https://github.com/Chengsong-Huang/R-Zero",
+  "org": "tencent",
+  "tags": [
+    "Self-evolving Large Language Models",
+    "LLMs",
+    "R-Zero",
+    "Challenger",
+    "Solver",
+    "co-evolve",
+    "math-reasoning benchmarks",
+    "general-domain reasoning benchmarks"
+  ],
+  "authors": [
+    "Chengsong Huang",
+    "Wenhao Yu",
+    "Xiaoyang Wang",
+    "Hongming Zhang",
+    "Zongxia Li",
+    "Ruosen Li",
+    "Jiaxin Huang",
+    "Haitao Mi",
+    "Dong Yu"
+  ]
+}

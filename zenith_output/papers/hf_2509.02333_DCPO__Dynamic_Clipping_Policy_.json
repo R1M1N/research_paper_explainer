@@ -1,0 +1,40 @@
+{
+  "id": "2509.02333",
+  "title": "DCPO: Dynamic Clipping Policy Optimization",
+  "abstract": "Reinforcement Learning from Verifiable Rewards (RLVR) has emerged as a\npromising framework for enhancing the reasoning capabilities of large language\nmodels. However, existing approaches such as GRPO often suffer from zero\ngradients. This problem arises primarily due to fixed clipping bounds for\ntoken-level probability ratios and the standardization of identical rewards,\nwhich can lead to ineffective gradient updates and underutilization of\ngenerated responses. In this work, we propose Dynamic Clipping Policy\nOptimization (DCPO), which introduces a dynamic clipping strategy that\nadaptively adjusts the clipping bounds based on token-specific prior\nprobabilities to enhance token-level exploration, and a smooth advantage\nstandardization technique that standardizes rewards across cumulative training\nsteps to improve the response-level effective utilization of generated\nresponses. DCPO achieved state-of-the-art performance on four benchmarks based\non four different models. In particular, DCPO achieved an Avg@1 of 46.7 under\ngreedy decoding and an Avg@32 of 38.8 under 32 times sampling on the AIME24\nbenchmark, surpassing both DAPO (36.7/31.6) and GRPO (36.7/32.1) on the\nQwen2.5-Math-7B model. On the AIME25 benchmark based on Qwen2.5-14B, DCPO\nachieves a performance of (23.3/19.0), surpassing GRPO (13.3/10.5) and DAPO\n(20.0/15.3). Furthermore, DCPO achieved an average 28% improvement in the\nnonzero advantage over GRPO in four models, doubled the training efficiency\nover DAPO, and significantly reduced the token clipping ratio by an order of\nmagnitude compared to both GRPO and DAPO, while achieving superior performance.\nThese results highlight DCPO's effectiveness in leveraging generated data more\nefficiently for reinforcement learning in large language models.",
+  "hf_url": "https://huggingface.co/papers/2509.02333",
+  "arxiv_url": "https://arxiv.org/abs/2509.02333",
+  "published_at": "2025-09-02T14:01:07.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/lime-RL/DCPO",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning from Verifiable Rewards",
+    "RLVR",
+    "GRPO",
+    "Dynamic Clipping Policy Optimization",
+    "DCPO",
+    "token-level probability ratios",
+    "token-specific prior probabilities",
+    "token-level exploration",
+    "smooth advantage standardization",
+    "Avg@1",
+    "Avg@32",
+    "AIME24",
+    "AIME25",
+    "Qwen2.5-Math-7B",
+    "Qwen2.5-14B",
+    "nonzero advantage",
+    "training efficiency",
+    "token clipping ratio"
+  ],
+  "authors": [
+    "Shihui Yang",
+    "Chengfeng Dou",
+    "Peidong Guo",
+    "Kai Lu",
+    "Qiang Ju",
+    "Fei Deng",
+    "Rihui Xin"
+  ]
+}

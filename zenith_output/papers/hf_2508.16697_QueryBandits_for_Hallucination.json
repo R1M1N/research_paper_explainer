@@ -1,0 +1,32 @@
+{
+  "id": "2508.16697",
+  "title": "QueryBandits for Hallucination Mitigation: Exploiting Semantic Features\n  for No-Regret Rewriting",
+  "abstract": "Advanced reasoning capabilities in Large Language Models (LLMs) have caused\nhigher hallucination prevalence; yet most mitigation work focuses on\nafter-the-fact filtering rather than shaping the queries that trigger them. We\nintroduce QueryBandits, a bandit framework that designs rewrite strategies to\nmaximize a reward model, that encapsulates hallucination propensity based upon\nthe sensitivities of 17 linguistic features of the input query-and therefore,\nproactively steer LLMs away from generating hallucinations. Across 13 diverse\nQA benchmarks and 1,050 lexically perturbed queries per dataset, our top\ncontextual QueryBandit (Thompson Sampling) achieves an 87.5% win rate over a\nno-rewrite baseline and also outperforms zero-shot static prompting\n(\"paraphrase\" or \"expand\") by 42.6% and 60.3% respectively. Therefore, we\nempirically substantiate the effectiveness of QueryBandits in mitigating\nhallucination via the intervention that takes the form of a query rewrite.\nInterestingly, certain static prompting strategies, which constitute a\nconsiderable number of current query rewriting literature, have a higher\ncumulative regret than the no-rewrite baseline, signifying that static rewrites\ncan worsen hallucination. Moreover, we discover that the converged per-arm\nregression feature weight vectors substantiate that there is no single rewrite\nstrategy optimal for all queries. In this context, guided rewriting via\nexploiting semantic features with QueryBandits can induce significant shifts in\noutput behavior through forward-pass mechanisms, bypassing the need for\nretraining or gradient-based adaptation.",
+  "hf_url": "https://huggingface.co/papers/2508.16697",
+  "arxiv_url": "https://arxiv.org/abs/2508.16697",
+  "published_at": "2025-08-22T01:41:49.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "QueryBandits",
+    "bandit framework",
+    "reward model",
+    "hallucination propensity",
+    "linguistic features",
+    "query rewrite",
+    "Thompson Sampling",
+    "QA benchmarks",
+    "cumulative regret",
+    "per-arm regression",
+    "semantic features",
+    "forward-pass mechanisms"
+  ],
+  "authors": [
+    "Nicole Cho",
+    "William Watson",
+    "Alec Koppel",
+    "Sumitra Ganesh",
+    "Manuela Veloso"
+  ]
+}

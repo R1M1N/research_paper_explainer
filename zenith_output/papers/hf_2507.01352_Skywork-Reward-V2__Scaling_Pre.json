@@ -1,0 +1,39 @@
+{
+  "id": "2507.01352",
+  "title": "Skywork-Reward-V2: Scaling Preference Data Curation via Human-AI Synergy",
+  "abstract": "Despite the critical role of reward models (RMs) in reinforcement learning\nfrom human feedback (RLHF), current state-of-the-art open RMs perform poorly on\nmost existing evaluation benchmarks, failing to capture the spectrum of nuanced\nand sophisticated human preferences. Even approaches that incorporate advanced\ntraining techniques have not yielded meaningful performance improvements. We\nhypothesize that this brittleness stems primarily from limitations in\npreference datasets, which are often narrowly scoped, synthetically labeled, or\nlack rigorous quality control. To address these challenges, we present a\nlarge-scale preference dataset comprising 40 million preference pairs, named\nSynPref-40M. To enable data curation at scale, we design a human-AI synergistic\ntwo-stage pipeline that leverages the complementary strengths of human\nannotation quality and AI scalability. In this pipeline, humans provide\nverified annotations, while large language models perform automatic curation\nbased on human guidance. Training on this preference mixture, we introduce\nSkywork-Reward-V2, a suite of eight reward models ranging from 0.6B to 8B\nparameters, trained on a carefully curated subset of 26 million preference\npairs from SynPref-40M. We demonstrate that Skywork-Reward-V2 is versatile\nacross a wide range of capabilities, including alignment with human\npreferences, objective correctness, safety, resistance to stylistic biases, and\nbest-of-N scaling, achieving state-of-the-art performance across seven major\nreward model benchmarks. Ablation studies confirm that the effectiveness of our\napproach stems not only from data scale but also from high-quality curation.\nThe Skywork-Reward-V2 series represents substantial progress in open reward\nmodels, highlighting the untapped potential of existing preference datasets and\ndemonstrating how human-AI curation synergy can unlock significantly higher\ndata quality.",
+  "hf_url": "https://huggingface.co/papers/2507.01352",
+  "arxiv_url": "https://arxiv.org/abs/2507.01352",
+  "published_at": "2025-07-02T04:40:29.000Z",
+  "upvotes": 56,
+  "github_url": "https://github.com/SkyworkAI/Skywork-Reward-V2",
+  "org": null,
+  "tags": [
+    "reward models",
+    "reinforcement learning from human feedback",
+    "preference datasets",
+    "human-AI synergistic pipeline",
+    "large language models",
+    "preference pairs",
+    "Skywork-Reward-V2",
+    "alignment with human preferences",
+    "objective correctness",
+    "safety",
+    "stylistic biases",
+    "best-of-N scaling"
+  ],
+  "authors": [
+    "Chris Yuhao Liu",
+    "Liang Zeng",
+    "Yuzhen Xiao",
+    "Jujie He",
+    "Jiacai Liu",
+    "Chaojie Wang",
+    "Rui Yan",
+    "Wei Shen",
+    "Fuxiang Zhang",
+    "Jiacheng Xu",
+    "Yang Liu",
+    "Yahui Zhou"
+  ]
+}

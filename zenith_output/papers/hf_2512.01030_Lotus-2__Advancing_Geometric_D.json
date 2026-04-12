@@ -1,0 +1,27 @@
+{
+  "id": "2512.01030",
+  "title": "Lotus-2: Advancing Geometric Dense Prediction with Powerful Image Generative Model",
+  "abstract": "Recovering pixel-wise geometric properties from a single image is fundamentally ill-posed due to appearance ambiguity and non-injective mappings between 2D observations and 3D structures. While discriminative regression models achieve strong performance through large-scale supervision, their success is bounded by the scale, quality and diversity of available data and limited physical reasoning. Recent diffusion models exhibit powerful world priors that encode geometry and semantics learned from massive image-text data, yet directly reusing their stochastic generative formulation is suboptimal for deterministic geometric inference: the former is optimized for diverse and high-fidelity image generation, whereas the latter requires stable and accurate predictions. In this work, we propose Lotus-2, a two-stage deterministic framework for stable, accurate and fine-grained geometric dense prediction, aiming to provide an optimal adaption protocol to fully exploit the pre-trained generative priors. Specifically, in the first stage, the core predictor employs a single-step deterministic formulation with a clean-data objective and a lightweight local continuity module (LCM) to generate globally coherent structures without grid artifacts. In the second stage, the detail sharpener performs a constrained multi-step rectified-flow refinement within the manifold defined by the core predictor, enhancing fine-grained geometry through noise-free deterministic flow matching. Using only 59K training samples, less than 1% of existing large-scale datasets, Lotus-2 establishes new state-of-the-art results in monocular depth estimation and highly competitive surface normal prediction. These results demonstrate that diffusion models can serve as deterministic world priors, enabling high-quality geometric reasoning beyond traditional discriminative and generative paradigms.",
+  "hf_url": "https://huggingface.co/papers/2512.01030",
+  "arxiv_url": "https://arxiv.org/abs/2512.01030",
+  "published_at": "2025-11-30T18:57:25.000Z",
+  "upvotes": 20,
+  "github_url": "https://github.com/EnVision-Research/Lotus-2",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "world priors",
+    "deterministic framework",
+    "core predictor",
+    "lightweight local continuity module",
+    "rectified-flow refinement",
+    "monocular depth estimation",
+    "surface normal prediction"
+  ],
+  "authors": [
+    "Jing He",
+    "Haodong Li",
+    "Mingzhi Sheng",
+    "Ying-Cong Chen"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2503.02954",
+  "title": "Reliable and Efficient Multi-Agent Coordination via Graph Neural Network\n  Variational Autoencoders",
+  "abstract": "Multi-agent coordination is crucial for reliable multi-robot navigation in\nshared spaces such as automated warehouses. In regions of dense robot traffic,\nlocal coordination methods may fail to find a deadlock-free solution. In these\nscenarios, it is appropriate to let a central unit generate a global schedule\nthat decides the passing order of robots. However, the runtime of such\ncentralized coordination methods increases significantly with the problem\nscale. In this paper, we propose to leverage Graph Neural Network Variational\nAutoencoders (GNN-VAE) to solve the multi-agent coordination problem at scale\nfaster than through centralized optimization. We formulate the coordination\nproblem as a graph problem and collect ground truth data using a Mixed-Integer\nLinear Program (MILP) solver. During training, our learning framework encodes\ngood quality solutions of the graph problem into a latent space. At inference\ntime, solution samples are decoded from the sampled latent variables, and the\nlowest-cost sample is selected for coordination. Finally, the feasible proposal\nwith the highest performance index is selected for the deployment. By\nconstruction, our GNN-VAE framework returns solutions that always respect the\nconstraints of the considered coordination problem. Numerical results show that\nour approach trained on small-scale problems can achieve high-quality solutions\neven for large-scale problems with 250 robots, being much faster than other\nbaselines. Project page: https://mengyuest.github.io/gnn-vae-coord",
+  "hf_url": "https://huggingface.co/papers/2503.02954",
+  "arxiv_url": "https://arxiv.org/abs/2503.02954",
+  "published_at": "2025-03-04T19:20:11.000Z",
+  "upvotes": 4,
+  "github_url": "https://github.com/mengyuest/gnn-vae-coord",
+  "org": null,
+  "tags": [
+    "Graph Neural Network Variational Autoencoders",
+    "GNN-VAE",
+    "multi-agent coordination",
+    "centralized optimization",
+    "Mixed-Integer Linear Program",
+    "MILP",
+    "latent space",
+    "inference",
+    "feasible proposal",
+    "performance index"
+  ],
+  "authors": [
+    "Yue Meng",
+    "Nathalie Majcherczyk",
+    "Wenliang Liu",
+    "Scott Kiesel",
+    "Chuchu Fan",
+    "Federico Pecora"
+  ]
+}

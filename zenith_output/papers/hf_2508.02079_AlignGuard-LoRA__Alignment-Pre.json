@@ -1,0 +1,31 @@
+{
+  "id": "2508.02079",
+  "title": "AlignGuard-LoRA: Alignment-Preserving Fine-Tuning via Fisher-Guided\n  Decomposition and Riemannian-Geodesic Collision Regularization",
+  "abstract": "Low-rank adaptation (LoRA) has become a standard tool for efficiently\nfine-tuning large language models (LLMs). Yet, even minor LoRA updates can\ninduce alignment drift, weakening safety and behavioral constraints through\nentangled parameter changes. To address this, we propose AlignGuard-LoRA (AGL),\na principled framework for preserving alignment during finetuning. AGL\nintroduces several key components: a primary task loss for supervision, Fisher\nInformation Matrix-based regularization to restrict updates in\nalignment-sensitive subspaces, and task-specific regularization to stabilize\nthe integration of new knowledge. We further introduce collision-aware\nregularization, blending Riemannian overlap -- which penalizes coordinate-wise\ninterference -- and geodesic separation -- which encourages disjoint update\ngeometry. We curate DriftCaps, a targeted diagnostic benchmark of safe and\nunsafe prompts designed to quantify alignment drift and safety degradation.\nEmpirical evaluations show that AGL mitigates alignment drift by up to 50% on\nsafety-critical benchmarks without degrading downstream task performance.\nComprehensive ablation confirms that each component contributes distinctly to\npreserving latent safety behaviors. Finally, we derive and validate a scaling\nlaw for catastrophic forgetting, revealing that AGL flattens post-finetuning\nloss escalation while preserving adaptation dynamics. AGL is a structurally\ngrounded refinement of LoRA, ensuring alignment preservation with minimal\ntrade-offs. To encourage further exploration and development, we open-source\nour implementation.",
+  "hf_url": "https://huggingface.co/papers/2508.02079",
+  "arxiv_url": "https://arxiv.org/abs/2508.02079",
+  "published_at": "2025-08-04T05:45:24.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "LoRA",
+    "AlignGuard-LoRA",
+    "primary task loss",
+    "Fisher Information Matrix-based regularization",
+    "task-specific regularization",
+    "collision-aware regularization",
+    "Riemannian overlap",
+    "geodesic separation",
+    "DriftCaps",
+    "alignment drift",
+    "catastrophic forgetting",
+    "adaptation dynamics"
+  ],
+  "authors": [
+    "Amitava Das",
+    "Abhilekh Borah",
+    "Vinija Jain",
+    "Aman Chadha"
+  ]
+}

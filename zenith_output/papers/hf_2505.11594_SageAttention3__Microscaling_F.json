@@ -1,0 +1,35 @@
+{
+  "id": "2505.11594",
+  "title": "SageAttention3: Microscaling FP4 Attention for Inference and An\n  Exploration of 8-Bit Training",
+  "abstract": "The efficiency of attention is important due to its quadratic time\ncomplexity. We enhance the efficiency of attention through two key\ncontributions: First, we leverage the new FP4 Tensor Cores in Blackwell GPUs to\naccelerate attention computation. Our implementation achieves 1038 TOPS on\nRTX5090, which is a 5x speedup over the fastest FlashAttention on RTX5090.\nExperiments show that our FP4 attention can accelerate inference of various\nmodels in a plug-and-play way. Second, we pioneer low-bit attention to training\ntasks. Existing low-bit attention works like FlashAttention3 and SageAttention\nfocus only on inference. However, the efficiency of training large models is\nalso important. To explore whether low-bit attention can be effectively applied\nto training tasks, we design an accurate and efficient 8-bit attention for both\nforward and backward propagation. Experiments indicate that 8-bit attention\nachieves lossless performance in fine-tuning tasks but exhibits slower\nconvergence in pretraining tasks. The code will be available at\nhttps://github.com/thu-ml/SageAttention.",
+  "hf_url": "https://huggingface.co/papers/2505.11594",
+  "arxiv_url": "https://arxiv.org/abs/2505.11594",
+  "published_at": "2025-05-16T18:01:54.000Z",
+  "upvotes": 75,
+  "github_url": "https://github.com/thu-ml/SageAttention",
+  "org": null,
+  "tags": [
+    "attention",
+    "FP4 Tensor Cores",
+    "Blackwell GPUs",
+    "RTX5090",
+    "TOPS",
+    "FlashAttention",
+    "low-bit attention",
+    "forward propagation",
+    "backward propagation",
+    "fine-tuning",
+    "pretraining"
+  ],
+  "authors": [
+    "Jintao Zhang",
+    "Jia Wei",
+    "Pengle Zhang",
+    "Xiaoming Xu",
+    "Haofeng Huang",
+    "Haoxu Wang",
+    "Kai Jiang",
+    "Jun Zhu",
+    "Jianfei Chen"
+  ]
+}

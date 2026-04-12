@@ -1,0 +1,32 @@
+{
+  "id": "2506.06444",
+  "title": "Saffron-1: Towards an Inference Scaling Paradigm for LLM Safety\n  Assurance",
+  "abstract": "Existing safety assurance research has primarily focused on training-phase\nalignment to instill safe behaviors into LLMs. However, recent studies have\nexposed these methods' susceptibility to diverse jailbreak attacks.\nConcurrently, inference scaling has significantly advanced LLM reasoning\ncapabilities but remains unexplored in the context of safety assurance.\nAddressing this gap, our work pioneers inference scaling for robust and\neffective LLM safety against emerging threats. We reveal that conventional\ninference scaling techniques, despite their success in reasoning tasks, perform\npoorly in safety contexts, even falling short of basic approaches like\nBest-of-N Sampling. We attribute this inefficiency to a newly identified\nchallenge, the exploration--efficiency dilemma, arising from the high\ncomputational overhead associated with frequent process reward model (PRM)\nevaluations. To overcome this dilemma, we propose SAFFRON, a novel inference\nscaling paradigm tailored explicitly for safety assurance. Central to our\napproach is the introduction of a multifurcation reward model (MRM) that\nsignificantly reduces the required number of reward model evaluations. To\noperationalize this paradigm, we further propose: (i) a partial supervision\ntraining objective for MRM, (ii) a conservative exploration constraint to\nprevent out-of-distribution explorations, and (iii) a Trie-based key--value\ncaching strategy that facilitates cache sharing across sequences during tree\nsearch. Extensive experiments validate the effectiveness of our method.\nAdditionally, we publicly release our trained multifurcation reward model\n(Saffron-1) and the accompanying token-level safety reward dataset (Safety4M)\nto accelerate future research in LLM safety. Our code, model, and data are\npublicly available at https://github.com/q-rz/saffron , and our project\nhomepage is at https://q-rz.github.io/p/saffron .",
+  "hf_url": "https://huggingface.co/papers/2506.06444",
+  "arxiv_url": "https://arxiv.org/abs/2506.06444",
+  "published_at": "2025-06-06T18:05:45.000Z",
+  "upvotes": 73,
+  "github_url": "https://github.com/q-rz/saffron",
+  "org": null,
+  "tags": [
+    "LLMs",
+    "inference scaling",
+    "safety assurance",
+    "jailbreak attacks",
+    "Best-of-N Sampling",
+    "process reward model",
+    "exploration--efficiency dilemma",
+    "multifurcation reward model",
+    "partial supervision training",
+    "conservative exploration constraint",
+    "Trie-based key--value caching",
+    "Safety4M dataset"
+  ],
+  "authors": [
+    "Ruizhong Qiu",
+    "Gaotang Li",
+    "Tianxin Wei",
+    "Jingrui He",
+    "Hanghang Tong"
+  ]
+}

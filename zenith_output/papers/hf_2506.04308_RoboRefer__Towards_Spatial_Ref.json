@@ -1,0 +1,38 @@
+{
+  "id": "2506.04308",
+  "title": "RoboRefer: Towards Spatial Referring with Reasoning in Vision-Language\n  Models for Robotics",
+  "abstract": "Spatial referring is a fundamental capability of embodied robots to interact\nwith the 3D physical world. However, even with the powerful pretrained vision\nlanguage models (VLMs), recent approaches are still not qualified to accurately\nunderstand the complex 3D scenes and dynamically reason about the\ninstruction-indicated locations for interaction. To this end, we propose\nRoboRefer, a 3D-aware VLM that can first achieve precise spatial understanding\nby integrating a disentangled but dedicated depth encoder via supervised\nfine-tuning (SFT). Moreover, RoboRefer advances generalized multi-step spatial\nreasoning via reinforcement fine-tuning (RFT), with metric-sensitive process\nreward functions tailored for spatial referring tasks. To support SFT and RFT\ntraining, we introduce RefSpatial, a large-scale dataset of 20M QA pairs (2x\nprior), covering 31 spatial relations (vs. 15 prior) and supporting complex\nreasoning processes (up to 5 steps). In addition, we introduce\nRefSpatial-Bench, a challenging benchmark filling the gap in evaluating spatial\nreferring with multi-step reasoning. Experiments show that SFT-trained\nRoboRefer achieves state-of-the-art spatial understanding, with an average\nsuccess rate of 89.6%. RFT-trained RoboRefer further outperforms all other\nbaselines by a large margin, even surpassing Gemini-2.5-Pro by 17.4% in average\naccuracy on RefSpatial-Bench. Notably, RoboRefer can be integrated with various\ncontrol policies to execute long-horizon, dynamic tasks across diverse robots\n(e,g., UR5, G1 humanoid) in cluttered real-world scenes.",
+  "hf_url": "https://huggingface.co/papers/2506.04308",
+  "arxiv_url": "https://arxiv.org/abs/2506.04308",
+  "published_at": "2025-06-04T17:59:27.000Z",
+  "upvotes": 43,
+  "github_url": "https://github.com/Zhoues/RoboRefer",
+  "org": "BAAI",
+  "tags": [
+    "3D-aware VLM",
+    "disentangled depth encoder",
+    "supervised fine-tuning (SFT)",
+    "reinforcement fine-tuning (RFT)",
+    "metric-sensitive reward functions",
+    "RefSpatial",
+    "RefSpatial-Bench",
+    "spatial referring tasks",
+    "multi-step reasoning",
+    "state-of-the-art spatial understanding",
+    "long-horizon",
+    "dynamic tasks"
+  ],
+  "authors": [
+    "Enshen Zhou",
+    "Jingkun An",
+    "Cheng Chi",
+    "Yi Han",
+    "Shanyu Rong",
+    "Chi Zhang",
+    "Pengwei Wang",
+    "Zhongyuan Wang",
+    "Tiejun Huang",
+    "Lu Sheng",
+    "Shanghang Zhang"
+  ]
+}

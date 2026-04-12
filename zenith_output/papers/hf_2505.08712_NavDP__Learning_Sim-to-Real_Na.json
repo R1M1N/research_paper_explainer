@@ -1,0 +1,35 @@
+{
+  "id": "2505.08712",
+  "title": "NavDP: Learning Sim-to-Real Navigation Diffusion Policy with Privileged\n  Information Guidance",
+  "abstract": "Learning navigation in dynamic open-world environments is an important yet\nchallenging skill for robots. Most previous methods rely on precise\nlocalization and mapping or learn from expensive real-world demonstrations. In\nthis paper, we propose the Navigation Diffusion Policy (NavDP), an end-to-end\nframework trained solely in simulation and can zero-shot transfer to different\nembodiments in diverse real-world environments. The key ingredient of NavDP's\nnetwork is the combination of diffusion-based trajectory generation and a\ncritic function for trajectory selection, which are conditioned on only local\nobservation tokens encoded from a shared policy transformer. Given the\nprivileged information of the global environment in simulation, we scale up the\ndemonstrations of good quality to train the diffusion policy and formulate the\ncritic value function targets with contrastive negative samples. Our\ndemonstration generation approach achieves about 2,500 trajectories/GPU per\nday, 20times more efficient than real-world data collection, and results in\na large-scale navigation dataset with 363.2km trajectories across 1244 scenes.\nTrained with this simulation dataset, NavDP achieves state-of-the-art\nperformance and consistently outstanding generalization capability on\nquadruped, wheeled, and humanoid robots in diverse indoor and outdoor\nenvironments. In addition, we present a preliminary attempt at using Gaussian\nSplatting to make in-domain real-to-sim fine-tuning to further bridge the\nsim-to-real gap. Experiments show that adding such real-to-sim data can improve\nthe success rate by 30\\% without hurting its generalization capability.",
+  "hf_url": "https://huggingface.co/papers/2505.08712",
+  "arxiv_url": "https://arxiv.org/abs/2505.08712",
+  "published_at": "2025-05-13T16:20:28.000Z",
+  "upvotes": 6,
+  "github_url": "https://github.com/wzcai99/NavDP",
+  "org": null,
+  "tags": [
+    "navigation diffusion policy",
+    "NavDP",
+    "diffusion-based trajectory generation",
+    "critic function",
+    "trajectory selection",
+    "local observation tokens",
+    "policy transformer",
+    "global environment",
+    "contrastive negative samples",
+    "Gaussian Splatting",
+    "sim-to-real gap"
+  ],
+  "authors": [
+    "Wenzhe Cai",
+    "Jiaqi Peng",
+    "Yuqiang Yang",
+    "Yujian Zhang",
+    "Meng Wei",
+    "Hanqing Wang",
+    "Yilun Chen",
+    "Tai Wang",
+    "Jiangmiao Pang"
+  ]
+}

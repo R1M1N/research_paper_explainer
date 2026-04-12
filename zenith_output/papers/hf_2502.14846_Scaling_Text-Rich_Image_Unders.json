@@ -1,0 +1,31 @@
+{
+  "id": "2502.14846",
+  "title": "Scaling Text-Rich Image Understanding via Code-Guided Synthetic\n  Multimodal Data Generation",
+  "abstract": "Reasoning about images with rich text, such as charts and documents, is a\ncritical application of vision-language models (VLMs). However, VLMs often\nstruggle in these domains due to the scarcity of diverse text-rich\nvision-language data. To address this challenge, we present CoSyn, a framework\nthat leverages the coding capabilities of text-only large language models\n(LLMs) to automatically create synthetic text-rich multimodal data. Given input\ntext describing a target domain (e.g., \"nutrition fact labels\"), CoSyn prompts\nan LLM to generate code (Python, HTML, LaTeX, etc.) for rendering synthetic\nimages. With the underlying code as textual representations of the synthetic\nimages, CoSyn can generate high-quality instruction-tuning data, again relying\non a text-only LLM. Using CoSyn, we constructed a dataset comprising 400K\nimages and 2.7M rows of vision-language instruction-tuning data. Comprehensive\nexperiments on seven benchmarks demonstrate that models trained on our\nsynthetic data achieve state-of-the-art performance among competitive\nopen-source models, including Llama 3.2, and surpass proprietary models such as\nGPT-4V and Gemini 1.5 Flash. Furthermore, CoSyn can produce synthetic pointing\ndata, enabling VLMs to ground information within input images, showcasing its\npotential for developing multimodal agents capable of acting in real-world\nenvironments.",
+  "hf_url": "https://huggingface.co/papers/2502.14846",
+  "arxiv_url": "https://arxiv.org/abs/2502.14846",
+  "published_at": "2025-02-20T18:55:30.000Z",
+  "upvotes": 14,
+  "github_url": "https://github.com/allenai/pixmo-docs",
+  "org": null,
+  "tags": [
+    "vision-language models",
+    "LLMs",
+    "synthetic text-rich multimodal data",
+    "instruction-tuning data",
+    "multimodal agents"
+  ],
+  "authors": [
+    "Yue Yang",
+    "Ajay Patel",
+    "Matt Deitke",
+    "Tanmay Gupta",
+    "Luca Weihs",
+    "Andrew Head",
+    "Mark Yatskar",
+    "Chris Callison-Burch",
+    "Ranjay Krishna",
+    "Aniruddha Kembhavi",
+    "Christopher Clark"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2602.11792",
+  "title": "Detecting RLVR Training Data via Structural Convergence of Reasoning",
+  "abstract": "Reinforcement learning with verifiable rewards (RLVR) is central to training modern reasoning models, but the undisclosed training data raises concerns about benchmark contamination. Unlike pretraining methods, which optimize models using token-level probabilities, RLVR fine-tunes models based on reward feedback from self-generated reasoning trajectories, making conventional likelihood-based detection methods less effective. We show that RLVR induces a distinctive behavioral signature: prompts encountered during RLVR training result in more rigid and similar generations, while unseen prompts retain greater diversity. We introduce Min-kNN Distance, a simple black-box detector that quantifies this collapse by sampling multiple completions for a given prompt and computing the average of the k smallest nearest-neighbor edit distances. Min-kNN Distance requires no access to the reference model or token probabilities. Experiments across multiple RLVR-trained reasoning models show that Min-kNN Distance reliably distinguishes RL-seen examples from unseen ones and outperforms existing membership inference and RL contamination detection baselines.",
+  "hf_url": "https://huggingface.co/papers/2602.11792",
+  "arxiv_url": "https://arxiv.org/abs/2602.11792",
+  "published_at": "2026-02-12T10:17:32.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/StevenZHB/Detect_RLVR_Data",
+  "org": "WestlakeNLP",
+  "tags": [
+    "reinforcement learning with verifiable rewards",
+    "reward feedback",
+    "self-generated reasoning trajectories",
+    "membership inference",
+    "RL contamination detection",
+    "Min-kNN Distance",
+    "behavioral signature"
+  ],
+  "authors": [
+    "Hongbo Zhang",
+    "Yue Yang",
+    "Jianhao Yan",
+    "Guangsheng Bao",
+    "Yue Zhang",
+    "Yue Zhang"
+  ]
+}

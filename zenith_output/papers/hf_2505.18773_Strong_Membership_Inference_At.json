@@ -1,0 +1,43 @@
+{
+  "id": "2505.18773",
+  "title": "Strong Membership Inference Attacks on Massive Datasets and (Moderately)\n  Large Language Models",
+  "abstract": "State-of-the-art membership inference attacks (MIAs) typically require\ntraining many reference models, making it difficult to scale these attacks to\nlarge pre-trained language models (LLMs). As a result, prior research has\neither relied on weaker attacks that avoid training reference models (e.g.,\nfine-tuning attacks), or on stronger attacks applied to small-scale models and\ndatasets. However, weaker attacks have been shown to be brittle - achieving\nclose-to-arbitrary success - and insights from strong attacks in simplified\nsettings do not translate to today's LLMs. These challenges have prompted an\nimportant question: are the limitations observed in prior work due to attack\ndesign choices, or are MIAs fundamentally ineffective on LLMs? We address this\nquestion by scaling LiRA - one of the strongest MIAs - to GPT-2 architectures\nranging from 10M to 1B parameters, training reference models on over 20B tokens\nfrom the C4 dataset. Our results advance the understanding of MIAs on LLMs in\nthree key ways: (1) strong MIAs can succeed on pre-trained LLMs; (2) their\neffectiveness, however, remains limited (e.g., AUC<0.7) in practical settings;\nand, (3) the relationship between MIA success and related privacy metrics is\nnot as straightforward as prior work has suggested.",
+  "hf_url": "https://huggingface.co/papers/2505.18773",
+  "arxiv_url": "https://arxiv.org/abs/2505.18773",
+  "published_at": "2025-05-24T16:23:43.000Z",
+  "upvotes": 7,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "membership inference attacks",
+    "MIAs",
+    "reference models",
+    "fine-tuning attacks",
+    "pre-trained language models",
+    "LLMs",
+    "LiRA",
+    "GPT-2",
+    "tokens",
+    "C4 dataset",
+    "AUC",
+    "privacy metrics"
+  ],
+  "authors": [
+    "Jamie Hayes",
+    "Ilia Shumailov",
+    "Christopher A. Choquette-Choo",
+    "Matthew Jagielski",
+    "George Kaissis",
+    "Katherine Lee",
+    "Milad Nasr",
+    "Sahra Ghalebikesabi",
+    "Niloofar Mireshghallah",
+    "Meenatchi Sundaram Mutu Selva Annamalai",
+    "Igor Shilov",
+    "Matthieu Meeus",
+    "Yves-Alexandre de Montjoye",
+    "Franziska Boenisch",
+    "Adam Dziedzic",
+    "A. Feder Cooper"
+  ]
+}

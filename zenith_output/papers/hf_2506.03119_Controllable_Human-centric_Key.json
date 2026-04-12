@@ -1,0 +1,33 @@
+{
+  "id": "2506.03119",
+  "title": "Controllable Human-centric Keyframe Interpolation with Generative Prior",
+  "abstract": "Existing interpolation methods use pre-trained video diffusion priors to\ngenerate intermediate frames between sparsely sampled keyframes. In the absence\nof 3D geometric guidance, these methods struggle to produce plausible results\nfor complex, articulated human motions and offer limited control over the\nsynthesized dynamics. In this paper, we introduce PoseFuse3D Keyframe\nInterpolator (PoseFuse3D-KI), a novel framework that integrates 3D human\nguidance signals into the diffusion process for Controllable Human-centric\nKeyframe Interpolation (CHKI). To provide rich spatial and structural cues for\ninterpolation, our PoseFuse3D, a 3D-informed control model, features a novel\nSMPL-X encoder that transforms 3D geometry and shape into the 2D latent\nconditioning space, alongside a fusion network that integrates these 3D cues\nwith 2D pose embeddings. For evaluation, we build CHKI-Video, a new dataset\nannotated with both 2D poses and 3D SMPL-X parameters. We show that\nPoseFuse3D-KI consistently outperforms state-of-the-art baselines on\nCHKI-Video, achieving a 9% improvement in PSNR and a 38% reduction in LPIPS.\nComprehensive ablations demonstrate that our PoseFuse3D model improves\ninterpolation fidelity.",
+  "hf_url": "https://huggingface.co/papers/2506.03119",
+  "arxiv_url": "https://arxiv.org/abs/2506.03119",
+  "published_at": "2025-06-03T17:50:05.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/GSeanCDAT/PoseFuse3D-KI",
+  "org": null,
+  "tags": [
+    "video diffusion priors",
+    "interpolation",
+    "3D human guidance",
+    "PoseFuse3D Keyframe Interpolator",
+    "Controllable Human-centric Keyframe Interpolation",
+    "CHKI",
+    "SMPL-X encoder",
+    "3D-informed control model",
+    "fusion network",
+    "2D pose embeddings",
+    "CHKI-Video",
+    "PSNR",
+    "LPIPS"
+  ],
+  "authors": [
+    "Zujin Guo",
+    "Size Wu",
+    "Zhongang Cai",
+    "Wei Li",
+    "Chen Change Loy"
+  ]
+}

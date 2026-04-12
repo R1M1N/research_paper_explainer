@@ -1,0 +1,30 @@
+{
+  "id": "2508.17811",
+  "title": "MeshSplat: Generalizable Sparse-View Surface Reconstruction via Gaussian\n  Splatting",
+  "abstract": "Surface reconstruction has been widely studied in computer vision and\ngraphics. However, existing surface reconstruction works struggle to recover\naccurate scene geometry when the input views are extremely sparse. To address\nthis issue, we propose MeshSplat, a generalizable sparse-view surface\nreconstruction framework via Gaussian Splatting. Our key idea is to leverage\n2DGS as a bridge, which connects novel view synthesis to learned geometric\npriors and then transfers these priors to achieve surface reconstruction.\nSpecifically, we incorporate a feed-forward network to predict per-view\npixel-aligned 2DGS, which enables the network to synthesize novel view images\nand thus eliminates the need for direct 3D ground-truth supervision. To improve\nthe accuracy of 2DGS position and orientation prediction, we propose a Weighted\nChamfer Distance Loss to regularize the depth maps, especially in overlapping\nareas of input views, and also a normal prediction network to align the\norientation of 2DGS with normal vectors predicted by a monocular normal\nestimator. Extensive experiments validate the effectiveness of our proposed\nimprovement, demonstrating that our method achieves state-of-the-art\nperformance in generalizable sparse-view mesh reconstruction tasks. Project\nPage: https://hanzhichang.github.io/meshsplat_web",
+  "hf_url": "https://huggingface.co/papers/2508.17811",
+  "arxiv_url": "https://arxiv.org/abs/2508.17811",
+  "published_at": "2025-08-25T09:04:20.000Z",
+  "upvotes": 7,
+  "github_url": "https://github.com/HanzhiChang/MeshSplat",
+  "org": "ustc-community",
+  "tags": [
+    "Gaussian Splatting",
+    "2DGS",
+    "feed-forward network",
+    "Weighted Chamfer Distance Loss",
+    "normal prediction network",
+    "monocular normal estimator",
+    "sparse-view surface reconstruction"
+  ],
+  "authors": [
+    "Hanzhi Chang",
+    "Ruijie Zhu",
+    "Wenjie Chang",
+    "Mulin Yu",
+    "Yanzhe Liang",
+    "Jiahao Lu",
+    "Zhuoyuan Li",
+    "Tianzhu Zhang"
+  ]
+}

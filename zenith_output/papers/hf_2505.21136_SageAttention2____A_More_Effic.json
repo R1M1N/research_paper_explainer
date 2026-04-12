@@ -1,0 +1,36 @@
+{
+  "id": "2505.21136",
+  "title": "SageAttention2++: A More Efficient Implementation of SageAttention2",
+  "abstract": "The efficiency of attention is critical because its time complexity grows\nquadratically with sequence length. SageAttention2 addresses this by utilizing\nquantization to accelerate matrix multiplications (Matmul) in attention. To\nfurther accelerate SageAttention2, we propose to utilize the faster instruction\nof FP8 Matmul accumulated in FP16. The instruction is 2x faster than the FP8\nMatmul used in SageAttention2. Our experiments show that SageAttention2++\nachieves a 3.9x speedup over FlashAttention while maintaining the same\nattention accuracy as SageAttention2. This means SageAttention2++ effectively\naccelerates various models, including those for language, image, and video\ngeneration, with negligible end-to-end metrics loss. The code will be available\nat https://github.com/thu-ml/SageAttention.",
+  "hf_url": "https://huggingface.co/papers/2505.21136",
+  "arxiv_url": "https://arxiv.org/abs/2505.21136",
+  "published_at": "2025-05-27T12:50:36.000Z",
+  "upvotes": 45,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "attention",
+    "time complexity",
+    "sequence length",
+    "quantization",
+    "matrix multiplications",
+    "Matmul",
+    "FP8",
+    "FP16",
+    "SageAttention2",
+    "SageAttention2++",
+    "FlashAttention",
+    "image generation",
+    "video generation"
+  ],
+  "authors": [
+    "Jintao Zhang",
+    "Xiaoming Xu",
+    "Jia Wei",
+    "Haofeng Huang",
+    "Pengle Zhang",
+    "Chendong Xiang",
+    "Jun Zhu",
+    "Jianfei Chen"
+  ]
+}

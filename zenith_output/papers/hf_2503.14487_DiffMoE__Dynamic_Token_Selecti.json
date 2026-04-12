@@ -1,0 +1,37 @@
+{
+  "id": "2503.14487",
+  "title": "DiffMoE: Dynamic Token Selection for Scalable Diffusion Transformers",
+  "abstract": "Diffusion models have demonstrated remarkable success in various image\ngeneration tasks, but their performance is often limited by the uniform\nprocessing of inputs across varying conditions and noise levels. To address\nthis limitation, we propose a novel approach that leverages the inherent\nheterogeneity of the diffusion process. Our method, DiffMoE, introduces a\nbatch-level global token pool that enables experts to access global token\ndistributions during training, promoting specialized expert behavior. To\nunleash the full potential of the diffusion process, DiffMoE incorporates a\ncapacity predictor that dynamically allocates computational resources based on\nnoise levels and sample complexity. Through comprehensive evaluation, DiffMoE\nachieves state-of-the-art performance among diffusion models on ImageNet\nbenchmark, substantially outperforming both dense architectures with 3x\nactivated parameters and existing MoE approaches while maintaining 1x activated\nparameters. The effectiveness of our approach extends beyond class-conditional\ngeneration to more challenging tasks such as text-to-image generation,\ndemonstrating its broad applicability across different diffusion model\napplications. Project Page: https://shiml20.github.io/DiffMoE/",
+  "hf_url": "https://huggingface.co/papers/2503.14487",
+  "arxiv_url": "https://arxiv.org/abs/2503.14487",
+  "published_at": "2025-03-18T17:57:07.000Z",
+  "upvotes": 28,
+  "github_url": "https://github.com/KwaiVGI/DiffMoE",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "global token pool",
+    "experts",
+    "capacity predictor",
+    "ImageNet",
+    "dense architectures",
+    "MoE approaches",
+    "class-conditional generation",
+    "text-to-image generation"
+  ],
+  "authors": [
+    "Minglei Shi",
+    "Ziyang Yuan",
+    "Haotian Yang",
+    "Xintao Wang",
+    "Mingwu Zheng",
+    "Xin Tao",
+    "Wenliang Zhao",
+    "Wenzhao Zheng",
+    "Jie Zhou",
+    "Jiwen Lu",
+    "Pengfei Wan",
+    "Di Zhang",
+    "Kun Gai"
+  ]
+}

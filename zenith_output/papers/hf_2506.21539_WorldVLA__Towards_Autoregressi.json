@@ -1,0 +1,33 @@
+{
+  "id": "2506.21539",
+  "title": "WorldVLA: Towards Autoregressive Action World Model",
+  "abstract": "We present WorldVLA, an autoregressive action world model that unifies action\nand image understanding and generation. Our WorldVLA intergrates\nVision-Language-Action (VLA) model and world model in one single framework. The\nworld model predicts future images by leveraging both action and image\nunderstanding, with the purpose of learning the underlying physics of the\nenvironment to improve action generation. Meanwhile, the action model generates\nthe subsequent actions based on image observations, aiding in visual\nunderstanding and in turn helps visual generation of the world model. We\ndemonstrate that WorldVLA outperforms standalone action and world models,\nhighlighting the mutual enhancement between the world model and the action\nmodel. In addition, we find that the performance of the action model\ndeteriorates when generating sequences of actions in an autoregressive manner.\nThis phenomenon can be attributed to the model's limited generalization\ncapability for action prediction, leading to the propagation of errors from\nearlier actions to subsequent ones. To address this issue, we propose an\nattention mask strategy that selectively masks prior actions during the\ngeneration of the current action, which shows significant performance\nimprovement in the action chunk generation task.",
+  "hf_url": "https://huggingface.co/papers/2506.21539",
+  "arxiv_url": "https://arxiv.org/abs/2506.21539",
+  "published_at": "2025-06-26T17:55:40.000Z",
+  "upvotes": 40,
+  "github_url": "https://github.com/alibaba-damo-academy/WorldVLA",
+  "org": null,
+  "tags": [
+    "autoregressive action world model",
+    "Vision-Language-Action (VLA) model",
+    "world model",
+    "action generation",
+    "action prediction",
+    "attention mask strategy"
+  ],
+  "authors": [
+    "Jun Cen",
+    "Chaohui Yu",
+    "Hangjie Yuan",
+    "Yuming Jiang",
+    "Siteng Huang",
+    "Jiayan Guo",
+    "Xin Li",
+    "Yibing Song",
+    "Hao Luo",
+    "Fan Wang",
+    "Deli Zhao",
+    "Hao Chen"
+  ]
+}

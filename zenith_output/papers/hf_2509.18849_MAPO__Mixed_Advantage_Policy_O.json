@@ -1,0 +1,38 @@
+{
+  "id": "2509.18849",
+  "title": "MAPO: Mixed Advantage Policy Optimization",
+  "abstract": "Recent advances in reinforcement learning for foundation models, such as\nGroup Relative Policy Optimization (GRPO), have significantly improved the\nperformance of foundation models on reasoning tasks. Notably, the advantage\nfunction serves as a central mechanism in GRPO for ranking the trajectory\nimportance. However, existing explorations encounter both advantage reversion\nand advantage mirror problems, which hinder the reasonable advantage allocation\nacross different query samples. In this work, we propose an easy but effective\nGRPO strategy, Mixed Advantage Policy Optimization (MAPO). We reveal that the\ntrajectory appears with different certainty and propose the advantage percent\ndeviation for samples with high-certainty trajectories. Furthermore, we\ndynamically reweight the advantage function for samples with varying trajectory\ncertainty, thereby adaptively configuring the advantage function to account for\nsample-specific characteristics. Comparison with related state-of-the-art\nmethods, along with ablation studies on different advantage variants, validates\nthe effectiveness of our approach.",
+  "hf_url": "https://huggingface.co/papers/2509.18849",
+  "arxiv_url": "https://arxiv.org/abs/2509.18849",
+  "published_at": "2025-09-23T09:37:16.000Z",
+  "upvotes": 27,
+  "github_url": "https://github.com/WenkeHuang/MAPO",
+  "org": null,
+  "tags": [
+    "Group Relative Policy Optimization (GRPO)",
+    "advantage function",
+    "trajectory importance",
+    "advantage reversion",
+    "advantage mirror problems",
+    "Mixed Advantage Policy Optimization (MAPO)",
+    "trajectory certainty",
+    "advantage percent deviation",
+    "sample-specific characteristics"
+  ],
+  "authors": [
+    "Wenke Huang",
+    "Quan Zhang",
+    "Yiyang Fang",
+    "Jian Liang",
+    "Xuankun Rong",
+    "Huanjin Yao",
+    "Guancheng Wan",
+    "Ke Liang",
+    "Wenwen He",
+    "Mingjun Li",
+    "Leszek Rutkowski",
+    "Mang Ye",
+    "Bo Du",
+    "Dacheng Tao"
+  ]
+}

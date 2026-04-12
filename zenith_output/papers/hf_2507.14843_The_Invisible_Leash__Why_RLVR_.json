@@ -1,0 +1,31 @@
+{
+  "id": "2507.14843",
+  "title": "The Invisible Leash: Why RLVR May Not Escape Its Origin",
+  "abstract": "Recent advances in large reasoning models highlight Reinforcement Learning\nwith Verifiable Rewards (RLVR) as a promising method for enhancing AI's\ncapabilities, particularly in solving complex logical tasks. However, it\nremains unclear whether RLVR truly expands a model's reasoning boundary or\nmerely amplifies high-reward outputs that the base model already knows for\nimproved precision. This study presents a theoretical and empirical\ninvestigation that provides fresh insights into the potential limits of RLVR.\nFirst, we offer a new theoretical perspective that RLVR is constrained by the\nbase model's support-unable to sample solutions with zero initial\nprobability-and operates as a conservative reweighting mechanism that may\nrestrict the discovery of entirely original solutions. We also identify an\nentropy-reward tradeoff: while RLVR reliably enhances precision, it may\nprogressively narrow exploration and potentially overlook correct yet\nunderrepresented solutions. Extensive empirical experiments validate that while\nRLVR consistently improves pass@1, the shrinkage of empirical support generally\noutweighs the expansion of empirical support under larger sampling budgets,\nfailing to recover correct answers that were previously accessible to the base\nmodel. Interestingly, we also observe that while RLVR sometimes increases\ntoken-level entropy, resulting in greater uncertainty at each generation step,\nanswer-level entropy declines, indicating that these seemingly more uncertain\npaths ultimately converge onto a smaller set of distinct answers. Taken\ntogether, these findings reveal potential limits of RLVR in extending reasoning\nhorizons. Breaking this invisible leash may require future algorithmic\ninnovations such as explicit exploration mechanisms or hybrid strategies that\nseed probability mass into underrepresented solution regions.",
+  "hf_url": "https://huggingface.co/papers/2507.14843",
+  "arxiv_url": "https://arxiv.org/abs/2507.14843",
+  "published_at": "2025-07-20T07:04:08.000Z",
+  "upvotes": 85,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Reinforcement Learning with Verifiable Rewards",
+    "RLVR",
+    "support",
+    "reweighting mechanism",
+    "entropy-reward tradeoff",
+    "pass@1",
+    "empirical support",
+    "token-level entropy",
+    "answer-level entropy",
+    "exploration mechanisms",
+    "hybrid strategies"
+  ],
+  "authors": [
+    "Fang Wu",
+    "Weihao Xuan",
+    "Ximing Lu",
+    "Zaid Harchaoui",
+    "Yejin Choi"
+  ]
+}

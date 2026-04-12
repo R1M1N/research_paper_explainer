@@ -1,0 +1,24 @@
+{
+  "id": "2509.15020",
+  "title": "Mind the Gap: A Closer Look at Tokenization for Multiple-Choice Question\n  Answering with LLMs",
+  "abstract": "When evaluating large language models (LLMs) with multiple-choice question\nanswering (MCQA), it is common to end the prompt with the string \"Answer:\" to\nfacilitate automated answer extraction via next-token probabilities. However,\nthere is no consensus on how to tokenize the space following the colon, often\noverlooked as a trivial choice. In this paper, we uncover accuracy differences\nof up to 11% due to this (seemingly irrelevant) tokenization variation as well\nas reshuffled model rankings, raising concerns about the reliability of LLM\ncomparisons in prior work. Surprisingly, we are able to recommend one specific\nstrategy -- tokenizing the space together with the answer letter -- as we\nobserve consistent and statistically significant performance improvements.\nAdditionally, it improves model calibration, enhancing the reliability of the\nmodel's confidence estimates. Our findings underscore the importance of careful\nevaluation design and highlight the need for standardized, transparent\nevaluation protocols to ensure reliable and comparable results.",
+  "hf_url": "https://huggingface.co/papers/2509.15020",
+  "arxiv_url": "https://arxiv.org/abs/2509.15020",
+  "published_at": "2025-09-18T14:47:58.000Z",
+  "upvotes": 4,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models",
+    "multiple-choice question answering",
+    "tokenization",
+    "next-token probabilities",
+    "model calibration",
+    "evaluation protocols"
+  ],
+  "authors": [
+    "Mario Sanz-Guerrero",
+    "Minh Duc Bui",
+    "Katharina von der Wense"
+  ]
+}

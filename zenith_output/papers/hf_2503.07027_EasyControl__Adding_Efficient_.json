@@ -1,0 +1,32 @@
+{
+  "id": "2503.07027",
+  "title": "EasyControl: Adding Efficient and Flexible Control for Diffusion\n  Transformer",
+  "abstract": "Recent advancements in Unet-based diffusion models, such as ControlNet and\nIP-Adapter, have introduced effective spatial and subject control mechanisms.\nHowever, the DiT (Diffusion Transformer) architecture still struggles with\nefficient and flexible control. To tackle this issue, we propose EasyControl, a\nnovel framework designed to unify condition-guided diffusion transformers with\nhigh efficiency and flexibility. Our framework is built on three key\ninnovations. First, we introduce a lightweight Condition Injection LoRA Module.\nThis module processes conditional signals in isolation, acting as a\nplug-and-play solution. It avoids modifying the base model weights, ensuring\ncompatibility with customized models and enabling the flexible injection of\ndiverse conditions. Notably, this module also supports harmonious and robust\nzero-shot multi-condition generalization, even when trained only on\nsingle-condition data. Second, we propose a Position-Aware Training Paradigm.\nThis approach standardizes input conditions to fixed resolutions, allowing the\ngeneration of images with arbitrary aspect ratios and flexible resolutions. At\nthe same time, it optimizes computational efficiency, making the framework more\npractical for real-world applications. Third, we develop a Causal Attention\nMechanism combined with the KV Cache technique, adapted for conditional\ngeneration tasks. This innovation significantly reduces the latency of image\nsynthesis, improving the overall efficiency of the framework. Through extensive\nexperiments, we demonstrate that EasyControl achieves exceptional performance\nacross various application scenarios. These innovations collectively make our\nframework highly efficient, flexible, and suitable for a wide range of tasks.",
+  "hf_url": "https://huggingface.co/papers/2503.07027",
+  "arxiv_url": "https://arxiv.org/abs/2503.07027",
+  "published_at": "2025-03-10T08:07:17.000Z",
+  "upvotes": 29,
+  "github_url": "https://github.com/Xiaojiu-z/EasyControl",
+  "org": null,
+  "tags": [
+    "Unet-based diffusion models",
+    "ControlNet",
+    "IP-Adapter",
+    "DiT",
+    "diffusion transformers",
+    "Condition Injection LoRA Module",
+    "Position-Aware Training Paradigm",
+    "Causal Attention Mechanism",
+    "KV Cache",
+    "zero-shot multi-condition generalization",
+    "arbitrary aspect ratios",
+    "flexible resolutions"
+  ],
+  "authors": [
+    "Yuxuan Zhang",
+    "Yirui Yuan",
+    "Yiren Song",
+    "Haofan Wang",
+    "Jiaming Liu"
+  ]
+}

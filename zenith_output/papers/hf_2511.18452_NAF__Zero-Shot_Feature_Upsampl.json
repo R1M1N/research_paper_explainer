@@ -1,0 +1,32 @@
+{
+  "id": "2511.18452",
+  "title": "NAF: Zero-Shot Feature Upsampling via Neighborhood Attention Filtering",
+  "abstract": "Vision Foundation Models (VFMs) extract spatially downsampled representations, posing challenges for pixel-level tasks. Existing upsampling approaches face a fundamental trade-off: classical filters are fast and broadly applicable but rely on fixed forms, while modern upsamplers achieve superior accuracy through learnable, VFM-specific forms at the cost of retraining for each VFM. We introduce Neighborhood Attention Filtering (NAF), which bridges this gap by learning adaptive spatial-and-content weights through Cross-Scale Neighborhood Attention and Rotary Position Embeddings (RoPE), guided solely by the high-resolution input image. NAF operates zero-shot: it upsamples features from any VFM without retraining, making it the first VFM-agnostic architecture to outperform VFM-specific upsamplers and achieve state-of-the-art performance across multiple downstream tasks. It maintains high efficiency, scaling to 2K feature maps and reconstructing intermediate-resolution maps at 18 FPS. Beyond feature upsampling, NAF demonstrates strong performance on image restoration, highlighting its versatility. Code and checkpoints are available at https://github.com/valeoai/NAF.",
+  "hf_url": "https://huggingface.co/papers/2511.18452",
+  "arxiv_url": "https://arxiv.org/abs/2511.18452",
+  "published_at": "2025-11-23T13:43:52.000Z",
+  "upvotes": 2,
+  "github_url": "https://github.com/valeoai/NAF",
+  "org": null,
+  "tags": [
+    "Neighborhood Attention Filtering (NAF)",
+    "Vision Foundation Models (VFMs)",
+    "spatially downsampled representations",
+    "upsampling approaches",
+    "classical filters",
+    "learnable upsamplers",
+    "Cross-Scale Neighborhood Attention",
+    "Rotary Position Embeddings (RoPE)",
+    "zero-shot upsampling",
+    "feature upsampling",
+    "image restoration"
+  ],
+  "authors": [
+    "Loick Chambon",
+    "Paul Couairon",
+    "Eloi Zablocki",
+    "Alexandre Boulch",
+    "Nicolas Thome",
+    "Matthieu Cord"
+  ]
+}

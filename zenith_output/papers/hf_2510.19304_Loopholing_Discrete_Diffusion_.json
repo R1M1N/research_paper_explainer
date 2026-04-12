@@ -1,0 +1,37 @@
+{
+  "id": "2510.19304",
+  "title": "Loopholing Discrete Diffusion: Deterministic Bypass of the Sampling Wall",
+  "abstract": "Discrete diffusion models offer a promising alternative to autoregressive\ngeneration through parallel decoding, but they suffer from a sampling wall:\nonce categorical sampling occurs, rich distributional information collapses\ninto one-hot vectors and cannot be propagated across steps, forcing subsequent\nsteps to operate with limited information. To mitigate this problem, we\nintroduce Loopholing, a novel and simple mechanism that preserves this\ninformation via a deterministic latent pathway, leading to Loopholing Discrete\nDiffusion Models (LDDMs). Trained efficiently with a self-conditioning\nstrategy, LDDMs achieve substantial gains-reducing generative perplexity by up\nto 61% over prior baselines, closing (and in some cases surpassing) the gap\nwith autoregressive models, and producing more coherent text. Applied to\nreasoning tasks, LDDMs also improve performance on arithmetic benchmarks such\nas Countdown and Game of 24. These results also indicate that loopholing\nmitigates idle steps and oscillations, providing a scalable path toward\nhigh-quality non-autoregressive text generation.",
+  "hf_url": "https://huggingface.co/papers/2510.19304",
+  "arxiv_url": "https://arxiv.org/abs/2510.19304",
+  "published_at": "2025-10-22T07:08:47.000Z",
+  "upvotes": 24,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "discrete diffusion models",
+    "parallel decoding",
+    "sampling wall",
+    "one-hot vectors",
+    "Loopholing",
+    "deterministic latent pathway",
+    "Loopholing Discrete Diffusion Models (LDDMs)",
+    "self-conditioning strategy",
+    "generative perplexity",
+    "autoregressive models",
+    "coherent text",
+    "arithmetic benchmarks",
+    "Countdown",
+    "Game of 24",
+    "idle steps",
+    "oscillations",
+    "non-autoregressive text generation"
+  ],
+  "authors": [
+    "Mingyu Jo",
+    "Jaesik Yoon",
+    "Justin Deschenaux",
+    "Caglar Gulcehre",
+    "Sungjin Ahn"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2510.27258",
+  "title": "Higher-order Linear Attention",
+  "abstract": "The quadratic cost of scaled dot-product attention is a central obstacle to\nscaling autoregressive language models to long contexts. Linear-time attention\nand State Space Models (SSMs) provide scalable alternatives but are typically\nrestricted to first-order or kernel-based approximations, which can limit\nexpressivity. We introduce Higher-order Linear Attention (HLA), a causal,\nstreaming mechanism that realizes higher interactions via compact prefix\nsufficient statistics. In the second-order case, HLA maintains a constant-size\nstate and computes per-token outputs in linear time without materializing any\nn times n matrices. We give closed-form streaming identities, a strictly\ncausal masked variant using two additional summaries, and a chunk-parallel\ntraining scheme based on associative scans that reproduces the activations of a\nserial recurrence exactly. We further outline extensions to third and higher\norders. Collectively, these results position HLA as a principled, scalable\nbuilding block that combines attention-like, data-dependent mixing with the\nefficiency of modern recurrent architectures. Project Page:\nhttps://github.com/yifanzhang-pro/HLA.",
+  "hf_url": "https://huggingface.co/papers/2510.27258",
+  "arxiv_url": "https://arxiv.org/abs/2510.27258",
+  "published_at": "2025-10-31T07:54:37.000Z",
+  "upvotes": 15,
+  "github_url": "https://github.com/yifanzhang-pro/HLA",
+  "org": "math-ai",
+  "tags": [
+    "scaled dot-product attention",
+    "linear-time attention",
+    "State Space Models (SSMs)",
+    "Higher-order Linear Attention (HLA)",
+    "causal streaming mechanism",
+    "prefix sufficient statistics",
+    "closed-form streaming identities",
+    "chunk-parallel training scheme",
+    "associative scans",
+    "serial recurrence"
+  ],
+  "authors": [
+    "Yifan Zhang",
+    "Zhen Qin",
+    "Quanquan Gu"
+  ]
+}

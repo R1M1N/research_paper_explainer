@@ -1,0 +1,28 @@
+{
+  "id": "2506.10036",
+  "title": "Token Perturbation Guidance for Diffusion Models",
+  "abstract": "Classifier-free guidance (CFG) has become an essential component of modern\ndiffusion models to enhance both generation quality and alignment with input\nconditions. However, CFG requires specific training procedures and is limited\nto conditional generation. To address these limitations, we propose Token\nPerturbation Guidance (TPG), a novel method that applies perturbation matrices\ndirectly to intermediate token representations within the diffusion network.\nTPG employs a norm-preserving shuffling operation to provide effective and\nstable guidance signals that improve generation quality without architectural\nchanges. As a result, TPG is training-free and agnostic to input conditions,\nmaking it readily applicable to both conditional and unconditional generation.\nWe further analyze the guidance term provided by TPG and show that its effect\non sampling more closely resembles CFG compared to existing training-free\nguidance techniques. Extensive experiments on SDXL and Stable Diffusion 2.1\nshow that TPG achieves nearly a 2times improvement in FID for unconditional\ngeneration over the SDXL baseline, while closely matching CFG in prompt\nalignment. These results establish TPG as a general, condition-agnostic\nguidance method that brings CFG-like benefits to a broader class of diffusion\nmodels. The code is available at\nhttps://github.com/TaatiTeam/Token-Perturbation-Guidance",
+  "hf_url": "https://huggingface.co/papers/2506.10036",
+  "arxiv_url": "https://arxiv.org/abs/2506.10036",
+  "published_at": "2025-06-10T21:25:46.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/TaatiTeam/Token-Perturbation-Guidance",
+  "org": null,
+  "tags": [
+    "classifier-free guidance (CFG)",
+    "Token Perturbation Guidance (TPG)",
+    "perturbation matrices",
+    "intermediate token representations",
+    "norm-preserving shuffling",
+    "FID",
+    "prompt alignment",
+    "SDXL",
+    "Stable Diffusion 2.1"
+  ],
+  "authors": [
+    "Javad Rajabi",
+    "Soroush Mehraban",
+    "Seyedmorteza Sadat",
+    "Babak Taati"
+  ]
+}

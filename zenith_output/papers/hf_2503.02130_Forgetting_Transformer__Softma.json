@@ -1,0 +1,32 @@
+{
+  "id": "2503.02130",
+  "title": "Forgetting Transformer: Softmax Attention with a Forget Gate",
+  "abstract": "An essential component of modern recurrent sequence models is the forget\ngate. While Transformers do not have an explicit recurrent form, we show that a\nforget gate can be naturally incorporated into Transformers by down-weighting\nthe unnormalized attention scores in a data-dependent way. We name this\nattention mechanism the Forgetting Attention and the resulting model the\nForgetting Transformer (FoX). We show that FoX outperforms the Transformer on\nlong-context language modeling, length extrapolation, and short-context\ndownstream tasks, while performing on par with the Transformer on long-context\ndownstream tasks. Moreover, it is compatible with the FlashAttention algorithm\nand does not require any positional embeddings. Several analyses, including the\nneedle-in-the-haystack test, show that FoX also retains the Transformer's\nsuperior long-context capabilities over recurrent sequence models such as\nMamba-2, HGRN2, and DeltaNet. We also introduce a \"Pro\" block design that\nincorporates some common architectural components in recurrent sequence models\nand find it significantly improves the performance of both FoX and the\nTransformer. Our code is available at\nhttps://github.com/zhixuan-lin/forgetting-transformer.",
+  "hf_url": "https://huggingface.co/papers/2503.02130",
+  "arxiv_url": "https://arxiv.org/abs/2503.02130",
+  "published_at": "2025-03-03T23:35:23.000Z",
+  "upvotes": 32,
+  "github_url": "https://github.com/zhixuan-lin/forgetting-transformer",
+  "org": null,
+  "tags": [
+    "forget gate",
+    "Transformers",
+    "Forgetting Attention",
+    "Forgetting Transformer (FoX)",
+    "long-context language modeling",
+    "length extrapolation",
+    "short-context downstream tasks",
+    "FlashAttention",
+    "positional embeddings",
+    "Pro block design",
+    "Mamba-2",
+    "HGRN2",
+    "DeltaNet"
+  ],
+  "authors": [
+    "Zhixuan Lin",
+    "Evgenii Nikishin",
+    "Xu Owen He",
+    "Aaron Courville"
+  ]
+}

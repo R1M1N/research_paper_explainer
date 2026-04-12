@@ -1,0 +1,31 @@
+{
+  "id": "2601.00423",
+  "title": "E-GRPO: High Entropy Steps Drive Effective Reinforcement Learning for Flow Models",
+  "abstract": "Recent reinforcement learning has enhanced the flow matching models on human preference alignment. While stochastic sampling enables the exploration of denoising directions, existing methods which optimize over multiple denoising steps suffer from sparse and ambiguous reward signals. We observe that the high entropy steps enable more efficient and effective exploration while the low entropy steps result in undistinguished roll-outs. To this end, we propose E-GRPO, an entropy aware Group Relative Policy Optimization to increase the entropy of SDE sampling steps. Since the integration of stochastic differential equations suffer from ambiguous reward signals due to stochasticity from multiple steps, we specifically merge consecutive low entropy steps to formulate one high entropy step for SDE sampling, while applying ODE sampling on other steps. Building upon this, we introduce multi-step group normalized advantage, which computes group-relative advantages within samples sharing the same consolidated SDE denoising step. Experimental results on different reward settings have demonstrated the effectiveness of our methods.",
+  "hf_url": "https://huggingface.co/papers/2601.00423",
+  "arxiv_url": "https://arxiv.org/abs/2601.00423",
+  "published_at": "2026-01-01T18:27:32.000Z",
+  "upvotes": 11,
+  "github_url": "https://github.com/shengjun-zhang/VisualGRPO",
+  "org": "Tsinghua",
+  "tags": [
+    "flow matching models",
+    "reinforcement learning",
+    "stochastic sampling",
+    "denoising directions",
+    "reward signals",
+    "entropy awareness",
+    "Group Relative Policy Optimization",
+    "stochastic differential equations",
+    "ordinary differential equations",
+    "SDE sampling",
+    "ODE sampling",
+    "multi-step group normalized advantage"
+  ],
+  "authors": [
+    "Shengjun Zhang",
+    "Zhang Zhang",
+    "Chensheng Dai",
+    "Yueqi Duan"
+  ]
+}

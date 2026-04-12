@@ -1,0 +1,33 @@
+{
+  "id": "2501.08617",
+  "title": "RLHS: Mitigating Misalignment in RLHF with Hindsight Simulation",
+  "abstract": "Generative AI systems like foundation models (FMs) must align well with human\nvalues to ensure their behavior is helpful and trustworthy. While Reinforcement\nLearning from Human Feedback (RLHF) has shown promise for optimizing model\nperformance using human judgments, existing RLHF pipelines predominantly rely\non immediate feedback, which can fail to accurately reflect the downstream\nimpact of an interaction on users' utility. We demonstrate that feedback based\non evaluators' foresight estimates of downstream consequences systematically\ninduces Goodhart's Law dynamics, incentivizing misaligned behaviors like\nsycophancy and deception and ultimately degrading user outcomes. To alleviate\nthis, we propose decoupling evaluation from prediction by refocusing RLHF on\nhindsight feedback. Our theoretical analysis reveals that conditioning\nevaluator feedback on downstream observations mitigates misalignment and\nimproves expected human utility, even when these observations are simulated by\nthe AI system itself. To leverage this insight in a practical alignment\nalgorithm, we introduce Reinforcement Learning from Hindsight Simulation\n(RLHS), which first simulates plausible consequences and then elicits feedback\nto assess what behaviors were genuinely beneficial in hindsight. We apply RLHS\nto two widely-employed online and offline preference optimization methods --\nProximal Policy Optimization (PPO) and Direct Preference Optimization (DPO) --\nand show empirically that misalignment is significantly reduced with both\nmethods. Through an online human user study, we show that RLHS consistently\noutperforms RLHF in helping users achieve their goals and earns higher\nsatisfaction ratings, despite being trained solely with simulated hindsight\nfeedback. These results underscore the importance of focusing on long-term\nconsequences, even simulated ones, to mitigate misalignment in RLHF.",
+  "hf_url": "https://huggingface.co/papers/2501.08617",
+  "arxiv_url": "https://arxiv.org/abs/2501.08617",
+  "published_at": "2025-01-15T06:33:15.000Z",
+  "upvotes": 10,
+  "github_url": "https://github.com/SafeRoboticsLab/RLHS",
+  "org": null,
+  "tags": [
+    "Reinforcement Learning from Human Feedback (RLHF)",
+    "Goodhart's Law dynamics",
+    "sycophancy",
+    "deception",
+    "decoupling evaluation",
+    "hindsight feedback",
+    "theoretical analysis",
+    "Reinforcement Learning from Hindsight Simulation (RLHS)",
+    "Proximal Policy Optimization (PPO)",
+    "Direct Preference Optimization (DPO)",
+    "online preference optimization",
+    "offline preference optimization",
+    "user study"
+  ],
+  "authors": [
+    "Kaiqu Liang",
+    "Haimin Hu",
+    "Ryan Liu",
+    "Thomas L. Griffiths",
+    "Jaime Fern\u00e1ndez Fisac"
+  ]
+}

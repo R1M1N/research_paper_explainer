@@ -1,0 +1,31 @@
+{
+  "id": "2506.01413",
+  "title": "Incentivizing Reasoning for Advanced Instruction-Following of Large\n  Language Models",
+  "abstract": "Existing large language models (LLMs) face challenges of following complex\ninstructions, especially when multiple constraints are present and organized in\nparalleling, chaining, and branching structures. One intuitive solution, namely\nchain-of-thought (CoT), is expected to universally improve capabilities of\nLLMs. However, we find that the vanilla CoT exerts a negative impact on\nperformance due to its superficial reasoning pattern of simply paraphrasing the\ninstructions. It fails to peel back the compositions of constraints for\nidentifying their relationship across hierarchies of types and dimensions. To\nthis end, we propose a systematic method to boost LLMs in dealing with complex\ninstructions via incentivizing reasoning for test-time compute scaling. First,\nwe stem from the decomposition of complex instructions under existing\ntaxonomies and propose a reproducible data acquisition method. Second, we\nexploit reinforcement learning (RL) with verifiable rule-centric reward signals\nto cultivate reasoning specifically for instruction following. We address the\nshallow, non-essential nature of reasoning under complex instructions via\nsample-wise contrast for superior CoT enforcement. We also exploit behavior\ncloning of experts to facilitate steady distribution shift from fast-thinking\nLLMs to skillful reasoners. Extensive evaluations on seven comprehensive\nbenchmarks confirm the validity of the proposed method, where a 1.5B LLM\nachieves 11.74% gains with performance comparable to a 8B LLM. Codes and data\nare available at https://github.com/yuleiqin/RAIF.",
+  "hf_url": "https://huggingface.co/papers/2506.01413",
+  "arxiv_url": "https://arxiv.org/abs/2506.01413",
+  "published_at": "2025-06-02T08:11:44.000Z",
+  "upvotes": 16,
+  "github_url": "https://github.com/yuleiqin/RAIF",
+  "org": "tencent",
+  "tags": [
+    "chain-of-thought (CoT)",
+    "reinforcement learning (RL)",
+    "rule-centric reward signals",
+    "sample-wise contrast",
+    "behavior cloning",
+    "instruction following",
+    "decomposition of complex instructions"
+  ],
+  "authors": [
+    "Yulei Qin",
+    "Gang Li",
+    "Zongyi Li",
+    "Zihan Xu",
+    "Yuchen Shi",
+    "Zhekai Lin",
+    "Xiao Cui",
+    "Ke Li",
+    "Xing Sun"
+  ]
+}

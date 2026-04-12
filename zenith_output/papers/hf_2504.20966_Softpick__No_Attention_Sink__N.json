@@ -1,0 +1,29 @@
+{
+  "id": "2504.20966",
+  "title": "Softpick: No Attention Sink, No Massive Activations with Rectified\n  Softmax",
+  "abstract": "We introduce softpick, a rectified, not sum-to-one, drop-in replacement for\nsoftmax in transformer attention mechanisms that eliminates attention sink and\nmassive activations. Our experiments with 340M parameter models demonstrate\nthat softpick maintains performance parity with softmax on standard benchmarks\nwhile achieving 0% sink rate. The softpick transformer produces hidden states\nwith significantly lower kurtosis (340 vs 33,510) and creates sparse attention\nmaps (46.97% sparsity). Models using softpick consistently outperform softmax\nwhen quantized, with particularly pronounced advantages at lower bit\nprecisions. Our analysis and discussion shows how softpick has the potential to\nopen new possibilities for quantization, low-precision training, sparsity\noptimization, pruning, and interpretability. Our code is available at\nhttps://github.com/zaydzuhri/softpick-attention.",
+  "hf_url": "https://huggingface.co/papers/2504.20966",
+  "arxiv_url": "https://arxiv.org/abs/2504.20966",
+  "published_at": "2025-04-29T17:36:18.000Z",
+  "upvotes": 31,
+  "github_url": "https://github.com/zaydzuhri/softpick-attention",
+  "org": null,
+  "tags": [
+    "softmax",
+    "softpick",
+    "attention mechanisms",
+    "attention sink",
+    "kurtosis",
+    "sparse attention maps",
+    "quantization",
+    "low-precision training",
+    "sparsity optimization",
+    "pruning",
+    "interpretability"
+  ],
+  "authors": [
+    "Zayd M. K. Zuhri",
+    "Erland Hilman Fuadi",
+    "Alham Fikri Aji"
+  ]
+}

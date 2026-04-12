@@ -1,0 +1,28 @@
+{
+  "id": "2510.21057",
+  "title": "Soft Instruction De-escalation Defense",
+  "abstract": "Large Language Models (LLMs) are increasingly deployed in agentic systems\nthat interact with an external environment; this makes them susceptible to\nprompt injections when dealing with untrusted data. To overcome this\nlimitation, we propose SIC (Soft Instruction Control)-a simple yet effective\niterative prompt sanitization loop designed for tool-augmented LLM agents. Our\nmethod repeatedly inspects incoming data for instructions that could compromise\nagent behavior. If such content is found, the malicious content is rewritten,\nmasked, or removed, and the result is re-evaluated. The process continues until\nthe input is clean or a maximum iteration limit is reached; if imperative\ninstruction-like content remains, the agent halts to ensure security. By\nallowing multiple passes, our approach acknowledges that individual rewrites\nmay fail but enables the system to catch and correct missed injections in later\nsteps. Although immediately useful, worst-case analysis shows that SIC is not\ninfallible; strong adversary can still get a 15% ASR by embedding\nnon-imperative workflows. This nonetheless raises the bar.",
+  "hf_url": "https://huggingface.co/papers/2510.21057",
+  "arxiv_url": "https://arxiv.org/abs/2510.21057",
+  "published_at": "2025-10-24T00:04:07.000Z",
+  "upvotes": 5,
+  "github_url": null,
+  "org": "google",
+  "tags": [
+    "Large Language Models",
+    "LLMs",
+    "prompt injections",
+    "iterative prompt sanitization",
+    "tool-augmented LLM agents",
+    "imperative instruction-like content",
+    "worst-case analysis",
+    "ASR"
+  ],
+  "authors": [
+    "Nils Philipp Walter",
+    "Chawin Sitawarin",
+    "Jamie Hayes",
+    "David Stutz",
+    "Ilia Shumailov"
+  ]
+}

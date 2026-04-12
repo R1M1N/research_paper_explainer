@@ -1,0 +1,29 @@
+{
+  "id": "2602.05933",
+  "title": "Approximation of Log-Partition Function in Policy Mirror Descent Induces Implicit Regularization for LLM Post-Training",
+  "abstract": "Policy mirror descent (PMD) provides a principled framework for reinforcement learning (RL) by iteratively solving KL-regularized policy improvement subproblems. While this approach has been adopted in training advanced LLMs such as Kimi K1.5/K2, the ideal closed-form PMD updates require reliable partition function estimation, a significant challenge when working with limited rollouts in the vast action spaces of LLMs. We investigate a practical algorithm, termed PMD-mean, that approximates the log-partition term with the mean reward under the sampling policy and performs regression in log-policy space. Specifically, we characterize the population solution of PMD-mean and demonstrate that it implicitly optimizes mirror descent subproblems with an adaptive mixed KL--\u03c7^2 regularizer. This additional \u03c7^2 regularization constrains large probability changes, producing more conservative updates when expected rewards are low and enhancing robustness against finite-sample estimation errors. Experiments on math reasoning tasks show that PMD-mean achieves superior performance with improved stability and time efficiency. These findings deepen our understanding of PMD-mean and illuminate pathways toward principled improvements in RL algorithms for LLMs. Code is available at https://github.com/horizon-rl/OpenKimi.",
+  "hf_url": "https://huggingface.co/papers/2602.05933",
+  "arxiv_url": "https://arxiv.org/abs/2602.05933",
+  "published_at": "2026-02-05T17:44:28.000Z",
+  "upvotes": 5,
+  "github_url": "https://github.com/horizon-rl/OpenKimi",
+  "org": "amazon",
+  "tags": [
+    "policy mirror descent",
+    "KL-regularized policy improvement",
+    "log-partition term",
+    "mean reward",
+    "log-policy space",
+    "mirror descent subproblems",
+    "adaptive mixed KL-\u03c7\u00b2 regularizer",
+    "finite-sample estimation errors",
+    "reinforcement learning",
+    "large language models"
+  ],
+  "authors": [
+    "Zhenghao Xu",
+    "Qin Lu",
+    "Changlong Yu",
+    "Tuo Zhao"
+  ]
+}

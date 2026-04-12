@@ -1,0 +1,31 @@
+{
+  "id": "2505.23001",
+  "title": "DyePack: Provably Flagging Test Set Contamination in LLMs Using\n  Backdoors",
+  "abstract": "Open benchmarks are essential for evaluating and advancing large language\nmodels, offering reproducibility and transparency. However, their accessibility\nmakes them likely targets of test set contamination. In this work, we introduce\nDyePack, a framework that leverages backdoor attacks to identify models that\nused benchmark test sets during training, without requiring access to the loss,\nlogits, or any internal details of the model. Like how banks mix dye packs with\ntheir money to mark robbers, DyePack mixes backdoor samples with the test data\nto flag models that trained on it. We propose a principled design incorporating\nmultiple backdoors with stochastic targets, enabling exact false positive rate\n(FPR) computation when flagging every model. This provably prevents false\naccusations while providing strong evidence for every detected case of\ncontamination. We evaluate DyePack on five models across three datasets,\ncovering both multiple-choice and open-ended generation tasks. For\nmultiple-choice questions, it successfully detects all contaminated models with\nguaranteed FPRs as low as 0.000073% on MMLU-Pro and 0.000017% on Big-Bench-Hard\nusing eight backdoors. For open-ended generation tasks, it generalizes well and\nidentifies all contaminated models on Alpaca with a guaranteed false positive\nrate of just 0.127% using six backdoors.",
+  "hf_url": "https://huggingface.co/papers/2505.23001",
+  "arxiv_url": "https://arxiv.org/abs/2505.23001",
+  "published_at": "2025-05-29T02:22:14.000Z",
+  "upvotes": 8,
+  "github_url": "https://github.com/chengez/DyePack",
+  "org": null,
+  "tags": [
+    "backdoor attacks",
+    "test set contamination",
+    "false positive rate",
+    "FPR",
+    "DyePack",
+    "multiple backdoors",
+    "stochastic targets",
+    "MMLU-Pro",
+    "Big-Bench-Hard",
+    "Alpaca",
+    "multiple-choice questions",
+    "open-ended generation tasks"
+  ],
+  "authors": [
+    "Yize Cheng",
+    "Wenxiao Wang",
+    "Mazda Moayeri",
+    "Soheil Feizi"
+  ]
+}

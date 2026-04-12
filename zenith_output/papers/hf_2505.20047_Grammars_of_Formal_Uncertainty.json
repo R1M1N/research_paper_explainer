@@ -1,0 +1,34 @@
+{
+  "id": "2505.20047",
+  "title": "Grammars of Formal Uncertainty: When to Trust LLMs in Automated\n  Reasoning Tasks",
+  "abstract": "Large language models (LLMs) show remarkable promise for democratizing\nautomated reasoning by generating formal specifications. However, a fundamental\ntension exists: LLMs are probabilistic, while formal verification demands\ndeterministic guarantees. This paper addresses this epistemological gap by\ncomprehensively investigating failure modes and uncertainty quantification (UQ)\nin LLM-generated formal artifacts. Our systematic evaluation of five frontier\nLLMs reveals Satisfiability Modulo Theories (SMT) based autoformalization's\ndomain-specific impact on accuracy (from +34.8% on logical tasks to -44.5% on\nfactual ones), with known UQ techniques like the entropy of token probabilities\nfailing to identify these errors. We introduce a probabilistic context-free\ngrammar (PCFG) framework to model LLM outputs, yielding a refined uncertainty\ntaxonomy. We find uncertainty signals are task-dependent (e.g., grammar entropy\nfor logic, AUROC>0.93). Finally, a lightweight fusion of these signals enables\nselective verification, drastically reducing errors (14-100%) with minimal\nabstention, transforming LLM-driven formalization into a reliable engineering\ndiscipline.",
+  "hf_url": "https://huggingface.co/papers/2505.20047",
+  "arxiv_url": "https://arxiv.org/abs/2505.20047",
+  "published_at": "2025-05-26T14:34:04.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "large language models (LLMs)",
+    "formal verification",
+    "satisfiability modulo theories (SMT)",
+    "autoformalization",
+    "uncertainty quantification (UQ)",
+    "entropy",
+    "probabilistic context-free grammar (PCFG)",
+    "grammar entropy",
+    "AUROC"
+  ],
+  "authors": [
+    "Debargha Ganguly",
+    "Vikash Singh",
+    "Sreehari Sankar",
+    "Biyao Zhang",
+    "Xuecen Zhang",
+    "Srinivasan Iyengar",
+    "Xiaotian Han",
+    "Amit Sharma",
+    "Shivkumar Kalyanaraman",
+    "Vipin Chaudhary"
+  ]
+}

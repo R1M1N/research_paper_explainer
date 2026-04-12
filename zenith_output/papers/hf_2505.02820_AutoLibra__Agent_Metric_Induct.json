@@ -1,0 +1,30 @@
+{
+  "id": "2505.02820",
+  "title": "AutoLibra: Agent Metric Induction from Open-Ended Feedback",
+  "abstract": "Agents are predominantly evaluated and optimized via task success metrics,\nwhich are coarse, rely on manual design from experts, and fail to reward\nintermediate emergent behaviors. We propose AutoLibra, a framework for agent\nevaluation, that transforms open-ended human feedback, e.g., \"If you find that\nthe button is disabled, don't click it again\", or \"This agent has too much\nautonomy to decide what to do on its own\", into metrics for evaluating\nfine-grained behaviors in agent trajectories. AutoLibra accomplishes this by\ngrounding feedback to an agent's behavior, clustering similar positive and\nnegative behaviors, and creating concrete metrics with clear definitions and\nconcrete examples, which can be used for prompting LLM-as-a-Judge as\nevaluators. We further propose two meta-metrics to evaluate the alignment of a\nset of (induced) metrics with open feedback: \"coverage\" and \"redundancy\".\nThrough optimizing these meta-metrics, we experimentally demonstrate\nAutoLibra's ability to induce more concrete agent evaluation metrics than the\nones proposed in previous agent evaluation benchmarks and discover new metrics\nto analyze agents. We also present two applications of AutoLibra in agent\nimprovement: First, we show that AutoLibra-induced metrics serve as better\nprompt-engineering targets than the task success rate on a wide range of text\ngame tasks, improving agent performance over baseline by a mean of 20%. Second,\nwe show that AutoLibra can iteratively select high-quality fine-tuning data for\nweb navigation agents. Our results suggest that AutoLibra is a powerful\ntask-agnostic tool for evaluating and improving language agents.",
+  "hf_url": "https://huggingface.co/papers/2505.02820",
+  "arxiv_url": "https://arxiv.org/abs/2505.02820",
+  "published_at": "2025-05-05T17:47:49.000Z",
+  "upvotes": 3,
+  "github_url": "https://github.com/Open-Social-World/autolibra",
+  "org": null,
+  "tags": [
+    "LLM-as-a-Judge",
+    "agent evaluation",
+    "open-ended human feedback",
+    "clustering",
+    "coverage",
+    "redundancy",
+    "prompt-engineering",
+    "fine-tuning",
+    "web navigation agents"
+  ],
+  "authors": [
+    "Hao Zhu",
+    "Phil Cuvin",
+    "Xinkai Yu",
+    "Charlotte Ka Yee Yan",
+    "Jason Zhang",
+    "Diyi Yang"
+  ]
+}

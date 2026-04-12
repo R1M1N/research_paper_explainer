@@ -1,0 +1,35 @@
+{
+  "id": "2510.21111",
+  "title": "PhysVLM-AVR: Active Visual Reasoning for Multimodal Large Language\n  Models in Physical Environments",
+  "abstract": "Visual reasoning in multimodal large language models (MLLMs) has primarily\nbeen studied in static, fully observable settings, limiting their effectiveness\nin real-world environments where information is often incomplete due to\nocclusion or limited field of view. Humans, in contrast, actively explore and\ninteract with their environment-moving, examining, and manipulating objects-to\ngather information through a closed-loop process integrating perception,\nreasoning, and action. Inspired by this human capability, we introduce the\nActive Visual Reasoning (AVR) task, extending visual reasoning to partially\nobservable, interactive environments. AVR necessitates agents to: (1) actively\nacquire information via sequential physical actions, (2) integrate observations\nacross multiple steps for coherent reasoning, and (3) dynamically adjust\ndecisions based on evolving visual feedback. To rigorously evaluate AVR, we\nintroduce CLEVR-AVR, a simulation benchmark featuring multi-round interactive\nenvironments designed to assess both reasoning correctness and\ninformation-gathering efficiency. We present AVR-152k, a large-scale dataset\nthat offers rich Chain-of-Thought (CoT) annotations detailing iterative\nreasoning for uncertainty identification, action-conditioned information gain\nprediction, and information-maximizing action selection, crucial for training\nagents in a higher-order Markov Decision Process. Building on this, we develop\nPhysVLM-AVR, an MLLM achieving state-of-the-art performance on CLEVR-AVR,\nembodied reasoning (OpenEQA, RoboVQA), and passive visual reasoning (GeoMath,\nGeometry30K). Our analysis also reveals that current embodied MLLMs, despite\ndetecting information incompleteness, struggle to actively acquire and\nintegrate new information through interaction, highlighting a fundamental gap\nin active reasoning capabilities.",
+  "hf_url": "https://huggingface.co/papers/2510.21111",
+  "arxiv_url": "https://arxiv.org/abs/2510.21111",
+  "published_at": "2025-10-24T02:59:00.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Active Visual Reasoning",
+    "AVR",
+    "CLEVR-AVR",
+    "Chain-of-Thought",
+    "CoT",
+    "embodied reasoning",
+    "OpenEQA",
+    "RoboVQA",
+    "passive visual reasoning",
+    "GeoMath",
+    "Geometry30K",
+    "Markov Decision Process"
+  ],
+  "authors": [
+    "Weijie Zhou",
+    "Xuantang Xiong",
+    "Yi Peng",
+    "Manli Tao",
+    "Chaoyang Zhao",
+    "Honghui Dong",
+    "Ming Tang",
+    "Jinqiao Wang"
+  ]
+}

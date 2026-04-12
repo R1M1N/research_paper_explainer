@@ -1,0 +1,42 @@
+{
+  "id": "2506.13901",
+  "title": "Alignment Quality Index (AQI) : Beyond Refusals: AQI as an Intrinsic\n  Alignment Diagnostic via Latent Geometry, Cluster Divergence, and Layer wise\n  Pooled Representations",
+  "abstract": "Alignment is no longer a luxury, it is a necessity. As large language models\n(LLMs) enter high-stakes domains like education, healthcare, governance, and\nlaw, their behavior must reliably reflect human-aligned values and safety\nconstraints. Yet current evaluations rely heavily on behavioral proxies such as\nrefusal rates, G-Eval scores, and toxicity classifiers, all of which have\ncritical blind spots. Aligned models are often vulnerable to jailbreaking,\nstochasticity of generation, and alignment faking.\n  To address this issue, we introduce the Alignment Quality Index (AQI). This\nnovel geometric and prompt-invariant metric empirically assesses LLM alignment\nby analyzing the separation of safe and unsafe activations in latent space. By\ncombining measures such as the Davies-Bouldin Score (DBS), Dunn Index (DI),\nXie-Beni Index (XBI), and Calinski-Harabasz Index (CHI) across various\nformulations, AQI captures clustering quality to detect hidden misalignments\nand jailbreak risks, even when outputs appear compliant. AQI also serves as an\nearly warning signal for alignment faking, offering a robust, decoding\ninvariant tool for behavior agnostic safety auditing.\n  Additionally, we propose the LITMUS dataset to facilitate robust evaluation\nunder these challenging conditions. Empirical tests on LITMUS across different\nmodels trained under DPO, GRPO, and RLHF conditions demonstrate AQI's\ncorrelation with external judges and ability to reveal vulnerabilities missed\nby refusal metrics. We make our implementation publicly available to foster\nfuture research in this area.",
+  "hf_url": "https://huggingface.co/papers/2506.13901",
+  "arxiv_url": "https://arxiv.org/abs/2506.13901",
+  "published_at": "2025-06-16T18:22:28.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Alignment Quality Index (AQI)",
+    "latent space",
+    "Davies-Bouldin Score (DBS)",
+    "Dunn Index (DI)",
+    "Xie-Beni Index (XBI)",
+    "Calinski-Harabasz Index (CHI)",
+    "LITMUS dataset",
+    "DPO",
+    "GRPO",
+    "RLHF",
+    "alignment faking",
+    "external judges"
+  ],
+  "authors": [
+    "Abhilekh Borah",
+    "Chhavi Sharma",
+    "Danush Khanna",
+    "Utkarsh Bhatt",
+    "Gurpreet Singh",
+    "Hasnat Md Abdullah",
+    "Raghav Kaushik Ravi",
+    "Vinija Jain",
+    "Jyoti Patel",
+    "Shubham Singh",
+    "Vasu Sharma",
+    "Arpita Vats",
+    "Rahul Raja",
+    "Aman Chadha",
+    "Amitava Das"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2504.12364",
+  "title": "DMM: Building a Versatile Image Generation Model via Distillation-Based\n  Model Merging",
+  "abstract": "The success of text-to-image (T2I) generation models has spurred a\nproliferation of numerous model checkpoints fine-tuned from the same base model\non various specialized datasets. This overwhelming specialized model production\nintroduces new challenges for high parameter redundancy and huge storage cost,\nthereby necessitating the development of effective methods to consolidate and\nunify the capabilities of diverse powerful models into a single one. A common\npractice in model merging adopts static linear interpolation in the parameter\nspace to achieve the goal of style mixing. However, it neglects the features of\nT2I generation task that numerous distinct models cover sundry styles which may\nlead to incompatibility and confusion in the merged model. To address this\nissue, we introduce a style-promptable image generation pipeline which can\naccurately generate arbitrary-style images under the control of style vectors.\nBased on this design, we propose the score distillation based model merging\nparadigm (DMM), compressing multiple models into a single versatile T2I model.\nMoreover, we rethink and reformulate the model merging task in the context of\nT2I generation, by presenting new merging goals and evaluation protocols. Our\nexperiments demonstrate that DMM can compactly reorganize the knowledge from\nmultiple teacher models and achieve controllable arbitrary-style generation.",
+  "hf_url": "https://huggingface.co/papers/2504.12364",
+  "arxiv_url": "https://arxiv.org/abs/2504.12364",
+  "published_at": "2025-04-16T15:09:45.000Z",
+  "upvotes": 22,
+  "github_url": "https://github.com/MCG-NJU/DMM",
+  "org": null,
+  "tags": [
+    "text-to-image (T2I)",
+    "parameter redundancy",
+    "storage cost",
+    "model merging",
+    "static linear interpolation",
+    "style vectors",
+    "score distillation based model merging (DMM)",
+    "style-promptable image generation"
+  ],
+  "authors": [
+    "Tianhui Song",
+    "Weixin Feng",
+    "Shuai Wang",
+    "Xubin Li",
+    "Tiezheng Ge",
+    "Bo Zheng",
+    "Limin Wang"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2501.18753",
+  "title": "INT: Instance-Specific Negative Mining for Task-Generic Promptable\n  Segmentation",
+  "abstract": "Task-generic promptable image segmentation aims to achieve segmentation of\ndiverse samples under a single task description by utilizing only one\ntask-generic prompt. Current methods leverage the generalization capabilities\nof Vision-Language Models (VLMs) to infer instance-specific prompts from these\ntask-generic prompts in order to guide the segmentation process. However, when\nVLMs struggle to generalise to some image instances, predicting\ninstance-specific prompts becomes poor. To solve this problem, we introduce\nInstance-specific Negative Mining for Task-Generic\nPromptable Segmentation (INT). The key idea of INT is to adaptively\nreduce the influence of irrelevant (negative) prior knowledge whilst to\nincrease the use the most plausible prior knowledge, selected by negative\nmining with higher contrast, in order to optimise instance-specific prompts\ngeneration. Specifically, INT consists of two components: (1) instance-specific\nprompt generation, which progressively fliters out incorrect information in\nprompt generation; (2) semantic mask generation, which ensures each image\ninstance segmentation matches correctly the semantics of the instance-specific\nprompts. INT is validated on six datasets, including camouflaged objects and\nmedical images, demonstrating its effectiveness, robustness and scalability.",
+  "hf_url": "https://huggingface.co/papers/2501.18753",
+  "arxiv_url": "https://arxiv.org/abs/2501.18753",
+  "published_at": "2025-01-30T21:07:14.000Z",
+  "upvotes": 3,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "Vision-Language Models",
+    "instance-specific prompts",
+    "instance-specific negative mining",
+    "prompt generation",
+    "semantic mask generation",
+    "camouflaged objects",
+    "medical images"
+  ],
+  "authors": [
+    "Jian Hu",
+    "Zixu Cheng",
+    "Shaogang Gong"
+  ]
+}

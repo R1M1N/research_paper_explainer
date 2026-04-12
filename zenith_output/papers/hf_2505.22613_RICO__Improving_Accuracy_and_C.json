@@ -1,0 +1,29 @@
+{
+  "id": "2505.22613",
+  "title": "RICO: Improving Accuracy and Completeness in Image Recaptioning via\n  Visual Reconstruction",
+  "abstract": "Image recaptioning is widely used to generate training datasets with enhanced\nquality for various multimodal tasks. Existing recaptioning methods typically\nrely on powerful multimodal large language models (MLLMs) to enhance textual\ndescriptions, but often suffer from inaccuracies due to hallucinations and\nincompleteness caused by missing fine-grained details. To address these\nlimitations, we propose RICO, a novel framework that refines captions through\nvisual reconstruction. Specifically, we leverage a text-to-image model to\nreconstruct a caption into a reference image, and prompt an MLLM to identify\ndiscrepancies between the original and reconstructed images to refine the\ncaption. This process is performed iteratively, further progressively promoting\nthe generation of more faithful and comprehensive descriptions. To mitigate the\nadditional computational cost induced by the iterative process, we introduce\nRICO-Flash, which learns to generate captions like RICO using DPO. Extensive\nexperiments demonstrate that our approach significantly improves caption\naccuracy and completeness, outperforms most baselines by approximately 10% on\nboth CapsBench and CompreCap. Code released at\nhttps://github.com/wangyuchi369/RICO.",
+  "hf_url": "https://huggingface.co/papers/2505.22613",
+  "arxiv_url": "https://arxiv.org/abs/2505.22613",
+  "published_at": "2025-05-28T17:29:34.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/wangyuchi369/RICO",
+  "org": null,
+  "tags": [
+    "multimodal large language models",
+    "text-to-image model",
+    "DPO",
+    "CapsBench",
+    "CompreCap"
+  ],
+  "authors": [
+    "Yuchi Wang",
+    "Yishuo Cai",
+    "Shuhuai Ren",
+    "Sihan Yang",
+    "Linli Yao",
+    "Yuanxin Liu",
+    "Yuanxing Zhang",
+    "Pengfei Wan",
+    "Xu Sun"
+  ]
+}

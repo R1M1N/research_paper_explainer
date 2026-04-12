@@ -1,0 +1,33 @@
+{
+  "id": "2508.15772",
+  "title": "Visual Autoregressive Modeling for Instruction-Guided Image Editing",
+  "abstract": "Recent advances in diffusion models have brought remarkable visual fidelity\nto instruction-guided image editing. However, their global denoising process\ninherently entangles the edited region with the entire image context, leading\nto unintended spurious modifications and compromised adherence to editing\ninstructions. In contrast, autoregressive models offer a distinct paradigm by\nformulating image synthesis as a sequential process over discrete visual\ntokens. Their causal and compositional mechanism naturally circumvents the\nadherence challenges of diffusion-based methods. In this paper, we present\nVAREdit, a visual autoregressive (VAR) framework that reframes image editing as\na next-scale prediction problem. Conditioned on source image features and text\ninstructions, VAREdit generates multi-scale target features to achieve precise\nedits. A core challenge in this paradigm is how to effectively condition the\nsource image tokens. We observe that finest-scale source features cannot\neffectively guide the prediction of coarser target features. To bridge this\ngap, we introduce a Scale-Aligned Reference (SAR) module, which injects\nscale-matched conditioning information into the first self-attention layer.\nVAREdit demonstrates significant advancements in both editing adherence and\nefficiency. On standard benchmarks, it outperforms leading diffusion-based\nmethods by 30\\%+ higher GPT-Balance score. Moreover, it completes a\n512times512 editing in 1.2 seconds, making it 2.2times faster than the\nsimilarly sized UltraEdit. The models are available at\nhttps://github.com/HiDream-ai/VAREdit.",
+  "hf_url": "https://huggingface.co/papers/2508.15772",
+  "arxiv_url": "https://arxiv.org/abs/2508.15772",
+  "published_at": "2025-08-21T17:59:32.000Z",
+  "upvotes": 9,
+  "github_url": "https://github.com/HiDream-ai/VAREdit",
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "visual autoregressive",
+    "next-scale prediction",
+    "source image features",
+    "text instructions",
+    "multi-scale target features",
+    "self-attention layer",
+    "Scale-Aligned Reference",
+    "GPT-Balance score",
+    "UltraEdit"
+  ],
+  "authors": [
+    "Qingyang Mao",
+    "Qi Cai",
+    "Yehao Li",
+    "Yingwei Pan",
+    "Mingyue Cheng",
+    "Ting Yao",
+    "Qi Liu",
+    "Tao Mei"
+  ]
+}

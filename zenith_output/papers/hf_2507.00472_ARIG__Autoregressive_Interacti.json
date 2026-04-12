@@ -1,0 +1,28 @@
+{
+  "id": "2507.00472",
+  "title": "ARIG: Autoregressive Interactive Head Generation for Real-time\n  Conversations",
+  "abstract": "Face-to-face communication, as a common human activity, motivates the\nresearch on interactive head generation. A virtual agent can generate motion\nresponses with both listening and speaking capabilities based on the audio or\nmotion signals of the other user and itself. However, previous clip-wise\ngeneration paradigm or explicit listener/speaker generator-switching methods\nhave limitations in future signal acquisition, contextual behavioral\nunderstanding, and switching smoothness, making it challenging to be real-time\nand realistic. In this paper, we propose an autoregressive (AR) based\nframe-wise framework called ARIG to realize the real-time generation with\nbetter interaction realism. To achieve real-time generation, we model motion\nprediction as a non-vector-quantized AR process. Unlike discrete codebook-index\nprediction, we represent motion distribution using diffusion procedure,\nachieving more accurate predictions in continuous space. To improve interaction\nrealism, we emphasize interactive behavior understanding (IBU) and detailed\nconversational state understanding (CSU). In IBU, based on dual-track\ndual-modal signals, we summarize short-range behaviors through\nbidirectional-integrated learning and perform contextual understanding over\nlong ranges. In CSU, we use voice activity signals and context features of IBU\nto understand the various states (interruption, feedback, pause, etc.) that\nexist in actual conversations. These serve as conditions for the final\nprogressive motion prediction. Extensive experiments have verified the\neffectiveness of our model.",
+  "hf_url": "https://huggingface.co/papers/2507.00472",
+  "arxiv_url": "https://arxiv.org/abs/2507.00472",
+  "published_at": "2025-07-01T06:38:14.000Z",
+  "upvotes": 11,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "autoregressive",
+    "frame-wise",
+    "motion prediction",
+    "diffusion procedure",
+    "bidirectional-integrated learning",
+    "interactive behavior understanding",
+    "conversational state understanding",
+    "progressive motion prediction"
+  ],
+  "authors": [
+    "Ying Guo",
+    "Xi Liu",
+    "Cheng Zhen",
+    "Pengfei Yan",
+    "Xiaoming Wei"
+  ]
+}

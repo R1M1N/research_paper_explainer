@@ -1,0 +1,36 @@
+{
+  "id": "2511.01502",
+  "title": "Discriminately Treating Motion Components Evolves Joint Depth and\n  Ego-Motion Learning",
+  "abstract": "Unsupervised learning of depth and ego-motion, two fundamental 3D perception\ntasks, has made significant strides in recent years. However, most methods\ntreat ego-motion as an auxiliary task, either mixing all motion types or\nexcluding depth-independent rotational motions in supervision. Such designs\nlimit the incorporation of strong geometric constraints, reducing reliability\nand robustness under diverse conditions. This study introduces a discriminative\ntreatment of motion components, leveraging the geometric regularities of their\nrespective rigid flows to benefit both depth and ego-motion estimation. Given\nconsecutive video frames, network outputs first align the optical axes and\nimaging planes of the source and target cameras. Optical flows between frames\nare transformed through these alignments, and deviations are quantified to\nimpose geometric constraints individually on each ego-motion component,\nenabling more targeted refinement. These alignments further reformulate the\njoint learning process into coaxial and coplanar forms, where depth and each\ntranslation component can be mutually derived through closed-form geometric\nrelationships, introducing complementary constraints that improve depth\nrobustness. DiMoDE, a general depth and ego-motion joint learning framework\nincorporating these designs, achieves state-of-the-art performance on multiple\npublic datasets and a newly collected diverse real-world dataset, particularly\nunder challenging conditions. Our source code will be publicly available at\nmias.group/DiMoDE upon publication.",
+  "hf_url": "https://huggingface.co/papers/2511.01502",
+  "arxiv_url": "https://arxiv.org/abs/2511.01502",
+  "published_at": "2025-11-03T12:14:52.000Z",
+  "upvotes": 2,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "unsupervised learning",
+    "depth",
+    "ego-motion",
+    "3D perception",
+    "optical axes",
+    "imaging planes",
+    "optical flows",
+    "geometric constraints",
+    "coaxial",
+    "coplanar",
+    "closed-form geometric relationships",
+    "DiMoDE"
+  ],
+  "authors": [
+    "Mengtan Zhang",
+    "Zizhan Guo",
+    "Hongbo Zhao",
+    "Yi Feng",
+    "Zuyi Xiong",
+    "Yue Wang",
+    "Shaoyi Du",
+    "Hanli Wang",
+    "Rui Fan"
+  ]
+}

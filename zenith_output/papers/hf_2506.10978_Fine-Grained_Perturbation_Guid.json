@@ -1,0 +1,40 @@
+{
+  "id": "2506.10978",
+  "title": "Fine-Grained Perturbation Guidance via Attention Head Selection",
+  "abstract": "Recent guidance methods in diffusion models steer reverse sampling by\nperturbing the model to construct an implicit weak model and guide generation\naway from it. Among these approaches, attention perturbation has demonstrated\nstrong empirical performance in unconditional scenarios where classifier-free\nguidance is not applicable. However, existing attention perturbation methods\nlack principled approaches for determining where perturbations should be\napplied, particularly in Diffusion Transformer (DiT) architectures where\nquality-relevant computations are distributed across layers. In this paper, we\ninvestigate the granularity of attention perturbations, ranging from the layer\nlevel down to individual attention heads, and discover that specific heads\ngovern distinct visual concepts such as structure, style, and texture quality.\nBuilding on this insight, we propose \"HeadHunter\", a systematic framework for\niteratively selecting attention heads that align with user-centric objectives,\nenabling fine-grained control over generation quality and visual attributes. In\naddition, we introduce SoftPAG, which linearly interpolates each selected\nhead's attention map toward an identity matrix, providing a continuous knob to\ntune perturbation strength and suppress artifacts. Our approach not only\nmitigates the oversmoothing issues of existing layer-level perturbation but\nalso enables targeted manipulation of specific visual styles through\ncompositional head selection. We validate our method on modern large-scale\nDiT-based text-to-image models including Stable Diffusion 3 and FLUX.1,\ndemonstrating superior performance in both general quality enhancement and\nstyle-specific guidance. Our work provides the first head-level analysis of\nattention perturbation in diffusion models, uncovering interpretable\nspecialization within attention layers and enabling practical design of\neffective perturbation strategies.",
+  "hf_url": "https://huggingface.co/papers/2506.10978",
+  "arxiv_url": "https://arxiv.org/abs/2506.10978",
+  "published_at": "2025-06-12T17:59:51.000Z",
+  "upvotes": 25,
+  "github_url": null,
+  "org": null,
+  "tags": [
+    "diffusion models",
+    "attention perturbation",
+    "Diffusion Transformer",
+    "DiT",
+    "attention heads",
+    "visual concepts",
+    "HeadHunter",
+    "SoftPAG",
+    "identity matrix",
+    "targeted manipulation",
+    "visual styles",
+    "compositional head selection",
+    "text-to-image models",
+    "Stable Diffusion 3",
+    "FLUX"
+  ],
+  "authors": [
+    "Donghoon Ahn",
+    "Jiwon Kang",
+    "Sanghyun Lee",
+    "Minjae Kim",
+    "Jaewon Min",
+    "Wooseok Jang",
+    "Saungwu Lee",
+    "Sayak Paul",
+    "Susung Hong",
+    "Seungryong Kim"
+  ]
+}

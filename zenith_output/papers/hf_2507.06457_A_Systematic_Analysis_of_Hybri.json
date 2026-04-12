@@ -1,0 +1,38 @@
+{
+  "id": "2507.06457",
+  "title": "A Systematic Analysis of Hybrid Linear Attention",
+  "abstract": "Transformers face quadratic complexity and memory issues with long sequences,\nprompting the adoption of linear attention mechanisms using fixed-size hidden\nstates. However, linear models often suffer from limited recall performance,\nleading to hybrid architectures that combine linear and full attention layers.\nDespite extensive hybrid architecture research, the choice of linear attention\ncomponent has not been deeply explored. We systematically evaluate various\nlinear attention models across generations - vector recurrences to advanced\ngating mechanisms - both standalone and hybridized. To enable this\ncomprehensive analysis, we trained and open-sourced 72 models: 36 at 340M\nparameters (20B tokens) and 36 at 1.3B parameters (100B tokens), covering six\nlinear attention variants across five hybridization ratios. Benchmarking on\nstandard language modeling and recall tasks reveals that superior standalone\nlinear models do not necessarily excel in hybrids. While language modeling\nremains stable across linear-to-full attention ratios, recall significantly\nimproves with increased full attention layers, particularly below a 3:1 ratio.\nOur study highlights selective gating, hierarchical recurrence, and controlled\nforgetting as critical for effective hybrid models. We recommend architectures\nsuch as HGRN-2 or GatedDeltaNet with a linear-to-full ratio between 3:1 and 6:1\nto achieve Transformer-level recall efficiently. Our models are open-sourced at\nhttps://huggingface.co/collections/m-a-p/hybrid-linear-attention-research-686c488a63d609d2f20e2b1e.",
+  "hf_url": "https://huggingface.co/papers/2507.06457",
+  "arxiv_url": "https://arxiv.org/abs/2507.06457",
+  "published_at": "2025-07-08T23:54:11.000Z",
+  "upvotes": 26,
+  "github_url": "https://github.com/fla-org/flash-linear-attention",
+  "org": null,
+  "tags": [
+    "transformers",
+    "quadratic complexity",
+    "memory issues",
+    "long sequences",
+    "linear attention mechanisms",
+    "fixed-size hidden states",
+    "recall performance",
+    "hybrid architectures",
+    "vector recurrences",
+    "gating mechanisms",
+    "HGRN-2",
+    "GatedDeltaNet"
+  ],
+  "authors": [
+    "Dustin Wang",
+    "Rui-Jie Zhu",
+    "Steven Abreu",
+    "Yong Shan",
+    "Taylor Kergan",
+    "Yuqi Pan",
+    "Yuhong Chou",
+    "Zheng Li",
+    "Ge Zhang",
+    "Wenhao Huang",
+    "Jason Eshraghian"
+  ]
+}
